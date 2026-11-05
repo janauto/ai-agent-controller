@@ -1,0 +1,8 @@
+{
+  "native_applied": false,
+  "positions": 1488,
+  "clear_pad_pairs": 0,
+  "clear_pad_and_trace_pairs": 0,
+  "first_candidates": [],
+  "screen": "Two 0.60 mm top-layer 45-degree routes, no additional vias. Conservative 0.16 mm to static top copper other than 2 removed original end segments. Final body/silk/return and pour require native check."
+}

@@ -1,0 +1,9 @@
+{
+  "archive_remote": {
+    "exit_code": 1,
+    "output": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}gh: Not Found (HTTP 404)\n"
+  },
+  "sync_preview": {
+    "status": "timeout_15s"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "drawings": [
+    {
+      "file": "reference/max17048-land.pdf",
+      "url": "https://mds.analog.com/api/public/content/tdfn_90-0065.pdf",
+      "revision": "90-0065 Rev E",
+      "basis": "ADI package index maps T822+3 to this drawing; page visually reviewed",
+      "values": {
+        "signal_land_mm": [
+          0.7,
+          0.3
+        ],
+        "row_center_pitch_mm": 1.98,
+        "pin_pitch_mm": 0.5,
+        "EP_mm": [
+          0.8,
+          1.38
+        ]
+      },
+      "sha256": "3448c4e9d300c7b5c2b86d6c67f19fc59c28a91c4b41dfd39fb8cc5a9d4b72eb"
+    },
+    {
+      "file": "reference/lsm6dsv16x-rev4.pdf",
+      "url": "https://www.st.com/resource/en/datasheet/lsm6dsv16x.pdf",
+      "retrieved_from": "https://akizukidenshi.com/goodsaffix/lsm6dsv16x.pdf",
+      "revision": "DS13510 Rev4 May2023",
+      "basis": "Manufacturer PDF hosted by distributor; figure33 p175 visually reviewed against official ST text",
+      "values": {
+        "package_mm": [
+          3,
+          2.5,
+          0.86
+        ],
+        "pad_mm": [
+          0.475,
+          0.25
+        ],
+        "pad_edge_inset_mm": 0.1,
+        "pad_pitch_mm": 0.5
+      },
+      "sha256": "ec53c0e5952fc0c9587ed32b56d066016c2954bc6e9d18355b13a1c4cda17894"
+    },
+    {
+      "file": "reference/lsm6dsv16x.pdf",
+      "retrieved_from": "https://docs.sparkfun.com/SparkFun_6DoF_LSM6DSV16X/assets/BoardFiles/lsm6dsv16x.pdf",
+      "revision": "DS13510 Rev2",
+      "basis": "Older same package figure; Rev4 copy is authoritative",
+      "sha256": "94ef47367540a620f07009998673fa45f49efb0bd8635033908c0671096c21b6"
+    }
+  ],
+  "st_mounting_note": {
+    "url": "https://www.st.com/resource/en/technical_note/CD00134799.pdf",
+    "revision": "TN0018 Rev8 March2025",
+    "sections": [
+      "3.2",
+      "3.3",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10"
+    ],
+    "access": "Official browser text read; direct download HTTP567; no local PDF claimed"
+  }
+}

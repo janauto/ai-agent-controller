@@ -1,0 +1,130 @@
+{
+  "status": "LANDS_UPDATED_ROUTING_REPAIR_REQUIRED",
+  "native_board": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/electrical/aikey_main/aikey_main.kicad_pcb",
+  "sha256": "d092e1f85c0ac9e59ddcb3b2456396d8518988fe319791620c047c5b73231bfe",
+  "updated": [
+    {
+      "ref": "U6",
+      "footprint": "AIKEY:ADI_MAX17048_90-0065_RevE"
+    },
+    {
+      "ref": "U4",
+      "footprint": "AIKEY:ST_LSM6DSV16X_TN0018"
+    }
+  ],
+  "under_body_violations": [
+    {
+      "uuid": "7bc33896-924e-47f0-b73e-71b38bb5295e",
+      "type": "segment",
+      "net": "/GND",
+      "overlap_mm2": 0.08440654262966371
+    },
+    {
+      "uuid": "888083f1-3b14-486b-ab70-4c3924332807",
+      "type": "segment",
+      "net": "/GND",
+      "overlap_mm2": 0.009406542629660876
+    },
+    {
+      "uuid": "a999ead3-911d-4a95-b1bf-cef51409403a",
+      "type": "segment",
+      "net": "/GND",
+      "overlap_mm2": 0.022500000000001706
+    },
+    {
+      "uuid": "b5140102-61ac-41a1-926f-e58cef6c77e9",
+      "type": "segment",
+      "net": "/GND",
+      "overlap_mm2": 0.08763480509387919
+    },
+    {
+      "uuid": "bfd70722-7b75-4618-a567-98fd2a8e5e7d",
+      "type": "segment",
+      "net": "/GND",
+      "overlap_mm2": 0.022500000000001706
+    },
+    {
+      "uuid": "dfb2032c-0599-4274-973b-1e45a9312bec",
+      "type": "segment",
+      "net": "/GND",
+      "overlap_mm2": 4.2929537171426794e-05
+    },
+    {
+      "uuid": "3e2a3c4c-9b79-4b75-a879-e70ba25f34c7",
+      "type": "segment",
+      "net": "/3V3",
+      "overlap_mm2": 6.346157152735944e-05
+    },
+    {
+      "uuid": "61a7b259-b158-48aa-9bea-810d46ea8f20",
+      "type": "segment",
+      "net": "/3V3",
+      "overlap_mm2": 0.04875000000000227
+    },
+    {
+      "uuid": "9bbae72b-483f-4e1f-9169-a13c75231178",
+      "type": "segment",
+      "net": "/IMU_CS",
+      "overlap_mm2": 0.03447145558284651
+    },
+    {
+      "uuid": "0b2029c8-d419-45f2-b155-4c20ac43eee9",
+      "type": "segment",
+      "net": "/IMU_MOSI",
+      "overlap_mm2": 0.16949862081079722
+    },
+    {
+      "uuid": "77c160e7-d489-468b-86c1-f88d16f69105",
+      "type": "segment",
+      "net": "/IMU_MOSI",
+      "overlap_mm2": 0.008162493725471542
+    },
+    {
+      "uuid": "9f6e4661-ca3c-429b-9b6b-64fd1376c740",
+      "type": "segment",
+      "net": "/IMU_MOSI",
+      "overlap_mm2": 0.03172808525932146
+    },
+    {
+      "uuid": "aa20c59b-8514-48f5-bbf1-4afa265a8d18",
+      "type": "segment",
+      "net": "/IMU_SCLK",
+      "overlap_mm2": 1.2330663306037892e-05
+    },
+    {
+      "uuid": "7a864bd8-1b6f-445c-a260-3cfb86d66f1b",
+      "type": "segment",
+      "net": "/IMU_INT1",
+      "overlap_mm2": 0.04875000000000227
+    },
+    {
+      "uuid": "1280f8ff-32d6-43b7-8325-77a2760d6c64",
+      "type": "via",
+      "net": "/IMU_CS",
+      "overlap_mm2": 0.06292994100698748
+    },
+    {
+      "uuid": "df89107a-ff47-4a98-a719-a736e4ccf168",
+      "type": "via",
+      "net": "/IMU_MOSI",
+      "overlap_mm2": 0.28228936414913464
+    },
+    {
+      "uuid": "53876609-347b-4243-953d-6dff1ee8d869",
+      "type": "via",
+      "net": "/IMU_INT1",
+      "overlap_mm2": 0.06191508093246287
+    }
+  ],
+  "keepout": "Entire 3x2.5 mm body excludes via annuli. Top copper excludes everything except the fourteen radial pad/escape corridors.",
+  "sources": {
+    "MAX17048": "https://mds.analog.com/api/public/content/tdfn_90-0065.pdf",
+    "LSM6DSV16X": "https://www.st.com/resource/en/datasheet/lsm6dsv16x.pdf",
+    "MEMS": "https://www.st.com/resource/en/technical_note/CD00134799.pdf"
+  },
+  "requires": [
+    "repair native keepout violations",
+    "native ERC and DRC including schematic parity",
+    "readback pad dimensions and package orientation"
+  ]
+}

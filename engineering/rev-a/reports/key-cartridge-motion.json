@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "scope": "nominal geometry, central switch actuator compression is modeled as a moving interface; samples required for return force, friction, overtravel and tolerance fit",
+  "switch_top_gap_mm": 0.055,
+  "inward_hard_stop_mm": 0.55,
+  "shim_mm": 0.3,
+  "records": [
+    {
+      "name": "Voice",
+      "static": [],
+      "motion": [
+        {
+          "travel_mm": 0,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.1,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.25,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.45,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.55,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.56,
+          "collisions": [
+            {
+              "part": "GuideL",
+              "mm3": 0.3057579632679587
+            },
+            {
+              "part": "GuideR",
+              "mm3": 0.3057579632679587
+            }
+          ]
+        }
+      ],
+      "outward_stop_interference_mm3": 0.35141592653590104
+    },
+    {
+      "name": "Side",
+      "static": [],
+      "motion": [
+        {
+          "travel_mm": 0,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.1,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.25,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.45,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.55,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.56,
+          "collisions": [
+            {
+              "part": "GuideL",
+              "mm3": 0.3057579632679593
+            },
+            {
+              "part": "GuideR",
+              "mm3": 0.30575796326795934
+            }
+          ]
+        }
+      ],
+      "outward_stop_interference_mm3": 0.35141592653590104
+    },
+    {
+      "name": "Left",
+      "static": [],
+      "motion": [
+        {
+          "travel_mm": 0,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.1,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.25,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.45,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.55,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.56,
+          "collisions": [
+            {
+              "part": "GuideL",
+              "mm3": 0.3057579632679587
+            },
+            {
+              "part": "GuideR",
+              "mm3": 0.3057579632679587
+            }
+          ]
+        }
+      ],
+      "outward_stop_interference_mm3": 0.35141592653590104
+    },
+    {
+      "name": "Right",
+      "static": [],
+      "motion": [
+        {
+          "travel_mm": 0,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.1,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.25,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.45,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.55,
+          "collisions": []
+        },
+        {
+          "travel_mm": 0.56,
+          "collisions": [
+            {
+              "part": "GuideL",
+              "mm3": 0.3057579632679587
+            },
+            {
+              "part": "GuideR",
+              "mm3": 0.3057579632679587
+            }
+          ]
+        }
+      ],
+      "outward_stop_interference_mm3": 0.35141592653590104
+    }
+  ]
+}

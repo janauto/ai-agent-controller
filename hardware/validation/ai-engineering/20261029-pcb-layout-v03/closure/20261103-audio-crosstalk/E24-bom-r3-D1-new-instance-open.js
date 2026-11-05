@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.parentProjectUuid!=='584e735356994bad95ca9e4e224750d0')throw Error('wrong project');await eda.lib_Footprint.openInEditor('fee77b071a08564b_60a55394f791858d',id.parentProjectUuid);return{id:await eda.dmt_SelectControl.getCurrentDocumentInfo(),source:await eda.sys_FileManager.getDocumentSource()};

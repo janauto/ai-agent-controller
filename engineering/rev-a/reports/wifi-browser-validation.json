@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "scope": "Real Chromium, C controller/frame codec, PSK TLS loopback, synthesized WAV, real local whisper/Qwen and temporary-file apply/readback/undo; no physical BLE, Wi-Fi or PDM",
+  "checks": [
+    {
+      "name": "authenticated TLS audio connected to current C session",
+      "status": "PASS"
+    },
+    {
+      "name": "no samples before held trigger",
+      "status": "PASS"
+    },
+    {
+      "name": "held trigger routes C-framed synthesized PCM over real TLS",
+      "status": "PASS"
+    },
+    {
+      "name": "trigger release stops new PCM frames",
+      "status": "PASS"
+    },
+    {
+      "name": "TLS WAV reaches real whisper editable preview",
+      "status": "PASS"
+    },
+    {
+      "name": "wireless voice never opens browser microphone",
+      "status": "PASS"
+    },
+    {
+      "name": "transcription leaves file unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "real Qwen proposal still requires apply",
+      "status": "PASS"
+    },
+    {
+      "name": "confirmed wireless instruction changes actual file",
+      "status": "PASS"
+    },
+    {
+      "name": "undo restores exact original bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "no browser errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "source_sha256": {
+    "host/wifi_audio.py": "643db57f8d2e680a7bc58dae4c7a05707f13f1c938251670a86de01509bf34fa",
+    "host/server.py": "357a4a8b7c46336de6a19689554753a75f37325af3dd972e2d1ba3ed39f7248a",
+    "host/physical_device.py": "3a2cda1427cba580d880b4926ea7dda7dab71e2d298bdbb12565a89a1e9f65c3",
+    "host/web/app.js": "2176c5e3d9cc2b20c90238cf57876d2c6856a643625f8083bc050d697722e82c",
+    "host/web/recorder.js": "dc6991ce97899e2ea329be75f5d20d63d998230971f3a9b78a37980806cb0c52",
+    "tests/serve_wifi_fixture.py": "6a063bb6454848d858eab302161aefc34d3802ba1dae1c4149145929a3af1c83",
+    "firmware/core/audio_wire.c": "257b42e6673b2db4b5a1b98e8688220324bd65d43d725145b91769f0202eaa57",
+    "firmware/core/controller.c": "621ac35a0c70bae4dc80de2d87dd36babb1612c51fdb5684934c90cc4c93754b"
+  }
+}

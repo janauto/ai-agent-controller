@@ -1,0 +1,26 @@
+[
+  {
+    "id": "e18",
+    "center_to_copper_mm": 0.5636962793342783,
+    "edge_gap_hole06_mm": 0.26369627933427836,
+    "edge_gap_hole05_mm": 0.31369627933427835
+  },
+  {
+    "id": "e19",
+    "center_to_copper_mm": 0.5636878260159736,
+    "edge_gap_hole06_mm": 0.26368782601597357,
+    "edge_gap_hole05_mm": 0.31368782601597356
+  },
+  {
+    "id": "e20",
+    "center_to_copper_mm": 0.5580203036336521,
+    "edge_gap_hole06_mm": 0.2580203036336521,
+    "edge_gap_hole05_mm": 0.30802030363365207
+  },
+  {
+    "id": "e21",
+    "center_to_copper_mm": 0.5580296187974295,
+    "edge_gap_hole06_mm": 0.2580296187974295,
+    "edge_gap_hole05_mm": 0.3080296187974295
+  }
+]

@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.tabId!=='fee77b071a08564b_8c600f27bed9abfb@bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong instance');return{id,closed:await eda.dmt_EditorControl.closeDocument(id.tabId)};

@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');await eda.pcb_Document.save();const mainDrc=await eda.pcb_Drc.check(true,false,true);const pcb=await eda.dmt_Pcb.createPcb();await eda.dmt_Pcb.modifyPcbName(pcb,'99-E20封装实例工作流试验-勿交付');return {pcb,mainDrc};

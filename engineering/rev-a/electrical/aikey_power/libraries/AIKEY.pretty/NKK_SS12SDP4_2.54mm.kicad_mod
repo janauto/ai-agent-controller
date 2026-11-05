@@ -1,0 +1,74 @@
+(footprint "NKK_SS12SDP4_2.54mm"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "NKK SS12SDP4; official Japanese SS catalog p640; 3 holes dia0.8 pitch2.54, body10.2x4")
+  (attr through_hole)
+  (property "Reference" "REF**"
+    (at 0 -3 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size .8 .8)
+        (thickness .12)
+      )
+    )
+  )
+  (property "Value" "SS12SDP4"
+    (at 0 3 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size .8 .8)
+        (thickness .12)
+      )
+    )
+  )
+  (fp_rect
+    (start -5.1 -2)
+    (end 5.1 2)
+    (stroke
+      (width .1)
+      (type default)
+    )
+    (layer "F.Fab")
+  )
+  (fp_rect
+    (start -5.35 -2.25)
+    (end 5.35 2.25)
+    (stroke
+      (width .05)
+      (type default)
+    )
+    (layer "F.CrtYd")
+  )
+  (pad "1" thru_hole rect
+    (at -2.54 0)
+    (size 1.4 1.4)
+    (drill .8)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "2" thru_hole circle
+    (at 0 0)
+    (size 1.4 1.4)
+    (drill .8)
+    (layers "*.Cu" "*.Mask")
+  )
+  (pad "3" thru_hole circle
+    (at 2.54 0)
+    (size 1.4 1.4)
+    (drill .8)
+    (layers "*.Cu" "*.Mask")
+  )
+  (model "${KIPRJMOD}/libraries/models/NKK_SS12SDP4.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

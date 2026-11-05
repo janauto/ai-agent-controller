@@ -1,0 +1,3 @@
+const tab=await eda.lib_Footprint.openInEditor('f17c3f50cd6e4881a49780fa128e7dc5','97be4eb72ce146b1b2c83b2b56b91851');
+await eda.dmt_EditorControl.activateDocument(tab);
+try{const current=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(current.uuid!=='f17c3f50cd6e4881a49780fa128e7dc5'||current.parentLibraryUuid!=='97be4eb72ce146b1b2c83b2b56b91851')throw Error('Wrong private footprint');return {identity:current,source:await eda.sys_FileManager.getDocumentSource(),pads:await eda.pcb_PrimitivePad.getAll(),fills:await eda.pcb_PrimitiveFill.getAll()};}finally{await eda.dmt_EditorControl.activateDocument('0133d0f8cb5cbe71@fcdb968b44ed42aea16e526ed94a0932');}

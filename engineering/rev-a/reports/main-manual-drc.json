@@ -1,0 +1,3585 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-05T02:57:03",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "aikey_main.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/BATT_NTC] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 54.5625,
+                        "y": 79.25
+                    },
+                    "uuid": "7958e247-c9c6-4d3e-b3cd-5729443b3e2e"
+                },
+                {
+                    "description": "1 上 [/BATT_NTC] 的焊盤 TP6 B.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 90.5
+                    },
+                    "uuid": "11470c6a-a3be-483f-82aa-d51abc60659a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP13 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 55.3
+                    },
+                    "uuid": "e893ec9b-6c2e-437e-a5fe-bfc5db5561a8"
+                },
+                {
+                    "description": "走線 [/GND] (B.Cu), 長度: 0.8720 mm",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 53.52
+                    },
+                    "uuid": "a1fd1656-8e66-4111-a32b-6304f79f614d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP15 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 59.9
+                    },
+                    "uuid": "9dba26f0-7f8a-4149-987b-84a3e1ba07d4"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP17 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 64.5
+                    },
+                    "uuid": "fc6fda9d-6bae-4495-bb2f-f01fddb5bf77"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP19 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 69.1
+                    },
+                    "uuid": "0d95cdc2-502c-49ec-8bd8-9423c2e3afa5"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP21 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 73.7
+                    },
+                    "uuid": "b1329f91-12f0-4e2c-a0ca-dcbea80ad796"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 73.9
+                    },
+                    "uuid": "c2946723-2911-4a96-a045-078b46cbe2b9"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R28 B.Cu",
+                    "pos": {
+                        "x": 53.5,
+                        "y": 73.99
+                    },
+                    "uuid": "b251fc82-7968-4ccf-9dc2-52c45dabe70c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 73.9
+                    },
+                    "uuid": "c2946723-2911-4a96-a045-078b46cbe2b9"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP21 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 73.7
+                    },
+                    "uuid": "b1329f91-12f0-4e2c-a0ca-dcbea80ad796"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 53.3,
+                        "y": 85.5
+                    },
+                    "uuid": "cf028154-d16a-4b02-98a6-4a234b935ec5"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 54.0125,
+                        "y": 86.25
+                    },
+                    "uuid": "0c20c21f-9485-4bc5-a525-788474ff43a1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/GND] (B.Cu), 長度: 0.7211 mm",
+                    "pos": {
+                        "x": 53.7,
+                        "y": 53.0
+                    },
+                    "uuid": "3a9c2e96-328e-4c56-a167-4a66a5e943bc"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 52.59
+                    },
+                    "uuid": "52497718-44a4-4441-8df6-6e503c793401"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C1 B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 60.02
+                    },
+                    "uuid": "b83a0e66-4a8a-4533-a94d-acefe383e2f5"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP15 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 59.9
+                    },
+                    "uuid": "9dba26f0-7f8a-4149-987b-84a3e1ba07d4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 上 [/GND] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 54.0125,
+                        "y": 87.75
+                    },
+                    "uuid": "6c6b90e6-4cb8-4f14-9530-d0f037d8174b"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP2 B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 90.5
+                    },
+                    "uuid": "e63b6237-43df-4abe-a960-3a30d8b880c4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 上 [/GND] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 54.5625,
+                        "y": 80.75
+                    },
+                    "uuid": "51474483-8be2-4961-b83b-edd91e552a53"
+                },
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 55.6,
+                        "y": 80.4
+                    },
+                    "uuid": "af4c5a6d-b0cb-43ba-8d77-728cb2f92c7a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 上 [/GND] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 54.5625,
+                        "y": 80.75
+                    },
+                    "uuid": "51474483-8be2-4961-b83b-edd91e552a53"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R9 F.Cu",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 79.49
+                    },
+                    "uuid": "1d75f7d6-e604-4789-adce-19ce6c57742f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R11 F.Cu",
+                    "pos": {
+                        "x": 54.8,
+                        "y": 76.09
+                    },
+                    "uuid": "1464a8e7-e74d-4187-8755-2036ed7ad985"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 56.8375,
+                        "y": 75.0
+                    },
+                    "uuid": "3fd507cf-873b-4451-ab2c-b912f77cc5a1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 87.0
+                    },
+                    "uuid": "d176b023-90c4-4120-a2f4-6fbfcb851ffc"
+                },
+                {
+                    "description": "6 上 [/GND] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 55.9875,
+                        "y": 87.25
+                    },
+                    "uuid": "a9f422b3-9060-483b-8701-14f9a435f98a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 87.0
+                    },
+                    "uuid": "d176b023-90c4-4120-a2f4-6fbfcb851ffc"
+                },
+                {
+                    "description": "4 上 [/GND] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 54.0125,
+                        "y": 87.75
+                    },
+                    "uuid": "6c6b90e6-4cb8-4f14-9530-d0f037d8174b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R34 B.Cu",
+                    "pos": {
+                        "x": 55.49,
+                        "y": 58.5
+                    },
+                    "uuid": "eeec25ab-aced-4730-9276-ed43bcf57b18"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 C1 B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 60.02
+                    },
+                    "uuid": "b83a0e66-4a8a-4533-a94d-acefe383e2f5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 上 [/GND] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 56.75,
+                        "y": 81.4375
+                    },
+                    "uuid": "42de3f1c-82e7-4e59-b1cd-10b7abb7c170"
+                },
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 56.4,
+                        "y": 80.4
+                    },
+                    "uuid": "3a802c67-4d23-47d5-9635-51303bd3f9c8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 56.8375,
+                        "y": 75.0
+                    },
+                    "uuid": "3fd507cf-873b-4451-ab2c-b912f77cc5a1"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R14 F.Cu",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 73.99
+                    },
+                    "uuid": "0f184601-eaf9-48bf-8f6e-495060b9aca3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R14 F.Cu",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 73.99
+                    },
+                    "uuid": "0f184601-eaf9-48bf-8f6e-495060b9aca3"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 C15 B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 74.52
+                    },
+                    "uuid": "ff2c20ad-ce59-4097-ad45-c6b3884dac36"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C14 B.Cu",
+                    "pos": {
+                        "x": 57.02,
+                        "y": 70.5
+                    },
+                    "uuid": "79371ea7-6ea2-4547-aa90-d91df9f7f9e6"
+                },
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.7214 mm",
+                    "pos": {
+                        "x": 59.48,
+                        "y": 72.5
+                    },
+                    "uuid": "c52e1758-9850-4af0-b0b7-2d35378f7ead"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 Q1 B.Cu",
+                    "pos": {
+                        "x": 57.4375,
+                        "y": 56.65
+                    },
+                    "uuid": "9f85ee54-0990-4326-a2d6-a780537afd82"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R34 B.Cu",
+                    "pos": {
+                        "x": 55.49,
+                        "y": 58.5
+                    },
+                    "uuid": "eeec25ab-aced-4730-9276-ed43bcf57b18"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C15 B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 74.52
+                    },
+                    "uuid": "ff2c20ad-ce59-4097-ad45-c6b3884dac36"
+                },
+                {
+                    "description": "3 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.75
+                    },
+                    "uuid": "2d58eab6-e84c-42a9-a6b1-b64e1cc13123"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.7214 mm",
+                    "pos": {
+                        "x": 59.48,
+                        "y": 72.5
+                    },
+                    "uuid": "c52e1758-9850-4af0-b0b7-2d35378f7ead"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 C15 B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 74.52
+                    },
+                    "uuid": "ff2c20ad-ce59-4097-ad45-c6b3884dac36"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R13 B.Cu",
+                    "pos": {
+                        "x": 59.49,
+                        "y": 80.2
+                    },
+                    "uuid": "6bec9902-9da4-47b7-9102-1d75439fdda5"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R12 F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 79.99
+                    },
+                    "uuid": "00d8d053-0549-42f1-8b3b-dc17abaa3097"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R12 F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 79.99
+                    },
+                    "uuid": "00d8d053-0549-42f1-8b3b-dc17abaa3097"
+                },
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 1.2003 mm",
+                    "pos": {
+                        "x": 60.275,
+                        "y": 78.0
+                    },
+                    "uuid": "4dc3e7a6-f93d-4640-9cfe-bfbcaa4d0df1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "41 的非金屬化焊盤 [/GND] U1",
+                    "pos": {
+                        "x": 59.8,
+                        "y": 58.91
+                    },
+                    "uuid": "6e6ea301-2945-4947-b645-3f1ace11168d"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 Q1 B.Cu",
+                    "pos": {
+                        "x": 57.4375,
+                        "y": 56.65
+                    },
+                    "uuid": "9f85ee54-0990-4326-a2d6-a780537afd82"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.25
+                    },
+                    "uuid": "e3fde92c-2985-4372-9dfa-36b2ce5bc606"
+                },
+                {
+                    "description": "3 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.75
+                    },
+                    "uuid": "2d58eab6-e84c-42a9-a6b1-b64e1cc13123"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "41 的非金屬化焊盤 [/GND] U1",
+                    "pos": {
+                        "x": 61.2,
+                        "y": 58.91
+                    },
+                    "uuid": "06086776-9972-41b3-952f-46c1d7ffeefd"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 Q2 B.Cu",
+                    "pos": {
+                        "x": 61.9375,
+                        "y": 56.65
+                    },
+                    "uuid": "1b12a710-41f0-403e-af78-11fc5fab1e8d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "41 的非金屬化焊盤 [/GND] U1",
+                    "pos": {
+                        "x": 61.9,
+                        "y": 59.61
+                    },
+                    "uuid": "adddbc35-bb12-4d8b-bf25-d0c320ba194a"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R35 B.Cu",
+                    "pos": {
+                        "x": 63.49,
+                        "y": 59.0
+                    },
+                    "uuid": "f0472218-57ba-4ab0-8808-8f3e7c64e95c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "6 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 75.4125
+                    },
+                    "uuid": "a9cceac0-d928-4e20-abcc-b37618f82809"
+                },
+                {
+                    "description": "7 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "561f15db-0e77-4512-a1fe-91b73821d361"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "6 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 75.4125
+                    },
+                    "uuid": "a9cceac0-d928-4e20-abcc-b37618f82809"
+                },
+                {
+                    "description": "3 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.75
+                    },
+                    "uuid": "2d58eab6-e84c-42a9-a6b1-b64e1cc13123"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C16 B.Cu",
+                    "pos": {
+                        "x": 62.52,
+                        "y": 76.5
+                    },
+                    "uuid": "ea8035eb-198e-4c7b-99f7-e3e28bb3135d"
+                },
+                {
+                    "description": "7 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "561f15db-0e77-4512-a1fe-91b73821d361"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C16 B.Cu",
+                    "pos": {
+                        "x": 62.52,
+                        "y": 76.5
+                    },
+                    "uuid": "ea8035eb-198e-4c7b-99f7-e3e28bb3135d"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 U8 B.Cu",
+                    "pos": {
+                        "x": 62.8375,
+                        "y": 77.85
+                    },
+                    "uuid": "4bc940a8-a77e-4d58-bdc4-0ba1799d0129"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/GND] 的焊盤 U8 B.Cu",
+                    "pos": {
+                        "x": 62.8375,
+                        "y": 77.85
+                    },
+                    "uuid": "4bc940a8-a77e-4d58-bdc4-0ba1799d0129"
+                },
+                {
+                    "description": "3 上 [/GND] 的焊盤 U8 B.Cu",
+                    "pos": {
+                        "x": 62.8375,
+                        "y": 79.15
+                    },
+                    "uuid": "0a73d5fd-4d47-4050-9d61-b25964b39bfc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.6400 mm",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 85.01
+                    },
+                    "uuid": "ba923ea3-9151-4585-8dbf-a793e25f27d3"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R10 B.Cu",
+                    "pos": {
+                        "x": 61.49,
+                        "y": 84.0
+                    },
+                    "uuid": "f685bf74-1c3e-4bf4-9c74-f1e6f2407824"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP7 B.Cu",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 90.5
+                    },
+                    "uuid": "94cfe686-18b4-42f1-a2b9-85fe4fc45879"
+                },
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 88.0
+                    },
+                    "uuid": "c162e1a3-54ce-40aa-81b2-3b53d2a3f65b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 上 [/GND] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 72.0
+                    },
+                    "uuid": "e263ef24-89f3-4119-a5b2-525e151a6b65"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 C11 B.Cu",
+                    "pos": {
+                        "x": 65.52,
+                        "y": 69.5
+                    },
+                    "uuid": "246ec8a0-21fa-4b37-9a09-49fa177adf67"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R36 B.Cu",
+                    "pos": {
+                        "x": 65.49,
+                        "y": 59.0
+                    },
+                    "uuid": "ce5b37d3-8bac-46ea-aaea-9baa5f2a27b4"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R35 B.Cu",
+                    "pos": {
+                        "x": 63.49,
+                        "y": 59.0
+                    },
+                    "uuid": "f0472218-57ba-4ab0-8808-8f3e7c64e95c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R36 B.Cu",
+                    "pos": {
+                        "x": 65.49,
+                        "y": 59.0
+                    },
+                    "uuid": "ce5b37d3-8bac-46ea-aaea-9baa5f2a27b4"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 Q3 B.Cu",
+                    "pos": {
+                        "x": 66.4375,
+                        "y": 56.65
+                    },
+                    "uuid": "932d6ec1-4c2d-441e-a80a-e02bbae51c2b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C11 B.Cu",
+                    "pos": {
+                        "x": 65.52,
+                        "y": 69.5
+                    },
+                    "uuid": "246ec8a0-21fa-4b37-9a09-49fa177adf67"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 C12 B.Cu",
+                    "pos": {
+                        "x": 68.52,
+                        "y": 69.5
+                    },
+                    "uuid": "dd337d91-8cff-4b4c-a59a-855bd1e67e4f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 65.8,
+                        "y": 73.8
+                    },
+                    "uuid": "a9ae0796-00e2-4ea5-9e36-8dcbaabb564e"
+                },
+                {
+                    "description": "8 上 [/GND] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 72.0
+                    },
+                    "uuid": "e263ef24-89f3-4119-a5b2-525e151a6b65"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R27 B.Cu",
+                    "pos": {
+                        "x": 65.99,
+                        "y": 75.0
+                    },
+                    "uuid": "7210b042-c02e-4fb8-9d4d-24dfb4f4f7a8"
+                },
+                {
+                    "description": "貫孔 [/GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 65.8,
+                        "y": 73.8
+                    },
+                    "uuid": "a9ae0796-00e2-4ea5-9e36-8dcbaabb564e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R6 B.Cu",
+                    "pos": {
+                        "x": 67.49,
+                        "y": 62.0
+                    },
+                    "uuid": "8e923107-7927-4fd0-b8a6-de98ad4d99e0"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 R36 B.Cu",
+                    "pos": {
+                        "x": 65.49,
+                        "y": 59.0
+                    },
+                    "uuid": "ce5b37d3-8bac-46ea-aaea-9baa5f2a27b4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R6 B.Cu",
+                    "pos": {
+                        "x": 67.49,
+                        "y": 62.0
+                    },
+                    "uuid": "8e923107-7927-4fd0-b8a6-de98ad4d99e0"
+                },
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP30 B.Cu",
+                    "pos": {
+                        "x": 72.9,
+                        "y": 64.5
+                    },
+                    "uuid": "a1654380-c769-43e6-9d12-d762632af6c6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C12 B.Cu",
+                    "pos": {
+                        "x": 68.52,
+                        "y": 69.5
+                    },
+                    "uuid": "dd337d91-8cff-4b4c-a59a-855bd1e67e4f"
+                },
+                {
+                    "description": "4 上 [/GND] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 69.65,
+                        "y": 72.5
+                    },
+                    "uuid": "6cf8ffc0-f31a-46ff-862c-d7fb9e0187cc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 R19 B.Cu",
+                    "pos": {
+                        "x": 69.49,
+                        "y": 86.5
+                    },
+                    "uuid": "f87760b2-46fc-4949-aba1-1fb3bdbb6e2e"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 C8 F.Cu",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 87.275
+                    },
+                    "uuid": "8f3eeb4e-f680-41b7-8a4a-9bf008ea78ff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "40 上 [/GND] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 52.59
+                    },
+                    "uuid": "89a83569-3544-4d64-955d-2e090f8c71ec"
+                },
+                {
+                    "description": "2 上 [/GND] 的焊盤 Q3 B.Cu",
+                    "pos": {
+                        "x": 66.4375,
+                        "y": 56.65
+                    },
+                    "uuid": "932d6ec1-4c2d-441e-a80a-e02bbae51c2b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/GND] 的焊盤 TP26 B.Cu",
+                    "pos": {
+                        "x": 72.9,
+                        "y": 55.3
+                    },
+                    "uuid": "ce5c7d43-6b22-4695-9d1a-f2f5d3cb7805"
+                },
+                {
+                    "description": "40 上 [/GND] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 52.59
+                    },
+                    "uuid": "89a83569-3544-4d64-955d-2e090f8c71ec"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_EN2] (F.Cu), 長度: 0.4243 mm",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 81.8
+                    },
+                    "uuid": "98e9150d-e65c-448a-a0e7-47dd3801ef1e"
+                },
+                {
+                    "description": "1 上 [/CHG_EN2] 的焊盤 R10 B.Cu",
+                    "pos": {
+                        "x": 62.51,
+                        "y": 84.0
+                    },
+                    "uuid": "48fd73ab-69b2-49e7-a0e3-90c02017d51d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/CHG_EN2] 的焊盤 R10 B.Cu",
+                    "pos": {
+                        "x": 62.51,
+                        "y": 84.0
+                    },
+                    "uuid": "48fd73ab-69b2-49e7-a0e3-90c02017d51d"
+                },
+                {
+                    "description": "35 上 [/CHG_EN2] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 58.94
+                    },
+                    "uuid": "e3f9b44b-c53b-4105-91a1-cb31ba45b2d3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_EN1] (F.Cu), 長度: 1.0637 mm",
+                    "pos": {
+                        "x": 55.75,
+                        "y": 81.4375
+                    },
+                    "uuid": "e9f6a6db-b92f-4793-93f2-76fcce9b3d9d"
+                },
+                {
+                    "description": "1 上 [/CHG_EN1] 的焊盤 R9 F.Cu",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 80.51
+                    },
+                    "uuid": "29690e0f-2799-4252-a89b-f2e1b39e7da0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_EN1] (F.Cu), 長度: 1.0637 mm",
+                    "pos": {
+                        "x": 55.75,
+                        "y": 81.4375
+                    },
+                    "uuid": "e9f6a6db-b92f-4793-93f2-76fcce9b3d9d"
+                },
+                {
+                    "description": "34 上 [/CHG_EN1] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 60.21
+                    },
+                    "uuid": "35632b46-8ddc-43fa-b030-697b6e736486"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/PGOOD_N] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 82.7
+                    },
+                    "uuid": "24b31e66-1d68-4881-82d7-205862269adb"
+                },
+                {
+                    "description": "2 上 [/PGOOD_N] 的焊盤 R16 B.Cu",
+                    "pos": {
+                        "x": 58.49,
+                        "y": 85.5
+                    },
+                    "uuid": "33a66e56-70a6-4280-bf85-a027952e6793"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "25 上 [/PGOOD_N] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 67.715,
+                        "y": 70.35
+                    },
+                    "uuid": "13fc1383-6efe-48f4-9cc8-5ee4eb52f949"
+                },
+                {
+                    "description": "走線 [/PGOOD_N] (F.Cu), 長度: 0.5125 mm",
+                    "pos": {
+                        "x": 56.25,
+                        "y": 81.4375
+                    },
+                    "uuid": "b0998089-bf04-4454-b272-04a5b00171bd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "11 上 [/CHG_N] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 65.29
+                    },
+                    "uuid": "585e46cb-da7f-44b5-9c81-2c74e54db453"
+                },
+                {
+                    "description": "9 上 [/CHG_N] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 57.4375,
+                        "y": 80.75
+                    },
+                    "uuid": "d4f7628d-0bc3-4816-95f9-cd8b2d80ec7d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "9 上 [/CHG_N] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 57.4375,
+                        "y": 80.75
+                    },
+                    "uuid": "d4f7628d-0bc3-4816-95f9-cd8b2d80ec7d"
+                },
+                {
+                    "description": "2 上 [/CHG_N] 的焊盤 R15 B.Cu",
+                    "pos": {
+                        "x": 58.49,
+                        "y": 84.0
+                    },
+                    "uuid": "29701207-f5bd-41f6-a878-780a85fe3926"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/SYS] (F.Cu), 長度: 0.7000 mm",
+                    "pos": {
+                        "x": 67.75,
+                        "y": 82.0
+                    },
+                    "uuid": "d69b1b52-e6a5-49d1-976c-11c3ec7b0c4a"
+                },
+                {
+                    "description": "1 上 [/SYS] 的焊盤 TP11 B.Cu",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 90.5
+                    },
+                    "uuid": "6f09f976-80c8-4362-8c54-ef83eb85c92a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_ILIM] (F.Cu), 長度: 0.4000 mm",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 79.25
+                    },
+                    "uuid": "11f74a6f-068c-4d26-bd3a-3f76156825cb"
+                },
+                {
+                    "description": "走線 [/CHG_ILIM] (F.Cu), 長度: 0.8050 mm",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 81.01
+                    },
+                    "uuid": "aa0d11c2-ba3c-42da-a780-3dc6175f975f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/VBUS] (In3.Cu), 長度: 3.4000 mm",
+                    "pos": {
+                        "x": 57.2,
+                        "y": 75.2
+                    },
+                    "uuid": "e3e8995b-6250-4eb4-ad43-53284ebba66e"
+                },
+                {
+                    "description": "1 上 [/VBUS] 的焊盤 R5 B.Cu",
+                    "pos": {
+                        "x": 65.51,
+                        "y": 62.0
+                    },
+                    "uuid": "05e14c01-5c83-4a11-b8fe-4bd74d9ac4e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_TMR] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 76.0
+                    },
+                    "uuid": "ab460260-4830-4fb9-b667-16b47700551d"
+                },
+                {
+                    "description": "貫孔 [/CHG_TMR] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 76.8
+                    },
+                    "uuid": "96d28c6c-6780-43bf-8d2a-155932296331"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_ITERM] (F.Cu), 長度: 0.5625 mm",
+                    "pos": {
+                        "x": 55.75,
+                        "y": 78.5625
+                    },
+                    "uuid": "d8ad400a-ec4e-4d2b-82e4-5a619e046cc6"
+                },
+                {
+                    "description": "走線 [/CHG_ITERM] (B.Cu), 長度: 1.2985 mm",
+                    "pos": {
+                        "x": 60.51,
+                        "y": 80.2
+                    },
+                    "uuid": "964fad22-9bab-4f00-bd48-f6332345a5bc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/CHG_ISET] 的焊盤 R11 F.Cu",
+                    "pos": {
+                        "x": 54.8,
+                        "y": 77.11
+                    },
+                    "uuid": "d038dbf0-1782-42e2-9890-97ded40b99b3"
+                },
+                {
+                    "description": "16 上 [/CHG_ISET] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 78.5625
+                    },
+                    "uuid": "11509edc-4dd4-4753-a990-49778fd596fd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 2.0500 mm",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 53.86
+                    },
+                    "uuid": "62f8eb6c-5fdd-4538-8391-609f6e98c195"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 C3 B.Cu",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 54.48
+                    },
+                    "uuid": "1de440b7-d0b7-47bb-8228-f6709e9523a6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R21 B.Cu",
+                    "pos": {
+                        "x": 55.51,
+                        "y": 65.0
+                    },
+                    "uuid": "462446a1-1dc7-4f64-a604-8390d77a45df"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R2 B.Cu",
+                    "pos": {
+                        "x": 56.51,
+                        "y": 62.5
+                    },
+                    "uuid": "1238385a-0a6c-4959-b3f4-a63f38286066"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R21 B.Cu",
+                    "pos": {
+                        "x": 55.51,
+                        "y": 65.0
+                    },
+                    "uuid": "462446a1-1dc7-4f64-a604-8390d77a45df"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R22 B.Cu",
+                    "pos": {
+                        "x": 58.51,
+                        "y": 65.0
+                    },
+                    "uuid": "ec0cc136-079e-42ec-86d3-a26079764ec1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R2 B.Cu",
+                    "pos": {
+                        "x": 56.51,
+                        "y": 62.5
+                    },
+                    "uuid": "1238385a-0a6c-4959-b3f4-a63f38286066"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R1 B.Cu",
+                    "pos": {
+                        "x": 56.51,
+                        "y": 61.0
+                    },
+                    "uuid": "bf0e464e-19b2-4d18-9d12-400b73a2a978"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 C14 B.Cu",
+                    "pos": {
+                        "x": 57.98,
+                        "y": 70.5
+                    },
+                    "uuid": "39e7326c-da3c-46cd-8c9b-58115d47b92e"
+                },
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 58.2,
+                        "y": 71.9
+                    },
+                    "uuid": "a37bf21c-5a2f-498f-9c3c-45454215378d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R22 B.Cu",
+                    "pos": {
+                        "x": 58.51,
+                        "y": 65.0
+                    },
+                    "uuid": "ec0cc136-079e-42ec-86d3-a26079764ec1"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R7 B.Cu",
+                    "pos": {
+                        "x": 59.51,
+                        "y": 68.0
+                    },
+                    "uuid": "ad937f32-f5b7-4d0b-a58e-d250bf1c9c8d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R26 B.Cu",
+                    "pos": {
+                        "x": 58.51,
+                        "y": 87.0
+                    },
+                    "uuid": "e7d45e5d-d9f2-403d-9a67-c3af0aec2d6b"
+                },
+                {
+                    "description": "走線 [/3V3] (B.Cu), 長度: 1.0900 mm",
+                    "pos": {
+                        "x": 59.51,
+                        "y": 85.5
+                    },
+                    "uuid": "ca4bdf29-6739-4bfb-8940-38d26ee7edf1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.6800 mm",
+                    "pos": {
+                        "x": 58.52,
+                        "y": 72.5
+                    },
+                    "uuid": "fcd2ddd7-8c23-4b77-bfe8-8d86b5f86327"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 56.8375,
+                        "y": 74.35
+                    },
+                    "uuid": "2cfc5132-52f9-45f9-9778-c8872eb040b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R7 B.Cu",
+                    "pos": {
+                        "x": 59.51,
+                        "y": 68.0
+                    },
+                    "uuid": "ad937f32-f5b7-4d0b-a58e-d250bf1c9c8d"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R8 B.Cu",
+                    "pos": {
+                        "x": 62.01,
+                        "y": 68.0
+                    },
+                    "uuid": "98601916-8087-48e0-9799-564cfe367572"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R7 B.Cu",
+                    "pos": {
+                        "x": 59.51,
+                        "y": 68.0
+                    },
+                    "uuid": "ad937f32-f5b7-4d0b-a58e-d250bf1c9c8d"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 C14 B.Cu",
+                    "pos": {
+                        "x": 57.98,
+                        "y": 70.5
+                    },
+                    "uuid": "39e7326c-da3c-46cd-8c9b-58115d47b92e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R15 B.Cu",
+                    "pos": {
+                        "x": 59.51,
+                        "y": 84.0
+                    },
+                    "uuid": "17c1cea5-91b4-42be-b273-75d253b82ab1"
+                },
+                {
+                    "description": "走線 [/3V3] (B.Cu), 長度: 1.0900 mm",
+                    "pos": {
+                        "x": 59.51,
+                        "y": 85.5
+                    },
+                    "uuid": "ca4bdf29-6739-4bfb-8940-38d26ee7edf1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 D1 B.Cu",
+                    "pos": {
+                        "x": 61.125,
+                        "y": 52.3
+                    },
+                    "uuid": "ebda3631-1490-4432-a037-ab921c07c6b2"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 C2 B.Cu",
+                    "pos": {
+                        "x": 55.775,
+                        "y": 51.9
+                    },
+                    "uuid": "defc5b8c-b33a-47e6-939e-e718aec341a3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/3V3] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "3482fe14-8c46-488e-b44c-a92866a9924a"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R25 F.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 76.01
+                    },
+                    "uuid": "b04cfa76-a2aa-462f-90e7-e04e80fb4e6b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R8 B.Cu",
+                    "pos": {
+                        "x": 62.01,
+                        "y": 68.0
+                    },
+                    "uuid": "98601916-8087-48e0-9799-564cfe367572"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R23 B.Cu",
+                    "pos": {
+                        "x": 62.51,
+                        "y": 65.0
+                    },
+                    "uuid": "91829c87-b70d-4484-8652-cc28a5dd4319"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R23 B.Cu",
+                    "pos": {
+                        "x": 62.51,
+                        "y": 65.0
+                    },
+                    "uuid": "91829c87-b70d-4484-8652-cc28a5dd4319"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R24 B.Cu",
+                    "pos": {
+                        "x": 65.51,
+                        "y": 65.0
+                    },
+                    "uuid": "674cde53-e166-48c5-aab6-860b2e407703"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "10 上 [/3V3] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 74.25
+                    },
+                    "uuid": "829168f2-f740-4f4d-9cc3-087382631431"
+                },
+                {
+                    "description": "8 上 [/3V3] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 75.25
+                    },
+                    "uuid": "1b85887a-0e89-4054-b7ab-5054784b95f1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 上 [/3V3] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 75.25
+                    },
+                    "uuid": "1b85887a-0e89-4054-b7ab-5054784b95f1"
+                },
+                {
+                    "description": "5 上 [/3V3] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "3482fe14-8c46-488e-b44c-a92866a9924a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 64.5,
+                        "y": 73.3
+                    },
+                    "uuid": "1625c13c-8ef7-4a72-8ab9-a5f5e3347c07"
+                },
+                {
+                    "description": "10 上 [/3V3] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 74.25
+                    },
+                    "uuid": "829168f2-f740-4f4d-9cc3-087382631431"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "10 上 [/3V3] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 71.0
+                    },
+                    "uuid": "d7211e83-7407-4888-a682-685f986854b5"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 C12 B.Cu",
+                    "pos": {
+                        "x": 69.48,
+                        "y": 69.5
+                    },
+                    "uuid": "47ad5086-660f-4323-8e2d-83ea67aeb1b8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "6 上 [/3V3] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 73.0
+                    },
+                    "uuid": "dd403043-ac1e-4798-85b4-5adf1d184c85"
+                },
+                {
+                    "description": "10 上 [/3V3] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 71.0
+                    },
+                    "uuid": "d7211e83-7407-4888-a682-685f986854b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 68.2,
+                        "y": 85.8
+                    },
+                    "uuid": "ff71eb8f-125e-46a8-b15a-83b39f84b95d"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R20 B.Cu",
+                    "pos": {
+                        "x": 70.51,
+                        "y": 88.0
+                    },
+                    "uuid": "6c7a5ea6-14cd-4be5-b670-d39c7137e2e1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/3V3] 的焊盤 TP29 B.Cu",
+                    "pos": {
+                        "x": 72.9,
+                        "y": 62.2
+                    },
+                    "uuid": "c0da397a-56cb-4b55-8bc6-66a77316b1c3"
+                },
+                {
+                    "description": "1 上 [/3V3] 的焊盤 R24 B.Cu",
+                    "pos": {
+                        "x": 65.51,
+                        "y": 65.0
+                    },
+                    "uuid": "674cde53-e166-48c5-aab6-860b2e407703"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 上 [/MCU_EN] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 55.13
+                    },
+                    "uuid": "6a40ec21-635a-41c2-8d3d-421f37f68776"
+                },
+                {
+                    "description": "1 上 [/MCU_EN] 的焊盤 C1 B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 60.98
+                    },
+                    "uuid": "ae7f6e89-7e9d-493a-bc0d-b1c3919c0615"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MCU_EN] 的焊盤 C1 B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 60.98
+                    },
+                    "uuid": "ae7f6e89-7e9d-493a-bc0d-b1c3919c0615"
+                },
+                {
+                    "description": "2 上 [/MCU_EN] 的焊盤 R1 B.Cu",
+                    "pos": {
+                        "x": 55.49,
+                        "y": 61.0
+                    },
+                    "uuid": "1ceee062-494d-43af-b748-9147088e26bb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MCU_EN] 的焊盤 C1 B.Cu",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 60.98
+                    },
+                    "uuid": "ae7f6e89-7e9d-493a-bc0d-b1c3919c0615"
+                },
+                {
+                    "description": "1 上 [/MCU_EN] 的焊盤 TP20 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 71.4
+                    },
+                    "uuid": "dda15b22-14f9-497c-a339-72eca471570f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 上 [/KEY_L] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 56.4
+                    },
+                    "uuid": "0a47e0fc-b07e-45a5-8205-502b5399a439"
+                },
+                {
+                    "description": "1 上 [/KEY_L] 的焊盤 TP12 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 53.0
+                    },
+                    "uuid": "ea1cb3a8-d81f-473f-9e0e-f17ced7b1f3d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/KEY_L] 的焊盤 R21 B.Cu",
+                    "pos": {
+                        "x": 54.49,
+                        "y": 65.0
+                    },
+                    "uuid": "09df733c-c026-4ed8-8148-389d8d17ae32"
+                },
+                {
+                    "description": "4 上 [/KEY_L] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 56.4
+                    },
+                    "uuid": "0a47e0fc-b07e-45a5-8205-502b5399a439"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/KEY_R] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 57.67
+                    },
+                    "uuid": "30754d4b-7647-4228-9ae8-ca14717e3f25"
+                },
+                {
+                    "description": "1 上 [/KEY_R] 的焊盤 TP14 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 57.6
+                    },
+                    "uuid": "fbb8f125-4e9f-4cb7-b153-f783170df0f7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/KEY_R] 的焊盤 R22 B.Cu",
+                    "pos": {
+                        "x": 57.49,
+                        "y": 65.0
+                    },
+                    "uuid": "5d91121b-73a3-410f-ae76-15c7d99c0008"
+                },
+                {
+                    "description": "5 上 [/KEY_R] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 57.67
+                    },
+                    "uuid": "30754d4b-7647-4228-9ae8-ca14717e3f25"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/KEY_VOICE] (F.Cu), 長度: 1.1000 mm",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 58.94
+                    },
+                    "uuid": "68c9e4c4-411c-48f8-a552-a7480c906a84"
+                },
+                {
+                    "description": "1 上 [/KEY_VOICE] 的焊盤 TP16 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 62.2
+                    },
+                    "uuid": "a2578b16-1d7e-435f-b407-c3e5069fd710"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/KEY_VOICE] (B.Cu), 長度: 0.9940 mm",
+                    "pos": {
+                        "x": 61.49,
+                        "y": 65.0
+                    },
+                    "uuid": "5691e04b-4204-4618-9069-cef13fc170a9"
+                },
+                {
+                    "description": "貫孔 [/KEY_VOICE] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 54.35,
+                        "y": 58.94
+                    },
+                    "uuid": "36719733-3308-486c-9b8d-a9f1fd0ff12a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 上 [/KEY_SIDE] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 60.21
+                    },
+                    "uuid": "3ea1dacb-3834-438e-879b-95efb748300c"
+                },
+                {
+                    "description": "1 上 [/KEY_SIDE] 的焊盤 TP18 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 66.8
+                    },
+                    "uuid": "de9ba22f-a795-4c49-9b5f-584badf9733f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/KEY_SIDE] 的焊盤 R24 B.Cu",
+                    "pos": {
+                        "x": 64.49,
+                        "y": 65.0
+                    },
+                    "uuid": "99dd9065-ed46-4a9f-a557-7169df648b67"
+                },
+                {
+                    "description": "7 上 [/KEY_SIDE] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 60.21
+                    },
+                    "uuid": "3ea1dacb-3834-438e-879b-95efb748300c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 上 [/PDM_CLK] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 61.48
+                    },
+                    "uuid": "22e671c2-f673-4191-a988-99ddbc6acb94"
+                },
+                {
+                    "description": "2 上 [/PDM_CLK] 的焊盤 U8 B.Cu",
+                    "pos": {
+                        "x": 62.8375,
+                        "y": 78.5
+                    },
+                    "uuid": "dc95a2f6-0ad4-4043-9ad8-cbc4e04b94b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "9 上 [/PDM_DATA] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 62.75
+                    },
+                    "uuid": "7646aa88-6031-4ed9-b6e8-a817f1eb7465"
+                },
+                {
+                    "description": "1 上 [/PDM_DATA] 的焊盤 TP28 B.Cu",
+                    "pos": {
+                        "x": 72.9,
+                        "y": 59.9
+                    },
+                    "uuid": "d8096e49-7e43-42d9-9e1b-6cc7023f0722"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "10 上 [/HAPTIC_EN] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 64.02
+                    },
+                    "uuid": "47326c71-a8a4-4bd5-bae1-0bf367a7ac66"
+                },
+                {
+                    "description": "1 上 [/HAPTIC_EN] 的焊盤 R27 B.Cu",
+                    "pos": {
+                        "x": 67.01,
+                        "y": 75.0
+                    },
+                    "uuid": "56c0384d-472d-4efd-8e2e-44c30a435f95"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/HAPTIC_EN] 的焊盤 R27 B.Cu",
+                    "pos": {
+                        "x": 67.01,
+                        "y": 75.0
+                    },
+                    "uuid": "56c0384d-472d-4efd-8e2e-44c30a435f95"
+                },
+                {
+                    "description": "5 上 [/HAPTIC_EN] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 69.65,
+                        "y": 73.0
+                    },
+                    "uuid": "f7df7113-9eb7-4c7f-872d-c9db554e6e6a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 上 [/I2C_SDA] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 55.9875,
+                        "y": 86.25
+                    },
+                    "uuid": "61772fa2-7ce4-4370-a4e2-f83b56c4d4cd"
+                },
+                {
+                    "description": "2 上 [/I2C_SDA] 的焊盤 R7 B.Cu",
+                    "pos": {
+                        "x": 58.49,
+                        "y": 68.0
+                    },
+                    "uuid": "f76baffd-4f9e-46be-a74d-e1475c75f95b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/I2C_SDA] 的焊盤 R7 B.Cu",
+                    "pos": {
+                        "x": 58.49,
+                        "y": 68.0
+                    },
+                    "uuid": "f76baffd-4f9e-46be-a74d-e1475c75f95b"
+                },
+                {
+                    "description": "12 上 [/I2C_SDA] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 66.56
+                    },
+                    "uuid": "dd535776-f39b-435e-80ee-008d4c0e7313"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 上 [/I2C_SDA] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 69.65,
+                        "y": 72.0
+                    },
+                    "uuid": "7b895cfe-12b0-49a8-94f7-5a5ca7fb464e"
+                },
+                {
+                    "description": "2 上 [/I2C_SDA] 的焊盤 R7 B.Cu",
+                    "pos": {
+                        "x": 58.49,
+                        "y": 68.0
+                    },
+                    "uuid": "f76baffd-4f9e-46be-a74d-e1475c75f95b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "17 上 [/I2C_SCL] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 57.555,
+                        "y": 70.35
+                    },
+                    "uuid": "76dcc795-ca5d-4a83-8b95-75c8abf48664"
+                },
+                {
+                    "description": "7 上 [/I2C_SCL] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 55.9875,
+                        "y": 86.75
+                    },
+                    "uuid": "f7984f1d-adfd-40d4-adef-1247b4bc33da"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/I2C_SCL] 的焊盤 R8 B.Cu",
+                    "pos": {
+                        "x": 60.99,
+                        "y": 68.0
+                    },
+                    "uuid": "325e2db8-fd9d-4a0b-8c7a-bb915790211a"
+                },
+                {
+                    "description": "17 上 [/I2C_SCL] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 57.555,
+                        "y": 70.35
+                    },
+                    "uuid": "76dcc795-ca5d-4a83-8b95-75c8abf48664"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/I2C_SCL] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 69.65,
+                        "y": 71.5
+                    },
+                    "uuid": "48697f6e-7793-4988-a5cf-d026bba11d4d"
+                },
+                {
+                    "description": "2 上 [/I2C_SCL] 的焊盤 R8 B.Cu",
+                    "pos": {
+                        "x": 60.99,
+                        "y": 68.0
+                    },
+                    "uuid": "325e2db8-fd9d-4a0b-8c7a-bb915790211a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "18 上 [/IMU_CS] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 58.825,
+                        "y": 70.35
+                    },
+                    "uuid": "27d37a7e-4da8-4bcc-ab2a-8890b997bdf4"
+                },
+                {
+                    "description": "2 上 [/IMU_CS] 的焊盤 R25 F.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 74.99
+                    },
+                    "uuid": "8f548c09-48f1-4840-b4ce-79a92ae7e5a7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/IMU_CS] 的焊盤 R25 F.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 74.99
+                    },
+                    "uuid": "8f548c09-48f1-4840-b4ce-79a92ae7e5a7"
+                },
+                {
+                    "description": "12 上 [/IMU_CS] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "2dc283d1-157a-4b83-9614-b660131c0a71"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "19 上 [/IMU_MOSI] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 60.095,
+                        "y": 70.35
+                    },
+                    "uuid": "a3302a46-408b-45a1-95a9-bd3f7ac4441d"
+                },
+                {
+                    "description": "14 上 [/IMU_MOSI] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "8d368fb8-46f1-4e6f-9051-e31a111620b7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "20 上 [/IMU_SCLK] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 61.365,
+                        "y": 70.35
+                    },
+                    "uuid": "195b6a37-8f66-4ddf-acc7-85ad5a82e370"
+                },
+                {
+                    "description": "13 上 [/IMU_SCLK] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 73.5875
+                    },
+                    "uuid": "1674e9b3-78c6-4ff0-92d7-3c513c167636"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/IMU_MISO] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 73.75
+                    },
+                    "uuid": "19057f5c-bd57-4e60-96d9-75c936589fee"
+                },
+                {
+                    "description": "21 上 [/IMU_MISO] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 62.635,
+                        "y": 70.35
+                    },
+                    "uuid": "32550290-7941-44b9-83eb-18d4e6d280d3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 上 [/IMU_INT1] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 75.25
+                    },
+                    "uuid": "e83ef9d2-0634-477f-85ca-64e94f200aef"
+                },
+                {
+                    "description": "22 上 [/IMU_INT1] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 63.905,
+                        "y": 70.35
+                    },
+                    "uuid": "c45c4834-3a9e-4448-b061-68f08f4480b6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MIC_EN] 的焊盤 R28 B.Cu",
+                    "pos": {
+                        "x": 53.5,
+                        "y": 75.01
+                    },
+                    "uuid": "0dd22b38-bbca-4bf8-b886-cfe672150f5b"
+                },
+                {
+                    "description": "3 上 [/MIC_EN] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 56.8375,
+                        "y": 75.65
+                    },
+                    "uuid": "b8736421-6441-4caa-84ca-de4ff7e15905"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 上 [/MIC_EN] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 56.8375,
+                        "y": 75.65
+                    },
+                    "uuid": "b8736421-6441-4caa-84ca-de4ff7e15905"
+                },
+                {
+                    "description": "23 上 [/MIC_EN] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 65.175,
+                        "y": 70.35
+                    },
+                    "uuid": "16ecb38f-5bcc-4dff-a6fc-e8fbc5ef18fa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/GAUGE_ALRT_N] 的焊盤 U6 F.Cu",
+                    "pos": {
+                        "x": 55.9875,
+                        "y": 87.75
+                    },
+                    "uuid": "40a6111e-deef-4814-ae87-148ab376a6ae"
+                },
+                {
+                    "description": "2 上 [/GAUGE_ALRT_N] 的焊盤 R26 B.Cu",
+                    "pos": {
+                        "x": 57.49,
+                        "y": 87.0
+                    },
+                    "uuid": "f64ab905-ccd6-4835-bd1b-4a9b3d16a255"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GAUGE_ALRT_N] 的焊盤 R26 B.Cu",
+                    "pos": {
+                        "x": 57.49,
+                        "y": 87.0
+                    },
+                    "uuid": "f64ab905-ccd6-4835-bd1b-4a9b3d16a255"
+                },
+                {
+                    "description": "24 上 [/GAUGE_ALRT_N] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 66.445,
+                        "y": 70.35
+                    },
+                    "uuid": "ed2affe1-2336-4e01-83fd-bcac0e6ed574"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/BOOT_N] 的焊盤 R2 B.Cu",
+                    "pos": {
+                        "x": 55.49,
+                        "y": 62.5
+                    },
+                    "uuid": "1afea83c-a75e-47f8-b38c-0978e94a5396"
+                },
+                {
+                    "description": "1 上 [/BOOT_N] 的焊盤 TP22 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 76.0
+                    },
+                    "uuid": "150c4f4f-d04a-41d5-a006-b3b5a62a1a0e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "27 上 [/BOOT_N] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 69.1
+                    },
+                    "uuid": "15eb1c34-a214-4acb-88c9-2cd03845dbab"
+                },
+                {
+                    "description": "2 上 [/BOOT_N] 的焊盤 R2 B.Cu",
+                    "pos": {
+                        "x": 55.49,
+                        "y": 62.5
+                    },
+                    "uuid": "1afea83c-a75e-47f8-b38c-0978e94a5396"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/LED_R] 的焊盤 R34 B.Cu",
+                    "pos": {
+                        "x": 56.51,
+                        "y": 58.5
+                    },
+                    "uuid": "2189a685-bf57-4914-b8e8-f92a33cf55da"
+                },
+                {
+                    "description": "31 上 [/LED_R] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 64.02
+                    },
+                    "uuid": "8181e5de-317f-4943-a57e-388a2526c746"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/LED_R] 的焊盤 Q1 B.Cu",
+                    "pos": {
+                        "x": 57.4375,
+                        "y": 54.75
+                    },
+                    "uuid": "6569fdd7-772a-4bb7-bc09-aeef88eb78fe"
+                },
+                {
+                    "description": "1 上 [/LED_R] 的焊盤 R34 B.Cu",
+                    "pos": {
+                        "x": 56.51,
+                        "y": 58.5
+                    },
+                    "uuid": "2189a685-bf57-4914-b8e8-f92a33cf55da"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/LED_G] 的焊盤 Q2 B.Cu",
+                    "pos": {
+                        "x": 61.9375,
+                        "y": 54.75
+                    },
+                    "uuid": "90667616-4a04-4a27-84e1-1dca318a31ca"
+                },
+                {
+                    "description": "1 上 [/LED_G] 的焊盤 R35 B.Cu",
+                    "pos": {
+                        "x": 64.51,
+                        "y": 59.0
+                    },
+                    "uuid": "e1dc42e2-d22b-4662-89f1-7cdaaf124544"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/LED_G] 的焊盤 R35 B.Cu",
+                    "pos": {
+                        "x": 64.51,
+                        "y": 59.0
+                    },
+                    "uuid": "e1dc42e2-d22b-4662-89f1-7cdaaf124544"
+                },
+                {
+                    "description": "32 上 [/LED_G] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 62.75
+                    },
+                    "uuid": "ff65dab3-ebd6-437c-83a7-94cd9199dc99"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/LED_B] 的焊盤 Q3 B.Cu",
+                    "pos": {
+                        "x": 66.4375,
+                        "y": 54.75
+                    },
+                    "uuid": "94193bb5-ecd2-4f97-8bba-80a466842b41"
+                },
+                {
+                    "description": "1 上 [/LED_B] 的焊盤 R36 B.Cu",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 59.0
+                    },
+                    "uuid": "3c2ce7ac-b09a-4020-be87-925026d045ab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/LED_B] 的焊盤 R36 B.Cu",
+                    "pos": {
+                        "x": 66.51,
+                        "y": 59.0
+                    },
+                    "uuid": "3c2ce7ac-b09a-4020-be87-925026d045ab"
+                },
+                {
+                    "description": "33 上 [/LED_B] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 61.48
+                    },
+                    "uuid": "3c2a482f-7427-4b2c-b9bb-51bd8e67b612"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/UART_RX] 的焊盤 TP24 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 80.6
+                    },
+                    "uuid": "596c61f0-8cfa-485c-8d1f-1540537680a7"
+                },
+                {
+                    "description": "36 上 [/UART_RX] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 57.67
+                    },
+                    "uuid": "31cfc253-8f7e-49fe-b889-2e2230a45b93"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/UART_TX] 的焊盤 TP23 B.Cu",
+                    "pos": {
+                        "x": 51.1,
+                        "y": 78.3
+                    },
+                    "uuid": "c8b7ce80-a5fc-453f-b4b6-6fb57c7b203d"
+                },
+                {
+                    "description": "37 上 [/UART_TX] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 56.4
+                    },
+                    "uuid": "061cd1f6-b9a2-431f-a190-c569ad2cb5dc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/USB_VBUS] 的焊盤 R5 B.Cu",
+                    "pos": {
+                        "x": 64.49,
+                        "y": 62.0
+                    },
+                    "uuid": "0778451d-bc50-4046-a5cc-64787b8d6e54"
+                },
+                {
+                    "description": "1 上 [/USB_VBUS] 的焊盤 R6 B.Cu",
+                    "pos": {
+                        "x": 68.51,
+                        "y": 62.0
+                    },
+                    "uuid": "6d997e3b-c0a2-4d7c-9814-5d81d12e1453"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/USB_VBUS] 的焊盤 R6 B.Cu",
+                    "pos": {
+                        "x": 68.51,
+                        "y": 62.0
+                    },
+                    "uuid": "6d997e3b-c0a2-4d7c-9814-5d81d12e1453"
+                },
+                {
+                    "description": "39 上 [/USB_VBUS] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 70.75,
+                        "y": 53.86
+                    },
+                    "uuid": "5d319b9b-542b-4a7a-94b0-9171bd6f944c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/PWR_EN] 的焊盤 TP10 B.Cu",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 90.5
+                    },
+                    "uuid": "455ba2a8-294b-4496-bcfe-f2d34127a0e1"
+                },
+                {
+                    "description": "1 上 [/PWR_EN] 的焊盤 R19 B.Cu",
+                    "pos": {
+                        "x": 70.51,
+                        "y": 86.5
+                    },
+                    "uuid": "eff0a580-5b5f-4752-98d0-8459b6fc6938"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/PWR_EN] 的焊盤 R19 B.Cu",
+                    "pos": {
+                        "x": 70.51,
+                        "y": 86.5
+                    },
+                    "uuid": "eff0a580-5b5f-4752-98d0-8459b6fc6938"
+                },
+                {
+                    "description": "1 上 [/PWR_EN] 的焊盤 U3 F.Cu",
+                    "pos": {
+                        "x": 66.1,
+                        "y": 82.0
+                    },
+                    "uuid": "0c9279b3-53d2-4991-b1a1-a5cb0a732fb3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/REG_PG] 的焊盤 U3 F.Cu",
+                    "pos": {
+                        "x": 66.1,
+                        "y": 84.0
+                    },
+                    "uuid": "b9a24a27-548f-4401-af8f-391f0c20d05c"
+                },
+                {
+                    "description": "2 上 [/REG_PG] 的焊盤 R20 B.Cu",
+                    "pos": {
+                        "x": 69.49,
+                        "y": 88.0
+                    },
+                    "uuid": "341d5bd7-1a38-4af3-97ae-434749c71615"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/HAPTIC_REG] 的焊盤 C11 B.Cu",
+                    "pos": {
+                        "x": 66.48,
+                        "y": 69.5
+                    },
+                    "uuid": "48dfd060-8efc-4805-a998-8cbbeaaa110a"
+                },
+                {
+                    "description": "1 上 [/HAPTIC_REG] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 69.65,
+                        "y": 71.0
+                    },
+                    "uuid": "294917fc-85cd-4e25-ace9-f6086fcc5908"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 上 [/LRA_P] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 72.5
+                    },
+                    "uuid": "e50dceac-147f-4d13-83fb-2710f73c957d"
+                },
+                {
+                    "description": "1 上 [/LRA_P] 的焊盤 TP8 B.Cu",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 90.5
+                    },
+                    "uuid": "f3149483-03e3-41cb-8583-750b20d82b12"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "9 上 [/LRA_N] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 71.5
+                    },
+                    "uuid": "a14157fc-adab-472c-8b35-119fb95db5e5"
+                },
+                {
+                    "description": "1 上 [/LRA_N] 的焊盤 TP9 B.Cu",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 90.5
+                    },
+                    "uuid": "d234c9b4-010d-434b-ae67-7f5393378356"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/MIC_QOD] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 55.1625,
+                        "y": 75.0
+                    },
+                    "uuid": "8c695db8-5126-4d7d-833f-b7f12cbf0609"
+                },
+                {
+                    "description": "1 上 [/MIC_QOD] 的焊盤 R29 B.Cu",
+                    "pos": {
+                        "x": 56.51,
+                        "y": 73.0
+                    },
+                    "uuid": "5c9de58f-fe81-4b36-acdb-6169102d0776"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/MIC_VDD] 的焊盤 R29 B.Cu",
+                    "pos": {
+                        "x": 55.49,
+                        "y": 73.0
+                    },
+                    "uuid": "1d514875-2044-40bf-a9df-fc46a9a430ba"
+                },
+                {
+                    "description": "6 上 [/MIC_VDD] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 55.1625,
+                        "y": 74.35
+                    },
+                    "uuid": "b4a64472-6137-40ed-8e4a-84d5e083fa8d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MIC_VDD] 的焊盤 C15 B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 75.48
+                    },
+                    "uuid": "33448b4a-7f6e-4aea-8d83-30c556a34686"
+                },
+                {
+                    "description": "5 上 [/MIC_VDD] 的焊盤 U8 B.Cu",
+                    "pos": {
+                        "x": 61.1625,
+                        "y": 77.85
+                    },
+                    "uuid": "f9f7c884-5ac6-4cef-9d1c-e85d1216a6e6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MIC_VDD] 的焊盤 C15 B.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 75.48
+                    },
+                    "uuid": "33448b4a-7f6e-4aea-8d83-30c556a34686"
+                },
+                {
+                    "description": "6 上 [/MIC_VDD] 的焊盤 U7 B.Cu",
+                    "pos": {
+                        "x": 55.1625,
+                        "y": 74.35
+                    },
+                    "uuid": "b4a64472-6137-40ed-8e4a-84d5e083fa8d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/MIC_VDD] 的焊盤 U8 B.Cu",
+                    "pos": {
+                        "x": 61.1625,
+                        "y": 77.85
+                    },
+                    "uuid": "f9f7c884-5ac6-4cef-9d1c-e85d1216a6e6"
+                },
+                {
+                    "description": "1 上 [/MIC_VDD] 的焊盤 C16 B.Cu",
+                    "pos": {
+                        "x": 63.48,
+                        "y": 76.5
+                    },
+                    "uuid": "d9fec939-b6e2-4315-8085-ddcaf63aed23"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/MIC_VDD] 的焊盤 C16 B.Cu",
+                    "pos": {
+                        "x": 63.48,
+                        "y": 76.5
+                    },
+                    "uuid": "d9fec939-b6e2-4315-8085-ddcaf63aed23"
+                },
+                {
+                    "description": "1 上 [/MIC_VDD] 的焊盤 TP25 B.Cu",
+                    "pos": {
+                        "x": 72.9,
+                        "y": 53.0
+                    },
+                    "uuid": "c345f6f9-7206-49b0-a5c9-fa1bdedeeb11"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 上 [/LED_R_D] 的焊盤 Q1 B.Cu",
+                    "pos": {
+                        "x": 55.5625,
+                        "y": 55.7
+                    },
+                    "uuid": "012d94cb-4106-4c81-80cb-1b54f17d9f98"
+                },
+                {
+                    "description": "2 上 [/LED_R_D] 的焊盤 R31 B.Cu",
+                    "pos": {
+                        "x": 55.99,
+                        "y": 53.2
+                    },
+                    "uuid": "dc847716-8d1f-4c21-a2a0-660148b4fdb0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 上 [/LED_B_A] 的焊盤 D1 B.Cu",
+                    "pos": {
+                        "x": 61.125,
+                        "y": 51.3
+                    },
+                    "uuid": "852d9528-6a75-4f7f-ac05-bd4f40b09208"
+                },
+                {
+                    "description": "1 上 [/LED_B_A] 的焊盤 R33 B.Cu",
+                    "pos": {
+                        "x": 68.01,
+                        "y": 53.2
+                    },
+                    "uuid": "1e556270-94b5-4edf-acd9-a1643bcab9e0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 上 [/LED_B_D] 的焊盤 Q3 B.Cu",
+                    "pos": {
+                        "x": 64.5625,
+                        "y": 55.7
+                    },
+                    "uuid": "8bc9949c-6ddd-4bb1-8a1e-90776f6440b7"
+                },
+                {
+                    "description": "2 上 [/LED_B_D] 的焊盤 R33 B.Cu",
+                    "pos": {
+                        "x": 66.99,
+                        "y": 53.2
+                    },
+                    "uuid": "5ebfe912-87f3-44e0-bb33-e35065d0ab30"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 上 [/LED_R_A] 的焊盤 R31 B.Cu",
+                    "pos": {
+                        "x": 57.01,
+                        "y": 53.2
+                    },
+                    "uuid": "757e3dcf-f6a0-47be-a770-571f897210e1"
+                },
+                {
+                    "description": "2 上 [/LED_R_A] 的焊盤 D1 B.Cu",
+                    "pos": {
+                        "x": 62.875,
+                        "y": 52.3
+                    },
+                    "uuid": "5b46b3b7-575e-4b67-9936-c06aa4160a2c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/MIC_CLK] 的焊盤 R30 B.Cu",
+                    "pos": {
+                        "x": 61.49,
+                        "y": 80.5
+                    },
+                    "uuid": "928d8000-6e59-4d56-a8aa-1b6fb188620a"
+                },
+                {
+                    "description": "1 上 [/MIC_CLK] 的焊盤 TP27 B.Cu",
+                    "pos": {
+                        "x": 72.9,
+                        "y": 57.6
+                    },
+                    "uuid": "26a68bd2-4d4b-4ffa-93b8-e38aa821ef13"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 上 [/LED_G_D] 的焊盤 Q2 B.Cu",
+                    "pos": {
+                        "x": 60.0625,
+                        "y": 55.7
+                    },
+                    "uuid": "b617c7b4-d94f-4d6a-9e28-6bca2116b9c8"
+                },
+                {
+                    "description": "2 上 [/LED_G_D] 的焊盤 R32 B.Cu",
+                    "pos": {
+                        "x": 64.49,
+                        "y": 52.1
+                    },
+                    "uuid": "019cd477-cc2b-40b1-950f-bda234f0a367"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 上 [/LED_G_A] 的焊盤 D1 B.Cu",
+                    "pos": {
+                        "x": 62.875,
+                        "y": 51.3
+                    },
+                    "uuid": "ef459172-1b5d-4175-9512-42ec62e01b14"
+                },
+                {
+                    "description": "1 上 [/LED_G_A] 的焊盤 R32 B.Cu",
+                    "pos": {
+                        "x": 65.51,
+                        "y": 52.1
+                    },
+                    "uuid": "d9586f3e-968f-4fbd-ae8f-f4d635b48eca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 上 [/PDM_CLK_BUFFER] 的焊盤 U8 B.Cu",
+                    "pos": {
+                        "x": 61.1625,
+                        "y": 79.15
+                    },
+                    "uuid": "b50282bb-3e00-45c6-bd27-90913094294b"
+                },
+                {
+                    "description": "1 上 [/PDM_CLK_BUFFER] 的焊盤 R30 B.Cu",
+                    "pos": {
+                        "x": 62.51,
+                        "y": 80.5
+                    },
+                    "uuid": "e4f4e54f-dc47-4cf3-8446-b0bcdaed87d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_EN1] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 55.8,
+                        "y": 82.5
+                    },
+                    "uuid": "6c5b011a-6d0e-4000-ad7d-7cfad6561bdf"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_EN2] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 54.95,
+                        "y": 82.1
+                    },
+                    "uuid": "63373254-c0b9-43ff-8e82-5a571e7b3536"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_ILIM] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 60.3,
+                        "y": 81.1
+                    },
+                    "uuid": "b34e8f6a-43ef-4c45-b371-4dd4e8d48ae2"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_ILIM] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 78.85
+                    },
+                    "uuid": "e82af11b-5200-4590-8a50-79090ee9f478"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_ITERM] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 61.2,
+                        "y": 81.3
+                    },
+                    "uuid": "08b3fbbc-1d43-4387-b97c-2c9d72ae8583"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_ITERM] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 55.5,
+                        "y": 77.6
+                    },
+                    "uuid": "0fbe8c51-cb66-4613-90e6-4d026dda8839"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_TMR] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 56.35,
+                        "y": 76.8
+                    },
+                    "uuid": "96d28c6c-6780-43bf-8d2a-155932296331"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_TMR] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 76.0
+                    },
+                    "uuid": "ab460260-4830-4fb9-b667-16b47700551d"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/KEY_VOICE] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 54.35,
+                        "y": 58.94
+                    },
+                    "uuid": "36719733-3308-486c-9b8d-a9f1fd0ff12a"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/KEY_VOICE] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 60.9,
+                        "y": 65.8
+                    },
+                    "uuid": "75cada43-e06f-4cd7-aed7-a689990b05a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/PGOOD_N] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 82.7
+                    },
+                    "uuid": "24b31e66-1d68-4881-82d7-205862269adb"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        }
+    ]
+}

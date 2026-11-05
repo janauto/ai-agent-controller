@@ -1,0 +1,72 @@
+{
+  "status": "EXTERIOR_REFINEMENT_LOCAL_PASS_FULL_CHECKS_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN18.FCStd",
+  "sha256": "cee7e3de655444c9bf7fcd7009cd35482716e3b7e76935792e9500ca5ac8f16f",
+  "changes": [
+    {
+      "part": "MainNutL60",
+      "translation_mm": [
+        0,
+        0,
+        1
+      ],
+      "nut_z_mm": [
+        -10.5,
+        -9.2
+      ],
+      "screw_shaft_z_mm": [
+        -11.2,
+        -6.2
+      ],
+      "full_engagement_mm": 1.3,
+      "outside_after_mm3": 0.0
+    },
+    {
+      "part": "MainNutR60",
+      "translation_mm": [
+        0,
+        0,
+        1
+      ],
+      "nut_z_mm": [
+        -10.5,
+        -9.2
+      ],
+      "screw_shaft_z_mm": [
+        -11.2,
+        -6.2
+      ],
+      "full_engagement_mm": 1.3,
+      "outside_after_mm3": 0.0
+    },
+    {
+      "part": "MicScrewL",
+      "translation_mm": [
+        0,
+        -0.3,
+        0
+      ],
+      "screw_end_y_mm": 110.7,
+      "nut_far_y_mm": 110.35,
+      "full_engagement_mm": 1.3,
+      "outside_after_mm3": 0.0,
+      "washer": "DIN433 M1.6 OD3.5 ID1.7 t0.3"
+    },
+    {
+      "part": "MicScrewR",
+      "translation_mm": [
+        0,
+        -0.3,
+        0
+      ],
+      "screw_end_y_mm": 110.7,
+      "nut_far_y_mm": 110.35,
+      "full_engagement_mm": 1.3,
+      "outside_after_mm3": 0.0,
+      "washer": "DIN433 M1.6 OD3.5 ID1.7 t0.3"
+    }
+  ],
+  "invalid": [],
+  "parts": 94,
+  "assembly_update": "Load lower mainboard nuts from the central interior before seating the PCB. Mic retainer remains0.7mm; fit two DIN433 M1.6x3.5x0.3mm washers under the original M1.6x5 screw heads."
+}

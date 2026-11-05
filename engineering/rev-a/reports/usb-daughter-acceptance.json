@@ -1,0 +1,57 @@
+{
+  "status": "DAUGHTER_ROUTING_GEOMETRY_DRC_PASS_CHANNEL_SI_PENDING",
+  "native_board_sha256": "10dd4cdb7ed63dc132e102e02bb2aa91dec0b55cbd062eb09060a89d811d41af",
+  "total_thickness_including_mask_mm": 0.8,
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "reference_planes": [
+    "In1.Cu GND",
+    "In2.Cu GND"
+  ],
+  "placements": "all footprint positions and sides identical to archived board",
+  "routing_width_mm": 0.23,
+  "contact_to_terminal_paths": [
+    {
+      "pin": "A6",
+      "net": "/USB_DP",
+      "terminal": "TP3",
+      "length_3d_mm": 7.627284849700697,
+      "through_vias": 0
+    },
+    {
+      "pin": "A7",
+      "net": "/USB_DM",
+      "terminal": "TP4",
+      "length_3d_mm": 7.977881442150625,
+      "through_vias": 2
+    },
+    {
+      "pin": "B6",
+      "net": "/USB_DP",
+      "terminal": "TP3",
+      "length_3d_mm": 6.327284849700701,
+      "through_vias": 0
+    },
+    {
+      "pin": "B7",
+      "net": "/USB_DM",
+      "terminal": "TP4",
+      "length_3d_mm": 5.96992659522922,
+      "through_vias": 0
+    }
+  ],
+  "dp_minus_dm_skew_mm_by_connector_row": {
+    "A": -0.3505965924499277,
+    "B": 0.35735825447148084
+  },
+  "drc_sha256": "ad0fb045091022d40adfcf1b9e3531dd522473c108258493c7c55d523fc1c042",
+  "limitations": [
+    "USB-C duplicated-contact branch lengths differ by plug orientation. Length matching limit here is 0.5 mm including through-via barrel length.",
+    "This short crossover is not a uniform coupled transmission line. Pads, fork stubs, via transitions, ground pours and harness require complete-channel review.",
+    "No electrical compliance, ESD stress or physical connector test has been run."
+  ]
+}

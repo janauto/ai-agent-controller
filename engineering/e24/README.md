@@ -1,0 +1,71 @@
+# E24 固件工程
+
+ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf`，不切换版本）。
+框架规划：[固件框架规划](../../docs/engineering/项目档案/20261106-固件框架规划/固件框架规划.md)。REV A 工程保留在 `../rev-a/` 不动。
+
+当前阶段：**M0 完成；联调档（USB 复合设备 + BMI270 陀螺仪指向）已写好并通过电脑端测试，未上板。**
+联调接口与明天上板流程见 [固件-上位机联调预案](../../docs/engineering/项目档案/20261106-固件框架规划/固件-上位机联调预案.md)。
+
+## 两个构建档位
+
+| 档位 | 命令前缀 | 内容 | 日志 |
+|---|---|---|---|
+| `bringup` 点亮 | `E24_PROFILE=bringup tools/idf.sh …` | 只用 GPIO：容量、复位原因、按键、VBUS、功放保持关 | USB-Serial-JTAG |
+| `link` 联调（默认） | `tools/idf.sh …` | TinyUSB：HID 鼠标/控制(v1)/配置 + CDC；BMI270 指向；控制核心 | CDC 口（新的 usbmodem） |
+
+各档位的 sdkconfig 和构建目录分开：`firmware/sdkconfig.<档位>`、`~/.cache/ai-key-e24/build-<档位>`。
+
+## 目录
+
+| 路径 | 说明 |
+|---|---|
+| `spec/board.json` | 引脚唯一来源（来自 2026-11-06 EDA 网表） |
+| `tools/gen_board.py` | 生成 `bsp_pins.h`、`board_config.h`；`--check` 只比对 |
+| `tools/check_board_vs_netlist.py` | board.json 与 EDA 网表比对；可传新导出的网表 |
+| `tools/check_partitions.py` | 分区表检查 |
+| `tools/run_host_tests.py` | 电脑端全部检查 + 协议/控制核心单元测试 |
+| `tools/idf.sh` | 构建/烧录包装：锁定 v5.2.3，构建目录放 `~/.cache/ai-key-e24/build`（不进 iCloud） |
+| `firmware/components/bsp_e24/` | L1 BSP：安全初始态、按键/VBUS 读取、容量校验 |
+| `firmware/components/aikey_core/` | 控制核心与协议（REV A 原样）+ 陀螺仪指向 `pointer.c` + 配置通道 `devcfg.c`（纯 C） |
+| `firmware/components/bmi270_sensorapi/` | Bosch SensorAPI（BSD-3），来源与补丁见 `SOURCE.md` |
+| `firmware/components/imu_bmi270/` | BMI270 驱动：i2c_master + 数据就绪中断 |
+| `firmware/main/bringup.c` | 点亮档 |
+| `firmware/main/link_app.c`、`usb_link.c` | 联调档主循环与 USB 复合设备 |
+| `reports/` | 构建日志、电脑端测试结果 |
+
+## 常用命令
+
+```bash
+python3 -I tools/run_host_tests.py
+```
+
+```bash
+tools/idf.sh build
+```
+
+```bash
+tools/idf.sh -p /dev/cu.usbmodem* flash monitor
+```
+
+改了原理图后：在 EDA 重新导出网表，运行 `python3 -I tools/check_board_vs_netlist.py <新网表.json>`；不一致先改 `spec/board.json`，再运行 `python3 -I tools/gen_board.py`。
+
+## M1 上板点亮清单（R7 首板）
+
+点亮程序只用 GPIO：不访问 I²C（避免触发 BQ25180 看门狗）、不开 I²S、不开 USB 设备栈和无线。
+
+1. **断电量线**：U1 第 8 脚（GPIO15）→ U10 RESET / R19；第 9 脚（GPIO16）→ R20 → U4 SD_MODE。确认首板和原理图一致。
+2. **只接 USB、不接电池**。电池参数没批准前，BQ25180 保持上电默认值。
+3. 烧录：`tools/idf.sh -p <端口> flash monitor`。空片上电会直接进 ROM 下载；如果端口没出现，按住 SW6（BOOT）点一下 SW7（复位）。
+4. 期望日志：
+   - `Flash 8192 KB，PSRAM 8192 KB -> PASS`
+   - `运行分区 ota_0 @0x20000`
+   - `VBUS 存在`（只接 USB 时一直为存在；拔插测试要等接上电池）
+5. 逐个按 L / R / V / S：每次按下、松开各出现一条 `EDGE` 事件，键位依次为 0x1 / 0x2 / 0x4 / 0x8。
+6. 按住任意键再复位：出现“启动时有键按住”，松开之前不产生动作。
+7. 万用表量：GPIO16（AMP_EN）、GPIO4/5/7 为 0 V，扬声器无声。
+
+把实测结果记到任务归档；没测的项目不要写成通过。
+
+## 下一步（M2）
+
+I²C 总线管理 + 三个器件识别（BMI270 0x68 / BQ25180 0x6A / DRV2605L 0x5A）+ 故障注入。BQ25180 只读，并默认禁止充电。

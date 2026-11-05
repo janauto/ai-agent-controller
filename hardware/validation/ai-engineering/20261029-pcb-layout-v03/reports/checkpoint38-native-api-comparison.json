@@ -1,0 +1,107 @@
+{
+  "status": "WIP_RECOVERY_WITH_DOCUMENTED_EXPORT_DIFFERENCE",
+  "exact_route_parity": false,
+  "archive": "checkpoints/38-main-USB-matched-before-electrical-fixes-WIP.epro2",
+  "sha256": "47848435b5caa130c4d26f102111b9a6644f60029f310a16fe1b284004fde333",
+  "main_uuid": "8d568d130b8828f8",
+  "comparisons": {
+    "LINE": {
+      "api_count": 377,
+      "archive_count": 378,
+      "missing": [],
+      "changed": [],
+      "extra": [
+        "afccaee20e0d3072"
+      ]
+    },
+    "VIA": {
+      "api_count": 78,
+      "archive_count": 78,
+      "missing": [],
+      "changed": [],
+      "extra": []
+    },
+    "COMPONENT": {
+      "api_count": 64,
+      "archive_count": 64,
+      "missing": [],
+      "changed": [],
+      "extra": []
+    },
+    "PAD_NET": {
+      "api_count": 267,
+      "archive_count": 267,
+      "missing": [],
+      "changed": [],
+      "extra": []
+    },
+    "LAYER_PHYS": {
+      "api_count": 9,
+      "archive_count": 9,
+      "missing": [],
+      "changed": [],
+      "extra": []
+    }
+  },
+  "equivalent_rotation_representations": [
+    {
+      "id": "4bd31854ff7bd70a",
+      "api": -90,
+      "archive": 270
+    }
+  ],
+  "enabled_conductors": {
+    "[\"LAYER\",1]": {
+      "layerId": 1,
+      "layerType": "TOP",
+      "layerName": "Top Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#ff0000",
+      "activateTransparency": 1,
+      "inactiveColor": "#7f0000",
+      "inactiveTransparency": 1
+    },
+    "[\"LAYER\",2]": {
+      "layerId": 2,
+      "layerType": "BOTTOM",
+      "layerName": "Bottom Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#0000ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#00007f",
+      "inactiveTransparency": 1
+    }
+  },
+  "extra_native_stub": {
+    "header": {
+      "type": "LINE",
+      "ticket": 152178,
+      "id": "afccaee20e0d3072"
+    },
+    "body": {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "GND",
+      "layerId": 1,
+      "startX": 476.4,
+      "startY": 2279.5055,
+      "endX": 476.378,
+      "endY": 2279.5275,
+      "width": 15.748,
+      "locked": false,
+      "zIndex": -1
+    },
+    "length_mm": 0.0007902625386527543,
+    "area_outside_existing_same_net_tracks_and_vias_mm2": 5.186895229112134e-05
+  },
+  "notes": [
+    "All API LINE/VIA bodies must be identical in the archive; no missing routes are accepted.",
+    "The archive retains a microscopic GND line omitted by getDocumentSource. This is not byte-identical or geometrically identical source.",
+    "Extra archive layer and pad-net records are retained and reported. This comparison is not a fresh import/reopen acceptance or manufacturing release.",
+    "Archive 38 predates the amplifier shutdown schematic correction."
+  ]
+}

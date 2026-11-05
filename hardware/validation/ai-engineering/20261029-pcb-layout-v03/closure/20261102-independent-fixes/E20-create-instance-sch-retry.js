@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');const schematic=await eda.dmt_Schematic.createSchematic();return {schematic};

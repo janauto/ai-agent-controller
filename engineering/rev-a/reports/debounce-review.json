@@ -1,0 +1,13 @@
+{
+  "status": "HOST_NATIVE_TEST_AND_ESP32S3_BUILD_PASS",
+  "reason": "ALPS SKQGAFE010 October 2025 specification section 6.4 permits 10 ms initial bounce; section 9.1 permits 20 ms after endurance. Previous 8 ms stable filter did not cover either limit.",
+  "source": "https://tech.alpsalpine.com/cms.media/SKQGAF_KQG_706_EN_18ba0d0cc8.pdf",
+  "stable_filter_ms": 25,
+  "raw_voice_release": "Mic cutoff still occurs immediately at raw release; the 25 ms filter only delays accepted button edges.",
+  "validation": [
+    "reports/firmware-native-tests.json",
+    "reports/firmware-build.log"
+  ],
+  "binary_sha256": "3032573363ab0c708f8f2365d8c3f54a3ed394361d18faff74c744e822f16b56",
+  "physical_switch_test": false
+}

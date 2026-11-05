@@ -1,0 +1,5 @@
+{
+  "correct_side_transition": true,
+  "wrong_source_side_rejected": true,
+  "invalid_destination_side_rejected": true
+}

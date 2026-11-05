@@ -1,0 +1,60 @@
+{
+  "type": "result",
+  "id": "88082c7e-5ccb-43ad-aa14-999f91173356",
+  "result": {
+    "saved": true,
+    "changes": [
+      {
+        "ref": "U4",
+        "pin": "4",
+        "net": "VSYS"
+      },
+      {
+        "ref": "U4",
+        "pin": "7",
+        "net": "VSYS"
+      },
+      {
+        "ref": "U4",
+        "pin": "8",
+        "net": "VSYS"
+      },
+      {
+        "ref": "R5",
+        "pin": "1",
+        "net": "VSYS"
+      },
+      {
+        "ref": "C14",
+        "pin": "1",
+        "net": "VSYS"
+      },
+      {
+        "ref": "C15",
+        "pin": "1",
+        "net": "VSYS"
+      },
+      {
+        "ref": "C20",
+        "pin": "1",
+        "net": "BUCK_VINA"
+      },
+      {
+        "ref": "C20",
+        "pin": "2",
+        "net": "GND"
+      },
+      {
+        "ref": "D1",
+        "pin": "1",
+        "net": "VBUS_FUSED"
+      },
+      {
+        "ref": "D1",
+        "pin": "2",
+        "net": "GND"
+      }
+    ]
+  },
+  "timestamp": 1793204623103
+}

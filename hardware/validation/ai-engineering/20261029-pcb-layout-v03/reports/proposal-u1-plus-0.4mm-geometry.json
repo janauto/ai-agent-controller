@@ -1,0 +1,69 @@
+{
+  "input": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/proposal-u1-plus-0.4mm.json",
+  "units": "mm",
+  "unsupported": [],
+  "body_overlap": [],
+  "copper_clearance": [],
+  "pad_outside_main": [],
+  "edge_clearance": [],
+  "mount_keepout": [],
+  "key_board_fit": [
+    {
+      "ref": "SW1",
+      "board_mm": [
+        9.0,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -4.000068199999999,
+        -2.449957,
+        4.000068199999999,
+        2.449957
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW2",
+      "board_mm": [
+        9.0,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -4.000068199999999,
+        -2.449957,
+        4.000068199999999,
+        2.449957
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW3",
+      "board_mm": [
+        9.0,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -3.7899975,
+        -2.2498812,
+        3.7899975,
+        2.2498812
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW4",
+      "board_mm": [
+        9,
+        9
+      ],
+      "copper_bbox_mm": [
+        -3.7899975,
+        -2.2498812,
+        3.7899975,
+        2.2498812
+      ],
+      "fits_without_edge_clearance": true
+    }
+  ],
+  "pass": true
+}

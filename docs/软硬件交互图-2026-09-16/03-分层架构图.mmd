@@ -1,0 +1,49 @@
+flowchart LR
+    subgraph HWL["① 手上的控制器 · 硬件"]
+        K["四个按键<br/>L 左键 · R 右键<br/>背键 · 扳机"]
+        IMU["六轴姿态传感器<br/>手腕转动与倾斜"]
+        MIC["麦克风<br/>按住扳机才通电"]
+        FB["状态灯 + 振动马达<br/>告诉你现在在做什么"]
+        NOTE["待样机验证<br/>电池能否装入 · 天线位置<br/>信号与光标抖动 · 收音<br/>续航 · 指向漂移 · 握持疲劳"]
+    end
+    subgraph FWL["② 设备固件 · ESP32-S3"]
+        IN["整理按键与姿态<br/>去抖 · 会话编号"]
+        HID["默认蓝牙鼠标<br/>BLE HID"]
+        SYNC["模式握手与回执<br/>自定义通道 GATT"]
+        VO["语音采集与缓存"]
+    end
+    subgraph PCL["③ 电脑助手软件"]
+        MODE["模式判定 · 圈选<br/>目标锁定"]
+        STT["语音转文字"]
+        CAP["截图 · 打包请求"]
+        GATE["两道确认<br/>对比预览 · 撤销"]
+    end
+    subgraph AGL["④ 编辑器插件 与 AI Agent"]
+        PLG["编辑器插件（我方）<br/>补真实上下文 · 回执"]
+        AGT["AI 编程 Agent（第三方）<br/>生成修改方案"]
+    end
+    OS["电脑系统<br/>当作普通鼠标"]
+
+    K --> IN
+    IMU --> IN
+    MIC --> VO
+    IN --> HID
+    HID -->|"光标与点击"| OS
+    IN --> SYNC
+    SYNC <-->|"进入模式 / 回执"| MODE
+    FB -.-|"亮灯 · 振动"| SYNC
+    VO -->|"Wi-Fi 传语音"| STT
+    MODE --> CAP
+    STT --> CAP
+    CAP --> GATE
+    GATE <-->|"请求 / 结果 / 应用"| PLG
+    PLG <--> AGT
+
+    classDef proto fill:#E3F4E8,stroke:#2E8B57,color:#1B4D32
+    classDef plan fill:#E6EEFB,stroke:#3B6FC4,color:#1F3A6B
+    classDef verify fill:#FFF1DB,stroke:#D98A1C,color:#6B4410,stroke-dasharray:5 3
+    classDef sys fill:#F1F3F6,stroke:#8A94A6,color:#333333
+    class K,IMU,MIC,FB,IN,HID,SYNC,VO,STT,PLG,AGT plan
+    class MODE,CAP,GATE proto
+    class NOTE verify
+    class OS sys

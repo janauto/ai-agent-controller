@@ -1,0 +1,35 @@
+{
+  "type": "result",
+  "id": "1ed79995-4bc2-4658-a0ab-135a7907f032",
+  "result": {
+    "async": false,
+    "primitiveType": "Component",
+    "primitiveId": "9663bf838e7e7f0c",
+    "componentType": "netflag",
+    "x": 310,
+    "y": 2900,
+    "subPartName": "pid8a0e77bacb214e",
+    "rotation": 180,
+    "mirror": false,
+    "addIntoBom": true,
+    "addIntoPcb": true,
+    "net": "3V3",
+    "component": {
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "uuid": "1e5995a8e2735664",
+      "name": "Power-5V"
+    },
+    "symbol": {
+      "uuid": "63b1893cdee0c427",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "Power-5V"
+    },
+    "name": "3V3",
+    "otherProperty": {
+      "Global Net Name": "3V3",
+      "Relevance": "[]",
+      "Description": "Power-5V"
+    }
+  },
+  "timestamp": 1793205085851
+}

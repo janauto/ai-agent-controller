@@ -1,0 +1,123 @@
+{
+  "created_utc": "2026-10-30T06:36:43.972501+00:00",
+  "scope": "10 root files only; native CAD, active projects and prior packaged archives retain their paths.",
+  "moves": [
+    {
+      "source": "design-brief.md",
+      "target": "archive/20260908-id01-research/design-brief.md",
+      "original_sha256": "649608bde460ef7fc6c36670a34317c2aa640390aa9cfe464f901f8f2b367165",
+      "bytes": 9388,
+      "current_sha256": "649608bde460ef7fc6c36670a34317c2aa640390aa9cfe464f901f8f2b367165",
+      "content_changed": false
+    },
+    {
+      "source": "design-prompts.md",
+      "target": "archive/20260908-id01-research/design-prompts.md",
+      "original_sha256": "a8351cd45cec75752c5b606c78fc9415e02871b10bacb2ec389470e44a4d48dd",
+      "bytes": 17364,
+      "current_sha256": "a8351cd45cec75752c5b606c78fc9415e02871b10bacb2ec389470e44a4d48dd",
+      "content_changed": false
+    },
+    {
+      "source": "research-market.md",
+      "target": "archive/20260908-id01-research/research-market.md",
+      "original_sha256": "de7532a4c01c9c81d4938db1a83a615ad860b246d0bf199dcd9796e2f53fc5f7",
+      "bytes": 52048,
+      "current_sha256": "de7532a4c01c9c81d4938db1a83a615ad860b246d0bf199dcd9796e2f53fc5f7",
+      "content_changed": false
+    },
+    {
+      "source": "research-controllers.md",
+      "target": "archive/20260908-id01-research/research-controllers.md",
+      "original_sha256": "eaf3bd9e6ad1014b9bba6351e1e96958cbc8f22d9e113dd0d6af3aea9e736f6a",
+      "bytes": 9852,
+      "current_sha256": "eaf3bd9e6ad1014b9bba6351e1e96958cbc8f22d9e113dd0d6af3aea9e736f6a",
+      "content_changed": false
+    },
+    {
+      "source": "research-ergonomics.md",
+      "target": "archive/20260908-id01-research/research-ergonomics.md",
+      "original_sha256": "f52fe80b3a945a29d44168a398d7b4b6393e9e6a5eff388ad6274712977028bc",
+      "bytes": 8542,
+      "current_sha256": "f52fe80b3a945a29d44168a398d7b4b6393e9e6a5eff388ad6274712977028bc",
+      "content_changed": false
+    },
+    {
+      "source": "research-ergonomic-variants.md",
+      "target": "archive/20260908-id01-research/research-ergonomic-variants.md",
+      "original_sha256": "4129263efd735fc57a1b4a52e935c22b44bc13a15226dc7189180e25e511c13d",
+      "bytes": 6107,
+      "current_sha256": "4129263efd735fc57a1b4a52e935c22b44bc13a15226dc7189180e25e511c13d",
+      "content_changed": false
+    },
+    {
+      "source": "AI键盘-ID01-六视图.png",
+      "target": "archive/20260908-id01-research/AI键盘-ID01-六视图.png",
+      "original_sha256": "97d5b01755bf8b65d162aa572840c70510ab536295d32cb31e01278db791a385",
+      "bytes": 1741703,
+      "current_sha256": "97d5b01755bf8b65d162aa572840c70510ab536295d32cb31e01278db791a385",
+      "content_changed": false
+    },
+    {
+      "source": "AI键盘-ID01-握持交互.png",
+      "target": "archive/20260908-id01-research/AI键盘-ID01-握持交互.png",
+      "original_sha256": "965a758717dd752183a6dd853e41dbacbef66fd1a21dc0fe09c06b0459f06533",
+      "bytes": 1862634,
+      "current_sha256": "965a758717dd752183a6dd853e41dbacbef66fd1a21dc0fe09c06b0459f06533",
+      "content_changed": false
+    },
+    {
+      "source": "build_review_pdf.py",
+      "target": "scripts/research/build_review_pdf.py",
+      "original_sha256": "e0e40e97f97758e528186c479ee3e4255e6f74e089e98fe16a44e0895c48cb3c",
+      "bytes": 14895,
+      "current_sha256": "485d1d1121f8d2229859b47c796da8352cd1f1161257af0218c164a8602d8d0a",
+      "content_changed": true
+    },
+    {
+      "source": "fetch-product-shots.py",
+      "target": "scripts/research/fetch-product-shots.py",
+      "original_sha256": "337ff8eec843515028141c9eb48afe202114c8e779358fbd8122100d63a37ef7",
+      "bytes": 3476,
+      "current_sha256": "edf5d19df891d88f80b2d1caae0c40677785b321457142d03470e2aa9e4ce2c8",
+      "content_changed": true
+    }
+  ],
+  "edited": [
+    "scripts/research/build_review_pdf.py",
+    "scripts/research/fetch-product-shots.py",
+    "00-交付说明.md",
+    "docs/engineering/README.md"
+  ],
+  "applied": true,
+  "text_edits": [
+    {
+      "source": "build_review_pdf.py",
+      "current_path": "scripts/research/build_review_pdf.py",
+      "before_sha256": "e0e40e97f97758e528186c479ee3e4255e6f74e089e98fe16a44e0895c48cb3c",
+      "after_sha256": "485d1d1121f8d2229859b47c796da8352cd1f1161257af0218c164a8602d8d0a",
+      "backup": "before/build_review_pdf.py"
+    },
+    {
+      "source": "fetch-product-shots.py",
+      "current_path": "scripts/research/fetch-product-shots.py",
+      "before_sha256": "337ff8eec843515028141c9eb48afe202114c8e779358fbd8122100d63a37ef7",
+      "after_sha256": "edf5d19df891d88f80b2d1caae0c40677785b321457142d03470e2aa9e4ce2c8",
+      "backup": "before/fetch-product-shots.py"
+    },
+    {
+      "source": "00-交付说明.md",
+      "current_path": "00-交付说明.md",
+      "before_sha256": "4865f3e90dff8aa3b18654ee70c9d7016aa0180d677b1b50227e4b098fad8e45",
+      "after_sha256": "cc8b492da3559e4507ceceb118183b6067605ca2c023e81cb4d91af9cc566ade",
+      "backup": "before/00-交付说明.md"
+    },
+    {
+      "source": "docs/engineering/README.md",
+      "current_path": "docs/engineering/README.md",
+      "before_sha256": "0795fa7cad383b7fb127f9d8e1439e52eed70a54d0c534e5bfb259d86c4b773e",
+      "after_sha256": "9465c21ad5a5ea91d82563b275db56eed20a037ceacff705689dcd319fb089ca",
+      "backup": "before/docs/engineering/README.md"
+    }
+  ]
+}

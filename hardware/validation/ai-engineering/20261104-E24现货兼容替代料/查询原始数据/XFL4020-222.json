@@ -1,0 +1,24 @@
+{
+  "components": [
+    {
+      "lcsc": 51910658,
+      "mfr": "HC-5557-2*11A-05",
+      "package": "插件,P=4.2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+105℃ 11 2 22P 2x11P 300V 4.2mm 4.2mm 9A Brass PA66 Through Hole Tin 插件,P=4.2mm Wire To Board Connector ROHS",
+      "stock": 152,
+      "price": 0.8091
+    },
+    {
+      "lcsc": 17339173,
+      "mfr": "09670374704",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "2 37P - D-Sub / VGA Connectors ROHS",
+      "stock": 3,
+      "price": 22.0656
+    }
+  ]
+}

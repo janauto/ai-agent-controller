@@ -1,0 +1,18 @@
+{
+  "against_existing": [],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": true,
+  "coverage": {
+    "default_spacing_rule": "copperThickness1oz",
+    "native_regions": 9,
+    "manufacturer_keepouts_recomputed": 6,
+    "saved_pour_clearance_checked": false,
+    "proposed_route_note": "A proposed-route precheck excludes existing poured copper because it must be rebuilt. Audit the saved result afterwards.",
+    "native_drc_counts": {
+      "Connection Error": 85
+    },
+    "scope": "Geometry precheck or saved route audit; NOT whole-board release. Native DRC is required separately."
+  }
+}

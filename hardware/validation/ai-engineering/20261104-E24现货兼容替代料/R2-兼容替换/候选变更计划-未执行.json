@@ -1,0 +1,45 @@
+{
+  "state": "NOT_APPLIED",
+  "projectUuid": "584e735356994bad95ca9e4e224750d0",
+  "pcbUuid": "fee77b071a08564b",
+  "recovery": "E24-bom-before-recovery.epro2",
+  "preserve": [
+    "copper_layers=2",
+    "all footprint geometry",
+    "all placements",
+    "all routing",
+    "all net assignments",
+    "all DRC rules"
+  ],
+  "changes": [
+    {
+      "refs": [
+        "C12",
+        "C13",
+        "C16"
+      ],
+      "from": "C5673",
+      "to": "C15849",
+      "MPN": "CL10A105KB8NNNC",
+      "catalogUuid": "f4744ff7405a46a48e360c2c6fadeca3",
+      "decision": "application comparison passed; native binding and procurement availability pending"
+    },
+    {
+      "refs": [
+        "R17"
+      ],
+      "from": "C705748",
+      "to": "C705957",
+      "MPN": "RT0603DRD07221KL",
+      "tolerance": "0.5%",
+      "decision": "functional budget passed; independent review/native validation pending"
+    }
+  ],
+  "must_pass": [
+    "saved reopened SCH/PCB complete DRC",
+    "BOM and native properties match",
+    "footprint and routing geometry unchanged",
+    "stock and MOQ verified"
+  ],
+  "release_authorized": false
+}

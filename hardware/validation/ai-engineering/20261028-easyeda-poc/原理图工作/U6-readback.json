@@ -1,0 +1,84 @@
+{
+  "type": "result",
+  "id": "20ca9e32-1423-448d-9382-f23ef33fed72",
+  "result": {
+    "id": "17b831073f1f6e75",
+    "ref": "U6",
+    "part": "DRV2605LDGSR",
+    "c": "C527464",
+    "pins": [
+      {
+        "number": "1",
+        "name": "REG",
+        "x": 1840,
+        "y": 1270,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "SCL",
+        "x": 1840,
+        "y": 1260,
+        "type": "Undefined"
+      },
+      {
+        "number": "3",
+        "name": "SDA",
+        "x": 1840,
+        "y": 1250,
+        "type": "Undefined"
+      },
+      {
+        "number": "4",
+        "name": "IN/TRIG",
+        "x": 1840,
+        "y": 1240,
+        "type": "Undefined"
+      },
+      {
+        "number": "5",
+        "name": "EN",
+        "x": 1840,
+        "y": 1230,
+        "type": "Undefined"
+      },
+      {
+        "number": "6",
+        "name": "VDD/NC",
+        "x": 1960,
+        "y": 1230,
+        "type": "Undefined"
+      },
+      {
+        "number": "7",
+        "name": "OUT+",
+        "x": 1960,
+        "y": 1240,
+        "type": "Undefined"
+      },
+      {
+        "number": "8",
+        "name": "GND",
+        "x": 1960,
+        "y": 1250,
+        "type": "Undefined"
+      },
+      {
+        "number": "9",
+        "name": "OUT-",
+        "x": 1960,
+        "y": 1260,
+        "type": "Undefined"
+      },
+      {
+        "number": "10",
+        "name": "VDD",
+        "x": 1960,
+        "y": 1270,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197001578
+}

@@ -1,0 +1,36 @@
+{
+  "active_footprints": [
+    "ADI_MAX17048_90-0065_RevE",
+    "C_0402_1005Metric",
+    "C_0603_1608Metric",
+    "Coilcraft_XFL4015",
+    "ESP32-S3-WROOM-1U_ThermalVia03",
+    "Kingbright_APTF1616LSEEZGKQBKC",
+    "R_0402_1005Metric",
+    "SOT-23",
+    "SOT-353_SC-70-5",
+    "SOT-363_SC-70-6",
+    "ST_LSM6DSV16X_TN0018",
+    "TI_DLA0010A_TPS63802",
+    "TSSOP-10_3x3mm_P0.5mm",
+    "TestPoint_Pad_D1.0mm",
+    "VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
+  ],
+  "archived_unused": [
+    "SOT-23 2.kicad_mod",
+    "C_0603_1608Metric 2.kicad_mod",
+    "TSSOP-10_3x3mm_P0.5mm 2.kicad_mod",
+    "ESP32-S3-WROOM-1U.kicad_mod",
+    "LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y.kicad_mod",
+    "SOT-363_SC-70-6 2.kicad_mod",
+    "C_0402_1005Metric 2.kicad_mod",
+    "VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm 2.kicad_mod",
+    "R_0402_1005Metric 2.kicad_mod",
+    "Coilcraft_XFL4015_Reference.kicad_mod",
+    "ESP32-S3-WROOM-1U 2.kicad_mod",
+    "TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm.kicad_mod",
+    "SOT-353_SC-70-5 2.kicad_mod"
+  ],
+  "destination": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/electrical/aikey_main/libraries/reference-footprints",
+  "reason": "KiCad enumerates every file in an active library. Unused iCloud placeholders caused blocking reads. Reference assets preserved without replacing their contents."
+}

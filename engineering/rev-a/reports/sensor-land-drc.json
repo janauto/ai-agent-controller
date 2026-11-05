@@ -1,0 +1,339 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-05T05:21:39",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "aikey_main.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.7914 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.75
+                    },
+                    "uuid": "7bc33896-924e-47f0-b73e-71b38bb5295e"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.2914 mm",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 75.1211
+                    },
+                    "uuid": "888083f1-3b14-486b-ab70-4c3924332807"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.5000 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "a999ead3-911d-4a95-b1bf-cef51409403a"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.5248 mm",
+                    "pos": {
+                        "x": 61.6289,
+                        "y": 74.75
+                    },
+                    "uuid": "b5140102-61ac-41a1-926f-e58cef6c77e9"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.5000 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.75
+                    },
+                    "uuid": "bfd70722-7b75-4618-a567-98fd2a8e5e7d"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.5292 mm",
+                    "pos": {
+                        "x": 60.204,
+                        "y": 75.1242
+                    },
+                    "uuid": "dfb2032c-0599-4274-973b-1e45a9312bec"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7754 mm",
+                    "pos": {
+                        "x": 64.0661,
+                        "y": 74.8963
+                    },
+                    "uuid": "3e2a3c4c-9b79-4b75-a879-e70ba25f34c7"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7406 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 75.9906
+                    },
+                    "uuid": "61a7b259-b158-48aa-9bea-810d46ea8f20"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/IMU_CS] (F.Cu), 長度: 0.6685 mm",
+                    "pos": {
+                        "x": 62.9727,
+                        "y": 73.1148
+                    },
+                    "uuid": "9bbae72b-483f-4e1f-9169-a13c75231178"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "不允許的項目 (keepout 區域 'MEMS_NO_VIA')",
+            "items": [
+                {
+                    "description": "貫孔 [/IMU_CS] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 63.1154,
+                        "y": 73.1148
+                    },
+                    "uuid": "1280f8ff-32d6-43b7-8325-77a2760d6c64"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MOSI] (F.Cu), 長度: 1.0806 mm",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 73.8706
+                    },
+                    "uuid": "0b2029c8-d419-45f2-b155-4c20ac43eee9"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MOSI] (F.Cu), 長度: 0.2831 mm",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "77c160e7-d489-468b-86c1-f88d16f69105"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MOSI] (F.Cu), 長度: 0.0939 mm",
+                    "pos": {
+                        "x": 62.2641,
+                        "y": 74.6347
+                    },
+                    "uuid": "9f6e4661-ca3c-429b-9b6b-64fd1376c740"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "不允許的項目 (keepout 區域 'MEMS_NO_VIA')",
+            "items": [
+                {
+                    "description": "貫孔 [/IMU_MOSI] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 62.358,
+                        "y": 74.6347
+                    },
+                    "uuid": "df89107a-ff47-4a98-a719-a736e4ccf168"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/IMU_SCLK] (F.Cu), 長度: 0.6087 mm",
+                    "pos": {
+                        "x": 61.5696,
+                        "y": 72.8935
+                    },
+                    "uuid": "aa20c59b-8514-48f5-bbf1-4afa265a8d18"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "Items not allowed",
+            "items": [
+                {
+                    "description": "走線 [/IMU_INT1] (F.Cu), 長度: 0.6015 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 75.25
+                    },
+                    "uuid": "7a864bd8-1b6f-445c-a260-3cfb86d66f1b"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "不允許的項目 (keepout 區域 'MEMS_NO_VIA')",
+            "items": [
+                {
+                    "description": "貫孔 [/IMU_INT1] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 60.8019,
+                        "y": 75.8871
+                    },
+                    "uuid": "53876609-347b-4243-953d-6dff1ee8d869"
+                }
+            ],
+            "severity": "error",
+            "type": "items_not_allowed"
+        },
+        {
+            "description": "間隙違規 ( 間隙 0.1500 mm; 實際 0.1480 mm)",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7754 mm",
+                    "pos": {
+                        "x": 64.0661,
+                        "y": 74.8963
+                    },
+                    "uuid": "3e2a3c4c-9b79-4b75-a879-e70ba25f34c7"
+                },
+                {
+                    "description": "9 上 [unconnected-(U4-INT2-Pad9)] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 74.75
+                    },
+                    "uuid": "f80d9698-2cc3-4390-a9d9-df6f3d791a13"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "間隙違規 ( 間隙 0.1500 mm; 實際 0.1494 mm)",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.5292 mm",
+                    "pos": {
+                        "x": 60.204,
+                        "y": 75.1242
+                    },
+                    "uuid": "dfb2032c-0599-4274-973b-1e45a9312bec"
+                },
+                {
+                    "description": "4 上 [/IMU_INT1] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 75.25
+                    },
+                    "uuid": "e83ef9d2-0634-477f-85ca-64e94f200aef"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

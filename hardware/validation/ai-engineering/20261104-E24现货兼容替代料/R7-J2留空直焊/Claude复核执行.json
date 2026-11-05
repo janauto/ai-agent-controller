@@ -1,0 +1,10 @@
+{
+  "exit": 0,
+  "models": [
+    "claude-fable-5-1"
+  ],
+  "verified": true,
+  "scope": "R7 J2直焊改动",
+  "full_board_release": false,
+  "source_hash": "029c829bcb5706a59eeb54f03a45cb862ce98e2499ff3000041d9042deeb04a6"
+}

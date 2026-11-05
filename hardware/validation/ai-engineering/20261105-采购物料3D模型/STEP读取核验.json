@@ -1,0 +1,167 @@
+[
+  {
+    "file": "C1588.step",
+    "sha256": "f9918dd3888f5ca8b9c906b8cb10b9d8e335f6855513b3e235a18123ae353a78",
+    "roots": 1,
+    "bounds_mm": [
+      1.6,
+      0.8,
+      0.8
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C160402-SM02B-SRSS-TB.step",
+    "sha256": "f22d846673f1afc4257cafb06a414f4a861d0fc4af56405162922a9563018e53",
+    "roots": 1,
+    "bounds_mm": [
+      4.0,
+      4.95,
+      2.911
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C160402.step",
+    "sha256": "f22d846673f1afc4257cafb06a414f4a861d0fc4af56405162922a9563018e53",
+    "roots": 1,
+    "bounds_mm": [
+      4.0,
+      4.95,
+      2.911
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C19702.step",
+    "sha256": "f9918dd3888f5ca8b9c906b8cb10b9d8e335f6855513b3e235a18123ae353a78",
+    "roots": 1,
+    "bounds_mm": [
+      1.6,
+      0.8,
+      0.8
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C22775.step",
+    "sha256": "e52f17888a8c6c2cb8d56dccf25e2ed131a12a241311657622543c405e42826c",
+    "roots": 1,
+    "bounds_mm": [
+      0.81,
+      1.62,
+      0.45
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C23162.step",
+    "sha256": "e52f17888a8c6c2cb8d56dccf25e2ed131a12a241311657622543c405e42826c",
+    "roots": 1,
+    "bounds_mm": [
+      0.81,
+      1.62,
+      0.45
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C23186.step",
+    "sha256": "e52f17888a8c6c2cb8d56dccf25e2ed131a12a241311657622543c405e42826c",
+    "roots": 1,
+    "bounds_mm": [
+      0.81,
+      1.62,
+      0.45
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C23345.step",
+    "sha256": "e52f17888a8c6c2cb8d56dccf25e2ed131a12a241311657622543c405e42826c",
+    "roots": 1,
+    "bounds_mm": [
+      0.81,
+      1.62,
+      0.45
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C25803.step",
+    "sha256": "e52f17888a8c6c2cb8d56dccf25e2ed131a12a241311657622543c405e42826c",
+    "roots": 1,
+    "bounds_mm": [
+      0.81,
+      1.62,
+      0.45
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C25804.step",
+    "sha256": "e52f17888a8c6c2cb8d56dccf25e2ed131a12a241311657622543c405e42826c",
+    "roots": 1,
+    "bounds_mm": [
+      0.81,
+      1.62,
+      0.45
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C2836813.step",
+    "sha256": "d3fe1fdbb4892058ee0c127242297d38d1cf24a405634b2196f446cd75e86831",
+    "roots": 1,
+    "bounds_mm": [
+      3.0,
+      2.5,
+      0.871
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C3682423.step",
+    "sha256": "971123309f95fb72a2e01f5fb778aa8717aef855b78176a679cd51def54c7892",
+    "roots": 1,
+    "bounds_mm": [
+      1.561,
+      0.866,
+      0.51
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C527464.step",
+    "sha256": "568f930fa7bb6cfd8a9d673b6736d3fe41355dd21fabfb72d905fa65ebd28c23",
+    "roots": 1,
+    "bounds_mm": [
+      5.013,
+      3.001,
+      1.261
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C5656610.step",
+    "sha256": "12ee2ae3e37eb5022b2c3ddfb3bc907b39b6bd1ebecbab4cecc197a6d0f19db5",
+    "roots": 1,
+    "bounds_mm": [
+      2.65,
+      3.5,
+      0.77
+    ],
+    "valid_import": true
+  },
+  {
+    "file": "C910544.step",
+    "sha256": "28160c80f36cc6db18e6d073c1167cfd79da711a4a7d3d680689c4a913f545ff",
+    "roots": 1,
+    "bounds_mm": [
+      3.02,
+      3.02,
+      0.761
+    ],
+    "valid_import": true
+  }
+]

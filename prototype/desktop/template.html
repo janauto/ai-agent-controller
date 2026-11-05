@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#efeee8"><title>AI KEY — Desktop 交互实验室</title>
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="#" aria-label="AI KEY Desktop 首页"><span class="brand-icon"><i></i><i></i></span>AI KEY <span>DESKTOP LAB</span></a>
+    <div class="masthead-center"><span class="tiny-dot"></span> 少按键 · 多意图</div>
+    <button class="plain" id="open-guide">交互逻辑 <span data-icon="diagram"></span></button>
+  </header>
+  <main>
+    <section class="intro"><div><p class="eyebrow">EXPERIMENT 01 / ONE-HAND DESKTOP</p><h1>四个按键，延展整个桌面。</h1></div><p class="intro-note">指向你关注的内容。<br>用手势导航，用语音表达。</p></section>
+    <div class="workbench">
+      <section class="workspace-column" aria-label="电脑端交互原型">
+        <div class="workspace-toolbar"><div class="scene-tabs" aria-label="体验场景"><button data-scene="browse" class="active"><span>01</span> 浏览与导航</button><button data-scene="selection"><span>02</span> 圈选与指令</button><button data-scene="voice"><span>03</span> 语音与修改</button></div><button id="reset" class="plain small" title="重置全部演示数据"><span data-icon="reset"></span> 重置</button></div>
+        <div class="desktop" id="desktop">
+          <div class="desktop-menubar"><b><span data-icon="spark"></span> AI KEY</b><span>浏览器</span><span class="menubar-right">本地交互演示 <i></i> 09:41</span></div>
+          <div class="browser-window" id="browser-window">
+            <div class="browser-tabs"><div class="traffic"><i></i><i></i><i></i></div><div id="browser-tabs"></div><button id="new-tab" aria-label="新建工作便笺" title="新建工作便笺">＋</button></div>
+            <div class="browser-address"><button id="nav-back" aria-label="后退"><span data-icon="left"></span></button><button id="nav-forward" aria-label="前进"><span data-icon="right"></span></button><button id="reload" aria-label="刷新演示页面"><span data-icon="reset"></span></button><div class="address"><span data-icon="lock"></span><span id="url">fieldnotes.local / human-interface</span></div><button id="open-commands" aria-label="打开指令面板" title="打开指令面板"><span data-icon="command"></span></button></div>
+            <div class="page-scroll" id="page-scroll"><div id="page-content"></div></div>
+          </div>
+          <svg id="ink" aria-label="圈画覆盖层"><path id="ink-path"></path><rect id="selection-box" hidden></rect></svg>
+          <div id="virtual-cursor" class="virtual-cursor" hidden><span data-icon="cursor"></span><span class="cursor-label">已居中</span></div>
+          <div class="selection-label" id="selection-label" hidden>已选区域 <button id="clear-selection" aria-label="取消圈选">×</button></div>
+          <div class="context-menu" id="context-menu" hidden></div>
+          <div class="gesture-layer" id="gesture-layer" hidden>
+            <div class="gesture-compass" id="gesture-compass"><div class="compass-ring"></div><div class="gesture-center"><b>R</b><span>按住 · 移动</span></div><div data-direction="left"><span data-icon="left"></span><b>后退</b></div><div data-direction="right"><span data-icon="right"></span><b>前进</b></div><div data-direction="up"><span data-icon="tabs"></span><b>切换标签</b></div><div data-direction="down"><span data-icon="command"></span><b>指令面板</b></div></div>
+            <div class="gesture-hint" id="gesture-hint">移向一个方向；回到中心可取消</div>
+          </div>
+          <div class="sheet-backdrop" id="sheet-backdrop" hidden><section class="command-sheet" id="command-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title"></section></div>
+          <div class="voice-hud" id="voice-hud" hidden><span class="record-dot"></span><div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div><b>正在听你说</b><span>松开扳机，查看转写预览</span></div><small>模拟语音</small></div>
+          <div class="scroll-hud" id="scroll-hud" hidden><span data-icon="scroll"></span><b>滚动模式</b><span>上下移动指针滚动 · L / R 退出</span></div>
+          <div class="ambient-pill" id="ambient-pill"><span class="tiny-dot"></span><span id="ambient-text">按住 R，试着向左移动</span><kbd>R</kbd></div>
+          <div class="toast" id="toast" role="status" hidden></div>
+        </div>
+        <div class="walkthrough"><div class="step-icon" id="step-icon"><span data-icon="gesture"></span></div><div><p id="step-eyebrow">从一次熟悉的手势开始</p><h2 id="step-title">按住 R → 向左移动 → 松开，返回上一页。</h2><p id="step-description">鼠标右键或键盘 R 都可以模拟；轻点 R 仍然打开右键菜单。</p></div><button class="round-button" id="run-demo" title="自动演示当前场景" aria-label="自动演示当前场景"><span data-icon="play"></span></button></div>
+      </section>
+      <aside class="controller-panel">
+        <div class="panel-heading"><span class="eyebrow">YOUR CONTROLLER</span><span class="concept-badge">模拟设备</span></div>
+        <div class="controller-hero"><div id="controller-model" aria-label="当前 ID-06 C 背键布局的三维示意"></div><span class="model-label">ID—06 <small>C 背键布局</small></span><span class="four-key">4<small>CONTROLS</small></span></div>
+        <div class="key-controls">
+          <div class="thumb-keys"><button data-hold="left" class="key-control"><span class="physical-key">L</span><b>选择 / 确认</b><small>拇指近键 <kbd>1</kbd></small></button><button data-hold="right" class="key-control"><span class="physical-key">R</span><b>菜单 / 手势</b><small>拇指远键 <kbd>R</kbd></small></button></div>
+          <button data-hold="voice" class="wide-key"><span class="physical-key"><span data-icon="mic"></span></span><span><b>按住，说出意图</b><small>食指扳机 · 双击居中</small></span><kbd>空格</kbd></button>
+          <button data-hold="draw" class="wide-key"><span class="physical-key amber"><span data-icon="lasso"></span></span><span><b>按住，圈定区域</b><small>无名指背键 · 松开保留</small></span><kbd>D</kbd></button>
+        </div>
+        <div class="gesture-legend"><div class="legend-title"><b>R 的四个方向</b><span>长按后移动</span></div><div><button data-gesture="left"><span>←</span>后退</button><button data-gesture="right"><span>→</span>前进</button><button data-gesture="up"><span>↑</span>切换标签</button><button data-gesture="down"><span>↓</span>指令面板</button></div><small>也可点击方向，快速体验结果。</small></div>
+        <div class="state-panel"><div><span class="tiny-dot" id="state-dot"></span><b id="state-name">指向模式</b><span class="state-code" id="state-code">IDLE</span></div><p id="state-description">移动指针定位，L 选择。屏幕只在需要时展开指令。</p></div>
+        <button class="logic-link" id="open-mapping">查看完整按键映射 <span>↗</span></button>
+      </aside>
+    </div>
+    <footer class="footer"><span><i></i> 可交互 HTML 原型 · 无需连接硬件</span><p>电脑鼠标模拟手柄指向；语音与 AI 使用示例数据。所有操作仅影响演示桌面。</p><span class="version">DESKTOP / V0.1</span></footer>
+  </main>
+  <dialog id="guide-dialog"><div class="guide-top"><div><p class="eyebrow">INTERACTION PRINCIPLES</p><h2>手指记住动作，屏幕承载指令。</h2></div><button id="close-guide" aria-label="关闭交互逻辑">×</button></div><p class="guide-lead">保留已经确定的四个控件，把更多功能放进有反馈的屏幕菜单。第一层直接操作，第二层方向手势，第三层处理意图。</p><div class="flow"><span>指向 / 圈定</span><i>→</i><span>手势 / 语音</span><i>→</i><span>内容预览</span><i>→</i><span>L 确认</span></div><table><thead><tr><th>控件</th><th>常态</th><th>展开后的行为</th></tr></thead><tbody><tr><td>L · 拇指近键</td><td>左击、选择内容</td><td>确认高亮项 / 应用修改</td></tr><tr><td>R · 拇指远键</td><td>轻点打开右键菜单</td><td>按住 240 ms 显示方向盘；移动后松开执行；菜单内轻点取消</td></tr><tr><td>食指扳机</td><td>按住 300 ms 进入语音；松开预览</td><td>两次短击间隔 ≤ 300 ms，模拟光标居中；不会启动语音</td></tr><tr><td>无名指背键</td><td>按住 180 ms 开始圈画</td><td>松开保留区域；圈出内容后可用指令或语音处理</td></tr></tbody></table><div class="guide-grid"><div><h3>导航不需要二次确认</h3><p>后退、前进、切换标签和滚动即时反馈。手势需离开 54 px 死区；回到中心或斜向不明确时取消。</p></div><div><h3>修改前先看结果</h3><p>语音转写可编辑，生成结果后用 L 应用；R 取消。便笺支持撤销与重做。阅读页面只生成摘录，不覆盖网页。</p></div><div><h3>没有滚轮，也能滚动</h3><p>R ↓ 打开指令面板，选择「滚动页面」。上下移动指针，越远越快；回到中线暂停，L / R 退出。</p></div><div><h3>模式始终可见、可退出</h3><p>圈画与语音互斥；切换页面清除上下文。Esc、窗口失焦会停止在途动作，未确认内容不会被应用。</p></div></div><p class="guide-source">参考：<a href="https://help.vivaldi.com/desktop/shortcuts/mouse-gestures/" target="_blank" rel="noreferrer">Vivaldi 鼠标手势</a>的「按住—移动—释放」方式。本原型只保留左右导航语义，上下方向为本产品提案。时间与位移阈值均待真实硬件验证。</p><p class="guide-boundary">本页不连接麦克风、陀螺仪、系统鼠标、浏览器扩展或 AI 服务。正式桌面端仍需实现输入桥接、应用上下文获取和权限处理。</p></dialog>
+  <script>/*__SCRIPT__*/</script>
+</body>
+</html>

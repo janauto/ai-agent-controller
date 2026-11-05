@@ -1,0 +1,563 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-05T05:33:55",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "aikey_main.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.25
+                    },
+                    "uuid": "fc069b95-3f66-40b4-9fed-4ef54c6b933e"
+                },
+                {
+                    "description": "走線 [/GND] (B.Cu), 長度: 1.5801 mm",
+                    "pos": {
+                        "x": 61.3428,
+                        "y": 75.6373
+                    },
+                    "uuid": "91f7b71f-980e-463f-896f-91fdff323d81"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/GND] (B.Cu), 長度: 1.5801 mm",
+                    "pos": {
+                        "x": 61.3428,
+                        "y": 75.6373
+                    },
+                    "uuid": "91f7b71f-980e-463f-896f-91fdff323d81"
+                },
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.75
+                    },
+                    "uuid": "3ea1a9ec-126d-4820-ad28-2470e5b96245"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 上 [/GND] 的焊盤 U4 F.Cu",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "561f15db-0e77-4512-a1fe-91b73821d361"
+                },
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 75.4125
+                    },
+                    "uuid": "f484fc73-14c7-4492-90d6-b5989c7fa7de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/GND] (B.Cu), 長度: 0.3000 mm",
+                    "pos": {
+                        "x": 62.52,
+                        "y": 76.5
+                    },
+                    "uuid": "397f6bca-3a49-4c33-a303-27df0f2bcf4e"
+                },
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "62d0993a-9806-49fc-b0c4-916e44675cf9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "f558b833-7660-4d7b-b5f1-cf5af67d526b"
+                },
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 3.6719 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 79.6625
+                    },
+                    "uuid": "071eb9b0-b328-449e-b4b9-669ef39a2152"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 74.25
+                    },
+                    "uuid": "615bc3c6-be5e-4e92-87f1-8e70b6908973"
+                },
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 1.1510 mm",
+                    "pos": {
+                        "x": 64.88,
+                        "y": 75.7122
+                    },
+                    "uuid": "7bc53b11-a53a-4c6c-9aba-116e7150f444"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 1.1510 mm",
+                    "pos": {
+                        "x": 64.88,
+                        "y": 75.7122
+                    },
+                    "uuid": "7bc53b11-a53a-4c6c-9aba-116e7150f444"
+                },
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 75.25
+                    },
+                    "uuid": "de638a6b-acb5-408a-a328-3a8b19e72ca6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/IMU_CS] 的焊盤 R25 F.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 74.99
+                    },
+                    "uuid": "8f548c09-48f1-4840-b4ce-79a92ae7e5a7"
+                },
+                {
+                    "description": "走線 [/IMU_CS] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "f2efc578-bc01-49d5-9057-59638fd69906"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/IMU_CS] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "f2efc578-bc01-49d5-9057-59638fd69906"
+                },
+                {
+                    "description": "18 上 [/IMU_CS] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 58.825,
+                        "y": 70.35
+                    },
+                    "uuid": "27d37a7e-4da8-4bcc-ab2a-8890b997bdf4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MOSI] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "3f3de9c9-2012-4d91-963b-3ed59e8dd004"
+                },
+                {
+                    "description": "19 上 [/IMU_MOSI] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 60.095,
+                        "y": 70.35
+                    },
+                    "uuid": "a3302a46-408b-45a1-95a9-bd3f7ac4441d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/IMU_SCLK] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 73.5875
+                    },
+                    "uuid": "3e3209fd-1ad6-4bad-92ba-fc4c33e743da"
+                },
+                {
+                    "description": "20 上 [/IMU_SCLK] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 61.365,
+                        "y": 70.35
+                    },
+                    "uuid": "195b6a37-8f66-4ddf-acc7-85ad5a82e370"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MISO] (F.Cu), 長度: 0.5930 mm",
+                    "pos": {
+                        "x": 59.0491,
+                        "y": 73.75
+                    },
+                    "uuid": "9f93f0e3-36a1-40be-a21b-33cccabc7d55"
+                },
+                {
+                    "description": "走線 [/IMU_MISO] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 73.75
+                    },
+                    "uuid": "7edc56c7-1b63-4ffe-b74a-fe9177449954"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/IMU_INT1] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 75.25
+                    },
+                    "uuid": "f4f8ed21-0bcb-4dd1-8d2f-f447c6740f73"
+                },
+                {
+                    "description": "22 上 [/IMU_INT1] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 63.905,
+                        "y": 70.35
+                    },
+                    "uuid": "c45c4834-3a9e-4448-b061-68f08f4480b6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.75
+                    },
+                    "uuid": "3ea1a9ec-126d-4820-ad28-2470e5b96245"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "62d0993a-9806-49fc-b0c4-916e44675cf9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 75.4125
+                    },
+                    "uuid": "f484fc73-14c7-4492-90d6-b5989c7fa7de"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 74.25
+                    },
+                    "uuid": "fc069b95-3f66-40b4-9fed-4ef54c6b933e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 3.6719 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 79.6625
+                    },
+                    "uuid": "071eb9b0-b328-449e-b4b9-669ef39a2152"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 74.25
+                    },
+                    "uuid": "615bc3c6-be5e-4e92-87f1-8e70b6908973"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 1.1510 mm",
+                    "pos": {
+                        "x": 64.88,
+                        "y": 75.7122
+                    },
+                    "uuid": "7bc53b11-a53a-4c6c-9aba-116e7150f444"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 75.25
+                    },
+                    "uuid": "de638a6b-acb5-408a-a328-3a8b19e72ca6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 75.4125
+                    },
+                    "uuid": "f558b833-7660-4d7b-b5f1-cf5af67d526b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_CS] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "f2efc578-bc01-49d5-9057-59638fd69906"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MOSI] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "3f3de9c9-2012-4d91-963b-3ed59e8dd004"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_SCLK] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 73.5875
+                    },
+                    "uuid": "3e3209fd-1ad6-4bad-92ba-fc4c33e743da"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MISO] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 73.75
+                    },
+                    "uuid": "7edc56c7-1b63-4ffe-b74a-fe9177449954"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_MISO] (F.Cu), 長度: 0.5930 mm",
+                    "pos": {
+                        "x": 59.0491,
+                        "y": 73.75
+                    },
+                    "uuid": "9f93f0e3-36a1-40be-a21b-33cccabc7d55"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_INT1] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 75.25
+                    },
+                    "uuid": "f4f8ed21-0bcb-4dd1-8d2f-f447c6740f73"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

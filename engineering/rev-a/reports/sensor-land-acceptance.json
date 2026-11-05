@@ -1,0 +1,298 @@
+{
+  "status": "MANUFACTURER_LAND_NET_READBACK_ERC_DRC_PASS",
+  "native_board_sha256": "63f9278d01224f20055c8620218b59d1e5b6106e8dfa7d531cd5a33444e45fe6",
+  "readback": [
+    {
+      "ref": "U4",
+      "footprint": "AIKEY:ST_LSM6DSV16X_TN0018",
+      "pads": [
+        {
+          "number": 1,
+          "net": "/IMU_MISO",
+          "local_center_mm": [
+            -1.1625,
+            -0.75
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 2,
+          "net": "/GND",
+          "local_center_mm": [
+            -1.1625,
+            -0.25
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 3,
+          "net": "/GND",
+          "local_center_mm": [
+            -1.1625,
+            0.25
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 4,
+          "net": "/IMU_INT1",
+          "local_center_mm": [
+            -1.1625,
+            0.75
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 5,
+          "net": "/3V3",
+          "local_center_mm": [
+            -0.5,
+            0.9125
+          ],
+          "land_mm": [
+            0.35,
+            0.575
+          ]
+        },
+        {
+          "number": 6,
+          "net": "/GND",
+          "local_center_mm": [
+            0.0,
+            0.9125
+          ],
+          "land_mm": [
+            0.35,
+            0.575
+          ]
+        },
+        {
+          "number": 7,
+          "net": "/GND",
+          "local_center_mm": [
+            0.5,
+            0.9125
+          ],
+          "land_mm": [
+            0.35,
+            0.575
+          ]
+        },
+        {
+          "number": 8,
+          "net": "/3V3",
+          "local_center_mm": [
+            1.1625,
+            0.75
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 9,
+          "net": "unconnected-(U4-INT2-Pad9)",
+          "local_center_mm": [
+            1.1625,
+            0.25
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 10,
+          "net": "/3V3",
+          "local_center_mm": [
+            1.1625,
+            -0.25
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 11,
+          "net": "unconnected-(U4-SDO_AUX-Pad11)",
+          "local_center_mm": [
+            1.1625,
+            -0.75
+          ],
+          "land_mm": [
+            0.575,
+            0.35
+          ]
+        },
+        {
+          "number": 12,
+          "net": "/IMU_CS",
+          "local_center_mm": [
+            0.5,
+            -0.9125
+          ],
+          "land_mm": [
+            0.35,
+            0.575
+          ]
+        },
+        {
+          "number": 13,
+          "net": "/IMU_SCLK",
+          "local_center_mm": [
+            0.0,
+            -0.9125
+          ],
+          "land_mm": [
+            0.35,
+            0.575
+          ]
+        },
+        {
+          "number": 14,
+          "net": "/IMU_MOSI",
+          "local_center_mm": [
+            -0.5,
+            -0.9125
+          ],
+          "land_mm": [
+            0.35,
+            0.575
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "U6",
+      "footprint": "AIKEY:ADI_MAX17048_90-0065_RevE",
+      "pads": [
+        {
+          "number": 1,
+          "net": "/GND",
+          "local_center_mm": [
+            -0.99,
+            -0.75
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 2,
+          "net": "/VBAT",
+          "local_center_mm": [
+            -0.99,
+            -0.25
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 3,
+          "net": "/VBAT",
+          "local_center_mm": [
+            -0.99,
+            0.25
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 4,
+          "net": "/GND",
+          "local_center_mm": [
+            -0.99,
+            0.75
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 5,
+          "net": "/GAUGE_ALRT_N",
+          "local_center_mm": [
+            0.99,
+            0.75
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 6,
+          "net": "/GND",
+          "local_center_mm": [
+            0.99,
+            0.25
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 7,
+          "net": "/I2C_SCL",
+          "local_center_mm": [
+            0.99,
+            -0.25
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 8,
+          "net": "/I2C_SDA",
+          "local_center_mm": [
+            0.99,
+            -0.75
+          ],
+          "land_mm": [
+            0.7,
+            0.3
+          ]
+        },
+        {
+          "number": 9,
+          "net": "/GND",
+          "local_center_mm": [
+            0.0,
+            0.0
+          ],
+          "land_mm": [
+            0.8,
+            1.38
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": "reports/sensor-land-sources.json",
+  "drc_sha256": "0c7627ff238f78c829e776b443c262f16d3944a43569d0241187b4a3cc2cc3a1",
+  "erc_sha256": "f95ed05c90a0bfd034e2c0201bf1a017dd00b2428538f30f6db61b9c71dad62d",
+  "scope": "Nominal lands, pin/net mapping and native rule checks. Solder process and MEMS performance remain physical tests."
+}

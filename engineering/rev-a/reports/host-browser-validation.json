@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "scope": "Real Chromium UI, local ASR/Qwen inference, real temporary file apply/readback/undo; synthesized WAV through Chromium fake microphone and native C firmware simulation, no physical hardware",
+  "checks": [
+    {
+      "name": "radial ACK then real document scroll",
+      "status": "PASS"
+    },
+    {
+      "name": "leaving tilt zone stops motion",
+      "status": "PASS"
+    },
+    {
+      "name": "page gesture commits once on release",
+      "status": "PASS"
+    },
+    {
+      "name": "page hold does not repeat",
+      "status": "PASS"
+    },
+    {
+      "name": "zoom changes actual document transform",
+      "status": "PASS"
+    },
+    {
+      "name": "freehand produces persistent region",
+      "status": "PASS"
+    },
+    {
+      "name": "relation arrow persisted",
+      "status": "PASS"
+    },
+    {
+      "name": "preview leaves real target unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "explicit apply changes real target",
+      "status": "PASS"
+    },
+    {
+      "name": "explicit undo restores exact bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "microphone remains closed before held trigger",
+      "status": "PASS"
+    },
+    {
+      "name": "raw trigger release closes browser audio tracks",
+      "status": "PASS"
+    },
+    {
+      "name": "real whisper transcription in editable preview",
+      "status": "PASS"
+    },
+    {
+      "name": "real Qwen proposal leaves target unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "real model edit matches requested change",
+      "status": "PASS"
+    },
+    {
+      "name": "real model transaction undo verified",
+      "status": "PASS"
+    },
+    {
+      "name": "no horizontal overflow at 390px",
+      "status": "PASS"
+    },
+    {
+      "name": "no horizontal overflow at 320px",
+      "status": "PASS"
+    },
+    {
+      "name": "no browser script errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "source_sha256": {
+    "host/web/app.js": "2176c5e3d9cc2b20c90238cf57876d2c6856a643625f8083bc050d697722e82c",
+    "host/web/index.html": "d74d412871ce6eb27d16c7b96d343e70d45458bd4801134b712cfdf337b57ef3",
+    "host/web/style.css": "cf5074557f012403ec0780587beb097c68649c2b67bc1b914859aa1947112b5d",
+    "host/web/recorder.js": "dc6991ce97899e2ea329be75f5d20d63d998230971f3a9b78a37980806cb0c52",
+    "host/web/interaction.js": "553ce6269ddd4f6a248b9bda9331a812ded94da53cf439aa8b08c67b45deaef8",
+    "host/server.py": "357a4a8b7c46336de6a19689554753a75f37325af3dd972e2d1ba3ed39f7248a",
+    "host/ai_runtime.py": "7a2d1e8ba65706cd1c1d397faae377c76a9fd7991f366d2a049ed98b7e945017",
+    "host/device.py": "1b838127b209fbdef4933ddc2414b6d5a25971516ea3ac18a925dc6f5cd204c7",
+    "host/transactions.py": "c29cfdde98de4b5b094afef42b2d6dd0e329e574b074efff34c63893102326de"
+  }
+}

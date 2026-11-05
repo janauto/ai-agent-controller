@@ -1,0 +1,1 @@
+const uuid=await eda.lib_Symbol.copy("ab4a1b05c63347fc877e30d15b95594f","0819f05c4eef4c71ace90d822a990e87","97be4eb72ce146b1b2c83b2b56b91851",undefined,"PACK_V03_ERC_R7");if(!uuid)throw Error('Symbol copy failed');return {uuid,ref:"R7"};

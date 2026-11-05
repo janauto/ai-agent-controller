@@ -1,0 +1,41 @@
+{
+  "component_count": 56,
+  "pcb_pad_net_and_pose_parity": true,
+  "other_55_components_pad_geometry_unchanged": true,
+  "U8_new_land_geometry": "footprint-U8-R1.json",
+  "API_hole_getter_discrepancy": [
+    {
+      "pad": "11",
+      "reported_hole": [
+        "ROUND",
+        3.8976599999999904,
+        3.8976599999999904
+      ]
+    }
+  ],
+  "native_U8_holes": 0,
+  "actual_Gerber_drill_holes_at_U8": 0,
+  "manufacturing_probe_report": "U8制造文件探针核验.json",
+  "pcb_drc": {
+    "Connection Error": 187
+  },
+  "schematic_pin_count": 244,
+  "schematic_pins_unchanged": true,
+  "schematic_and_pcb_footprint_match": true,
+  "schematic_drc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "27e06979d061f6e8",
+          "sheet": "f23f330afa40ba2e",
+          "name": "U8($1I172)"
+        }
+      ]
+    }
+  ],
+  "schematic_full_drc_passed": false,
+  "warning_reason": "Custom TI land pattern differs from original supplier library footprint; ATTRMATCHCODE remains visible, not suppressed",
+  "manufacturing_release": false
+}

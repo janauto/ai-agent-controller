@@ -1,0 +1,144 @@
+{
+  "KEY_V_纯板框.dxf": {
+    "closed": true,
+    "entities": 4,
+    "outline_mm": [
+      7.8,
+      6.800000000000001
+    ],
+    "units": 4,
+    "version": "AC1024",
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "circles": []
+  },
+  "KEY_R_纯板框.dxf": {
+    "closed": true,
+    "entities": 4,
+    "outline_mm": [
+      7.8,
+      6.800000000000001
+    ],
+    "units": 4,
+    "version": "AC1024",
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "circles": []
+  },
+  "KEY_S_纯板框.dxf": {
+    "closed": true,
+    "entities": 4,
+    "outline_mm": [
+      9.0,
+      9.0
+    ],
+    "units": 4,
+    "version": "AC1024",
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "circles": []
+  },
+  "MAIN_V03_纯板框.dxf": {
+    "closed": true,
+    "entities": 6,
+    "outline_mm": [
+      24.0,
+      94.5
+    ],
+    "units": 4,
+    "version": "AC1024",
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "circles": []
+  },
+  "MAIN_V03_板框孔位限高.dxf": {
+    "closed": true,
+    "entities": 49,
+    "outline_mm": [
+      24.0,
+      94.5
+    ],
+    "units": 4,
+    "version": "AC1024",
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "circles": [
+      {
+        "layer": "MOUNT_NPTH_D2P2",
+        "center": [
+          5.0,
+          14.5,
+          0.0
+        ],
+        "radius": 1.1
+      },
+      {
+        "layer": "BOTH_SIDES_NO_COMPONENT_R2P5",
+        "center": [
+          5.0,
+          14.5,
+          0.0
+        ],
+        "radius": 2.5
+      },
+      {
+        "layer": "MOUNT_NPTH_D2P2",
+        "center": [
+          19.0,
+          14.5,
+          0.0
+        ],
+        "radius": 1.1
+      },
+      {
+        "layer": "BOTH_SIDES_NO_COMPONENT_R2P5",
+        "center": [
+          19.0,
+          14.5,
+          0.0
+        ],
+        "radius": 2.5
+      },
+      {
+        "layer": "MOUNT_NPTH_D2P2",
+        "center": [
+          12.0,
+          72.5,
+          0.0
+        ],
+        "radius": 1.1
+      },
+      {
+        "layer": "BOTH_SIDES_NO_COMPONENT_R2P5",
+        "center": [
+          12.0,
+          72.5,
+          0.0
+        ],
+        "radius": 2.5
+      },
+      {
+        "layer": "MIC_NPTH_D0P8_VERIFY_FOOTPRINT",
+        "center": [
+          4.71,
+          68.5,
+          0.0
+        ],
+        "radius": 0.4
+      }
+    ]
+  },
+  "KEY_L_纯板框.dxf": {
+    "closed": true,
+    "entities": 4,
+    "outline_mm": [
+      7.8,
+      6.800000000000001
+    ],
+    "units": 4,
+    "version": "AC1024",
+    "audit_errors": 0,
+    "audit_fixes": 0,
+    "circles": []
+  }
+}

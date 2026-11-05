@@ -1,0 +1,23 @@
+{
+  "tool": "OpenSCAD 2026.10.11 开发快照版（命令行，Manifold 后端）",
+  "invocation": "openscad -o <输出>.stl --export-format binstl --backend Manifold [-D 参数=值 ...] <源>.scad；具体：T1: T1_tray.scad；T2: T2_keycap.scad；T3: -D 'part=\"front\"'/'part=\"back\"' T3_shell.scad；T4: -D 'clearance=0.5' -D 'wall=2.0' T1_tray.scad，-D 'wall=1.6' -D 'part=\"front\"'/'part=\"back\"' T3_shell.scad",
+  "output_format_note": "OpenSCAD 不能导出 STEP，全部交二进制 STL，文件名把 .step 换成 .stl：T1_tray.stl、T2_keycap.stl、T3_front.stl、T3_back.stl、T4_tray.stl、T4_front.stl、T4_back.stl。曲面为三角网格近似。",
+  "tasks": {
+    "T1": {"status": "done", "attempts": 2, "notes": "offset(delta=) 尖角偏移；1 次导出 + 1 次与主板求交自检（mode=\"check\"，结果仅为 Z=0 处螺柱顶面接触的零体积面）。STL：bbox X -1.9…25.9、Y -1.9…96.4、Z -5.6…1.2，单连通体，体积约 6411.3 mm³。"},
+    "T2": {"status": "done", "attempts": 1, "notes": "顶面倒圆 = 绕圆柱轴回转的 (ρ,y) 圆角截面 ∩ 沿 Y 拉伸的 XZ 圆角截面，竖直棱和底边保持尖角；两向倒圆在 4 个角处是两张圆角面直接相交，不是 CAD 那种滚球角部过渡面。STL：bbox X ±11、Y ±7.5、Z -3.5…0.9，单体，体积约 317.5 mm³。"},
+    "T3": {"status": "done", "attempts": 7, "notes": "放样 = 宽、深分别对 Y 做自然三次样条插值 + 0.5 mm 薄片 hull 链；截面 Y 处尺寸精确（节点必在采样中）。7 次运行 = 第 1 次导出（分壳切块 Y 范围错误，Y>100 被切掉）+ 3 次 echo 调试 + 前壳/后壳导出各 1 次 + 1 次装板求交（结果为空）。前/后壳各为单体，体积各约 16120.8 mm³。"},
+    "T4": {"status": "done", "attempts": 4, "notes": "同一源文件只用 -D 改参数重跑。T4_tray：bbox X -2.5…26.5、Y -2.5…97.0，体积约 7165.7 mm³；T4_front/back：内腔节点 Y=[1.6,30,74,100,114.4]，各约 13101.5 mm³。另跑 1 次 -D wall=1.6 -D part=\"check\" 装板求交，结果为空。"}
+  },
+  "started_at": "2026-11-05T06:16:01Z",
+  "finished_at": "2026-11-05T06:30:56Z",
+  "human_intervention": "无",
+  "known_issues": [
+    "交付 STL 而非 STEP（工具限制）。",
+    "T3 自然三次样条在截面之间有过冲/下冲：外形最宽处约 51.35 mm（Y≈22，大于 Y=30 截面的 50），收腰最窄约 29.65 mm（Y≈68，比 Y=74 截面的 30.8 更窄）。5 个截面所在 Y 处的尺寸是准确的；其他 CAD 的 B 样条放样曲线形状会不同，所以体积和截面之间的形状会有差异。",
+    "T3 放样在 Y 向是 0.5 mm 一段的直纹分段（逐段 hull），椭圆按 160 段内接多边形，体积略偏小。",
+    "T3 装板位姿按考题写的 bottom_z=-0.6；inputs JSON 里 dxf_to_assembly.bottom_z 是 -7.4，两者不一致，以考题为准。",
+    "T2 倒圆 4 个角处是两向圆角面直接相交，没有滚球过渡。",
+    "T1 螺柱顶面与板底在 Z=0 面接触（相交体积为 0，但布尔求交会留下零体积面）。",
+    "check/ 目录里是自检用的求交 STL，不是交付件。"
+  ]
+}

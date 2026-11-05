@@ -1,0 +1,18 @@
+{
+  "files": 52,
+  "local_links": 128,
+  "failures": [
+    "projects/ai-controller/scripts/engineering/sync_archive.py -> {new}{separator}{anchor}",
+    "projects/ai-controller/scripts/engineering/sync_archive.py -> docs/engineering/README.md",
+    "projects/ai-controller/scripts/engineering/sync_archive.py -> docs/engineering/03-\u8e29\u5751\u5e93.md",
+    "projects/ai-controller/scripts/engineering/sync_archive.py -> docs/engineering/07-\u6301\u7eed\u66f4\u65b0\u4e0e\u540c\u6b65\u89c4\u5219.md",
+    "projects/ai-controller/scripts/engineering/sync_archive.py -> skills/hardware-ai-engineering/SKILL.md",
+    "projects/ai-controller/scripts/engineering/sync_archive.py -> archive-manifest.json",
+    "projects/ai-controller/scripts/engineering/test_sync_archive.py -> docs/engineering/README.md",
+    "projects/ai-controller/scripts/engineering/test_sync_archive.py -> ../../AGENTS.md",
+    "projects/ai-controller/scripts/engineering/test_sync_archive.py -> ../../private.step"
+  ],
+  "source_hashes_match": true,
+  "diff_check": true,
+  "pass_": false
+}

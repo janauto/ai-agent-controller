@@ -1,0 +1,1 @@
+const identity=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(identity.uuid!=='fee77b071a08564b'||identity.parentProjectUuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong main');return{identity,imported:await eda.pcb_Document.importChanges('fe1502894b1a6ebf')};

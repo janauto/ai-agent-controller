@@ -1,0 +1,29 @@
+{
+  "mode": "preview",
+  "changed_files": [
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/任务归档.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/失败与修复.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/双层布局与可焊接性规则.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/布局布线路径记录.md",
+    "projects/ai-controller/archive-manifest.json"
+  ],
+  "selected_sources": [
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/mechanical-r1/README.md",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/mechanical-r2/README.md",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/R4电气模型与验证边界.md",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/双层布局与可焊接性规则.md",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/布局布线路径记录.md",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/任务归档.md",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/失败与修复.md"
+  ],
+  "deferred": "Shared 09 index and other tasks from full preview are excluded to avoid mixing changes",
+  "source_hashes": {
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/任务归档.md": "117c8017ef65b648aa29b1e6f1d84fc397211fc60f220a44e9dc730376d52d5c",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/失败与修复.md": "0a1c630cac68ef4c9a1cbeee903f78fba18ca5792f1f2aacfc73c8a4342e3c2b",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/R4电气模型与验证边界.md": "27618a2ba67851789a90d022dffec47d553e1732ec53ffb8c8114db7a6fc7836",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/双层布局与可焊接性规则.md": "0f8a20c1bf603c06f56dddea41f915c3e95a09b81c54f064eb397ee65cf9623a",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/布局布线路径记录.md": "3bdb806839bd91c2597302ffe06c950af35d656d36038ad499cd783ee68e04ac",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/mechanical-r1/README.md": "619b2122d95c5b17138b3f37a9f0570922a7dc867a0114f505a934eee314fd07",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/mechanical-r2/README.md": "328a6fef00a53bb7d363b30af1f82ee548456c907ae0b65e4ded919ba4256961"
+  }
+}

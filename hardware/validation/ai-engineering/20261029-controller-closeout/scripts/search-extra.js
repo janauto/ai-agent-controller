@@ -1,0 +1,1 @@
+let result={};for(const term of ['MF-MSMF075-2','SMF5.0A','XFL4020-222','GRM21BR61A226ME51','0603WAF1000T5E','0603WAF1002T5E']){result[term]=await eda.lib_Device.search(term,undefined,undefined,undefined,10,1);}return result;

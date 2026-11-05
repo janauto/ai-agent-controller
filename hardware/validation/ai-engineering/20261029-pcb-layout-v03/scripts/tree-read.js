@@ -1,0 +1,1 @@
+return {identity,project:await eda.dmt_Project.getCurrentProjectInfo(),boards:await eda.dmt_Board.getAllBoardsInfo(),schematics:await eda.dmt_Schematic.getAllSchematicsInfo(),pages:await eda.dmt_Schematic.getAllSchematicPagesInfo(),pcbs:await eda.dmt_Pcb.getAllPcbsInfo()};

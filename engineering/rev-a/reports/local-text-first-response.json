@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"instruction\": \"请把按钮颜色从灰色改成蓝色，保留其他内容。\",\n  \"original_text\": \"按钮颜色：灰色\\n按钮宽度：120 像素\\n\"\n}"
+      }
+    }
+  ],
+  "created": 1791145696,
+  "model": "/Users/linxiansheng/.cache/ai-key-rev-a/local-ai/models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "system_fingerprint": "b1-7fe450e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 115,
+    "total_tokens": 163,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-MbOQg5VxsjaZqA2s36F9YwIctvtiIQ84",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 115,
+    "prompt_ms": 107.229,
+    "prompt_per_token_ms": 0.9324260869565217,
+    "prompt_per_second": 1072.4710665957905,
+    "predicted_n": 48,
+    "predicted_ms": 1552.621,
+    "predicted_per_token_ms": 33.03448936170213,
+    "predicted_per_second": 30.27139269660786
+  }
+}

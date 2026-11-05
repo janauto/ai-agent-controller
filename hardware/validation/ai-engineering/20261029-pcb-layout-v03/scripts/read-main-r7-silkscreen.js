@@ -1,0 +1,1 @@
+if(identity.uuid!=='fee77b071a08564b')throw Error('Wrong PCB');return {identity,attributes:await eda.pcb_PrimitiveAttribute.getAll(),strings:await eda.pcb_PrimitiveString.getAll()};

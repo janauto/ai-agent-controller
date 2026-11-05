@@ -1,0 +1,433 @@
+{
+  "status": "FAIL",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN19.FCStd",
+  "sha256": "a201cc78019f5325eac57f62ef562c446fe0f32aa7296fb2168a6448f6e9a533",
+  "parts": 104,
+  "checks": [
+    {
+      "a": "PowerPCBAssembly",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerPCBAssembly",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerPCBAssembly",
+      "b": "ResetPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerPCBAssembly",
+      "b": "PowerScrewL",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerPCBAssembly",
+      "b": "PowerScrewR",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerPCBAssembly",
+      "b": "ResetPCBPad",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBAssembly",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBAssembly",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.005740391107793898
+    },
+    {
+      "a": "ResetPCBAssembly",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBAssembly",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBAssembly",
+      "b": "ResetPCBPad",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerClampL",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerClampL",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerClampL",
+      "b": "PowerPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerClampL",
+      "b": "PowerScrewL",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerNutL",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerNutL",
+      "b": "PowerPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerNutL",
+      "b": "PowerScrewL",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerScrewL",
+      "b": "PalmShell",
+      "overlap_mm3": 0.5222151405822081
+    },
+    {
+      "a": "PowerClampR",
+      "b": "PalmShell",
+      "overlap_mm3": 1.4016679813020776
+    },
+    {
+      "a": "PowerClampR",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerClampR",
+      "b": "PowerPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerClampR",
+      "b": "PowerScrewR",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerNutR",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerNutR",
+      "b": "PowerPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerNutR",
+      "b": "PowerScrewR",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PowerScrewR",
+      "b": "PalmShell",
+      "overlap_mm3": 0.5222151405822082
+    },
+    {
+      "a": "ResetPCBPad",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBPad",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBPad",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBPad",
+      "b": "USBNutL",
+      "overlap_mm3": 0.0065889418725819235
+    },
+    {
+      "a": "ResetPCBPad",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPCBPad",
+      "b": "CaseNut1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPlunger",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPlunger",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "ResetPlunger",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "outside": [
+    {
+      "part": "PowerPCBAssembly",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "ResetPCBAssembly",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "PowerClampL",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "PowerNutL",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "PowerScrewL",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "PowerClampR",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "PowerNutR",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "PowerScrewR",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "ResetPCBPad",
+      "outside_mm3": 0.0
+    },
+    {
+      "part": "ResetPlunger",
+      "outside_mm3": 0.0
+    }
+  ],
+  "failures": [
+    {
+      "a": "ResetPCBAssembly",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.005740391107793898
+    },
+    {
+      "a": "PowerScrewL",
+      "b": "PalmShell",
+      "overlap_mm3": 0.5222151405822081
+    },
+    {
+      "a": "PowerClampR",
+      "b": "PalmShell",
+      "overlap_mm3": 1.4016679813020776
+    },
+    {
+      "a": "PowerScrewR",
+      "b": "PalmShell",
+      "overlap_mm3": 0.5222151405822082
+    },
+    {
+      "a": "ResetPCBPad",
+      "b": "USBNutL",
+      "overlap_mm3": 0.0065889418725819235
+    }
+  ],
+  "operations": [
+    {
+      "operation": "union",
+      "label": "restore old power aperture",
+      "before_mm3": 12446.33441559772,
+      "after_mm3": 12479.928929230318
+    },
+    {
+      "operation": "union",
+      "label": "restore old reset aperture",
+      "before_mm3": 11629.033340254115,
+      "after_mm3": 11630.938357296642
+    },
+    {
+      "operation": "union",
+      "label": "power support L",
+      "before_mm3": 12479.928929230318,
+      "after_mm3": 12551.09262446173
+    },
+    {
+      "operation": "cut",
+      "label": "power L shaft",
+      "before_mm3": 12551.09262446173,
+      "after_mm3": 12532.667691686062
+    },
+    {
+      "operation": "cut",
+      "label": "power L nut",
+      "before_mm3": 12532.667691686062,
+      "after_mm3": 12522.235847793385
+    },
+    {
+      "operation": "cut",
+      "label": "power L nut entry",
+      "before_mm3": 12522.235847793385,
+      "after_mm3": 12520.183188233785
+    },
+    {
+      "operation": "union",
+      "label": "power support R",
+      "before_mm3": 12520.183188233785,
+      "after_mm3": 12584.332578491112
+    },
+    {
+      "operation": "cut",
+      "label": "power R shaft",
+      "before_mm3": 12584.332578491112,
+      "after_mm3": 12565.703988226078
+    },
+    {
+      "operation": "cut",
+      "label": "power R nut",
+      "before_mm3": 12565.703988226078,
+      "after_mm3": 12555.26572307347
+    },
+    {
+      "operation": "cut",
+      "label": "power R nut entry",
+      "before_mm3": 12555.26572307347,
+      "after_mm3": 12553.206840302728
+    },
+    {
+      "operation": "cut",
+      "label": "power 2mm sliding stem travel",
+      "before_mm3": 12553.206840302728,
+      "after_mm3": 12543.237096300858
+    },
+    {
+      "operation": "union",
+      "label": "power PCB axial stop -16.15",
+      "before_mm3": 12543.237096300858,
+      "after_mm3": 12611.284617498712
+    },
+    {
+      "operation": "union",
+      "label": "power PCB axial stop -7.85",
+      "before_mm3": 12611.284617498712,
+      "after_mm3": 12679.871338112916
+    },
+    {
+      "operation": "union",
+      "label": "reset lower capture frame",
+      "before_mm3": 12679.871338112916,
+      "after_mm3": 12728.579401530325
+    },
+    {
+      "operation": "union",
+      "label": "reset upper capture frame",
+      "before_mm3": 11630.938357296642,
+      "after_mm3": 11679.196478655713
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage palm 0",
+      "before_mm3": 12728.579401530325,
+      "after_mm3": 12726.745415622949
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage palm 1",
+      "before_mm3": 12726.745415622949,
+      "after_mm3": 12724.874471415358
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage finger 1",
+      "before_mm3": 11679.196478655713,
+      "after_mm3": 11678.51934486335
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage palm 2",
+      "before_mm3": 12724.874471415358,
+      "after_mm3": 12720.165631998243
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage finger 2",
+      "before_mm3": 11678.51934486335,
+      "after_mm3": 11673.830467273674
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage palm 3",
+      "before_mm3": 12720.165631998243,
+      "after_mm3": 12719.726415899171
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage finger 3",
+      "before_mm3": 11673.830467273674,
+      "after_mm3": 11673.380297666137
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage palm 4",
+      "before_mm3": 12719.726415899171,
+      "after_mm3": 12715.743213678836
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage finger 4",
+      "before_mm3": 11673.380297666137,
+      "after_mm3": 11669.391905989964
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage palm 5",
+      "before_mm3": 12715.743213678836,
+      "after_mm3": 12715.658545665416
+    },
+    {
+      "operation": "cut",
+      "label": "reset passage finger 5",
+      "before_mm3": 11669.391905989964,
+      "after_mm3": 11669.306121725083
+    }
+  ],
+  "controls": {
+    "power_stem_center_xz_mm": [
+      3,
+      -12
+    ],
+    "power_travel_mm": 2,
+    "reset_pin_center_xz_mm": [
+      -8,
+      -5
+    ],
+    "reset_pinhole_diameter_mm": 1.4
+  },
+  "remaining": [
+    "Full static/motion/finished PCB thickness checks",
+    "Continuous power-stem motion and reset pin/tool access",
+    "Wire strain relief and assembly sequence",
+    "Sample switch forces/clearances and ESD qualification"
+  ]
+}

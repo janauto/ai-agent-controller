@@ -1,0 +1,37 @@
+{
+  "against_existing": [
+    {
+      "new": "L14",
+      "net": "MOTOR_OUT_P",
+      "other": "U6.6",
+      "other_net": "3V3",
+      "other_kind": "pad",
+      "gap_mm": 0.136009
+    },
+    {
+      "new": "L15",
+      "net": "MOTOR_OUT_P",
+      "other": "U6.6",
+      "other_net": "3V3",
+      "other_kind": "pad",
+      "gap_mm": 0.136009
+    },
+    {
+      "new": "V1",
+      "net": "GND",
+      "other": "R2.2",
+      "other_net": "I2C_SCL",
+      "other_kind": "pad",
+      "gap_mm": 0.0
+    }
+  ],
+  "among_new": [],
+  "via_in_pad": [
+    [
+      "V1",
+      "R2.2"
+    ]
+  ],
+  "edge_or_mount": [],
+  "pass": false
+}

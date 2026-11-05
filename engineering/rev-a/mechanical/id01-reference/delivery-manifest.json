@@ -1,0 +1,171 @@
+{
+  "status": "VALIDATED_NATIVE_EXTERIOR_REVIEW_DELIVERY",
+  "revision": "AIKEY_ID01_REFERENCE_04",
+  "created_at": "2026-10-05T14:22:15.589123+08:00",
+  "scope": "Exterior review only; full assembly and literal six-view image-exact acceptance remain open.",
+  "native_sha256": "b99c578823b57203402a6e21a64535036baed119a3a027419f74829507b8c19b",
+  "files": [
+    {
+      "path": "AIKEY_ID01_REFERENCE_04.FCStd",
+      "bytes": 1482269,
+      "sha256": "b99c578823b57203402a6e21a64535036baed119a3a027419f74829507b8c19b"
+    },
+    {
+      "path": "AIKEY_ID01_REFERENCE_04.step",
+      "bytes": 3641274,
+      "sha256": "bf8e7c6b07c372df331f917a8a78eea469822dcec670d62d62a1c84be975ef2a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2601,
+      "sha256": "ff86b54ea65fb9e182d7a02bc43291b4f9ee5273786cb76b00f124ced39140af"
+    },
+    {
+      "path": "ID01-原型对照.html",
+      "bytes": 14317710,
+      "sha256": "646e62800199374340ab859ae2ed122ad4d8f4ce4fcc467fc27b289e7143f4eb"
+    },
+    {
+      "path": "ID01-六视图.png",
+      "bytes": 380678,
+      "sha256": "d281dbdccb6a464cc03a1670eb3736336e4f6e0d5a56382c6858a87ad5f5d8fc"
+    },
+    {
+      "path": "user-reference.png",
+      "bytes": 1741703,
+      "sha256": "97d5b01755bf8b65d162aa572840c70510ab536295d32cb31e01278db791a385"
+    },
+    {
+      "path": "FreeCAD-native.png",
+      "bytes": 118785,
+      "sha256": "d078f3995e593026835dc0a432123fbba30100d22ee8ce6bfb61c7b3a5f0e120"
+    },
+    {
+      "path": "native-readback.json",
+      "bytes": 1117,
+      "sha256": "48f9b024f228d590a820393aaf9405705331723794e6086436b6875d92af6fb9"
+    },
+    {
+      "path": "native-validation.json",
+      "bytes": 4846,
+      "sha256": "34a75ad798092d57a292e103fc655b6a2ee752360a41e29e3ba55646d9f82813"
+    },
+    {
+      "path": "native-meshes.json",
+      "bytes": 10817237,
+      "sha256": "9bb67e5ca18cdd30f9d3061c071ca3929211dc7477519c175ad52939c850bb73"
+    },
+    {
+      "path": "mesh-export-validation.json",
+      "bytes": 4322,
+      "sha256": "5e820f4534c6baa2954273cf7db0be3bbb1fbec73a2a4850bae0694ec98d9d3a"
+    },
+    {
+      "path": "viewer-validation.json",
+      "bytes": 307,
+      "sha256": "b47a0f7378cce2b8b665b5083e5340ba22036a4a6d014a26e6d378321f611717"
+    },
+    {
+      "path": "silhouette-comparison.json",
+      "bytes": 2146,
+      "sha256": "a253b52b26cda421496830ca6d9ee01082e336fa561850b86d4b8c2e1780a969"
+    },
+    {
+      "path": "six-view-silhouette-comparison.png",
+      "bytes": 636752,
+      "sha256": "b1ba1deddaad09bcb538c26b6087db2a88cf097ab1b22eb5e9ad542e344eedb9"
+    },
+    {
+      "path": "reference-comparison.png",
+      "bytes": 433893,
+      "sha256": "a1c394f28bcd170a6c2a3eaddec20febf82246d7ae018c4ab1730cb95d4e9836"
+    },
+    {
+      "path": "mobile-preview.png",
+      "bytes": 159308,
+      "sha256": "96cb8b8a9065760c1283c80ffb7ec321418aca64a7ddeabe13eda686861964d9"
+    },
+    {
+      "path": "viewer.bundle.js",
+      "bytes": 1175079,
+      "sha256": "30c5ec4fa7f314b082f7f8674a76f9936cc20aec6ee8ed3287a8d3d7e04b4201"
+    },
+    {
+      "path": "hero.png",
+      "bytes": 95704,
+      "sha256": "4c960ff9a0f3b6eb46aa185f657db8dffc6be2e299eb58d0b30e89e966cb0130"
+    },
+    {
+      "path": "front.png",
+      "bytes": 109293,
+      "sha256": "da24cce8af1f5bc06aeda06f8e5be360bb5f0d853f1dff7d14f80efd0c40d01e"
+    },
+    {
+      "path": "rear.png",
+      "bytes": 109292,
+      "sha256": "b398d167013d961373856c6fde9f3a1075af89d4a5c51a7c08f620dbbe111241"
+    },
+    {
+      "path": "left.png",
+      "bytes": 97984,
+      "sha256": "0d1edf481098d0f21d2d3d96881bba4ceeb7cfd6a8b47e3eb9e93974191c6f6c"
+    },
+    {
+      "path": "right.png",
+      "bytes": 135041,
+      "sha256": "e5d508526012ae95b169e82adcb26a03242468d4608af3eea2293140128538c4"
+    },
+    {
+      "path": "top.png",
+      "bytes": 57112,
+      "sha256": "579e3a71f0c6474f17d5a898ecf3a813d3e8e6f298974c72cf4adee1e93e4ea1"
+    },
+    {
+      "path": "bottom.png",
+      "bytes": 59959,
+      "sha256": "57f786999456934ce144532e5fab3fcce6c80edcccbddf168aee9c9e6083e671"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "../../tools/build_id01_reference.py",
+      "sha256": "0ce971168a155cbef7d43a9b2dcc055012d19d1ba44454353e209d826ed3d919"
+    },
+    {
+      "path": "../../tools/build_mechanical.py",
+      "sha256": "53f53ce7d38b6a273433fe09491c05a2d2993038ebeb3dcf67b8c31157a6d1df"
+    },
+    {
+      "path": "../../tools/finalize_id01_native.py",
+      "sha256": "1d49303deecf0fe12181dfbfcc8cef34d3eb26453e94770acfbb2d44bffa08f8"
+    },
+    {
+      "path": "../../tools/export_id01_meshes.py",
+      "sha256": "508b3fa73aaf16cff5444fe65cace6a6393f88b9194cc18ce894adf3620d9465"
+    },
+    {
+      "path": "../../tools/id01_viewer.js",
+      "sha256": "6d8e080892843cfc469c3442af98c375c02e157dfc0e92ebb69a825eb0119493"
+    },
+    {
+      "path": "../../tools/package_id01_viewer.py",
+      "sha256": "9be275a1c1afe294be8093e163fd9e5825ace1b7b8aa349f388155d6f527c348"
+    },
+    {
+      "path": "../../tools/render_id01_review.cjs",
+      "sha256": "50e08bcd3bbe8f501286df0f9352df9df903a6214537185b12ae77875b6528a2"
+    },
+    {
+      "path": "../../tools/compare_id01_silhouettes.py",
+      "sha256": "ced0f9cab5b49cddd38fc95c3188dd71e349b09580270fcf59d227f58c10c075"
+    },
+    {
+      "path": "../../tools/create_id01_sheet.py",
+      "sha256": "b59c59f6f028ce72c8d7a3b1b3ebbb19a02d32895522facf69928f6b1715bc02"
+    },
+    {
+      "path": "../../tools/deliver_id01_reference.py",
+      "sha256": "31fb285e55ba41d5fb5171cf58289acd5e02eb65dc702e93d3dc05627b0d40cc"
+    }
+  ]
+}

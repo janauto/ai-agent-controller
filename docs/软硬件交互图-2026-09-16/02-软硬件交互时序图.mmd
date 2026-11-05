@@ -1,0 +1,63 @@
+sequenceDiagram
+    autonumber
+    participant U as 用户（站在大屏前）
+    participant HW as 控制器硬件
+    participant FW as 设备固件 ESP32-S3
+    participant PC as 电脑助手软件
+    participant PL as 编辑器插件（我方）
+    participant AI as AI Agent（第三方）
+
+    rect rgb(241, 243, 246)
+    Note over U,PC: 平时：它就是一只普通蓝牙鼠标
+    U->>HW: 转手腕移光标，按 L 左键 / R 右键
+    HW->>FW: 按键与手腕姿态
+    FW->>PC: 标准蓝牙鼠标信号（BLE HID），电脑免驱直接用
+    end
+
+    rect rgb(255, 244, 222)
+    Note over U,PC: 第一步：按住背键，圈出问题
+    U->>HW: 无名指按住背键，手腕画圈
+    FW->>PC: 请求进入圈画（自定义蓝牙通道 GATT）
+    PC-->>FW: 确认进入，L/R 暂由电脑解释（已定）
+    FW->>HW: 琥珀灯常亮，暂停振动
+    PC->>PC: 松开后生成编号选区①，四角可调
+    end
+
+    rect rgb(225, 244, 250)
+    Note over U,PC: 第二步：按住扳机，说一句（首版与圈画互斥，先圈完再说）
+    U->>HW: 食指按住扳机，说出要求
+    FW->>PC: 扳机按下事件
+    PC->>PC: 按下瞬间锁定目标（截图、坐标、对象）
+    FW->>HW: 只在按住期间给麦克风通电，青灯常亮
+    HW->>FW: 声音数据
+    FW->>PC: 语音音频（Wi-Fi，联调期走 USB）
+    U->>HW: 松开扳机
+    PC-->>U: 转成文字，弹出核对卡（文字可改，尚未发出）
+    end
+
+    rect rgb(226, 243, 232)
+    Note over U,AI: 关卡一：你确认，才发送
+    U->>PC: 指向「确认发送」，按下并松开 L
+    PC->>PL: 已发送请求：选区截图 + 坐标 + 原话
+    PL->>AI: 转交请求，并补充真实文件与页面上下文
+    AI-->>PL: 返回修改方案
+    PL-->>PC: 已收到结果
+    PC-->>U: 修改前 / 后对比预览（尚未应用）
+    U->>PC: 手腕左右轻拨，切换前后对比
+    end
+
+    rect rgb(226, 243, 232)
+    Note over U,AI: 关卡二：你再确认，才修改
+    U->>PC: 指向「确认应用」，按下并松开 L
+    PC->>PL: 应用指令
+    PL-->>PC: 写入编辑器后回执：已确认应用
+    PC-->>U: 显示结果，可一键撤销
+    PC-->>FW: 完成回执，交还 L/R
+    FW->>HW: 绿灯短亮 + 轻振一下〔新增建议，待拍板〕
+    end
+
+    opt 第一步到关卡二之间：按 R、窗口失焦或蓝牙断连
+    FW->>FW: 先松开所有按键，停发移动
+    PC->>PC: 取消未确认的请求，已圈的选区保留
+    FW->>PC: 回到普通鼠标（不补发右击，重连不重放）
+    end

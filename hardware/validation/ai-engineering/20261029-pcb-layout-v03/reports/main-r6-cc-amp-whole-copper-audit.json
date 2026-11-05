@@ -1,0 +1,233 @@
+{
+  "against_existing": [],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "drill_to_slot": [],
+  "pour_to_pad_clearance": [],
+  "pour_keepout": [],
+  "pour_edge": [],
+  "pass": true,
+  "coverage": {
+    "default_spacing_rule": "copperThickness1oz",
+    "native_regions": 10,
+    "manufacturer_keepouts_recomputed": 6,
+    "saved_pour_clearance_checked": true,
+    "proposed_route_note": "A proposed-route precheck excludes existing poured copper because it must be rebuilt. Audit the saved result afterwards.",
+    "native_drc_counts": {
+      "Connection Error": 72
+    },
+    "scope": "Geometry precheck or saved route audit; NOT whole-board release. Native DRC is required separately.",
+    "physical_slots_including_footprints": 3
+  },
+  "provenance": {
+    "snapshot": "/tmp/main-r6-cc-amp-grid-readback.json",
+    "snapshot_sha256": "7b7c26ad03c399a3941c525d43a179c4a8b9b98724f0fe573f0891b9df749a7d",
+    "plan": "snapshots/main-r6-cc-amp-native-audit-plan.json",
+    "plan_sha256": "c78a4284b6dd753d729ca9d75ac869ad410000b5be6d7ff9072b63deda0b1fa9",
+    "checker_sha256": "c09f4d55276ce947cd1da1e51335dfc0b4f65e9e7ffedf036f7728f1fe48c7ac",
+    "active_default_spacing": {
+      "editName": "copperThickness1oz",
+      "unit": "mm",
+      "isSetDefault": true,
+      "column": [
+        "Track",
+        "SMD Pad",
+        "TH Pad",
+        "SMD Test Point",
+        "TH Test Point",
+        "Via",
+        "Fill Region/Teardrop",
+        "Copper/Plane Zone",
+        "Slot Region",
+        "Line",
+        "Text/Image",
+        "Board Outline"
+      ],
+      "row": [
+        "Track",
+        "SMD Pad",
+        "TH Pad",
+        "SMD Test Point",
+        "TH Test Point",
+        "Via",
+        "Fill Region/Teardrop",
+        "Copper/Plane Zone",
+        "Slot Region",
+        "Line",
+        "Text/Image",
+        "Board Outline",
+        "Hole"
+      ],
+      "status": 0,
+      "tables": {
+        "1": {
+          "status": 1,
+          "content": [
+            [
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254
+            ],
+            [
+              0.29999939999999997,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.15239999999999998
+            ],
+            [
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.29999939999999997,
+              0.15239999999999998
+            ],
+            [
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998
+            ],
+            [
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997
+            ],
+            [
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.254,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966
+            ]
+          ]
+        }
+      }
+    },
+    "native_primitive_counts": {
+      "DOCHEAD": 1,
+      "CANVAS": 1,
+      "LAYER": 62,
+      "LAYER_PHYS": 9,
+      "ACTIVE_LAYER": 1,
+      "NET": 41,
+      "RULE_TEMPLATE": 1,
+      "RULE": 16,
+      "RULE_SELECTOR": 45,
+      "PRIMITIVE": 50,
+      "SILK_OPTS": 2,
+      "D3_ATTRIBUTE": 1,
+      "PREFERENCE": 1,
+      "PANELIZE": 1,
+      "VIA": 80,
+      "PAD": 3,
+      "LINE": 407,
+      "REGION": 10,
+      "POLY": 1,
+      "POUR": 2,
+      "COMPONENT": 65,
+      "ATTR": 195,
+      "PAD_NET": 269,
+      "POURED": 2
+    }
+  },
+  "u8_left_pad_pour_measurements": [
+    {
+      "pour": "pour.cabe4ec0782ae06e",
+      "pad": "U8.6",
+      "gap_mm": 0.38411404000000005,
+      "required_mm": 0.254
+    },
+    {
+      "pour": "pour.cabe4ec0782ae06e",
+      "pad": "U8.8",
+      "gap_mm": 0.5324449432899862,
+      "required_mm": 0.254
+    },
+    {
+      "pour": "pour.cabe4ec0782ae06e",
+      "pad": "U8.10",
+      "gap_mm": 0.4913420885576108,
+      "required_mm": 0.254
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+请使用实际 Claude Fable 5.1，对用户新交来的验收报告做定点证据复核。只读，不改源、不放行、不重做整板。请先读 closure/20261102-native-zero/happy-验收报告交叉复核.md，并核对：
+1. 用户原报告 ../20261102-kicad-happy-验收/验收报告.md 第123行USB22Ω建议，和本项目 reports/20261101-Fable51反馈处置.md F6、sources/Espressif-S3-schematic-checklist-20261101.txt 第839行。判断是否应保持R15/R16而不盲改0Ω。
+2. 新从官方获取的 sources/ESP32-S3-v2.2-GPIO3-20261102.txt（PDF第32–35页完整文字）§3.4对外部控制/不可高阻的原文，与表3-5默认eFuse=000忽略GPIO3，以及STRAP_JTAG_SEL=1时GPIO3高/低选择。判断交叉复核是否准确、有无把默认忽略当作豁免；不要简单推荐10k下拉而忽略USB JTAG选择。GPIO3最终设计仍未改、仍开放。
+3. sources/TI-TPS3808-RevN.txt和sources/Littelfuse-SMF-200W.txt真实存在及型号，与报告N9旧目录/旧表的覆盖率声明；不能把手册存在说成全部逐位号采购后缀已验证。
+4. 用户报告100%裸板电测PASS是否仅检查IPC文件而非实物；其N3铜到边0.3025是否带假设；其“此前解析均失败所以这一层空白”是否过度概括。只需定点查看 reports/main-r7-r8-cam-audit.json、main-r7-r8-render-notes.json、main-r7-r8-drill-export-audit.json 中必要片段，不把这些局部资料当成全板间距验收。
+5. 交叉复核N2所引国内工艺页（已存sources/JLC-capabilities-NPTH-20261102.html）含NPTH公差±0.1mm、孔径宜≥0.5mm；建议值不是0.4绝对不能制造，亦不是本板已经通过。无需联网。
+输出约800–1200字，列出交叉复核仍需修正之处并给具体证据。如无新实质错误，也要明确GPIO3、声孔、制造公差、13项原生警告、实物测试保持开放。本轮仅是对报告的独立复核，未重新执行在线原生DRC，不能写成最终Fable制造验收已经完成。

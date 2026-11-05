@@ -1,0 +1,96 @@
+{
+  "status": "IMAGE_SPACE_COMPARISON_ONLY",
+  "method": "Largest object mask after 5px annotation-line removal and hole fill; CAD silhouette scaled uniformly to reference object height, translated only; no aspect warping. Different reference view perspective prevents a literal simultaneous 1:1 pixel match.",
+  "views": [
+    {
+      "view": "front",
+      "reference_roi_pixels": [
+        200,
+        98,
+        382,
+        488
+      ],
+      "uniform_scale_to_reference_height": 0.6074766355140186,
+      "translation_search_pixels": [
+        -4,
+        0
+      ],
+      "image_space_iou": 0.7686813186813187
+    },
+    {
+      "view": "rear",
+      "reference_roi_pixels": [
+        659,
+        102,
+        866,
+        488
+      ],
+      "uniform_scale_to_reference_height": 0.6078740157480315,
+      "translation_search_pixels": [
+        -12,
+        0
+      ],
+      "image_space_iou": 0.6798327951740882
+    },
+    {
+      "view": "left",
+      "reference_roi_pixels": [
+        1166,
+        114,
+        1406,
+        489
+      ],
+      "uniform_scale_to_reference_height": 0.5886970172684458,
+      "translation_search_pixels": [
+        -12,
+        0
+      ],
+      "image_space_iou": 0.47224444444444447
+    },
+    {
+      "view": "right",
+      "reference_roi_pixels": [
+        157,
+        533,
+        378,
+        933
+      ],
+      "uniform_scale_to_reference_height": 0.6191950464396285,
+      "translation_search_pixels": [
+        -12,
+        0
+      ],
+      "image_space_iou": 0.5305882352941177
+    },
+    {
+      "view": "top",
+      "reference_roi_pixels": [
+        662,
+        599,
+        890,
+        897
+      ],
+      "uniform_scale_to_reference_height": 0.8713450292397661,
+      "translation_search_pixels": [
+        1,
+        0
+      ],
+      "image_space_iou": 0.8101377605086542
+    },
+    {
+      "view": "bottom",
+      "reference_roi_pixels": [
+        1158,
+        598,
+        1380,
+        897
+      ],
+      "uniform_scale_to_reference_height": 0.8470254957507082,
+      "translation_search_pixels": [
+        -4,
+        0
+      ],
+      "image_space_iou": 0.8502817198469372
+    }
+  ]
+}

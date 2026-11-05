@@ -1,0 +1,96 @@
+{
+  "pass": true,
+  "baseline": {
+    "records_sha256": "132bae3cbe64df2c7691abd74fb41f6c995c293bf025f6d9119cf3821cc77bab",
+    "components_sha256": "87718a77453035d8367c9fca5d9ce64c81973e9a67404e749848e82ffcfbb320",
+    "components": 64
+  },
+  "guard_sha256": "8ef3c503e9b9ebfe506e7c5b80ed58796b072071b34215215d5adb74d344525d",
+  "cases": [
+    {
+      "name": "unchanged",
+      "expected": true,
+      "accepted": true,
+      "pass": true,
+      "error": null
+    },
+    {
+      "name": "line-coordinate-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Original route geometry changed; no mutation permitted"
+    },
+    {
+      "name": "line-net-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Original route geometry changed; no mutation permitted"
+    },
+    {
+      "name": "line-width-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Original route geometry changed; no mutation permitted"
+    },
+    {
+      "name": "via-hole-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Original route geometry changed; no mutation permitted"
+    },
+    {
+      "name": "via-mask-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Original route geometry changed; no mutation permitted"
+    },
+    {
+      "name": "pad-net-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Component geometry or pad net changed; no mutation permitted"
+    },
+    {
+      "name": "component-position-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Component geometry or pad net changed; no mutation permitted"
+    },
+    {
+      "name": "component-footprint-with-same-count",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Component geometry or pad net changed; no mutation permitted"
+    },
+    {
+      "name": "component-removal",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Component geometry or pad net changed; no mutation permitted"
+    },
+    {
+      "name": "route-removal",
+      "expected": false,
+      "accepted": false,
+      "pass": true,
+      "error": "Original route geometry changed; no mutation permitted"
+    },
+    {
+      "name": "record-order-invariant",
+      "expected": true,
+      "accepted": true,
+      "pass": true,
+      "error": null
+    }
+  ],
+  "native_writes": 0
+}

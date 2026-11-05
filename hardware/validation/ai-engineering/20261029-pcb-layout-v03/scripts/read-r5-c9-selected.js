@@ -1,0 +1,1 @@
+const lib='0819f05c4eef4c71ace90d822a990e87';const device=await eda.lib_Device.get('b2c186ec06b544daafd2e337ad84e86c',lib);return {device,footprintSource:await eda.lib_Footprint.getDocumentSource(device.association.footprint.uuid,device.association.footprint.libraryUuid)};

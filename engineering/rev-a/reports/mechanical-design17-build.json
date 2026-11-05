@@ -1,0 +1,611 @@
+{
+  "status": "CASE_CLOSURE_LOCAL_PASS_FULL_DELTA_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN17.FCStd",
+  "sha256": "997f5b29c27701e7be595d3f50da9fbce5a861ec572ea12225131ffe79dc07e4",
+  "parts": 92,
+  "local_checks": [
+    {
+      "a": "CaseNut1",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut1",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut1",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut1",
+      "b": "CaseScrew1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew1",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew1",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew1",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew1",
+      "b": "CaseLocatingSleeve1",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut2",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut2",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut2",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut2",
+      "b": "CaseScrew2",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew2",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew2",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew2",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew2",
+      "b": "CaseLocatingSleeve2",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut3",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut3",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut3",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut3",
+      "b": "CaseScrew3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew3",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew3",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew3",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut4",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut4",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut4",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseNut4",
+      "b": "CaseScrew4",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew4",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew4",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseScrew4",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseLocatingSleeve1",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseLocatingSleeve1",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseLocatingSleeve1",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseLocatingSleeve2",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseLocatingSleeve2",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "CaseLocatingSleeve2",
+      "b": "BatteryKeeper",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLLower",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLLower",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLLower",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLLower",
+      "b": "CaseScrew3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLUpper",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLUpper",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLUpper",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadLUpper",
+      "b": "CaseScrew3",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRLower",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRLower",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRLower",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRLower",
+      "b": "CaseScrew4",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRUpper",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRUpper",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRUpper",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LidPadRUpper",
+      "b": "CaseScrew4",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "invalid": [],
+  "boolean_operations": [
+    {
+      "operation": "union",
+      "label": "top retention ear L",
+      "before_mm3": 4175.795362351722,
+      "tool_mm3": 30.8,
+      "after_mm3": 4188.043313597278,
+      "solids": 1
+    },
+    {
+      "operation": "cut",
+      "label": "palm lid-ear pocket L",
+      "before_mm3": 12239.88081415377,
+      "tool_mm3": 44.602999999999966,
+      "after_mm3": 12235.960942015647
+    },
+    {
+      "operation": "cut",
+      "label": "finger lid-ear pocket L",
+      "before_mm3": 11743.763053406434,
+      "tool_mm3": 44.602999999999966,
+      "after_mm3": 11729.086757430567
+    },
+    {
+      "operation": "cut",
+      "label": "lid ear screw hole L",
+      "before_mm3": 4188.043313597278,
+      "tool_mm3": 14.176436849323935,
+      "after_mm3": 4185.222304200999
+    },
+    {
+      "operation": "union",
+      "label": "top retention ear R",
+      "before_mm3": 4185.222304200999,
+      "tool_mm3": 30.80000000000002,
+      "after_mm3": 4214.729620909263,
+      "solids": 1
+    },
+    {
+      "operation": "cut",
+      "label": "palm lid-ear pocket R",
+      "before_mm3": 12235.960942015647,
+      "tool_mm3": 44.60299999999999,
+      "after_mm3": 12235.503249033889
+    },
+    {
+      "operation": "cut",
+      "label": "finger lid-ear pocket R",
+      "before_mm3": 11729.086757430567,
+      "tool_mm3": 44.60299999999999,
+      "after_mm3": 11720.976326805134
+    },
+    {
+      "operation": "cut",
+      "label": "lid ear screw hole R",
+      "before_mm3": 4214.729620909263,
+      "tool_mm3": 14.176436849323935,
+      "after_mm3": 4211.895441318337
+    },
+    {
+      "operation": "union",
+      "label": "case screw seat 1",
+      "before_mm3": 12235.503249033889,
+      "tool_mm3": 248.08377031533067,
+      "after_mm3": 12457.3904394796,
+      "solids": 1
+    },
+    {
+      "operation": "cut",
+      "label": "case clearance 1",
+      "before_mm3": 12457.3904394796,
+      "tool_mm3": 99.23505794526758,
+      "after_mm3": 12421.17139612286
+    },
+    {
+      "operation": "cut",
+      "label": "case head recess 1",
+      "before_mm3": 12421.17139612286,
+      "tool_mm3": 239.20086464432683,
+      "after_mm3": 12338.249510559417
+    },
+    {
+      "operation": "cut",
+      "label": "case threaded-axis clearance 1",
+      "before_mm3": 11720.976326805134,
+      "tool_mm3": 99.23505794526758,
+      "after_mm3": 11711.971330459839
+    },
+    {
+      "operation": "cut",
+      "label": "case captive nut 1",
+      "before_mm3": 11711.971330459839,
+      "tool_mm3": 14.431014315961994,
+      "after_mm3": 11701.411727130926
+    },
+    {
+      "operation": "cut",
+      "label": "case nut loading slot 1",
+      "before_mm3": 11701.411727130926,
+      "tool_mm3": 21.735000000000007,
+      "after_mm3": 11697.511706041294
+    },
+    {
+      "operation": "union",
+      "label": "case screw seat 2",
+      "before_mm3": 12338.249510559417,
+      "tool_mm3": 248.08926007894237,
+      "after_mm3": 12559.975554146316,
+      "solids": 1
+    },
+    {
+      "operation": "cut",
+      "label": "case clearance 2",
+      "before_mm3": 12559.975554146316,
+      "tool_mm3": 99.23505794526758,
+      "after_mm3": 12523.756539575847
+    },
+    {
+      "operation": "cut",
+      "label": "case head recess 2",
+      "before_mm3": 12523.756539575847,
+      "tool_mm3": 239.20086464432683,
+      "after_mm3": 12440.832785283601
+    },
+    {
+      "operation": "cut",
+      "label": "case threaded-axis clearance 2",
+      "before_mm3": 11697.511706041294,
+      "tool_mm3": 99.23505794526758,
+      "after_mm3": 11688.506801285914
+    },
+    {
+      "operation": "cut",
+      "label": "case captive nut 2",
+      "before_mm3": 11688.506801285914,
+      "tool_mm3": 14.431014315961994,
+      "after_mm3": 11677.912239302708
+    },
+    {
+      "operation": "cut",
+      "label": "case nut loading slot 2",
+      "before_mm3": 11677.912239302708,
+      "tool_mm3": 21.735000000000007,
+      "after_mm3": 11673.98171658775
+    },
+    {
+      "operation": "union",
+      "label": "case screw seat 3",
+      "before_mm3": 12440.832785283601,
+      "tool_mm3": 97.90272558915666,
+      "after_mm3": 12493.145880829768,
+      "solids": 1
+    },
+    {
+      "operation": "cut",
+      "label": "case clearance 3",
+      "before_mm3": 12493.145880829768,
+      "tool_mm3": 99.23505794526756,
+      "after_mm3": 12478.523308547483
+    },
+    {
+      "operation": "cut",
+      "label": "case head recess 3",
+      "before_mm3": 12478.523308547483,
+      "tool_mm3": 239.20086464432683,
+      "after_mm3": 12451.69339803109
+    },
+    {
+      "operation": "cut",
+      "label": "case threaded-axis clearance 3",
+      "before_mm3": 11673.98171658775,
+      "tool_mm3": 99.23505794526756,
+      "after_mm3": 11668.722792258965
+    },
+    {
+      "operation": "cut",
+      "label": "case captive nut 3",
+      "before_mm3": 11668.722792258965,
+      "tool_mm3": 14.431014315961978,
+      "after_mm3": 11658.47039396219
+    },
+    {
+      "operation": "cut",
+      "label": "case nut loading slot 3",
+      "before_mm3": 11658.47039396219,
+      "tool_mm3": 21.734999999999992,
+      "after_mm3": 11655.934866068046
+    },
+    {
+      "operation": "union",
+      "label": "case screw seat 4",
+      "before_mm3": 12451.69339803109,
+      "tool_mm3": 168.12218451535117,
+      "after_mm3": 12556.105363576713,
+      "solids": 1
+    },
+    {
+      "operation": "cut",
+      "label": "case clearance 4",
+      "before_mm3": 12556.105363576713,
+      "tool_mm3": 99.23505794526756,
+      "after_mm3": 12531.301171018877
+    },
+    {
+      "operation": "cut",
+      "label": "case head recess 4",
+      "before_mm3": 12531.301171018877,
+      "tool_mm3": 239.20086464432683,
+      "after_mm3": 12478.146279094855
+    },
+    {
+      "operation": "cut",
+      "label": "case threaded-axis clearance 4",
+      "before_mm3": 11655.934866068046,
+      "tool_mm3": 99.23505794526756,
+      "after_mm3": 11650.653470650925
+    },
+    {
+      "operation": "cut",
+      "label": "case captive nut 4",
+      "before_mm3": 11650.653470650925,
+      "tool_mm3": 14.431014315961978,
+      "after_mm3": 11640.240632904131
+    },
+    {
+      "operation": "cut",
+      "label": "case nut loading slot 4",
+      "before_mm3": 11640.240632904131,
+      "tool_mm3": 21.734999999999992,
+      "after_mm3": 11636.46841258472
+    },
+    {
+      "operation": "cut",
+      "label": "lower locating sleeve palm 1",
+      "before_mm3": 12478.146279094855,
+      "tool_mm3": 16.989733070613603,
+      "after_mm3": 12474.68266385813
+    },
+    {
+      "operation": "cut",
+      "label": "lower locating sleeve finger 1",
+      "before_mm3": 11636.46841258472,
+      "tool_mm3": 16.989733070613603,
+      "after_mm3": 11632.753182758268
+    },
+    {
+      "operation": "cut",
+      "label": "lower locating sleeve palm 2",
+      "before_mm3": 12474.68266385813,
+      "tool_mm3": 16.9897330706136,
+      "after_mm3": 12471.219048621342
+    },
+    {
+      "operation": "cut",
+      "label": "lower locating sleeve finger 2",
+      "before_mm3": 11632.753182758268,
+      "tool_mm3": 16.9897330706136,
+      "after_mm3": 11629.033340254116
+    },
+    {
+      "operation": "cut",
+      "label": "final lid-ear pocket -18",
+      "before_mm3": 12471.219048621342,
+      "tool_mm3": 44.602999999999966,
+      "after_mm3": 12463.37304359038
+    },
+    {
+      "operation": "cut",
+      "label": "final lid-ear pocket 18",
+      "before_mm3": 12463.37304359038,
+      "tool_mm3": 44.60299999999999,
+      "after_mm3": 12455.519905510459
+    }
+  ],
+  "screws": {
+    "count": 4,
+    "part": "M1.6 x5 pan head",
+    "axes_xy_mm": [
+      [
+        -14,
+        6
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        -18,
+        98
+      ],
+      [
+        18,
+        98
+      ]
+    ],
+    "head_seat_z_mm": -6.5,
+    "nut_z_mm": [
+      -3,
+      -1.7
+    ]
+  },
+  "lid_retention": "Two integral ears captured by upper case screws; .15 mm installed pads each face",
+  "registration": [
+    {
+      "type": "turned_brass_locating_sleeve",
+      "axis_xy_mm": [
+        -14.0,
+        6
+      ],
+      "outer_diameter_mm": 2.5,
+      "inner_diameter_mm": 1.8,
+      "length_mm": 3,
+      "nominal_radial_clearance_mm": 0.05
+    },
+    {
+      "type": "turned_brass_locating_sleeve",
+      "axis_xy_mm": [
+        14.0,
+        6
+      ],
+      "outer_diameter_mm": 2.5,
+      "inner_diameter_mm": 1.8,
+      "length_mm": 3,
+      "nominal_radial_clearance_mm": 0.05
+    }
+  ],
+  "assembly": "Install captive nuts in finger half first. Install subassemblies and route harnesses. Seat the top cover and its two ears, apply four lid shim pads, then place the two lower locating sleeves and close the palm half over them and tighten the four underside screws. Opening the case releases the top cover. Screw torque/foam compression require physical qualification.",
+  "remaining": [
+    "Full assembly and key sweeps",
+    "Top cover and case removal-path verification",
+    "Printed fit, preload, fatigue and foam creep",
+    "Wire/coax and remaining power/reset/strap/optical integration"
+  ],
+  "pad_refinement": {
+    "size_mm": [
+      3,
+      3,
+      0.15
+    ],
+    "source_sha256": "6b5417331940433b0509c5739b7ca9c6257b82c3e10a10aa550c292114d09f21",
+    "reason": "3.8mm pad lower Y edge extended .25mm beyond the lid-ear pocket. New pads fit inside pocket and ear; same \u00d81.9 hole and shaft axis."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "result",
+  "id": "2a021931-b0f0-45e4-9b30-a2ed2326c686",
+  "result": {
+    "async": true,
+    "primitiveType": "Pin",
+    "x": 420,
+    "y": 560,
+    "pinNumber": "8",
+    "pinName": "IO15",
+    "rotation": 180,
+    "pinLength": 10,
+    "pinColor": null,
+    "pinShape": "None",
+    "pinType": "Undefined",
+    "primitiveId": "df484fe6549e6b7c-e33",
+    "otherProperty": {},
+    "noConnected": true
+  },
+  "timestamp": 1793204774755
+}

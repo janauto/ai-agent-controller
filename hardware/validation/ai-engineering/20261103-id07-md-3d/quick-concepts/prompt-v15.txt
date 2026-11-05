@@ -1,0 +1,30 @@
+Precise industrial design REDESIGN of the ergonomic single-right-hand controller in reference1. User likes the integrated same-gray nearly flush rear keys but dislikes overall beauty and particularly the large "bald head": the blank domed lid at top. FIX THAT HEAD GEOMETRY decisively and make the form follow natural hand contact. Keep functional constraints and the approved rear-key integration.
+
+INPUT1 current controller reference with approved same-gray integrated rear paddles. INPUT2 actual user's RIGHT hand holding old prototype: thumb naturally rests on front below old raised flange; use as hand scale/posture reference. These are product design references only.
+
+PRIMARY VISIBLE CHANGE:
+REMOVE the separate domed cap entirely as a VISUAL design element: no oval hat, no horizontal lid seam around head, no shiny bald forehead, no bulbous top and no large empty crown above keys. Do NOT add decorative marks, lights or imaginary features to fill it.
+Instead create ONE continuous upper shell with a compact, softly flattened top flowing gently BACKWARD and downward into the rear palm support. In front view a short rounded upper edge only; NO large blank oval roof facing viewer. The front upper shoulder is purposeful, gently inclined toward natural thumb contact and blends directly into low L/R keys. Two keys occupy the usable lower FRONT portion of that shoulder; a compact narrow shell margin above them, not 30mm blank forehead. Key surfaces still face mostly forward, not horizontal upward roof. Thumb presses inward, no reaching over top. This is achieved by reducing exterior dome bulge and organizing shell surfaces, NOT shortening the existing PCB or turning device into a tiny remote.
+Overall silhouette: attractive recognizably one-handed CONTROLLER with modest shoulder wider than gently pinched grip, natural palm support near lower back, softly defined rounded heel. Soft but precise, slightly oblong flattened cross-section, calm proportions. Nearly straight longitudinal core for unchanged upright24x94.5mm PCB and ~120mm palm-length external body. Head height visually compact, no wasp waist, no mushroom lip, no platform, no long spoon/bent banana, no gourd, no bloated pebble. Overall graceful hand-fitted volume rather than plastic rod or shaver.
+Contact-driven shaping:
+- shallow continuous thumb landing surface on front below upper edge, no deep spoon bowl.
+- broad soft transition into thumb-index web support at upper side, no sharp shoulder or notch.
+- moderate rear palm convexity, not overfilled bulge.
+- gentle grip waist that lets middle/ring fingers curl comfortably, no exaggerated finger grooves.
+- supporting heel subtly rounded and compact, no flange.
+These are concept intentions, not claimed measurements or ergonomic validation.
+
+Controls:
+Exactly two front independent low physical L/R keycaps, large enough for thumb pad, softly trapezoidal pair side-by-side, subtle shallow concavity, shell-colored warm ivory, almost flush, tiny center gap. Quiet engraved L/R. No separate bezel, no isolated oval buttons, no added top button.
+Exactly TWO approved rear keycaps same warm-gray color and fine matte texture as rear panel, nearly flush with tiny realistic gaps and very shallow broad fingertip hollows, upper/lower slight stagger, surrounded by gray rear surface on both sides. Keep on rear finger-contact area, not on right palm side. Do not return white protruding buttons.
+Right palm side smooth and button-free. No extra controls, displays, LEDs, joysticks, triggers, straps, screws or new functions.
+Shell division line should follow existing rear inset edge; don't put a ring-like horizontal seam at top. Top and front visually one clean shell.
+
+STYLE: Soft Minimalism, contemporary attractive consumer tech, pale warm-white fine matte satin main shell, light stone-gray rear grip, restrained surface transitions and soft precise radii. Strong thoughtful design identity through proportion and continuous upper shell, no alien sci-fi, no hospital appliance, no decorative sculptural twist. Honest dry material texture, no metallic silver or glossy plastic.
+
+ONE coherent product concept sheet, wide landscape:
+LEFT large FRONT-THREE-QUARTER hero occupying50%, camera near eye-level enough to clearly reveal COMPACT TOP and absence of dome/lid seam. Front low L/R and clean right flank clearly visible.
+RIGHT TOP true SIDE view and BACK view of exactly same device, clearly show crown compact and integrated, rear gray flush keys maintained.
+RIGHT BOTTOM realistic RIGHT-HAND grip thumbnail of same model: wrist lower-right, thumb from right on low front keys, other four fingers naturally curled around far/left side; no stretched middle/ring, five fingers, correct right hand. Finger web meets gentle shoulder, thumb not stretched over roof. Rear keys may be occluded by operating finger pads, never draw them on palm side for visibility.
+NO huge editorial typography. Only small Chinese caption "连续头部 · 贴掌曲面" plus L/R on controls. Clean studio neutral background, soft shadows, premium product photography quality. View consistency critical.
+Final checklist visually: NO DOMED LID, NO HORIZONTAL HAT SEAM, NO BIG BLANK FOREHEAD; compact continuous upper shell, low front L/R, right palm flank free of keys, same-gray low-profile rear paddles, natural grip, unchanged conceptual PCB core.

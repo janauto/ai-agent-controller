@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AI Agent 控制器 · 使用场景</title>
+<style>
+  :root{
+    --bg:#F3F1EC; --paper:#FBFAF7; --ink:#1E2833; --sub:#5B6570; --line:#DDD8CE;
+    --amber:#C9801A; --amber-bg:#FBF0DC;
+    --cyan:#1E93B3; --cyan-bg:#E0F2F7;
+    --green:#2E8B57; --green-bg:#E3F3E8;
+    --red:#B83A2E; --red-bg:#FBE9E6;
+    --blue:#2F6FD6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px}
+  body{background:var(--bg);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .poster{position:relative;width:1920px;height:1080px;padding:56px 64px 40px;display:grid;grid-template-columns:520px 1fr;grid-template-rows:1fr auto auto;column-gap:48px;row-gap:22px}
+
+  /* 左栏：品牌与产品 */
+  .brand{grid-row:1 / 2;display:flex;flex-direction:column}
+  .tag{align-self:flex-start;font-size:15px;letter-spacing:.08em;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:5px 14px;background:var(--paper)}
+  h1{margin-top:22px;font-size:64px;line-height:1.08;font-weight:700;letter-spacing:-.01em}
+  h1 small{display:block;font-size:20px;font-weight:500;color:var(--sub);letter-spacing:.14em;margin-top:10px}
+  .slogan{margin-top:26px;font-size:30px;line-height:1.45;font-weight:600}
+  .slogan em{font-style:normal;color:var(--green)}
+  .pos{margin-top:12px;font-size:19px;line-height:1.6;color:var(--sub)}
+  .product{position:relative;margin-top:22px;flex:1;background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+  .product img{position:absolute;left:40px;top:28px;height:430px}
+  .callout{position:absolute;left:250px;font-size:16px;line-height:1.35;display:flex;align-items:center;gap:10px}
+  .callout::before{content:"";width:64px;height:1.5px;background:#9AA3AD;flex:none}
+  .callout b{display:block;font-size:17px}
+  .callout span{color:var(--sub)}
+  .c1{top:58px}.c2{top:134px}.c3{top:296px}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
+
+  /* 右栏：六格场景 */
+  .story{grid-row:1 / 2;display:flex;flex-direction:column}
+  .story-head{display:flex;align-items:baseline;justify-content:space-between}
+  .story-head h2{font-size:28px;font-weight:700}
+  .story-head p{font-size:17px;color:var(--sub)}
+  .grid{margin-top:18px;flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:20px}
+  .frame{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 22px 18px;display:flex;flex-direction:column}
+  .frame.gate{border:2px solid var(--green);box-shadow:0 0 0 4px var(--green-bg)}
+  .fh{display:flex;align-items:center;gap:12px}
+  .num{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:19px;display:grid;place-items:center;flex:none}
+  .fh h3{font-size:24px;font-weight:700}
+  .badge{position:absolute;right:18px;top:20px;font-size:14px;font-weight:600;border-radius:8px;padding:4px 10px}
+  .b-green{background:var(--green);color:#fff}
+  .b-amber{background:var(--amber-bg);color:var(--amber)}
+  .b-cyan{background:var(--cyan-bg);color:var(--cyan)}
+  .act{margin-top:8px;font-size:17px;line-height:1.5;color:var(--sub);min-height:52px}
+
+  /* 迷你屏幕 */
+  .screen{margin-top:10px;flex:1;border-radius:12px;background:#fff;border:1px solid #E4E1DA;position:relative;overflow:hidden}
+  .bar{height:18px;background:#EFEDE8;display:flex;gap:5px;align-items:center;padding-left:8px}
+  .bar i{width:7px;height:7px;border-radius:50%;background:#CFCAC0}
+  .field{position:absolute;left:34px;top:44px;width:190px;height:22px;border:1.5px solid #CBD2DA;border-radius:6px}
+  .btn{position:absolute;left:34px;top:84px;width:130px;height:30px;border-radius:7px;background:#8E8A84;color:#fff;font-size:13px;display:grid;place-items:center}
+  .btn.fixed{width:190px;background:var(--blue)}
+  .cursor{position:absolute;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:18px solid var(--ink);transform:rotate(-28deg)}
+  .ring{position:absolute;left:18px;top:70px;width:166px;height:58px;border:2.5px dashed var(--amber);border-radius:50%}
+  .sel{position:absolute;left:24px;top:76px;width:150px;height:46px;background:rgba(201,128,26,.12);border:1.5px solid var(--amber);border-radius:6px}
+  .selno{position:absolute;left:16px;top:66px;width:22px;height:22px;border-radius:50%;background:var(--amber);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+  .bubble{position:absolute;right:16px;top:30px;max-width:190px;background:var(--cyan-bg);color:#0F5E73;border-radius:12px 12px 2px 12px;padding:9px 12px;font-size:14px;line-height:1.45}
+  .wave{position:absolute;right:22px;bottom:16px;display:flex;gap:3px;align-items:flex-end}
+  .wave i{width:4px;border-radius:2px;background:var(--cyan)}
+  .card{position:absolute;left:24px;right:24px;top:30px;bottom:14px;border:1px solid #DCD8D0;border-radius:10px;background:#FDFCFA;padding:10px 12px}
+  .card .thumb{width:74px;height:44px;border-radius:5px;background:#EEE9DF;border:1.5px solid var(--amber);float:left;margin-right:10px}
+  .card .txt{font-size:13px;line-height:1.45;color:var(--ink)}
+  .card .go{position:absolute;right:12px;bottom:10px;background:var(--green);color:#fff;font-size:13px;border-radius:6px;padding:5px 12px}
+  .card .cancel{position:absolute;right:112px;bottom:10px;color:var(--sub);font-size:13px;padding:5px 4px}
+  .split{position:absolute;left:0;right:0;top:18px;bottom:0;display:grid;grid-template-columns:1fr 1fr}
+  .split>div{position:relative;border-right:1px dashed #D5D0C6}
+  .split>div:last-child{border-right:0}
+  .split .lab{position:absolute;left:10px;top:8px;font-size:12px;color:var(--sub)}
+  .split .mini-field{position:absolute;left:14px;top:36px;right:14px;height:16px;border:1.5px solid #CBD2DA;border-radius:5px}
+  .split .mini-btn{position:absolute;left:14px;top:64px;height:24px;border-radius:6px}
+  .preview{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);font-size:12px;background:var(--ink);color:#fff;border-radius:999px;padding:3px 10px;white-space:nowrap}
+  .undo{position:absolute;right:16px;bottom:14px;font-size:13px;border:1px solid #CFCAC0;border-radius:6px;padding:4px 10px;color:var(--ink);background:#fff}
+  .done{position:absolute;left:34px;bottom:16px;font-size:13px;color:var(--green);font-weight:600}
+
+  /* 底部 */
+  .safety{grid-column:1 / 3;display:flex;align-items:center;gap:18px;background:var(--red-bg);border:1.5px dashed var(--red);border-radius:16px;padding:16px 26px}
+  .safety .key{width:48px;height:48px;border-radius:14px;background:var(--red);color:#fff;font-weight:800;font-size:24px;display:grid;place-items:center;flex:none}
+  .safety p{font-size:21px;line-height:1.5}
+  .safety p b{color:var(--red)}
+  .safety p span{color:var(--sub);font-size:17px}
+  .foot{grid-column:1 / 3;font-size:14px;color:#7A838C;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <section class="brand">
+    <div class="tag">概念演示 · 交互原型阶段</div>
+    <h1>AI Agent 控制器<small>给站着指挥 AI 写代码的人</small></h1>
+    <p class="slogan">站在大屏前，<br><em>圈出来、说一句，你点头它才改。</em></p>
+    <p class="pos">它不替代电脑，它替代「坐在键盘前」。<br>拿起来是一只普通鼠标，想用 AI 时才按。</p>
+    <div class="product">
+      <img src="assets-产品正视图.png" alt="AI Agent 控制器正视图（概念模型）">
+      <div class="callout c1"><div><b><i class="dot" style="background:#1E2833"></i>顶部 L / R</b><span>平时就是左键、右键</span></div></div>
+      <div class="callout c2"><div><b><i class="dot" style="background:var(--cyan)"></i>食指扳机</b><span>按住说话，松开先核对</span></div></div>
+      <div class="callout c3"><div><b><i class="dot" style="background:var(--amber)"></i>无名指背键</b><span>按住画圈，圈出要改的地方</span></div></div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="story-head">
+      <h2>一次修改，六个动作</h2>
+      <p>场景：会议室大屏前，发现 Agent 生成的按钮颜色不对、没对齐</p>
+    </div>
+    <div class="grid">
+
+      <div class="frame">
+        <div class="fh"><div class="num">1</div><h3>拿起就是鼠标</h3></div>
+        <p class="act">转动手腕移动光标，L 左键、R 右键，不会弹出任何 AI 菜单。</p>
+        <div class="screen">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <div class="field"></div>
+          <div class="btn">提交</div>
+          <div class="cursor" style="left:150px;top:96px"></div>
+        </div>
+      </div>
+
+      <div class="frame">
+        <span class="badge b-amber">琥珀灯 · 示意</span>
+        <div class="fh"><div class="num">2</div><h3>按住背键画个圈</h3></div>
+        <p class="act">无名指按住背键，手腕绕按钮一圈，松开变成可调整的编号选区。</p>
+        <div class="screen">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <div class="field"></div>
+          <div class="btn">提交</div>
+          <div class="ring"></div>
+          <div class="selno">1</div>
+        </div>
+      </div>
+
+      <div class="frame">
+        <span class="badge b-cyan">青灯 · 示意</span>
+        <div class="fh"><div class="num">3</div><h3>按住扳机说一句</h3></div>
+        <p class="act">按下那一刻锁定“这里”，之后手再动也不会变。</p>
+        <div class="screen">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <div class="field" style="top:40px;width:150px"></div>
+          <div class="btn" style="top:78px;width:120px">提交</div>
+          <div class="sel" style="top:70px;width:136px;height:46px"></div>
+          <div class="selno" style="top:60px">1</div>
+          <div class="bubble">“把这个按钮改成蓝色，宽度和上面的输入框对齐。”</div>
+          <div class="wave"><i style="height:8px"></i><i style="height:16px"></i><i style="height:11px"></i><i style="height:20px"></i><i style="height:9px"></i><i style="height:14px"></i></div>
+        </div>
+      </div>
+
+      <div class="frame gate">
+        <span class="badge b-green">关卡一</span>
+        <div class="fh"><div class="num">4</div><h3>松开，先核对再发送</h3></div>
+        <p class="act">文字可以改；指向「确认发送」按 L，才交给 AI。</p>
+        <div class="screen">
+          <div class="card">
+            <div class="thumb"></div>
+            <div class="txt">把这个按钮改成蓝色，宽度和上面的输入框对齐。</div>
+            <span class="cancel">R 取消</span>
+            <span class="go">确认发送</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="frame">
+        <div class="fh"><div class="num">5</div><h3>轻拨手腕看前后</h3></div>
+        <p class="act">AI 返回修改方案，左右轻拨切换对比，只是预览。</p>
+        <div class="screen">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <div class="split">
+            <div><span class="lab">修改前</span><div class="mini-field"></div><div class="mini-btn" style="width:70px;background:#8E8A84"></div></div>
+            <div><span class="lab">修改后</span><div class="mini-field"></div><div class="mini-btn" style="right:14px;background:var(--blue)"></div></div>
+          </div>
+          <div class="preview">预览中 · 尚未应用</div>
+        </div>
+      </div>
+
+      <div class="frame gate">
+        <span class="badge b-green">关卡二</span>
+        <div class="fh"><div class="num">6</div><h3>再确认，才修改</h3></div>
+        <p class="act">指向「确认应用」按 L，改动才生效，还能一键撤销。</p>
+        <div class="screen">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <div class="field"></div>
+          <div class="btn fixed">提交</div>
+          <div class="done">✓ 已应用</div>
+          <div class="undo">撤销本次应用</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="safety">
+    <div class="key">R</div>
+    <p><b>中途反悔？按一下 R。</b>在第 2 到第 5 步（改动生效之前），随时回到普通鼠标：未确认的请求取消，已圈的选区保留，不会多弹右键菜单。<br><span>平时（第 1 步、改动生效之后）R 仍是普通右键。</span></p>
+  </div>
+
+  <div class="foot">
+    <span>概念演示：屏幕流程依据网页交互原型模拟；手腕指向、收音、灯光与振动为设计方案，待样机验证。尚未接入任何真实 AI 工具。</span>
+    <span>产品图：C 背键版概念模型渲染</span>
+  </div>
+</div>
+</body>
+</html>

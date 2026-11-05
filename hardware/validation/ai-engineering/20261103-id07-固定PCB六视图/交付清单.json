@@ -1,0 +1,72 @@
+[
+  {
+    "path": "ID07-六视图-v01-待修订.png",
+    "bytes": 1743808,
+    "sha256": "b8a78330f30e59c728828b1ee02abd6056cebcf3acab20e063b354379eea1f5d"
+  },
+  {
+    "path": "ID07-圆肩侧键版-六视图-v02.png",
+    "bytes": 1756584,
+    "sha256": "b0633a474712afbb9fd7a4d06461aab310495882cf4b72359a9f386290d0aecb"
+  },
+  {
+    "path": "evidence/BUG-0009-AI已查阅.png",
+    "bytes": 23575,
+    "sha256": "222563bcbfd76e10569ac85a93839b969a11f20614671dca108a407d88bd8477"
+  },
+  {
+    "path": "evidence/BUG-0009-原图查阅.png",
+    "bytes": 66481,
+    "sha256": "78ff82ade32622a8db4c32b2483b64c890d823591eecb0a694c4ed8077fcbe63"
+  },
+  {
+    "path": "evidence/BUG-0010-AI已查阅.png",
+    "bytes": 24202,
+    "sha256": "99af6b47c3a58d85b46c57288d274e166f35b209ab9ca65378abb2729cd7bb14"
+  },
+  {
+    "path": "evidence/BUG-0010-原图查阅.png",
+    "bytes": 66913,
+    "sha256": "90c093e12e98495e0598bf20fa9de1cf9f63f202a7e8a4017f34c85b3071bc29"
+  },
+  {
+    "path": "evidence/Drill_NPTH_Through.DRL",
+    "bytes": 371,
+    "sha256": "c49c2bea0f0b9d572a8a960d3f8bac747573c69a4a0e48fa9523d4d00edffdd9"
+  },
+  {
+    "path": "evidence/Gerber_BoardOutlineLayer.GKO",
+    "bytes": 783,
+    "sha256": "ced4d1b670f9fb1bdc728f1516ffa63476210cad2113607f7a2e29105b86629a"
+  },
+  {
+    "path": "evidence/同步预览状态.json",
+    "bytes": 275,
+    "sha256": "e9ab0663a57bd78a81f493a28cae55982eab2597f99e9358b16992054fd84c43"
+  },
+  {
+    "path": "source-hashes.json",
+    "bytes": 597,
+    "sha256": "257e8f957159f488336200015ae56b197c8fa20781c3459b9d5ae8cd3da29137"
+  },
+  {
+    "path": "任务归档.md",
+    "bytes": 7810,
+    "sha256": "263c09dfdbef26cd1382d3979a3da2122948fba9139bd689becc44ddc0a0c08d"
+  },
+  {
+    "path": "板框约束核对.json",
+    "bytes": 1507,
+    "sha256": "e908433426fa85c0732d8fa489732d2a3c2daecbc517d22a4cfe8e1a144ba8f5"
+  },
+  {
+    "path": "生成提示词-v01.txt",
+    "bytes": 4940,
+    "sha256": "fa3825bf5f283f252c6fad5498d7a984518699565104683c600040c1aa7a864c"
+  },
+  {
+    "path": "生成提示词-v02.txt",
+    "bytes": 2194,
+    "sha256": "4fe36fc722e1957390b0ee15a094bd7fdb9eea65ca1c266a844c172dfb9cf0c5"
+  }
+]

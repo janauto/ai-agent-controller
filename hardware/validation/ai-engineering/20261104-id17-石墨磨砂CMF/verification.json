@@ -1,0 +1,20 @@
+{
+  "image": "ID-V17-石墨细磨砂-正侧背.png",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "sha256": "f5468fefb70185bc5f7594f8137a3cb25d34e1862049429a77c41e5ea0a7165a",
+  "mode": "built-in image_gen",
+  "visual_review": {
+    "finish": "cool graphite microtexture, charcoal rear",
+    "controls": "two front L/R, two rear keys, clear palm flank",
+    "status": "concept visualization; multi-view geometry approximate"
+  },
+  "not_run": [
+    "CAD",
+    "PCB fit",
+    "materials qualification",
+    "physical ergonomics"
+  ]
+}

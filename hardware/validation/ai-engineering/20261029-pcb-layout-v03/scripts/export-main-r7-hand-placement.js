@@ -1,0 +1,4 @@
+const identity=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(identity?.parentProjectUuid!=='fcdb968b44ed42aea16e526ed94a0932'||identity.uuid!=='fee77b071a08564b')throw Error('Wrong document');
+if(!await eda.pcb_Document.save())throw Error('Save failed');
+let file;try{file=await eda.sys_FileManager.getProjectFile('PACK-V03-R7-manual-solder-placement-WIP',undefined,'epro2');}finally{await eda.dmt_EditorControl.activateDocument(identity.tabId);}
+if(!file)throw Error('Export failed');const bytes=new Uint8Array(await file.arrayBuffer());let bin='';for(let i=0;i<bytes.length;i+=8192)bin+=String.fromCharCode(...bytes.subarray(i,i+8192));return{identity,activeAfterExport:await eda.dmt_SelectControl.getCurrentDocumentInfo(),name:file.name,size:bytes.length,base64:btoa(bin)};

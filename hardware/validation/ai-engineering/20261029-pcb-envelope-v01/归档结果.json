@@ -1,0 +1,18 @@
+{
+  "task": "20261029-pcb-envelope-v01",
+  "commit": "1bf7403a3f0a10cd8c44205501a4544d042eb71e",
+  "remote_head": "1bf7403a3f0a10cd8c44205501a4544d042eb71e",
+  "repository": "janauto/-",
+  "verified_private": true,
+  "result": "pushed_verified",
+  "time": "2026-10-29T11:52:53.114469+08:00",
+  "scope": [
+    "projects/ai-controller/docs/engineering/05-接口与待定项.md",
+    "projects/ai-controller/docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-envelope-v01/布局说明.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-envelope-v01/任务归档.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-layout-frontload-review/PCB-Layout前置判断.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-layout-frontload-review/任务归档.md",
+    "projects/ai-controller/archive-manifest.json"
+  ]
+}

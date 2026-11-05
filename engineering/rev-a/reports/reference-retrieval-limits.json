@@ -1,0 +1,9 @@
+{
+  "status": "PRIMARY_WEB_TEXT_USED_LOCAL_PDF_DOWNLOADS_UNAVAILABLE",
+  "removed_empty_file": "reference/IM69D130.pdf",
+  "notes": [
+    "Do not treat an empty local file as a reviewed datasheet.",
+    "ST LSM6DSV16X and TN0018 text was read using the web source tool; direct local PDF downloads returned HTTP 567 and no usable PDF was saved.",
+    "Exact package drawing image review remains pending where only text was available."
+  ]
+}

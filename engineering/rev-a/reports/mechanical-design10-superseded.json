@@ -1,0 +1,6 @@
+{
+  "status": "SUPERSEDED_BEFORE_FULL_ACCEPTANCE",
+  "reason": "Local geometry valid but circular nut posts leave insufficient pocket wall; DESIGN11 widens rectangular posts before full assembly acceptance.",
+  "native_preserved": "mechanical/AIKEY_REVA_DESIGN10.FCStd",
+  "local_report": "reports/mechanical-design10-build.json"
+}

@@ -1,0 +1,38 @@
+{
+  "against_existing": [
+    {
+      "new": "L27",
+      "net": "GND",
+      "other": "R3.1",
+      "other_net": "MIC_DOUT",
+      "other_kind": "pad",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "V3",
+      "net": "GND",
+      "other": "R3.1",
+      "other_net": "MIC_DOUT",
+      "other_kind": "pad",
+      "gap_mm": 0.0
+    }
+  ],
+  "among_new": [
+    {
+      "new": "L9",
+      "net": "3V3",
+      "other": "V2",
+      "other_net": "GND",
+      "other_kind": "via",
+      "gap_mm": 0.0
+    }
+  ],
+  "via_in_pad": [
+    [
+      "V3",
+      "R3.1"
+    ]
+  ],
+  "edge_or_mount": [],
+  "pass": false
+}

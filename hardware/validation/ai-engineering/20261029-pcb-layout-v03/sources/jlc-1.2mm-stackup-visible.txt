@@ -1,0 +1,181 @@
+Browser tab: 1109123870, Title: "可控阻抗 PCB 层堆叠结构——JLCPCB --- Controlled Impedance PCB Layer Stackup- JLCPCB", URL: "https://jlcpcb.com/impedance".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 8, 13, 16-17, 20, 23, 39-41, 68, 88, 100, 102, 108, 111, 134-153, 206, 260
+~0 AXWebArea 可控阻抗 PCB 层堆叠结构——JLCPCB --- Controlled Impedance PCB Layer Stackup- JLCPCB, URL: jlcpcb.com/impedance
++			285 text 24 小时不间断的 PCB 生产。快速发货至美国。
+~			4 link Description:  Coupons   优惠券, Value: jlcpcb.com/coupon-center
+~			5 link Description:  Download APP  下载应用程序, Value: jlcone.com/download
++			286 container
++				287 text USD  美元 
++			288 text 
++			289 text 产品
+~		10 link Description: Capabilities  能力, Value: jlcpcb.com/capabilities/pcb-capabilities
++			290 text 支持
++			291 text 
++			292 text 关于我们
++			293 text 
++		294 text 
+~		19 link Description: Order Now  立即订购, Value: cart.jlcpcb.com/quote?spm=jlcpcb.Public.2006
++		295 container
++			296 text Sign In 登录
+~		21 heading Multilayer high precision PCB's with impedance control 具有阻抗控制功能的多层高精度 PCB 板, Value: 1
++			297 container
++				298 text 具有阻抗控制功能的多层高精度 PCB 板
++		299 container
++			300 text JLCPCB can produce High-precision multilayer board with capabilities listed in below table.
++			301 text JLCPCB 能够生产高精度多层电路板，其生产能力如下表所示。
++					302 container
++						303 text 最小痕迹宽度/间距
+~					29 text Min. Via 
++					304 container
++						305 text 最低价：维亚
+~					31 text Min. BGA 
++					306 container
++						307 text 最低 BGA 数量
++					308 container
++						309 text 350 万
++					310 container
++						311 text 0.2 毫米
++					312 container
++						313 text 0.25 毫米
++		314 container
++			315 text It is very convenient for customers to conduct an impedance matching design, according to JLCPCB’s laminated structure and related parameters. The PCB will be strictly produced in accordance with the following stackup.
++			316 text 对于客户来说，使用 JLCPCB 的层压结构及相关参数来进行阻抗匹配设计非常方便。该 PCB 的制造将严格遵循以下层压方式。
++		317 container
++			318 text Controlled Impedance PCB Parameters and Stackup
++			319 text 可控阻抗的 PCB 参数与层叠结构
++		320 container
++			321 text 1.Prepreg dielectric constant:
++			322 text 1. 预浸材料的介电常数：
+~					45 text Prepreg type 
++					323 container
++						324 text 玻璃纤维预制型
+~					47 text Dielectric constant 
++					325 container
++						326 text 介电常数
++		327 container
++			328 text 2.Solder mask Parameters
++			329 text 2. 焊盘遮罩参数
++					330 container
++						331 text 基底上的涂层 C1
++					332 container
++						333 text 涂层厚度低于微量标准 C2
++					334 container
++						335 text 痕迹 C3 之间的涂层
+~					78 text Coating Dielectric CEr 
++					336 container
++						337 text 涂层介电材料 CEr
++					338 container
++						339 text 120 万
++					340 container
++						341 text 60 万
++					342 container
++						343 text 120 万
++		344 container
++			345 text 3. Core dielectric constant
++			346 text 3. 核心介电常数
+~					92 text Core dielectric constant 
++					347 container
++						348 text 核心介电常数
++			349 text 为了您的方便，我们提供了阻抗计算器，可以帮助您计算出所需的阻抗值和导线宽度。
++		350 container
++			351 text 4-Layer Impedance Control Stackup
++			352 text 四层阻抗控制叠层结构
++			353 container
++				354 text Thickness 厚度
+~			103 button 0.8mm   0.8 毫米
++				355 text 0.8mm 
++				356 container
++					357 text 0.8 毫米
+~			104 button 1.0mm   1.0 百万
++				358 text 1.0mm 
++				359 container
++					360 text 1.0 百万
+~			105 button 1.2mm   1.2 百万
++				361 text 1.2mm 
++				362 container
++					363 text 1.2 百万
+~			106 button 1.6mm   1.6 百万
++				364 text 1.6mm 
++				365 container
++					366 text 1.6 百万
+~			107 button 2.0mm   2.0 百万
++				367 text 2.0mm 
++				368 container
++					369 text 2.0 百万
++			370 container
++				371 text Outer Copper Weight 外层铜材的重量
+~			109 button 1oz   1 盎司
++				372 text 1oz 
++				373 container
++					374 text 1 盎司
+~			110 button 2oz   2 盎司
++				375 text 2oz 
++				376 container
++					377 text 2 盎司
++			378 container
++				379 text inner Copper Weight 内部铜材重量
+~			112 button 0.5oz   0.5 盎司
++				380 text 0.5oz 
++				381 container
++					382 text 0.5 盎司
+~			113 button 1oz   1 盎司
++				383 text 1oz 
++				384 container
++					385 text 1 盎司
+~			114 button 2oz   2 盎司
++				386 text 2oz 
++				387 container
++					388 text 2 盎司
+~				117 text 1) No requirement Stackup
++				389 container
++					390 text 1) 没有堆叠要求
++				391 text Layer
++				392 container
++					393 text 图层
++				394 text Material Type
++				395 container
++					396 text 材料类型
++				397 text Thickness
++				398 container
++					399 text 厚度
++				400 text Top Layer 最上层 Copper 铜 0.035mm 0.035 毫米 Prepreg 玻璃纤维预制体 7628*1 0.21040mm 0.21040 百万 Inner Layer L2 内层 L2 Core 核心 Inner Layer L3 内层 L3 Copper 铜 Core 核心 Copper 铜 0.0152mm 0.0152 毫米 0.6mm 0.0152mm 0.0152 毫米 0.6mm H/HOZ without copper Prepreg 玻璃纤维预制体 7628*1 0.21040mm 0.21040 百万 Bottom Layer 底层 Copper 铜 0.035mm 0.035 毫米
+~				119 text 2) JLC04121H-7628 Stackup Layer
++				401 container
++					402 text 图层
++				403 text Material Type
++				404 container
++					405 text 材料类型
++				406 text Thickness
++				407 container
++					408 text 厚度
++				409 text Top Layer 最上层 Copper 铜 0.035mm 0.035 毫米 Prepreg 玻璃纤维预制体 7628*1 0.21040mm 0.21040 百万 Inner Layer L2 内层 L2 Core 核心 Inner Layer L3 内层 L3 Copper 铜 Core 核心 Copper 铜 0.0152mm 0.0152 毫米 0.6mm 0.0152mm 0.0152 毫米 0.6mm H/HOZ without copper Prepreg 玻璃纤维预制体 7628*1 0.21040mm 0.21040 百万 Bottom Layer 底层 Copper 铜 0.035mm 0.035 毫米
+~				121 text 3) JLC04121H-3313 Stackup Layer
++				410 container
++					411 text 图层
++				412 text Material Type
++				413 container
++					414 text 材料类型
++				415 text Thickness
++				416 container
++					417 text 厚度
++				418 text Top Layer 最上层 Copper 铜 0.035mm 0.035 毫米 Prepreg 玻璃纤维预制体 3313*1 0.09940mm 0.09940 毫米 Inner Layer L2 Core Inner Layer L3 Copper Core Copper 0.0152mm 0.865mm 0.0152mm 0.9mm H/HOZ with copper Prepreg 3313*1 0.09940mm Bottom Layer Copper 0.035mm
+~				123 text 4) JLC04121H-1080A Stackup Layer Material Type Thickness Top Layer Copper 0.035mm Prepreg 1080*1 0.084mm Prepreg 7628*1 0.21040mm Inner Layer L2 Core Inner Layer L3 Copper Core Copper 0.0152mm 0.5mm 0.0152mm 0.5mm H/HOZ without copper Prepreg 7628*1 0.21040mm Prepreg 1080*1 0.084mm Bottom Layer Copper 0.035mm
+~				125 text 5) JLC04121H-1080 Stackup Layer Material Type Thickness Top Layer Copper 0.035mm Prepreg 1080*1 0.07640mm Inner Layer L2 Core Inner Layer L3 Copper Core Copper 0.0152mm 0.865mm 0.0152mm 0.9mm H/HOZ with copper Prepreg 1080*1 0.07640mm Bottom Layer Copper 0.035mm
+~				127 text 6) JLC04121H-7628A Stackup Layer Material Type Thickness Top Layer Copper 0.035mm Prepreg 7628*1 0.218mm Prepreg 7628*1 0.21040mm Inner Layer L2 Core Inner Layer L3 Copper Core Copper 0.0152mm 0.2mm 0.0152mm 0.2mm H/HOZ without copper Prepreg 7628*1 0.21040mm Prepreg 7628*1 0.218mm Bottom Layer Copper 0.035mm
+~				129 text 7) JLC04121H-2116A Stackup Layer Material Type Thickness Top Layer Copper 0.035mm Prepreg 2116*1 0.124mm Prepreg 2116*1 0.11640mm Inner Layer L2 Core Inner Layer L3 Copper Core Copper 0.0152mm 0.6mm 0.0152mm 0.6mm H/HOZ without copper Prepreg 2116*1 0.11640mm Prepreg 2116*1 0.124mm Bottom Layer Copper 0.035mm
+~				131 text 8) JLC04121H-2116B Stackup Layer Material Type Thickness Top Layer Copper 0.035mm Prepreg 2116*1 0.124mm Prepreg 1080*1 0.07640mm Inner Layer L2 Core Inner Layer L3 Copper Core Copper 0.0152mm 0.7mm 0.0152mm 0.7mm H/HOZ without copper Prepreg 1080*1 0.07640mm Prepreg 2116*1 0.124mm Bottom Layer Copper 0.035mm
+~				133 text 9) JLC04121H-1080B Stackup Layer Material Type Thickness Top Layer Copper 0.035mm Prepreg 1080*1 0.084mm Prepreg 1080*1 0.07640mm Inner Layer L2 Core Inner Layer L3 Copper Core Copper 0.0152mm 0.7mm 0.0152mm 0.7mm H/HOZ without copper Prepreg 1080*1 0.07640mm Prepreg 1080*1 0.084mm Bottom Layer Copper 0.035mm
++				419 text  Online Chat >
++			420 text 
+~	281 container chat wave Welcome back, may I help you? chat wave 欢迎回来，有什么需要帮忙的吗？ Chat Now   立即聊天, ID: el-popover-5531
+~			283 image chat wave
++			421 text  Welcome back, may I help you?
++			422 container
++				423 image chat wave
++				424 text  欢迎回来，有什么需要帮忙的吗？
+~			284 button Chat Now   立即聊天
++				425 text Chat Now 
++				426 container
++					427 text 立即聊天
+The focused UI element is 105 button 1.2mm   1.2 百万

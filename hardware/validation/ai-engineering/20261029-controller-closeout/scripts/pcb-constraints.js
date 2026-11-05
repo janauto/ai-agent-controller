@@ -1,0 +1,5 @@
+const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(d.uuid!=='9ad23b749a0c2b40')throw Error('wrong');const before={pairs:await eda.pcb_Drc.getAllDifferentialPairs(),classes:await eda.pcb_Drc.getAllNetClasses()};
+const created=[];if(!JSON.stringify(before.pairs).includes('USB2_FS'))created.push(await eda.pcb_Drc.createDifferentialPair('USB2_FS','USB_D_PLUS','USB_D_MINUS'));
+const specs=[['电源网络',['USB_VBUS_RAW','VBUS_FUSED','VBAT','VSYS','3V3'],{r:220,g:60,b:50,alpha:1}],['音频时钟',['I2S_BCLK','I2S_WS'],{r:60,g:150,b:220,alpha:1}],['桥接负载',['SPK_OUT_P','SPK_OUT_N','MOTOR_OUT_P','MOTOR_OUT_N'],{r:180,g:80,b:180,alpha:1}]];
+for(const[name,nets,color]of specs)if(!JSON.stringify(before.classes).includes(name))created.push(await eda.pcb_Drc.createNetClass(name,nets,color));
+return{before,created,pairs:await eda.pcb_Drc.getAllDifferentialPairs(),classes:await eda.pcb_Drc.getAllNetClasses(),rules:await eda.pcb_Drc.getCurrentRuleConfiguration(),saved:await eda.pcb_Document.save(),zoom:await eda.dmt_EditorControl.zoomToAllPrimitives()};

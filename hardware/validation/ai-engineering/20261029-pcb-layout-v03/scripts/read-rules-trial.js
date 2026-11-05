@@ -1,0 +1,1 @@
+if(identity.uuid!=='183eade16289b6d5')throw Error('Wrong trial PCB');return {identity,rules:await eda.pcb_Drc.getCurrentRuleConfiguration(),source:await eda.sys_FileManager.getDocumentSource(),drc:await eda.pcb_Drc.check(true,false,true)};

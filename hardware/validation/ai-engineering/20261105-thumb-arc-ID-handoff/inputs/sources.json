@@ -1,0 +1,38 @@
+[
+  {
+    "file": "pcb.step",
+    "source": "/Users/linxiansheng/Downloads/3D_01-E24-R7电池直焊-候选勿打板_2026-11-05.step",
+    "sha256": "977e1b1c230ba0a8c6fac940cbd98e6a6f8ed435d92679037e99d384da72c4ff",
+    "bytes": 22479433
+  },
+  {
+    "file": "gerber.zip",
+    "source": "/Users/linxiansheng/Downloads/Gerber_01-E24-R7电池直焊-候选勿打板_2026-11-05.zip",
+    "sha256": "d7b0552c2701e635361ca7823c4cffeb6af5e8ea21669673256e682b0e3cf04a",
+    "bytes": 144805
+  },
+  {
+    "file": "approved.png",
+    "source": "/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/codex-clipboard-cbc51b74-5706-447d-bc9e-ad6d2a83226f.png",
+    "sha256": "a46741513ecfc9c77b2763412dd2e5a63d577370c97f8ecf707198fadfa7067a",
+    "bytes": 1717744
+  },
+  {
+    "file": "switch.step",
+    "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261105-采购物料3D模型/外设-订单SO26110434557/C262419-SKHLAJA010-外形占位.step",
+    "sha256": "1e85128f398fe53f4abb2e634bd22dc693d5a543e94c9b3114675210113e9367",
+    "bytes": 15403
+  },
+  {
+    "file": "motor.step",
+    "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261105-采购物料3D模型/外设-订单SO26110434557/C2682305-LD0832AA-外形占位.step",
+    "sha256": "236ba0e72d3c807ddf66b07c0d22290a8a014009759b6cb0e364766e82323d1f",
+    "bytes": 5656
+  },
+  {
+    "file": "speaker.step",
+    "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261105-采购物料3D模型/外设-订单SO26110434557/C49246984-1510-外形占位.step",
+    "sha256": "6465ebee96e4e37e43eb2115447b92efccae464072785a253b634b8d1c91000b",
+    "bytes": 15416
+  }
+]

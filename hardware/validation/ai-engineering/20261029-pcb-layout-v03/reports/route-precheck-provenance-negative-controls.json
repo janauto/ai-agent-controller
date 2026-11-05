@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "changed_plan",
+      "rejected_before_script_emission": true
+    },
+    {
+      "case": "changed_snapshot",
+      "rejected_before_script_emission": true
+    }
+  ]
+}

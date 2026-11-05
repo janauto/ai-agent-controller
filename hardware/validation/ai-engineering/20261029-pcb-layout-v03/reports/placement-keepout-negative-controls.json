@@ -1,0 +1,8 @@
+{
+  "pass_": true,
+  "native_writes": false,
+  "copper_only_accepts_component_pad": true,
+  "component_region_rejects_same_pad": true,
+  "manufacturer_contact_region_rejects_moved_pad": true,
+  "scope": "Synthetic offline counterexamples; not native PCB acceptance"
+}

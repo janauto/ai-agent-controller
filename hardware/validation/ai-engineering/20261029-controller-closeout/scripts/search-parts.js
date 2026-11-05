@@ -1,0 +1,1 @@
+const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(d?.uuid!=='8c7883d2e7a5118d')throw Error('wrong page');let result={};for(const term of ['TPS63001DRCR','USBLC6-2SC6','1206L050','SKQGABE010','SKQGAFE010']){result[term]=await eda.lib_Device.search(term,undefined,undefined,undefined,8,1);}return result;

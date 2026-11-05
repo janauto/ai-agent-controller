@@ -1,0 +1,1 @@
+const file=await eda.sch_ManufactureData.getNetlistFile('main','JLCEDA');const n=JSON.parse(await file.text());let out={};for(let c of Object.values(n.components)){if(['U2','C1','C2','R1','R2'].includes(c.props.Designator))out[c.props.Designator]=Object.fromEntries(Object.entries(c.pinInfoMap).map(([n,p])=>[n,p.net]));}return out;

@@ -1,0 +1,19 @@
+[
+  "Gerber_TopLayer.GTL",
+  "Gerber_BottomLayer.GBL",
+  "Gerber_TopSilkscreenLayer.GTO",
+  "Gerber_BottomSilkscreenLayer.GBO",
+  "Gerber_TopSolderMaskLayer.GTS",
+  "Gerber_BottomSolderMaskLayer.GBS",
+  "Gerber_TopPasteMaskLayer.GTP",
+  "Gerber_BottomPasteMaskLayer.GBP",
+  "Gerber_TopAssemblyLayer.GTA",
+  "Gerber_BoardOutlineLayer.GKO",
+  "Gerber_DocumentLayer.GDL",
+  "Gerber_DrillDrawingLayer.GDD",
+  "Drill_PTH_Through.DRL",
+  "Drill_NPTH_Through.DRL",
+  "Drill_PTH_Through_Via.DRL",
+  "FlyingProbeTesting.json",
+  "PCB下单必读.txt"
+]

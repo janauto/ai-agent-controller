@@ -1,0 +1,46 @@
+{
+  "kicad": [
+    true,
+    "Skill is valid!"
+  ],
+  "spice": [
+    true,
+    "Skill is valid!"
+  ],
+  "emc": [
+    true,
+    "Skill is valid!"
+  ],
+  "datasheets": [
+    true,
+    "Skill is valid!"
+  ],
+  "bom": [
+    true,
+    "Skill is valid!"
+  ],
+  "digikey": [
+    true,
+    "Skill is valid!"
+  ],
+  "mouser": [
+    true,
+    "Skill is valid!"
+  ],
+  "lcsc": [
+    true,
+    "Skill is valid!"
+  ],
+  "element14": [
+    true,
+    "Skill is valid!"
+  ],
+  "jlcpcb": [
+    true,
+    "Skill is valid!"
+  ],
+  "pcbway": [
+    true,
+    "Skill is valid!"
+  ]
+}

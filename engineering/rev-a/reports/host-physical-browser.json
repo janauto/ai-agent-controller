@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "Real Chromium and C firmware over an injected wire boundary; USB mode UI; no physical USB/BLE or microphone",
+  "checks": [
+    {
+      "name": "hardware mode hides simulated button controls",
+      "status": "PASS"
+    },
+    {
+      "name": "keyboard simulation cannot inject hardware-mode input",
+      "status": "PASS"
+    },
+    {
+      "name": "wire-delivered C button edges open radial",
+      "status": "PASS"
+    },
+    {
+      "name": "real firmware ACK admits special-mode ownership",
+      "status": "PASS"
+    },
+    {
+      "name": "missing USB microphone fails closed without capturing computer microphone",
+      "status": "PASS"
+    },
+    {
+      "name": "cancel reconnect admits fresh input without replay loop",
+      "status": "PASS"
+    },
+    {
+      "name": "fixture remains explicitly nonphysical in status",
+      "status": "PASS"
+    },
+    {
+      "name": "no browser script errors",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "source_sha256": {
+    "host/physical_device.py": "3a2cda1427cba580d880b4926ea7dda7dab71e2d298bdbb12565a89a1e9f65c3",
+    "host/transports.py": "4378ec66edd47b209eac7a3f2cfdcd6283408a63b62492db657933c1cf622b76",
+    "host/server.py": "357a4a8b7c46336de6a19689554753a75f37325af3dd972e2d1ba3ed39f7248a",
+    "host/web/app.js": "2176c5e3d9cc2b20c90238cf57876d2c6856a643625f8083bc050d697722e82c",
+    "host/web/recorder.js": "dc6991ce97899e2ea329be75f5d20d63d998230971f3a9b78a37980806cb0c52",
+    "tests/serve_physical_fixture.py": "ac740019b39fdefd17e5b05bb35799282f6782031295adfdd063b0f502891b04",
+    "tests/host_physical_test.py": "5a06c9f3e2ba419456623e5c00ddd083985858ccf4e4fe06fef1dea0774c7d72"
+  }
+}

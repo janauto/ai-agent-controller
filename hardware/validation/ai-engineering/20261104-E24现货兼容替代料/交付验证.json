@@ -1,0 +1,27 @@
+{
+  "formula_check": {
+    "status": "success",
+    "total_errors": 0,
+    "error_summary": {},
+    "total_formulas": 141
+  },
+  "actual_values": {
+    "2": 203.3,
+    "3": 207.13,
+    "4": 207.09,
+    "5": 138.00552,
+    "6": 6.3,
+    "7": 8.84,
+    "8": 4.42,
+    "9": 4.42,
+    "10": 10.72
+  },
+  "merged_lines": 32,
+  "designators": 61,
+  "native_bom_modified": false,
+  "recalc_method": "macro timeout; local staging LibreOffice conversion succeeded; recalc._report and independent totals passed",
+  "sha256": {
+    "采购成本与现货替代评估.xlsx": "4d1031cd19c911957242e84eb0d0f64bc39a4a37be1a776c39eeb7a93485689a",
+    "重新询价BOM-原型号合并32项.xlsx": "5378660fbe69dc893ae10e2b861aed2191a3d808fcdbe40301022bd5a8c115a9"
+  }
+}

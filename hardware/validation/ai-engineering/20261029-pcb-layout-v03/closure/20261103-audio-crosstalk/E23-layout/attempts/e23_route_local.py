@@ -1,0 +1,114 @@
+import route_audio as a
+import json,math,sys,time
+from pathlib import Path
+from shapely.geometry import Point,LineString,Polygon,box
+from shapely.affinity import rotate,translate,scale
+from shapely.ops import unary_union
+import numpy as np
+from shapely import contains_xy,prepare
+C=a.C;r=json.loads((C/'E23-placement2-readback.json').read_text())['result'];a.r=r
+rows=[tuple(map(json.loads,s.split('||',1)))for s in r['source'].split('|\n')if s.strip()]
+full={'I2S_BCLK','I2S_WS','MIC_DOUT','SPK_DIN','PA_GAIN','AMP_SD','SPK_OUT_P','SPK_OUT_N'}
+local={'22ed9bca2e0a51df','a3426a1c8b5ed8e9','aca81afa01bdd7ca','5409956edabb306a','957d8e444f1421e7','68808fb2eca6de4a','ce2890a38d724d63','3009a6643034436f','fb8760b71d943e13','6a077678731971f8','81ede8378973417c'}
+remove={};obs=[];pads=[]
+for h,b in rows:
+ t=h['type'];n=b.get('netName','');id=h.get('id')
+ if t not in ['LINE','VIA']:continue
+ g=LineString([(b['startX']*.0254,b['startY']*.0254),(b['endX']*.0254,b['endY']*.0254)]).buffer(b['width']*.0254/2)if t=='LINE'else Point(b['centerX']*.0254,b['centerY']*.0254).buffer(b['viaDiameter']*.0254/2)
+ ls={b['layerId']}if t=='LINE'else{1,2}
+ why=None
+ if n in full:why='affected audio/control network'
+ if id in local:why='local old power/control segment'
+ if n=='VSYS' and g.intersects(box(2,37,10,50)):why='old amplifier supply branch'
+ if n=='GND' and t=='LINE' and ls=={1} and (g.intersects(box(4,38,11.6,51)) or g.intersects(box(2.2,66.5,6.8,72))):why='old amplifier/microphone ground branch'
+ if why:remove[id]={'type':t,'net':n,'reason':why};continue
+ obs.append((n,ls,g,id))
+for ref,pp in r['pins'].items():
+ for p in pp:
+  ap=p['pad'];typ=ap[0]
+  if typ=='POLYGON':g=a.pathpoly(ap[1])
+  else:
+   w,hh=ap[1]*.0254,ap[2]*.0254;g=box(-w/2,-hh/2,w/2,hh/2)
+   if typ in ['ELLIPSE','ROUND']:g=scale(Point(0,0).buffer(1),w/2,hh/2)
+   if typ=='OVAL':g=LineString([(-max(w-hh,0)/2,-max(hh-w,0)/2),(max(w-hh,0)/2,max(hh-w,0)/2)]).buffer(min(w,hh)/2)
+   g=translate(rotate(g,p['rotation'],origin=(0,0)),p['x']*.0254,p['y']*.0254)
+  row=(p['net'],{1,2}if p['layer']==12 else {p['layer']},g,ref+'.'+p['padNumber']);obs.append(row);pads.append(row)
+# Remove old copper that conflicts with moved pads, retaining exact IDs/reasons.
+fixed=[]
+for n,ls,g,id in obs:
+ if '.' not in id and any(n!=pn and ls.intersection(pl) and g.distance(pg)<.152 for pn,pl,pg,pi in pads):
+  remove[id]={'type':'LINE_OR_VIA','net':n,'reason':'existing copper collides with newly placed pad'}
+ else:fixed.append((n,ls,g,id))
+a.obs=obs=fixed;a.new=[];a.special=[]
+# Keep true mechanical regions. No new native rule and no artificial USB region is applied to CAD.
+for h,b in rows:
+ if h['type']=='REGION'and 'TRACK'in b.get('prohibitType',[]):
+  for path in b['path']:a.special.append(({1,2}if b['layerId']==12 else{b['layerId']},a.pathpoly(path)))
+for xy in [(12,72.5),(5,14.5),(19,14.5)]:a.special.append(({1,2},Point(*xy).buffer(2.5)))
+# Project copper separation goal; engineering screening, not vendor or native DRC rule.
+for n,ls,g,id in obs:
+ if n.startswith('USB_D'):a.special.append(({1,2},g.buffer(.35)))
+# Acoustic drill keepout, same center after rotation. Native footprint hole radius0.2mm.
+a.special.append(({1,2},Point(4.71032332,68.50001286).buffer(.3524)))
+base_masks=a.masks
+# No new via copper within0.10mm of any component pad (handwork criterion).
+def masks(n):
+ b,v=base_masks(n);g=unary_union([g.buffer(.35)for nn,ll,g,id in pads]);prepare(g);v|=contains_xy(g,a.X,a.Y);return b,v
+a.masks=masks
+failed=[];done=[]
+def attempt(n,ref1,p1,ref2,p2,width=.16):
+ assert next(p['net']for p in r['pins'][ref1]if p['padNumber']==str(p1))==n,(n,ref1,p1)
+ assert next(p['net']for p in r['pins'][ref2]if p['padNumber']==str(p2))==n,(n,ref2,p2)
+ a.width=width
+ try:a.route(n,a.pad(ref1,p1),a.pad(ref2,p2));done.append([n,ref1,p1,ref2,p2])
+ except RuntimeError as e:failed.append({'net':n,'from':[ref1,p1],'to':[ref2,p2],'error':str(e)});print('FAIL',e,flush=True)
+def xy(n,p,q,l1=1,l2=1,width=.16):
+ a.width=width
+ try:a.route(n,p,q,l1,l2);done.append([n,p,q])
+ except RuntimeError as e:failed.append({'net':n,'from':p,'to':q,'error':str(e)});print('FAIL',e,flush=True)
+def preset_line(net,layer,points,w=.16):
+ g=LineString(points).buffer(w/2)
+ bad=[(id,n,round(g.distance(gg),4))for n,ll,gg,id in obs if n!=net and layer in ll and g.distance(gg)<.152]
+ if bad:raise RuntimeError(('invalid preset line',net,bad))
+ a.new.append({'type':'line','net':net,'layers':[layer],'points':points,'width':w})
+def preset_via(net,pt):
+ g=Point(*pt).buffer(.25)
+ bad=[(id,n,round(g.distance(gg),4))for n,ll,gg,id in obs if n!=net and g.distance(gg)<.152]
+ if bad:raise RuntimeError(('invalid preset via',net,pt,bad))
+ near=[id for n,ll,gg,id in pads if g.distance(gg)<.1]
+ if near:raise RuntimeError(('via near pad',net,pt,near))
+ a.new.append({'type':'via','net':net,'layers':[1,2],'points':[pt],'diameter':.5})
+for net,pin in [('I2S_BCLK',4),('I2S_WS',5),('MIC_DOUT',6),('SPK_DIN',7)]:
+ p=a.pad('U1',pin);v=(4.75 if pin!=7 else 4.95,p[1]);preset_line(net,1,[p,v]);preset_via(net,v)
+# Reserve audio escapes before thick supply trunks can close channels.
+attempt('AMP_SD','R20',2,'U4',4)
+attempt('PA_GAIN','R5',2,'U4',2)
+attempt('SPK_OUT_N','U4',10,'J3',2,.25)
+attempt('SPK_OUT_P','U4',9,'J3',1,.25)
+attempt('MIC_DOUT','U3',6,'R3',1)
+attempt('MIC_DOUT','U1',6,'U3',6)
+attempt('I2S_WS','U1',5,'U3',1)
+attempt('I2S_BCLK','U1',4,'U3',4)
+attempt('I2S_WS','U3',1,'U4',14)
+attempt('I2S_BCLK','U3',4,'U4',16)
+attempt('SPK_DIN','U1',7,'U4',1)
+attempt('AMP_EN','U1',9,'R20',1)
+xy('3V3',(8.8,53.8),(10.1,45.1),width=.4)
+xy('I2C_SCL',(4.4,45.15),(4.4,53.8))
+attempt('VSYS','U4',7,'U4',8,.2)
+attempt('VSYS','U4',7,'C14',1,.25)
+attempt('VSYS','C14',1,'C15',1,.4)
+xy('VSYS',a.pad('C14',1),(8,58.4),width=.4)
+attempt('VSYS','C14',1,'R5',1,.25)
+attempt('3V3','U3',5,'C3',1,.25)
+attempt('3V3','C3',1,'C19',1,.3)
+# Ground tying follows signal placement, pours independently rebuilt and verified natively.
+for pin in [3,11,15]:attempt('GND','U4',pin,'U4',17,.2)
+# Nearby existing stitching vias remain candidate target; exact all-ground connectivity is native pour validation.
+for ref,pn,q in [('U4',17,(8.25,50.2)),('C14',2,(8.8,42.9)),('C15',2,(11.35,42.9)),('U3',2,(6.5,68.7)),('C3',2,(3,62.5)),('R3',2,(9.5,67.3))]:
+ if ref!='C15':
+  try:preset_via('GND',q)
+  except RuntimeError as e:failed.append({'ground_via_rejected':str(e)});continue
+ xy('GND',a.pad(ref,pn),q,width=.25)
+result={'source':'E23-placement2-readback.json','remove':remove,'routes':a.new,'completed':done,'failed':failed,'native_applied':False,'native_drc':'NOT_RUN','usb_screening_clearance_mm':.35}
+(C/'E23-route-local-v4-plan.json').write_text(json.dumps(result,ensure_ascii=False,indent=2,default=int));print('SUMMARY',len(done),'done',len(failed),'failed',len(remove),'removed',flush=True)

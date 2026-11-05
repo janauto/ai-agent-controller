@@ -1,0 +1,2 @@
+https://prodocs.lceda.cn/cn/api/reference/pro-api.ipcb_autoroutingprops.html
+Home > IPCB_AutoRoutingProps IPCB_AutoRoutingProps interface ​ 自动布线入参 签名 ​ typescript interface IPCB_AutoRoutingProps 1 属性 ​ 属性名 修饰符 类型 描述 cornerStyle? EPCB_AutoRoutingCornerStyle （可选） 布线拐角风格 existingPrimitiveMode? EPCB_AutoRoutingExistingPrimitiveMode （可选） 已有导线/过孔的处理方式 ignoreNets? Array<string> （可选） 忽略网络 layers? Array< TPCB_LayersOfCopper > （可选） 布线图层 optimization? EPCB_AutoRoutingOptimization （可选） 效果优先级 RoutingNets? 'selected' | 'selectedComponents' | Array<string> （可选） 布线网络

@@ -1,0 +1,77 @@
+{
+ "outer_size_mm": [
+  55.7,
+  126.2,
+  44.7
+ ],
+ "parts": {
+  "white": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 9489.0
+  },
+  "grey": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 9466.8
+  },
+  "key_L": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 1029.3
+  },
+  "key_R": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 523.0
+  },
+  "key_VOICE": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 284.7
+  },
+  "key_DRAW": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 254.9
+  }
+ },
+ "mold_check": {
+  "白壳主型腔": {
+   "samples": 2599,
+   "undercut_pct(n·d<-0.02)": 3.42,
+   "draft_lt_1deg_pct": 60.02,
+   "draft_lt_3deg_pct": 60.64,
+   "min_n_dot_d": -0.865
+  },
+  "灰壳主型腔(正后)": {
+   "samples": 2439,
+   "undercut_pct(n·d<-0.02)": 0.0,
+   "draft_lt_1deg_pct": 51.33,
+   "draft_lt_3deg_pct": 52.44,
+   "min_n_dot_d": -0.0
+  },
+  "灰壳滑块": {
+   "samples": 1027,
+   "undercut_pct(n·d<-0.02)": 0.0,
+   "draft_lt_1deg_pct": 11.39,
+   "draft_lt_3deg_pct": 11.39,
+   "min_n_dot_d": -0.0
+  }
+ },
+ "pulls": {
+  "white": [
+   -0.94,
+   0.0,
+   0.342
+  ],
+  "cap": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "grey_main_deg": -90.0,
+  "grey_slide_deg": 42.0
+ },
+ "board_envelope_ok": true
+}

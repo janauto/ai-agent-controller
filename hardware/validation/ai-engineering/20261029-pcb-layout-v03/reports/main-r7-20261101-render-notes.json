@@ -1,0 +1,38 @@
+{
+  "scope": "Derived illustration only; no native Gerber modifications; not a DFM check",
+  "sampled_contour_repairs": [
+    {
+      "reason": "Ring Self-intersection[1.75563 3.12251]",
+      "bounds": [
+        0.40414,
+        0.40414,
+        23.59586,
+        41.62482
+      ],
+      "before_area": 613.6491736270001,
+      "after_area": 613.649173627
+    },
+    {
+      "reason": "Self-intersection[20.44186 68.1]",
+      "bounds": [
+        18.8265,
+        65.96475,
+        22.36186,
+        70.34224
+      ],
+      "before_area": 7.275544596650025,
+      "after_area": 7.275544596650025
+    },
+    {
+      "reason": "Self-intersection[2.39586 14.5]",
+      "bounds": [
+        0.40414,
+        0.40414,
+        23.59586,
+        94.09586
+      ],
+      "before_area": 680.5302677580497,
+      "after_area": 680.5302677580502
+    }
+  ]
+}

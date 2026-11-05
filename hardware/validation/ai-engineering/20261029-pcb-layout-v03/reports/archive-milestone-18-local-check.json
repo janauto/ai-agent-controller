@@ -1,0 +1,32 @@
+{
+  "local_links_checked": 61,
+  "missing_links": [],
+  "native_main_counts": {
+    "PRIMITIVE": 53,
+    "CANVAS": 1,
+    "LAYER": 262,
+    "LAYER_PHYS": 13,
+    "ACTIVE_LAYER": 1,
+    "RULE_TEMPLATE": 1,
+    "RULE": 16,
+    "SILK_OPTS": 2,
+    "D3_ATTRIBUTE": 1,
+    "PREFERENCE": 1,
+    "PANELIZE": 1,
+    "NET": 35,
+    "PAD_NET": 274,
+    "COMPONENT": 56,
+    "ATTR": 168,
+    "RULE_SELECTOR": 15,
+    "META": 1,
+    "POLY": 1,
+    "PAD": 3,
+    "REGION": 9,
+    "ELE_PLACEHOLDER": 11,
+    "LINE": 184,
+    "VIA": 25,
+    "POUR": 1,
+    "POURED": 1
+  },
+  "zip_integrity": true
+}

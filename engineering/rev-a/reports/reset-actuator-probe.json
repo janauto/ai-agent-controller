@@ -1,0 +1,29 @@
+{
+  "stop_assembly_overlap_mm3": 2.1627094057548018,
+  "checks": [
+    {
+      "travel_mm": 0,
+      "rigid_part_overlap_mm3": 0.0,
+      "hard_stop_overlap_mm3": 0.0,
+      "full_assembly_overlap_mm3": 0.0
+    },
+    {
+      "travel_mm": 0.25,
+      "rigid_part_overlap_mm3": 0.0,
+      "hard_stop_overlap_mm3": 0.0,
+      "full_assembly_overlap_mm3": 0.5337434194152408
+    },
+    {
+      "travel_mm": 0.5,
+      "rigid_part_overlap_mm3": 0.6149666610728163,
+      "hard_stop_overlap_mm3": 0.0,
+      "full_assembly_overlap_mm3": 1.7727488370484041
+    },
+    {
+      "travel_mm": 0.51,
+      "rigid_part_overlap_mm3": 0.6573781618939308,
+      "hard_stop_overlap_mm3": 0.04241150082346187,
+      "full_assembly_overlap_mm3": 1.8260791686675892
+    }
+  ]
+}

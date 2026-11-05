@@ -1,0 +1,202 @@
+{
+  "type": "result",
+  "id": "846b8e88-b4bd-4f7d-89d5-46e4d730f49c",
+  "result": {
+    "doc": {
+      "documentType": 1,
+      "uuid": "d36a3bcd3c6c7cf0",
+      "tabId": "d36a3bcd3c6c7cf0@da0f3deddf6b4ffa81a00b0b085918dd",
+      "parentProjectUuid": "da0f3deddf6b4ffa81a00b0b085918dd"
+    },
+    "components": [
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "a1b30cab278591f7",
+        "componentType": "sheet",
+        "x": 0,
+        "y": 0,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "829ed1a3bd2cacab",
+          "name": "Sheet-Symbol_A0"
+        },
+        "symbol": {
+          "uuid": "66f9c0e391673e3e",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Sheet-Symbol_A0"
+        },
+        "footprint": {
+          "uuid": ""
+        },
+        "name": "",
+        "otherProperty": {
+          "Company": "嘉立创EDA",
+          "Drawed": "",
+          "Reviewed": "",
+          "Version": "V1.0",
+          "Page Size": "A0",
+          "@Project Name": "AI控制器",
+          "@Page Count": "1",
+          "@Update Date": "2026-10-28",
+          "@Create Date": "2026-10-28",
+          "@Schematic Name": "Schematic2",
+          "Part Number": "",
+          "@Page No": "1",
+          "@Page Name": "P1",
+          "Description": ""
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "eaa1845415dac217",
+        "componentType": "part",
+        "x": 300,
+        "y": 300,
+        "subPartName": "ESP32-S3-WROOM-1(N8R8).1",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "b519fc346687d3ac",
+          "name": "ESP32-S3-WROOM-1-N8R8"
+        },
+        "symbol": {
+          "uuid": "12cc0f6ff60ed269",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "ESP32-S3-WROOM-1(N8R8)"
+        },
+        "footprint": {
+          "uuid": "89e54ab0c306cde0",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "WIRELM-SMD_ESP32-S3-WROOM-1"
+        },
+        "designator": "U1",
+        "name": "={Value}",
+        "uniqueId": "gge1",
+        "manufacturer": "ESPRESSIF(乐鑫)",
+        "manufacturerId": "ESP32-S3-WROOM-1-N8R8",
+        "supplier": "LCSC",
+        "supplierId": "C2913201",
+        "otherProperty": {
+          "PCB Layer": "Default",
+          "LCSC Part Name": "不带固件 2.4GHz Wi-Fi (802.11b/g/n) + 蓝牙 5 (LE) 模组",
+          "Supplier Footprint": "SMD,25.5x18mm",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/ESP32-S3-WROOM-1-N8R8/3198299.html",
+          "Utilized IC / Part": "ESP32-S3R8",
+          "Wireless Standard": "Bluetooth5.0",
+          "Interface Type": "I2C；GPIO；UART；SPI；USB；I2S",
+          "Value": "2.4GHz",
+          "Antenna Type": "板载PCB天线",
+          "Output Power": "20.5dBm",
+          "Voltage - Supply": "3V~3.6V",
+          "Receive  Current": "97mA",
+          "Send  Current": "330mA",
+          "Sensitivity": "-104.5dBm",
+          "Operating Temperature": "-40℃~+65℃",
+          "Description": "核心芯片:ESP32-S3R8;频率:2.4GHz;天线形式:板载PCB天线;发射功率:20.5dBm;接收灵敏度:-104.5dBm;"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "0aec6c7191ecf0fb",
+        "componentType": "netflag",
+        "x": 170,
+        "y": 370,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "TEST_3V3",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "1e5995a8e2735664",
+          "name": "Power-5V"
+        },
+        "symbol": {
+          "uuid": "63b1893cdee0c427",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Power-5V"
+        },
+        "name": "TEST_3V3",
+        "otherProperty": {
+          "Global Net Name": "TEST_3V3",
+          "Relevance": "[]",
+          "Description": "Power-5V"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "de0df7909e76dee9",
+        "componentType": "netport",
+        "x": 170,
+        "y": 350,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "TEST_SIG",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "9dc8bcfdbab94dd4",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "4968bd8388064046",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "TEST_SIG",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      },
+      {
+        "async": true,
+        "primitiveType": "Component",
+        "primitiveId": "04a4c141be3d3aec",
+        "componentType": "netport",
+        "x": 170,
+        "y": 340,
+        "subPartName": "pid8a0e77bacb214e",
+        "rotation": 0,
+        "mirror": false,
+        "addIntoBom": true,
+        "addIntoPcb": true,
+        "net": "TEST_SIG",
+        "component": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "uuid": "9dc8bcfdbab94dd4",
+          "name": "Netport-BI"
+        },
+        "symbol": {
+          "uuid": "4968bd8388064046",
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "Netport-BI"
+        },
+        "name": "TEST_SIG",
+        "otherProperty": {
+          "Relevance": "",
+          "Description": "Netport-BI"
+        }
+      }
+    ]
+  },
+  "timestamp": 1793204654375
+}

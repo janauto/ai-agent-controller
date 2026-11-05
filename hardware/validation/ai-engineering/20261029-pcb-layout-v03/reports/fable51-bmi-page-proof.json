@@ -1,0 +1,18 @@
+{
+  "pdf_sha256": "f68ce3c74f011a80bbe4b0279c4abe9609a71a5dcda75a951381d77112e005fb",
+  "pages": [
+    {
+      "pdf_page_1_based": 135,
+      "printed_header": "Bosch Sensortec | BMI270 Datasheet                                                                                                       135 | 150",
+      "table_22_present": true,
+      "sha256": "121a288f602702687dc5e996c3ff6f13cb8c68c91b36259c7e906ccc20603295"
+    },
+    {
+      "pdf_page_1_based": 136,
+      "printed_header": "Bosch Sensortec | BMI270 Datasheet                                                                                                                        136 | 150",
+      "table_22_present": false,
+      "sha256": "0d1f5a8b957bc46236de7c28f1500a7d2613f1a7f3abe8879d0f7162cfffd10c"
+    }
+  ],
+  "conclusion": "Table22 is page135; Fable closure footer/header inference was incorrect."
+}

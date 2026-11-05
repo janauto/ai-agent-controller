@@ -1,0 +1,73 @@
+{
+  "scope": "existing source geometry and hash verification; NOT new shell fit verification",
+  "source_unchanged": {
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/manufacturing/20261103-main-r9-e20c-bare-prototype/PACK-V03-R9E20C-2L-FAB-CAM.zip": true,
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/manufacturing/20261103-main-r9-e20c-bare-prototype/02-assembly/CPL-ALL-NATIVE-UTF8.csv": true,
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/mechanical-r2/layout-v03.json": true
+  },
+  "outline_vertices_mm": [
+    [
+      2.0,
+      0.0
+    ],
+    [
+      0.0,
+      9.5
+    ],
+    [
+      0.0,
+      94.5
+    ],
+    [
+      24.0,
+      94.5
+    ],
+    [
+      24.0,
+      9.5
+    ],
+    [
+      22.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ]
+  ],
+  "width_mm": 24.0,
+  "height_mm": 94.5,
+  "mounting_hole_centres_mm": [
+    [
+      5.0,
+      14.5
+    ],
+    [
+      19.0,
+      14.5
+    ],
+    [
+      12.0,
+      72.5
+    ]
+  ],
+  "mounting_hole_diameter_mm": 2.2,
+  "board_thickness_mm": {
+    "value": 1.2,
+    "source": "release README and PCB-R2 JSON; Gerber outline does not establish thickness"
+  },
+  "usb_reference": {
+    "designator": "J1",
+    "xy_mm": [
+      12,
+      5.1
+    ],
+    "layer": "B",
+    "rotation_deg": 180,
+    "source": "E20C native CPL"
+  },
+  "physical_fit_verified": false,
+  "native_cad_modified": false,
+  "image_generation": "built-in image_gen, two iterations",
+  "image_is_same_cad_projection": false
+}

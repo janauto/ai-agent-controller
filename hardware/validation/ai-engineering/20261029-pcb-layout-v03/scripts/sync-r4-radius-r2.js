@@ -1,0 +1,6 @@
+const mapping={"17b831073f1f6e75": {"uuid": "8a56f9ba59db6df1", "name": "PACK_V03_DRV2605L_DGS_R2", "source": ""}, "27e06979d061f6e8": {"uuid": "585aaa85e41104e5", "name": "PACK_V03_TPS63001_DRC_R2", "source": ""}};
+if(identity.uuid!=='f23f330afa40ba2e')throw Error('Wrong R4');
+for(const id of Object.keys(mapping)){const c=await eda.sch_PrimitiveComponent.get(id);const fp=JSON.parse(JSON.stringify(c)).footprint;if(!fp||!["6d4f95e9ff991ae3", "e25c6ee053043d71"].includes(fp.uuid))throw Error('Current power IC footprint drift');}
+const before=await eda.sys_FileManager.getDocumentSource();let count=0;
+const updated=before.split('\n').map(line=>{if(!line.includes('||'))return line;const [h0,b0]=line.split('||'),h=JSON.parse(h0),b=JSON.parse(b0.replace(/\|$/,''));if(h.type==='COMPONENT'&&mapping[h.id]){const old=JSON.parse(b.attrs.FootprintName);if(old&&!["6d4f95e9ff991ae3", "e25c6ee053043d71"].includes(old.uuid))throw Error('Unexpected R4 old power IC footprint');b.attrs.FootprintName=JSON.stringify(mapping[h.id]);count++;return h0+'||'+JSON.stringify(b)+'|';}return line;}).join('\n');
+if(count!==2)throw Error('Expected 2 IC components');if(!await eda.sys_FileManager.setDocumentSource(updated))throw Error('Source update failed');await eda.sch_Document.save();return {identity,before,count,mapping,restore:'21-power-footprints-R4-PCB-sync.epro2'};

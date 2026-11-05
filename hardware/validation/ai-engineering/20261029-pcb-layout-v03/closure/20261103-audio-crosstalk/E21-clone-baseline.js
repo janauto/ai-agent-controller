@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='4300396265414fefbdf471330479f17a')throw Error('wrong project');await eda.dmt_EditorControl.openDocument('fee77b071a08564b');return{identity:await eda.dmt_SelectControl.getCurrentDocumentInfo(),source:await eda.sys_FileManager.getDocumentSource(),drc:await eda.pcb_Drc.check(true,false,true)};

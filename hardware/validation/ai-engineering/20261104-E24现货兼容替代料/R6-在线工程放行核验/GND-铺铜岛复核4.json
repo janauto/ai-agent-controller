@@ -1,0 +1,22 @@
+{
+  "source": "E24-R6-C4-reopen.json",
+  "remove": [],
+  "routes": [
+    {
+      "type": "via",
+      "net": "GND",
+      "layers": [
+        1,
+        2
+      ],
+      "points": [
+        [
+          11.65,
+          58.95
+        ]
+      ],
+      "diameter": 0.5
+    }
+  ],
+  "native_applied": false
+}

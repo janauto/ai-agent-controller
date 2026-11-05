@@ -1,0 +1,89 @@
+{
+ "outer_size_mm": [
+  55.7,
+  126.2,
+  44.7
+ ],
+ "parts": {
+  "cap": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 2487.1
+  },
+  "white": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 6883.3
+  },
+  "grey": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 9381.6
+  },
+  "key_L": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 1029.3
+  },
+  "key_R": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 523.0
+  },
+  "key_VOICE": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 285.4
+  },
+  "key_DRAW": {
+   "valid": true,
+   "solids": 1,
+   "volume_mm3": 256.1
+  }
+ },
+ "mold_check": {
+  "头帽 +Y": {
+   "samples": 2432,
+   "undercut_pct(n·d<-0.02)": 0.99,
+   "draft_lt_1deg_pct": 1.44,
+   "draft_lt_3deg_pct": 2.14,
+   "min_n_dot_d": -0.195
+  },
+  "白壳主型腔": {
+   "samples": 1868,
+   "undercut_pct(n·d<-0.02)": 0.0,
+   "draft_lt_1deg_pct": 27.68,
+   "draft_lt_3deg_pct": 28.48,
+   "min_n_dot_d": -0.0
+  },
+  "灰壳主型腔(正后)": {
+   "samples": 1651,
+   "undercut_pct(n·d<-0.02)": 0.0,
+   "draft_lt_1deg_pct": 19.75,
+   "draft_lt_3deg_pct": 22.05,
+   "min_n_dot_d": 0.0
+  },
+  "灰壳滑块": {
+   "samples": 1559,
+   "undercut_pct(n·d<-0.02)": 0.0,
+   "draft_lt_1deg_pct": 12.44,
+   "draft_lt_3deg_pct": 12.44,
+   "min_n_dot_d": -0.0
+  }
+ },
+ "pulls": {
+  "white": [
+   -0.94,
+   0.0,
+   0.342
+  ],
+  "cap": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "grey_main_deg": -90.0,
+  "grey_slide_deg": 42.0
+ },
+ "board_envelope_ok": true
+}

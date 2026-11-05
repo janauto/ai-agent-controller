@@ -1,0 +1,18 @@
+{
+  "status": "NOMINAL_STATIC_AND_KEY_SWEEP_PASS",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN05.FCStd",
+  "sha256": "52de2d409349257b6849ab92f1ea8d078b27bd312ed607740c11de043196d924",
+  "parts": 48,
+  "invalid": [],
+  "static": {
+    "candidate_pairs": 187,
+    "collisions": []
+  },
+  "key_sweeps": {
+    "method": "Exact parallel primitive sweeps; curved front caps use native height-field band with underside translated by thickness plus 0.55 mm. Simultaneous key sweeps included.",
+    "switch_interface": "Only centered actuator compression cylinder is treated as moving; all guide, fastener, board, shell and other module solids checked",
+    "collisions": []
+  },
+  "scope": "Nominal rigid geometry only. Does not prove printed tolerance, friction, return force, switch overtravel or RF performance.",
+  "elapsed_s": 1381.283753333002
+}

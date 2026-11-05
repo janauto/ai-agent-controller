@@ -1,0 +1,20 @@
+{
+  "unmodified_noncontrol_primitives": 101,
+  "removed_control_primitives": 131,
+  "components_and_pad_nets_preserved": true,
+  "control_nets_currently_unrouted": [
+    "BOOT_N",
+    "CHG_INT",
+    "I2C_SCL",
+    "I2C_SDA",
+    "IMU_INT",
+    "MCU_EN"
+  ],
+  "lines": 117,
+  "vias": 24,
+  "native_drc_record_counts": {
+    "Connection Error": 159,
+    "No Connection": 159
+  },
+  "pass_for_declared_change": true
+}

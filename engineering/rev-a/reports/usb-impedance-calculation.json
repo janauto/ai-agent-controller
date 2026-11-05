@@ -1,0 +1,245 @@
+{
+  "status": "DESIGN_CALCULATION_ONLY_NATIVE_LAYOUT_PENDING",
+  "engine": "Unmodified official KiCad 10.0.0 COUPLED_MICROSTRIP and MICROSTRIP C++",
+  "source": "https://gitlab.com/kicad/code/kicad/-/tree/10.0.0/common/transline_calculations",
+  "source_manifest": "reference/kicad-10.0.0-transline/provenance.json",
+  "wrapper": "tools/impedance_kicad.cpp",
+  "binary_sha256": "2d0ac36a146d16ae99078e16d44accb2319a49ba303b47de30a23af1d39dda5f",
+  "nominal": [
+    {
+      "width_mm": 0.19,
+      "gap_mm": 0.16,
+      "dielectric_mm": 0.1,
+      "er": 4.3,
+      "frequency_hz": 12000000.0,
+      "zdiff_quasistatic_ohm": 90.83794917,
+      "zdiff_frequency_ohm": 90.83716636,
+      "zeven_frequency_ohm": 55.77693467
+    },
+    {
+      "width_mm": 0.19,
+      "gap_mm": 0.16,
+      "dielectric_mm": 0.1,
+      "er": 4.3,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 90.83794917,
+      "zdiff_frequency_ohm": 90.83146293,
+      "zeven_frequency_ohm": 55.77691103
+    },
+    {
+      "width_mm": 0.19,
+      "gap_mm": 0.16,
+      "dielectric_mm": 0.1,
+      "er": 4.3,
+      "frequency_hz": 1000000000.0,
+      "zdiff_quasistatic_ohm": 90.83794917,
+      "zdiff_frequency_ohm": 90.77691495,
+      "zeven_frequency_ohm": 55.77603792
+    }
+  ],
+  "illustrative_tolerance_corners": [
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.09,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 91.41018319,
+      "zdiff_frequency_ohm": 91.40443335,
+      "zeven_frequency_ohm": 56.26232725
+    },
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.09,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 87.75370912,
+      "zdiff_frequency_ohm": 87.74792434,
+      "zeven_frequency_ohm": 53.91786363
+    },
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.11,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 99.90405077,
+      "zdiff_frequency_ohm": 99.89718399,
+      "zeven_frequency_ohm": 64.61589305
+    },
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.11,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 95.96353427,
+      "zdiff_frequency_ohm": 95.95662353,
+      "zeven_frequency_ohm": 61.93486209
+    },
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.09,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 93.2168245,
+      "zdiff_frequency_ohm": 93.2100938,
+      "zeven_frequency_ohm": 55.42418537
+    },
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.09,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 89.4731391,
+      "zdiff_frequency_ohm": 89.46636746,
+      "zeven_frequency_ohm": 53.11898714
+    },
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.11,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 102.31954391,
+      "zdiff_frequency_ohm": 102.31150661,
+      "zeven_frequency_ohm": 63.50734937
+    },
+    {
+      "width_mm": 0.175,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.11,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 98.26598235,
+      "zdiff_frequency_ohm": 98.25789353,
+      "zeven_frequency_ohm": 60.87607623
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.09,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 83.40390632,
+      "zdiff_frequency_ohm": 83.39885302,
+      "zeven_frequency_ohm": 50.7372023
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.09,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 80.04477953,
+      "zdiff_frequency_ohm": 80.03969683,
+      "zeven_frequency_ohm": 48.61035391
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.11,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 91.81335297,
+      "zdiff_frequency_ohm": 91.80722282,
+      "zeven_frequency_ohm": 58.55132526
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.145,
+      "dielectric_mm": 0.11,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 88.16726419,
+      "zdiff_frequency_ohm": 88.16109633,
+      "zeven_frequency_ohm": 56.1076184
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.09,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 84.93110236,
+      "zdiff_frequency_ohm": 84.9251871,
+      "zeven_frequency_ohm": 50.0416759
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.09,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 81.49758991,
+      "zdiff_frequency_ohm": 81.49164021,
+      "zeven_frequency_ohm": 47.94774086
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.11,
+      "er": 4.1,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 93.87895573,
+      "zdiff_frequency_ohm": 93.87178065,
+      "zeven_frequency_ohm": 57.6227509
+    },
+    {
+      "width_mm": 0.205,
+      "gap_mm": 0.175,
+      "dielectric_mm": 0.11,
+      "er": 4.5,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 90.13527762,
+      "zdiff_frequency_ohm": 90.12805834,
+      "zeven_frequency_ohm": 55.22110513
+    }
+  ],
+  "corner_range_ohm": [
+    80.03969683,
+    102.31150661
+  ],
+  "limitations": [
+    "Uncoated coupled microstrip formula; not a field-solver or physical TDR result.",
+    "FR4 er=4.3 and 0.10 mm dielectric are specified design targets, not measured supplier stackup.",
+    "Fabricator must confirm 90 ohm differential +/-10 percent with final material, mask, etch compensation and coupons.",
+    "Pads, vias, solder transitions and harness discontinuities are not included.",
+    "Nearby coplanar pours and finite reference-plane edges are outside this calculation; complete-channel impedance requires fabricator field-solver review and TDR."
+  ],
+  "daughter_illustrative_geometry": [
+    {
+      "width_mm": 0.23,
+      "gap_mm": 0.27,
+      "dielectric_mm": 0.1,
+      "er": 4.3,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 85.03649075,
+      "zdiff_frequency_ohm": 85.02788353,
+      "zeven_frequency_ohm": 47.56801873
+    },
+    {
+      "width_mm": 0.23,
+      "gap_mm": 0.47,
+      "dielectric_mm": 0.1,
+      "er": 4.3,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 87.67889107,
+      "zdiff_frequency_ohm": 87.66518408,
+      "zeven_frequency_ohm": 46.52884815
+    },
+    {
+      "width_mm": 0.23,
+      "gap_mm": 2.0,
+      "dielectric_mm": 0.1,
+      "er": 4.3,
+      "frequency_hz": 100000000.0,
+      "zdiff_quasistatic_ohm": 89.36525797,
+      "zdiff_frequency_ohm": 89.31953728,
+      "zeven_frequency_ohm": 45.56299757
+    }
+  ]
+}

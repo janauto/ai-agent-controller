@@ -1,0 +1,184 @@
+{
+  "components": [
+    {
+      "lcsc": 2836438,
+      "mfr": "RVT22UF50V67RV0028",
+      "package": "SMD,D6.3xL5.4mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+105℃ 2000hrs@105℃ 22uF 43mA@120Hz 5.4mm 50V 6.3mm ±20% SMD,D6.3xL5.4mm Aluminum Electrolytic Capacitors - SMD ROHS",
+      "stock": 134505,
+      "price": 0.0404
+    },
+    {
+      "lcsc": 40955,
+      "mfr": "920-C52A2021S10114",
+      "package": "SMD",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-30℃~+80℃ 1 1.8A 5.64mm 5P Female Micro-B Surface Mount, Right Angle USB 2.0 SMD USB Connectors ROHS",
+      "stock": 11012,
+      "price": 0.0677
+    },
+    {
+      "lcsc": 2849261,
+      "mfr": "PTFR0805B51K0P9",
+      "package": "0805",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+155℃ 130mW 150V 51kΩ Thin Film Resistor ±0.1% ±25ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+      "stock": 4186,
+      "price": 0.1658
+    },
+    {
+      "lcsc": 2845687,
+      "mfr": "HC-XH-6AWT",
+      "package": "SMD,P=2.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 10.5mm 1x6P 2.5mm 20mm 250V 3A 6 6.1mm 6P Auxiliary Solder Pin Brass Surface Mount, Right Angle Tin UL94V-0 XH SMD,P=2.5mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 2063,
+      "price": 0.1675
+    },
+    {
+      "lcsc": 238342,
+      "mfr": "EGT107M1JG1BRR",
+      "package": "插件,D10xL12.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-45℃~+105℃ 100uF 10mm 12.5mm 5mm 63V 7000hrs@105℃ ±20% 插件,D10xL12.5mm Aluminum Electrolytic Capacitors - Leaded ROHS",
+      "stock": 2007,
+      "price": 0.0929
+    },
+    {
+      "lcsc": 42407981,
+      "mfr": "FPC0.5-WSX11-12P211-H20",
+      "package": "SMD,P=0.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "SMD,P=0.5mm,卧贴 FFC, FPC (Flat Flexible) Connector Assemblies ROHS",
+      "stock": 1935,
+      "price": 0.1221
+    },
+    {
+      "lcsc": 2927026,
+      "mfr": "USB-TYPE-C-006",
+      "package": "SMD",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 1443,
+      "price": 0.0493
+    },
+    {
+      "lcsc": 20624880,
+      "mfr": "C7008-05",
+      "package": "SMD",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1.8mm Connector and Ejector Mini-SIM Card No Card Detect Push-Pull SMD SIM Card Connectors ROHS",
+      "stock": 1291,
+      "price": 0.271
+    },
+    {
+      "lcsc": 2882361,
+      "mfr": "X2026WR-2x10B-N0SN",
+      "package": "弯插,P=2mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 10 2 20P 250V 2mm 2mm 2x10P 3A 5mm 9.5mm Brass PA66 Right Angle Tin UL94V-0 弯插,P=2mm Wire To Board Connector ROHS",
+      "stock": 779,
+      "price": 0.2031
+    },
+    {
+      "lcsc": 53243878,
+      "mfr": "WTF02A04BBL",
+      "package": "SMD,P=2.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1 125V 1x4P 2.5mm 3A 4 4P Brass LCP Surface Mount, Right Angle Tin SMD,P=2.5mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 560,
+      "price": 0.0569
+    },
+    {
+      "lcsc": 54123344,
+      "mfr": "MX3.0-1x3WT",
+      "package": "SMD,P=3mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "SMD,P=3mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 480,
+      "price": 0.3211
+    },
+    {
+      "lcsc": 20624853,
+      "mfr": "C7310-03",
+      "package": "SMD",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 2mm Connector MicroSIM Card With Card Detect SMD SIM Card Connectors ROHS",
+      "stock": 462,
+      "price": 0.7558
+    },
+    {
+      "lcsc": 212087,
+      "mfr": "282466-1",
+      "package": "-",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "1.5~2.5 13~15 Phosphor bronze Tin - Housing Contact ROHS",
+      "stock": 443,
+      "price": 0.0855
+    },
+    {
+      "lcsc": 208001,
+      "mfr": "AD8028ARMZ",
+      "package": "MSOP-10",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+125℃ 1.5uV/℃ 100V/us 110dB 120mA 12V 190MHz 2.7V~12V 4 4.3nV/√Hz@100kHz 4uA 6.5mA 900nA 900uV Rail-to-Rail Input, Rail-to-Rail Output MSOP-10 Operational Amplifier ROHS",
+      "stock": 48,
+      "price": 11.1587
+    },
+    {
+      "lcsc": 2845667,
+      "mfr": "HC-XHD-2*9AW",
+      "package": "弯插,P=2.5mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 12.5mm 18P 2 2.5mm 2.5mm 250V 25mm 2x9P 3A 8.6mm 9 Brass DF1B PA Right Angle Tin 弯插,P=2.5mm Wire To Board Connector ROHS",
+      "stock": 41,
+      "price": 0.5304
+    },
+    {
+      "lcsc": 17374378,
+      "mfr": "ZST-105-03-L-D-715",
+      "package": "插件",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+125℃ 2 2.54mm Phosphor bronze Through Hole Tin 插件 Wire To Board Connector ROHS",
+      "stock": 10,
+      "price": 4.2027
+    },
+    {
+      "lcsc": 4368653,
+      "mfr": "ADA4099-1BUJZ-RL7",
+      "package": "TSOT-6",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25V~25V -40℃~+125℃ 1 1.5mA 10nA 126dB 3.15V~50V 400nV/℃ 40uV 4V/us 4nA 50V 50mA 7nV/√Hz@100Hz 8MHz Rail-to-Rail Input, Rail-to-Rail Output TSOT-6 Operational Amplifier ROHS",
+      "stock": 8,
+      "price": 7.277
+    },
+    {
+      "lcsc": 1546281,
+      "mfr": "MAX4525EUB+",
+      "package": "MSOP-10",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 180ns 200Ω 20pF 2:1 2V~12V 90ns MSOP-10 Analog Switches, Multiplexers ROHS",
+      "stock": 5,
+      "price": 14.2872
+    }
+  ]
+}

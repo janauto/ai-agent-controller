@@ -1,0 +1,51 @@
+{
+  "pass": true,
+  "source_snapshot": "snapshots/main-r7-20261101-usb-guard-final-reopened.json",
+  "source_snapshot_sha256": "1146d148c17239c7096e43099ffd1629be318d4b8c4437e0cf940606b983d9b1",
+  "older_metadata_snapshot": "snapshots/main-r7-20261101-supplier-fixed-reopened.json",
+  "older_metadata_sha256": "75b395f5fe4673702355397492d16be128e2fd440830c5179e8a06a112320acb",
+  "all_component_objects_identical": true,
+  "netlist_identical": true,
+  "design_rules_identical": true,
+  "export_evidence": "snapshots/main-r7-20261101-provenanced-gerber.json",
+  "export_evidence_sha256": "36fa3758a81592cb359f0a85e83cee1d97d4523c89fe1c8fb16230fcce871845",
+  "export_before_after_physical_source_sha256": "028476b73a5e3ba05cb6b0c042544a76c01ca1988b4aa8b2b50def36080050c1",
+  "final_snapshot_normalized_sha256": "028476b73a5e3ba05cb6b0c042544a76c01ca1988b4aa8b2b50def36080050c1",
+  "export_source_before_normalized_sha256": "028476b73a5e3ba05cb6b0c042544a76c01ca1988b4aa8b2b50def36080050c1",
+  "export_source_after_normalized_sha256": "028476b73a5e3ba05cb6b0c042544a76c01ca1988b4aa8b2b50def36080050c1",
+  "three_normalized_hashes_equal": true,
+  "older_pad_nets_sha256": "465144a018025b42fb790faf14e617b5f251cf46444a69edeb2f7d9b7f2e4461",
+  "final_pad_nets_sha256": "465144a018025b42fb790faf14e617b5f251cf46444a69edeb2f7d9b7f2e4461",
+  "pad_nets_identical": true,
+  "view_exclusions": [
+    "DOCHEAD timestamps",
+    "CANVAS",
+    "PRIMITIVE with only display field",
+    "LAYER.show (layer use/type and all other fields retained)"
+  ],
+  "zip_sha256": "864e74fbac34b0b4ebd97d312e9194f1552a3af614167072da199da7b3805847",
+  "native_file_sha256": {
+    "Gerber_TopSilkscreenLayer.GTO": "62baf844cc328654fe38c503d7c340688af961dce16e656990cd12b7d21e24af",
+    "Gerber_BottomLayer.GBL": "50d00a0191074d00a8905a5efe8bfba03c21cde2b87667a61acdfc5292d475f8",
+    "Gerber_BottomSolderMaskLayer.GBS": "d40a98dd1106729b28603680d300dc6590c68628973c60818e40f5e7e135a353",
+    "Gerber_TopLayer.GTL": "ea5d582cd42e6433ab4f3465543da80c1888cdf26bf1a4eccb1524f31a518b71",
+    "Drill_NPTH_Through.DRL": "f775651c7e3bc25c3f28511ff290cd1ba35404ba14b5a6e81c6ae1effa5cee66",
+    "Gerber_BoardOutlineLayer.GKO": "29ac3c63d824123d39bd67267b5bd7fbb6dd5c2178b07b2d6c281ac783f124f8",
+    "Drill_PTH_Through_Via.DRL": "e16c981acca1f5fa9951201f755e5b891b4b2d535bdf05fed2a65249caba01bf",
+    "Gerber_TopPasteMaskLayer.GTP": "6c34ee640180be2bcf7ecc266e4e8fe42d1a4762b27ad173c7e20e3e7003338c",
+    "Drill_PTH_Through.DRL": "49d1748bd38a1ec7546d985e9cc5b4e5ee755a7495837d7d3b9004a06a2704a7",
+    "Gerber_DrillDrawingLayer.GDD": "d52c3a3f052fc5b0d87e30d84fd6999460dd41f2fd3161f70600bb9eaf8b4c7e",
+    "FlyingProbeTesting.json": "2e0cd1b126c9240a52830574256c3e9ebdaf8b82c7c63d943d1796dfc533d09e",
+    "Gerber_BottomSilkscreenLayer.GBO": "98946b03d2eb4443e5e3c5d68a858a3a4841d990565487d1e25f031b3e565322",
+    "Gerber_DocumentLayer.GDL": "07959c84a1965dfcbc4b8aa8a521712be54a82ccf34ae754b7b672dcdd5f095f",
+    "Gerber_TopSolderMaskLayer.GTS": "9894fdd134acc5b86396fc50d0fd3105d3bf07d2269d8dd6692346aa6953e769",
+    "Gerber_BottomPasteMaskLayer.GBP": "96d4e727bc30be5781ef716b44fd8f8394a463c8e070d8ce8e406e053626c8b8",
+    "PCB下单必读.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+  },
+  "identity": {
+    "documentType": 3,
+    "uuid": "fee77b071a08564b",
+    "tabId": "fee77b071a08564b@fcdb968b44ed42aea16e526ed94a0932",
+    "parentProjectUuid": "fcdb968b44ed42aea16e526ed94a0932"
+  }
+}

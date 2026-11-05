@@ -1,0 +1,230 @@
+{
+  "plan": "snapshots/main-r7-motor-local-plan-r2.json",
+  "after": "/tmp/main-r7-local-routes-reopened-readback.json",
+  "scope": "Validate total copper geometry after native same-net splitting/merging.\n\nThe expected geometry is the saved baseline minus explicit removals plus the plan.\nNative IDs may change at T junctions. Component poses/nets and via drill/mask\nproperties are checked separately; continuity and DRC are separate reports.\n",
+  "groups": [
+    {
+      "net": "BUCK_L1",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "layer": 1,
+      "hausdorff_mm": 1.6726092712035998e-06,
+      "symmetric_difference_mm2": 5.097880999278896e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_PLUS",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_CC1",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 1,
+      "hausdorff_mm": 1.5245388661172816e-06,
+      "symmetric_difference_mm2": 9.824922095778511e-06,
+      "nonempty": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_CC2",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_VINA",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 2,
+      "hausdorff_mm": 1.5245388661172816e-06,
+      "symmetric_difference_mm2": 1.3522615425135495e-06,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS_MCU",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "HAP_REG",
+      "layer": 1,
+      "hausdorff_mm": 1.5152053374614238e-06,
+      "symmetric_difference_mm2": 3.6352125762008385e-06,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_RAW",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_L2",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "GND",
+      "layer": 2,
+      "hausdorff_mm": 1.9647668820161903e-06,
+      "symmetric_difference_mm2": 4.987827938233682e-06,
+      "nonempty": true
+    },
+    {
+      "net": "PA_GAIN",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "AMP_SD",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_PLUS_MCU",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_RAW",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_CC1",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "layer": 1,
+      "hausdorff_mm": 1.8647128536073235e-06,
+      "symmetric_difference_mm2": 4.874462905824372e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_PLUS",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS_MCU",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "hausdorff_mm": 2.051048511157872e-06,
+      "symmetric_difference_mm2": 1.5840313981977798e-05,
+      "nonempty": true
+    }
+  ],
+  "components_identical": true,
+  "components_match_explicit_plan": true,
+  "component_differences": [],
+  "planned_component_moves": [],
+  "via_drill_and_mask_parity": true,
+  "changed_or_split_old_record_ids": [],
+  "native_drc": {
+    "Differential Pair Error": 1,
+    "Connection Error": 165
+  },
+  "planned_removed_ids": [],
+  "removed_ids_absent": true,
+  "pass": true
+}

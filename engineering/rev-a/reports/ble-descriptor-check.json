@@ -1,0 +1,22 @@
+{
+  "status": "ELF_BLE_DESCRIPTOR_AND_LINKED_SYMBOLS_PASS",
+  "elf": "/Users/linxiansheng/.cache/ai-key-rev-a/build/aikey_rev_a.elf",
+  "elf_sha256": "212acc181d576f9ef0fe090d9a1432354f71b559db36fa9aa58fc07b81a784d4",
+  "hid_report_map_hex": "05010902a10185010901a1000509190129051500250195057501810295017503810105010930093109381581257f750895038106050c0a380295018106c0c0",
+  "hid_reports_bits": {
+    "1-input": 40
+  },
+  "service_uuid": "98f32a0e-79bc-4d5b-9f84-dcce6f807291",
+  "control_uuid": "98f32a0e-79bc-4d5b-9f84-dcce6f807292",
+  "linked_symbols": [
+    "ak_ble_init",
+    "ak_ble_mouse",
+    "ak_ble_state",
+    "ak_link_update",
+    "ble_gatts_notify_custom",
+    "ble_gap_security_initiate",
+    "ble_store_config_init"
+  ],
+  "physical_pairing": false,
+  "scope": "Static final-ELF verification; no radio, host pairing, notification delivery or power measurements."
+}

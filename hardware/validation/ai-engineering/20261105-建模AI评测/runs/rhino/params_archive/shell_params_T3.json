@@ -1,0 +1,8 @@
+{
+  "variant": "T3",
+  "wall": 2.0,
+  "usb_w": 10,
+  "usb_h": 4,
+  "out_front": "T3_front.step",
+  "out_back": "T3_back.step"
+}

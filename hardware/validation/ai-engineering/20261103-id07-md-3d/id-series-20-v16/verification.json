@@ -1,0 +1,208 @@
+{
+  "image_count": 20,
+  "unique_files": 20,
+  "png_headers_checked": true,
+  "image_content_review": "Visual review during generation; conceptual inconsistencies noted per image",
+  "items": [
+    {
+      "id": "01",
+      "name": "连续肩面",
+      "file": "ID-01.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "4646013f52fcc9e9383363452b529959c55fb22f5942181b17fd03a220a9adf0",
+      "bytes": 1611386,
+      "review_note": "基准轮廓：连续肩面与温和掌托。"
+    },
+    {
+      "id": "02",
+      "name": "柔方肩部",
+      "file": "ID-02.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "38661c52cc3b9217a9c219627d3a7f8f514d7455a959fdb44edee6517e812f73",
+      "bytes": 1641709,
+      "review_note": "头部偏柔方，侧面更平稳。"
+    },
+    {
+      "id": "03",
+      "name": "浅鞍拇指面",
+      "file": "ID-03.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c8d4781a075dde1285ed6016db5d38eedf7bae33408872c03e219a5c25faef1d",
+      "bytes": 1617886,
+      "review_note": "头部凹面偏明显；若选用，需要收浅并核对触及。"
+    },
+    {
+      "id": "04",
+      "name": "紧凑收肩",
+      "file": "ID-04.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "eb49e9298bd2890da3abb32ab1abc97d9e2a938f666bb4118168f724cc41f14f",
+      "bytes": 1583082,
+      "review_note": "视觉头部更紧凑，握柄较修长。"
+    },
+    {
+      "id": "05",
+      "name": "拇指侧渐收",
+      "file": "ID-05.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "8b41068eea545bf085e5e91297e83bc9403d8cd7bd62ce00b665108d88866c35",
+      "bytes": 1588935,
+      "review_note": "前侧凹面较明显；需要避免局部硌手与侵入板框。"
+    },
+    {
+      "id": "06",
+      "name": "掌心承托",
+      "file": "ID-06.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "db88494171463d05edfbb8756cdfeaa1b7e14852cb9663ed1af2896f2b06c901",
+      "bytes": 1640880,
+      "review_note": "下段掌托更饱满，优先观察侧视轮廓。"
+    },
+    {
+      "id": "07",
+      "name": "轻收腰",
+      "file": "ID-07.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ad2b02e8d236a29cfaa0bbc87aeba72fe265be3ee3a6d89d7cea751f52b7ac69",
+      "bytes": 1609665,
+      "review_note": "中段收腰更明确。"
+    },
+    {
+      "id": "08",
+      "name": "微倾肩部",
+      "file": "ID-08.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "35a20a75f660adcbf626b12d492b97725ee93d2dbde9843dc758229196e0a97a",
+      "bytes": 1600380,
+      "review_note": "肩部微倾；实际倾角需建模确定。"
+    },
+    {
+      "id": "09",
+      "name": "横向融合键面",
+      "file": "ID-09.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "210145d0ba51d3f1fb0caa5cc086cd965d26e6f579ed72329ac63bb621216605",
+      "bytes": 1588536,
+      "review_note": "宽横向键面，指腹覆盖关系需试握。"
+    },
+    {
+      "id": "10",
+      "name": "微斜键面",
+      "file": "ID-10.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2669281c3442aef67f7f1c89d807960a6d9eeb0a609c899c426ea72643e07906",
+      "bytes": 1585679,
+      "review_note": "斜向键面分缝，左右按压区域需核对。"
+    },
+    {
+      "id": "11",
+      "name": "柔梯形控制面",
+      "file": "ID-11.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "eaf2046d7eb16877ba3ddff65ab153b14cf5c53aa84d694146d5d489b68ab0d9",
+      "bytes": 1639515,
+      "review_note": "头部凹面偏明显；可借鉴梯形键区，不直接照搬顶面。"
+    },
+    {
+      "id": "12",
+      "name": "双弧指腹定位",
+      "file": "ID-12.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "142e801b5761ddc967d7bf2e0064d5ff6c10d2ff6c2f5cef58c199c9f9898453",
+      "bytes": 1623604,
+      "review_note": "双键曲率稍有变化，触觉区别尚未验证。"
+    },
+    {
+      "id": "13",
+      "name": "偏轴壳体包覆",
+      "file": "ID-13.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "366fd3ac145bf1a4bb84f8279237e9a9de32a80403c73614e744117970d0a0ab",
+      "bytes": 1588940,
+      "review_note": "偏轴包覆较鲜明；不同视角的灰色包覆边界需在 CAD 中统一。"
+    },
+    {
+      "id": "14",
+      "name": "均衡后握框",
+      "file": "ID-14.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "0293cd6e5c95784a40b8c3ac541e264c804b6ffa33ac067f4b71d405d18ff741",
+      "bytes": 1641595,
+      "review_note": "后握面增加均衡包边，分件完整性较明确。"
+    },
+    {
+      "id": "15",
+      "name": "柔S分件",
+      "file": "ID-15.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "53e15c6a751e5331f7c58f89a9aefbf99eebb966ac12d56eab266523cd0a675d",
+      "bytes": 1625587,
+      "review_note": "侧面以缓和 S 形分件线变化。"
+    },
+    {
+      "id": "16",
+      "name": "连续后握面",
+      "file": "ID-16.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "93cfd4bc28970e4751071030bf41ed28db27b18f7e9f864ea16e0f441947b6dd",
+      "bytes": 1612212,
+      "review_note": "后握面覆盖较完整，前面变化较克制。"
+    },
+    {
+      "id": "17",
+      "name": "柔和转折",
+      "file": "ID-17.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "aa32991afa7292ed82e459a45f7df3fbb3f63c147f85b5ff6ef9812003c9fc36",
+      "bytes": 1586403,
+      "review_note": "肩部曲率转折较明确，仍需控制顶部留白。"
+    },
+    {
+      "id": "18",
+      "name": "纵向光影",
+      "file": "ID-18.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2825b28cb65baec48437659cd3d5f74ed8c27d8556ec20eb6d3c46f50ab5fc50",
+      "bytes": 1621035,
+      "review_note": "纵向光影变化较明显，后续可检查曲面连续性。"
+    },
+    {
+      "id": "19",
+      "name": "圆角掌跟",
+      "file": "ID-19.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "72173a633542585f54324126ba6c4b29ffdf79893b5dec50f01e75844634124d",
+      "bytes": 1611441,
+      "review_note": "掌跟较平稳，接触边缘需试握。"
+    },
+    {
+      "id": "20",
+      "name": "轻薄椭圆握柄",
+      "file": "ID-20.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "7140e00457cf33051aee30aac2916df4b6c0a9e92d8ef07e4a19f70b6b1bd96e",
+      "bytes": 1636543,
+      "review_note": "侧面较轻薄；不能据图判定 PCB 装得下。"
+    }
+  ]
+}

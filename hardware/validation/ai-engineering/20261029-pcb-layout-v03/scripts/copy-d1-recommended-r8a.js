@@ -1,0 +1,1 @@
+const uuid=await eda.lib_Footprint.copy("4f688b27beec48229b1457cef04d14f9","0819f05c4eef4c71ace90d822a990e87","97be4eb72ce146b1b2c83b2b56b91851",[],"PACK_V03_SMF6_SOD123FL_LITTELFUSE_R8A");return {uuid,lib:"97be4eb72ce146b1b2c83b2b56b91851"};

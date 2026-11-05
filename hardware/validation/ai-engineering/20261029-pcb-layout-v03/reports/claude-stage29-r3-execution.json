@@ -1,0 +1,13 @@
+{
+  "executable": "/Users/linxiansheng/.hermes/node/bin/claude",
+  "version": "2.1.312 (Claude Code)",
+  "exit_code": 0,
+  "elapsed_seconds": 902.662534236908,
+  "is_error": false,
+  "subtype": "success",
+  "num_turns": 33,
+  "models": [
+    "claude-opus-5-5",
+    "claude-fable-5"
+  ]
+}

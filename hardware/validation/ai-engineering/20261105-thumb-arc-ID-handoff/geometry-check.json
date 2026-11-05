@@ -1,0 +1,234 @@
+{
+  "native_reopened": true,
+  "units": "mm",
+  "source_solid_count": 215,
+  "id_parts": {
+    "KEY_L": {
+      "valid": true,
+      "solids": 1,
+      "volume": 480.85575443827605,
+      "bbox": [
+        -19.03922749853052,
+        64.31878257090241,
+        5.847969431760164,
+        2.1155363773955416,
+        121.76356304045079,
+        18.304865813849105
+      ]
+    },
+    "KEY_R": {
+      "valid": true,
+      "solids": 1,
+      "volume": 480.8578274394168,
+      "bbox": [
+        -2.115536395658221,
+        64.31878257090241,
+        5.847975016890304,
+        19.03919343745012,
+        121.76356637135318,
+        18.304865813849105
+      ]
+    },
+    "KEY_VOICE": {
+      "valid": true,
+      "solids": 1,
+      "volume": 187.93501841334782,
+      "bbox": [
+        -6.3577845749503865,
+        47.6769257891429,
+        -18.304865813846074,
+        11.101562298062596,
+        104.36994310375177,
+        -11.338530954170443
+      ]
+    },
+    "KEY_DRAW": {
+      "valid": true,
+      "solids": 1,
+      "volume": 188.52312924461788,
+      "bbox": [
+        -10.856773119142803,
+        30.911832515369085,
+        -17.558999221644736,
+        5.97195361130164,
+        92.48604599703106,
+        -11.06190385643414
+      ]
+    },
+    "FRONT_SHELL": {
+      "valid": true,
+      "solids": 1,
+      "volume": 12357.183170097554,
+      "bbox": [
+        -22.446221426020674,
+        0.0,
+        -18.304865813846074,
+        22.36426590999719,
+        126.18302332666818,
+        18.304865813849105
+      ]
+    },
+    "REAR_GRIP": {
+      "valid": true,
+      "solids": 1,
+      "volume": 7855.059053835355,
+      "bbox": [
+        -21.088396692999954,
+        0.0,
+        -18.304865813846074,
+        21.088320200373904,
+        126.18302332666818,
+        -0.0781467491397952
+      ]
+    }
+  },
+  "packaging": [
+    {
+      "name": "SW_L",
+      "shell_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0
+    },
+    {
+      "name": "SW_R",
+      "shell_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0
+    },
+    {
+      "name": "SW_VOICE",
+      "shell_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0
+    },
+    {
+      "name": "SW_DRAW",
+      "shell_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0
+    },
+    {
+      "name": "SPEAKER_1510",
+      "shell_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0
+    },
+    {
+      "name": "MOTOR_LD0832",
+      "shell_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0
+    },
+    {
+      "name": "BATTERY_UNCONFIRMED",
+      "shell_overlap_mm3": 0.0,
+      "pcb_overlap_mm3": 0.0
+    }
+  ],
+  "pcb_shell_check_method": "conservative source bounding box vs actual shell; zero guarantees source has no shell intersection",
+  "pcb_shell_overlap_mm3": 0.0,
+  "peripheral_pairs": [
+    {
+      "a": "SW_L",
+      "b": "SW_R",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_L",
+      "b": "SW_VOICE",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_L",
+      "b": "SW_DRAW",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_L",
+      "b": "SPEAKER_1510",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_L",
+      "b": "MOTOR_LD0832",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_L",
+      "b": "BATTERY_UNCONFIRMED",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_R",
+      "b": "SW_VOICE",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_R",
+      "b": "SW_DRAW",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_R",
+      "b": "SPEAKER_1510",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_R",
+      "b": "MOTOR_LD0832",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_R",
+      "b": "BATTERY_UNCONFIRMED",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_VOICE",
+      "b": "SW_DRAW",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_VOICE",
+      "b": "SPEAKER_1510",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_VOICE",
+      "b": "MOTOR_LD0832",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_VOICE",
+      "b": "BATTERY_UNCONFIRMED",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_DRAW",
+      "b": "SPEAKER_1510",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_DRAW",
+      "b": "MOTOR_LD0832",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SW_DRAW",
+      "b": "BATTERY_UNCONFIRMED",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SPEAKER_1510",
+      "b": "MOTOR_LD0832",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "SPEAKER_1510",
+      "b": "BATTERY_UNCONFIRMED",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MOTOR_LD0832",
+      "b": "BATTERY_UNCONFIRMED",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "step_valid": true,
+  "step_solids": 6,
+  "scope": "Nominal static geometry only. No release of ergonomic, wall, draft, fasteners, stroke, RF, acoustic, wiring or battery."
+}

@@ -1,0 +1,13 @@
+if(identity.uuid!=='8d568d130b8828f8')throw Error('Wrong R5 main source');
+const before=await eda.dmt_Pcb.getAllPcbsInfo();
+if(before.some(p=>p.name==='PACK_V03_MAIN_R6_WORKING'))throw Error('R6 already exists; inspect before retry');
+const sourceBefore=await eda.sys_FileManager.getDocumentSource();
+const lines=sourceBefore.split('\n').filter(x=>x.startsWith('{"type":"LINE"')).length;
+const vias=sourceBefore.split('\n').filter(x=>x.startsWith('{"type":"VIA"')).length;
+if(lines!==377||vias!==78)throw Error('Old routing state changed; re-audit before copy');
+if((await eda.pcb_PrimitiveComponent.getAll()).length!==64)throw Error('Component count changed');
+if(!await eda.pcb_Document.save())throw Error('Save failed');
+const uuid=await eda.dmt_Pcb.copyPcb(identity.uuid);
+if(!uuid)throw Error('Main revision copy failed');
+if(!await eda.dmt_Pcb.modifyPcbName(uuid,'PACK_V03_MAIN_R6_WORKING'))throw Error('Copy created but rename failed; inspect returned project tree');
+return {identity,restore:'38-main-USB-matched-before-electrical-fixes-WIP.epro2',before,sourceBefore,uuid,pcbs:await eda.dmt_Pcb.getAllPcbsInfo(),reason:'Isolate main PCB iteration from the disconnected earlier autorouting page; current R5 schematic remains electrical authority.'};

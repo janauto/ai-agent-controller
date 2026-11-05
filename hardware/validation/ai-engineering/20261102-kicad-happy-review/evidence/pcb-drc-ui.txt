@@ -1,0 +1,277 @@
+Browser tab: 1109124245, Title: "AI控制器v0.1 | 01主板候选待放行-R7-R8-双层 | 嘉立创EDA(专业版) - V4.1.78", URL: "https://pro.lceda.cn/editor#id=fcdb968b44ed42aea16e526ed94a0932,tab=*84f6d612d3f054de@fcdb968b44ed42aea16e526ed94a0932|*502319e8b5256f52@fcdb968b44ed42aea16e526ed94a0932|*fee77b071a08564b@fcdb968b44ed42aea16e526ed94a0932".
+0 AXWebArea AI控制器v0.1 | 01主板候选待放行-R7-R8-双层 | 嘉立创EDA(专业版) - V4.1.78, URL: pro.lceda.cn/editor#id=fcdb968b44ed42aea16e526ed94a0932,tab=*84f6d612d3f054de@fcdb968b44ed42aea16e526ed94a0932%7C*502319e8b5256f52@fcdb968b44ed42aea16e526ed94a0932%7C*fee77b071a08564b@fcdb968b44ed42aea16e526ed94a0932
+	1 container
+		2 image svg-work-space
+		3 image canvas-work-space
+		4 container top-bar-react
+			5 container toolbar-common
+				6 link Value: pro.lceda.cn/editor#, ID: modelogo
+				7 container
+					8 text 文件 (F4)
+				9 container
+					10 text 编辑 (Z)
+				11 container
+					12 text 视图 (F6)
+				13 container
+					14 text 放置 (F7)
+				15 container
+					16 text 设计 (D)
+				1741 container
+					1742 text 布线 (C)
+				17 container
+					18 text 布局 (O)
+				19 container
+					20 text 工具 (F9)
+				21 container
+					22 text 导出 (F10)
+				23 container
+					24 text 高级 (A)
+				25 container
+					26 text 设置 (I)
+				27 container
+					28 text 帮助 (J)
+				29 container
+					30 text API Gateway
+			31 container userbar
+				32 text V4.1.78
+				33 text 个人
+				34 link 通知
+				35 link Description: Avatar lao_jian, Help: 个人主页
+					36 image Avatar
+					37 container loginUsername
+						38 text lao_jian
+		39 container
+			1743 container 切换亮度
+				1744 text 正常亮度
+			1745 container 单位
+				1746 text mm
+			1747 container 布线拐角
+				1748 text 线条45°
+			1749 text PCB/FPC下单
+		44 container main
+			45 container layoutLeft
+				46 container
+					47 container leftPanelTab
+						48 container 所有工程
+							49 text 所 有 工 程
+						50 container 工程设计
+							51 text 工 程 设 计
+						52 container 常用库
+							53 text 常 用 库
+				54 container projectDesign
+					55 container leftProjectDesignTab
+						56 text 图页
+						1750 text 网络
+						1751 text 元件
+						1752 text 对象
+					60 container schLeftTree
+						61 text field (settable)
+						62 container treeMyProject-content
+							63 content list treeMyProject
+								64 container
+									65 AXListMarker • 
+									66 container AI控制器v0.1
+										67 text main
+										68 text AI控制器v0.1
+								69 container
+									70 AXListMarker • 
+									71 container 板: 90历史勿打板-第一版
+										72 text 90历史勿打板-第一版
+								73 container
+									74 AXListMarker • 
+									75 container 原理图: Schematic1
+										76 text Schematic1
+								77 container
+									78 AXListMarker • 
+									79 text PCB1
+								80 container
+									81 AXListMarker • 
+									82 container 板: 80暂停勿打板-按键L
+										83 text 80暂停勿打板-按键L
+								84 container
+									85 AXListMarker • 
+									86 container 原理图: Schematic2
+										87 text Schematic2
+								88 container
+									89 AXListMarker • 
+									90 text PCB2
+								91 container
+									92 AXListMarker • 
+									93 container 板: 80暂停勿打板-按键R
+										94 text 80暂停勿打板-按键R
+								95 container
+									96 AXListMarker • 
+									97 container 原理图: Schematic3
+										98 text Schematic3
+								99 container
+									100 AXListMarker • 
+									101 text PCB3
+								102 container
+									103 AXListMarker • 
+									104 container 板: 80暂停勿打板-Board1
+										105 text 80暂停勿打板-Board1
+								106 container
+									107 AXListMarker • 
+									108 container 原理图: Schematic4
+										109 text Schematic4
+								110 container
+									111 AXListMarker • 
+									112 text PCB4
+								113 container
+									114 AXListMarker • 
+									115 container 板: 80暂停勿打板-按键S
+										116 text 80暂停勿打板-按键S
+								117 container
+									118 AXListMarker • 
+									119 container 原理图: Schematic5
+										120 text Schematic5
+								121 container
+									122 AXListMarker • 
+									123 text PCB5
+								124 container
+									125 AXListMarker • 
+									126 text 01主板候选待放行-R7-R8-双层
+								127 container
+									128 AXListMarker • 
+									129 container 原理图: 02当前原理图-R5-库警告待清
+										130 text 02当前原理图-R5-库警告待清
+								131 container
+									132 AXListMarker • 
+									133 text 1. P1
+								134 container
+									135 AXListMarker • 
+									136 text 2. P2
+								137 container
+									138 AXListMarker • 
+									139 text 90历史勿打板-Panel1
+								140 container
+									141 AXListMarker • 
+									142 text 90历史勿打板-PCB1_1
+								143 container
+									144 AXListMarker • 
+									145 text 90历史勿打板-PCB1_2
+								146 container
+									147 AXListMarker • 
+									148 text 90历史勿打板-PCB1_3
+								149 container
+									150 AXListMarker • 
+									151 text 90历史勿打板-R6旧主板
+								152 container
+									153 AXListMarker • 
+									154 container 原理图: 90历史勿打板-Schematic1_1
+										155 text 90历史勿打板-Schematic1_1
+								156 container
+									157 AXListMarker • 
+									158 container 原理图: 99_DIAG_20261102_NO_FAB
+										159 text 99_DIAG_20261102_NO_FAB
+			160 container editorTabbar
+				161 container editor-window-main
+					162 text 开始页
+					163 text P1.02当前原理图-R5-库警告待清
+					1323 text P2.02当前原理图-R5-库警告待清
+					1707 text 01主板候选待放行-R7-R8-双层
+				1753 container
+					1754 image rulerh_fee77b071a08564b@fcdb968b44ed42aea16e526ed94a0932
+					1755 image rulerv_fee77b071a08564b@fcdb968b44ed42aea16e526ed94a0932
+					1756 AXWebArea EasyEDA PCB, URL: pro.lceda.cn/editor?entry=pcb
+					1757 container
+						1758 text 底层 底层丝印层 底层阻焊层 底层锡膏层 底层装配层 板框层
+					1759 text X:
+					1760 text 66.42
+					1761 text Y:
+					1762 text 9.02
+					1763 text dX:
+					1764 text 66.42
+					1765 text dY:
+					1766 text 9.02
+					1767 container
+						1768 text field (settable) 207%
+					1769 container
+						1770 text field (settable) 0.127
+					1771 container
+						1772 text mm
+			179 container layoutRight
+				180 container
+					181 container right-panel-tab-container
+						1773 container 图层
+							1774 text 图 层
+						184 container 过滤
+							185 text 过 滤
+						1775 container 显示
+							1776 text 显 示
+						1777 container 属性
+							1778 text 属 性
+				1779 container
+					1780 container
+						1781 text 常用(默认)
+					1782 text 重置
+					1783 content list
+						1784 text 全部
+						1785 text 铜箔层
+						1786 text 非铜层
+					1787 text 全部 顶面 1 顶层 3 顶层丝印层 5 顶层阻焊层 7 顶层锡膏层 9 顶层装配层 底面 2 底层 4 底层丝印层 6 底层阻焊层 8 底层锡膏层 10 底层装配层 其他 11 板框层 12 多层 13 文档层 14 机械层 56 钻孔图层 57 飞线层 元件 48 元件外形层 49 元件标识层 50 引脚焊接层 51 引脚悬空层 3D 53 边框层 54 顶层 55 底层
+			376 container layoutBottom
+				377 container
+					378 container bottom-bar-container
+						379 text 库
+						380 text 日志
+						381 text 器件标准化
+						382 text DRC
+						383 text 查找结果
+						384 text 属性清单
+				1788 container drcResult
+					1789 button 检查DRC, ID: checkDRC
+					1790 button 清除错误, ID: clearErrors
+					1791 content list
+						1792 container
+							1793 text 全部 (0)
+					1794 container drcTable
+						1795 text DRC检查完成，未发现问题
+						1796 text 检查项
+						1797 container
+							1798 text 141 项
+						1799 text 检查用时
+						1800 text 00:01
+						1801 text 检查时间
+						1802 text 2026-11-02 10:01:47
+						1803 container
+							1804 text 广告 PCB参考价格 2 层板 | 24mm x 94.5mm | 5 片 ￥20.00 预估交期: 1天起
+							1805 button PCB/SMT一键下单
+							1806 text 领券免费打样，全国包邮
+							1807 link Description: OSP盲盒免费券 2-6层OSP专用券 立即领取, Value: jlc.com/newOrder/#/collectCoupons?spm=JLC.MEMBER
+							1808 link Description: FPC优惠券 FPC免费打样通用券 立即领取, Value: jlc.com/newOrder/#/collectCoupons?spm=JLC.MEMBER
+							1809 text 注：系统预估价仅供参考，实际以下单页结算为准，DRC仅校验设计规则，提交前建议运行DFM检查可生产性。
+		1289 container
+			1290 text 浮动工具
+		1291 container
+			1292 text 浮动工具
+		1293 container
+			1294 text 表格设置
+			1295 container
+				1296 text 边框颜色
+				1297 text field
+				1298 text #A00000
+		1299 container
+			1300 text 符号编辑
+			1301 container
+				1302 text 单引脚
+				1303 text 条形多引脚
+				1304 text 矩形多引脚
+			1305 container
+				1306 text 左对齐
+				1307 text 右对齐
+				1308 text 顶部对齐
+				1309 text 底部对齐
+				1310 text 左右居中
+				1311 text 上下居中
+			1312 container
+				1313 text 水平等距分布
+				1314 text 垂直等距分布
+			1315 container
+				1316 text 左向旋转
+				1317 text 右向旋转
+			1318 container
+				1319 text 移到顶层
+				1320 text 移到底层
+
+The focused UI element is 1789 button 检查DRC, ID: checkDRC

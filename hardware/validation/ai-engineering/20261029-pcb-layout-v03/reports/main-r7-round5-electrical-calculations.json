@@ -1,0 +1,57 @@
+{
+  "scope": "Reproducible engineering calculations from saved manufacturer data.\n\nMLCC curves are typical reference data, not guaranteed production minima.\nThe additional aging reserve is a design allowance, not a supplier guarantee.",
+  "capacitors": [
+    {
+      "part": "CL10A475KA8NQN",
+      "voltage_V": 4.2,
+      "nominal_uF": 4.7,
+      "typical_bias_change_percent": -40.61086612120696,
+      "typical_biased_uF": 2.7912892923032726,
+      "tolerance_factor": 0.9,
+      "temperature_allowance_factor": 0.85,
+      "additional_aging_reserve_factor": 0.9,
+      "engineering_screen_uF": 1.9218026777508028,
+      "required_effective_uF": 1,
+      "guaranteed_minimum": false,
+      "source": "sources/Samsung-CL10A475KA8NQN-curves.json",
+      "source_sha256": "2ad0e93ee296c6b18e61ba3d518a36bcef32fab505874fbd0eef103f8562c686"
+    },
+    {
+      "part": "CL21B225KAFNFN",
+      "voltage_V": 5.25,
+      "nominal_uF": 2.2,
+      "typical_bias_change_percent": -16.077780239814718,
+      "typical_biased_uF": 1.8462888347240762,
+      "tolerance_factor": 0.9,
+      "temperature_allowance_factor": 0.85,
+      "additional_aging_reserve_factor": 0.9,
+      "engineering_screen_uF": 1.2711698627075263,
+      "required_effective_uF": 1,
+      "guaranteed_minimum": false,
+      "source": "sources/Samsung-CL21B225KAFNFN-curves.json",
+      "source_sha256": "704939e82af4c12c088aaf55182237350d1c0e5b8611bad02042ebf0b9975b3d"
+    }
+  ],
+  "divider": {
+    "R17_ohm": 221000,
+    "R18_ohm": 24300,
+    "current_at_5V_uA": 20.38320423970648,
+    "old_current_at_5V_uA": 2038.3204239706483,
+    "falling_threshold_range_V": [
+      3.9938350704545464,
+      4.1831520465215215
+    ],
+    "conservative_rising_threshold_max_V": 4.308646607917168,
+    "sense_leakage_referred_to_input_max_V": 0.0055249999999999995,
+    "C22_1nF_time_constant_us": 21.892784345699145,
+    "source": "https://www.ti.com/lit/ds/symlink/tps3808.pdf"
+  },
+  "remaining_tests": [
+    "Effective capacitance at working bias and temperature",
+    "Cold-plug and suspend USB input current",
+    "VBUS overshoot and ESD",
+    "Battery/NTC and load tests"
+  ],
+  "engineering_calculations_pass": true,
+  "hardware_validation_pass": false
+}

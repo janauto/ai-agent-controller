@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/engineering/rev-a/electrical/aikey_power/aikey_power.kicad_sch</source>
+    <date>2026-10-05T10:55:47</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>AI KEY power-enable switch</title>
+        <company/>
+        <rev>A.2</rev>
+        <date/>
+        <source>aikey_power.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="R1">
+      <value>10k 1%</value>
+      <footprint>AIKEY:R_0402_1005Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">RC0402FR-0710KL</field>
+        <field name="Footprint">AIKEY:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="AIKEY" part="Resistor" description="Resistor"/>
+      <property name="MPN" value="RC0402FR-0710KL"/>
+      <property name="Sheetname" value="aikey_power"/>
+      <property name="Sheetfile" value="aikey_power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ce95be2-0192-5446-9a9b-f9ca372edda2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SS12SDP4</value>
+      <footprint>AIKEY:NKK_SS12SDP4_2.54mm</footprint>
+      <datasheet>https://www.nkkswitches.co.jp/product/detailed/SS-12SDP4.html</datasheet>
+      <description>NKK gold SPDT MBB. OFF throw must remain unconnected; do not ground it.</description>
+      <fields>
+        <field name="MPN">SS12SDP4</field>
+        <field name="Footprint">AIKEY:NKK_SS12SDP4_2.54mm</field>
+        <field name="Datasheet">https://www.nkkswitches.co.jp/product/detailed/SS-12SDP4.html</field>
+        <field name="Description">NKK gold SPDT MBB. OFF throw must remain unconnected; do not ground it.</field>
+      </fields>
+      <libsource lib="AIKEY" part="PowerSwitch" description="NKK gold SPDT MBB. OFF throw must remain unconnected; do not ground it."/>
+      <property name="MPN" value="SS12SDP4"/>
+      <property name="Sheetname" value="aikey_power"/>
+      <property name="Sheetfile" value="aikey_power.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0fa40b4-f713-528e-b24c-164f7ff1ecc6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>SYS_WIRE</value>
+      <footprint>AIKEY:TestPoint_Pad_D1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">AIKEY:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="AIKEY" part="Terminal" description="test point"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="aikey_power"/>
+      <property name="Sheetfile" value="aikey_power.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0e67609-9be3-53b5-8896-4e8689a2cc10</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>PWR_EN_WIRE</value>
+      <footprint>AIKEY:TestPoint_Pad_D1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">AIKEY:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="AIKEY" part="Terminal" description="test point"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="aikey_power"/>
+      <property name="Sheetfile" value="aikey_power.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb22f10e-b014-54ad-9020-06aaebb9183f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>GND_WIRE</value>
+      <footprint>AIKEY:TestPoint_Pad_D1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="MPN"/>
+        <field name="Footprint">AIKEY:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="AIKEY" part="Terminal" description="test point"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="aikey_power"/>
+      <property name="Sheetfile" value="aikey_power.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c7ec0be-ba27-5f5b-b035-9dff364e1705</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="AIKEY" part="PowerSwitch">
+      <description>NKK gold SPDT MBB. OFF throw must remain unconnected; do not ground it.</description>
+      <docs>https://www.nkkswitches.co.jp/product/detailed/SS-12SDP4.html</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PowerSwitch</field>
+        <field name="Footprint">AIKEY:NKK_SS12SDP4_2.54mm</field>
+        <field name="Datasheet">https://www.nkkswitches.co.jp/product/detailed/SS-12SDP4.html</field>
+        <field name="Description">NKK gold SPDT MBB. OFF throw must remain unconnected; do not ground it.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OFF_OPEN" type="passive"/>
+        <pin num="2" name="COM_ENABLE" type="passive"/>
+        <pin num="3" name="ON_SYS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AIKEY" part="Resistor">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">AIKEY:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AIKEY" part="Terminal">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint">AIKEY:TestPoint_Pad_D1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="AIKEY">
+      <uri>${KIPRJMOD}/libraries/AIKEY.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/GND" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/PWR_EN" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="COM_ENABLE_2" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/SYS" class="Default">
+      <node ref="SW1" pin="3" pinfunction="ON_SYS_3" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="unconnected-(SW1-OFF_OPEN-Pad1)" class="Default">
+      <node ref="SW1" pin="1" pinfunction="OFF_OPEN_1" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

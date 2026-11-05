@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "pure_removal",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "translated_into_other",
+      "added_region_upper_bound_mm3": 3.999999999999999,
+      "full_exact_pair_mm3": 3.999999999999999
+    },
+    {
+      "case": "both_extend",
+      "added_region_upper_bound_mm3": 1.9999999999999996,
+      "full_exact_pair_mm3": 0.9999999999999998
+    },
+    {
+      "case": "containment",
+      "added_region_upper_bound_mm3": 7.999999999999998,
+      "full_exact_pair_mm3": 7.999999999999998
+    },
+    {
+      "case": "random_translation_0",
+      "added_region_upper_bound_mm3": 0.49847526824898636,
+      "full_exact_pair_mm3": 0.4984752682489864
+    },
+    {
+      "case": "random_translation_1",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_2",
+      "added_region_upper_bound_mm3": 3.8672677912111095,
+      "full_exact_pair_mm3": 3.8672677912111095
+    },
+    {
+      "case": "random_translation_3",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_4",
+      "added_region_upper_bound_mm3": 0.8039822834272338,
+      "full_exact_pair_mm3": 0.6813253649420211
+    },
+    {
+      "case": "random_translation_5",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_6",
+      "added_region_upper_bound_mm3": 0.34417977783083653,
+      "full_exact_pair_mm3": 0.34417977783083653
+    },
+    {
+      "case": "random_translation_7",
+      "added_region_upper_bound_mm3": 4.35701259950925,
+      "full_exact_pair_mm3": 3.272182579747249
+    },
+    {
+      "case": "random_translation_8",
+      "added_region_upper_bound_mm3": 2.2520171080208726,
+      "full_exact_pair_mm3": 1.3396086434394086
+    },
+    {
+      "case": "random_translation_9",
+      "added_region_upper_bound_mm3": 3.756585966509057,
+      "full_exact_pair_mm3": 2.1400321196916394
+    },
+    {
+      "case": "random_translation_10",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_11",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_12",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_13",
+      "added_region_upper_bound_mm3": 6.007313283655872,
+      "full_exact_pair_mm3": 3.058561446372947
+    },
+    {
+      "case": "random_translation_14",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_15",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_16",
+      "added_region_upper_bound_mm3": 0.09280303509990645,
+      "full_exact_pair_mm3": 0.09280303509990645
+    },
+    {
+      "case": "random_translation_17",
+      "added_region_upper_bound_mm3": 4.938358475536763,
+      "full_exact_pair_mm3": 3.181714691521823
+    },
+    {
+      "case": "random_translation_18",
+      "added_region_upper_bound_mm3": 4.803418458122932,
+      "full_exact_pair_mm3": 2.4017092290614666
+    },
+    {
+      "case": "random_translation_19",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_20",
+      "added_region_upper_bound_mm3": 1.3217081107676323,
+      "full_exact_pair_mm3": 0.9158321417985342
+    },
+    {
+      "case": "random_translation_21",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_22",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    },
+    {
+      "case": "random_translation_23",
+      "added_region_upper_bound_mm3": 0.0,
+      "full_exact_pair_mm3": 0.0
+    }
+  ],
+  "scope": "Set-difference collision bound; all 28 cases compared against full exact common, including pure cuts, motion, overlapping additions and containment."
+}

@@ -1,0 +1,1 @@
+return {one:await eda.lib_Device.getByLcscIds("C19653"),system:await eda.lib_Device.getByLcscIds("C19653","0819f05c4eef4c71ace90d822a990e87",true)};

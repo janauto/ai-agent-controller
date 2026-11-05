@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');return {special:await eda.lib_Footprint.getDocumentSource('2ec912b3cca6ccf0_6795687923e2fa43',p.uuid),base:await eda.lib_Footprint.getDocumentSource('389347f6608c6ed0',p.uuid)};

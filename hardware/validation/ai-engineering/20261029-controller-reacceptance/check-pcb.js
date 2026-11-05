@@ -1,0 +1,1 @@
+const doc=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(doc.uuid!=='9ad23b749a0c2b40')throw Error('wrong pcb');return{doc,drc:await eda.pcb_Drc.check(true,false,true),passed:await eda.pcb_Drc.check(true,false,false),pairs:await eda.pcb_Drc.getAllDifferentialPairs(),classes:await eda.pcb_Drc.getAllNetClasses(),rules:await eda.pcb_Drc.getCurrentRuleConfiguration()};

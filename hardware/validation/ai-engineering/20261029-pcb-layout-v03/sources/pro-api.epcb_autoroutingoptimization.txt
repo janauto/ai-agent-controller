@@ -1,0 +1,2 @@
+https://prodocs.lceda.cn/cn/api/reference/pro-api.epcb_autoroutingoptimization.html
+Home > EPCB_AutoRoutingOptimization EPCB_AutoRoutingOptimization enum ​ 自动布线效果优先级 签名 ​ typescript enum EPCB_AutoRoutingOptimization 1 枚举成员 ​ 成员 值 描述 COMPLETION 1 优先布通率（尽可能完成所有网络） FASTER 0 优先布线速度

@@ -1,0 +1,20 @@
+[
+  {
+    "snapshot": "E24-R7-before-pcb.json",
+    "sha256": "a5c9b519856ddf35b3cbaeef145d60bd6a2a32d2e6b0d1734049ca9c66dd3328",
+    "drc": {
+      "Clearance Error": 1,
+      "Connection Error": 119
+    }
+  },
+  {
+    "snapshot": "E24-R7-baseline-check.json",
+    "sha256": "6a780bd877fb70f66b2242476b098ec10a27e6888c5d0dd5d2f8f0364dc1a320",
+    "drc": {}
+  },
+  {
+    "snapshot": "E24-R7-read-final-open.json",
+    "sha256": "d9b9fc252c7e0e802604d642c9b0c1751edbcc0f832bac780e2aa114728047b3",
+    "drc": {}
+  }
+]

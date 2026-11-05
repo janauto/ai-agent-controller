@@ -1,0 +1,1 @@
+const lib='97be4eb72ce146b1b2c83b2b56b91851';return {H:await eda.lib_Footprint.getDocumentSource('ab334d68894b446cba8ee312f86bfc30',lib),V:await eda.lib_Footprint.getDocumentSource('278758037beb4375b03baa844ce1b068',lib)};

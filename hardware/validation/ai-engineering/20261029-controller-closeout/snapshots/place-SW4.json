@@ -1,0 +1,76 @@
+{
+  "type": "result",
+  "id": "a8289e17-70b1-40a0-8ecd-364978bee8b0",
+  "result": {
+    "ref": "SW4",
+    "id": "396f16887ebf81ce",
+    "pins": [
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 2770,
+        "y": 1375,
+        "pinNumber": "1",
+        "pinName": "1",
+        "rotation": 180,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "Undefined",
+        "primitiveId": "396f16887ebf81ce-e10",
+        "otherProperty": {},
+        "noConnected": false
+      },
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 2830,
+        "y": 1375,
+        "pinNumber": "2",
+        "pinName": "2",
+        "rotation": 0,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "Undefined",
+        "primitiveId": "396f16887ebf81ce-e14",
+        "otherProperty": {},
+        "noConnected": false
+      },
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 2770,
+        "y": 1315,
+        "pinNumber": "3",
+        "pinName": "3",
+        "rotation": 180,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "Undefined",
+        "primitiveId": "396f16887ebf81ce-e18",
+        "otherProperty": {},
+        "noConnected": false
+      },
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 2830,
+        "y": 1315,
+        "pinNumber": "4",
+        "pinName": "4",
+        "rotation": 0,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "Undefined",
+        "primitiveId": "396f16887ebf81ce-e22",
+        "otherProperty": {},
+        "noConnected": false
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793204482860
+}

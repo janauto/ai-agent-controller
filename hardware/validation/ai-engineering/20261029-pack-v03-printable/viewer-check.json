@@ -1,0 +1,12 @@
+{
+  "desktop": {
+    "overflow": false,
+    "count": 108,
+    "status": "已加载 108 个几何对象 · mm"
+  },
+  "mobile": {
+    "overflow": false
+  },
+  "errors": [],
+  "controls": "all visible presets, xray, explosion, groups, play, pause, reset, click inspected"
+}

@@ -1,0 +1,28 @@
+const p={"index": 21, "ref": "R9", "refs": ["R9"], "symbol": "19a3e43bc0580a1b", "source_uuid": "22d0f9a0d19246ba9a49e0617e0d8ef8", "source_library": "0819f05c4eef4c71ace90d822a990e87", "private_library": "97be4eb72ce146b1b2c83b2b56b91851", "types": {"1": "Passive", "2": "Passive"}, "expected_pins": {"e3": {"partId": "0603WAF1000T5E.1", "groupId": "", "locked": false, "zIndex": 3, "display": true, "x": 20, "y": 0, "length": 10, "rotation": 180, "color": null, "pinShape": "NONE"}, "e7": {"partId": "0603WAF1000T5E.1", "groupId": "", "locked": false, "zIndex": 7, "display": true, "x": -20, "y": 0, "length": 10, "rotation": 0, "color": null, "pinShape": "NONE"}}, "expected_pin_attributes": {"e3": {"Pin Name": "2", "Pin Number": "2", "Pin Type": "IN"}, "e7": {"Pin Name": "1", "Pin Number": "1", "Pin Type": "IN"}}, "components": {"ac1cb1586d8e1cee": "R9"}, "private_uuid": "e3dcf90e288e416ba0bac9ed805f509d"};
+
+const tab=await eda.dmt_EditorControl.openLibraryDocument(p.private_library,'2',p.private_uuid);
+await eda.dmt_EditorControl.activateDocument(tab);
+try {
+ const active=await eda.dmt_SelectControl.getCurrentDocumentInfo();
+ if(active.uuid!==p.private_uuid||active.parentLibraryUuid!==p.private_library)throw Error('Wrong private symbol');
+ const before=await eda.sys_FileManager.getDocumentSource();
+ const records=before.split('\n').filter(l=>l.includes('||')).map(l=>{const [h,b]=l.split('||');return [JSON.parse(h),JSON.parse(b.replace(/\|$/,''))];});
+ const pins=Object.fromEntries(records.filter(([h,b])=>h.type==='PIN').map(([h,b])=>[h.id,b]));
+ if(JSON.stringify(Object.keys(pins).sort())!==JSON.stringify(Object.keys(p.expected_pins).sort()))throw Error('Pin IDs drifted '+p.ref);
+ for(const [id,b] of Object.entries(pins))for(const key of ['x','y','length','rotation'])if(Math.abs(b[key]-p.expected_pins[id][key])>0.000001)throw Error('Pin geometry drifted '+p.ref+' '+id+' '+key);
+ const numbers={};
+ for(const [h,b] of records)if(h.type==='ATTR'&&b.key==='Pin Number'&&pins[b.parentId])numbers[b.parentId]=b.value;
+ for(const [id,b] of Object.entries(p.expected_pin_attributes))if(numbers[id]!==b['Pin Number'])throw Error('Pin numbering drifted');
+ let count=0;
+ const out=before.split('\n').map(line=>{
+  if(!line.includes('||'))return line;const [head,body]=line.split('||');const h=JSON.parse(head),b=JSON.parse(body.replace(/\|$/,''));
+  if(h.type==='ATTR'&&b.key==='Pin Type'&&pins[b.parentId]){const type=p.types[numbers[b.parentId]];if(!type)throw Error('No pin model');b.value=type;count++;return head+'||'+JSON.stringify(b)+'|';}return line;
+ });
+ if(count!==Object.keys(pins).length)throw Error('Pin type count mismatch');
+ const written=await eda.sys_FileManager.setDocumentSource(out.join('\n'));
+ if(!written)throw Error('Symbol source write failed');
+ const saved=await eda.sch_Document.save();if(!saved)throw Error('Symbol save failed');
+ const after=await eda.sys_FileManager.getDocumentSource();
+ await eda.dmt_EditorControl.closeDocument(tab);
+ return {ref:p.ref,private_uuid:p.private_uuid,written,saved,count,before,after};
+} finally { await eda.dmt_EditorControl.activateDocument('f23f330afa40ba2e@fcdb968b44ed42aea16e526ed94a0932'); }

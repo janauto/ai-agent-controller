@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "unchanged_lines": 374,
+  "unchanged_vias": 78,
+  "unchanged_poses": 64,
+  "intended_pad_net_changes": 2,
+  "R20": "57583b32cfb4a2b8",
+  "representation_note": "Ticket counters changed after native save/import; all protected geometry bodies compared exactly. Rotation normalized modulo360.",
+  "scope": "Native ECO import before R20 placement and AMP_SD routing"
+}

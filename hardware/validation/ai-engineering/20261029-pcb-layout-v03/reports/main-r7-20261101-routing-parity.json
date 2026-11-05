@@ -1,0 +1,484 @@
+{
+  "plan": "snapshots/main-r7-20261101-routing-transaction.json",
+  "after": "snapshots/main-r7-20261101-power-controls-after.json",
+  "scope": "Validate total copper geometry after native same-net splitting/merging.\n\nThe expected geometry is the saved baseline minus explicit removals plus the plan.\nNative IDs may change at T junctions. Component poses/nets and via drill/mask\nproperties are checked separately; continuity and DRC are separate reports.\n",
+  "groups": [
+    {
+      "net": "SPK_OUT_N",
+      "layer": 2,
+      "hausdorff_mm": 2.1208894531696985e-06,
+      "symmetric_difference_mm2": 1.2237852809041497e-05,
+      "nonempty": true
+    },
+    {
+      "net": "I2C_SCL",
+      "layer": 1,
+      "hausdorff_mm": 1.7806585168876546e-06,
+      "symmetric_difference_mm2": 2.0501156165847092e-05,
+      "nonempty": true
+    },
+    {
+      "net": "GND",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_P",
+      "layer": 2,
+      "hausdorff_mm": 1.6716600859184624e-06,
+      "symmetric_difference_mm2": 1.3719745683486027e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_RAW",
+      "layer": 2,
+      "hausdorff_mm": 2.1648403655768474e-06,
+      "symmetric_difference_mm2": 1.3072136751291626e-05,
+      "nonempty": true
+    },
+    {
+      "net": "I2S_WS",
+      "layer": 1,
+      "hausdorff_mm": 2.0042287263123786e-06,
+      "symmetric_difference_mm2": 1.3761737429262701e-05,
+      "nonempty": true
+    },
+    {
+      "net": "MIC_DOUT",
+      "layer": 1,
+      "hausdorff_mm": 1.7783859658422976e-06,
+      "symmetric_difference_mm2": 5.520038149367486e-05,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_L2",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BOOT_N",
+      "layer": 2,
+      "hausdorff_mm": 2.1032981617403193e-06,
+      "symmetric_difference_mm2": 1.8043830019989734e-05,
+      "nonempty": true
+    },
+    {
+      "net": "I2S_BCLK",
+      "layer": 2,
+      "hausdorff_mm": 2.2056148690246022e-06,
+      "symmetric_difference_mm2": 4.905554208211508e-05,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 2,
+      "hausdorff_mm": 1.6248902039350376e-06,
+      "symmetric_difference_mm2": 8.407884850722663e-06,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_L1",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "CHG_INT",
+      "layer": 1,
+      "hausdorff_mm": 1.2999999938756446e-06,
+      "symmetric_difference_mm2": 2.3076928806017717e-05,
+      "nonempty": true
+    },
+    {
+      "net": "BAT_NTC",
+      "layer": 2,
+      "hausdorff_mm": 1.4964093911574728e-06,
+      "symmetric_difference_mm2": 3.5599512073256214e-06,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS_MCU",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_PRESENT",
+      "layer": 2,
+      "hausdorff_mm": 2.020840491440919e-06,
+      "symmetric_difference_mm2": 2.508978564489886e-05,
+      "nonempty": true
+    },
+    {
+      "net": "AMP_SD",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_PLUS",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_CC2",
+      "layer": 2,
+      "hausdorff_mm": 6.04203473267514e-07,
+      "symmetric_difference_mm2": 2.813831469198111e-07,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "layer": 1,
+      "hausdorff_mm": 1.9446149345235906e-06,
+      "symmetric_difference_mm2": 1.998147566107104e-05,
+      "nonempty": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "layer": 2,
+      "hausdorff_mm": 1.8310598093491901e-06,
+      "symmetric_difference_mm2": 4.694403714091414e-06,
+      "nonempty": true
+    },
+    {
+      "net": "I2C_SDA",
+      "layer": 1,
+      "hausdorff_mm": 1.996645302775445e-06,
+      "symmetric_difference_mm2": 2.7022825183988905e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_PLUS_MCU",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BOOT_N",
+      "layer": 1,
+      "hausdorff_mm": 2.1032981617403193e-06,
+      "symmetric_difference_mm2": 2.1924351417588973e-05,
+      "nonempty": true
+    },
+    {
+      "net": "I2S_BCLK",
+      "layer": 1,
+      "hausdorff_mm": 2.2056148690246022e-06,
+      "symmetric_difference_mm2": 5.905460717044478e-05,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 1,
+      "hausdorff_mm": 1.5978481160546464e-06,
+      "symmetric_difference_mm2": 4.4833291591001916e-05,
+      "nonempty": true
+    },
+    {
+      "net": "KEY_LEFT",
+      "layer": 2,
+      "hausdorff_mm": 1.6120245167223825e-06,
+      "symmetric_difference_mm2": 1.2783486157328898e-05,
+      "nonempty": true
+    },
+    {
+      "net": "HAP_REG",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_PLUS",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "layer": 1,
+      "hausdorff_mm": 1.9927536184582625e-06,
+      "symmetric_difference_mm2": 8.261975256691867e-05,
+      "nonempty": true
+    },
+    {
+      "net": "PA_GAIN",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 2,
+      "hausdorff_mm": 1.9681155796184163e-06,
+      "symmetric_difference_mm2": 9.830843939462809e-05,
+      "nonempty": true
+    },
+    {
+      "net": "KEY_LEFT",
+      "layer": 1,
+      "hausdorff_mm": 1.6120245167223825e-06,
+      "symmetric_difference_mm2": 3.806569511115906e-06,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "layer": 2,
+      "hausdorff_mm": 1.9446149345235906e-06,
+      "symmetric_difference_mm2": 1.5371085688952267e-05,
+      "nonempty": true
+    },
+    {
+      "net": "I2C_SDA",
+      "layer": 2,
+      "hausdorff_mm": 2.2938393154467946e-06,
+      "symmetric_difference_mm2": 5.48672612698086e-05,
+      "nonempty": true
+    },
+    {
+      "net": "MCU_EN",
+      "layer": 2,
+      "hausdorff_mm": 2.326208425991593e-06,
+      "symmetric_difference_mm2": 2.9815905709657584e-05,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 1,
+      "hausdorff_mm": 1.964846697332706e-06,
+      "symmetric_difference_mm2": 4.9025919707608756e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_CC1",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "AMP_EN",
+      "layer": 2,
+      "hausdorff_mm": 2.084009865279928e-06,
+      "symmetric_difference_mm2": 3.3387415434353e-05,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_VINA",
+      "layer": 1,
+      "hausdorff_mm": 1.1299834400706106e-06,
+      "symmetric_difference_mm2": 8.786214219282822e-06,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_N",
+      "layer": 1,
+      "hausdorff_mm": 2.184009017982854e-06,
+      "symmetric_difference_mm2": 2.5047833220335412e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_P",
+      "layer": 1,
+      "hausdorff_mm": 1.6786841729554482e-06,
+      "symmetric_difference_mm2": 8.020536777684389e-06,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_RAW",
+      "layer": 1,
+      "hausdorff_mm": 2.1648403655768474e-06,
+      "symmetric_difference_mm2": 3.925506852352578e-06,
+      "nonempty": true
+    },
+    {
+      "net": "KEY_DRAW",
+      "layer": 2,
+      "hausdorff_mm": 1.6318613776943758e-06,
+      "symmetric_difference_mm2": 0.00013000340837309685,
+      "nonempty": true
+    },
+    {
+      "net": "BAT_NTC",
+      "layer": 1,
+      "hausdorff_mm": 1.6577286874187752e-06,
+      "symmetric_difference_mm2": 2.6113059611331127e-06,
+      "nonempty": true
+    },
+    {
+      "net": "MCU_EN",
+      "layer": 1,
+      "hausdorff_mm": 2.326208425991593e-06,
+      "symmetric_difference_mm2": 1.074929845882522e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_CC1",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "AMP_EN",
+      "layer": 1,
+      "hausdorff_mm": 2.084009865279928e-06,
+      "symmetric_difference_mm2": 6.312216832064355e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_D_MINUS_MCU",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "I2C_SCL",
+      "layer": 2,
+      "hausdorff_mm": 1.8716810835601445e-06,
+      "symmetric_difference_mm2": 5.584359935332509e-05,
+      "nonempty": true
+    },
+    {
+      "net": "USB_VBUS_PRESENT",
+      "layer": 1,
+      "hausdorff_mm": 2.025613095047702e-06,
+      "symmetric_difference_mm2": 3.8383553400786935e-05,
+      "nonempty": true
+    },
+    {
+      "net": "I2S_WS",
+      "layer": 2,
+      "hausdorff_mm": 2.0042287263123786e-06,
+      "symmetric_difference_mm2": 6.38758787919782e-05,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "CHG_INT",
+      "layer": 2,
+      "hausdorff_mm": 1.7912891194071676e-06,
+      "symmetric_difference_mm2": 2.634682665243801e-05,
+      "nonempty": true
+    }
+  ],
+  "components_identical": true,
+  "components_match_explicit_plan": true,
+  "component_differences": [],
+  "planned_component_moves": [],
+  "via_drill_and_mask_parity": true,
+  "changed_or_split_old_record_ids": [],
+  "native_drc": {
+    "Differential Pair Error": 1,
+    "Connection Error": 178
+  },
+  "planned_removed_ids": [
+    "012cead8261a4a18",
+    "163b9a4e0fe48e4b",
+    "204e16d44e1837d5",
+    "2cc92fa085db5851",
+    "2d53a4cad060f9cd",
+    "34de644751ce7aa7",
+    "36d1efcfe274c82c",
+    "41c09e1a5fcc8a11",
+    "47f76120f13b31fd",
+    "4abc6964d338036f",
+    "4e00fe0ac27f9d48",
+    "5041cabdfb2083d9",
+    "55966d1e1b3de719",
+    "5eb76a55462aef4c",
+    "5efcea67521b3b40",
+    "6d982def5fe59897",
+    "77faa2620021a381",
+    "7907a930fcf1c7da",
+    "88b9c6c70c3cfcde",
+    "899871feefebf6f7",
+    "8c9733b3d5309185",
+    "8d5b199a34be4478",
+    "92961283e0f4a6e0",
+    "9a9816dd411eea1f",
+    "9b71dd56c01c7c01",
+    "a1bebd04305c332e",
+    "acd72e4b363ac6e0",
+    "b07585587664167a",
+    "b9f75b9dd5c19efb",
+    "c5550a5f7c59a30d",
+    "cb69b46f35f284e7",
+    "cd78f76d9c21f376",
+    "d026703e4bb1b440",
+    "d996290bb05e79bc",
+    "dd201d05c71f3337",
+    "e0ba8e0f5961bab4",
+    "e299f5f57258ac18",
+    "e3107d58164ba6a9",
+    "e89d1c4b85f0e0e2",
+    "efacabd8935cd1d8",
+    "fb39b553bfabb3b4",
+    "fc130ecc793a316e",
+    "fdfc660b74842944"
+  ],
+  "removed_ids_absent": true,
+  "pass": true
+}

@@ -1,0 +1,36 @@
+{
+  "pcb_unchanged": true,
+  "pcb_normalized_sha256": "e8ad272b16a8398161d4304e86ab90151f85777b09f48fae2e791cfd50a17412",
+  "pcb_drc": [],
+  "schematic_pages": [
+    {
+      "page": "84f6d612d3f054de",
+      "unchanged": true,
+      "differing_record_keys": []
+    },
+    {
+      "page": "502319e8b5256f52",
+      "unchanged": true,
+      "differing_record_keys": []
+    }
+  ],
+  "schematic_warning_refs": [
+    "D1",
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4",
+    "SW5",
+    "SW6",
+    "SW7",
+    "U10",
+    "U4",
+    "U5",
+    "U6",
+    "U8"
+  ],
+  "warning_instance_count": 13,
+  "release_approved": false,
+  "user_requires_zero_native_warnings": true,
+  "pass_unchanged_evidence": true
+}

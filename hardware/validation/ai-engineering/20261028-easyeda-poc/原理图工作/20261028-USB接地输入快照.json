@@ -1,0 +1,1287 @@
+{
+  "type": "result",
+  "id": "c4aa6fe1-f76d-4d17-bd12-0653beca607a",
+  "result": {
+    "components": [
+      {
+        "ref": "U1",
+        "part": "ESP32-S3-WROOM-1-N8R8",
+        "pins": {
+          "1": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "2": {
+            "name": "3V3",
+            "net": "3V3"
+          },
+          "3": {
+            "name": "EN",
+            "net": "MCU_EN"
+          },
+          "4": {
+            "name": "IO4",
+            "net": "I2S_BCLK"
+          },
+          "5": {
+            "name": "IO5",
+            "net": "I2S_WS"
+          },
+          "6": {
+            "name": "IO6",
+            "net": "MIC_DOUT"
+          },
+          "7": {
+            "name": "IO7",
+            "net": "SPK_DIN"
+          },
+          "8": {
+            "name": "IO15",
+            "net": ""
+          },
+          "9": {
+            "name": "IO16",
+            "net": ""
+          },
+          "10": {
+            "name": "IO17",
+            "net": ""
+          },
+          "11": {
+            "name": "IO18",
+            "net": ""
+          },
+          "12": {
+            "name": "IO8",
+            "net": "I2C_SDA"
+          },
+          "13": {
+            "name": "IO19",
+            "net": "USB_D_MINUS"
+          },
+          "14": {
+            "name": "IO20",
+            "net": "USB_D_PLUS"
+          },
+          "15": {
+            "name": "IO3",
+            "net": ""
+          },
+          "16": {
+            "name": "IO46",
+            "net": ""
+          },
+          "17": {
+            "name": "IO9",
+            "net": "I2C_SCL"
+          },
+          "18": {
+            "name": "IO10",
+            "net": "IMU_INT"
+          },
+          "19": {
+            "name": "IO11",
+            "net": "CHG_INT"
+          },
+          "20": {
+            "name": "IO12",
+            "net": ""
+          },
+          "21": {
+            "name": "IO13",
+            "net": ""
+          },
+          "22": {
+            "name": "IO14",
+            "net": ""
+          },
+          "23": {
+            "name": "IO21",
+            "net": ""
+          },
+          "24": {
+            "name": "IO47",
+            "net": ""
+          },
+          "25": {
+            "name": "IO48",
+            "net": ""
+          },
+          "26": {
+            "name": "IO45",
+            "net": ""
+          },
+          "27": {
+            "name": "IO0",
+            "net": ""
+          },
+          "28": {
+            "name": "IO35",
+            "net": ""
+          },
+          "29": {
+            "name": "IO36",
+            "net": ""
+          },
+          "30": {
+            "name": "IO37",
+            "net": ""
+          },
+          "31": {
+            "name": "IO38",
+            "net": ""
+          },
+          "32": {
+            "name": "IO39",
+            "net": ""
+          },
+          "33": {
+            "name": "IO40",
+            "net": ""
+          },
+          "34": {
+            "name": "IO41",
+            "net": ""
+          },
+          "35": {
+            "name": "IO42",
+            "net": ""
+          },
+          "36": {
+            "name": "RXD0",
+            "net": ""
+          },
+          "37": {
+            "name": "TXD0",
+            "net": ""
+          },
+          "38": {
+            "name": "IO2",
+            "net": ""
+          },
+          "39": {
+            "name": "IO1",
+            "net": ""
+          },
+          "40": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "41": {
+            "name": "GND",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "U2",
+        "part": "BMI270",
+        "pins": {
+          "1": {
+            "name": "SDO",
+            "net": "GND"
+          },
+          "2": {
+            "name": "ASDX",
+            "net": ""
+          },
+          "3": {
+            "name": "ASCX",
+            "net": ""
+          },
+          "4": {
+            "name": "INT1",
+            "net": "IMU_INT"
+          },
+          "5": {
+            "name": "VDDIO",
+            "net": "3V3"
+          },
+          "6": {
+            "name": "GNDIO",
+            "net": "GND"
+          },
+          "7": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "8": {
+            "name": "VDD",
+            "net": "3V3"
+          },
+          "9": {
+            "name": "INT2",
+            "net": ""
+          },
+          "10": {
+            "name": "OCSB",
+            "net": ""
+          },
+          "11": {
+            "name": "OSDO",
+            "net": ""
+          },
+          "12": {
+            "name": "CSB",
+            "net": "3V3"
+          },
+          "13": {
+            "name": "SCX",
+            "net": "I2C_SCL"
+          },
+          "14": {
+            "name": "SDX",
+            "net": "I2C_SDA"
+          }
+        }
+      },
+      {
+        "ref": "U3",
+        "part": "SPH0645LM4H-B-8",
+        "pins": {
+          "1": {
+            "name": "WS",
+            "net": "I2S_WS"
+          },
+          "2": {
+            "name": "SELECT",
+            "net": "GND"
+          },
+          "3": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "4": {
+            "name": "BCLK",
+            "net": "I2S_BCLK"
+          },
+          "5": {
+            "name": "VDD",
+            "net": "3V3"
+          },
+          "6": {
+            "name": "Data_Out",
+            "net": "MIC_DOUT"
+          }
+        }
+      },
+      {
+        "ref": "U4",
+        "part": "MAX98357AETE+T",
+        "pins": {
+          "1": {
+            "name": "DIN",
+            "net": "SPK_DIN"
+          },
+          "2": {
+            "name": "GAIN_SLOT",
+            "net": "PA_GAIN"
+          },
+          "3": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "4": {
+            "name": "SD_MODE#",
+            "net": "3V3"
+          },
+          "5": {
+            "name": "N.C.",
+            "net": ""
+          },
+          "6": {
+            "name": "N.C.",
+            "net": ""
+          },
+          "7": {
+            "name": "VDD",
+            "net": "3V3"
+          },
+          "8": {
+            "name": "VDD",
+            "net": "3V3"
+          },
+          "9": {
+            "name": "OUTP",
+            "net": ""
+          },
+          "10": {
+            "name": "OUTN",
+            "net": ""
+          },
+          "11": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "12": {
+            "name": "N.C.",
+            "net": ""
+          },
+          "13": {
+            "name": "N.C.",
+            "net": ""
+          },
+          "14": {
+            "name": "LRCLK",
+            "net": "I2S_WS"
+          },
+          "15": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "16": {
+            "name": "BCLK",
+            "net": "I2S_BCLK"
+          },
+          "17": {
+            "name": "EP",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "U5",
+        "part": "BQ25180YBGR",
+        "pins": {
+          "B1": {
+            "name": "SCL",
+            "net": "I2C_SCL"
+          },
+          "C1": {
+            "name": "SDA",
+            "net": "I2C_SDA"
+          },
+          "B2": {
+            "name": "SYS",
+            "net": "VSYS"
+          },
+          "D2": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "D1": {
+            "name": "TS/MR",
+            "net": "BAT_NTC"
+          },
+          "A2": {
+            "name": "IN",
+            "net": "VBUS_FUSED"
+          },
+          "C2": {
+            "name": "BAT",
+            "net": "VBAT"
+          },
+          "A1": {
+            "name": "/INT",
+            "net": "CHG_INT"
+          }
+        }
+      },
+      {
+        "ref": "U6",
+        "part": "DRV2605LDGSR",
+        "pins": {
+          "1": {
+            "name": "REG",
+            "net": "HAP_REG"
+          },
+          "2": {
+            "name": "SCL",
+            "net": "I2C_SCL"
+          },
+          "3": {
+            "name": "SDA",
+            "net": "I2C_SDA"
+          },
+          "4": {
+            "name": "IN/TRIG",
+            "net": "GND"
+          },
+          "5": {
+            "name": "EN",
+            "net": "3V3"
+          },
+          "6": {
+            "name": "VDD/NC",
+            "net": "3V3"
+          },
+          "7": {
+            "name": "OUT+",
+            "net": ""
+          },
+          "8": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "9": {
+            "name": "OUT-",
+            "net": ""
+          },
+          "10": {
+            "name": "VDD",
+            "net": "3V3"
+          }
+        }
+      },
+      {
+        "ref": "C1",
+        "part": "CL10B104KB8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C2",
+        "part": "CL10B104KB8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "R1",
+        "part": "0603WAF4701T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "I2C_SDA"
+          }
+        }
+      },
+      {
+        "ref": "R2",
+        "part": "0603WAF4701T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "I2C_SCL"
+          }
+        }
+      },
+      {
+        "ref": "C3",
+        "part": "CL10B104KB8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "R3",
+        "part": "0603WAF1003T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "MIC_DOUT"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "U7",
+        "part": "RT9013-33GB",
+        "pins": {
+          "1": {
+            "name": "VIN",
+            "net": "VSYS"
+          },
+          "2": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "3": {
+            "name": "EN",
+            "net": "VSYS"
+          },
+          "4": {
+            "name": "NC",
+            "net": ""
+          },
+          "5": {
+            "name": "VOUT",
+            "net": "3V3"
+          }
+        }
+      },
+      {
+        "ref": "C4",
+        "part": "CL10B104KB8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "VSYS"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C5",
+        "part": "CL10A106KP8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C6",
+        "part": "CL10A106KP8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "VSYS"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C7",
+        "part": "CL10A106KP8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C8",
+        "part": "CL10B104KB8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C9",
+        "part": "CL10A105KA8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "VBUS_FUSED"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C10",
+        "part": "CL10A106KP8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "VSYS"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C11",
+        "part": "CL10A105KA8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "VBAT"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "R4",
+        "part": "0603WAF1002T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "CHG_INT"
+          }
+        }
+      },
+      {
+        "ref": "C12",
+        "part": "CL10A105KA8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "HAP_REG"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C13",
+        "part": "CL10A105KA8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C14",
+        "part": "CL10B104KB8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "C15",
+        "part": "CL10A106KP8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "R5",
+        "part": "0603WAF1003T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "PA_GAIN"
+          }
+        }
+      },
+      {
+        "ref": "J1",
+        "part": "USB4105-GF-A-120",
+        "pins": {
+          "1": {
+            "name": "EH",
+            "net": "GND"
+          },
+          "2": {
+            "name": "EH",
+            "net": "GND"
+          },
+          "3": {
+            "name": "EH",
+            "net": "GND"
+          },
+          "4": {
+            "name": "EH",
+            "net": "GND"
+          },
+          "B5": {
+            "name": "CC2",
+            "net": "USB_CC2"
+          },
+          "B6": {
+            "name": "Dp2",
+            "net": "USB_D_PLUS"
+          },
+          "B7": {
+            "name": "Dn2",
+            "net": "USB_D_MINUS"
+          },
+          "B8": {
+            "name": "SBU2",
+            "net": ""
+          },
+          "B1-A12": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "B4-A9": {
+            "name": "VBUS",
+            "net": "USB_VBUS_RAW"
+          },
+          "A1-B12": {
+            "name": "GND",
+            "net": "GND"
+          },
+          "A4-B9": {
+            "name": "VBUS",
+            "net": "USB_VBUS_RAW"
+          },
+          "A5": {
+            "name": "CC1",
+            "net": "USB_CC1"
+          },
+          "A6": {
+            "name": "Dp1",
+            "net": "USB_D_PLUS"
+          },
+          "A7": {
+            "name": "Dn1",
+            "net": "USB_D_MINUS"
+          },
+          "A8": {
+            "name": "SBU1",
+            "net": ""
+          }
+        }
+      },
+      {
+        "ref": "J2",
+        "part": "SM03B-SRSS-TB(LF)(SN)",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": ""
+          },
+          "2": {
+            "name": "2",
+            "net": ""
+          },
+          "3": {
+            "name": "3",
+            "net": ""
+          },
+          "4": {
+            "name": "4",
+            "net": ""
+          },
+          "5": {
+            "name": "5",
+            "net": ""
+          }
+        }
+      },
+      {
+        "ref": "J3",
+        "part": "SM02B-SRSS-TB(LF)(SN)",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": ""
+          },
+          "2": {
+            "name": "2",
+            "net": ""
+          },
+          "3": {
+            "name": "3",
+            "net": ""
+          },
+          "4": {
+            "name": "4",
+            "net": ""
+          }
+        }
+      },
+      {
+        "ref": "J4",
+        "part": "SM02B-SRSS-TB(LF)(SN)",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": ""
+          },
+          "2": {
+            "name": "2",
+            "net": ""
+          },
+          "3": {
+            "name": "3",
+            "net": ""
+          },
+          "4": {
+            "name": "4",
+            "net": ""
+          }
+        }
+      },
+      {
+        "ref": "R6",
+        "part": "0603WAF1002T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "3V3"
+          },
+          "2": {
+            "name": "2",
+            "net": "MCU_EN"
+          }
+        }
+      },
+      {
+        "ref": "C16",
+        "part": "CL10A105KA8NNNC",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "MCU_EN"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "R7",
+        "part": "0603WAF5101T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "USB_CC1"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      },
+      {
+        "ref": "R8",
+        "part": "0603WAF5101T5E",
+        "pins": {
+          "1": {
+            "name": "1",
+            "net": "USB_CC2"
+          },
+          "2": {
+            "name": "2",
+            "net": "GND"
+          }
+        }
+      }
+    ],
+    "drc": [
+      {
+        "type": "warn",
+        "rule": "SHOWDANDLING",
+        "primitives": [
+          {
+            "primitiveId": "becd315b5369eba8",
+            "sheet": "8c7883d2e7a5118d",
+            "name": "$1N66"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "primitives": [
+          {
+            "primitiveId": "df484fe6549e6b7c-e33",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "8"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e37",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "9"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e41",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "10"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e45",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "11"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e61",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "15"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e65",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "16"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e81",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "20"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e85",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "21"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e89",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "22"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e93",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "23"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e97",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "24"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e101",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "25"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e105",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "26"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e109",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "27"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e113",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "28"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e117",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "29"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e121",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "30"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e125",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "31"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e129",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "32"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e133",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "33"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e137",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "34"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e141",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "35"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e145",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "36"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e149",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "37"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e153",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "38"
+          },
+          {
+            "primitiveId": "df484fe6549e6b7c-e157",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U1",
+            "name": "39"
+          },
+          {
+            "primitiveId": "a2313a5f644ac34e-e9",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U2",
+            "name": "2"
+          },
+          {
+            "primitiveId": "a2313a5f644ac34e-e13",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U2",
+            "name": "3"
+          },
+          {
+            "primitiveId": "a2313a5f644ac34e-e37",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U2",
+            "name": "9"
+          },
+          {
+            "primitiveId": "a2313a5f644ac34e-e41",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U2",
+            "name": "10"
+          }
+        ]
+      },
+      {
+        "type": "warn",
+        "rule": "CHECKFLOATPIN",
+        "primitives": [
+          {
+            "primitiveId": "a2313a5f644ac34e-e45",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U2",
+            "name": "11"
+          },
+          {
+            "primitiveId": "f58532fa44fc6033-e21",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U4",
+            "name": "5"
+          },
+          {
+            "primitiveId": "f58532fa44fc6033-e25",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U4",
+            "name": "6"
+          },
+          {
+            "primitiveId": "f58532fa44fc6033-e37",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U4",
+            "name": "9"
+          },
+          {
+            "primitiveId": "f58532fa44fc6033-e41",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U4",
+            "name": "10"
+          },
+          {
+            "primitiveId": "f58532fa44fc6033-e49",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U4",
+            "name": "12"
+          },
+          {
+            "primitiveId": "f58532fa44fc6033-e53",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U4",
+            "name": "13"
+          },
+          {
+            "primitiveId": "17b831073f1f6e75-e29",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U6",
+            "name": "7"
+          },
+          {
+            "primitiveId": "17b831073f1f6e75-e37",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U6",
+            "name": "9"
+          },
+          {
+            "primitiveId": "5e23ee5b6240f8c0-e16",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "U7",
+            "name": "4"
+          },
+          {
+            "primitiveId": "d749567e14dcbf44-e15",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J1",
+            "name": "B8"
+          },
+          {
+            "primitiveId": "d749567e14dcbf44-e56",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J1",
+            "name": "A8"
+          },
+          {
+            "primitiveId": "93fd2eb5f93da359-e5",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J2",
+            "name": "1"
+          },
+          {
+            "primitiveId": "93fd2eb5f93da359-e9",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J2",
+            "name": "2"
+          },
+          {
+            "primitiveId": "93fd2eb5f93da359-e13",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J2",
+            "name": "3"
+          },
+          {
+            "primitiveId": "93fd2eb5f93da359-e17",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J2",
+            "name": "4"
+          },
+          {
+            "primitiveId": "93fd2eb5f93da359-e21",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J2",
+            "name": "5"
+          },
+          {
+            "primitiveId": "476e1539bac85c00-e4",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J3",
+            "name": "1"
+          },
+          {
+            "primitiveId": "476e1539bac85c00-e8",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J3",
+            "name": "2"
+          },
+          {
+            "primitiveId": "476e1539bac85c00-e12",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J3",
+            "name": "3"
+          },
+          {
+            "primitiveId": "476e1539bac85c00-e16",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J3",
+            "name": "4"
+          },
+          {
+            "primitiveId": "649cbbd91720e65e-e4",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J4",
+            "name": "1"
+          },
+          {
+            "primitiveId": "649cbbd91720e65e-e8",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J4",
+            "name": "2"
+          },
+          {
+            "primitiveId": "649cbbd91720e65e-e12",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J4",
+            "name": "3"
+          },
+          {
+            "primitiveId": "649cbbd91720e65e-e16",
+            "sheet": "8c7883d2e7a5118d",
+            "designator": "J4",
+            "name": "4"
+          }
+        ]
+      }
+    ],
+    "passed": false
+  },
+  "timestamp": 1793200069456
+}

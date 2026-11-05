@@ -1,0 +1,19 @@
+{
+  "tool": "Rhino 8.34.26223.11002 (macOS, Evaluation license) — RhinoCommon + Python 3 (rhinocode CLI)",
+  "invocation": "ln -sfn <runs/rhino 绝对路径> <scratchpad>/rr; \"/Applications/Rhino 8.app/Contents/Resources/bin/rhinocode\" script <scratchpad>/rr/{tray,keycap,shell}.py（参数由同目录 tray_params.json / shell_params.json 提供；rhinocode 不接受含空格/中文的路径，所以经 ASCII 软链接调用）",
+  "tasks": {
+    "T1": {"status": "done", "attempts": 1, "notes": "tray.py；尖角偏移自算；单实体 IsSolid=True；与带孔主板布尔求交为空；STEP 1 个 MANIFOLD_SOLID_BREP"},
+    "T2": {"status": "done", "attempts": 2, "notes": "keycap.py；第 1 次多段截面拉伸成一张折角面导致倒圆失败（导出了未倒圆件），第 2 次 SplitKinkyFaces 后对外圆柱面 4 条边倒圆 0.3 成功；包围盒 (-11,-7.5,-3.5)-(11,7.5,0.9)"},
+    "T3": {"status": "done", "attempts": 2, "notes": "shell.py；第 1 次布尔差对完全内含的空腔返回空，第 2 次先合并内腔与 USB 工具体再减；Z=0 分壳为两个闭合实体；主板按考题板底 Z=-0.6 放入，与两半壳求交为空"},
+    "T4": {"status": "done", "attempts": 2, "notes": "只改 tray_params.json 与 shell_params.json 后各重跑一次同一脚本（tray.py 1 次、shell.py 1 次），均一次成功；参数版本存于 params_archive/"}
+  },
+  "started_at": "2026-11-05T06:15:59Z",
+  "finished_at": "2026-11-05T06:25:03Z",
+  "human_intervention": "无（另有 2 次环境探针 probe.py，不计入 attempts，见 log.md）",
+  "known_issues": [
+    "光滑放样在截面间外凸：外形包围盒 X ±25.579、Z ±22.571，略大于最大截面 50×44",
+    "inputs/id07-parameters.json 的 dxf_to_assembly.bottom_z=-7.4 与考题 T3 的板底 Z=-0.6 不一致，按考题使用 -0.6",
+    "主板不干涉只用 Brep 布尔求交为空来判定，未单独计算最小间隙",
+    "STEP 用 _-Export 默认选项导出（文件头 ST-Developer，schema CONFIG_CONTROL_DESIGN），Evaluation 许可证下导出未受限"
+  ]
+}

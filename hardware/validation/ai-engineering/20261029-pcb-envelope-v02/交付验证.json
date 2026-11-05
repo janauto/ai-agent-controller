@@ -1,0 +1,29 @@
+{
+  "MPN_and_designator_match_final_netlist": 56,
+  "board_counts": {
+    "MAIN": 52,
+    "KEY": 4
+  },
+  "csv_rows_excluding_header": 56,
+  "dxf_closed_segments": 6,
+  "dxf_envelope_mm": [
+    24,
+    94.5
+  ],
+  "local_links": "PASS",
+  "png_visually_inspected": true,
+  "geometry": "see 几何检查.json; wire/support/duct volumes not checked",
+  "sha256": {
+    "build_v02.py": "539929919f6c0a018923303bc133930437c8f160e11733da453d0bfcc4e40825",
+    "check_layout.py": "acb7a62eda6f8ac473d1dea18cb038d5acba4cf58564748b7be93cf7dfcf51c4",
+    "输入版本.json": "7463a7cb5f2841a8af9cd901ae10f5af33ce3d72e12d81d6708f057a72743e4c",
+    "archive_scope.py": "b3457445d83b7958d26675996f71808b206f293f7d9b9413dd6583cd66615b1d",
+    "单主板_声学与稳定性堆叠_V02.svg": "ad85f152281f7d8a1d84d4c32ed0537087e76a668d8f3074aa2ecad27bac362a",
+    "layout-v02.json": "87192777e1ac66248e0a7225a45327a2f38a9fafbc57e9a57fb59ff4574deb26",
+    "归档范围.json": "c1a47daec4ad01fea911fca177f1530041a2360852390a613d8382b084e7754d",
+    "56件单主板预布局.csv": "f623c15a098dfd8399cafc741ba967def1ac81251751b59563c230a0891145ac",
+    "MAIN_24x94p5mm_集成板框.dxf": "c2d1d9441f825bd0d888ca5d1f492cf5e47fccd27b471d5265107f414c0aef1e",
+    "单主板_声学与稳定性堆叠_V02.png": "4cdd6daaf25950f5aedfe107aa344eb02bed5c559175e1b1125efe8abfed9295",
+    "几何检查.json": "2c7b7aa2769cae946ede4c28cf6079199ae74e14152e4715cd699785f6952316"
+  }
+}

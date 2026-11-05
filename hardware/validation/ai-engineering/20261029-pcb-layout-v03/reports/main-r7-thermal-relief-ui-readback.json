@@ -1,0 +1,18 @@
+{
+  "native_rule": "Plane / Copper Zone / copperRegion",
+  "ui_verified": true,
+  "single_and_multilayer_pads": {
+    "connectMode": 0,
+    "ui_label": "发散",
+    "spoke_width_mm": 0.254,
+    "gap_mm": 0.254,
+    "angle_deg": 90
+  },
+  "tracks": {
+    "trackConnectMode": 0,
+    "ui_label": "直连"
+  },
+  "changed": false,
+  "evidence": "../screenshots/82-r7-thermal-relief-rule-readback.png",
+  "scope": "Confirmed default GUI rule; does not prove every physical pad has enough connected spokes or adequate current capacity"
+}

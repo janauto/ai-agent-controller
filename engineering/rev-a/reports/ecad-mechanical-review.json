@@ -1,0 +1,160 @@
+{
+  "status": "NOMINAL_CROSS_MODULE_INTERFERENCE_PASS",
+  "scope": "actual exported PCB components against existing nominal mechanics; key motion, assembly paths and tolerances are separate checks",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_ECAD_REVIEW.FCStd",
+  "valid": true,
+  "exchanges": [
+    {
+      "object": "MainPCBAssembly",
+      "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/electrical/exchange/aikey_main.step",
+      "solids": 66,
+      "translation_mm": [
+        -12,
+        98,
+        -8.5
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          24.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -42.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          -12.0,
+          98.0,
+          -8.5
+        ],
+        [
+          12.0,
+          98.0,
+          -8.5
+        ],
+        [
+          -12.0,
+          56.0,
+          -8.5
+        ]
+      ],
+      "notes": "24x42x1 nominal PCB; actual front/back component shapes. Backside clearance review required.",
+      "reopened_fiducial_distance_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "object": "USBPCBAssembly",
+      "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/electrical/exchange/aikey_usb.step",
+      "solids": 40,
+      "translation_mm": [
+        8,
+        2,
+        -0.4
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          16.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -13.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          8.0,
+          2.0,
+          -0.4
+        ],
+        [
+          -8.0,
+          2.0,
+          -0.4
+        ],
+        [
+          8.0,
+          15.0,
+          -0.4
+        ]
+      ],
+      "notes": "16x13x.8 board; front PCB edge is 2 mm inside housing. Connector opens toward -Y; mating face recessed 0.925 mm.",
+      "reopened_fiducial_distance_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "object": "MicPCBAssembly",
+      "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/electrical/exchange/aikey_mic.step",
+      "solids": 4,
+      "translation_mm": [
+        -14.18,
+        106,
+        1.5
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          7.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -7.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          -14.18,
+          106.0,
+          1.5
+        ],
+        [
+          -7.18,
+          106.0,
+          1.5
+        ],
+        [
+          -14.18,
+          106.0,
+          -5.5
+        ]
+      ],
+      "notes": "PDM body faces inward -Y; PCB bottom-port center aligns x=-10,z=-2. Outer acoustic duct and seal pending.",
+      "reopened_fiducial_distance_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "collisions": [],
+  "remaining": "Resolve collisions, then integrate mounts, ducts, wiring, antenna, retention and full key motion. Original structure source not overwritten."
+}

@@ -1,0 +1,92 @@
+{
+  "boards_unchanged": true,
+  "other_54_component_envelopes_unchanged": true,
+  "C11": {
+    "ref": "C11",
+    "mpn": "CL10A105KA8NNNC",
+    "value": "1uF",
+    "board": "MAIN",
+    "side": "A",
+    "local_xy": [
+      -4.84999906,
+      15.850000800000004
+    ],
+    "body_mm": [
+      1.8,
+      1.0,
+      1.2
+    ],
+    "center": [
+      -4.84999906,
+      65.6000008,
+      -5.6000000000000005
+    ],
+    "matrix": [
+      [
+        6.123233995736766e-17,
+        -1.0,
+        0
+      ],
+      [
+        1.0,
+        6.123233995736766e-17,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "note": "简化封装/装配预算，非完整焊盘"
+  },
+  "U5": {
+    "ref": "U5",
+    "mpn": "BQ25180YBGR",
+    "value": "",
+    "board": "MAIN",
+    "side": "A",
+    "local_xy": [
+      -6.000012,
+      14.249998919999996
+    ],
+    "body_mm": [
+      1.61,
+      1.06,
+      0.5
+    ],
+    "center": [
+      -6.000012,
+      63.999998919999996,
+      -5.95
+    ],
+    "matrix": [
+      [
+        1.0,
+        -0.0,
+        0
+      ],
+      [
+        0.0,
+        1.0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "note": "TI BQ25180YBGR Rev C，YBG0008-C01 最大封装外形；非实物测量"
+  },
+  "microphone_hole": {
+    "center": [
+      -7.28968,
+      71.00001
+    ],
+    "diameter": 0.4,
+    "note": "同步当前实际 NPTH；仅几何一致性，孔径的声学性能及钻孔公差仍需验证"
+  },
+  "DXF_microphone_matches_actual_drill": true,
+  "limited_checks_passed": true
+}

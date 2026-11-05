@@ -1,0 +1,8 @@
+你是硬件独立复核员，必须用实际证据，禁止把 DRC0 推成可发板。只读文件，不修改。项目根目录 /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03 。当前用户严格要求双层、手工烙铁热风、原生13项库匹配警告不忽略不改名掩盖、不放宽规则。正在隔离 E20 修复，与正式 R9E19 分开。
+请审查两项独立修复能否按当前证据采纳，以及剩余封装正规修复路线。主要材料：closure/20261102-independent-fixes/E20-baseline-document.json、E20-U10-cache-repair.json（这个快照 PCB DRC0，U6+U10换真实目录封装并局部补线；还未改USB）、E20-U6-schematic-cache-repair.json（完整两页原理图检查剩11个ATTRMATCHCODE，U6/U10已消失）、E20-fix-U10-schematic.json。P1/P2在隔离项目重分配页面UUID，元件编号及管脚网络不得改变。U10的新目录封装由新取得真实TPS3808G01DBVR/C19653器件加载，缓存uuid7ae11e3a44068f4a，对应原先E17的01c0af25c37f0053。U6的afeef54db7f8a699对应真实DRV2605LDGSR/C527464。未修改料号/供货编号/规则。
+原厂图 sources/DRV2605LDGSR-land-70.png（DGS0010A，勿误读73页BGA）、sources/TI-TPS3808-land-pattern-37.png（DBV0006A，勿误读WSON页）。U6目录铜盘0.30×1.30，行中心4.70，TI示例0.30×1.45行中心4.40，需结合DRV2605L.pdf实际引脚尺寸评估脚端/脚跟覆盖与手工装配。U10目录铜盘1.1×0.6、0.95节距、2.6行距。原生epro2备份可解析zip .epru，PAD的铜/阻焊/锡膏需分开，额外FILL可为钢网开窗，不能误判。
+问题：
+1. 两项封装的实体尺寸与管脚映射是否有阻断风险？用逐脚网络证据核对变化；若工具无法看图明确说未验。
+2. U4 MAX98357AETE+T、D1 SMF6.0A-T13、U8 TPS63001DRCR及7只ALPS开关仍匹配警告。既有E15 stock开关CAM有3只底部铜侵入ALPS禁布区，不能直接用；U4 EP1.5/独立paste1.2=64%（旧报告100%是误读）；U8目录EP较TI小。读closure/20261102-native-zero/任务归档.md及对应E15-CAM-fable-followup.json，指出能独立推进的真实修复，不重复只说等U5工单。
+3. 用户群聊USB截图意见：当前D+在U9输出有补偿绕行，输出换层via距离2.65mm。一次E20-USB-output-fix.json试验去掉回环后暴露与USB_VBUS_RAW的12条间距以及主USB网络长度差3.942mm，不作为合格候选。这一变化需联动USB输入/J1、串联电阻位置和真实端到端路径，不能单凭同名网总长度下结论。简述建议且区分“异层投影相交本身不等于错误”与“参考地被切断”的实际风险。
+用短中文给出逐项 PASS/BLOCK/未验证，引用确切文件，不虚报全板已放行。不使用新的模型替代或外发通信。

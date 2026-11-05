@@ -1,0 +1,54 @@
+{
+  "via_changes": [
+    {
+      "uuid": "94f69316-3f4a-4f63-9eb8-5dcf289285d9",
+      "net": "/MCU_EN",
+      "at": [
+        "50.6675",
+        "72.3206"
+      ],
+      "old_pad_mm": 0.6,
+      "new_pad_mm": 0.55,
+      "drill_mm": 0.3,
+      "annulus_mm": 0.125
+    },
+    {
+      "uuid": "b55291f2-ae65-4f43-ad8d-672b9a48b12f",
+      "net": "/BOOT_N",
+      "at": [
+        "50.6675",
+        "74.85"
+      ],
+      "old_pad_mm": 0.6,
+      "new_pad_mm": 0.55,
+      "drill_mm": 0.3,
+      "annulus_mm": 0.125
+    },
+    {
+      "uuid": "13cfe952-8e5d-421f-ad6b-363757029fca",
+      "net": "/UART_RX",
+      "at": [
+        "50.6675",
+        "85.5825"
+      ],
+      "old_pad_mm": 0.6,
+      "new_pad_mm": 0.55,
+      "drill_mm": 0.3,
+      "annulus_mm": 0.125
+    },
+    {
+      "uuid": "cd969315-3b24-4c2d-b401-9fb09b65ede1",
+      "net": "/UART_TX",
+      "at": [
+        "50.6675",
+        "77.2355"
+      ],
+      "old_pad_mm": 0.6,
+      "new_pad_mm": 0.55,
+      "drill_mm": 0.3,
+      "annulus_mm": 0.125
+    }
+  ],
+  "tuning_shift_y_mm": 0.5,
+  "reason": "0.19 mm USB width requires additional clearance to four edge control vias. Via pad 0.55 mm keeps 0.125 mm annulus above the unchanged 0.10 mm rule. Tuning is below the UART_TX via rather than crossing its annulus."
+}

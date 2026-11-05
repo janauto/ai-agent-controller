@@ -1,0 +1,13 @@
+file 'replay-frames/00.png'
+duration 3
+file 'replay-frames/01.png'
+duration 3
+file 'replay-frames/02.png'
+duration 3
+file 'replay-frames/03.png'
+duration 3
+file 'replay-frames/04.png'
+duration 3
+file 'replay-frames/05.png'
+duration 3
+file 'replay-frames/05.png'

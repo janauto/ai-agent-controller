@@ -1,0 +1,102 @@
+{
+  "authority": {
+    "source_sha256": "26f2e828b4ea15c0698e73fe66d6f50e2984eb1f91a6a9e405cd35b7923a20c1",
+    "count": 56,
+    "refs_match": true,
+    "mpn_mismatch": []
+  },
+  "outside_shell": [],
+  "mount_keepout": [],
+  "B_support_keepout": [],
+  "height_violations": [],
+  "key_motion": [
+    {
+      "moving": "KEY_LEFT_LINK",
+      "phase": 0.5,
+      "other": "SW1",
+      "volume": 0.4237839121828574,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_LEFT_LINK",
+      "phase": 0.75,
+      "other": "SW1",
+      "volume": 1.0856758682741194,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_LEFT_LINK",
+      "phase": 1,
+      "other": "SW1",
+      "volume": 1.8853038547161884,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_RIGHT_LINK",
+      "phase": 0.5,
+      "other": "SW2",
+      "volume": 0.4237839121828574,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_RIGHT_LINK",
+      "phase": 0.75,
+      "other": "SW2",
+      "volume": 1.0856758682741194,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_RIGHT_LINK",
+      "phase": 1,
+      "other": "SW2",
+      "volume": 1.8913049666049622,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_V_CAP",
+      "phase": 0.75,
+      "other": "SW3",
+      "volume": 0.0010623628644434615,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_V_CAP",
+      "phase": 1,
+      "other": "SW3",
+      "volume": 0.057482755714688895,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_S_CAP",
+      "phase": 0.75,
+      "other": "SW4",
+      "volume": 0.1632806270286002,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_S_CAP",
+      "phase": 1,
+      "other": "SW4",
+      "volume": 0.8187931085083309,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    }
+  ],
+  "step": {
+    "valid": true,
+    "solid_count": 96,
+    "volume_mm3": 49940.14732035701,
+    "native_sum_volume_mm3": 49942.07140983341,
+    "volume_error_mm3": -1.9240894763934193
+  },
+  "microphone_PCB_hole": {
+    "center_mm": [
+      -7.28968,
+      71.00001
+    ],
+    "diameter_mm": 0.4,
+    "center_void": true,
+    "inner_radial_void": true,
+    "outer_radial_solid": true,
+    "scope": "Nominal CAD geometry only; not acoustic or drill tolerance validation"
+  }
+}

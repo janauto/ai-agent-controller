@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "3b6bbfc5-3830-4fdd-857a-e789aafa40d5",
+  "result": {
+    "id": "570c95ac68f57b76",
+    "ref": "C5",
+    "part": "CL10A106KP8NNNC",
+    "c": "C19702",
+    "pins": [
+      {
+        "number": "1",
+        "name": "1",
+        "x": 1340,
+        "y": 1130,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "2",
+        "x": 1380,
+        "y": 1130,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197306249
+}

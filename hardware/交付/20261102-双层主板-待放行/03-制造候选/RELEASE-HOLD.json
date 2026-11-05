@@ -1,0 +1,37 @@
+{
+  "status": "HOLD_USER_REQUIRES_NATIVE_ZERO_WARNINGS",
+  "release_approved": false,
+  "user_waiver_approved": false,
+  "zero_native_warnings_required": true,
+  "native_pcb_drc_count": 0,
+  "schematic_warning_rule_types": 1,
+  "schematic_warning_instance_count": 13,
+  "schematic_warning_refs": [
+    "D1",
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4",
+    "SW5",
+    "SW6",
+    "SW7",
+    "U10",
+    "U4",
+    "U5",
+    "U6",
+    "U8"
+  ],
+  "review_model_verified": "claude-fable-5-1",
+  "review_rounds_completed": 3,
+  "hardware_acceptance_complete": false,
+  "physical_tests_performed": false,
+  "unclosed": [
+    "Native library matching warnings and root-cause experiment",
+    "Battery/NTC/firmware/load and PTC validation",
+    "Inactive D1/U8 alternative metadata cleanup",
+    "USB signal quality and enumeration; optional capacitor pads not reserved",
+    "Fabrication tolerances, final mechanical fit and RF tests"
+  ],
+  "gerber_sha256": "0f6e11ee99f1459f88e9edecb30f9f9dea064cb18d035e5326513071f5ba402b",
+  "checkpoint_sha256": "6da7a824e558c21b7bdab0c7c5f406971883772a45efc53e042fe3e69fb2939c"
+}

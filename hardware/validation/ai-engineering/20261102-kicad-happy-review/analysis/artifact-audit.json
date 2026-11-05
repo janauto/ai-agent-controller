@@ -1,0 +1,178 @@
+{
+  "scope": "Custom paste polygons and explicit Excellon features; not full assembly qualification",
+  "files_sha256": {
+    "Gerber_TopSilkscreenLayer.GTO": "a76475a2057e981c67186ec584eeb0a13ffbd5b03e46df449366efdafa13d1ef",
+    "Gerber_BottomLayer.GBL": "521088ec4ff6157ac0b10ba02ab0f21dd09c13c0ca7fbaf184a49f59ffbabcd3",
+    "Gerber_BottomSolderMaskLayer.GBS": "b09016c304f79b74fa93de759f1d0dd003b11747be5327589836a01f17abdef1",
+    "Gerber_TopLayer.GTL": "a3ee560e7c590e5ae4d951eb80924ef2c955c068c953cafb921275a1b5e111e3",
+    "Drill_NPTH_Through.DRL": "cae2be911c8946aa6fecbc2d7cedde2854d685c31dfe84a5aeaf0ad6230e833e",
+    "Gerber_BoardOutlineLayer.GKO": "d5c6a49860cf4ecc344459bd02aba9ac0757d70eeb06d744364c15c359f9daf6",
+    "Drill_PTH_Through_Via.DRL": "f1db905335268d19bd8c8cef7e936c7ff1e2c05a5c40a8fe49a47eb1b62b43b4",
+    "Gerber_TopPasteMaskLayer.GTP": "5d5c1fa38c4d9010524984492cc3585628760b691811393a4c17cebd43ddc353",
+    "Drill_PTH_Through.DRL": "d71118e93690c8756435ece4a150decd8faf7ffece6e45f5c4a889242adc9d3a",
+    "Gerber_DrillDrawingLayer.GDD": "431fd693674eeed82dabb4a9876b57fecb210ea28ee5fa01ae92f19073721bd7",
+    "FlyingProbeTesting.json": "60a89d61d242b30267778804b4215e83b190a2bcbd044e1c1c572b5c34a13d19",
+    "Gerber_BottomSilkscreenLayer.GBO": "a77d043bed9b003deb71fa1a9a623b58987d6fcf7e63a1cd26b93ab40d6aa590",
+    "Gerber_DocumentLayer.GDL": "c1f3f9b4870790637dd1943a0b9b6b56c31c31a5c646edb4813585ac28241476",
+    "Gerber_TopSolderMaskLayer.GTS": "3d7fbad8a2c4d5b9184aee6ce68ab1a21708b422dc41d4c6a3e30facb63fcdb6",
+    "Gerber_BottomPasteMaskLayer.GBP": "b47d64f480ad2946394a04bf1438053071e954eecd45afb4482a3133ca3a8009",
+    "PCB\u4e0b\u5355\u5fc5\u8bfb.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+  },
+  "paste_checks": [
+    {
+      "ref": "R15",
+      "primitive": "e5",
+      "coverage": 0.9999942497104234,
+      "pass": true
+    },
+    {
+      "ref": "R15",
+      "primitive": "e6",
+      "coverage": 0.9999950440377439,
+      "pass": true
+    },
+    {
+      "ref": "R16",
+      "primitive": "e5",
+      "coverage": 0.9999947281923806,
+      "pass": true
+    },
+    {
+      "ref": "R16",
+      "primitive": "e6",
+      "coverage": 0.9999941799876392,
+      "pass": true
+    },
+    {
+      "ref": "R17",
+      "primitive": "e5",
+      "coverage": 0.9999925905357394,
+      "pass": true
+    },
+    {
+      "ref": "R17",
+      "primitive": "e6",
+      "coverage": 0.9999963548023245,
+      "pass": true
+    },
+    {
+      "ref": "R18",
+      "primitive": "e5",
+      "coverage": 0.9999927328367665,
+      "pass": true
+    },
+    {
+      "ref": "R18",
+      "primitive": "e6",
+      "coverage": 0.9999962068503252,
+      "pass": true
+    },
+    {
+      "ref": "R19",
+      "primitive": "e5",
+      "coverage": 0.9999937818186304,
+      "pass": true
+    },
+    {
+      "ref": "R19",
+      "primitive": "e6",
+      "coverage": 0.9999948401384368,
+      "pass": true
+    },
+    {
+      "ref": "R20",
+      "primitive": "e5",
+      "coverage": 0.9999933172986759,
+      "pass": true
+    },
+    {
+      "ref": "R20",
+      "primitive": "e6",
+      "coverage": 0.9999951092057799,
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "primitive": "a17d84d27edbceec",
+      "coverage": 0.9999992748509536,
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "primitive": "48324bf3f7eee100",
+      "coverage": 0.9999999064788971,
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "primitive": "0993b46bff7fb868",
+      "coverage": 0.9999974606773753,
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "primitive": "84a0b1efb0ef03b9",
+      "coverage": 0.9999980889814766,
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "primitive": "f610ef64cda26631",
+      "coverage": 0.9999974592917262,
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "primitive": "ceb0235dfa1efe80",
+      "coverage": 0.9999974417517459,
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "primitive": "097d0b3c8b80c527",
+      "coverage": 0.9999914214617069,
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "primitive": "398ba298077e1e89",
+      "coverage": 0.9999926719767706,
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "primitive": "dc8e119565662848",
+      "coverage": 0.9999947509804058,
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "primitive": "1736787fdc71b3fb",
+      "coverage": 0.9999955141523051,
+      "pass": true
+    }
+  ],
+  "paste_pass": true,
+  "drill_feature_counts": {
+    "Drill_NPTH_Through.DRL": 6,
+    "Drill_PTH_Through.DRL": 174,
+    "Drill_PTH_Through_Via.DRL": 170
+  },
+  "auxiliary_vias_already_in_primary_pth": 170,
+  "unique_drill_features": 180,
+  "unique_drill_kinds": {
+    "round": 176,
+    "slot": 4
+  },
+  "outline_gerber_bounds_mm": [
+    -0.05,
+    -0.05,
+    24.05,
+    94.55
+  ],
+  "upstream_false_positive_notes": [
+    "GR-004 flash-only paste ratio omits polygon regions and includes copper vias/PTH.",
+    "Upstream total_holes=350 includes 170 duplicate auxiliary vias. Actual distinct features: 176 round + 4 slots.",
+    "Upstream board_dimensions is empty and Edge.Cuts extents are zero: do not accept its aligned=true as contour verification."
+  ]
+}

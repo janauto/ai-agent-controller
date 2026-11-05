@@ -1,0 +1,46 @@
+{
+  "source": "KiCad 10.0.6 Infineon PG-LLGA-5-1",
+  "manufacturer_datasheet": "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e",
+  "source_sha256": "3cda14303f52dddd8207fa0adcc308f850dd11130b1100beb0b5736562c65793",
+  "variant": "Infineon_PG-LLGA-5-1_AcousticRing03",
+  "variant_sha256": "f12e1633aa77da14ca6201c46dd348ba5b74b7016a7a376df2d6118050a5b092",
+  "hole_diameter_mm": 0.8,
+  "ground_ring_center_radius_mm": 0.81,
+  "ground_ring_copper_width_mm": 0.3,
+  "minimum_nominal_drill_copper_gap_mm": 0.26,
+  "paste_apertures": [
+    {
+      "aperture": 4,
+      "original_area_mm2": 0.2536746217,
+      "variant_area_mm2": 0.16871978094863613
+    },
+    {
+      "aperture": 5,
+      "original_area_mm2": 0.25367447354250006,
+      "variant_area_mm2": 0.16870212736592294
+    },
+    {
+      "aperture": 6,
+      "original_area_mm2": 0.253674435021,
+      "variant_area_mm2": 0.16870224802217507
+    },
+    {
+      "aperture": 8,
+      "original_area_mm2": 0.25367447354249995,
+      "variant_area_mm2": 0.16870212736592285
+    },
+    {
+      "aperture": 9,
+      "original_area_mm2": 0.253674328479,
+      "variant_area_mm2": 0.168702084950585
+    },
+    {
+      "aperture": 10,
+      "original_area_mm2": 0.25367462169999994,
+      "variant_area_mm2": 0.1687197809486361
+    }
+  ],
+  "nominal_radial_copper_margin_mm": 0.03,
+  "reason": "Retain project 0.25 mm hole-to-copper constraint. Original library annulus did not meet it. Copper annulus and six stencil openings are explicitly revised, not the sound hole.",
+  "qualification": "ENGINEERING_DERIVATIVE; 0.30 mm continuous ground seal, paste volume, acoustic leakage and reflow must be qualified on prototype; not manufacturer-approved land."
+}

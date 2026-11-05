@@ -1,0 +1,24 @@
+{
+  "files": 7,
+  "links": 250,
+  "pass_": true,
+  "prior_missing_while_gif_generating": [
+    [
+      "hardware/当前主板/README.md",
+      "../validation/ai-engineering/20261029-pcb-layout-v03/demonstration/PCB-layout-progress-r14.gif"
+    ],
+    [
+      "hardware/validation/ai-engineering/20261029-pcb-layout-v03/任务归档.md",
+      "demonstration/PCB-layout-progress-r14.gif"
+    ],
+    [
+      "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/主板R7-手工焊接布局迭代.md",
+      "../demonstration/PCB-layout-progress-r14.gif"
+    ],
+    [
+      "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/布局布线路径记录.md",
+      "../demonstration/PCB-layout-progress-r14.gif"
+    ]
+  ],
+  "broken": []
+}

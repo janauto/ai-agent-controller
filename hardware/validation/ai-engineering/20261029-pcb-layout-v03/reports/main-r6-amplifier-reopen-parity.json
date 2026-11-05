@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "components": 65,
+  "lines": 380,
+  "vias": 78,
+  "protected_records_equal": true,
+  "drc": {
+    "Connection Error": 74
+  },
+  "scope": "Native save-close-reopen; amplifier AMP_SD connected, AMP_EN still open"
+}

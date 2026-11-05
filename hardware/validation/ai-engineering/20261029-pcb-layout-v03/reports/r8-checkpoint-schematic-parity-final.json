@@ -1,0 +1,18 @@
+{
+  "pass": true,
+  "pages": [
+    {
+      "page": "84f6d612d3f054de",
+      "pass": true,
+      "record_count": 3878,
+      "differences": []
+    },
+    {
+      "page": "502319e8b5256f52",
+      "pass": true,
+      "record_count": 727,
+      "differences": []
+    }
+  ],
+  "excluded": "DOCHEAD/CANVAS/META packaging, ELE_PLACEHOLDER serialization, display order zIndex, explicit strikeout=false vs absent default; null Footprint ATTR resolved from its explicit COMPONENT.FootprintName UUID; all effective attribute values, geometry, model bindings and wire records checked"
+}

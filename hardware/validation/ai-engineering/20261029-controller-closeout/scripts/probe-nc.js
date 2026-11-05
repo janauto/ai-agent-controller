@@ -1,0 +1,1 @@
+await eda.sch_Document.save();await eda.dmt_EditorControl.openDocument('d36a3bcd3c6c7cf0');return {doc:await eda.dmt_SelectControl.getCurrentDocumentInfo(),components:await eda.sch_PrimitiveComponent.getAll()};

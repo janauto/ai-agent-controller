@@ -1,0 +1,102 @@
+Bosch Sensortec | BMI270 Datasheet                                                                                                                        136 | 150
+
+
+
+
+7.2 Connection Diagrams without Secondary Interface
+It is recommended to use 100nF decoupling capacitors at pin 5 (VDDIO) and pin 8 (VDD).
+
+7.2.1       Primary: 3-wire SPI                  Secondary: None
+
+
+
+                                                                                                                     SDA
+
+                                                                                                                     SCK
+
+                                                                                                                     CSB
+                                                                           SDX        SCX     CSB
+
+
+
+                                                            SDO               14        13     12           OSDO
+                                                                    1                                  11
+
+                                                            ASDx
+                                                                    2                                       OCSB
+                                                                                                       10
+                                                                               Top View                                    INT1
+                                                                           (Pads not visible!)
+                                                            ASCx    3                                                      INT2
+                                                                                                            INT2
+                                                                                                        9
+
+
+                                                            INT1                                            VDD
+                                                                    4                                   8
+                                                                               5        6      7
+
+
+
+
+                                                                           VDDIO      GNDIO   GND
+
+
+
+
+                                                                                                    100nF
+                                                                   VDDIO                                              VDD
+                                                                              100nF
+
+
+
+
+7.2.2       Primary: 4-wire SPI                  Secondary: None
+
+
+                                                                                                                  SDO / MISO
+
+
+                                                                                                               SDI / MOSI
+
+                                                                                                                     SCK
+
+                                                                                                                     CSB
+                                                                           SDX        SCX     CSB
+
+
+
+                                                            SDO               14        13     12           OSDO
+                                                                    1                                  11
+
+                                                            ASDx
+                                                                    2                                       OCSB
+                                                                                                       10
+                                                                               Top View                                    INT1
+                                                                           (Pads not visible!)
+                                                            ASCx    3                                                      INT2
+                                                                                                            INT2
+                                                                                                        9
+
+
+                                                            INT1                                            VDD
+                                                                    4                                   8
+                                                                               5        6      7
+
+
+
+
+                                                                           VDDIO      GNDIO   GND
+
+
+
+
+                                                                                                    100nF
+                                                                   VDDIO                                              VDD
+                                                                              100nF
+
+
+
+
+Modifications reserved | Data subject to change without notice                                                                    Document number: BST-BMI270-DS000-08
+

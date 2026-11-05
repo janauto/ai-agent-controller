@@ -1,0 +1,14 @@
+{
+  "mechanical-r2/layout-v03.json": "a72adb53885cd488471b428d86cc87c7b937a4a0f0dbd92daa0dd7c512b5106b",
+  "mechanical-r2/build_assembly.py": "132f938a0f174f1f1eecbef42bd52f008a3f20060f583985db0f1917445fc5bc",
+  "mechanical-r2/check_assembly.py": "f02247c8f364224f2f76a5f020cbcb26ff28fe167c578d87f184d172b2810a50",
+  "mechanical-r2/check_handoff.py": "5d59f04e251e7051f562e52981a61c15c0b300815e44ad185dd1eb089c33941f",
+  "mechanical-r2/export_layout.py": "2bf162b48ffa6eeeb0af3b6327e5730f6f1d6f837fd948de9242ea751a69557f",
+  "mechanical-r2/draw_layout.py": "c08ecc87cd5a4b19e4c7f156e6ec7440f5fcd7f41e6e3c8e0be35e3676befe7f",
+  "mechanical-r2/outer-reference.brep": "7939d7332fc80f2ef7ca54971e3a1e426f36ce1da08b58e063b6b04f30952c59",
+  "mechanical-r2/inner-cavity.brep": "083e6079973273ff7ba9b537e6ed9fef3c48709335b8448064fea9d93de01dde",
+  "mechanical-r2/shell-blank.brep": "c2f83dad535bd9e47beecffa1b7b80b5fd02ac43e230dc79d541966c371be058",
+  "mechanical-r2/key-contours.json": "e4d55c1934036c19f122b1c914f05372b9c8ee4b34edd1a240b3de1b3a67b0e1",
+  "mechanical-r2/source-rings.json": "9a3dbe554e00087a86856be7e817bbe7fdb20004eda94b2cb9f79146fba241fe",
+  "scripts/prepare_mechanical_r2.py": "aa41051aa52f02c0d13540d7a7a0d5f605aa294bb66eeb3fa649483f56c2d6e5"
+}

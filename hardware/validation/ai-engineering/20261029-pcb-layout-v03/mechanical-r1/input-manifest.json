@@ -1,0 +1,21 @@
+{
+  "mechanical-r1/part-metadata.json": "2b1695377412e1fe5cd2ccc8bea8dd6c8c9187c238fbc3461f7eb2a6cb8959f5",
+  "mechanical-r1/outer-reference.brep": "7939d7332fc80f2ef7ca54971e3a1e426f36ce1da08b58e063b6b04f30952c59",
+  "mechanical-r1/assembly-meshes.json": "3609cb2c49f54378c2ddf9a3dd9b5ae79d2dde3a4af279fd66d88456bfd8489c",
+  "mechanical-r1/input-manifest.json": "e85e40c5d08aab98b9e85c0db894e908d8690658334e579554473264fb835803",
+  "mechanical-r1/cad-build-report.json": "eac846ab85f0fb3ce759b3ef9a0e0c2ff1219395b55ca3d6c8cdac9caf39da68",
+  "mechanical-r1/inner-cavity.brep": "083e6079973273ff7ba9b537e6ed9fef3c48709335b8448064fea9d93de01dde",
+  "mechanical-r1/shell-blank.brep": "c2f83dad535bd9e47beecffa1b7b80b5fd02ac43e230dc79d541966c371be058",
+  "mechanical-r1/assembly-check.log": "bc9f7b4fb05e6aa6b7b3a35691b77e0dfb079d335caf9dc80b6e10d77e8570e8",
+  "mechanical-r1/PACK_V03.FCStd": "4e9af832039c3b92048f40681f27679d3792522fcd1c48a58a49a0d80fd08702",
+  "mechanical-r1/check_assembly.py": "f02247c8f364224f2f76a5f020cbcb26ff28fe167c578d87f184d172b2810a50",
+  "mechanical-r1/layout-v03.json": "868656ba9e910e906ace5d58853eb988212d650a2ccee7cd1e939e1a1bbca405",
+  "mechanical-r1/handoff-check.json": "792e45bf43912c4fdaa39bd9334fdfd79a4308709071790b3f36b844b754d75c",
+  "mechanical-r1/build_assembly.py": "70216a59acf9a555b10c5d4a7937e5463e6cde16d7a57f809d6d96ea89c8a69f",
+  "mechanical-r1/PACK_V03_assembly.step": "81cbbb14d05733b64038a2590fd847684dadf9a7010d7f0a2e3e4fa62125a196",
+  "mechanical-r1/check_handoff.py": "d2b6d26ffc7a50f4de22db7960b2a85f53aca41e27e178f741938467329135f5",
+  "mechanical-r1/key-contours.json": "e4d55c1934036c19f122b1c914f05372b9c8ee4b34edd1a240b3de1b3a67b0e1",
+  "mechanical-r1/assembly-check.json": "b7b8808247192092cd8697f0c3a9ed6425ad6207c1de83c7d1d16beac9d06fb5",
+  "mechanical-r1/handoff-check.log": "9dbd8dbc610479e48e2ff7c3af1b6d30e59906d4b3bf5dbe6fd23e5e64e9b84f",
+  "mechanical-r1/build.log": "0074b85a8d0f04bee2a8119a9caf1c42d609d45336eef3cd63e9fee3d4bc9603"
+}

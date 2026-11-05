@@ -1,0 +1,1454 @@
+{
+  "native_sha256": "10dd4cdb7ed63dc132e102e02bb2aa91dec0b55cbd062eb09060a89d811d41af",
+  "items": [
+    {
+      "kind": "pad",
+      "ref": "TP1",
+      "number": "1",
+      "net": "/VBUS",
+      "center": [
+        52.5,
+        61.1
+      ],
+      "box": [
+        52.0,
+        60.6,
+        53.0,
+        61.6
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "R2",
+      "number": "1",
+      "net": "/CC2",
+      "center": [
+        54.91,
+        58.6
+      ],
+      "box": [
+        54.64,
+        58.28,
+        55.18,
+        58.92
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "R2",
+      "number": "2",
+      "net": "/GND",
+      "center": [
+        53.89,
+        58.6
+      ],
+      "box": [
+        53.62,
+        58.28,
+        54.16,
+        58.92
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "U1",
+      "number": "1",
+      "net": "/USB_DP",
+      "center": [
+        57.65,
+        59.825
+      ],
+      "box": [
+        57.5,
+        59.675,
+        57.8,
+        59.975
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "U1",
+      "number": "2",
+      "net": "/USB_DM",
+      "center": [
+        58.35,
+        59.825
+      ],
+      "box": [
+        58.2,
+        59.675,
+        58.5,
+        59.975
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "U1",
+      "number": "3",
+      "net": "/GND",
+      "center": [
+        58.0,
+        58.975
+      ],
+      "box": [
+        57.85,
+        58.825,
+        58.15,
+        59.125
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "R1",
+      "number": "1",
+      "net": "/CC1",
+      "center": [
+        60.89,
+        58.6
+      ],
+      "box": [
+        60.62,
+        58.28,
+        61.16,
+        58.92
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "R1",
+      "number": "2",
+      "net": "/GND",
+      "center": [
+        61.91,
+        58.6
+      ],
+      "box": [
+        61.64,
+        58.28,
+        62.18,
+        58.92
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "TP4",
+      "number": "1",
+      "net": "/USB_DM",
+      "center": [
+        60.0,
+        61.1
+      ],
+      "box": [
+        59.5,
+        60.6,
+        60.5,
+        61.6
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "",
+      "net": "",
+      "center": [
+        60.89,
+        55.205
+      ],
+      "box": [
+        60.565,
+        54.88,
+        61.215,
+        55.53
+      ],
+      "layers": [
+        "F.Cu",
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "In5.Cu",
+        "In6.Cu",
+        "In7.Cu",
+        "In8.Cu",
+        "In9.Cu",
+        "In10.Cu",
+        "In11.Cu",
+        "In12.Cu",
+        "In13.Cu",
+        "In14.Cu",
+        "In15.Cu",
+        "In16.Cu",
+        "In17.Cu",
+        "In18.Cu",
+        "In19.Cu",
+        "In20.Cu",
+        "In21.Cu",
+        "In22.Cu",
+        "In23.Cu",
+        "In24.Cu",
+        "In25.Cu",
+        "In26.Cu",
+        "In27.Cu",
+        "In28.Cu",
+        "In29.Cu",
+        "In30.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "",
+      "net": "",
+      "center": [
+        55.11,
+        55.205
+      ],
+      "box": [
+        54.785,
+        54.88,
+        55.435,
+        55.53
+      ],
+      "layers": [
+        "F.Cu",
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "In5.Cu",
+        "In6.Cu",
+        "In7.Cu",
+        "In8.Cu",
+        "In9.Cu",
+        "In10.Cu",
+        "In11.Cu",
+        "In12.Cu",
+        "In13.Cu",
+        "In14.Cu",
+        "In15.Cu",
+        "In16.Cu",
+        "In17.Cu",
+        "In18.Cu",
+        "In19.Cu",
+        "In20.Cu",
+        "In21.Cu",
+        "In22.Cu",
+        "In23.Cu",
+        "In24.Cu",
+        "In25.Cu",
+        "In26.Cu",
+        "In27.Cu",
+        "In28.Cu",
+        "In29.Cu",
+        "In30.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A1",
+      "net": "/GND",
+      "center": [
+        61.2,
+        56.28
+      ],
+      "box": [
+        60.9,
+        55.705,
+        61.5,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A4",
+      "net": "/VBUS",
+      "center": [
+        60.4,
+        56.28
+      ],
+      "box": [
+        60.1,
+        55.705,
+        60.7,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A5",
+      "net": "/CC1",
+      "center": [
+        59.25,
+        56.28
+      ],
+      "box": [
+        59.1,
+        55.705,
+        59.4,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A6",
+      "net": "/USB_DP",
+      "center": [
+        58.25,
+        56.28
+      ],
+      "box": [
+        58.1,
+        55.705,
+        58.4,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A7",
+      "net": "/USB_DM",
+      "center": [
+        57.75,
+        56.28
+      ],
+      "box": [
+        57.6,
+        55.705,
+        57.9,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A8",
+      "net": "unconnected-(J1-SBU1-PadA8)",
+      "center": [
+        56.75,
+        56.28
+      ],
+      "box": [
+        56.6,
+        55.705,
+        56.9,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A9",
+      "net": "/VBUS",
+      "center": [
+        55.6,
+        56.28
+      ],
+      "box": [
+        55.3,
+        55.705,
+        55.9,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "A12",
+      "net": "/GND",
+      "center": [
+        54.8,
+        56.28
+      ],
+      "box": [
+        54.5,
+        55.705,
+        55.1,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B1",
+      "net": "/GND",
+      "center": [
+        54.8,
+        56.28
+      ],
+      "box": [
+        54.5,
+        55.705,
+        55.1,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B4",
+      "net": "/VBUS",
+      "center": [
+        55.6,
+        56.28
+      ],
+      "box": [
+        55.3,
+        55.705,
+        55.9,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B5",
+      "net": "/CC2",
+      "center": [
+        56.25,
+        56.28
+      ],
+      "box": [
+        56.1,
+        55.705,
+        56.4,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B6",
+      "net": "/USB_DP",
+      "center": [
+        57.25,
+        56.28
+      ],
+      "box": [
+        57.1,
+        55.705,
+        57.4,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B7",
+      "net": "/USB_DM",
+      "center": [
+        58.75,
+        56.28
+      ],
+      "box": [
+        58.6,
+        55.705,
+        58.9,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B8",
+      "net": "unconnected-(J1-SBU2-PadB8)",
+      "center": [
+        59.75,
+        56.28
+      ],
+      "box": [
+        59.6,
+        55.705,
+        59.9,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B9",
+      "net": "/VBUS",
+      "center": [
+        60.4,
+        56.28
+      ],
+      "box": [
+        60.1,
+        55.705,
+        60.7,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "B12",
+      "net": "/GND",
+      "center": [
+        61.2,
+        56.28
+      ],
+      "box": [
+        60.9,
+        55.705,
+        61.5,
+        56.855
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "SH",
+      "net": "/GND",
+      "center": [
+        62.32,
+        55.705
+      ],
+      "box": [
+        61.82,
+        54.655,
+        62.82,
+        56.755
+      ],
+      "layers": [
+        "F.Cu",
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "In5.Cu",
+        "In6.Cu",
+        "In7.Cu",
+        "In8.Cu",
+        "In9.Cu",
+        "In10.Cu",
+        "In11.Cu",
+        "In12.Cu",
+        "In13.Cu",
+        "In14.Cu",
+        "In15.Cu",
+        "In16.Cu",
+        "In17.Cu",
+        "In18.Cu",
+        "In19.Cu",
+        "In20.Cu",
+        "In21.Cu",
+        "In22.Cu",
+        "In23.Cu",
+        "In24.Cu",
+        "In25.Cu",
+        "In26.Cu",
+        "In27.Cu",
+        "In28.Cu",
+        "In29.Cu",
+        "In30.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "SH",
+      "net": "/GND",
+      "center": [
+        62.32,
+        51.525
+      ],
+      "box": [
+        61.82,
+        50.625,
+        62.82,
+        52.425
+      ],
+      "layers": [
+        "F.Cu",
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "In5.Cu",
+        "In6.Cu",
+        "In7.Cu",
+        "In8.Cu",
+        "In9.Cu",
+        "In10.Cu",
+        "In11.Cu",
+        "In12.Cu",
+        "In13.Cu",
+        "In14.Cu",
+        "In15.Cu",
+        "In16.Cu",
+        "In17.Cu",
+        "In18.Cu",
+        "In19.Cu",
+        "In20.Cu",
+        "In21.Cu",
+        "In22.Cu",
+        "In23.Cu",
+        "In24.Cu",
+        "In25.Cu",
+        "In26.Cu",
+        "In27.Cu",
+        "In28.Cu",
+        "In29.Cu",
+        "In30.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "SH",
+      "net": "/GND",
+      "center": [
+        53.68,
+        55.705
+      ],
+      "box": [
+        53.18,
+        54.655,
+        54.18,
+        56.755
+      ],
+      "layers": [
+        "F.Cu",
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "In5.Cu",
+        "In6.Cu",
+        "In7.Cu",
+        "In8.Cu",
+        "In9.Cu",
+        "In10.Cu",
+        "In11.Cu",
+        "In12.Cu",
+        "In13.Cu",
+        "In14.Cu",
+        "In15.Cu",
+        "In16.Cu",
+        "In17.Cu",
+        "In18.Cu",
+        "In19.Cu",
+        "In20.Cu",
+        "In21.Cu",
+        "In22.Cu",
+        "In23.Cu",
+        "In24.Cu",
+        "In25.Cu",
+        "In26.Cu",
+        "In27.Cu",
+        "In28.Cu",
+        "In29.Cu",
+        "In30.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "J1",
+      "number": "SH",
+      "net": "/GND",
+      "center": [
+        53.68,
+        51.525
+      ],
+      "box": [
+        53.18,
+        50.625,
+        54.18,
+        52.425
+      ],
+      "layers": [
+        "F.Cu",
+        "B.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "In5.Cu",
+        "In6.Cu",
+        "In7.Cu",
+        "In8.Cu",
+        "In9.Cu",
+        "In10.Cu",
+        "In11.Cu",
+        "In12.Cu",
+        "In13.Cu",
+        "In14.Cu",
+        "In15.Cu",
+        "In16.Cu",
+        "In17.Cu",
+        "In18.Cu",
+        "In19.Cu",
+        "In20.Cu",
+        "In21.Cu",
+        "In22.Cu",
+        "In23.Cu",
+        "In24.Cu",
+        "In25.Cu",
+        "In26.Cu",
+        "In27.Cu",
+        "In28.Cu",
+        "In29.Cu",
+        "In30.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "TP3",
+      "number": "1",
+      "net": "/USB_DP",
+      "center": [
+        57.5,
+        61.1
+      ],
+      "box": [
+        57.0,
+        60.6,
+        58.0,
+        61.6
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "pad",
+      "ref": "TP2",
+      "number": "1",
+      "net": "/GND",
+      "center": [
+        55.0,
+        61.1
+      ],
+      "box": [
+        54.5,
+        60.6,
+        55.5,
+        61.6
+      ],
+      "layers": [
+        "F.Cu"
+      ]
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        60.4,
+        56.28
+      ],
+      "end": [
+        60.4,
+        57.4
+      ],
+      "width": 0.4,
+      "layer": "F.Cu",
+      "uuid": "27fbc2c1-5bcd-4f33-b5b8-63fb63162a69"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        55.6,
+        56.28
+      ],
+      "end": [
+        55.6,
+        57.4
+      ],
+      "width": 0.4,
+      "layer": "F.Cu",
+      "uuid": "9ea9a353-bf59-4209-8444-473e089aa3c3"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        52.5,
+        59.7
+      ],
+      "end": [
+        52.5,
+        61.1
+      ],
+      "width": 0.4,
+      "layer": "F.Cu",
+      "uuid": "cf3eb267-2f39-4efd-b4bb-d8b3099f9a31"
+    },
+    {
+      "kind": "via",
+      "net": "/VBUS",
+      "center": [
+        55.6,
+        57.4
+      ],
+      "diameter": 0.6,
+      "drill": 0.3,
+      "uuid": "18a9e79e-e5b4-41a9-8d49-28b29516d8ea"
+    },
+    {
+      "kind": "via",
+      "net": "/VBUS",
+      "center": [
+        52.5,
+        59.7
+      ],
+      "diameter": 0.6,
+      "drill": 0.3,
+      "uuid": "25281995-ec0b-4915-a61b-0c27abb7326a"
+    },
+    {
+      "kind": "via",
+      "net": "/VBUS",
+      "center": [
+        60.4,
+        57.4
+      ],
+      "diameter": 0.6,
+      "drill": 0.3,
+      "uuid": "50e651d3-44c9-49a6-923b-e9db6a0113ba"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        60.4,
+        57.4
+      ],
+      "end": [
+        62.5,
+        59.5
+      ],
+      "width": 0.4,
+      "layer": "B.Cu",
+      "uuid": "1bffd636-a8e8-45d4-a4ae-26cf668eab39"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        62.5,
+        61.8
+      ],
+      "end": [
+        52.5,
+        61.8
+      ],
+      "width": 0.4,
+      "layer": "B.Cu",
+      "uuid": "9e947de4-808e-4a5a-9e75-21fc58c388cf"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        53.3,
+        59.7
+      ],
+      "end": [
+        52.5,
+        59.7
+      ],
+      "width": 0.4,
+      "layer": "B.Cu",
+      "uuid": "bff60de3-9bfd-44ff-8b7c-d4eb5a170ca7"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        52.5,
+        61.8
+      ],
+      "end": [
+        52.5,
+        59.7
+      ],
+      "width": 0.4,
+      "layer": "B.Cu",
+      "uuid": "d4f319d3-4a9c-42e1-b65e-6225fc16a3ad"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        62.5,
+        59.5
+      ],
+      "end": [
+        62.5,
+        61.8
+      ],
+      "width": 0.4,
+      "layer": "B.Cu",
+      "uuid": "d64f3eff-7339-4405-9293-b296877a5c19"
+    },
+    {
+      "kind": "track",
+      "net": "/VBUS",
+      "start": [
+        55.6,
+        57.4
+      ],
+      "end": [
+        53.3,
+        59.7
+      ],
+      "width": 0.4,
+      "layer": "B.Cu",
+      "uuid": "d8d4c16c-cfdd-48b8-9b92-0fc287cec4df"
+    },
+    {
+      "kind": "track",
+      "net": "/CC2",
+      "start": [
+        56.4,
+        57.15
+      ],
+      "end": [
+        56.4,
+        57.9
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "08c14026-39cf-4c5a-9f4f-aba29607e6b9"
+    },
+    {
+      "kind": "track",
+      "net": "/CC2",
+      "start": [
+        56.25,
+        57.0
+      ],
+      "end": [
+        56.4,
+        57.15
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "51e4cb51-e34f-422e-81d0-a0e29e8b98a7"
+    },
+    {
+      "kind": "track",
+      "net": "/CC2",
+      "start": [
+        56.4,
+        57.9
+      ],
+      "end": [
+        54.91,
+        58.6
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "536ce3f6-a656-430d-b407-52e38b7b2d5c"
+    },
+    {
+      "kind": "track",
+      "net": "/CC2",
+      "start": [
+        56.25,
+        56.28
+      ],
+      "end": [
+        56.25,
+        57.0
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "f77e56bf-80cd-4116-8c8a-e02be49bcc1d"
+    },
+    {
+      "kind": "track",
+      "net": "/GND",
+      "start": [
+        58.0,
+        58.9
+      ],
+      "end": [
+        58.0,
+        58.975
+      ],
+      "width": 0.2,
+      "layer": "F.Cu",
+      "uuid": "326410b6-ba77-4324-9a4d-4eead5c53ce8"
+    },
+    {
+      "kind": "via",
+      "net": "/GND",
+      "center": [
+        58.0,
+        58.9
+      ],
+      "diameter": 0.6,
+      "drill": 0.3,
+      "uuid": "b363f9a6-89ba-492d-aa8d-050ebf300d77"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        57.25,
+        57.0
+      ],
+      "end": [
+        57.1,
+        57.15
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "0ce6cef6-f235-40f2-877b-4324c0ce1faf"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        58.25,
+        57.0
+      ],
+      "end": [
+        58.25,
+        56.28
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "1ed54868-0eed-4868-a0db-de7b92a0296c"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        58.4,
+        58.15
+      ],
+      "end": [
+        58.4,
+        57.15
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "3a6443da-88d2-4b20-a461-ab6ce93ea9ec"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        57.1,
+        59.3
+      ],
+      "end": [
+        57.65,
+        59.825
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "7a446d96-8ae6-4b9a-a3c1-3b52645853a2"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        56.756,
+        61.1
+      ],
+      "end": [
+        57.5,
+        61.1
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "7a8974e5-65d6-4b8c-8221-a142e49f858e"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        57.25,
+        56.28
+      ],
+      "end": [
+        57.25,
+        57.0
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "968c4366-3de1-4a43-acee-91eaa15bb3a2"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        56.756,
+        60.45
+      ],
+      "end": [
+        56.756,
+        61.1
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "a8ef3e89-f683-4a2a-82be-5ac745a7a5ef"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        57.65,
+        59.825
+      ],
+      "end": [
+        56.756,
+        60.45
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "be3dbc92-06e9-4721-9a27-9ee8039635e3"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        58.4,
+        57.15
+      ],
+      "end": [
+        58.25,
+        57.0
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "bfa5038d-8b27-42fe-a053-c1a299f552cd"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        57.1,
+        58.15
+      ],
+      "end": [
+        58.4,
+        58.15
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "c7991d27-9a10-4923-bec3-58725389de39"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        57.1,
+        57.15
+      ],
+      "end": [
+        57.1,
+        58.15
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "ed1322a6-e042-4624-a05c-97147569a486"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DP",
+      "start": [
+        57.1,
+        58.15
+      ],
+      "end": [
+        57.1,
+        59.3
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "f80f03d0-4dc1-4c08-aa12-c72b2fe1ce0a"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        58.75,
+        56.9
+      ],
+      "end": [
+        59.1,
+        57.5
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "32c0d3e1-ef84-459a-aad3-6fb7c6eff297"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        58.35,
+        59.825
+      ],
+      "end": [
+        60.0,
+        61.1
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "37c2457b-9035-4b6e-b77c-dba5fb59192c"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        57.75,
+        56.9
+      ],
+      "end": [
+        57.7,
+        57.5
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "629fa4de-fa27-4ce9-bef0-d6ef8883797d"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        57.75,
+        56.28
+      ],
+      "end": [
+        57.75,
+        56.9
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "7a474423-f0ae-4117-bcb1-d862e88d6c79"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        59.1,
+        57.5
+      ],
+      "end": [
+        59.1,
+        58.8
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "7b6597ea-30b6-4395-a1eb-186d8af12b65"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        58.75,
+        56.28
+      ],
+      "end": [
+        58.75,
+        56.9
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "abf3910d-5dc1-4e16-8f98-7237ad9c1610"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        59.1,
+        58.8
+      ],
+      "end": [
+        58.35,
+        59.825
+      ],
+      "width": 0.23,
+      "layer": "F.Cu",
+      "uuid": "c62a80c6-1b11-4f54-baa6-1200f399f081"
+    },
+    {
+      "kind": "via",
+      "net": "/USB_DM",
+      "center": [
+        59.1,
+        58.8
+      ],
+      "diameter": 0.5,
+      "drill": 0.3,
+      "uuid": "57557dff-1052-4fab-80d4-945a86938815"
+    },
+    {
+      "kind": "via",
+      "net": "/USB_DM",
+      "center": [
+        57.7,
+        57.5
+      ],
+      "diameter": 0.5,
+      "drill": 0.3,
+      "uuid": "6b52c855-2e65-4d52-a5b9-3cf9a44d42d4"
+    },
+    {
+      "kind": "track",
+      "net": "/USB_DM",
+      "start": [
+        57.7,
+        57.5
+      ],
+      "end": [
+        59.1,
+        58.8
+      ],
+      "width": 0.23,
+      "layer": "B.Cu",
+      "uuid": "6b61319c-5323-4a78-ab8a-af918f358eab"
+    },
+    {
+      "kind": "track",
+      "net": "/CC1",
+      "start": [
+        59.85,
+        58.1
+      ],
+      "end": [
+        60.89,
+        58.6
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "7d058607-918e-44b4-9ffc-4a47e4d2c8c7"
+    },
+    {
+      "kind": "track",
+      "net": "/CC1",
+      "start": [
+        59.25,
+        56.9
+      ],
+      "end": [
+        59.85,
+        57.25
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "8ee4c582-dd8f-449e-a407-a4bc763823eb"
+    },
+    {
+      "kind": "track",
+      "net": "/CC1",
+      "start": [
+        59.85,
+        57.25
+      ],
+      "end": [
+        59.85,
+        58.1
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "b6654bea-aa90-4b3b-bfe7-28ab22cf43a9"
+    },
+    {
+      "kind": "track",
+      "net": "/CC1",
+      "start": [
+        59.25,
+        56.28
+      ],
+      "end": [
+        59.25,
+        56.9
+      ],
+      "width": 0.15,
+      "layer": "F.Cu",
+      "uuid": "c3e6092d-b170-4717-981d-9286f391b3f7"
+    }
+  ]
+}

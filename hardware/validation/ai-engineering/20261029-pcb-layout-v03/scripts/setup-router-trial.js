@@ -1,0 +1,10 @@
+await eda.dmt_EditorControl.openDocument('183eade16289b6d5');
+await eda.dmt_EditorControl.activateDocument('183eade16289b6d5@fcdb968b44ed42aea16e526ed94a0932');
+const current=await eda.dmt_SelectControl.getCurrentDocumentInfo();
+if(current.uuid!=='183eade16289b6d5')throw Error('Wrong trial');
+const cs=await eda.pcb_PrimitiveComponent.getAll();if(cs.length!==56)throw Error('Unexpected trial count');
+const keys=cs.filter(x=>['SW1','SW2','SW3','SW4'].includes(x.getState_Designator()));
+if(keys.length!==4)throw Error('Expected four external switches');
+if(!await eda.pcb_PrimitiveComponent.delete(keys.map(x=>x.getState_PrimitiveId())))throw Error('Trial staging removal failed');
+if(!await eda.pcb_Document.save())throw Error('Save failed');
+return {identity:current,removedTrialOnly:keys,remaining:await eda.pcb_PrimitiveComponent.getAll()};

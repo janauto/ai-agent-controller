@@ -1,0 +1,20 @@
+{
+  "removed_redundant_single_layer_via_uuids": [
+    "24b31e66-1d68-4881-82d7-205862269adb",
+    "00e80c59-2175-4a06-9cc4-7f4f85870dcf",
+    "96d28c6c-6780-43bf-8d2a-155932296331",
+    "ab460260-4830-4fb9-b667-16b47700551d",
+    "b6b4b74a-90ba-4c5f-bc77-f43c5b4f4ab9",
+    "3b6b5860-ec0a-49f6-8f8b-0a81a14f81d1",
+    "fa517bf4-8a9f-45c1-8a88-0f37b52981a9",
+    "c4b631aa-4cea-4fb0-b032-94f22f01d46d",
+    "6287c1a9-3509-4f23-82e8-54d43728aa52",
+    "aa565258-f42d-49e1-b717-5204d3625976",
+    "1890b502-8ad5-4037-b320-4aa37e8d83e2",
+    "4ae71d8d-b363-4b36-89c5-415f68a2fa22",
+    "4452e317-60cd-4f38-a860-7f41193b4822",
+    "59e2fd6d-02be-45ba-9714-59427dd671cb"
+  ],
+  "added": "R25 pad1 3V3 local power-plane via at (59,76.8)",
+  "requires": "native DRC after this mutation"
+}

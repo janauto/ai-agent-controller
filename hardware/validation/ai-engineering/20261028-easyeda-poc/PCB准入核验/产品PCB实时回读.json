@@ -1,0 +1,15 @@
+{
+  "type": "result",
+  "id": "f58d4fda-b464-49b3-a2a2-602b29a52a88",
+  "result": {
+    "doc": {
+      "documentType": 3,
+      "uuid": "9ad23b749a0c2b40",
+      "tabId": "9ad23b749a0c2b40@da0f3deddf6b4ffa81a00b0b085918dd",
+      "parentProjectUuid": "da0f3deddf6b4ffa81a00b0b085918dd"
+    },
+    "componentIds": [],
+    "timestamp": "2026-10-28T15:24:05.988Z"
+  },
+  "timestamp": 1793201046150
+}

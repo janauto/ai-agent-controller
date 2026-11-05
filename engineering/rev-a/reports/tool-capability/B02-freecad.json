@@ -1,0 +1,44 @@
+{
+  "level": "tool capability sample only",
+  "version": [
+    "1",
+    "1",
+    "3",
+    "20260725 (Git shallow)",
+    "Unknown",
+    "2026/07/25 04:52:02",
+    "grafted,grafted",
+    "145529fe741292ff0b3977a01195bf0247425794"
+  ],
+  "tolerance_mm": 1e-06,
+  "before": {
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 752.7946915566254,
+    "thickness_mm": 2.0,
+    "hole_pitch_mm": 20.0
+  },
+  "after": {
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 1129.192037334938,
+    "thickness_mm": 3.0,
+    "hole_pitch_mm": 24.0
+  },
+  "reopened": {
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 1129.192037334938,
+    "thickness_mm": 3.0,
+    "hole_pitch_mm": 24.0
+  },
+  "reedit": {
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 940.9933644457817,
+    "thickness_mm": 2.5,
+    "hole_pitch_mm": 22.0
+  },
+  "step_volume_mm3": 940.9933644457817,
+  "status": "PASS"
+}

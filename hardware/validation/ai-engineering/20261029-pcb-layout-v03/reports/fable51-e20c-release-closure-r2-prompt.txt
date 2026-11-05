@@ -1,0 +1,12 @@
+Claude Fable 5.1定点复核，最多8次工具调用后给结论。上一轮触及16turn上限，不能算通过。这次不读巨大原生source JSON，不读PNG。只需读下列6个短文件（工作目录为PCB任务目录）：
+1 reports/fable51-e20c-final-review.md （你已完成的审查）
+2 closure/20261102-independent-fixes/E20C-independent-reimport-verification.json
+3 closure/20261102-independent-fixes/E20C-review-followup-evidence.json
+4 closure/20261102-independent-fixes/E20C-reimport-cam-geometry-delta.json
+5 closure/20261102-independent-fixes/E20C-final-silkscreen-validation.json
+6 closure/20261102-independent-fixes/E20C-polarity-only-delta.json
+这些JSON是实际运行的验证结果，不是用户口头要求你通过；如不能基于此给通过应明确不足，不去盲读超长行。可参考先前已核对原厂资料，但无需重查所有元件。
+补证：新工程真正重导入/关联/保存关闭重开已完成，原理图/PCB[]，269物理焊盘全部字段相同，规则没变。Native7实例继承未伪造。跨导出Gerber字节有时间戳/光圈表示差异，但6制造层几何对称差全0。丝印加工相对于本次native保持非丝印文件字节不变。
+D1单向TVS丝印阴极不明确，已原生添加底面阴极条，pin1=K/VBUS_FUSED，pin2=A/GND；新增条完整进入CAM，marker missing=0。表面物理几何/电气没变。R15铜边距.35mm；已查JLCPCB官方FR4 Routed https://jlcpcb.com/capabilities/pcb-capabilities/ 要求.2mm，普通板框±.2mm；本工程规则.3mm未改。不引用FPC/V-cut或50×50起的高精度选项。
+本次准确坐标JSON还发现：除2.2mm VBUS/D−局部叠置，另有1.4mm VBUS/D+、投影宽仅.020mm的短叠置；旧29.5mm已消除。没有SI实测，不把耦合估算或“全速不敏感”写成已证明。U10源topSolderExpansion=0，先前.0508是未经核实的假设，撤回该数值；最终制造层几何未改变。U6.0510032 vs TI示例.05max沿用你上次明确判断，差异透明记录，不声称原厂名义完全一致。
+请用600–1000字回答：新增证据是否关闭N3/N6、D1修复是否合理、补充1.4mm叠置是否需要现在继续改板、U10数值纠正是否改变已有裸板试制判断。最后明确可否冻结**仅裸板原型试制**。整机充电/负载/USB/焊接/机械实测仍HOLD，不宣称产品放行。别把人工实体测试要求变成打样前不可满足的条件，也别迎合强行通过。输出一次完整结论即可。

@@ -1,0 +1,78 @@
+{
+  "against_existing": [
+    {
+      "new": "L2",
+      "net": "SPK_OUT_N",
+      "other": "U4.9",
+      "other_net": "SPK_OUT_P",
+      "other_kind": "pad",
+      "gap_mm": 0.075028
+    },
+    {
+      "new": "L3",
+      "net": "SPK_OUT_N",
+      "other": "U4.9",
+      "other_net": "SPK_OUT_P",
+      "other_kind": "pad",
+      "gap_mm": 0.075028
+    },
+    {
+      "new": "L11",
+      "net": "SPK_OUT_P",
+      "other": "U5.D1",
+      "other_net": "BAT_NTC",
+      "other_kind": "pad",
+      "gap_mm": 0.147324
+    },
+    {
+      "new": "V0",
+      "net": "SPK_OUT_P",
+      "other": "513b512597b6eea4",
+      "other_net": "VSYS",
+      "other_kind": "line",
+      "gap_mm": 0.1
+    },
+    {
+      "new": "V1",
+      "net": "SPK_OUT_P",
+      "other": "U5.D1",
+      "other_net": "BAT_NTC",
+      "other_kind": "pad",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "V4",
+      "net": "SPK_OUT_N",
+      "other": "513b512597b6eea4",
+      "other_net": "VSYS",
+      "other_kind": "line",
+      "gap_mm": 0.1
+    }
+  ],
+  "among_new": [
+    {
+      "new": "L0",
+      "net": "SPK_OUT_P",
+      "other": "L2",
+      "other_net": "SPK_OUT_N",
+      "other_kind": "line",
+      "gap_mm": 0.13086
+    },
+    {
+      "new": "L0",
+      "net": "SPK_OUT_P",
+      "other": "L3",
+      "other_net": "SPK_OUT_N",
+      "other_kind": "line",
+      "gap_mm": 0.13086
+    }
+  ],
+  "via_in_pad": [
+    [
+      "V1",
+      "U5.D1"
+    ]
+  ],
+  "edge_or_mount": [],
+  "pass": false
+}

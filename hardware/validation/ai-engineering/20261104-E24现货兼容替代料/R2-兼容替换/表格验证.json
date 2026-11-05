@@ -1,0 +1,14 @@
+{
+  "formula_count": 93,
+  "formula_errors": [],
+  "original_display_total": 207.09,
+  "merged_estimate": 200.79,
+  "dedup_savings": 6.3,
+  "r17_rise_max": 4.34348575460988,
+  "native_changes_applied": false,
+  "supplier_requote_created": false,
+  "files": {
+    "报价与现货测算-R2-非商城报价.xlsx": "7865325d5d9b9952c1322c9a68e0d0e61ed9f376ad3246542e1ce9ca45b8a4a4",
+    "当前BOM与候选替换-R2.xlsx": "5d96cf2f97f1572495f912f073fc853d50ed455cf41e456c1ba3d24b40ddf15d"
+  }
+}

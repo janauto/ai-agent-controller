@@ -1,0 +1,18 @@
+{
+  "ID_SHELL": {
+    "native_minus_step_volume_mm3": 0.0,
+    "step_minus_native_volume_mm3": 0.0,
+    "native_minus_solids": 0,
+    "step_minus_solids": 0,
+    "native_area": 28244.64513671872,
+    "step_area": 28244.64713772137
+  },
+  "PALM_PAD": {
+    "native_minus_step_volume_mm3": 0.0,
+    "step_minus_native_volume_mm3": 0.0,
+    "native_minus_solids": 0,
+    "step_minus_solids": 0,
+    "native_area": 3113.173305860753,
+    "step_area": 3113.1532404047603
+  }
+}

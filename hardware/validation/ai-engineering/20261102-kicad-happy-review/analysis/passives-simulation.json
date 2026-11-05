@@ -1,0 +1,39 @@
+{
+  "scope": "Ideal unloaded passive subcircuits only; no TPS3808/BQ25180/TPS63001/MCU behavioral model, no PCB parasitics, no hardware test",
+  "simulator": "/opt/homebrew/bin/ngspice",
+  "values": {
+    "R17": 221000.0,
+    "R18": 24300.0,
+    "C22": 1e-09,
+    "R6": 10000.0,
+    "C16": 1e-06,
+    "R9": 100.0,
+    "C20": 1.0000000000000001e-07
+  },
+  "usb_divider_ratio": 0.0990623726049735,
+  "usb_sense_tau_s": 2.1892784345699145e-05,
+  "nominal_vbus_trip_with_0.405V_reference": 4.088333333333334,
+  "checks": {
+    "sense_final": {
+      "expected": 0.4953118630248675,
+      "simulated": 0.495312,
+      "pass": true
+    },
+    "sense_t90": {
+      "expected": 5.1409998878540254e-05,
+      "simulated": 5.14041e-05,
+      "pass": true
+    },
+    "en_10ms": {
+      "expected": 2.08599784413424,
+      "simulated": 2.086,
+      "pass": true
+    },
+    "vina_final": {
+      "expected": 4.5,
+      "simulated": 4.5,
+      "pass": true
+    }
+  },
+  "pass": true
+}

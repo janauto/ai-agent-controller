@@ -1,0 +1,63 @@
+{
+  "archive_name": "Altium_99归档-E20C完整交付包导入复验-勿重复投板_2026-11-03.zip",
+  "cloud_url": "https://alidocs.dingtalk.com/i/nodes/vy20BglGWOeM9ro7tDbAQMyoJA7depqY",
+  "folder_url": "https://alidocs.dingtalk.com/i/nodes/7NkDwLng8ZMKZ59vHpgXepyAJKMEvZBY",
+  "downloaded_file": "/Users/linxiansheng/Downloads/Altium_99归档-E20C完整交付包导入复验-勿重复投板_2026-11-03 (1).zip",
+  "bytes": 368264,
+  "sha256": "f3f1adeaeb0d758680b76fd62fedc7d2a8cd9408dda6300953c89c2f9ece1f31",
+  "zip_crc_ok": true,
+  "uncompressed_bytes": 2631998,
+  "entries": [
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/01交付-E20C主板-仅裸板试制/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/01交付-E20C主板-仅裸板试制/02完整原理图-E20C-原生0警告/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/01交付-E20C主板-仅裸板试制/02完整原理图-E20C-原生0警告/P1.schdoc",
+      "bytes": 603246,
+      "crc32": "503240e6"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/01交付-E20C主板-仅裸板试制/02完整原理图-E20C-原生0警告/P2.schdoc",
+      "bytes": 134890,
+      "crc32": "1688c446"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/01交付-E20C主板-仅裸板试制/01打样PCB-E20C-双层-DRC0.pcbdoc",
+      "bytes": 1758368,
+      "crc32": "261b2e19"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/01交付-E20C主板-仅裸板试制.PrjPcb",
+      "bytes": 446,
+      "crc32": "0e27578f"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/99归档-P2迁移来源-不单独交付/",
+      "bytes": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/99归档-P2迁移来源-不单独交付/P2.schdoc",
+      "bytes": 134896,
+      "crc32": "f34e1abb"
+    },
+    {
+      "name": "99归档-E20C完整交付包导入复验-勿重复投板/99归档-P2迁移来源-不单独交付.PrjPcb",
+      "bytes": 152,
+      "crc32": "b865a1fd"
+    }
+  ],
+  "scope": "仅验证归档下载与ZIP完整性；未运行文件、未验收内部工程、未批准投板"
+}

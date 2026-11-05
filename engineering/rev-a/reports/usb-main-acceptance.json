@@ -1,0 +1,174 @@
+{
+  "status": "MAIN_USB_GEOMETRY_DRC_PASS_CHANNEL_SI_PENDING",
+  "native_board_sha256": "9e65a2084f10835a3fe105112a8839cd9cdf4a6f63a543cbcf4fede35650fe8e",
+  "routes": [
+    {
+      "net": "/MCU_USB_DP",
+      "source_pad": [
+        "U1",
+        14
+      ],
+      "destination_pad": [
+        "R3",
+        1
+      ],
+      "centerline_3d_mm": 3.2506854249492414,
+      "planar_track_sum_mm": 2.305685424949241,
+      "through_vias": 1,
+      "path_nodes": 9
+    },
+    {
+      "net": "/USB_DP",
+      "source_pad": [
+        "R3",
+        2
+      ],
+      "destination_pad": [
+        "TP3",
+        1
+      ],
+      "centerline_3d_mm": 32.60594726217005,
+      "planar_track_sum_mm": 31.660947262170048,
+      "through_vias": 1,
+      "path_nodes": 37
+    },
+    {
+      "net": "/MCU_USB_DM",
+      "source_pad": [
+        "U1",
+        13
+      ],
+      "destination_pad": [
+        "R4",
+        1
+      ],
+      "centerline_3d_mm": 5.507417469625995,
+      "planar_track_sum_mm": 4.562417469625995,
+      "through_vias": 1,
+      "path_nodes": 9
+    },
+    {
+      "net": "/USB_DM",
+      "source_pad": [
+        "R4",
+        2
+      ],
+      "destination_pad": [
+        "TP4",
+        1
+      ],
+      "centerline_3d_mm": 30.349213562373105,
+      "planar_track_sum_mm": 29.404213562373105,
+      "through_vias": 1,
+      "path_nodes": 14
+    }
+  ],
+  "dp_dm_3d_centerlines_excluding_equal_resistor_bodies_mm": [
+    35.85663268711929,
+    35.8566310319991
+  ],
+  "skew_mm": 1.6551201866832344e-06,
+  "width_mm": 0.19,
+  "parallel_center_pitch_mm": 0.35,
+  "parallel_gap_mm": 0.16,
+  "stackup": [
+    {
+      "name": "F.SilkS",
+      "thickness_mm": 0.0,
+      "type": "Top Silk Screen"
+    },
+    {
+      "name": "F.Paste",
+      "thickness_mm": 0.0,
+      "type": "Top Solder Paste"
+    },
+    {
+      "name": "F.Mask",
+      "thickness_mm": 0.01,
+      "type": "Top Solder Mask"
+    },
+    {
+      "name": "F.Cu",
+      "thickness_mm": 0.035,
+      "type": "copper"
+    },
+    {
+      "name": "dielectric 1",
+      "thickness_mm": 0.1,
+      "type": "prepreg"
+    },
+    {
+      "name": "In1.Cu",
+      "thickness_mm": 0.018,
+      "type": "copper"
+    },
+    {
+      "name": "dielectric 2",
+      "thickness_mm": 0.11,
+      "type": "prepreg"
+    },
+    {
+      "name": "In2.Cu",
+      "thickness_mm": 0.018,
+      "type": "copper"
+    },
+    {
+      "name": "dielectric 3",
+      "thickness_mm": 0.418,
+      "type": "core"
+    },
+    {
+      "name": "In3.Cu",
+      "thickness_mm": 0.018,
+      "type": "copper"
+    },
+    {
+      "name": "dielectric 4",
+      "thickness_mm": 0.11,
+      "type": "prepreg"
+    },
+    {
+      "name": "In4.Cu",
+      "thickness_mm": 0.018,
+      "type": "copper"
+    },
+    {
+      "name": "dielectric 5",
+      "thickness_mm": 0.1,
+      "type": "prepreg"
+    },
+    {
+      "name": "B.Cu",
+      "thickness_mm": 0.035,
+      "type": "copper"
+    },
+    {
+      "name": "B.Mask",
+      "thickness_mm": 0.01,
+      "type": "Bottom Solder Mask"
+    },
+    {
+      "name": "B.Paste",
+      "thickness_mm": 0.0,
+      "type": "Bottom Solder Paste"
+    },
+    {
+      "name": "B.SilkS",
+      "thickness_mm": 0.0,
+      "type": "Bottom Silk Screen"
+    }
+  ],
+  "stackup_total_including_mask_mm": 1.0,
+  "signal_reference_layers": {
+    "F.Cu": "In1.Cu GND",
+    "B.Cu": "In4.Cu GND"
+  },
+  "return_vias": "reports/usb-main-plan.json",
+  "impedance_model": "reports/usb-impedance-calculation.json",
+  "drc_sha256": "a24e5ba8c9a407602351dc407a72e31bd9c2690fb46aa823567d3f71c99265bd",
+  "limitations": [
+    "This graph measures PCB copper centreline and through-via barrel lengths. Equal resistor body electrical delay is not modelled.",
+    "Width/gap impedance calculation covers ideal uniform paired microstrip only; tuning, fanouts, solder pads, finite ground edges and the inter-board harness need whole-channel review.",
+    "Controlled-impedance fabrication and USB electrical compliance require actual boards. No physical acceptance is claimed."
+  ]
+}

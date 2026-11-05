@@ -1,0 +1,77 @@
+{
+  "scope": "电脑端纯逻辑与配置检查；非 MCU 执行、非实物验证",
+  "results": [
+    {
+      "name": "board.json 生成文件一致",
+      "status": "PASS",
+      "exit": 0,
+      "log": "OK 17 个引脚，生成文件与 board.json 一致\n"
+    },
+    {
+      "name": "board.json 与 EDA 网表一致",
+      "status": "PASS",
+      "exit": 0,
+      "log": "网表：/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/docs/engineering/项目档案/20261106-固件框架规划/证据/E24-网表回读-20261106.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nPASS 引脚与网表一致\n"
+    },
+    {
+      "name": "分区表",
+      "status": "PASS",
+      "exit": 0,
+      "log": "  nvs       0x009000–0x00F000     24 KB\n  otadata   0x00F000–0x011000      8 KB\n  phy_init  0x011000–0x012000      4 KB\n  ota_0     0x020000–0x320000   3072 KB\n  ota_1     0x320000–0x620000   3072 KB\n  coredump  0x620000–0x630000     64 KB\n  storage   0x630000–0x800000   1856 KB\n  合计结束 0x800000 / Flash 0x800000\nPASS 分区表\n"
+    },
+    {
+      "name": "反例：网表改名应失败",
+      "status": "PASS",
+      "exit": 1,
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/e24-host-g_j54mxt/bad.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nFAIL\n  AMP_EN: GPIO16 网表是 AMP_EN_X，board.json 写 AMP_EN\n"
+    },
+    {
+      "name": "编译 protocol_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": ""
+    },
+    {
+      "name": "运行 protocol_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": "PASS CRC reference vector; little-endian command; 256 bit corruptions; truncation/oversize; reserved/unknown commands; state/motion/fault frames\n"
+    },
+    {
+      "name": "编译 controller_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": ""
+    },
+    {
+      "name": "运行 controller_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": "PASS rated 20 ms press/release bounce; simultaneous mouse buttons; no duplicate edges\nPASS boot-held keys require release before activation\nPASS held keys are quarantined at transport resume until release\nPASS ownership ACK gates HID; no click replay after return\nPASS trigger and grant; mic warmup; raw release cutoff; mutual exclusion\nPASS rejected recording is not queued for later\nPASS haptic limit; lease timeout; stale session; reconnect-held trigger\nPASS duplicate, reordered and invalid commands have no repeated effect\nPASS timer and command sequence wraparound\nPASS driver fault fails closed\nPASS latched capture fault blocks recording after reconnect\nAll controller checks passed; 93 events inspected, 11 resets\n"
+    },
+    {
+      "name": "编译 pointer_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": ""
+    },
+    {
+      "name": "运行 pointer_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": "静止 10 s 漂移：dx=0 dy=0 路径=0 计数\n慢移 3°/s × 2 s：dx=164 dy=0（理想 168）首个输出在第 6 帧\n手抖 8 Hz ±0.3°/s × 3 s：净位移 0，路径 0 计数\n甩动 300°/s × 0.15 s：dx=2267（无加速 1260）首个输出在第 0 帧\n点击稳定：按键后 65 ms 位移 0，之后 100 ms 恢复 53 计数\n滚转 45° 补偿开：dx=559 dy=-15\n滚转 45° 补偿关：dx=395 dy=-396（对照：斜着走）\n温漂 +0.3°/s 静止 30 s 后零偏变化 0.306\nPASS 校准/重来/静止漂移/慢移/手抖/甩动/点击稳定/滚转补偿/温漂/非法样本/编码/轴映射\n"
+    },
+    {
+      "name": "编译 devcfg_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": ""
+    },
+    {
+      "name": "运行 devcfg_test",
+      "status": "PASS",
+      "exit": 0,
+      "log": "PASS 配置通道：读/写/保存/校准/遥测/下载口令/默认值；错 session/CRC/参数/口令/保留字节均拒绝\n"
+    }
+  ]
+}

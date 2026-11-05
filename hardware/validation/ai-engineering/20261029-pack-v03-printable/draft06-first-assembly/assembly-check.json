@@ -1,0 +1,696 @@
+{
+  "native_reopened": true,
+  "invalid": [],
+  "multi_solids": {
+    "FRONT_SHELL": [
+      {
+        "volume": 12973.998954005938,
+        "bbox": [
+          -26.111041023850596,
+          0.0,
+          -7.0910926901846745,
+          26.003640709687602,
+          110.41313799378487,
+          23.03113160832492
+        ]
+      },
+      {
+        "volume": 159.98341792086384,
+        "bbox": [
+          -5.1,
+          73.1031909742577,
+          1.579032538457746,
+          5.316639792873695,
+          83.336585364315,
+          4.837429338427321
+        ]
+      },
+      {
+        "volume": 49.11550602615659,
+        "bbox": [
+          -5.700030068018661,
+          34.12405703719244,
+          5.84232896308741,
+          -3.7499994335509177,
+          45.58699534855316,
+          9.091155903831993
+        ]
+      },
+      {
+        "volume": 49.114493973843466,
+        "bbox": [
+          3.7500003696448734,
+          34.12405705076281,
+          5.842329582874063,
+          5.6999701287855125,
+          45.58699536212343,
+          9.091156523614654
+        ]
+      }
+    ]
+  },
+  "stl": {
+    "MAIN_PCB": {
+      "solid": true,
+      "facets": 852,
+      "bbox_mm": [
+        24.0,
+        94.5,
+        1.200000286102295
+      ]
+    },
+    "KEY_L": {
+      "solid": true,
+      "facets": 12,
+      "bbox_mm": [
+        7.799999713897705,
+        2.1180572509765625,
+        6.824841499328613
+      ]
+    },
+    "KEY_R": {
+      "solid": true,
+      "facets": 12,
+      "bbox_mm": [
+        7.799999713897705,
+        2.1180572509765625,
+        6.824841499328613
+      ]
+    },
+    "KEY_V": {
+      "solid": true,
+      "facets": 12,
+      "bbox_mm": [
+        7.800000190734863,
+        6.799995422363281,
+        0.7999999523162842
+      ]
+    },
+    "KEY_S": {
+      "solid": true,
+      "facets": 12,
+      "bbox_mm": [
+        9.0,
+        9.01535415649414,
+        0.996819019317627
+      ]
+    },
+    "MIC_DUCT_LOWER": {
+      "solid": true,
+      "facets": 220,
+      "bbox_mm": [
+        9.595760345458984,
+        6.0,
+        2.0
+      ]
+    },
+    "MIC_DUCT_UPPER": {
+      "solid": true,
+      "facets": 366,
+      "bbox_mm": [
+        10.131892204284668,
+        6.0,
+        2.0
+      ]
+    },
+    "BAT_TRAY": {
+      "solid": true,
+      "facets": 92,
+      "bbox_mm": [
+        27.0,
+        43.19999837875366,
+        7.599999904632568
+      ]
+    },
+    "KEY_LEFT_LINK": {
+      "solid": true,
+      "facets": 984,
+      "bbox_mm": [
+        21.32682490348816,
+        12.172866821289062,
+        22.170381784439087
+      ]
+    },
+    "KEY_RIGHT_LINK": {
+      "solid": true,
+      "facets": 956,
+      "bbox_mm": [
+        17.158905267715454,
+        15.541374206542969,
+        36.61017608642578
+      ]
+    },
+    "KEY_V_CAP": {
+      "solid": true,
+      "facets": 12,
+      "bbox_mm": [
+        21.0,
+        12.249618530273438,
+        8.868014335632324
+      ]
+    },
+    "KEY_S_CAP": {
+      "solid": true,
+      "facets": 12,
+      "bbox_mm": [
+        8.0,
+        20.02147674560547,
+        1.63751220703125
+      ]
+    },
+    "VOICE_LEVER": {
+      "solid": true,
+      "facets": 1646,
+      "bbox_mm": [
+        7.431323409080505,
+        23.17528533935547,
+        13.568620413541794
+      ]
+    },
+    "FRONT_SHELL": {
+      "solid": true,
+      "facets": 9826,
+      "bbox_mm": [
+        51.973594665527344,
+        109.80000305175781,
+        28.797646522521973
+      ]
+    },
+    "REAR_SHELL": {
+      "solid": true,
+      "facets": 11144,
+      "bbox_mm": [
+        51.76668739318848,
+        114.13723754882812,
+        22.981689453125004
+      ]
+    }
+  },
+  "collisions": [
+    {
+      "a": "MAIN_PCB",
+      "b": "REAR_SHELL",
+      "volume_mm3": 5.46643
+    },
+    {
+      "a": "KEY_L",
+      "b": "KEY_LEFT_LINK",
+      "volume_mm3": 11.59862
+    },
+    {
+      "a": "KEY_L",
+      "b": "WIRE_L",
+      "volume_mm3": 0.4536
+    },
+    {
+      "a": "KEY_R",
+      "b": "KEY_RIGHT_LINK",
+      "volume_mm3": 11.56896
+    },
+    {
+      "a": "KEY_R",
+      "b": "WIRE_R",
+      "volume_mm3": 0.4536
+    },
+    {
+      "a": "KEY_V",
+      "b": "VOICE_LEVER",
+      "volume_mm3": 0.0593
+    },
+    {
+      "a": "KEY_V",
+      "b": "WIRE_V",
+      "volume_mm3": 1.92368
+    },
+    {
+      "a": "KEY_S",
+      "b": "WIRE_S",
+      "volume_mm3": 2.70227
+    },
+    {
+      "a": "F1",
+      "b": "REAR_SHELL",
+      "volume_mm3": 0.22007
+    },
+    {
+      "a": "R7",
+      "b": "REAR_SHELL",
+      "volume_mm3": 0.8
+    },
+    {
+      "a": "R8",
+      "b": "REAR_SHELL",
+      "volume_mm3": 0.8
+    },
+    {
+      "a": "SW3",
+      "b": "VOICE_LEVER",
+      "volume_mm3": 5.03577
+    },
+    {
+      "a": "SW3",
+      "b": "WIRE_V",
+      "volume_mm3": 0.03596
+    },
+    {
+      "a": "SW4",
+      "b": "WIRE_S",
+      "volume_mm3": 0.02658
+    },
+    {
+      "a": "BAT",
+      "b": "WIRE_BAT",
+      "volume_mm3": 0.27
+    },
+    {
+      "a": "SPK",
+      "b": "WIRE_SPK",
+      "volume_mm3": 0.42033
+    },
+    {
+      "a": "MOTOR",
+      "b": "WIRE_MOTOR",
+      "volume_mm3": 0.06923
+    },
+    {
+      "a": "MIC_DUCT_LOWER",
+      "b": "REAR_SHELL",
+      "volume_mm3": 26.77092
+    },
+    {
+      "a": "MIC_DUCT_UPPER",
+      "b": "REAR_SHELL",
+      "volume_mm3": 23.75351
+    },
+    {
+      "a": "BAT_TRAY",
+      "b": "FRONT_SHELL",
+      "volume_mm3": 3.09252
+    },
+    {
+      "a": "BAT_TRAY",
+      "b": "WIRE_S",
+      "volume_mm3": 0.29554
+    },
+    {
+      "a": "BAT_TRAY",
+      "b": "WIRE_BAT",
+      "volume_mm3": 2.8752
+    },
+    {
+      "a": "KEY_LEFT_LINK",
+      "b": "WIRE_L",
+      "volume_mm3": 0.67492
+    },
+    {
+      "a": "KEY_RIGHT_LINK",
+      "b": "WIRE_R",
+      "volume_mm3": 0.67492
+    },
+    {
+      "a": "KEY_V_CAP",
+      "b": "VOICE_LEVER",
+      "volume_mm3": 4.09471
+    },
+    {
+      "a": "KEY_V_CAP",
+      "b": "FRONT_SHELL",
+      "volume_mm3": 5.13105
+    },
+    {
+      "a": "KEY_S_CAP",
+      "b": "FRONT_SHELL",
+      "volume_mm3": 0.78109
+    },
+    {
+      "a": "VOICE_LEVER",
+      "b": "WIRE_R",
+      "volume_mm3": 3.89908
+    },
+    {
+      "a": "VOICE_LEVER",
+      "b": "WIRE_V",
+      "volume_mm3": 2.65276
+    },
+    {
+      "a": "FRONT_SHELL",
+      "b": "REAR_SHELL",
+      "volume_mm3": 37.29361
+    },
+    {
+      "a": "FRONT_SHELL",
+      "b": "WIRE_L",
+      "volume_mm3": 1.01929
+    },
+    {
+      "a": "FRONT_SHELL",
+      "b": "WIRE_R",
+      "volume_mm3": 1.01929
+    },
+    {
+      "a": "FRONT_SHELL",
+      "b": "WIRE_V",
+      "volume_mm3": 2.66828
+    },
+    {
+      "a": "FRONT_SHELL",
+      "b": "WIRE_S",
+      "volume_mm3": 1.83437
+    },
+    {
+      "a": "FRONT_SHELL",
+      "b": "WIRE_SPK",
+      "volume_mm3": 3.09631
+    },
+    {
+      "a": "REAR_SHELL",
+      "b": "WIRE_SPK",
+      "volume_mm3": 3.08852
+    },
+    {
+      "a": "WIRE_R",
+      "b": "WIRE_V",
+      "volume_mm3": 3.22815
+    },
+    {
+      "a": "WIRE_S",
+      "b": "WIRE_MOTOR",
+      "volume_mm3": 2.93011
+    },
+    {
+      "a": "WIRE_SPK",
+      "b": "WIRE_MOTOR",
+      "volume_mm3": 0.79583
+    }
+  ],
+  "rf": [
+    {
+      "ref": "WIRE_L",
+      "clearance_mm": 15.36095846501553
+    },
+    {
+      "ref": "WIRE_R",
+      "clearance_mm": 15.36095846501553
+    },
+    {
+      "ref": "KEY_L",
+      "clearance_mm": 15.787579248595598
+    },
+    {
+      "ref": "KEY_R",
+      "clearance_mm": 15.787579248595598
+    },
+    {
+      "ref": "SW1",
+      "clearance_mm": 16.72893669725888
+    },
+    {
+      "ref": "SW2",
+      "clearance_mm": 16.72893669725888
+    },
+    {
+      "ref": "KEY_V",
+      "clearance_mm": 17.62384748004816
+    },
+    {
+      "ref": "SW3",
+      "clearance_mm": 18.707217858356174
+    },
+    {
+      "ref": "PCB_SCREW_3",
+      "clearance_mm": 19.39999999999999
+    },
+    {
+      "ref": "WIRE_V",
+      "clearance_mm": 20.265358876806424
+    },
+    {
+      "ref": "C2",
+      "clearance_mm": 20.299999999999997
+    },
+    {
+      "ref": "R4",
+      "clearance_mm": 21.299999999999997
+    },
+    {
+      "ref": "R5",
+      "clearance_mm": 21.799999999999997
+    },
+    {
+      "ref": "C1",
+      "clearance_mm": 23.299999999999997
+    },
+    {
+      "ref": "C6",
+      "clearance_mm": 23.299999999999997
+    },
+    {
+      "ref": "C5",
+      "clearance_mm": 23.5
+    },
+    {
+      "ref": "C4",
+      "clearance_mm": 23.799999999999997
+    },
+    {
+      "ref": "C15",
+      "clearance_mm": 24.329611587528476
+    },
+    {
+      "ref": "U3",
+      "clearance_mm": 24.450000000000003
+    },
+    {
+      "ref": "U4",
+      "clearance_mm": 25.299999999999997
+    },
+    {
+      "ref": "U6",
+      "clearance_mm": 25.299999999999997
+    },
+    {
+      "ref": "R1",
+      "clearance_mm": 26.327362192213634
+    },
+    {
+      "ref": "R2",
+      "clearance_mm": 26.327362192213634
+    },
+    {
+      "ref": "R3",
+      "clearance_mm": 26.826852219371546
+    },
+    {
+      "ref": "C16",
+      "clearance_mm": 27.299999999999997
+    },
+    {
+      "ref": "C7",
+      "clearance_mm": 29.299999999999997
+    },
+    {
+      "ref": "C8",
+      "clearance_mm": 29.299999999999997
+    },
+    {
+      "ref": "C9",
+      "clearance_mm": 29.299999999999997
+    },
+    {
+      "ref": "C3",
+      "clearance_mm": 29.824151287169933
+    },
+    {
+      "ref": "C10",
+      "clearance_mm": 30.299999999999997
+    },
+    {
+      "ref": "C20",
+      "clearance_mm": 30.323753065872303
+    },
+    {
+      "ref": "R9",
+      "clearance_mm": 30.799999999999997
+    },
+    {
+      "ref": "L1",
+      "clearance_mm": 31.700000000000003
+    },
+    {
+      "ref": "WIRE_S",
+      "clearance_mm": 31.839860752469807
+    },
+    {
+      "ref": "U8",
+      "clearance_mm": 32.3
+    },
+    {
+      "ref": "C11",
+      "clearance_mm": 32.3
+    },
+    {
+      "ref": "C14",
+      "clearance_mm": 32.3
+    },
+    {
+      "ref": "U5",
+      "clearance_mm": 32.349999999999994
+    },
+    {
+      "ref": "C12",
+      "clearance_mm": 35.3
+    },
+    {
+      "ref": "C13",
+      "clearance_mm": 35.3
+    },
+    {
+      "ref": "R10",
+      "clearance_mm": 35.320390711315746
+    },
+    {
+      "ref": "R11",
+      "clearance_mm": 35.320390711315746
+    },
+    {
+      "ref": "R12",
+      "clearance_mm": 35.320390711315746
+    },
+    {
+      "ref": "R13",
+      "clearance_mm": 35.320390711315746
+    },
+    {
+      "ref": "R14",
+      "clearance_mm": 35.320390711315746
+    },
+    {
+      "ref": "C17",
+      "clearance_mm": 36.599999999999994
+    },
+    {
+      "ref": "C18",
+      "clearance_mm": 36.599999999999994
+    },
+    {
+      "ref": "C19",
+      "clearance_mm": 36.599999999999994
+    },
+    {
+      "ref": "J2",
+      "clearance_mm": 37.55
+    },
+    {
+      "ref": "J3",
+      "clearance_mm": 38.55
+    },
+    {
+      "ref": "J4",
+      "clearance_mm": 38.55
+    },
+    {
+      "ref": "R6",
+      "clearance_mm": 39.3
+    },
+    {
+      "ref": "WIRE_BAT",
+      "clearance_mm": 39.64736945459212
+    },
+    {
+      "ref": "WIRE_SPK",
+      "clearance_mm": 40.36912646899454
+    },
+    {
+      "ref": "WIRE_MOTOR",
+      "clearance_mm": 40.47127343829865
+    },
+    {
+      "ref": "SW5",
+      "clearance_mm": 41.217472023402884
+    },
+    {
+      "ref": "SW6",
+      "clearance_mm": 41.217472023402884
+    },
+    {
+      "ref": "SW7",
+      "clearance_mm": 41.217472023402884
+    },
+    {
+      "ref": "BAT",
+      "clearance_mm": 47.906993226459115
+    },
+    {
+      "ref": "U2",
+      "clearance_mm": 51.56396513069956
+    },
+    {
+      "ref": "KEY_S",
+      "clearance_mm": 53.90939703823653
+    },
+    {
+      "ref": "SW4",
+      "clearance_mm": 55.93631554216988
+    },
+    {
+      "ref": "SPK",
+      "clearance_mm": 60.989179368146935
+    },
+    {
+      "ref": "MOTOR",
+      "clearance_mm": 69.72992542660576
+    },
+    {
+      "ref": "PCB_SCREW_1",
+      "clearance_mm": 77.9
+    },
+    {
+      "ref": "PCB_SCREW_2",
+      "clearance_mm": 77.9
+    },
+    {
+      "ref": "F1",
+      "clearance_mm": 82.20875865745693
+    },
+    {
+      "ref": "U9",
+      "clearance_mm": 82.40873740083632
+    },
+    {
+      "ref": "D1",
+      "clearance_mm": 82.90868470793635
+    },
+    {
+      "ref": "J1",
+      "clearance_mm": 86.93328260798621
+    },
+    {
+      "ref": "R7",
+      "clearance_mm": 88.60812603819132
+    },
+    {
+      "ref": "R8",
+      "clearance_mm": 88.60812603819132
+    }
+  ],
+  "expected_contacts": [
+    {
+      "a": "REAR_SHELL",
+      "b": "PCB_SCREW_1",
+      "volume_mm3": 3.71101,
+      "reason": "thread engagement"
+    },
+    {
+      "a": "REAR_SHELL",
+      "b": "PCB_SCREW_2",
+      "volume_mm3": 3.71101,
+      "reason": "thread engagement"
+    },
+    {
+      "a": "REAR_SHELL",
+      "b": "PCB_SCREW_3",
+      "volume_mm3": 3.71101,
+      "reason": "thread engagement"
+    }
+  ]
+}

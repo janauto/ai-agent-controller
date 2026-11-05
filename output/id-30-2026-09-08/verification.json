@@ -1,0 +1,270 @@
+{
+  "assetChecks": {
+    "pngCount": 30,
+    "uniqueImages": 30,
+    "dimensions": "1536x1024",
+    "pngChunkCrc": "passed",
+    "sourceCopyHashes": "passed"
+  },
+  "visualReview": "30张逐图查看；12张修正后替换正式交付图。仅图像层面复核。",
+  "notValidated": [
+    "实体握持",
+    "关节可达性",
+    "长期疲劳",
+    "内部结构装配",
+    "制造公差",
+    "桌面防倾倒"
+  ],
+  "images": [
+    {
+      "id": "01",
+      "file": "ID01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1924703,
+      "sha256": "53e5e1d585923162c446b18d6d45f1a86f02efc1bbc8a7bb32198adb9d06cb6e"
+    },
+    {
+      "id": "02",
+      "file": "ID02.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1865067,
+      "sha256": "ab62469b40d7975a354302576f60e77263c8937ac659511268f4fed5149d5081"
+    },
+    {
+      "id": "03",
+      "file": "ID03.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1942352,
+      "sha256": "6feef13e4900f1e43f1bb3ae5fe712f33a740fa2f2b723e42f37be975a77cb95"
+    },
+    {
+      "id": "04",
+      "file": "ID04.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1950813,
+      "sha256": "919783b431985af8ae81eb8ce13f52a45fa3b6dc9e769fe9261d6be99e864532"
+    },
+    {
+      "id": "05",
+      "file": "ID05.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1889457,
+      "sha256": "e35bdb53ea00e568e042a793bffd15395f92ab92d2363ae12905991330b38545"
+    },
+    {
+      "id": "06",
+      "file": "ID06.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2138751,
+      "sha256": "96cf6397aee70b5a9c3f8a7fe42eac2fd9790253f9c4391d127ecc537c3afff3"
+    },
+    {
+      "id": "07",
+      "file": "ID07.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1894008,
+      "sha256": "d88b048aa790f38e9f00ecb28214fe0fc5719c2eac51928c94a87ee65a40da38"
+    },
+    {
+      "id": "08",
+      "file": "ID08.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1830653,
+      "sha256": "b172ae5aab1f38b1c5d9cab770c96dad2a4d5d314e60182e865a439a54738b58"
+    },
+    {
+      "id": "09",
+      "file": "ID09.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1917672,
+      "sha256": "8f5dde4e856877b69d621a2206cb0732709c01e24c7ecc6ead7da96608a3c1bb"
+    },
+    {
+      "id": "10",
+      "file": "ID10.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1842011,
+      "sha256": "38f26ea0c5f0ee0a04fbc84ef5e20e1b2af9b846da47d6985f03f2dd5713a0c7"
+    },
+    {
+      "id": "11",
+      "file": "ID11.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2155603,
+      "sha256": "e102b75200324353c839f94cb9112770743b59d0c6e1c1602aa30af309cb3d37"
+    },
+    {
+      "id": "12",
+      "file": "ID12.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1897104,
+      "sha256": "29b04f917e5befbac2a0183eff5bcb782c390244244228d2cd92ca11b0c4c003"
+    },
+    {
+      "id": "13",
+      "file": "ID13.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2186853,
+      "sha256": "18799e3597d9fa5a2ca0c296a973fcbf54d933c766efbdbe969dc9de8d8cdf37"
+    },
+    {
+      "id": "14",
+      "file": "ID14.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2278248,
+      "sha256": "35b5bf1d75be28f2f6ce6a29062f019ce6b469b92ae2cd0ebff4e0c8fdc77dd9"
+    },
+    {
+      "id": "15",
+      "file": "ID15.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2300091,
+      "sha256": "91b4db1b97591a63b2604729daec9f9c08193b090216689cc360f7b5c111c1c6"
+    },
+    {
+      "id": "16",
+      "file": "ID16.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1880336,
+      "sha256": "d247fcc0f1eb753ffe8a88e2c51685526bb14874529b70c9924e51d383848aee"
+    },
+    {
+      "id": "17",
+      "file": "ID17.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1896308,
+      "sha256": "048d7b25653b342b19a83610df348a342d8ba3d84f798b1884720434556cb2b7"
+    },
+    {
+      "id": "18",
+      "file": "ID18.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1932657,
+      "sha256": "5eba9dd153c03a4e3c8cb127b84ab73b6923ee49a0b6f145bf631fea19b8bf98"
+    },
+    {
+      "id": "19",
+      "file": "ID19.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2246071,
+      "sha256": "b3eacd3caa059e416977c6317d554d208de6c50fa645391f99c1678fd94de3aa"
+    },
+    {
+      "id": "20",
+      "file": "ID20.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1916713,
+      "sha256": "dacd9558f22d97e2ee8bf2f3795629778ccca9f4751bd8e572129626b8e0a61e"
+    },
+    {
+      "id": "21",
+      "file": "ID21.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1872841,
+      "sha256": "144f87e238ef38d79aba5719ee7a002e0dc4624830eecf529dc2e0d39bea1efd"
+    },
+    {
+      "id": "22",
+      "file": "ID22.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1857471,
+      "sha256": "959ffae7d0034167492dfa557b5bcfa3225eb70916c6789f7b87c8eeb12e5213"
+    },
+    {
+      "id": "23",
+      "file": "ID23.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1931670,
+      "sha256": "574d59259c76640ae5ce742f048b3265338f44feecf0514d884ddfa478bb9a39"
+    },
+    {
+      "id": "24",
+      "file": "ID24.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1869711,
+      "sha256": "ebe8589db96bf5273873247e7686940d03660432b0595dfa8195cef090dcc52c"
+    },
+    {
+      "id": "25",
+      "file": "ID25.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2189697,
+      "sha256": "2d37df871ccde6289b8df3d8c222c52f94589c85a916bbad448c89811c9f019c"
+    },
+    {
+      "id": "26",
+      "file": "ID26.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1876575,
+      "sha256": "effa354e0dfd7e4a35a0ee0d6751994c7b6f4f9d65037123041fcc646902c5c0"
+    },
+    {
+      "id": "27",
+      "file": "ID27.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1860210,
+      "sha256": "b9b08fe6afce5f625d724c1e9c61d9a394e5db16e56da7e7cb4c1802c5324ac8"
+    },
+    {
+      "id": "28",
+      "file": "ID28.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1889680,
+      "sha256": "57125dc80739b1b63310b8a3954003157bcf282b4b498269f77ad188d9349716"
+    },
+    {
+      "id": "29",
+      "file": "ID29.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2326552,
+      "sha256": "b28fac85b9075256ab3921d9f1ee4ff91570251fafe88577a36063ba4a01c745"
+    },
+    {
+      "id": "30",
+      "file": "ID30.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1749830,
+      "sha256": "b564addd8fa88871742075e899fba278b65597a83cd26115d59104748efee424"
+    }
+  ],
+  "galleryChecks": {
+    "cards": 30,
+    "families": 6,
+    "allImagesLoadedInBrowser": 30,
+    "filterCounts": "5 / 30 per family",
+    "modal": "passed",
+    "keyboardNavigation": "passed",
+    "bookmarkPersistence": "passed; test bookmark removed",
+    "buildAndInlineJavaScript": "passed"
+  }
+}

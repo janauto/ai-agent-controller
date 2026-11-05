@@ -1,0 +1,21 @@
+{
+  "type": "result",
+  "id": "dc7e59a8-933c-4a37-bc51-05f8adc2bd5c",
+  "result": {
+    "doc": {
+      "documentType": 3,
+      "uuid": "9ad23b749a0c2b40",
+      "tabId": "9ad23b749a0c2b40@da0f3deddf6b4ffa81a00b0b085918dd",
+      "parentProjectUuid": "da0f3deddf6b4ffa81a00b0b085918dd"
+    },
+    "components": 56,
+    "pairs": [
+      {
+        "name": "USB2_FS",
+        "positiveNet": "USB_D_PLUS",
+        "negativeNet": "USB_D_MINUS"
+      }
+    ]
+  },
+  "timestamp": 1793205697879
+}

@@ -1,0 +1,73 @@
+{
+  "networks": {
+    "1": "KEY_LEFT",
+    "2": "KEY_LEFT",
+    "3": "GND",
+    "4": "GND"
+  },
+  "position": {
+    "type": "result",
+    "id": "ba3f4550-e4a8-42e2-8d52-dea57169b3fe",
+    "result": {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "02adfc9594bbbbfb",
+      "componentType": "part",
+      "x": 3150,
+      "y": 1800,
+      "subPartName": "SKQGABE010.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "25e0f91a3e64d9b2",
+        "name": "SKQGABE010"
+      },
+      "symbol": {
+        "uuid": "1a21d93227ff31b2",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SKQGABE010"
+      },
+      "footprint": {
+        "uuid": "f18d8e49085f107b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4"
+      },
+      "designator": "SW1",
+      "name": "={Manufacturer Part}",
+      "uniqueId": "gge46",
+      "manufacturer": "ALPSALPINE(阿尔卑斯阿尔派)",
+      "manufacturerId": "SKQGABE010",
+      "supplier": "LCSC",
+      "supplierId": "C115351",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "5.2*5.2*1.5mm 立贴 轻触开关",
+        "Supplier Footprint": "SMD-4P,5.2x5.2mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SKQGABE010/116599.html",
+        "Circuit": "单刀单掷",
+        "Actuator Style": "圆形按钮",
+        "Mounting Type": "立贴",
+        "Length": "5.2mm",
+        "Width": "5.2mm",
+        "Switch Height": "1.5mm",
+        "Contact Current": "50mA",
+        "Voltage Rating": "12V",
+        "With Lamp": "-",
+        "Life": "-",
+        "Description": "电路结构:单刀单掷;按钮形状:圆形按钮;安装方式:立贴;开关长度:5.2mm;开关宽度:5.2mm;开关高度:1.5mm;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:-;"
+      }
+    },
+    "timestamp": 1793205434214
+  },
+  "rewire": {
+    "type": "result",
+    "id": "4a882763-2869-43be-8c4e-8f6dd51b34ac",
+    "result": true,
+    "timestamp": 1793205435092
+  }
+}

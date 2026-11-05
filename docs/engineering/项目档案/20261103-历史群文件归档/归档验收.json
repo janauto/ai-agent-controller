@@ -1,0 +1,15 @@
+{
+  "time": "2026-11-03T10:40:52.173163+08:00",
+  "name": "Altium_99归档-E20C完整交付包导入复验-勿重复投板_2026-11-03.zip",
+  "bytes": 368264,
+  "sha256": "f3f1adeaeb0d758680b76fd62fedc7d2a8cd9408dda6300953c89c2f9ece1f31",
+  "crc_pass": true,
+  "cloud_url": "https://alidocs.dingtalk.com/i/nodes/vy20BglGWOeM9ro7tDbAQMyoJA7depqY",
+  "folder_url": "https://alidocs.dingtalk.com/i/nodes/7NkDwLng8ZMKZ59vHpgXepyAJKMEvZBY",
+  "local_copy": "/Users/linxiansheng/.codex/visualizations/2026/11/03/历史群文件归档/Altium_99归档-E20C完整交付包导入复验-勿重复投板_2026-11-03.zip",
+  "scope": "原件转存、下载及ZIP完整性；不构成内部电路或生产验收",
+  "workflow_debug": "查询群聊原件归档目录，2026-11-03 10:33:13运行成功，父目录严格限定，实际返回1个ZIP原件及节点链接",
+  "limits": "未接通并验收全历史群附件自动查找与源文件二进制转存。系统存在近100条聊天记录变量，其范围与附件可用性未核实。",
+  "project_archive": "docs/engineering/项目档案/20261103-历史群文件归档",
+  "filesystem_issue": "iCloud中的07同步规则及新建原件验证.json读取长期阻塞；相关自建读取进程均已中断，未改变iCloud设置。"
+}

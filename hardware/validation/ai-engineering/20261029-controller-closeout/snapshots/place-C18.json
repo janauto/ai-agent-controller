@@ -1,0 +1,44 @@
+{
+  "type": "result",
+  "id": "13754c30-b2b6-403c-bbaf-65423230fa97",
+  "result": {
+    "ref": "C18",
+    "id": "4d4c7f1ff9e12975",
+    "pins": [
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 1445,
+        "y": 1850,
+        "pinNumber": "1",
+        "pinName": "1",
+        "rotation": 180,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "IN",
+        "primitiveId": "4d4c7f1ff9e12975-e5",
+        "otherProperty": {},
+        "noConnected": false
+      },
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 1475,
+        "y": 1850,
+        "pinNumber": "2",
+        "pinName": "2",
+        "rotation": 0,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "IN",
+        "primitiveId": "4d4c7f1ff9e12975-e9",
+        "otherProperty": {},
+        "noConnected": false
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793203985676
+}

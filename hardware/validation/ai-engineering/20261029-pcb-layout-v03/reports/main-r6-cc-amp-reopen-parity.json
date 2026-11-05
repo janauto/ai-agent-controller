@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "protected_geometry_unchanged_after_reopen": true,
+  "lines": 407,
+  "vias": 80,
+  "closed_nets": [
+    "USB_CC1",
+    "USB_CC2",
+    "AMP_EN",
+    "AMP_SD"
+  ],
+  "connection_objects": 68,
+  "remaining_nets": 20,
+  "note": "Before reopen native connectivity cache showed four CC1 track errors; unchanged geometry reopened to clear them. No DRC rule suppression."
+}

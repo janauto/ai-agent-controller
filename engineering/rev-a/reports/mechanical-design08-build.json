@@ -1,0 +1,137 @@
+{
+  "status": "MAIN_MOUNT_LOCAL_PASS_FULL_DELTA_CHECK_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN08.FCStd",
+  "sha256": "f82977607f0b4e9a1fe727d6aea5825653b0d823c6e3d0141673559d7f373e79",
+  "parts": 60,
+  "mounts": [
+    {
+      "name": "L60",
+      "fastener_center_xy_mm": [
+        -14.0,
+        60.0
+      ],
+      "ledge_inner_abs_x_mm": 11.65,
+      "board_edge_abs_x_mm": 12.0,
+      "board_bottom_z_mm": -8.5,
+      "clamp_bottom_z_mm": -7.5
+    },
+    {
+      "name": "R60",
+      "fastener_center_xy_mm": [
+        14.0,
+        60.0
+      ],
+      "ledge_inner_abs_x_mm": 11.65,
+      "board_edge_abs_x_mm": 12.0,
+      "board_bottom_z_mm": -8.5,
+      "clamp_bottom_z_mm": -7.5
+    },
+    {
+      "name": "L93",
+      "fastener_center_xy_mm": [
+        -14.0,
+        93.0
+      ],
+      "ledge_inner_abs_x_mm": 11.65,
+      "board_edge_abs_x_mm": 12.0,
+      "board_bottom_z_mm": -8.5,
+      "clamp_bottom_z_mm": -7.5
+    },
+    {
+      "name": "R93",
+      "fastener_center_xy_mm": [
+        14.0,
+        93.0
+      ],
+      "ledge_inner_abs_x_mm": 11.65,
+      "board_edge_abs_x_mm": 12.0,
+      "board_bottom_z_mm": -8.5,
+      "clamp_bottom_z_mm": -7.5
+    }
+  ],
+  "end_stops": {
+    "board_y_mm": [
+      56.0,
+      98.0
+    ],
+    "stop_inner_y_mm": [
+      55.85,
+      98.15
+    ],
+    "nominal_axial_clearance_mm": 0.15,
+    "corner_contact_width_mm": 0.35
+  },
+  "pcb_interference": [
+    {
+      "a": "MainClampL60",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainNutL60",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainScrewL60",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainClampR60",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainNutR60",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainScrewR60",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainClampL93",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainNutL93",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainScrewL93",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainClampR93",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainNutR93",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MainScrewR93",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "PalmShell",
+      "b": "MainPCBAssembly",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "assembly": "Load four nuts from underside, place board on ledges with lower edge located, install four clamps and M1.6x5 screws from the open finger side. Do not clamp the IMU package.",
+  "remaining": [
+    "full interference and key-motion delta check",
+    "printed fits and screw preload",
+    "other module retention and assembly paths"
+  ]
+}

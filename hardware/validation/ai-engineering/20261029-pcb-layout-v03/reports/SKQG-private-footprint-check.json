@@ -1,0 +1,79 @@
+{
+  "input": "private-skqg-reopened.json",
+  "pads": 4,
+  "land_mm": [
+    1.8,
+    1.1
+  ],
+  "centres_mm": {
+    "x": [
+      -3.1,
+      3.1
+    ],
+    "y": [
+      -1.85,
+      1.85
+    ]
+  },
+  "keepouts": [
+    {
+      "groupId": 0,
+      "layerId": 1,
+      "width": 0.2,
+      "prohibitType": [
+        "TRACK",
+        "COPPER",
+        "FILL"
+      ],
+      "path": [
+        [
+          -157.4803,
+          -51.1811,
+          "L",
+          -157.4803,
+          51.1811,
+          -39.3701,
+          51.1811,
+          -39.3701,
+          -51.1811,
+          -157.4803,
+          -51.1811
+        ]
+      ],
+      "locked": true,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT"
+    },
+    {
+      "groupId": 0,
+      "layerId": 1,
+      "width": 0.2,
+      "prohibitType": [
+        "TRACK",
+        "COPPER",
+        "FILL"
+      ],
+      "path": [
+        [
+          39.3701,
+          -51.1811,
+          "L",
+          39.3701,
+          51.1811,
+          157.4803,
+          51.1811,
+          157.4803,
+          -51.1811,
+          39.3701,
+          -51.1811
+        ]
+      ],
+      "locked": true,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT"
+    }
+  ],
+  "source": "ALPS SKQGAFE010 datasheet pages 2-3; SKQG recommended land pattern",
+  "pass": true,
+  "scope": "Private footprint geometry only; not yet applied to main PCB or R4"
+}

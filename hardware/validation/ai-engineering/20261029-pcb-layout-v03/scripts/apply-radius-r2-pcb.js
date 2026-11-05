@@ -1,0 +1,12 @@
+const mapping={"6d4f95e9ff991ae3": "8a56f9ba59db6df1", "e25c6ee053043d71": "585aaa85e41104e5"};
+if(identity.uuid!=='0133d0f8cb5cbe71')throw Error('Wrong PCB');
+const all=await eda.pcb_PrimitiveComponent.getAll(),selected=all.filter(c=>/^U[68]$/.test(c.getState_Designator()));
+if(selected.length!==2)throw Error('Switch count mismatch');
+const ids=selected.map(c=>c.getState_PrimitiveId());
+const before=await eda.sys_FileManager.getDocumentSource();let count=0;
+const updated=before.split('\n').map(line=>{if(!line.includes('||'))return line;const [h0,b0]=line.split('||'),h=JSON.parse(h0),b=JSON.parse(b0.replace(/\|$/,''));if(h.type==='ATTR'&&ids.includes(b.parentId)&&b.key==='Footprint'){if(!mapping[b.value])throw Error('Unexpected old switch footprint');b.value=mapping[b.value];count++;return h0+'||'+JSON.stringify(b)+'|';}return line;}).join('\n');
+if(count!==2)throw Error('Footprint attribute count mismatch');
+if(!await eda.sys_FileManager.setDocumentSource(updated))throw Error('Source update failed');
+for(const q of await eda.pcb_PrimitivePour.getAll())await q.rebuildCopperRegion();
+if(!await eda.pcb_Document.save())throw Error('Save failed');
+return {identity,before,count,mapping,restore:'21-power-footprints-R4-PCB-sync.epro2'};

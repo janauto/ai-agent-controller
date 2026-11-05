@@ -1,0 +1,69 @@
+{
+  "status": "ELF_DESCRIPTOR_CHECK_PASS",
+  "physical_enumeration": false,
+  "elf": "/Users/linxiansheng/.cache/ai-key-rev-a/build/aikey_rev_a.elf",
+  "elf_sha256": "212acc181d576f9ef0fe090d9a1432354f71b559db36fa9aa58fc07b81a784d4",
+  "device_hex": "12010002ef020140feca3140010001020301",
+  "configuration_hex": "0902a600030100c0fa09040000010300000409211101000122850007058103400004080b0102010020000904010000010120050924010002033c000008240a040101010011240201010203040100000000000400000c24030301010102040000000e240602010f0000000f0000000009040200000102200009040201010102200010240103000101000000010000000000062402010210070582052200010825010000000000",
+  "interfaces": [
+    {
+      "number": 0,
+      "alt": 0,
+      "endpoints": 1,
+      "class": 3,
+      "subclass": 0,
+      "protocol": 0
+    },
+    {
+      "number": 1,
+      "alt": 0,
+      "endpoints": 0,
+      "class": 1,
+      "subclass": 1,
+      "protocol": 32
+    },
+    {
+      "number": 2,
+      "alt": 0,
+      "endpoints": 0,
+      "class": 1,
+      "subclass": 2,
+      "protocol": 32
+    },
+    {
+      "number": 2,
+      "alt": 1,
+      "endpoints": 1,
+      "class": 1,
+      "subclass": 2,
+      "protocol": 32
+    }
+  ],
+  "endpoints": [
+    {
+      "address": 129,
+      "type": 3,
+      "max_packet": 64,
+      "interval": 4
+    },
+    {
+      "address": 130,
+      "type": 1,
+      "max_packet": 34,
+      "interval": 1
+    }
+  ],
+  "hid_reports_bits": {
+    "1-input": 40,
+    "2-input": 256,
+    "2-output": 256,
+    "3-input": 256,
+    "3-output": 256
+  },
+  "linked_drivers": [
+    "LSM6DSV16X SPI",
+    "PDM capture and FIR",
+    "USB Audio 2.0 controls"
+  ],
+  "production_usb_identity": "not allocated; development identity only"
+}

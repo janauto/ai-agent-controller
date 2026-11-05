@@ -1,0 +1,1 @@
+return {libraries:await eda.lib_LibrariesList.getAllLibrariesList(),project:await eda.lib_LibrariesList.getProjectLibraryUuid(),personal:await eda.lib_LibrariesList.getPersonalLibraryUuid()};

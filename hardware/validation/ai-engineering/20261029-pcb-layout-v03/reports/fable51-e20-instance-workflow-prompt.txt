@@ -1,0 +1,9 @@
+你是独立 PCB 审稿人。请用真实 Claude Fable 5.1 只读审查下述正规工作流是否能作为原生零警告的工程解决方案，而非改名、屏蔽、规避检查。不要写源文件或宣称已放行。
+用户要求：真实采购料号、厂商推荐焊盘、原生库匹配零警告且不可屏蔽/放宽规则。原理图自建封装被 ATTRMATCHCODE 报警；直接恢复目录焊盘会使 ALPS 禁布区不合格、BQ 推荐几何不一致。
+本轮发现官方工作流：PCB 中直接编辑元件焊盘后生成实例专用封装，META.source 指向原目录模板，原理图仍使用真实目录器件。官方文档和实际最小试验均在目录：
+/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261102-independent-fixes
+请读 sources/native-instance-pads.md、sources/native-instance-footprint-primitive.md、任务归档.md，以及 E20-instance-GUI-export.json、E20-instance-GUI-reopened.json、E20-instance-test-reopened-export.json、E20-instance-GUI-close.json。无需重复读取庞大的旧全部报告。
+已验证：纯 pcb_PrimitivePad.modify 不持久化（界面/API0.23，导出0.184，实际关闭重开0.184）；改用原生属性面板后特殊封装 ID 为 2ec912b3cca6ccf0_6795687923e2fa43，META.source指向389347f6608c6ed0|bc7a57808c7f42a395cfb9b79722e494；GUI修改D2铜盘0.23，导出含9.0551mil，saved/closed真实true，重开D2为9.1mil四舍五入，D1仍7.2mil（额外API试改丢失）。这只是单焊盘可持久化原生实例试验，不是制造包验收。
+待证明：原理图->PCB同步能保留实例修改、正式每个铜/阻焊/锡膏开口与原厂图一致、生成物可独立重导入、native DRC全零、BOM/CPL/几何一致。
+请判断：1. 官方实例工作流原则上是否诚实满足“不屏蔽不放宽”，或因原理图封装名称仍沿用目录而应拒绝？必须结合source继承和原生实例特性区分，并列证据；2. 若可接受，必须补齐哪些最小验收，如何记录具体实例差异避免误采购/覆盖；3. BQ25180 0.23圆铜/.03阻焊、独立0.25方圆角锡膏与ALPS1.8x1.1的保留要求，不可为零警告退回较大铜盘；4. 明确API不持久化是工具路径失败，不应自动推广为GUI工作流失败。
+最终给出“可继续试验/不可采用/证据不足”和逐项阻断门槛，不要把方案可行写成正式发板通过。

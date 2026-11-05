@@ -1,0 +1,209 @@
+{
+  "sourceLog": "03-test.log",
+  "model": {
+    "status": "PASS",
+    "housing": "Original closed envelope retained; local openings only",
+    "actuation": "Two 0.25 mm direct tactile presses with matching finger-pad contacts",
+    "recesses": [
+      {
+        "id": "voice",
+        "contact": [
+          -3.0749421405648854e-05,
+          90,
+          14.199444682915024
+        ],
+        "protrusionZMm": 1.2,
+        "insetFromPreviousContactMm": 9.101
+      },
+      {
+        "id": "draw",
+        "contact": [
+          2.1155547987253526e-13,
+          40,
+          14.665161290322581
+        ],
+        "protrusionZMm": 0.6,
+        "insetFromPreviousContactMm": 1.2
+      }
+    ],
+    "html": "Self-contained script parsed successfully",
+    "scope": "Concept geometry and interaction validation, not manufacturing approval"
+  },
+  "stack": {
+    "status": "PASS",
+    "scope": "Coarse concept packaging only; not manufacturing verification",
+    "assumedWallMm": 1.5,
+    "requiredSampledNetClearanceMm": 1,
+    "geometry": {
+      "geometryObjects": 114,
+      "meshes": 111,
+      "vertices": 16126
+    },
+    "exteriorTriangles": 28336,
+    "removedInternalClosureTriangles": 176,
+    "criticalElectronics": 18,
+    "checkedNonintersectionPairs": 153,
+    "measuredSizes": {
+      "main-pcb": [
+        24,
+        42,
+        1
+      ],
+      "ble-module": [
+        18,
+        19.2,
+        3.2
+      ],
+      "voice-tactile-switch": [
+        5.2,
+        5.2,
+        1.5
+      ],
+      "draw-tactile-switch": [
+        5.2,
+        5.2,
+        1.5
+      ],
+      "voice-switch-pcb": [
+        9,
+        9,
+        0.8
+      ],
+      "draw-switch-pcb": [
+        9,
+        9,
+        0.8
+      ]
+    },
+    "directPress": [
+      {
+        "control": "voice",
+        "stem": "voice-plunger",
+        "travelMm": 0.25
+      },
+      {
+        "control": "draw",
+        "stem": "draw-plunger",
+        "travelMm": 0.25
+      }
+    ],
+    "supportKeepoutChecks": 248,
+    "deliberateContacts": [],
+    "intentionalPortPenetrations": [
+      "usb-connector-shell",
+      "usb-connector-tongue"
+    ],
+    "explodedParts": 70,
+    "modules": [
+      "frame",
+      "trigger",
+      "drawing",
+      "mainboard",
+      "battery",
+      "usb",
+      "topControls",
+      "audioRf",
+      "harness"
+    ],
+    "margins": [
+      {
+        "id": "main-pcb",
+        "outerDistanceMm": 3.274,
+        "sampledNetClearanceMm": 1.774
+      },
+      {
+        "id": "ble-module",
+        "outerDistanceMm": 6.358,
+        "sampledNetClearanceMm": 4.858
+      },
+      {
+        "id": "audio-power-reserve",
+        "outerDistanceMm": 10.957,
+        "sampledNetClearanceMm": 9.457
+      },
+      {
+        "id": "imu-package",
+        "outerDistanceMm": 8.503,
+        "sampledNetClearanceMm": 7.003
+      },
+      {
+        "id": "power-package",
+        "outerDistanceMm": 10.144,
+        "sampledNetClearanceMm": 8.644
+      },
+      {
+        "id": "flash-package",
+        "outerDistanceMm": 9.954,
+        "sampledNetClearanceMm": 8.454
+      },
+      {
+        "id": "battery-cell",
+        "outerDistanceMm": 7.067,
+        "sampledNetClearanceMm": 5.567
+      },
+      {
+        "id": "voice-switch-pcb",
+        "outerDistanceMm": 4.68,
+        "sampledNetClearanceMm": 3.18
+      },
+      {
+        "id": "voice-tactile-switch",
+        "outerDistanceMm": 3.342,
+        "sampledNetClearanceMm": 1.842
+      },
+      {
+        "id": "draw-switch-pcb",
+        "outerDistanceMm": 4.898,
+        "sampledNetClearanceMm": 3.398
+      },
+      {
+        "id": "draw-tactile-switch",
+        "outerDistanceMm": 3.695,
+        "sampledNetClearanceMm": 2.195
+      },
+      {
+        "id": "usb-pcb",
+        "outerDistanceMm": 4.7,
+        "sampledNetClearanceMm": 3.2
+      },
+      {
+        "id": "top-left-pcb",
+        "outerDistanceMm": 3.349,
+        "sampledNetClearanceMm": 1.849
+      },
+      {
+        "id": "top-left-switch",
+        "outerDistanceMm": 2.746,
+        "sampledNetClearanceMm": 1.246
+      },
+      {
+        "id": "top-right-pcb",
+        "outerDistanceMm": 3.522,
+        "sampledNetClearanceMm": 2.022
+      },
+      {
+        "id": "top-right-switch",
+        "outerDistanceMm": 2.746,
+        "sampledNetClearanceMm": 1.246
+      },
+      {
+        "id": "microphone-pcb",
+        "outerDistanceMm": 4.216,
+        "sampledNetClearanceMm": 2.716
+      },
+      {
+        "id": "microphone-package",
+        "outerDistanceMm": 3.432,
+        "sampledNetClearanceMm": 1.932
+      }
+    ],
+    "failures": [],
+    "limitations": [
+      "98 surface samples per electronic envelope; no proof of continuous minimum clearance",
+      "Uniform assumed wall, no real inner shell, ribs, fasteners or manufacturing tolerances",
+      "Electronic OBBs plus frame/key-support triangles against S3 and cell; other mating interfaces and wire routing unqualified",
+      "Connector mating features intentionally crossing the existing port are listed separately",
+      "No battery expansion, connector assembly path, thermal, RF or mechanism life validation"
+    ]
+  }
+}

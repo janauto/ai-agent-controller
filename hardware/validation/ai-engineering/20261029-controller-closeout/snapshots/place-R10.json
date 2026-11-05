@@ -1,0 +1,44 @@
+{
+  "type": "result",
+  "id": "0e5fb4dc-cd28-41c8-bd80-f156deb88eb7",
+  "result": {
+    "ref": "R10",
+    "id": "32dc1933b1618d46",
+    "pins": [
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 2470,
+        "y": 1000,
+        "pinNumber": "2",
+        "pinName": "2",
+        "rotation": 0,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "IN",
+        "primitiveId": "32dc1933b1618d46-e3",
+        "otherProperty": {},
+        "noConnected": false
+      },
+      {
+        "async": true,
+        "primitiveType": "ComponentPin",
+        "x": 2430,
+        "y": 1000,
+        "pinNumber": "1",
+        "pinName": "1",
+        "rotation": 180,
+        "pinLength": 10,
+        "pinColor": null,
+        "pinShape": "None",
+        "pinType": "IN",
+        "primitiveId": "32dc1933b1618d46-e7",
+        "otherProperty": {},
+        "noConnected": false
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793204485535
+}

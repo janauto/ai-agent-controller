@@ -1,0 +1,8 @@
+{
+  "variant": "T1",
+  "clearance": 0.3,
+  "wall": 1.6,
+  "floor": 1.6,
+  "gap": 4.0,
+  "out": "T1_tray.step"
+}

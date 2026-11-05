@@ -1,0 +1,16 @@
+{
+  "against_existing": [
+    {
+      "new": "V4",
+      "net": "GND",
+      "other": "620faa8ca6bea1c7",
+      "other_net": "BOOT_N",
+      "other_kind": "line",
+      "gap_mm": 0.0
+    }
+  ],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": false
+}

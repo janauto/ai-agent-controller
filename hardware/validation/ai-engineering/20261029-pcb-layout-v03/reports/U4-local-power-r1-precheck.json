@@ -1,0 +1,41 @@
+{
+  "against_existing": [
+    {
+      "new": "L12",
+      "net": "VSYS",
+      "other": "R1.1",
+      "other_net": "3V3",
+      "other_kind": "pad",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "V1",
+      "net": "VSYS",
+      "other": "R1.1",
+      "other_net": "3V3",
+      "other_kind": "pad",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "V2",
+      "net": "GND",
+      "other": "U4.4",
+      "other_net": "VSYS",
+      "other_kind": "pad",
+      "gap_mm": 0.107008
+    }
+  ],
+  "among_new": [],
+  "via_in_pad": [
+    [
+      "V1",
+      "R1.1"
+    ],
+    [
+      "V2",
+      "U4.3"
+    ]
+  ],
+  "edge_or_mount": [],
+  "pass": false
+}

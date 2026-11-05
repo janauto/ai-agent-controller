@@ -1,0 +1,4121 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "d7eadae0-73ec-571f-9f01-566dbb22acb1")
+  (paper "A2")
+  (title_block
+    (title "AI KEY complete system wiring / harness")
+    (rev "A.2")
+  )
+  (lib_symbols
+    (symbol "AIKEY:Mainboard_Terminals"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 22.86 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Mainboard_Terminals"
+        (at 0 20.32 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Mainboard_Terminals_0_1"
+        (rectangle
+          (start -10.16 19.05)
+          (end 10.16 -19.05)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Mainboard_Terminals_1_1"
+        (pin passive line
+          (at -12.7 17.78 0)
+          (length 2.54)
+          (name "TP1_VBUS"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 15.240000000000002 0)
+          (length 2.54)
+          (name "TP2_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 12.700000000000001 0)
+          (length 2.54)
+          (name "TP3_USB_DP"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 10.16 0)
+          (length 2.54)
+          (name "TP4_USB_DM"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 7.620000000000001 0)
+          (length 2.54)
+          (name "TP5_VBAT"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 5.080000000000002 0)
+          (length 2.54)
+          (name "TP6_BATT_NTC"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "6"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 2.540000000000001 0)
+          (length 2.54)
+          (name "TP7_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "7"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "TP8_LRA_P"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "8"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -2.539999999999999 0)
+          (length 2.54)
+          (name "TP9_LRA_N"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "9"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -5.079999999999998 0)
+          (length 2.54)
+          (name "TP10_PWR_EN"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "10"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -7.619999999999997 0)
+          (length 2.54)
+          (name "TP11_SYS"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "11"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -10.16 0)
+          (length 2.54)
+          (name "TP12_KEY_L"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "12"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -12.7 0)
+          (length 2.54)
+          (name "TP13_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "13"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -15.240000000000002 0)
+          (length 2.54)
+          (name "TP14_KEY_R"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "14"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -17.78 0)
+          (length 2.54)
+          (name "TP15_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "15"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 17.78 180)
+          (length 2.54)
+          (name "TP16_KEY_VOICE"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "16"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 15.240000000000002 180)
+          (length 2.54)
+          (name "TP17_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "17"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 12.700000000000001 180)
+          (length 2.54)
+          (name "TP18_KEY_SIDE"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "18"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 10.16 180)
+          (length 2.54)
+          (name "TP19_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "19"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 7.620000000000001 180)
+          (length 2.54)
+          (name "TP20_MCU_EN"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "20"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 5.080000000000002 180)
+          (length 2.54)
+          (name "TP21_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "21"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 2.540000000000001 180)
+          (length 2.54)
+          (name "TP22_BOOT_N"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "22"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "TP23_UART_TX"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "23"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -2.539999999999999 180)
+          (length 2.54)
+          (name "TP24_UART_RX"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "24"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -5.079999999999998 180)
+          (length 2.54)
+          (name "TP25_MIC_VDD"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "25"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -7.619999999999997 180)
+          (length 2.54)
+          (name "TP26_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "26"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -10.16 180)
+          (length 2.54)
+          (name "TP27_MIC_CLK"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "27"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -12.7 180)
+          (length 2.54)
+          (name "TP28_PDM_DATA"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "28"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -15.240000000000002 180)
+          (length 2.54)
+          (name "TP29_3V3"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "29"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -17.78 180)
+          (length 2.54)
+          (name "TP30_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "30"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:USB_Daughterboard"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "USB_Daughterboard"
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "USB_Daughterboard_0_1"
+        (rectangle
+          (start -10.16 2.54)
+          (end 10.16 -2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "USB_Daughterboard_1_1"
+        (pin passive line
+          (at -12.7 1.27 0)
+          (length 2.54)
+          (name "TP1_VBUS"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -1.27 0)
+          (length 2.54)
+          (name "TP2_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 1.27 180)
+          (length 2.54)
+          (name "TP3_DP"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -1.27 180)
+          (length 2.54)
+          (name "TP4_DM"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Left_Key"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Left_Key"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Left_Key_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Left_Key_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "TP1_KEY"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "TP2_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Right_Key"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Right_Key"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Right_Key_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Right_Key_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "TP1_KEY"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "TP2_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Voice_Key"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Voice_Key"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Voice_Key_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Voice_Key_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "TP1_KEY"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "TP2_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Side_Key"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Side_Key"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Side_Key_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Side_Key_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "TP1_KEY"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "TP2_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Reset_Key"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Reset_Key"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Reset_Key_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Reset_Key_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "TP1_KEY"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "TP2_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:PDM_Microphone"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "PDM_Microphone"
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "PDM_Microphone_0_1"
+        (rectangle
+          (start -10.16 2.54)
+          (end 10.16 -2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "PDM_Microphone_1_1"
+        (pin passive line
+          (at -12.7 1.27 0)
+          (length 2.54)
+          (name "TP1_VDD"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -1.27 0)
+          (length 2.54)
+          (name "TP2_CLK"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 1.27 180)
+          (length 2.54)
+          (name "TP3_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -1.27 180)
+          (length 2.54)
+          (name "TP4_DATA"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Power_Enable_Board"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Power_Enable_Board"
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Power_Enable_Board_0_1"
+        (rectangle
+          (start -10.16 2.54)
+          (end 10.16 -2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Power_Enable_Board_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "TP1_SYS"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 1.27 180)
+          (length 2.54)
+          (name "TP2_EN"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -1.27 180)
+          (length 2.54)
+          (name "TP3_GND"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Protected_1S_Pack"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Protected_1S_Pack"
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Protected_1S_Pack_0_1"
+        (rectangle
+          (start -10.16 2.54)
+          (end 10.16 -2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Protected_1S_Pack_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "PACK_POS"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 1.27 180)
+          (length 2.54)
+          (name "PACK_NEG"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 -1.27 180)
+          (length 2.54)
+          (name "NTC"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:LRA"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "LRA"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "LRA_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "LRA_1_1"
+        (pin passive line
+          (at -12.7 0.0 0)
+          (length 2.54)
+          (name "RED_POS"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "BLUE_NEG"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Module_RF_Port"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Module_RF_Port"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Module_RF_Port_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Module_RF_Port_1_1"
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "U1_IPEX"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Flexible_Antenna"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "Flexible_Antenna"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "Flexible_Antenna_0_1"
+        (rectangle
+          (start -10.16 1.27)
+          (end 10.16 -1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "Flexible_Antenna_1_1"
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "IPEX_PLUG"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+  (wire
+    (pts
+      (xy 129.54 76.2)
+      (xy 124.46 76.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ed379277-e70d-511a-9f39-adeb9822b74a")
+  )
+  (label "VBUS"
+    (at 124.46 76.2 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "f6084f2f-0c5c-5340-a1ed-db40a9804cc4")
+  )
+  (wire
+    (pts
+      (xy 129.54 78.74)
+      (xy 124.46 78.74)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "36644b3c-dcfa-5b85-a8f0-fd6647bee993")
+  )
+  (label "GND"
+    (at 124.46 78.74 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "49c10250-cd13-54a5-90b5-a76a23d0f492")
+  )
+  (wire
+    (pts
+      (xy 129.54 81.28)
+      (xy 124.46 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "41c14d24-542f-5e65-864a-635e17c9ee36")
+  )
+  (label "USB_DP"
+    (at 124.46 81.28 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "138514da-8de5-5a3a-9713-bf6f052af8a9")
+  )
+  (wire
+    (pts
+      (xy 129.54 83.82)
+      (xy 124.46 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c714b5e6-14df-5de0-9dfb-dafb64a08d8a")
+  )
+  (label "USB_DM"
+    (at 124.46 83.82 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "4be15fbf-c814-5dbc-b3a2-c7affe935e82")
+  )
+  (wire
+    (pts
+      (xy 129.54 86.36)
+      (xy 124.46 86.36)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f7e7e327-0395-586b-ab90-29139269b421")
+  )
+  (label "VBAT"
+    (at 124.46 86.36 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "40a19457-6125-5b9b-9cc8-aaa25930de77")
+  )
+  (wire
+    (pts
+      (xy 129.54 88.9)
+      (xy 124.46 88.9)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "39189dbc-5739-50be-b48f-811b4ffc2b7f")
+  )
+  (label "BATT_NTC"
+    (at 124.46 88.9 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "6b1be11b-6ef3-5a6c-a8e3-8475c5290969")
+  )
+  (wire
+    (pts
+      (xy 129.54 91.44)
+      (xy 124.46 91.44)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e83d39ac-85f3-51dd-93b9-d143ab4d0f04")
+  )
+  (label "GND"
+    (at 124.46 91.44 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "128724c0-383d-5609-a356-4f8ccb03a960")
+  )
+  (wire
+    (pts
+      (xy 129.54 93.98)
+      (xy 124.46 93.98)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6d552731-5834-51c3-ac16-deb72f36e6ed")
+  )
+  (label "LRA_P"
+    (at 124.46 93.98 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "802a0a72-08ef-5bb3-aa16-05d169f888fa")
+  )
+  (wire
+    (pts
+      (xy 129.54 96.52)
+      (xy 124.46 96.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9fc61d60-fcd4-573e-8123-6752d92604b3")
+  )
+  (label "LRA_N"
+    (at 124.46 96.52 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "c1e496b4-8f77-5fa2-bc73-54c5340765ec")
+  )
+  (wire
+    (pts
+      (xy 129.54 99.06)
+      (xy 124.46 99.06)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "68000525-f8eb-5cfb-ae3b-2d8af314678c")
+  )
+  (label "PWR_EN"
+    (at 124.46 99.06 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "6e39a6fb-0fb4-5364-b511-24c27902496a")
+  )
+  (wire
+    (pts
+      (xy 129.54 101.6)
+      (xy 124.46 101.6)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b40f23ae-cf21-59e3-8c50-255db7b1dd52")
+  )
+  (label "SYS"
+    (at 124.46 101.6 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "417f82f7-8e61-5b6d-a39c-526eedb1fe4a")
+  )
+  (wire
+    (pts
+      (xy 129.54 104.14)
+      (xy 124.46 104.14)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "0a3a8887-36f8-5304-9224-a107818892b2")
+  )
+  (label "KEY_L"
+    (at 124.46 104.14 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "e9204811-396e-5cbf-b7df-21ae5355557f")
+  )
+  (wire
+    (pts
+      (xy 129.54 106.68)
+      (xy 124.46 106.68)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "957ec1d9-d924-5e9c-ac3b-7624c11d9792")
+  )
+  (label "GND"
+    (at 124.46 106.68 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "10182613-9511-5de6-9037-2f8ce5ba88fe")
+  )
+  (wire
+    (pts
+      (xy 129.54 109.22)
+      (xy 124.46 109.22)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e68ef9e2-d330-538b-b215-ffbd78a8c576")
+  )
+  (label "KEY_R"
+    (at 124.46 109.22 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "363c8438-f008-5800-a0ba-ee7677f2d8de")
+  )
+  (wire
+    (pts
+      (xy 129.54 111.76)
+      (xy 124.46 111.76)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f136e4d1-7018-56f3-b961-7b8eff10c1ff")
+  )
+  (label "GND"
+    (at 124.46 111.76 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "1744ac84-39fc-53de-baeb-ed2ef1907f54")
+  )
+  (wire
+    (pts
+      (xy 154.94 76.2)
+      (xy 160.02 76.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e7e24a39-72b5-535a-a4a6-53d4fb545890")
+  )
+  (label "KEY_VOICE"
+    (at 160.02 76.2 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "78403a80-0e67-5932-b6da-ab7021f23ac3")
+  )
+  (wire
+    (pts
+      (xy 154.94 78.74)
+      (xy 160.02 78.74)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1b18d16f-1d5c-5658-8f4f-2d592c5c3a71")
+  )
+  (label "GND"
+    (at 160.02 78.74 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "65da71a1-7300-54ba-9dd3-b64a522e5798")
+  )
+  (wire
+    (pts
+      (xy 154.94 81.28)
+      (xy 160.02 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ffb01dd5-d522-58b8-aa62-a308814449de")
+  )
+  (label "KEY_SIDE"
+    (at 160.02 81.28 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "6794f069-a170-5f7a-ad67-4f70d699ba8b")
+  )
+  (wire
+    (pts
+      (xy 154.94 83.82)
+      (xy 160.02 83.82)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6a41b2c3-bc5c-5404-a240-1f561a621b2f")
+  )
+  (label "GND"
+    (at 160.02 83.82 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "70749925-fdb7-567c-b431-680a37f37389")
+  )
+  (wire
+    (pts
+      (xy 154.94 86.36)
+      (xy 160.02 86.36)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "03b704c1-128f-5de7-bcf3-3b3b07041732")
+  )
+  (label "MCU_EN"
+    (at 160.02 86.36 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "046ab8c2-bae7-51be-b225-03cf7690381d")
+  )
+  (wire
+    (pts
+      (xy 154.94 88.9)
+      (xy 160.02 88.9)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ab68a2a0-180f-5180-82b8-e071e0c1f909")
+  )
+  (label "GND"
+    (at 160.02 88.9 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "0d9661d5-599d-5a8d-950a-a1cf0e0f7c9b")
+  )
+  (no_connect
+    (at 154.94 91.44)
+    (uuid "78a3e49b-131b-581f-9dbb-06c43b902b7a")
+  )
+  (no_connect
+    (at 154.94 93.98)
+    (uuid "692f7a60-bea6-5955-966e-f89969325e77")
+  )
+  (no_connect
+    (at 154.94 96.52)
+    (uuid "9668dbb3-dc19-52ee-8df0-7d7b046beff5")
+  )
+  (wire
+    (pts
+      (xy 154.94 99.06)
+      (xy 160.02 99.06)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "219e0140-f5a5-5752-957e-4b60e12d92a4")
+  )
+  (label "MIC_VDD"
+    (at 160.02 99.06 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "e035413d-5fe9-5f6c-832a-ec5612bd4fad")
+  )
+  (wire
+    (pts
+      (xy 154.94 101.6)
+      (xy 160.02 101.6)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d9b5ae91-ea94-53ab-8911-7f5cf5cc20ce")
+  )
+  (label "GND"
+    (at 160.02 101.6 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "9cf997b3-7fab-5750-91e4-5ac5313af7f0")
+  )
+  (wire
+    (pts
+      (xy 154.94 104.14)
+      (xy 160.02 104.14)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "55f96036-b561-5746-b5ae-e02417ae39c4")
+  )
+  (label "MIC_CLK"
+    (at 160.02 104.14 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "79c3d029-6434-5447-a646-081a2e0a90b8")
+  )
+  (wire
+    (pts
+      (xy 154.94 106.68)
+      (xy 160.02 106.68)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2ad4e96c-66e2-58b9-b3e6-65e1974bc27d")
+  )
+  (label "PDM_DATA"
+    (at 160.02 106.68 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "67c400e6-348c-5508-af64-50a6a69fb737")
+  )
+  (no_connect
+    (at 154.94 109.22)
+    (uuid "5896b78b-fe26-5e6b-a5cf-4e17563f4a0b")
+  )
+  (no_connect
+    (at 154.94 111.76)
+    (uuid "51c48653-98ce-59e1-b888-214653729f28")
+  )
+  (symbol
+    (lib_id "AIKEY:Mainboard_Terminals")
+    (at 142.24 93.98 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "c178efac-67d9-5852-a87e-a5f1ef639cf6")
+    (property "Reference" "MB1"
+      (at 142.24 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_main"
+      (at 142.24 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 142.24 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 142.24 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 142.24 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_main"
+      (at 142.24 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "1786679a-97f8-5f2c-aaf5-5f65b70f0cff")
+    )
+    (pin "2"
+      (uuid "964711ef-033d-5ff3-ad6d-5f394716221b")
+    )
+    (pin "3"
+      (uuid "00b3e058-530f-59fb-990e-a82aff403fe6")
+    )
+    (pin "4"
+      (uuid "19443013-6451-574d-b496-9baefc8836a5")
+    )
+    (pin "5"
+      (uuid "e6ec0798-12f4-5bbf-a15a-9a286fae5714")
+    )
+    (pin "6"
+      (uuid "01bbfea2-0ac4-5bb7-979c-aeb9881e8bc4")
+    )
+    (pin "7"
+      (uuid "76237381-9b95-57ae-b6ae-e3e07ae0f8c6")
+    )
+    (pin "8"
+      (uuid "bba144be-965a-5ddb-969a-980bf7e03cc6")
+    )
+    (pin "9"
+      (uuid "9f15f2c0-cc3f-5b69-89b3-f43f8a0a341b")
+    )
+    (pin "10"
+      (uuid "05635de6-395b-5d9c-b862-5010008de576")
+    )
+    (pin "11"
+      (uuid "e9d59c1d-5979-543d-9e58-e56e75bcddda")
+    )
+    (pin "12"
+      (uuid "f748bc97-6393-5a67-9f40-291c5fb9f69d")
+    )
+    (pin "13"
+      (uuid "8d67923a-191a-587d-85a2-ce13dae0792e")
+    )
+    (pin "14"
+      (uuid "e31fa190-e2c0-5402-9aea-dbb330859598")
+    )
+    (pin "15"
+      (uuid "66f33226-c2af-581d-aea8-675bb790ddb8")
+    )
+    (pin "16"
+      (uuid "744e1310-937e-5cc1-91a7-8a31b1f515cd")
+    )
+    (pin "17"
+      (uuid "07f07a91-6a78-5a4a-892b-b733f1502681")
+    )
+    (pin "18"
+      (uuid "74ec959f-ef26-5406-91e5-93b08a31c8e3")
+    )
+    (pin "19"
+      (uuid "e24b054f-657b-55e5-850e-e3b6b285777c")
+    )
+    (pin "20"
+      (uuid "9bcb1893-c91b-594b-bdea-f41686439157")
+    )
+    (pin "21"
+      (uuid "4c3e78e8-d06d-5b39-8ad2-187be951fb08")
+    )
+    (pin "22"
+      (uuid "00f7a07e-046b-5083-9615-d0e8bb94740f")
+    )
+    (pin "23"
+      (uuid "873e27dd-17cb-5017-b2ca-37abaa4f1b8a")
+    )
+    (pin "24"
+      (uuid "dcd4487f-173a-511f-b17f-449f23f211fa")
+    )
+    (pin "25"
+      (uuid "ccf0fedf-cea4-5fe5-83f4-b8f2e4c2ff2a")
+    )
+    (pin "26"
+      (uuid "621c795d-e163-5693-a7fc-d9c24e7697c4")
+    )
+    (pin "27"
+      (uuid "3778f4c2-48ff-5763-8a6b-774e86015251")
+    )
+    (pin "28"
+      (uuid "6e25d900-7cbb-5806-84e3-4eb197b664d3")
+    )
+    (pin "29"
+      (uuid "0379172c-7ebb-510e-ac8d-762a6f5701d2")
+    )
+    (pin "30"
+      (uuid "c0ae1915-ee72-57d9-b956-11239ab8a3e2")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "MB1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 53.34 39.37)
+      (xy 48.26 39.37)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9f9a92b1-e7f3-5fec-9572-252b31117b7b")
+  )
+  (label "VBUS"
+    (at 48.26 39.37 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "9bacccab-5bcd-500a-bcb7-486aecc9e337")
+  )
+  (wire
+    (pts
+      (xy 53.34 41.91)
+      (xy 48.26 41.91)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "dc2dd4dc-fc20-544b-9160-240e5bc7ffdc")
+  )
+  (label "GND"
+    (at 48.26 41.91 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "301d925c-1c34-59bd-83fe-7ca99aaeb7d8")
+  )
+  (wire
+    (pts
+      (xy 78.74 39.37)
+      (xy 83.82 39.37)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e26814db-dc93-5ccd-9b49-19f120cdd262")
+  )
+  (label "USB_DP"
+    (at 83.82 39.37 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "57b00d4d-6106-5407-8be8-4ee5f58f04ed")
+  )
+  (wire
+    (pts
+      (xy 78.74 41.91)
+      (xy 83.82 41.91)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "15eacab9-22fa-573e-9803-7a166bc8e3fd")
+  )
+  (label "USB_DM"
+    (at 83.82 41.91 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "f777e9f8-ef8c-51e8-82d3-96d37f4a1c29")
+  )
+  (symbol
+    (lib_id "AIKEY:USB_Daughterboard")
+    (at 66.04 40.64 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "1d991aa0-5936-5a2c-9e3f-36826e19680c")
+    (property "Reference" "USB1"
+      (at 66.04 34.29 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_usb"
+      (at 66.04 36.83 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 40.64 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 40.64 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 66.04 40.64 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_usb"
+      (at 66.04 40.64 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "fcbd507d-c972-5ac3-9ad6-dac0e04a5d5c")
+    )
+    (pin "2"
+      (uuid "3522c943-d36b-5d91-b66a-781e92f8a09a")
+    )
+    (pin "3"
+      (uuid "70dd392b-de2d-55f3-a1e4-c84456b8c8bc")
+    )
+    (pin "4"
+      (uuid "b0fc2b1a-0e01-5e13-afdd-edff21c262e3")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "USB1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 53.34 81.28)
+      (xy 48.26 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1769883b-778f-57db-bb3c-ac4420bd7c9c")
+  )
+  (label "KEY_L"
+    (at 48.26 81.28 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "7fc288c6-479e-5bd0-82a8-04973003004d")
+  )
+  (wire
+    (pts
+      (xy 78.74 81.28)
+      (xy 83.82 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1f5b0ac0-38df-5d7b-af46-b91ff68a9ab4")
+  )
+  (label "GND"
+    (at 83.82 81.28 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "0c0fe5da-eaa3-5a4c-bac0-6cf994d1d611")
+  )
+  (symbol
+    (lib_id "AIKEY:Left_Key")
+    (at 66.04 81.28 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "d7b82f98-9a12-5d08-ac16-da260d39f88b")
+    (property "Reference" "KL1"
+      (at 66.04 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_top_key"
+      (at 66.04 78.74 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 66.04 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_top_key"
+      (at 66.04 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "3b13144e-34a4-5aff-8091-19695fea3f4a")
+    )
+    (pin "2"
+      (uuid "bfbbd070-e464-5716-88e9-c0f6bc9d27b2")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "KL1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 53.34 116.84)
+      (xy 48.26 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "76729c6e-fdbb-5ac0-ac2c-2606f95458ee")
+  )
+  (label "KEY_R"
+    (at 48.26 116.84 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "a4d76362-63f1-536e-b3fb-69ced14537bc")
+  )
+  (wire
+    (pts
+      (xy 78.74 116.84)
+      (xy 83.82 116.84)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "e09bea09-0daa-5279-9201-ce86e842beeb")
+  )
+  (label "GND"
+    (at 83.82 116.84 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "1db1f78c-6c7c-583a-9682-0dda9d11759f")
+  )
+  (symbol
+    (lib_id "AIKEY:Right_Key")
+    (at 66.04 116.84 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "137c02c1-98f5-5ac6-882b-f1f2343c8aac")
+    (property "Reference" "KR1"
+      (at 66.04 111.76 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_top_key"
+      (at 66.04 114.3 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 116.84 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 116.84 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 66.04 116.84 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_top_key"
+      (at 66.04 116.84 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "9b7ae01c-08e6-5815-b9db-81a1e92202f8")
+    )
+    (pin "2"
+      (uuid "abf4da8c-c146-5966-a4cf-e405b6401fe8")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "KR1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 53.34 152.4)
+      (xy 48.26 152.4)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9f62efe2-5406-5ebd-8145-2ef119ed96ae")
+  )
+  (label "KEY_VOICE"
+    (at 48.26 152.4 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "1d22d74a-444d-5b8d-a842-18f7dd486b2d")
+  )
+  (wire
+    (pts
+      (xy 78.74 152.4)
+      (xy 83.82 152.4)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "97f91bd9-692f-5123-a6a0-489c827dd357")
+  )
+  (label "GND"
+    (at 83.82 152.4 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "bc0adc7b-03fd-5ef8-a671-c9de8d1e17fb")
+  )
+  (symbol
+    (lib_id "AIKEY:Voice_Key")
+    (at 66.04 152.4 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "298480f6-4553-5db5-a42c-8b993fae417e")
+    (property "Reference" "KV1"
+      (at 66.04 147.32 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_back_key"
+      (at 66.04 149.86 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 152.4 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 152.4 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 66.04 152.4 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_back_key"
+      (at 66.04 152.4 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "f57c128b-c9ad-5935-8d87-58d0261f04e9")
+    )
+    (pin "2"
+      (uuid "175ba73d-2047-5388-b628-aae79c825933")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "KV1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 53.34 187.96)
+      (xy 48.26 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "9f24cf5b-45db-5f5e-b364-ad50f2dbd3fe")
+  )
+  (label "KEY_SIDE"
+    (at 48.26 187.96 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "e946a48d-7508-593a-b818-7f3fdc9d261d")
+  )
+  (wire
+    (pts
+      (xy 78.74 187.96)
+      (xy 83.82 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d58ac570-804b-55a3-8b70-2c82ad9b004b")
+  )
+  (label "GND"
+    (at 83.82 187.96 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "4bd55ceb-4ec7-58d3-b617-47af4c2cf92e")
+  )
+  (symbol
+    (lib_id "AIKEY:Side_Key")
+    (at 66.04 187.96 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "fc1cb6a2-7139-5db9-8d67-b1fc4d6134e9")
+    (property "Reference" "KS1"
+      (at 66.04 182.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_back_key"
+      (at 66.04 185.42000000000002 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_back_key"
+      (at 66.04 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "3c8fbec9-4afc-5072-ba42-f18fb56ee7c5")
+    )
+    (pin "2"
+      (uuid "ed9d22dc-6349-5c6d-aa5d-e881b6c91ee8")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "KS1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 53.34 223.52)
+      (xy 48.26 223.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1df6b927-da65-5634-95b2-b0d9b97435de")
+  )
+  (label "MCU_EN"
+    (at 48.26 223.52 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "2a4f3cfe-8773-54f2-9eae-bbb883100d8a")
+  )
+  (wire
+    (pts
+      (xy 78.74 223.52)
+      (xy 83.82 223.52)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a1bbab66-5bc6-508a-ac36-6d7794080767")
+  )
+  (label "GND"
+    (at 83.82 223.52 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "14981f83-6ab3-5336-9dc8-f33824aa0849")
+  )
+  (symbol
+    (lib_id "AIKEY:Reset_Key")
+    (at 66.04 223.52 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "6cfebb0b-78e2-5fd6-bc31-95b45eab16fb")
+    (property "Reference" "RST1"
+      (at 66.04 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_top_key"
+      (at 66.04 220.98000000000002 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 66.04 223.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 66.04 223.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 66.04 223.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_top_key"
+      (at 66.04 223.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "dd79d7ad-648e-5b2d-84db-c19ac9da30d0")
+    )
+    (pin "2"
+      (uuid "5b986465-b3ba-534d-8540-9243ca58acfc")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "RST1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 233.68 44.45)
+      (xy 228.6 44.45)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cb809fd5-5d7d-5fd8-bfec-c9b714bd6a50")
+  )
+  (label "MIC_VDD"
+    (at 228.6 44.45 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "af2b9157-5e3c-55fa-a843-5d64060611ab")
+  )
+  (wire
+    (pts
+      (xy 233.68 46.99)
+      (xy 228.6 46.99)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "402e6829-4aa2-5099-a1b2-3c2996b12b52")
+  )
+  (label "MIC_CLK"
+    (at 228.6 46.99 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "170d9388-2da6-5856-99d7-294a969018d8")
+  )
+  (wire
+    (pts
+      (xy 259.08 44.45)
+      (xy 264.16 44.45)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3fbe35b0-0376-5c6f-aaca-7dbf9a241f96")
+  )
+  (label "GND"
+    (at 264.16 44.45 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "40a3b51a-3572-585a-a876-5f8941fe5e84")
+  )
+  (wire
+    (pts
+      (xy 259.08 46.99)
+      (xy 264.16 46.99)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cc5aa1d7-2949-51a6-85db-ce044b6c0aa6")
+  )
+  (label "PDM_DATA"
+    (at 264.16 46.99 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "4f07a509-6f5b-5bbf-950e-bbf7de024acb")
+  )
+  (symbol
+    (lib_id "AIKEY:PDM_Microphone")
+    (at 246.38 45.72 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "c0a68cec-9710-50c4-a9dd-f82bbe262d19")
+    (property "Reference" "MIC1"
+      (at 246.38 39.37 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_mic"
+      (at 246.38 41.91 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 246.38 45.72 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 246.38 45.72 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 246.38 45.72 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_mic"
+      (at 246.38 45.72 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "5256e357-ad9c-5926-9fb6-5495d923ade1")
+    )
+    (pin "2"
+      (uuid "0064ce8b-be9b-5d87-9931-64ec77898518")
+    )
+    (pin "3"
+      (uuid "509b62a4-ff0f-536d-aea1-4f90fe90f449")
+    )
+    (pin "4"
+      (uuid "bb2d1ecc-ff96-56a5-9a4b-a98afa0171ed")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "MIC1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 233.68 93.98)
+      (xy 228.6 93.98)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f53ea4d2-09ef-583a-8053-cb62d5a5e3a7")
+  )
+  (label "SYS"
+    (at 228.6 93.98 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "5a887cf9-96c9-5ea5-aaed-c3ce8c4a3c28")
+  )
+  (wire
+    (pts
+      (xy 259.08 92.71)
+      (xy 264.16 92.71)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "18117e44-a090-57dd-82db-d6b6d966b117")
+  )
+  (label "PWR_EN"
+    (at 264.16 92.71 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "5f8b3746-cc38-5bb5-bd3c-cf96c8685657")
+  )
+  (wire
+    (pts
+      (xy 259.08 95.25)
+      (xy 264.16 95.25)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3bd3666c-6bb0-5916-ab59-19c187246879")
+  )
+  (label "GND"
+    (at 264.16 95.25 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "0022172a-d4c2-5e7e-a97c-3a3259240ade")
+  )
+  (symbol
+    (lib_id "AIKEY:Power_Enable_Board")
+    (at 246.38 93.98 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "40493855-393a-5311-891e-df75cfb86952")
+    (property "Reference" "PWR1"
+      (at 246.38 87.63000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "aikey_power"
+      (at 246.38 90.17 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 246.38 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 246.38 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 246.38 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "aikey_power"
+      (at 246.38 93.98 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "27ad19bf-38ec-5023-8881-445102504479")
+    )
+    (pin "2"
+      (uuid "fb685b6c-5eea-5501-80c0-abbd677aa037")
+    )
+    (pin "3"
+      (uuid "5c8bcbb9-7e21-556d-a657-0ae708e912c7")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "PWR1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 233.68 144.78)
+      (xy 228.6 144.78)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ad37921e-c542-5e83-a8b2-577f2cc2b82b")
+  )
+  (label "VBAT"
+    (at 228.6 144.78 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "5d3b1150-336b-58cb-b1c3-3c49d4ec45dc")
+  )
+  (wire
+    (pts
+      (xy 259.08 143.51)
+      (xy 264.16 143.51)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3217114d-70d5-5fac-9101-85b428ed5aad")
+  )
+  (label "GND"
+    (at 264.16 143.51 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "b7c52208-d53c-5a14-adc6-2d24a8548f9a")
+  )
+  (wire
+    (pts
+      (xy 259.08 146.05)
+      (xy 264.16 146.05)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "5ddb5a1e-3e2f-58e3-80b2-5cf8a2a0fee3")
+  )
+  (label "BATT_NTC"
+    (at 264.16 146.05 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "dd85bf56-7d6d-5fee-9d8b-c0920e1eb108")
+  )
+  (symbol
+    (lib_id "AIKEY:Protected_1S_Pack")
+    (at 246.38 144.78 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board no)
+    (dnp no)
+    (uuid "95598273-d02a-5a4b-a35a-86c5359d7eb4")
+    (property "Reference" "BAT1"
+      (at 246.38 138.43 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Protected 1S 700mAh target; max30x43x7 mm; 10k NTC"
+      (at 246.38 140.97 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 246.38 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 246.38 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 246.38 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "Protected 1S 700mAh target; max30x43x7 mm; 10k NTC"
+      (at 246.38 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "1247bbd6-ad4d-580b-8903-a256fd492145")
+    )
+    (pin "2"
+      (uuid "44e8b500-62a4-5860-9d10-d89776dc20ce")
+    )
+    (pin "3"
+      (uuid "f67ff638-fe76-5688-bb68-0ad20f23540a")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "BAT1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 233.68 187.96)
+      (xy 228.6 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "fc39ead4-72ac-545d-909c-99e58bab955c")
+  )
+  (label "LRA_P"
+    (at 228.6 187.96 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "7dffb779-607f-5786-9c3d-53a8d7eb3d17")
+  )
+  (wire
+    (pts
+      (xy 259.08 187.96)
+      (xy 264.16 187.96)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3170a522-3c48-5b9a-9523-32767f10b565")
+  )
+  (label "LRA_N"
+    (at 264.16 187.96 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "2dfedd57-ec8a-51fb-82e7-5c18b2dbcb19")
+  )
+  (symbol
+    (lib_id "AIKEY:LRA")
+    (at 246.38 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board no)
+    (dnp no)
+    (uuid "b74d78a5-3e65-57e0-b9eb-6a81fa768eb8")
+    (property "Reference" "M1"
+      (at 246.38 182.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Precision Microdrives C10-100"
+      (at 246.38 185.42000000000002 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 246.38 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 246.38 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 246.38 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "Precision Microdrives C10-100"
+      (at 246.38 187.96 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "64b9ccda-2ae4-5027-a790-7edc70168bc2")
+    )
+    (pin "2"
+      (uuid "de54bbd2-6ddb-5e83-9d3f-3b2ca306fd2b")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "M1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 154.94 236.22)
+      (xy 160.02 236.22)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2cda0c18-3d46-556b-860d-698578dca8f5")
+  )
+  (label "RF_50OHM"
+    (at 160.02 236.22 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "948b5f8c-58d8-5444-b36b-64e0fe04ab52")
+  )
+  (symbol
+    (lib_id "AIKEY:Module_RF_Port")
+    (at 142.24 236.22 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "cdcfdb08-1ab0-5c73-8800-2e7b0fbc9054")
+    (property "Reference" "RF1"
+      (at 142.24 231.14 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "ESP32-S3-WROOM-1U RF connector"
+      (at 142.24 233.68 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 142.24 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 142.24 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 142.24 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "ESP32-S3-WROOM-1U RF connector"
+      (at 142.24 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "a9f11e24-c4d1-51df-a60c-95ef092b1a5e")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "RF1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 259.08 236.22)
+      (xy 264.16 236.22)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "07bedaf1-24d9-5b5f-acf9-cd833b522228")
+  )
+  (label "RF_50OHM"
+    (at 264.16 236.22 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "ad6f49f0-a187-5cf3-a9d1-c5b3c4ac7ffb")
+  )
+  (symbol
+    (lib_id "AIKEY:Flexible_Antenna")
+    (at 246.38 236.22 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board no)
+    (dnp no)
+    (uuid "35ff6ec9-4c80-5259-8d8e-6903cd78409b")
+    (property "Reference" "ANT1"
+      (at 246.38 231.14 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "Taoglas FXP73.07.0100A"
+      (at 246.38 233.68 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 246.38 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 246.38 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Physical board solder terminals / harness endpoints, not replacement circuitry"
+      (at 246.38 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "Taoglas FXP73.07.0100A"
+      (at 246.38 236.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "758b9951-795e-5ee5-9dd1-b6d8d4222735")
+    )
+    (instances
+      (project "aikey_system"
+        (path "/d7eadae0-73ec-571f-9f01-566dbb22acb1"
+          (reference "ANT1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (text "Assembly wire schedule is generated from these actual terminal nets.\nUSB: use shielded 90-ohm differential cable; length/geometry require channel qualification.\nKeys and reset: paired signal/GND, active low; reset only drives MCU_EN low.\nMicrophone: four conductors, switched MIC_VDD only; CLK/DATA routed with adjacent GND.\nBattery: protected output only; NTC must be pack temperature, never substituted by fixed resistor.\nPower switch controls EN; OFF leaves charging and gauge supplied.\nUnused mainboard TP22/23/24/29/30 remain accessible test points; no permanent harness.\nWire routes and strain relief await native mechanical integration.\nNo sample connected; continuity, polarity, EMC and RF qualification require hardware."
+    (at 330.2 40.64 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "9671a12f-e2f2-5b88-945f-25032abb6885")
+  )
+)

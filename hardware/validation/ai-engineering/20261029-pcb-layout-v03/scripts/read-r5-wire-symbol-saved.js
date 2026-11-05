@@ -1,0 +1,1 @@
+return {symbol:await eda.lib_Symbol.getDocumentSource('267dfe40dc444c3daf5252a00586e523','97be4eb72ce146b1b2c83b2b56b91851'),device:await eda.lib_Device.get('812394e85767490fbb36f3f2550fca70','97be4eb72ce146b1b2c83b2b56b91851')};

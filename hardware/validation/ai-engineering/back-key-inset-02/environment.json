@@ -1,0 +1,35 @@
+{
+  "recordedAt": "2026-09-08T21:08:29+08:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.9.6",
+  "cwd": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/prototype",
+  "runtime": {
+    "node": {
+      "path": "/Users/linxiansheng/.local/bin/node",
+      "version": "v22.22.3",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    "npm": {
+      "path": "/Users/linxiansheng/.local/bin/npm",
+      "version": "10.9.8",
+      "exitCode": 0,
+      "stderr": ""
+    },
+    "three": {
+      "installedVersion": "0.180.0",
+      "packageJson": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/prototype/node_modules/three/package.json"
+    },
+    "esbuild": {
+      "installedVersion": "0.25.9",
+      "packageJson": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/prototype/node_modules/esbuild/package.json"
+    }
+  },
+  "gitContext": {
+    "command": "git rev-parse --show-toplevel",
+    "exitCode": 128,
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git",
+    "commitAction": "No commit; current project is not a Git repository."
+  }
+}

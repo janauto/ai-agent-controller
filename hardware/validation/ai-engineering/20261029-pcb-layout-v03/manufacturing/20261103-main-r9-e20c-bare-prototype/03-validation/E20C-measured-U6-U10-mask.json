@@ -1,0 +1,390 @@
+{
+  "scope": "Measured actual final GTS against exact embedded copper pad, independent of default-rule interpretation",
+  "pads": [
+    {
+      "ref": "U6",
+      "pin": "1",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        19.8498714,
+        34.70000934,
+        20.149870800000002,
+        36.00000674
+      ],
+      "mask_bounds_mm": [
+        19.798865000000003,
+        34.649004999999995,
+        20.200875,
+        36.051015
+      ],
+      "measured_axis_expansion_mm": [
+        0.051006399999998564,
+        0.051004340000005755,
+        0.051004199999997724,
+        0.05100825999999614
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "2",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        19.3499994,
+        34.70000934,
+        19.649998800000002,
+        36.00000674
+      ],
+      "mask_bounds_mm": [
+        19.298995,
+        34.649004999999995,
+        19.701005,
+        36.051015
+      ],
+      "measured_axis_expansion_mm": [
+        0.05100440000000006,
+        0.051004340000005755,
+        0.05100619999999623,
+        0.05100825999999614
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "3",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        18.8501274,
+        34.70000934,
+        19.150126800000002,
+        36.00000674
+      ],
+      "mask_bounds_mm": [
+        18.799125,
+        34.649004999999995,
+        19.201134999999997,
+        36.051015
+      ],
+      "measured_axis_expansion_mm": [
+        0.05100240000000156,
+        0.051004340000005755,
+        0.05100819999999473,
+        0.05100825999999614
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "4",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        18.3500014,
+        34.70000934,
+        18.6500008,
+        36.00000674
+      ],
+      "mask_bounds_mm": [
+        18.298995,
+        34.649004999999995,
+        18.701005,
+        36.051015
+      ],
+      "measured_axis_expansion_mm": [
+        0.051006399999998564,
+        0.051004340000005755,
+        0.051004199999997724,
+        0.05100825999999614
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "5",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        17.849875400000002,
+        34.70000934,
+        18.149874800000003,
+        36.00000674
+      ],
+      "mask_bounds_mm": [
+        17.798875000000002,
+        34.649004999999995,
+        18.200885,
+        36.051015
+      ],
+      "measured_axis_expansion_mm": [
+        0.0510003999999995,
+        0.051004340000005755,
+        0.051010199999996786,
+        0.05100825999999614
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "6",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        17.8501294,
+        29.999993340000003,
+        18.1501288,
+        31.299990740000002
+      ],
+      "mask_bounds_mm": [
+        17.799125,
+        29.948985,
+        18.201134999999997,
+        31.350994999999998
+      ],
+      "measured_axis_expansion_mm": [
+        0.05100440000000006,
+        0.05100834000000276,
+        0.05100619999999623,
+        0.05100425999999558
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "7",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        18.3500014,
+        29.999993340000003,
+        18.6500008,
+        31.299990740000002
+      ],
+      "mask_bounds_mm": [
+        18.298995,
+        29.948985,
+        18.701005,
+        31.350994999999998
+      ],
+      "measured_axis_expansion_mm": [
+        0.051006399999998564,
+        0.05100834000000276,
+        0.051004199999997724,
+        0.05100425999999558
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "8",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        18.8498734,
+        29.999993340000003,
+        19.1498728,
+        31.299990740000002
+      ],
+      "mask_bounds_mm": [
+        18.798865000000003,
+        29.948985,
+        19.200875,
+        31.350994999999998
+      ],
+      "measured_axis_expansion_mm": [
+        0.05100839999999707,
+        0.05100834000000276,
+        0.05100219999999922,
+        0.05100425999999558
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "9",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        19.3499994,
+        29.999993340000003,
+        19.649998800000002,
+        31.299990740000002
+      ],
+      "mask_bounds_mm": [
+        19.298995,
+        29.948985,
+        19.701005,
+        31.350994999999998
+      ],
+      "measured_axis_expansion_mm": [
+        0.05100440000000006,
+        0.05100834000000276,
+        0.05100619999999623,
+        0.05100425999999558
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U6",
+      "pin": "10",
+      "source_topSolderExpansion_mil": 2.008,
+      "copper_bounds_mm": [
+        19.8501254,
+        29.999993340000003,
+        20.1501248,
+        31.299990740000002
+      ],
+      "mask_bounds_mm": [
+        19.799125,
+        29.948985,
+        20.201134999999997,
+        31.350994999999998
+      ],
+      "measured_axis_expansion_mm": [
+        0.0510003999999995,
+        0.05100834000000276,
+        0.051010199999996786,
+        0.05100425999999558
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U10",
+      "pin": "1",
+      "source_topSolderExpansion_mil": 0,
+      "copper_bounds_mm": [
+        18.349998860000003,
+        72.75000055,
+        18.94999766,
+        73.85000088999999
+      ],
+      "mask_bounds_mm": [
+        18.349999999999998,
+        72.75,
+        18.95,
+        73.85
+      ],
+      "measured_axis_expansion_mm": [
+        -1.13999999484804e-06,
+        5.499999957692125e-07,
+        2.339999998213216e-06,
+        -8.899999954792293e-07
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U10",
+      "pin": "2",
+      "source_topSolderExpansion_mil": 0,
+      "copper_bounds_mm": [
+        17.40000076,
+        72.75000055,
+        17.999999560000003,
+        73.85000088999999
+      ],
+      "mask_bounds_mm": [
+        17.4,
+        72.75,
+        18.0,
+        73.85
+      ],
+      "measured_axis_expansion_mm": [
+        7.600000024865494e-07,
+        5.499999957692125e-07,
+        4.3999999732591277e-07,
+        -8.899999954792293e-07
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U10",
+      "pin": "3",
+      "source_topSolderExpansion_mil": 0,
+      "copper_bounds_mm": [
+        16.450002660000003,
+        72.75000055,
+        17.05000146,
+        73.85000088999999
+      ],
+      "mask_bounds_mm": [
+        16.45,
+        72.75,
+        17.05,
+        73.85
+      ],
+      "measured_axis_expansion_mm": [
+        2.6600000033738525e-06,
+        5.499999957692125e-07,
+        -1.4600000000086766e-06,
+        -8.899999954792293e-07
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U10",
+      "pin": "4",
+      "source_topSolderExpansion_mil": 0,
+      "copper_bounds_mm": [
+        16.450002660000003,
+        70.15000067,
+        17.05000146,
+        71.25000100999999
+      ],
+      "mask_bounds_mm": [
+        16.45,
+        70.15,
+        17.05,
+        71.25
+      ],
+      "measured_axis_expansion_mm": [
+        2.6600000033738525e-06,
+        6.699999914872024e-07,
+        -1.4600000000086766e-06,
+        -1.009999991197219e-06
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U10",
+      "pin": "5",
+      "source_topSolderExpansion_mil": 0,
+      "copper_bounds_mm": [
+        17.40000076,
+        70.15000067,
+        17.999999560000003,
+        71.25000100999999
+      ],
+      "mask_bounds_mm": [
+        17.4,
+        70.15,
+        18.0,
+        71.25
+      ],
+      "measured_axis_expansion_mm": [
+        7.600000024865494e-07,
+        6.699999914872024e-07,
+        4.3999999732591277e-07,
+        -1.009999991197219e-06
+      ],
+      "missing_copper_opening_mm2": 0.0
+    },
+    {
+      "ref": "U10",
+      "pin": "6",
+      "source_topSolderExpansion_mil": 0,
+      "copper_bounds_mm": [
+        18.349998860000003,
+        70.15000067,
+        18.94999766,
+        71.25000100999999
+      ],
+      "mask_bounds_mm": [
+        18.349999999999998,
+        70.15,
+        18.95,
+        71.25
+      ],
+      "measured_axis_expansion_mm": [
+        -1.13999999484804e-06,
+        6.699999914872024e-07,
+        2.339999998213216e-06,
+        -1.009999991197219e-06
+      ],
+      "missing_copper_opening_mm2": 0.0
+    }
+  ],
+  "note": "U10 source 0 must not be described as automatic default without evidence; use measured GTS geometry"
+}

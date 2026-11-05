@@ -1,0 +1,28 @@
+{
+  "status": "BUILD_PASS",
+  "sdk": "5.2.3-dirty (pre-existing user modifications)",
+  "features": "USB HID, button controller and framed control protocol only",
+  "physical_validation": false,
+  "artifacts": [
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/aikey_rev_a.elf",
+      "bytes": 4426292,
+      "sha256": "d6c20480eaaea8537bb6e7155a21780aee5956bb758a14f8a5e91c20a078d817"
+    },
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/aikey_rev_a.bin",
+      "bytes": 268464,
+      "sha256": "7c305c4d3abfac1ac7eb49f3970a6fe248a8db7e813e7129a62bae42590ac495"
+    },
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/bootloader/bootloader.bin",
+      "bytes": 21616,
+      "sha256": "a69da401af804f6338dac72f105252c73695cf2e05ae740b07a246c938039e25"
+    },
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/partition_table/partition-table.bin",
+      "bytes": 3072,
+      "sha256": "9bf8bab1ebef6cb0389b156e13a0665d55eadfa7d068581a01d30cc40677c09b"
+    }
+  ]
+}

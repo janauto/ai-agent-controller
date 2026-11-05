@@ -1,0 +1,47 @@
+{
+  "status": "REVIEW_FINDINGS_PENDING_IMPLEMENTATION",
+  "findings": [
+    {
+      "issue": "Current key flange is above guide and contacts it at rest, so inward movement would collide immediately",
+      "source": "tools/build_mechanical.py key flange P-1.6..P-0.9; guide P-3.8..P-1.6",
+      "next": "Place retention shoulder below guide, add separate inward stop and verify moving sweeps, not just nominal intersections"
+    },
+    {
+      "issue": "Key PCB origin and plunger length differ from documented stack chain",
+      "source": "docs/\u7ed3\u6784\u5806\u53e0-CMF-\u5236\u9020\u7ea6\u675f.md PCB center P-6.3, switch top P-4.4, stem 3.5; current CAD PCB bottom P-6.3, switch top P-4.0, stem3.1",
+      "next": "Align PCB bottom P-6.7 for .8mm board, switch top about P-4.405 in native STEP; source local stack has priority unless justified change"
+    },
+    {
+      "issue": "Native key STEP now has correct 1.5mm WithStem package",
+      "evidence": "reports/key-footprint-review.json",
+      "next": "Account for manufacturer package height1.4..1.75 and travel.15...45; fixed stop.35 is not sufficient. Original.50 stop also only candidate. Need adjustable shim/stop design and explicit tolerance report"
+    },
+    {
+      "issue": "Mainboard is now actual six-layer routed design; previous MCAD has no backside parts",
+      "evidence": "reports/main-board-milestone.json and electrical/exchange/aikey_main.step",
+      "next": "Use 66-solid native exchange compound for interference; independently retain nominal24x42x1 datum envelope. Export coords X0..24,Y-42..0; components Z-1.285..4.195; substrate Z0...91. Provisional assembly translation(-12,98,-8.5) matches nominal center(0,77,-8), but check palm interference"
+    },
+    {
+      "issue": "USB MCAD placeholder16x8 conflicts with actual16x13 board; mic acoustic port offset+.68X",
+      "next": "Use STEP exchanges and three fiducials; review openings/duct"
+    },
+    {
+      "issue": "KiCad STEP exporter uses shared $tempfile$.step in output dir",
+      "next": "Export sequentially to same output directory. All five files were regenerated and read back after discovering parallel collision."
+    }
+  ],
+  "remaining_mechanical": [
+    "full support/guide attachment",
+    "shell fasteners and split seam alignment",
+    "top cover retention",
+    "switch motion/tolerance",
+    "actual ECAD placements",
+    "antenna FXP73 and100mmcoax clearance",
+    "wire harness/strain relief",
+    "lightpipe",
+    "battery strap/foam",
+    "LRA seat attachment",
+    "power switch/reset actuator",
+    "strap anchors"
+  ]
+}

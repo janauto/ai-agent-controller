@@ -1,0 +1,1 @@
+const f=await eda.sys_FileManager.getProjectFile('AI控制器v0.1-C9修订',undefined,'epro2');if(!f)throw Error('missing export');const a=new Uint8Array(await f.arrayBuffer());let s='';for(let i=0;i<a.length;i+=8192)s+=String.fromCharCode(...a.subarray(i,i+8192));return {name:f.name,size:a.length,base64:btoa(s)};

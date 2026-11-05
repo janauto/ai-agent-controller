@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');const ids={U4:'18028545b74a2f35',U5:'8e21077f872d2db6',U8:'6c565b3ed53bd28a',D1:'c8aae4aeafbb10c8',SW5:'25e0f91a3e64d9b2'};const result={};for(const [ref,id]of Object.entries(ids))result[ref]=await eda.lib_Device.get(id,p.uuid);return result;

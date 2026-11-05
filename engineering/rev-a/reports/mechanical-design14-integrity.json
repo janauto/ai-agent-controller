@@ -1,0 +1,11 @@
+{
+  "status": "REJECTED_GEOMETRY_LOSS",
+  "native_file": "mechanical/AIKEY_REVA_DESIGN14.FCStd",
+  "sha256": "aac2d0f09937b54f15408014c2a4286f2676f591aa08ce672607978ff31ea1d2",
+  "baseline": "mechanical/AIKEY_REVA_DESIGN12.FCStd",
+  "top_cover_volume_before_mm3": 3987.077165035955,
+  "top_cover_volume_after_mm3": 35.21805131467774,
+  "finding": "A Boolean sequence lost nearly all original top-cover material despite a valid one-solid result. Static and sweep report only establishes absence of overlaps in that incomplete result. It is not an accepted structure.",
+  "acoustic_evidence": "reports/audio-mechanics-design14.json",
+  "correction": "Guard union and subtraction volume invariants; preserve source cover; inspect acoustic continuity and source-solid preservation before accepting the revision."
+}

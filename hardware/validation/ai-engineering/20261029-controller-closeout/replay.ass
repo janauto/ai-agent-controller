@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1600
+PlayResY: 900
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Heiti SC,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,30,30,25,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.00,Default,,0,0,0,,1/6  修改前：USB 供电、电池接口和未使用引脚仍需处理
+Dialogue: 0,0:00:03.00,0:00:06.00,Default,,0,0,0,,2/6  模块原理图：严格 DRC 通过，0 错误 / 0 警告
+Dialogue: 0,0:00:06.00,0:00:09.00,Default,,0,0,0,,3/6  原理图转 PCB：在官方变更列表应用器件与网络
+Dialogue: 0,0:00:09.00,0:00:12.00,Default,,0,0,0,,4/6  转板完成：56 个器件；飞线尚未布线，不可下单
+Dialogue: 0,0:00:12.00,0:00:15.00,Default,,0,0,0,,5/6  电源模块复查：USB 保护、电池接口与升降压电源
+Dialogue: 0,0:00:15.00,0:00:18.00,Default,,0,0,0,,6/6  升降压模块近景：核对反馈、滤波和旁路连接

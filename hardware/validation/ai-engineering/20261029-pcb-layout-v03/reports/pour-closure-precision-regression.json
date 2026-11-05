@@ -1,0 +1,9 @@
+{
+  "numerical_closure_tolerance_mm": 1e-10,
+  "actual_failing_ring_now_valid": true,
+  "area_change_mm2": 0.0,
+  "real_bowtie_self_intersection_rejected": true,
+  "arbitrary_geometry_repair_used": false,
+  "fixture_correction": "Initial test compared all fill rings with one ring; corrected to the same single ring before accepting",
+  "pass": true
+}

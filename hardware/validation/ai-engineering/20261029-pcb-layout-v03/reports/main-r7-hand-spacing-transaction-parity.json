@@ -1,0 +1,15 @@
+{
+  "pass": true,
+  "components": 65,
+  "moved": 45,
+  "retained_lines": 161,
+  "retained_vias": 46,
+  "pad_nets_footprints_values_unchanged": true,
+  "all_retained_copper_bodies_unchanged": true,
+  "native_drc": {
+    "Clearance Error": 1,
+    "Differential Pair Error": 1,
+    "Connection Error": 203
+  },
+  "scope": "Placement transaction parity only; native DRC still has issues"
+}

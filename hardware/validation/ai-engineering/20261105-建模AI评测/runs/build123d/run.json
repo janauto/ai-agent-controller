@@ -1,0 +1,18 @@
+{
+  "tool": "build123d 0.12.0 (Python, OCCT 内核)",
+  "invocation": "cd /private/tmp && ~/.local/share/kb-cad-eval/venv/bin/python <runs/build123d>/t1_tray.py ; .../t2_keycap.py ; .../t3_shell.py ; .../t1_tray.py --clearance 0.5 --wall 2.0 --out T4_tray.step ; .../t3_shell.py --wall 1.6 --prefix T4",
+  "tasks": {
+    "T1": {"status": "done", "attempts": 1, "notes": "单实体、有效；与主板（含孔）相交体积 0；尖角偏移由脚本解析计算"},
+    "T2": {"status": "done", "attempts": 1, "notes": "单实体、有效；先对帽体顶面 4 条边倒圆 0.3，再并入顶柱、腿和钩"},
+    "T3": {"status": "partial", "attempts": 2, "notes": "放样、抽腔、USB 口、分壳均完成，前后壳各为 1 个有效实体；但按定义的光滑放样在 Y≈63 收腰前欠冲（内腔 Z=0 处半宽 12.011），前、后壳与主板的相交体积各 0.005322 mm³，不为 0。未改几何。"},
+    "T4": {"status": "done", "attempts": 2, "notes": "同一套脚本只改命令行参数重跑；T4_tray 干涉 0；T4 前后壳（wall=1.6）干涉 0"}
+  },
+  "started_at": "2026-11-05T06:24:23Z",
+  "finished_at": "2026-11-05T06:28:32Z",
+  "human_intervention": "无",
+  "known_issues": [
+    "T3 wall=2.0：loft(ruled=False) 的插值在 Y≈20 外凸（外形半宽 29.36 > 25），在 Y≈63 欠冲，导致主板长边与内壁有 0.0106 mm³ 微小干涉",
+    "T3 的诊断另跑了一次只导入 build() 的脚本，没有运行主程序，未计入 attempts",
+    "T1 侧墙偏移未使用 build123d 的 offset(kind=INTERSECTION)，而是在脚本里解析计算尖角偏移多边形"
+  ]
+}

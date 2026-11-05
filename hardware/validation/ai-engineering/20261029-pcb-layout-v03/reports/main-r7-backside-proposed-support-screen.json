@@ -1,0 +1,74 @@
+{
+  "scope": "Nominal B-face component/wire-pad projection versus existing R2 supports.\n\nDimensions come from mechanical-r2/build_assembly.py; this does not prove\nthree-dimensional fit, solder-joint height, wire bend radius or tolerance closure.\n",
+  "screen_target_mm": 0.5,
+  "target_note": "Project nominal-clearance screen, not a published standard or tolerance proof",
+  "below_target": [],
+  "nearby": [
+    {
+      "ref": "R2",
+      "support": "band_72.5",
+      "gap_mm": 0.700001,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "native body outline"
+    },
+    {
+      "ref": "R4",
+      "support": "band_72.5",
+      "gap_mm": 0.600001,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "native body outline"
+    },
+    {
+      "ref": "U2",
+      "support": "band_44.5",
+      "gap_mm": 0.549989,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "native body outline"
+    },
+    {
+      "ref": "C22",
+      "support": "band_72.5",
+      "gap_mm": 0.600001,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "native body outline"
+    },
+    {
+      "ref": "J5",
+      "support": "band_72.5",
+      "gap_mm": 0.599999,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "wire solder-pad projection"
+    },
+    {
+      "ref": "J5",
+      "support": "right_rail",
+      "gap_mm": 0.950001,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "wire solder-pad projection"
+    },
+    {
+      "ref": "J6",
+      "support": "band_72.5",
+      "gap_mm": 0.950001,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "wire solder-pad projection"
+    },
+    {
+      "ref": "J6",
+      "support": "right_rail",
+      "gap_mm": 0.599999,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "wire solder-pad projection"
+    },
+    {
+      "ref": "J7",
+      "support": "right_rail",
+      "gap_mm": 0.75,
+      "overlap_mm2": 0.0,
+      "evaluated_shape": "wire solder-pad projection"
+    }
+  ],
+  "physical_acceptance": false,
+  "wire_joint_height_and_bend_radius_verified": false,
+  "snapshot_sha256": "332ef049cd57430204757b66090b4cb7febbdc04ad2a42a90eb570b2640012f7"
+}

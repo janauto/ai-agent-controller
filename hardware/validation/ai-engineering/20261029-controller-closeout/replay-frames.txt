@@ -1,0 +1,13 @@
+file 'screenshots/00-修改前.png'
+duration 3
+file 'screenshots/01-模块原理图DRC通过.png'
+duration 3
+file 'screenshots/02-原理图转板变更列表.png'
+duration 3
+file 'screenshots/03-56器件完成转板.png'
+duration 3
+file 'screenshots/04-USB电池与升降压模块.png'
+duration 3
+file 'screenshots/05-稳压模块近景.png'
+duration 3
+file 'screenshots/05-稳压模块近景.png'

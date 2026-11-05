@@ -1,0 +1,2810 @@
+{
+  "MAIN_PCB": {
+    "id": "MAIN_PCB",
+    "label": "主板 24×94.5×1.2 / 3×Ø2.2",
+    "group": "pcb",
+    "color": "#16866e",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "FR4 target / printed dummy",
+    "note": "此STL仅塑料试装板，不能代替电气PCB；坐标以DXF为准",
+    "explode": [
+      0,
+      0,
+      12
+    ],
+    "bbox": [
+      -12.0,
+      2.4999999999999996,
+      -7.4,
+      12.0,
+      97.0,
+      -6.2
+    ],
+    "volume_mm3": 2684.512036611474,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_L": {
+    "id": "KEY_L",
+    "label": "KEY_L 按键板",
+    "group": "pcb",
+    "color": "#278b72",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "FR4 target / printed dummy",
+    "note": "打印件用于板厚与位置试装；实际封装焊盘需EDA确认",
+    "explode": [
+      0,
+      8,
+      22
+    ],
+    "bbox": [
+      -11.0,
+      100.9409728702538,
+      10.587579248595597,
+      -2.0,
+      103.0590271297462,
+      17.4124207514044
+    ],
+    "volume_mm3": 48.95999999999995,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_R": {
+    "id": "KEY_R",
+    "label": "KEY_R 按键板",
+    "group": "pcb",
+    "color": "#278b72",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "FR4 target / printed dummy",
+    "note": "打印件用于板厚与位置试装；实际封装焊盘需EDA确认",
+    "explode": [
+      0,
+      8,
+      22
+    ],
+    "bbox": [
+      2.0,
+      100.9409728702538,
+      10.587579248595597,
+      11.0,
+      103.0590271297462,
+      17.4124207514044
+    ],
+    "volume_mm3": 48.95999999999995,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_V": {
+    "id": "KEY_V",
+    "label": "KEY_V 按键板",
+    "group": "pcb",
+    "color": "#278b72",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "FR4 target / printed dummy",
+    "note": "打印件用于板厚与位置试装；实际封装焊盘需EDA确认",
+    "explode": [
+      0,
+      8,
+      22
+    ],
+    "bbox": [
+      -4.5,
+      74.39999999999999,
+      3.0,
+      4.5,
+      81.2,
+      3.8
+    ],
+    "volume_mm3": 48.96000000000003,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_S": {
+    "id": "KEY_S",
+    "label": "KEY_S 按键板",
+    "group": "pcb",
+    "color": "#278b72",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "FR4 target / printed dummy",
+    "note": "打印件用于板厚与位置试装；实际封装焊盘需EDA确认",
+    "explode": [
+      0,
+      8,
+      22
+    ],
+    "bbox": [
+      -4.500030015537542,
+      35.354415459649665,
+      7.268261545755418,
+      4.499970036943558,
+      44.36977092151549,
+      8.26508017248949
+    ],
+    "volume_mm3": 64.80000000000001,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U1": {
+    "id": "U1",
+    "label": "U1 ESP32-S3-WROOM-1-N8R8",
+    "group": "electronics",
+    "color": "#aababe",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.00000114,
+      78.19999916,
+      -6.2,
+      8.99999886,
+      103.69999916,
+      -3.1000000000000005
+    ],
+    "volume_mm3": 1174.4999999999993,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U2": {
+    "id": "U2",
+    "label": "U2 BMI270",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      5.500000100000001,
+      42.749990620000005,
+      -8.4,
+      8.500000100000001,
+      45.25001102,
+      -7.4
+    ],
+    "volume_mm3": 7.500061199999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U4": {
+    "id": "U4",
+    "label": "U4 MAX98357AETE+T",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -1.5000011400000002,
+      68.49999962,
+      -6.199999999999999,
+      1.4999988599999998,
+      71.49999962,
+      -4.999999999999999
+    ],
+    "volume_mm3": 10.799999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U6": {
+    "id": "U6",
+    "label": "U6 DRV2605LDGSR",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      4.5500001,
+      68.49999962,
+      -6.199999999999999,
+      9.4500001,
+      71.49999962,
+      -4.999999999999999
+    ],
+    "volume_mm3": 17.639999999999993,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U5": {
+    "id": "U5",
+    "label": "U5 BQ25180YBGR",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -6.7999993,
+      63.54999891999999,
+      -6.199999999999999,
+      -5.1999993,
+      64.44999892,
+      -5.199999999999999
+    ],
+    "volume_mm3": 1.4400000000000028,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U8": {
+    "id": "U8",
+    "label": "U8 TPS63001DRCR",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -1.5000011400000002,
+      61.50000091999999,
+      -6.199999999999999,
+      1.4999988599999998,
+      64.50000091999999,
+      -4.999999999999999
+    ],
+    "volume_mm3": 10.799999999999986,
+    "solid_count": 1,
+    "valid": true
+  },
+  "L1": {
+    "id": "L1",
+    "label": "L1 XFL4020-222MEC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      3.699999960000004,
+      60.90000092,
+      -6.199999999999999,
+      7.899999960000005,
+      65.10000092,
+      -3.999999999999999
+    ],
+    "volume_mm3": 38.80800000000001,
+    "solid_count": 1,
+    "valid": true
+  },
+  "J2": {
+    "id": "J2",
+    "label": "J2 SM03B-SRSS-TB(LF)(SN)",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.99999884,
+      54.75000022,
+      -6.199999999999999,
+      -4.999998839999999,
+      59.25000022,
+      -2.6999999999999993
+    ],
+    "volume_mm3": 78.75000000000001,
+    "solid_count": 1,
+    "valid": true
+  },
+  "J3": {
+    "id": "J3",
+    "label": "J3 SM02B-SRSS-TB(LF)(SN)",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -2.00000114,
+      53.749999679999995,
+      -6.199999999999999,
+      1.9999988599999998,
+      58.249999679999995,
+      -2.6999999999999993
+    ],
+    "volume_mm3": 63.0,
+    "solid_count": 1,
+    "valid": true
+  },
+  "J4": {
+    "id": "J4",
+    "label": "J4 SM02B-SRSS-TB(LF)(SN)",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      5.4999991,
+      53.749999679999995,
+      -6.199999999999999,
+      9.4999991,
+      58.249999679999995,
+      -2.6999999999999993
+    ],
+    "volume_mm3": 63.0,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SW5": {
+    "id": "SW5",
+    "label": "SW5 SKQGABE010",
+    "group": "electronics",
+    "color": "#e7a64e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.59999984,
+      49.8000006,
+      -8.9,
+      -4.399999839999999,
+      56.2000006,
+      -7.4
+    ],
+    "volume_mm3": 49.920000000000016,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SW6": {
+    "id": "SW6",
+    "label": "SW6 SKQGABE010",
+    "group": "electronics",
+    "color": "#e7a64e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -2.600001140000001,
+      49.8000006,
+      -8.9,
+      2.599998860000001,
+      56.2000006,
+      -7.4
+    ],
+    "volume_mm3": 49.920000000000016,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SW7": {
+    "id": "SW7",
+    "label": "SW7 SKQGABE010",
+    "group": "electronics",
+    "color": "#e7a64e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      4.4000001,
+      49.8000006,
+      -8.9,
+      9.600000100000003,
+      56.2000006,
+      -7.4
+    ],
+    "volume_mm3": 49.920000000000016,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R1": {
+    "id": "R1",
+    "label": "R1 0603WAF4701T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      3.0999992799999987,
+      71.59999969999998,
+      -8.1,
+      4.099999279999999,
+      73.3999997,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000022,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R2": {
+    "id": "R2",
+    "label": "R2 0603WAF4701T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      5.499999559999999,
+      71.59999969999998,
+      -8.1,
+      6.499999559999999,
+      73.3999997,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000022,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C1": {
+    "id": "C1",
+    "label": "C1 CL10B104KB8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      3.100001019999999,
+      42.79999968,
+      -8.6,
+      4.9000010199999995,
+      43.79999968,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C2": {
+    "id": "C2",
+    "label": "C2 CL10B104KB8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      6.9999991,
+      40.40000114,
+      -8.6,
+      7.9999991,
+      42.20000114,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999984,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C4": {
+    "id": "C4",
+    "label": "C4 CL10B104KB8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -6.499999300000001,
+      60.599998840000005,
+      -8.6,
+      -5.499999300000001,
+      62.39999884,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999984,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C5": {
+    "id": "C5",
+    "label": "C5 CL10A106KP8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -8.50000038,
+      86.60000017999998,
+      -8.6,
+      -7.5000003799999995,
+      88.40000017999999,
+      -7.4
+    ],
+    "volume_mm3": 2.160000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C6": {
+    "id": "C6",
+    "label": "C6 CL10A106KP8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -6.899999300000001,
+      59.0000003,
+      -8.6,
+      -5.0999993,
+      60.0000003,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C7": {
+    "id": "C7",
+    "label": "C7 CL10A106KP8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.09999918,
+      94.39999981999999,
+      -8.6,
+      -8.09999918,
+      96.19999982,
+      -7.4
+    ],
+    "volume_mm3": 2.160000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C8": {
+    "id": "C8",
+    "label": "C8 CL10B104KB8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -7.10000064,
+      94.39999981999999,
+      -8.6,
+      -6.10000064,
+      96.19999982,
+      -7.4
+    ],
+    "volume_mm3": 2.160000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C9": {
+    "id": "C9",
+    "label": "C9 GRM188R61E475KE11D",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -8.99999938,
+      63.09999892,
+      -6.199999999999999,
+      -7.99999938,
+      64.89999892,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.160000000000001,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C10": {
+    "id": "C10",
+    "label": "C10 CL10A106KP8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -7.7000002400000005,
+      66.20000114,
+      -6.199999999999999,
+      -5.90000024,
+      67.20000114,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.1599999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C11": {
+    "id": "C11",
+    "label": "C11 CL10A105KA8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -5.29999916,
+      64.60000099999999,
+      -6.199999999999999,
+      -4.29999916,
+      66.400001,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.160000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C12": {
+    "id": "C12",
+    "label": "C12 CL10A105KA8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      7.899999039999999,
+      73.69999884,
+      -6.199999999999999,
+      9.69999904,
+      74.69999884,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.1599999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C13": {
+    "id": "C13",
+    "label": "C13 CL10A105KA8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      4.099999019999997,
+      66.50000054,
+      -6.199999999999999,
+      5.899999019999997,
+      67.50000054,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.1599999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C14": {
+    "id": "C14",
+    "label": "C14 CL10B104KB8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -3.5000002200000004,
+      69.09999961999999,
+      -6.199999999999999,
+      -2.50000022,
+      70.89999962,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.160000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C15": {
+    "id": "C15",
+    "label": "C15 CL10A106KP8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -3.9000002200000004,
+      66.99999954,
+      -6.199999999999999,
+      -2.10000022,
+      67.99999954,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.1599999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C16": {
+    "id": "C16",
+    "label": "C16 CL10A105KA8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -8.99999938,
+      91.60000034,
+      -8.6,
+      -7.99999938,
+      93.40000034,
+      -7.4
+    ],
+    "volume_mm3": 2.160000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C17": {
+    "id": "C17",
+    "label": "C17 GRM21BR61A226ME51L",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      1.8999987399999982,
+      64.75000019999999,
+      -6.199999999999999,
+      3.2999987399999986,
+      67.0500002,
+      -4.999999999999999
+    ],
+    "volume_mm3": 3.8640000000000048,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C18": {
+    "id": "C18",
+    "label": "C18 GRM21BR61A226ME51L",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      1.2999999400000002,
+      58.95000104,
+      -6.199999999999999,
+      2.6999999400000005,
+      61.250001039999994,
+      -4.999999999999999
+    ],
+    "volume_mm3": 3.8639999999999968,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C19": {
+    "id": "C19",
+    "label": "C19 GRM21BR61A226ME51L",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -2.0499993400000025,
+      59.70000103999999,
+      -6.199999999999999,
+      0.2500006599999973,
+      61.100001039999995,
+      -4.999999999999999
+    ],
+    "volume_mm3": 3.864000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C20": {
+    "id": "C20",
+    "label": "C20 CL10B104KB8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -3.6999998200000004,
+      62.400000320000004,
+      -6.199999999999999,
+      -2.69999982,
+      64.20000032,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.1599999999999984,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R4": {
+    "id": "R4",
+    "label": "R4 0603WAF1002T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.90000092,
+      60.00000083999999,
+      -8.1,
+      -8.10000092,
+      61.00000083999999,
+      -7.4
+    ],
+    "volume_mm3": 1.2599999999999998,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R5": {
+    "id": "R5",
+    "label": "R5 0603WAF1003T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      2.500000479999999,
+      71.1000007,
+      -6.199999999999999,
+      3.5000004799999993,
+      72.9000007,
+      -5.499999999999999
+    ],
+    "volume_mm3": 1.260000000000002,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R6": {
+    "id": "R6",
+    "label": "R6 0603WAF1002T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -7.000000840000001,
+      90.59999979999999,
+      -8.1,
+      -6.000000840000001,
+      92.3999998,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000025,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R9": {
+    "id": "R9",
+    "label": "R9 0603WAF1000T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -3.6999998200000004,
+      60.09999984,
+      -6.199999999999999,
+      -2.69999982,
+      61.89999984,
+      -5.499999999999999
+    ],
+    "volume_mm3": 1.259999999999999,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R10": {
+    "id": "R10",
+    "label": "R10 0603WAF1002T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -4.999999760000001,
+      78.60000093999999,
+      -8.1,
+      -3.99999976,
+      80.40000094,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000022,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R11": {
+    "id": "R11",
+    "label": "R11 0603WAF1002T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -2.0000006799999994,
+      78.60000093999999,
+      -8.1,
+      -1.0000006799999992,
+      80.40000094,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000022,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R12": {
+    "id": "R12",
+    "label": "R12 0603WAF1002T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      1.0000009399999976,
+      78.60000093999999,
+      -8.1,
+      2.0000009399999983,
+      80.40000094,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000025,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R13": {
+    "id": "R13",
+    "label": "R13 0603WAF1002T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      4.000000020000002,
+      78.60000093999999,
+      -8.1,
+      5.000000020000002,
+      80.40000094,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000022,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R14": {
+    "id": "R14",
+    "label": "R14 0603WAF1002T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      8.500001179999998,
+      79.59999893999999,
+      -8.1,
+      9.500001179999998,
+      81.39999894,
+      -7.4
+    ],
+    "volume_mm3": 1.2600000000000022,
+    "solid_count": 1,
+    "valid": true
+  },
+  "J1": {
+    "id": "J1",
+    "label": "J1 USB4105-GF-A-120",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -4.47000114,
+      2.52500022,
+      -10.9,
+      4.46999886,
+      9.87500022,
+      -7.4
+    ],
+    "volume_mm3": 229.98149999999998,
+    "solid_count": 1,
+    "valid": true
+  },
+  "F1": {
+    "id": "F1",
+    "label": "F1 MF-MSMF075-2",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -3.6200116800000006,
+      11.62499826,
+      -6.199999999999999,
+      -0.3799876799999996,
+      16.175001860000002,
+      -4.699999999999999
+    ],
+    "volume_mm3": 22.113181296129593,
+    "solid_count": 1,
+    "valid": true
+  },
+  "D1": {
+    "id": "D1",
+    "label": "D1 SMF5.0A-T13",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -1.800001140000002,
+      12.099999319999998,
+      -8.9,
+      1.799998859999998,
+      13.89999932,
+      -7.4
+    ],
+    "volume_mm3": 9.720000000000002,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U9": {
+    "id": "U9",
+    "label": "U9 USBLC6-2SC6",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      0.5370107399999986,
+      11.10000032,
+      -6.199999999999999,
+      3.4629891399999986,
+      13.90000032,
+      -4.699999999999999
+    ],
+    "volume_mm3": 12.289109280000002,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R7": {
+    "id": "R7",
+    "label": "R7 0603WAF5101T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -4.300001159999999,
+      12.099998779999998,
+      -8.1,
+      -3.3000011599999985,
+      13.899998779999999,
+      -7.4
+    ],
+    "volume_mm3": 1.2599999999999998,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R8": {
+    "id": "R8",
+    "label": "R8 0603WAF5101T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      3.2999988799999986,
+      12.099998779999998,
+      -8.1,
+      4.299998879999999,
+      13.899998779999999,
+      -7.4
+    ],
+    "volume_mm3": 1.2599999999999998,
+    "solid_count": 1,
+    "valid": true
+  },
+  "U3": {
+    "id": "U3",
+    "label": "U3 SPH0645LM4H-B-8",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.75000038,
+      69.65000016,
+      -6.199999999999999,
+      -6.2500003799999995,
+      72.35000016000001,
+      -4.999999999999999
+    ],
+    "volume_mm3": 11.339999999999982,
+    "solid_count": 1,
+    "valid": true
+  },
+  "C3": {
+    "id": "C3",
+    "label": "C3 CL10B104KB8NNNC",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.29999958,
+      73.00000023999999,
+      -6.199999999999999,
+      -7.499999579999999,
+      74.00000023999999,
+      -4.999999999999999
+    ],
+    "volume_mm3": 2.1599999999999997,
+    "solid_count": 1,
+    "valid": true
+  },
+  "R3": {
+    "id": "R3",
+    "label": "R3 0603WAF1003T5E",
+    "group": "electronics",
+    "color": "#31464b",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -8.90000038,
+      68.00000008,
+      -6.199999999999999,
+      -7.100000379999999,
+      69.00000008,
+      -5.499999999999999
+    ],
+    "volume_mm3": 1.2599999999999998,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SW1": {
+    "id": "SW1",
+    "label": "SW1 SKQGABE010",
+    "group": "electronics",
+    "color": "#e7a64e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      8,
+      23
+    ],
+    "bbox": [
+      -9.7,
+      101.8823303189171,
+      11.528936697258882,
+      -3.299999999999999,
+      104.37300523517203,
+      16.922130413558943
+    ],
+    "volume_mm3": 49.92000000000002,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SW2": {
+    "id": "SW2",
+    "label": "SW2 SKQGABE010",
+    "group": "electronics",
+    "color": "#e7a64e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      8,
+      23
+    ],
+    "bbox": [
+      3.3,
+      101.8823303189171,
+      11.528936697258882,
+      9.7,
+      104.37300523517203,
+      16.922130413558943
+    ],
+    "volume_mm3": 49.92000000000002,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SW3": {
+    "id": "SW3",
+    "label": "SW3 SKQGAFE010",
+    "group": "electronics",
+    "color": "#e7a64e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      8,
+      23
+    ],
+    "bbox": [
+      -3.2,
+      75.2,
+      3.8,
+      3.2,
+      80.4,
+      5.3
+    ],
+    "volume_mm3": 49.91999999999996,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SW4": {
+    "id": "SW4",
+    "label": "SW4 SKQGAFE010",
+    "group": "electronics",
+    "color": "#e7a64e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Electronic envelope",
+    "note": "简化封装实体；U1区分PCB天线和屏蔽罩",
+    "explode": [
+      0,
+      8,
+      23
+    ],
+    "bbox": [
+      -3.2000301139396403,
+      37.27147217053453,
+      8.109660882263306,
+      3.199969984462442,
+      42.50306114105286,
+      9.723129723562502
+    ],
+    "volume_mm3": 49.92000000000001,
+    "solid_count": 1,
+    "valid": true
+  },
+  "BAT": {
+    "id": "BAT",
+    "label": "BAT 待选型占位",
+    "group": "loads",
+    "color": "#9aa9ac",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Unselected load envelope",
+    "note": "非最终采购件，必须用实物规格复核",
+    "explode": [
+      0,
+      0,
+      30
+    ],
+    "bbox": [
+      -10.0,
+      9.0,
+      -2.0,
+      10.0,
+      49.0,
+      4.0
+    ],
+    "volume_mm3": 4799.999999999999,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SPK": {
+    "id": "SPK",
+    "label": "SPK 待选型占位",
+    "group": "loads",
+    "color": "#528aa2",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Unselected load envelope",
+    "note": "非最终采购件，必须用实物规格复核",
+    "explode": [
+      0,
+      0,
+      -20
+    ],
+    "bbox": [
+      -10.0,
+      22.0,
+      -15.0,
+      10.0,
+      36.0,
+      -11.0
+    ],
+    "volume_mm3": 1120.0,
+    "solid_count": 1,
+    "valid": true
+  },
+  "MOTOR": {
+    "id": "MOTOR",
+    "label": "MOTOR 待选型占位",
+    "group": "loads",
+    "color": "#df9640",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Unselected load envelope",
+    "note": "非最终采购件，必须用实物规格复核",
+    "explode": [
+      0,
+      0,
+      30
+    ],
+    "bbox": [
+      -5.0,
+      18.0,
+      6.15,
+      5.0,
+      28.0,
+      9.850000000000001
+    ],
+    "volume_mm3": 369.9999999999999,
+    "solid_count": 1,
+    "valid": true
+  },
+  "USB_SADDLE": {
+    "id": "USB_SADDLE",
+    "label": "USB承力座 / 侧夹与前后止挡",
+    "group": "reference",
+    "color": "#d9953e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "与后壳一体；侧面约0.43mm、底部约0.20mm间隙，软垫厚度需按实际插座调整。5–20N插拔及侧载实测未执行",
+    "explode": [
+      0,
+      -12,
+      -16
+    ],
+    "bbox": [
+      -8.5,
+      1.5,
+      -12.7,
+      8.5,
+      18.000000000000004,
+      -7.6
+    ],
+    "volume_mm3": 450.9612520154161,
+    "solid_count": 1,
+    "valid": true
+  },
+  "MIC_DUCT_LOWER": {
+    "id": "MIC_DUCT_LOWER",
+    "label": "麦克风声道下盖 / 开槽面朝上打印",
+    "group": "acoustic",
+    "color": "#559bb2",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "胶合或密封胶闭合；禁止胶进入声道。孔径1.8仅声学手板候选",
+    "explode": [
+      -20,
+      0,
+      -10
+    ],
+    "bbox": [
+      -15.870034801261435,
+      67.99999999999997,
+      -13.263667202736018,
+      -5.5,
+      74.00000000000001,
+      -6.412861962083018
+    ],
+    "volume_mm3": 97.13624039410114,
+    "solid_count": 1,
+    "valid": true
+  },
+  "MIC_DUCT_UPPER": {
+    "id": "MIC_DUCT_UPPER",
+    "label": "麦克风声道上盖 / PCB端接口",
+    "group": "acoustic",
+    "color": "#76afbd",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "与PCB间使用0.4mm压缩后密封垫，不用硬塑料代替密封材料",
+    "explode": [
+      -20,
+      0,
+      0
+    ],
+    "bbox": [
+      -15.983805635371738,
+      67.99999999999997,
+      -11.205677772659522,
+      -5.5,
+      74.00000000000001,
+      -1.829061114839851
+    ],
+    "volume_mm3": 104.26078560690809,
+    "solid_count": 1,
+    "valid": true
+  },
+  "MIC_GASKET": {
+    "id": "MIC_GASKET",
+    "label": "MIC密封垫 0.4mm压缩厚度",
+    "group": "acoustic",
+    "color": "#333333",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Silicone / closed-cell foam",
+    "note": "硅胶/闭孔泡棉单独采购；打印STL不能提供可靠气密性",
+    "explode": [
+      0,
+      0,
+      3
+    ],
+    "bbox": [
+      -9.29,
+      69.0,
+      -7.8,
+      -5.289999999999999,
+      73.0,
+      -7.3999999999999995
+    ],
+    "volume_mm3": 5.947610657883074,
+    "solid_count": 1,
+    "valid": true
+  },
+  "BAT_TRAY": {
+    "id": "BAT_TRAY",
+    "label": "电池独立托架 / 0.5mm侧向试装间隙",
+    "group": "structure",
+    "color": "#a5b1aa",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "仅适配20×40×6占位；实际电池/引线/膨胀未冻结，背面使用0.6mm缓冲垫",
+    "explode": [
+      0,
+      0,
+      28
+    ],
+    "bbox": [
+      -14.2,
+      7.4,
+      -3.8,
+      14.2,
+      50.6,
+      3.8000000000000003
+    ],
+    "volume_mm3": 2225.8079999999977,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_L_HOLDER": {
+    "id": "KEY_L_HOLDER",
+    "label": "KEY_L 板托 / 待压条固定",
+    "group": "reference",
+    "color": "#b6a57e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "局部杯形板托，0.25mm单侧装配间隙；前盖含固定基座，装配用胶/压条试验",
+    "explode": [
+      0,
+      4,
+      20
+    ],
+    "bbox": [
+      -12.2,
+      99.3328205621207,
+      9.136319848573036,
+      -0.7999999999999989,
+      104.07883103246476,
+      18.746010470344054
+    ],
+    "volume_mm3": 189.81000000000006,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_R_HOLDER": {
+    "id": "KEY_R_HOLDER",
+    "label": "KEY_R 板托 / 待压条固定",
+    "group": "reference",
+    "color": "#b6a57e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "局部杯形板托，0.25mm单侧装配间隙；前盖含固定基座，装配用胶/压条试验",
+    "explode": [
+      0,
+      4,
+      20
+    ],
+    "bbox": [
+      0.7999999999999998,
+      99.3328205621207,
+      9.136319848573036,
+      12.2,
+      104.07883103246476,
+      18.746010470344054
+    ],
+    "volume_mm3": 189.81000000000006,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_V_HOLDER": {
+    "id": "KEY_V_HOLDER",
+    "label": "KEY_V 板托 / 待压条固定",
+    "group": "reference",
+    "color": "#b6a57e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "局部杯形板托，0.25mm单侧装配间隙；前盖含固定基座，装配用胶/压条试验",
+    "explode": [
+      0,
+      4,
+      20
+    ],
+    "bbox": [
+      -5.7,
+      73.2,
+      1.5999999999999999,
+      5.7,
+      82.4,
+      4.6000000000000005
+    ],
+    "volume_mm3": 189.80999999999977,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_S_HOLDER": {
+    "id": "KEY_S_HOLDER",
+    "label": "KEY_S 板托 / 待压条固定",
+    "group": "reference",
+    "color": "#b6a57e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "局部杯形板托，0.25mm单侧装配间隙；前盖含固定基座，装配用胶/压条试验",
+    "explode": [
+      0,
+      4,
+      20
+    ],
+    "bbox": [
+      -5.700030068018656,
+      34.12405703719244,
+      5.842328963087413,
+      5.699970128785511,
+      45.58699536212343,
+      9.091156523614652
+    ],
+    "volume_mm3": 227.43000000000004,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_LEFT_LINK": {
+    "id": "KEY_LEFT_LINK",
+    "label": "L键帽与加筋偏置传力件",
+    "group": "keys",
+    "color": "#d5ac58",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "键帽外部位置/方向沿用ID；传力与行程仅几何提案，FDM弹性、间隙和手感必须试验，不能据此冻结开关过行程",
+    "explode": [
+      -8,
+      22,
+      12
+    ],
+    "bbox": [
+      -19.152221654411182,
+      100.92,
+      -3.776678841079351,
+      2.226397828134582,
+      113.11224289714755,
+      18.449910193929497
+    ],
+    "volume_mm3": 829.0610485461996,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_RIGHT_LINK": {
+    "id": "KEY_RIGHT_LINK",
+    "label": "R键帽与加筋偏置传力件",
+    "group": "keys",
+    "color": "#d5ac58",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "键帽外部位置/方向沿用ID；传力与行程仅几何提案，FDM弹性、间隙和手感必须试验，不能据此冻结开关过行程",
+    "explode": [
+      8,
+      22,
+      12
+    ],
+    "bbox": [
+      -1.3274147334273183,
+      100.92,
+      -20.622380972922656,
+      15.898786945063309,
+      116.49286093068449,
+      16.019996191923294
+    ],
+    "volume_mm3": 1052.126235365926,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_V_CAP": {
+    "id": "KEY_V_CAP",
+    "label": "语音键帽与摆臂 / 试装件",
+    "group": "keys",
+    "color": "#c0c5bb",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "简化平面键帽，外观细节待手板；声音键移位后需要传力件验证",
+    "explode": [
+      0,
+      0,
+      36
+    ],
+    "bbox": [
+      -10.5,
+      67.9,
+      0.2999999999999998,
+      10.5,
+      96.12481029939912,
+      18.43400701674757
+    ],
+    "volume_mm3": 486.5665949182185,
+    "solid_count": 1,
+    "valid": true
+  },
+  "KEY_S_CAP": {
+    "id": "KEY_S_CAP",
+    "label": "KEY_S 试装键帽",
+    "group": "keys",
+    "color": "#c0c5bb",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "简化平面键帽，外观细节待手板；声音键移位后需要传力件验证",
+    "explode": [
+      0,
+      0,
+      36
+    ],
+    "bbox": [
+      -4.000000039360829,
+      29.98926215335926,
+      9.873129723562503,
+      4.000000039360829,
+      50.010737846640744,
+      15.418756191373532
+    ],
+    "volume_mm3": 229.14053826170823,
+    "solid_count": 1,
+    "valid": true
+  },
+  "VOICE_LEVER": {
+    "id": "VOICE_LEVER",
+    "label": "语音键传力摆臂 / 试验件",
+    "group": "reference",
+    "color": "#db9f45",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "约0.6mm键帽行程的运动提案，需配非金属Ø2轴与导向；未做开关力/行程闭环",
+    "explode": [
+      10,
+      0,
+      28
+    ],
+    "bbox": [
+      -0.3313738676865793,
+      67.90099598860193,
+      0.30398300965220715,
+      7.1,
+      91.07679199894321,
+      13.872711681127006
+    ],
+    "volume_mm3": 137.86137758807683,
+    "solid_count": 1,
+    "valid": true
+  },
+  "VOICE_PIVOT_PIN": {
+    "id": "VOICE_PIVOT_PIN",
+    "label": "语音键非金属转轴 Ø2",
+    "group": "keys",
+    "color": "#cfb374",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "试装后修孔；可用直径2mm尼龙棒替代，不能换金属而跳过RF检查",
+    "explode": [
+      -12,
+      0,
+      22
+    ],
+    "bbox": [
+      1.2,
+      68.2,
+      0.5999999999999999,
+      9.0,
+      71.8,
+      4.2
+    ],
+    "volume_mm3": 30.134156733233283,
+    "solid_count": 1,
+    "valid": true
+  },
+  "SPK_GASKET": {
+    "id": "SPK_GASKET",
+    "label": "扬声器前腔密封垫 / 后向出声假设",
+    "group": "acoustic",
+    "color": "#354651",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Closed-cell foam",
+    "note": "前腔与电子舱隔离；声面和密封圈必须按最终扬声器确认，胶仅用于刚性外沿",
+    "explode": [
+      0,
+      0,
+      -16
+    ],
+    "bbox": [
+      -10.0,
+      22.0,
+      -15.4,
+      10.0,
+      36.0,
+      -15.0
+    ],
+    "volume_mm3": 25.60000000000003,
+    "solid_count": 1,
+    "valid": true
+  },
+  "FRONT_SHELL": {
+    "id": "FRONT_SHELL",
+    "label": "前壳 / 按键板支撑与试装开孔",
+    "group": "housing",
+    "color": "#c8c8b9",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "原ID截面派生；新增开孔/装配筋，表面细节不是模具级复刻。FDM正面向上或侧放加支撑",
+    "explode": [
+      0,
+      0,
+      55
+    ],
+    "bbox": [
+      -26.111041023850596,
+      0.0,
+      -8.520086659598926,
+      26.003640709687602,
+      110.41313799378487,
+      23.03113160832492
+    ],
+    "volume_mm3": 13414.017214425116,
+    "solid_count": 1,
+    "valid": true
+  },
+  "REAR_SHELL": {
+    "id": "REAR_SHELL",
+    "label": "后壳 / 主板三段支撑与USB载荷基座",
+    "group": "housing",
+    "color": "#909e92",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "主板支撑与后壳一体，Ø1.6塑料先导孔配M2试装自攻/切牙；先验证试片，不强拧",
+    "explode": [
+      0,
+      0,
+      -38
+    ],
+    "bbox": [
+      -26.111041023850596,
+      0.0,
+      -23.058036040392427,
+      26.003640709687602,
+      114.15451312398845,
+      6.814526223052047
+    ],
+    "volume_mm3": 19460.750358633235,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PCB_SCREW_1": {
+    "id": "PCB_SCREW_1",
+    "label": "M2×6 主板固定螺钉",
+    "group": "fasteners",
+    "color": "#7e898e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Steel",
+    "note": "购买件；螺钉长度与后壳先导孔试装确认",
+    "explode": [
+      0,
+      0,
+      20
+    ],
+    "bbox": [
+      -8.9,
+      15.1,
+      -12.2,
+      -5.1,
+      18.9,
+      -4.800000000000001
+    ],
+    "volume_mm3": 32.88933349043154,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PCB_SCREW_2": {
+    "id": "PCB_SCREW_2",
+    "label": "M2×6 主板固定螺钉",
+    "group": "fasteners",
+    "color": "#7e898e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Steel",
+    "note": "购买件；螺钉长度与后壳先导孔试装确认",
+    "explode": [
+      0,
+      0,
+      20
+    ],
+    "bbox": [
+      5.1,
+      15.1,
+      -12.2,
+      8.9,
+      18.9,
+      -4.800000000000001
+    ],
+    "volume_mm3": 32.88933349043154,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PCB_SCREW_3": {
+    "id": "PCB_SCREW_3",
+    "label": "M2×6 主板固定螺钉",
+    "group": "fasteners",
+    "color": "#7e898e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Steel",
+    "note": "购买件；螺钉长度与后壳先导孔试装确认",
+    "explode": [
+      0,
+      0,
+      20
+    ],
+    "bbox": [
+      -1.9,
+      73.1,
+      -12.2,
+      1.9,
+      76.9,
+      -4.800000000000001
+    ],
+    "volume_mm3": 32.889333490431525,
+    "solid_count": 1,
+    "valid": true
+  },
+  "CASE_SCREW_1": {
+    "id": "CASE_SCREW_1",
+    "label": "M2×16 壳体试装螺钉",
+    "group": "fasteners",
+    "color": "#7e898e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Steel",
+    "note": "购买件；实际头型/塑料先导孔必须试装，RF检查包含金属包络",
+    "explode": [
+      0,
+      0,
+      25
+    ],
+    "bbox": [
+      -15.9,
+      20.1,
+      -14.5,
+      -12.1,
+      23.9,
+      2.9
+    ],
+    "volume_mm3": 61.24220718907941,
+    "solid_count": 1,
+    "valid": true
+  },
+  "CASE_SCREW_2": {
+    "id": "CASE_SCREW_2",
+    "label": "M2×16 壳体试装螺钉",
+    "group": "fasteners",
+    "color": "#7e898e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Steel",
+    "note": "购买件；实际头型/塑料先导孔必须试装，RF检查包含金属包络",
+    "explode": [
+      0,
+      0,
+      25
+    ],
+    "bbox": [
+      12.1,
+      20.1,
+      -14.5,
+      15.9,
+      23.9,
+      2.9
+    ],
+    "volume_mm3": 61.2422071890794,
+    "solid_count": 1,
+    "valid": true
+  },
+  "CASE_SCREW_3": {
+    "id": "CASE_SCREW_3",
+    "label": "M2×14 壳体试装螺钉",
+    "group": "fasteners",
+    "color": "#7e898e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Steel",
+    "note": "购买件；实际头型/塑料先导孔必须试装，RF检查包含金属包络",
+    "explode": [
+      0,
+      0,
+      25
+    ],
+    "bbox": [
+      -15.700000000000001,
+      53.1,
+      -12.5,
+      -11.9,
+      56.9,
+      2.9
+    ],
+    "volume_mm3": 55.57163244934982,
+    "solid_count": 1,
+    "valid": true
+  },
+  "CASE_SCREW_4": {
+    "id": "CASE_SCREW_4",
+    "label": "M2×14 壳体试装螺钉",
+    "group": "fasteners",
+    "color": "#7e898e",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Steel",
+    "note": "购买件；实际头型/塑料先导孔必须试装，RF检查包含金属包络",
+    "explode": [
+      0,
+      0,
+      25
+    ],
+    "bbox": [
+      11.9,
+      53.1,
+      -12.5,
+      15.700000000000001,
+      56.9,
+      2.9
+    ],
+    "volume_mm3": 55.57163244934982,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PAD_17_L": {
+    "id": "PAD_17_L",
+    "label": "主板支撑软垫0.3mm",
+    "group": "gaskets",
+    "color": "#505b56",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Silicone",
+    "note": "软垫仅受控压缩，不能靠电池预紧",
+    "explode": [
+      0,
+      0,
+      6
+    ],
+    "bbox": [
+      -11.5,
+      15.8,
+      -7.7,
+      -8.5,
+      18.2,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999975,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PAD_17_R": {
+    "id": "PAD_17_R",
+    "label": "主板支撑软垫0.3mm",
+    "group": "gaskets",
+    "color": "#505b56",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Silicone",
+    "note": "软垫仅受控压缩，不能靠电池预紧",
+    "explode": [
+      0,
+      0,
+      6
+    ],
+    "bbox": [
+      8.5,
+      15.8,
+      -7.7,
+      11.5,
+      18.2,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999975,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PAD_47_L": {
+    "id": "PAD_47_L",
+    "label": "主板支撑软垫0.3mm",
+    "group": "gaskets",
+    "color": "#505b56",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Silicone",
+    "note": "软垫仅受控压缩，不能靠电池预紧",
+    "explode": [
+      0,
+      0,
+      6
+    ],
+    "bbox": [
+      -11.5,
+      45.8,
+      -7.7,
+      -8.5,
+      48.199999999999996,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999975,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PAD_47_R": {
+    "id": "PAD_47_R",
+    "label": "主板支撑软垫0.3mm",
+    "group": "gaskets",
+    "color": "#505b56",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Silicone",
+    "note": "软垫仅受控压缩，不能靠电池预紧",
+    "explode": [
+      0,
+      0,
+      6
+    ],
+    "bbox": [
+      8.5,
+      45.8,
+      -7.7,
+      11.5,
+      48.199999999999996,
+      -7.4
+    ],
+    "volume_mm3": 2.1599999999999975,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PAD_75p0_L": {
+    "id": "PAD_75p0_L",
+    "label": "主板支撑软垫0.3mm",
+    "group": "gaskets",
+    "color": "#505b56",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Silicone",
+    "note": "软垫仅受控压缩，不能靠电池预紧",
+    "explode": [
+      0,
+      0,
+      6
+    ],
+    "bbox": [
+      -11.5,
+      73.8,
+      -7.7,
+      -8.5,
+      76.2,
+      -7.4
+    ],
+    "volume_mm3": 2.1600000000000037,
+    "solid_count": 1,
+    "valid": true
+  },
+  "PAD_75p0_R": {
+    "id": "PAD_75p0_R",
+    "label": "主板支撑软垫0.3mm",
+    "group": "gaskets",
+    "color": "#505b56",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Silicone",
+    "note": "软垫仅受控压缩，不能靠电池预紧",
+    "explode": [
+      0,
+      0,
+      6
+    ],
+    "bbox": [
+      8.5,
+      73.8,
+      -7.7,
+      11.5,
+      76.2,
+      -7.4
+    ],
+    "volume_mm3": 2.1600000000000037,
+    "solid_count": 1,
+    "valid": true
+  },
+  "WIRE_L": {
+    "id": "WIRE_L",
+    "label": "WIRE_L Ø1.2线束包络",
+    "group": "wires",
+    "color": "#c88845",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Wire corridor",
+    "note": "仅圆截面线束包络；连接器对插体、实际弯曲半径和电气接线待锁定",
+    "explode": [
+      8,
+      0,
+      10
+    ],
+    "bbox": [
+      -10.092011477935477,
+      64.76713773452879,
+      -2.0615136465948716,
+      -0.6029322105862743,
+      102.09483941975415,
+      14.595412075209515
+    ],
+    "volume_mm3": 50.03364726740813,
+    "solid_count": 1,
+    "valid": true
+  },
+  "WIRE_R": {
+    "id": "WIRE_R",
+    "label": "WIRE_R Ø1.2线束包络",
+    "group": "wires",
+    "color": "#c88845",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Wire corridor",
+    "note": "仅圆截面线束包络；连接器对插体、实际弯曲半径和电气接线待锁定",
+    "explode": [
+      8,
+      0,
+      10
+    ],
+    "bbox": [
+      0.6029322105862743,
+      64.79092748833608,
+      -2.062638686010232,
+      10.599771951554274,
+      102.09483941975415,
+      14.595412075209515
+    ],
+    "volume_mm3": 51.45218800464632,
+    "solid_count": 1,
+    "valid": true
+  },
+  "WIRE_V": {
+    "id": "WIRE_V",
+    "label": "WIRE_V Ø1.2线束包络",
+    "group": "wires",
+    "color": "#c88845",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Wire corridor",
+    "note": "仅圆截面线束包络；连接器对插体、实际弯曲半径和电气接线待锁定",
+    "explode": [
+      8,
+      0,
+      10
+    ],
+    "bbox": [
+      -8.573223437177733,
+      64.70982078960732,
+      -2.054266106600452,
+      -4.7,
+      77.968,
+      3.976
+    ],
+    "volume_mm3": 15.99156968040727,
+    "solid_count": 1,
+    "valid": true
+  },
+  "WIRE_S": {
+    "id": "WIRE_S",
+    "label": "WIRE_S Ø1.2线束包络",
+    "group": "wires",
+    "color": "#c88845",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Wire corridor",
+    "note": "仅圆截面线束包络；连接器对插体、实际弯曲半径和电气接线待锁定",
+    "explode": [
+      8,
+      0,
+      10
+    ],
+    "bbox": [
+      -13.1,
+      39.419791127466645,
+      -2.051572844217835,
+      -4.465440868716746,
+      65.36057444818393,
+      8.285767946879343
+    ],
+    "volume_mm3": 38.66554228049981,
+    "solid_count": 1,
+    "valid": true
+  },
+  "WIRE_BAT": {
+    "id": "WIRE_BAT",
+    "label": "WIRE_BAT Ø1.2线束包络",
+    "group": "wires",
+    "color": "#c88845",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Wire corridor",
+    "note": "仅圆截面线束包络；连接器对插体、实际弯曲半径和电气接线待锁定",
+    "explode": [
+      8,
+      0,
+      10
+    ],
+    "bbox": [
+      -8.1,
+      49.6,
+      -2.291539152311424,
+      0.6,
+      57.344077406618,
+      1.6
+    ],
+    "volume_mm3": 16.512863174229725,
+    "solid_count": 1,
+    "valid": true
+  },
+  "WIRE_SPK": {
+    "id": "WIRE_SPK",
+    "label": "WIRE_SPK Ø1.2线束包络",
+    "group": "wires",
+    "color": "#c88845",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Wire corridor",
+    "note": "仅圆截面线束包络；连接器对插体、实际弯曲半径和电气接线待锁定",
+    "explode": [
+      8,
+      0,
+      10
+    ],
+    "bbox": [
+      -0.6,
+      28.869841725308806,
+      -13.585712236110371,
+      13.4,
+      56.0,
+      -0.9
+    ],
+    "volume_mm3": 62.09213303207194,
+    "solid_count": 1,
+    "valid": true
+  },
+  "WIRE_MOTOR": {
+    "id": "WIRE_MOTOR",
+    "label": "WIRE_MOTOR Ø1.2线束包络",
+    "group": "wires",
+    "color": "#c88845",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "Wire corridor",
+    "note": "仅圆截面线束包络；连接器对插体、实际弯曲半径和电气接线待锁定",
+    "explode": [
+      8,
+      0,
+      10
+    ],
+    "bbox": [
+      5.322124162572142,
+      22.446336316276618,
+      -1.9252375248338278,
+      13.1,
+      56.53403427061479,
+      8.579863384168737
+    ],
+    "volume_mm3": 48.38784411696097,
+    "solid_count": 1,
+    "valid": true
+  },
+  "RF_ANTENNA": {
+    "id": "RF_ANTENNA",
+    "label": "天线PCB实际段+尺寸裕量",
+    "group": "rf",
+    "color": "#da7646",
+    "printable": false,
+    "status": "PROPOSED DVT",
+    "material": "RF planning",
+    "note": "原厂0.8mm厚、6mm长；模型采用1.0×6.5mm，外部导体目标15mm",
+    "explode": [
+      0,
+      0,
+      13
+    ],
+    "bbox": [
+      -9.0,
+      97.2,
+      -6.2,
+      9.0,
+      103.7,
+      -5.2
+    ],
+    "volume_mm3": 117.0,
+    "solid_count": 1,
+    "valid": true
+  },
+  "DUMMY_MAIN_POPULATED": {
+    "id": "DUMMY_MAIN_POPULATED",
+    "label": "可选：主板与52件外廓一体试装块",
+    "group": "reference",
+    "color": "#67ab9c",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "Printed envelope dummy",
+    "note": "与MAIN_PCB二选一；塑料体不代表可工作的PCB，原生52件包络直接融合",
+    "explode": [
+      0,
+      0,
+      0
+    ],
+    "bbox": [
+      -12.0,
+      2.4999999999999996,
+      -10.9,
+      12.0,
+      103.69999916,
+      -2.6999999999999993
+    ],
+    "volume_mm3": 4651.905888387604,
+    "solid_count": 1,
+    "valid": true
+  },
+  "DUMMY_BAT": {
+    "id": "DUMMY_BAT",
+    "label": "可选：BAT外廓试装块",
+    "group": "reference",
+    "color": "#8d978d",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "Printed envelope dummy",
+    "note": "只有外形包络，无质量、膨胀和引线结构；不可用于稳定性实测",
+    "explode": [
+      0,
+      0,
+      0
+    ],
+    "bbox": [
+      -10.0,
+      9.0,
+      -2.0,
+      10.0,
+      49.0,
+      4.0
+    ],
+    "volume_mm3": 4799.999999999999,
+    "solid_count": 1,
+    "valid": true
+  },
+  "DUMMY_SPK": {
+    "id": "DUMMY_SPK",
+    "label": "可选：SPK外廓试装块",
+    "group": "reference",
+    "color": "#8d978d",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "Printed envelope dummy",
+    "note": "只有外形包络，无质量、膨胀和引线结构；不可用于稳定性实测",
+    "explode": [
+      0,
+      0,
+      0
+    ],
+    "bbox": [
+      -10.0,
+      22.0,
+      -15.0,
+      10.0,
+      36.0,
+      -11.0
+    ],
+    "volume_mm3": 1120.0,
+    "solid_count": 1,
+    "valid": true
+  },
+  "DUMMY_MOTOR": {
+    "id": "DUMMY_MOTOR",
+    "label": "可选：MOTOR外廓试装块",
+    "group": "reference",
+    "color": "#8d978d",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "Printed envelope dummy",
+    "note": "只有外形包络，无质量、膨胀和引线结构；不可用于稳定性实测",
+    "explode": [
+      0,
+      0,
+      0
+    ],
+    "bbox": [
+      -5.0,
+      18.0,
+      6.15,
+      5.0,
+      28.0,
+      9.85
+    ],
+    "volume_mm3": 369.9999999999999,
+    "solid_count": 1,
+    "valid": true
+  },
+  "FIT_COUPON": {
+    "id": "FIT_COUPON",
+    "label": "先打印：孔径2.2 / 2.3 / 3.3 / 3.5试片",
+    "group": "reference",
+    "color": "#b9ad89",
+    "printable": true,
+    "status": "PROPOSED DVT",
+    "material": "PETG / PLA trial",
+    "note": "沿X由小到大；测孔后再调整导向孔，FDM尺寸受材料和切片参数影响",
+    "explode": [
+      0,
+      0,
+      0
+    ],
+    "bbox": [
+      36.0,
+      20.0,
+      0.0,
+      60.0,
+      34.0,
+      3.0
+    ],
+    "volume_mm3": 929.6094093113005,
+    "solid_count": 1,
+    "valid": true
+  }
+}

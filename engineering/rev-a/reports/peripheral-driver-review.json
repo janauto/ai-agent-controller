@@ -1,0 +1,44 @@
+{
+  "status": "DERATED_REGISTER_CALCULATIONS_NATIVE_TESTS_AND_BUILD_PASS_PHYSICAL_CALIBRATION_PENDING",
+  "device": "C10-100 with DRV2605L",
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+    "https://www.precisionmicrodrives.com/datasheets/C10-100%20-%20datasheet-006.pdf",
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf"
+  ],
+  "inputs": {
+    "rated_rms_v": 2,
+    "max_operating_rms_v": 2.05,
+    "resonance_hz": 175,
+    "sample_s": 0.0003,
+    "auto_resonance_derating_fraction": 0.3,
+    "starting_rated_rms_v": 1.4,
+    "starting_clamp_equivalent_rms_v": 1.45
+  },
+  "registers": {
+    "rated": 58,
+    "clamp": 96,
+    "drive_time": 23,
+    "library": 6,
+    "cal_time": 3
+  },
+  "computed": {
+    "rated_rms_v": 1.3899281530511094,
+    "clamp_peak_v": 2.03712,
+    "initial_half_period_ms": 2.8000000000000003,
+    "clamp_equivalent_rms_v": 1.4404613660907395,
+    "rated_at_183hz_v": 1.4013759358490654
+  },
+  "limits": [
+    "C10-100 R006 auto-resonance guidance requests about 30% voltage reduction and case-by-case validation. These lower registers are a development starting point; actual drive waveform and temperature are not measured.",
+    "Motor startup, actual voltage, mechanical calibration, braking residual and audible noise require the assembled prototype.",
+    "Calibration executes only after 1 s without raw voice/side key inhibition; interrupted or failed calibration never reports ready.",
+    "Gauge uses factory battery model; battery-specific SOC and temperature compensation await the selected cell supplier.",
+    "Native tests execute real driver state machine against a fake I2C register bus, not a simulated motor."
+  ],
+  "evidence": [
+    "reports/firmware-native-tests.json",
+    "reports/firmware-haptic-derated-build.log",
+    "reports/firmware-build-current.json"
+  ]
+}

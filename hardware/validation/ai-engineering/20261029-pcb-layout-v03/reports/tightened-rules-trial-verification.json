@@ -1,0 +1,82 @@
+{
+  "rule_roundtrip_matches_at_native_resolution": true,
+  "native_resolution_mm": 2.54e-06,
+  "quantized_values": [
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/0",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/1",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/2",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/3",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/4",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/5",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/6",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/7",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/8",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/9",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Spacing/Safe Spacing/copperThickness1oz/tables/1/content/11/10",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    },
+    {
+      "path": "/Physics/Track/copperThickness1oz/form/data/1/defaultValue",
+      "requested_mm": 0.16,
+      "saved_mm": 0.15999968
+    },
+    {
+      "path": "/Physics/Via Size/viaSize/form/viaOuterdiameterDefault",
+      "requested_mm": 0.6,
+      "saved_mm": 0.5999987999999999
+    },
+    {
+      "path": "/Physics/Via Size/viaSize/form/viaInnerdiameterDefault",
+      "requested_mm": 0.3,
+      "saved_mm": 0.29999939999999997
+    }
+  ],
+  "all_geometry_records_preserved": true,
+  "native_drc": {
+    "Clearance Error": 3,
+    "Connection Error": 171
+  },
+  "pass": true
+}

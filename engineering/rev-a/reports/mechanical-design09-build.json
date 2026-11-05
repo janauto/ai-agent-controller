@@ -1,0 +1,149 @@
+{
+  "status": "USB_MOUNT_LOCAL_PASS_FULL_DELTA_CHECK_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN09.FCStd",
+  "sha256": "2be5a6be1d0fe87f6bedb875ae376760c3996153b5be428f9862287836d11617",
+  "parts": 66,
+  "fastener_centres_mm": [
+    [
+      -9.3,
+      6
+    ],
+    [
+      9.3,
+      6
+    ]
+  ],
+  "board_envelope_mm": {
+    "x": [
+      -8,
+      8
+    ],
+    "y": [
+      2,
+      15
+    ],
+    "z": [
+      -0.4,
+      0.4
+    ]
+  },
+  "axial_stop_inner_y_mm": [
+    1.85,
+    15.15
+  ],
+  "nominal_end_clearance_mm": 0.15,
+  "pcb_battery_checks": [
+    {
+      "a": "USBClampL",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBClampL",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBClampL",
+      "b": "BatteryTray",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBNutL",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBNutL",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBNutL",
+      "b": "BatteryTray",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBScrewL",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBScrewL",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBScrewL",
+      "b": "BatteryTray",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBClampR",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBClampR",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBClampR",
+      "b": "BatteryTray",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBNutR",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBNutR",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBNutR",
+      "b": "BatteryTray",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBScrewR",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBScrewR",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "USBScrewR",
+      "b": "BatteryTray",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "FingerShellSupported",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "FingerShellSupported",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "FingerShellSupported",
+      "b": "BatteryTray",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "assembly": "Insert two captive nuts, seat USB PCB on front ledges between axial stops, install clamps and M1.6x4 screws while the case is open. Install the battery afterwards.",
+  "remaining": [
+    "Full static/key sweep check",
+    "Plug-in force, board flex and printed-fit validation",
+    "Harness strain relief",
+    "Battery supplier envelope and swelling qualification"
+  ]
+}

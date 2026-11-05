@@ -1,0 +1,10 @@
+from pathlib import Path
+import FreeCAD as App, FreeCADGui as Gui, json
+p=Path(__file__).resolve().parent
+d=App.openDocument(str(p/'ThumbArc_ID_MD_R2.FCStd'))
+for o in d.Objects:
+ if hasattr(o,'ViewObject'):o.ViewObject.Visibility=False
+for m in json.loads((p/'metadata.json').read_text()):
+ o=d.getObject(m['name']);o.ViewObject.ShapeColor=tuple(m['color']);o.ViewObject.DisplayMode='Flat Lines' if m['group']=='SOURCE_PCB' else 'Flat Lines'
+ o.ViewObject.LineColor=tuple(m['color']);o.ViewObject.Visibility=m['group']=='ID_PROPOSED'
+Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll()

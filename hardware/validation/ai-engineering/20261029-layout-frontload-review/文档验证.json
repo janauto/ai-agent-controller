@@ -1,0 +1,124 @@
+{
+  "local_links": [
+    {
+      "file": "hardware/validation/ai-engineering/20261029-layout-frontload-review/PCB-Layout前置判断.md",
+      "target": "../../../README.md",
+      "exists": true
+    },
+    {
+      "file": "hardware/validation/ai-engineering/20261029-layout-frontload-review/PCB-Layout前置判断.md",
+      "target": "../20261029-readable-schematic/final-verified.json",
+      "exists": true
+    },
+    {
+      "file": "hardware/validation/ai-engineering/20261029-layout-frontload-review/PCB-Layout前置判断.md",
+      "target": "../20261029-controller-reacceptance/复验报告.md",
+      "exists": true
+    },
+    {
+      "file": "hardware/validation/ai-engineering/20261029-layout-frontload-review/任务归档.md",
+      "target": "输入校验.json",
+      "exists": true
+    },
+    {
+      "file": "hardware/validation/ai-engineering/20261029-layout-frontload-review/任务归档.md",
+      "target": "PCB-Layout前置判断.md",
+      "exists": true
+    },
+    {
+      "file": "hardware/validation/ai-engineering/20261029-layout-frontload-review/任务归档.md",
+      "target": "文档验证.json",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../AGENTS.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "templates/任务归档.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "templates/失败记录.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "07-持续更新与同步规则.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261028-easyeda-poc/工程记录.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261028-easyeda-poc/原理图工作/官方资料与校验清单.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261028-easyeda-poc/PCB准入核验/PCB%20Layout准入核验报告.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/README.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "08-GPT原理图与PCB准入.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261029-controller-closeout/操作记录.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261029-controller-closeout/失败与修复.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261029-controller-reacceptance/复验报告.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261029-readable-schematic/排版与画幅验收.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "项目档案/20261029-全程归档规则/归档记录.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261029-layout-frontload-review/PCB-Layout前置判断.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261029-layout-frontload-review/任务归档.md",
+      "exists": true
+    },
+    {
+      "file": "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+      "target": "../../hardware/validation/ai-engineering/20261029-layout-frontload-review/PCB-Layout前置判断.md",
+      "exists": true
+    }
+  ],
+  "input_hashes_unchanged": true,
+  "cad_modified": false,
+  "live_recheck": false,
+  "archive_status": "pending_existing_lock",
+  "checked_at": "2026-10-29T11:14:25.118227+08:00"
+}

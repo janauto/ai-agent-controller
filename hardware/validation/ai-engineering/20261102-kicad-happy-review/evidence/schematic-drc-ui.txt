@@ -1,0 +1,165 @@
+Browser tab: 1109124245, Title: "AI控制器v0.1 | P2.02当前原理图-R5-库警告待清 | 嘉立创EDA(专业版) - V4.1.78", URL: "https://pro.lceda.cn/editor#id=fcdb968b44ed42aea16e526ed94a0932,tab=*84f6d612d3f054de@fcdb968b44ed42aea16e526ed94a0932|*502319e8b5256f52@fcdb968b44ed42aea16e526ed94a0932".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 1341-1348, 1350-1375, 1377-1382, 1384-1389, 1391-1396, 1398-1403, 1405-1410, 1412-1417, 1419-1424, 1426-1431, 1433-1438, 1440-1445, 1447-1452, 1454-1465, 1467-1472, 1474, 1510-1524, 1546-1572
++					1546 text 名称
++					1547 text field (disabled) P2
++					1548 text 图纸
++					1549 text field Sheet-Symbol_A0
++					1550 text ···
++					1551 text 边框
++					1552 container
++						1553 checkbox (settable, integer) Description: ✔, Value: 1
++						1554 text ✔
++					1555 text 显示
++					1556 text 明细表位置
++					1557 container
++						1558 text 右下
++					1559 text 尺寸
++					1560 container
++						1561 text A0
++					1562 text 图纸宽度 图纸高度
++					1563 text field (settable) 1187.704mm
++					1564 text field (settable) 839.216mm
++					1565 text 分区起点
++					1566 container
++						1567 text 左上
++					1568 text X轴分区数量
++					1569 text field (settable) 6
++					1570 text Y轴分区数量
++					1571 text field (settable) 4
++					1572 text 刃带宽
++					1573 text field (settable) 2.54mm
++					1574 text 颜色
++					1575 container
++						1576 text field
++						1577 text field #A00000(默认)
++					1578 text 明细表
++					1579 container
++						1580 checkbox (settable, integer) Description: ✔, Value: 1
++						1581 text ✔
++					1582 text 显示
++					1583 container
++						1584 checkbox (settable, integer) Value: 0, ID: sch_property_panel@Create Date
++					1585 text @创建日期
++					1586 container
++						1587 checkbox (settable, integer) Description: ✔, Value: 1
++						1588 text ✔
++					1589 text field (disabled) 2026-10-30
++					1590 container
++						1591 checkbox (settable, integer) Value: 0, ID: sch_property_panel@Schematic Name
++					1592 text @原理图名称
++					1593 container
++						1594 checkbox (settable, integer) Description: ✔, Value: 1
++						1595 text ✔
++					1596 text field (disabled) 02当前原理图-R5-库警告待清
++					1597 container
++						1598 checkbox (settable, integer) Value: 0, ID: sch_property_panel@Page Name
++					1599 text @图页名称
++					1600 container
++						1601 checkbox (settable, integer) Description: ✔, Value: 1
++						1602 text ✔
++					1603 text field (disabled) P2
++					1604 container
++						1605 checkbox (settable, integer) Value: 0, ID: sch_property_panel@Page Count
++					1606 text @图页总数
++					1607 container
++						1608 checkbox (settable, integer) Description: ✔, Value: 1
++						1609 text ✔
++					1610 text field (disabled) 2
++					1611 container
++						1612 checkbox (settable, integer) Value: 0, ID: sch_property_panel@Page No
++					1613 text @图页编号
++					1614 container
++						1615 checkbox (settable, integer) Description: ✔, Value: 1
++						1616 text ✔
++					1617 text field (disabled) 2
++					1618 container
++						1619 checkbox (settable, integer) Value: 0, ID: sch_property_panel@Project Name
++					1620 text @工程名称
++					1621 container
++						1622 checkbox (settable, integer) Description: ✔, Value: 1
++						1623 text ✔
++					1624 text field (disabled) AI控制器v0.1
++					1625 container
++						1626 checkbox (settable, integer) Value: 0, ID: sch_property_panel@Update Date
++					1627 text @更新日期
++					1628 container
++						1629 checkbox (settable, integer) Description: ✔, Value: 1
++						1630 text ✔
++					1631 text field (disabled) 2026-11-01
++					1632 container
++						1633 checkbox (settable, integer) Value: 0, ID: sch_property_panelVersion
++					1634 text 版本
++					1635 container
++						1636 checkbox (settable, integer) Description: ✔, Value: 1
++						1637 text ✔
++					1638 text field (settable) V1.0
++					1639 container
++						1640 checkbox (settable, integer) Value: 0, ID: sch_property_panelCompany
++					1641 text 公司
++					1642 container
++						1643 checkbox (settable, integer) Description: ✔, Value: 1
++						1644 text ✔
++					1645 text field (settable) 嘉立创EDA
++					1646 container
++						1647 checkbox (settable, integer) Value: 0, ID: sch_property_panelDrawed
++					1648 text 绘制
++					1649 container
++						1650 checkbox (settable, integer) Description: ✔, Value: 1
++						1651 text ✔
++					1652 text field (settable)
++					1653 container
++						1654 checkbox (settable, integer) Value: 0, ID: sch_property_panelPart Number
++					1655 text 料号
++					1656 container
++						1657 checkbox (settable, integer) Description: ✔, Value: 1
++						1658 text ✔
++					1659 text field (settable)
++					1660 container
++						1661 checkbox (settable, integer) Value: 0, ID: sch_property_panelDescription
++					1662 text 描述
++					1663 container
++						1664 checkbox (settable, integer) 0
++					1665 text field (settable)
++					1666 container
++						1667 checkbox (settable, integer) Value: 0, ID: sch_property_panelReviewed
++					1668 text 审阅
++					1669 container
++						1670 checkbox (settable, integer) Description: ✔, Value: 1
++						1671 text ✔
++					1672 text field (settable)
++					1673 container
++						1674 checkbox (settable, integer) Value: 0, ID: sch_property_panelPage Size
++					1675 text 图页尺寸
++					1676 container
++						1677 checkbox (settable, integer) Description: ✔, Value: 1
++						1678 text ✔
++					1679 text field (settable) A0
++						1680 text 2026-11-02 10:01:10 [ 信息 ] :  开始设计规则检查。 2026-11-02 10:01:10 [ 警告 ] :  元件的属性与供应商编号不匹配。，建议使用器件标准化: 
++						1681 text U4($1I5)
++						1682 text ,
++						1683 text U5($1I6)
++						1684 text ,
++						1685 text U6($1I7)
++						1686 text ,
++						1687 text D1($1I170)
++						1688 text ,
++						1689 text U8($1I172)
++						1690 text ,
++						1691 text SW1($1I211)
++						1692 text ,
++						1693 text SW2($1I212)
++						1694 text ,
++						1695 text SW3($1I213)
++						1696 text ,
++						1697 text SW4($1I214)
++						1698 text ,
++						1699 text SW5($1I215)
++						1700 text ,
++						1701 text SW6($1I216)
++						1702 text ,
++						1703 text SW7($1I217)
++						1704 text ,
++						1705 text U10($2I26)
++						1706 text 2026-11-02 10:01:10 [ 信息 ] :  完成设计规则检查。 致命错误： 0, 错误：0，警告：1，信息：0。
+The focused UI element is 1526 button 检查DRC

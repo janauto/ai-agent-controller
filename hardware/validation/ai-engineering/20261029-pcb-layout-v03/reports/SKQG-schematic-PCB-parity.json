@@ -1,0 +1,135 @@
+{
+  "time": "2026-10-30T04:06:43.328973+08:00",
+  "component_count": 56,
+  "pcb_pad_count": 255,
+  "pcb_pad_net_and_pose_parity": true,
+  "other_49_pad_geometries_unchanged": true,
+  "schematic_pin_count": 244,
+  "schematic_pin_properties_unchanged": true,
+  "switches": [
+    {
+      "ref": "SW1",
+      "footprint": "1b8e367c1bf5a038",
+      "pad_nets": {
+        "1": "KEY_LEFT",
+        "3": "GND",
+        "2": "KEY_LEFT",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW2",
+      "footprint": "1b8e367c1bf5a038",
+      "pad_nets": {
+        "1": "KEY_RIGHT",
+        "3": "GND",
+        "2": "KEY_RIGHT",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW3",
+      "footprint": "00f8e6ff3db5d4dc",
+      "pad_nets": {
+        "1": "KEY_VOICE",
+        "2": "KEY_VOICE",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW4",
+      "footprint": "00f8e6ff3db5d4dc",
+      "pad_nets": {
+        "1": "KEY_DRAW",
+        "2": "KEY_DRAW",
+        "3": "GND",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW5",
+      "footprint": "1b8e367c1bf5a038",
+      "pad_nets": {
+        "1": "BAT_NTC",
+        "3": "GND",
+        "2": "BAT_NTC",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW6",
+      "footprint": "1b8e367c1bf5a038",
+      "pad_nets": {
+        "1": "BOOT_N",
+        "3": "GND",
+        "2": "BOOT_N",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW7",
+      "footprint": "1b8e367c1bf5a038",
+      "pad_nets": {
+        "1": "MCU_EN",
+        "3": "GND",
+        "2": "MCU_EN",
+        "4": "GND"
+      }
+    }
+  ],
+  "pcb_drc": {
+    "Connection Error": 154
+  },
+  "schematic_drc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "27e06979d061f6e8",
+          "sheet": "f23f330afa40ba2e",
+          "name": "U8($1I172)"
+        },
+        {
+          "primitiveId": "02adfc9594bbbbfb",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW1($1I211)"
+        },
+        {
+          "primitiveId": "42e13f8b4cfba813",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW2($1I212)"
+        },
+        {
+          "primitiveId": "5232633a34cc1d8f",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW3($1I213)"
+        },
+        {
+          "primitiveId": "396f16887ebf81ce",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW4($1I214)"
+        },
+        {
+          "primitiveId": "ab914ca4c4f2c078",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW5($1I215)"
+        },
+        {
+          "primitiveId": "51baa295fd3e7872",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW6($1I216)"
+        },
+        {
+          "primitiveId": "809ede46139f2faa",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW7($1I217)"
+        }
+      ]
+    }
+  ],
+  "schematic_full_drc_passed": false,
+  "limited_checks_passed": true,
+  "manufacturing_release": false
+}

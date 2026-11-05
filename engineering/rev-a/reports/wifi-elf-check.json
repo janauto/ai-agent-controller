@@ -1,0 +1,20 @@
+{
+  "status": "WIFI_TLS_SETTINGS_LINKED_ELF_PASS",
+  "elf": "/Users/linxiansheng/.cache/ai-key-rev-a/build/aikey_rev_a.elf",
+  "elf_sha256": "212acc181d576f9ef0fe090d9a1432354f71b559db36fa9aa58fc07b81a784d4",
+  "linked_symbols": [
+    "ak_wifi_audio_init",
+    "ak_wifi_audio_context",
+    "ak_wifi_audio_push",
+    "ak_audio_frame",
+    "ak_audio_ack",
+    "esp_wifi_connect",
+    "esp_tls_conn_new_sync",
+    "mbedtls_ssl_conf_psk",
+    "ak_settings_process",
+    "ak_settings_load",
+    "ak_ble_forget_bonds"
+  ],
+  "sdkconfig_sha256": "c2cac3203c5c04b5dd6ace4ae02b538477990947b95e328a199d206196a0dde4",
+  "scope": "Real Xtensa build/link and selected SDK capabilities; no radio connection, actual NVS write, microphone or physical pairing executed."
+}

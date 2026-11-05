@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');return {info:await eda.dmt_Schematic.getSchematicInfo("8c90aa102fb101ba"),boards:await eda.dmt_Board.getAllBoardsInfo()};

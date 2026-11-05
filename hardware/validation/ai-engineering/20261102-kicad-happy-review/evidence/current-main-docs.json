@@ -1,0 +1,497 @@
+[
+  {
+    "type": "DEVICE",
+    "uuid": "15263f82d041e2d9",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "284f29361b596b67",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "2742e958380082b9",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "ef7155001de7efc8",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "b13173407fc1c460",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "c8aae4aeafbb10c8",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "c9fcba279c9f028b",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "e4143126600d8147",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "c32fe152393b4ba3",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "f3c29de4f1df6618",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "d2a00e263f6d2f7e",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "2ed43398cd44452a",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "743d5858d076af35",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "ec5ec0bf09dd549b",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "0744b712c9ddffdc",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "febe7b5ad3dd760b",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "25e0f91a3e64d9b2",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "b519fc346687d3ac",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "3a6fa08304cb193d",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "399ee4969ee2ae42",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "18028545b74a2f35",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "8e21077f872d2db6",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "7676981e354b2bf1",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "6c565b3ed53bd28a",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "3aa5665af4d71508",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "90bccf5ece55436c",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "209e0ef5524846de",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "d38aa5ed0570e211",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "85dfad3e1cad8b93",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "7e2b0470c31991be",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "5dea47c56dc1b5aa",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "b16af7163111406f",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "814b10e0be0b0ae0",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "6719386638299da4",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "93af4b4d0bd68806",
+    "records": 2
+  },
+  {
+    "type": "DEVICE",
+    "uuid": "036ddf8820da6804",
+    "records": 2
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "800e0a856d31de52",
+    "records": 23
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "5a97c55dd2d6becd",
+    "records": 23
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "359d90eed4d3fa87",
+    "records": 22
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "c91b197a59b86c93",
+    "records": 22
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "ced002fbab3abab3",
+    "records": 22
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "4b3487f02b60879a",
+    "records": 21
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "d8938a9cae6c8b3c",
+    "records": 20
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "e3ec3579f3582f36",
+    "records": 88
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "69d11a113de82c64",
+    "records": 35
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "eb3d07c8bb2e49ff",
+    "records": 28
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "ecc8cf3c6535a30c",
+    "records": 21
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "20d0c7d321c97b89",
+    "records": 18
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "e8a08171f5a21a6d",
+    "records": 18
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "a832219b0855ebf0",
+    "records": 18
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "33de27edc9caf705",
+    "records": 18
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "19a3e43bc0580a1b",
+    "records": 18
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "1a21d93227ff31b2",
+    "records": 36
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "12cc0f6ff60ed269",
+    "records": 215
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "b10980ccc83be551",
+    "records": 80
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "f174d64ecbd8722d",
+    "records": 38
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "2b598d212418e4e3",
+    "records": 95
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "ec35b5adb98d288f",
+    "records": 50
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "c9be742e050429b9",
+    "records": 60
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "e633c4ea5d604078",
+    "records": 63
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "e0ba2bd120d799df",
+    "records": 62
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "cab66c3bd7608cda",
+    "records": 23
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "8ccad080a9cefc49",
+    "records": 24
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "d4a980774a33ad14",
+    "records": 19
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "0d40a0f0edaaac0b",
+    "records": 19
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "450b2cba301bad40",
+    "records": 18
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "9a0f2b907a0ee9c9",
+    "records": 18
+  },
+  {
+    "type": "SYMBOL",
+    "uuid": "bd2043c80d13897b",
+    "records": 39
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "6a606625911df720",
+    "records": 68
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "de6f81dcf7b5714b",
+    "records": 46
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "1614a89380853d40",
+    "records": 48
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "145883715a3a5ce3",
+    "records": 65
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "f608a6318bf9825c",
+    "records": 47
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "3f8729a778148053",
+    "records": 95
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "24d4ae8facf91e57",
+    "records": 45
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "39458653f716ed64",
+    "records": 43
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "500954ce9d2c7738",
+    "records": 40
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "8daf9ebbd141117f",
+    "records": 45
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "1b8e367c1bf5a038",
+    "records": 65
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "89e54ab0c306cde0",
+    "records": 157
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "11a95e7bf310ca85",
+    "records": 70
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "e1e99c4bf48ac88e",
+    "records": 60
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "1ffe26dbb9a179e5",
+    "records": 92
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "dcaef99926b915ab",
+    "records": 75
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "8a56f9ba59db6df1",
+    "records": 81
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "585aaa85e41104e5",
+    "records": 83
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "18b9400c0e71ad83",
+    "records": 54
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "85f9914adad26bc7",
+    "records": 61
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "bf623448d19a8750",
+    "records": 46
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "652f1b3324a3593a",
+    "records": 50
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "2fb167db39f5d5b9",
+    "records": 50
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "cbc2853ae7812d3d",
+    "records": 58
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "f64a6776405cfc8d",
+    "records": 65
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "3bca0d0f941af0e8",
+    "records": 60
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "f18d8e49085f107b",
+    "records": 52
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "65898718f6a8dc27",
+    "records": 95
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "a3c1169f77241583",
+    "records": 58
+  },
+  {
+    "type": "FOOTPRINT",
+    "uuid": "afeef54db7f8a699",
+    "records": 72
+  },
+  {
+    "type": "PCB",
+    "uuid": "fee77b071a08564b",
+    "records": 2263
+  }
+]

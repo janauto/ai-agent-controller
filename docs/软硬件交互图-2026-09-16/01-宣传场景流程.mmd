@@ -1,0 +1,24 @@
+flowchart LR
+    T["AI Agent 控制器<br/>圈出来、说一句<br/>你点头它才改"]
+    S1["① 拿起就是鼠标<br/>转手腕移光标<br/>L 左键 · R 右键"]
+    S2["② 按住背键画个圈<br/>圈出有问题的按钮"]
+    S3["③ 按住扳机说一句<br/>“改成蓝色，和上面对齐”"]
+    S4["④ 松开先核对文字<br/>点「确认发送」"]
+    S5["⑤ 轻拨手腕看前后<br/>只是预览，还没改"]
+    S6["⑥ 再点「确认应用」<br/>改好了，可撤销"]
+    R["随时反悔：按 R<br/>立刻回到普通鼠标<br/>（第②到⑤步可用）"]
+    T --> S1
+    T -.-|"安全出口"| R
+    S1 --> S2
+    S2 --> S3
+    S3 --> S4
+    S4 ==>|"关卡一"| S5
+    S5 ==>|"关卡二"| S6
+    classDef title fill:#1F2A37,stroke:#1F2A37,color:#FFFFFF
+    classDef step fill:#E3F4E8,stroke:#2E8B57,color:#1B4D32
+    classDef gate fill:#FFF6E0,stroke:#D98A1C,color:#6B4410
+    classDef safe fill:#FDECEA,stroke:#C0392B,color:#7B241C,stroke-dasharray:5 3
+    class T title
+    class S1,S2,S3 step
+    class S4,S5,S6 gate
+    class R safe

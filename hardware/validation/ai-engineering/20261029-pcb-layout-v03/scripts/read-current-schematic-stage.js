@@ -1,0 +1,1 @@
+if(identity.documentType!==1)throw Error('Not schematic');const parts=[];for(const c of await eda.sch_PrimitiveComponent.getAll())if(c.getState_Designator())parts.push({component:c,pins:await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(c.getState_PrimitiveId())});return {identity,parts,source:await eda.sys_FileManager.getDocumentSource()};

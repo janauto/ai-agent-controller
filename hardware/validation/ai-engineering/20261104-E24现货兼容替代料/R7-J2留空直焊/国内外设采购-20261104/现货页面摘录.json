@@ -1,0 +1,187 @@
+{
+  "sp": {
+    "gdWarehouseStockNumber": 125,
+    "productRecord": {
+      "theRatio": 5,
+      "productArrange": "托盘",
+      "productModel": "1510-8Ω1W-2P1.25",
+      "stockNumber": 125,
+      "encapsulationModel": "-",
+      "hasStockNow": "yes",
+      "productCycle": "normal",
+      "smtLabel": "SMT扩展库",
+      "isDisplayUsableTransitNum": true,
+      "remark": "",
+      "productUnit": "个",
+      "luceneBreviaryImageUrls": "https://alimg.szlcsc.com/upload/public/product/breviary/20250705/F2253F3B8F836531DE0D1E5D0B52DC4E.jpg<$>https://alimg.szlcsc.com/upload/public/product/breviary/20250705/D1054E8DB376A6BD56FBE11F4A4EFE93.jpg<$>https://alimg.szlcsc.com/upload/public/product/breviary/20250705/2CF3A29C57C88BE10FCF1C63BAEBF67F.jpg",
+      "productMinEncapsulationUnit": "托盘",
+      "productName": "塑胶喇叭",
+      "returnCouponDesc": [],
+      "productGradePlateId": "18771",
+      "isShowQuotedPriceBtn": false,
+      "isOldBatchClearance": false,
+      "validStockNumber": 25,
+      "fileTypeVOList": [
+        {
+          "detailVOList": [
+            {
+              "fileName": "XHXDZ-1510塑胶-8Ω1W-1.25端子.pdf",
+              "fileUrl": "/upload/public/pdf/source/20250627/0E699A5E16522C8CE61102C51F76440C.pdf"
+            }
+          ],
+          "fileType": "pdf_property"
+        },
+        {
+          "detailVOList": [
+            {
+              "fileName": "喇叭扬声器_RoHS认证(中文版)_XHXDZ(兴华鑫).pdf",
+              "fileUrl": "/upload/public/pdf/source/20250711/D54260BE2A86457AF53760C7FD7465BE.pdf"
+            }
+          ],
+          "fileType": "certification_data_property"
+        }
+      ],
+      "isEnvironment": true,
+      "isReturnCoupon": false,
+      "productType": "扬声器/喇叭",
+      "encaptionPrice": 156.4,
+      "minBuyNumber": 1,
+      "minWholeNumber": 1000,
+      "saleRuleGroupId": 1,
+      "convesionRatio": 5,
+      "productId": "51674953",
+      "productGradePlateName": "XHXDZ(兴华鑫)",
+      "eccnCode": "-",
+      "productWeight": 0.0008,
+      "usableTransitNum": 0,
+      "isDisplay": true,
+      "pdfDESProductId": "BFB4194AA0910CEDA839FCA3106068F3",
+      "productCode": "C49246984",
+      "breviaryImageUrl": "https://alimg.szlcsc.com/upload/public/product/breviary/20250705/F2253F3B8F836531DE0D1E5D0B52DC4E.jpg",
+      "isShowPrice": true,
+      "productMinEncapsulationNumber": 200,
+      "inEdaWhiteList": false,
+      "productStockStatus": "yes",
+      "productUnsealVendition": "yes"
+    }
+  },
+  "sw": {
+    "gdWarehouseStockNumber": 960,
+    "productRecord": {
+      "theRatio": 5,
+      "productArrange": "袋装",
+      "productModel": "SKHLAJA010",
+      "stockNumber": 961,
+      "encapsulationModel": "插件,6x3.5mm",
+      "hasStockNow": "yes",
+      "productCycle": "normal",
+      "smtLabel": "SMT扩展库",
+      "remark": "特性：长寿命。防水。防尘。工作温度范围:-40°C 至 +90°C 或 -20°C 至 +70°C 或 -40°C 至 +85°C",
+      "productUnit": "个",
+      "luceneBreviaryImageUrls": "https://alimg.szlcsc.com/upload/public/product/breviary/20230109/816ADCB747D7E63EBA50B26829720108.jpg<$>https://alimg.szlcsc.com/upload/public/product/breviary/20230109/3086AC2395E4EAFE5BD62758DE8D75AF.jpg<$>https://alimg.szlcsc.com/upload/public/product/breviary/20230109/562B6B7AB76FD69CECC630A3D3730957.jpg<$>https://alimg.szlcsc.com/upload/public/brand/product/certificate/20221230/48C81E7595DE4712961B1D39B48FB463.png",
+      "productMinEncapsulationUnit": "袋",
+      "productName": "6*3.5*4.3mm 直插 轻触开关",
+      "returnCouponDesc": [],
+      "productGradePlateId": "967",
+      "isShowQuotedPriceBtn": false,
+      "validStockNumber": 192,
+      "fileTypeVOList": [
+        {
+          "detailVOList": [
+            {
+              "fileName": "ALPSALPINE(阿尔卑斯阿尔派)轻触开关规格书",
+              "fileUrl": "/upload/public/pdf/source/20180731/C262419_EDC056EE50534EE2C2976A45336775A8.pdf"
+            }
+          ],
+          "fileType": "pdf_property"
+        }
+      ],
+      "isEnvironment": true,
+      "isReturnCoupon": false,
+      "productType": "轻触开关",
+      "encaptionPrice": 830,
+      "minBuyNumber": 1,
+      "minWholeNumber": 1000,
+      "saleRuleGroupId": 1,
+      "convesionRatio": 5,
+      "productId": "253821",
+      "productGradePlateName": "ALPSALPINE(阿尔卑斯阿尔派)",
+      "eccnCode": "EAR99",
+      "productWeight": 0.00018,
+      "usableTransitNum": 0,
+      "isDisplay": true,
+      "pdfDESProductId": "718D28B644F75AEF296C67311B688FC3",
+      "productCode": "C262419",
+      "breviaryImageUrl": "https://alimg.szlcsc.com/upload/public/product/breviary/20230109/816ADCB747D7E63EBA50B26829720108.jpg",
+      "isShowPrice": true,
+      "productMinEncapsulationNumber": 1000,
+      "inEdaWhiteList": false,
+      "productStockStatus": "yes",
+      "productUnsealVendition": "yes"
+    }
+  },
+  "mot": {
+    "gdWarehouseStockNumber": 1039,
+    "productRecord": {
+      "theRatio": 1,
+      "productArrange": "托盘",
+      "productModel": "LD0832AA-0099F",
+      "stockNumber": 1039,
+      "encapsulationModel": "-",
+      "hasStockNow": "yes",
+      "productCycle": "normal",
+      "smtLabel": "SMT扩展库",
+      "isDisplayUsableTransitNum": true,
+      "remark": "Z axis，振动量=1.0Grms Min, 额定频率=235±10Hz；适用于智能手机、智能手表等带屏电子产品的触控反馈",
+      "productUnit": "个",
+      "luceneBreviaryImageUrls": "https://alimg.szlcsc.com/upload/public/product/breviary/20230105/EBB5CF68346D844D1412E3C91991B71A.jpg<$>https://alimg.szlcsc.com/upload/public/product/breviary/20230105/D99A11D5B74F742B1F277F2E9BEAA95D.jpg<$>https://alimg.szlcsc.com/upload/public/product/breviary/20230105/6E3A0332EDC35D5C91385AAB48451213.jpg<$>https://alimg.szlcsc.com/upload/public/brand/product/certificate/20250102/27006BC77F423EC2EEF6F271541DF6D4.png",
+      "productMinEncapsulationUnit": "托盘",
+      "productName": "线性0832 振动马达",
+      "returnCouponDesc": [],
+      "productGradePlateId": "12535",
+      "isShowQuotedPriceBtn": false,
+      "validStockNumber": 1039,
+      "fileTypeVOList": [
+        {
+          "detailVOList": [
+            {
+              "fileName": "wj1783556.pdf",
+              "fileUrl": "/upload/public/pdf/source/20251110/2627BA765EFF7DF29B00598E71ABB629.pdf"
+            }
+          ],
+          "fileType": "pdf_property"
+        },
+        {
+          "detailVOList": [
+            {
+              "fileName": "线性马达出厂检验报告_LEADER(立得).pdf",
+              "fileUrl": "/upload/public/pdf/source/20251211/161725373D6F32EB2933542241FC91F1.pdf"
+            }
+          ],
+          "fileType": "industry_information"
+        }
+      ],
+      "isEnvironment": true,
+      "isReturnCoupon": false,
+      "productType": "振动马达",
+      "encaptionPrice": 395,
+      "minBuyNumber": 1,
+      "minWholeNumber": 1000,
+      "saleRuleGroupId": 1,
+      "convesionRatio": 1,
+      "productId": "2776655",
+      "productGradePlateName": "LEADER(立得)",
+      "productWeight": 0.001281,
+      "usableTransitNum": 0,
+      "isDisplay": true,
+      "pdfDESProductId": "D4E53B15D8A6C4C562C20E132BF121C8",
+      "productCode": "C2682305",
+      "breviaryImageUrl": "https://alimg.szlcsc.com/upload/public/product/breviary/20230105/EBB5CF68346D844D1412E3C91991B71A.jpg",
+      "isShowPrice": true,
+      "productMinEncapsulationNumber": 100,
+      "inEdaWhiteList": false,
+      "productStockStatus": "yes",
+      "productUnsealVendition": "yes"
+    }
+  }
+}

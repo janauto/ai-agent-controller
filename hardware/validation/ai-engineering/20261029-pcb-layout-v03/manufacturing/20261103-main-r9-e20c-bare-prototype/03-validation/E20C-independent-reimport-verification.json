@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "source_project": "bc7a57808c7f42a395cfb9b79722e494",
+  "independent_project": "99387c22eda1480dbc72a11b2276c97f",
+  "main_drc": [],
+  "schematic_drc": [],
+  "component_count": 65,
+  "system_components": 73,
+  "physical_pads": 269,
+  "all_main_component_pose_mpn_supplier_footprint_uuid_equal": true,
+  "all_physical_pad_fields_equal": true,
+  "rules_unchanged": true,
+  "schematic_pin_nets_scope_and_procurement_equal": true,
+  "offboard_catalog_remap": {
+    "refs": [
+      "SW3",
+      "SW4"
+    ],
+    "from": "c0f1b40a5d830827",
+    "to": "13ce094341c5e3a5",
+    "all_geometry_equal": true
+  },
+  "actual_save_close_reopen_verified": true,
+  "native_instance_provenance": "Original META.source retained; imported instance geometry remains unchanged and embedded. Do not interpret project UUID retention as rewritten global catalog.",
+  "document_export_scope_caveat": "getDocumentFile exported one schematic page; imported P1 and P2 separately, native copied P2 after loading its editor, associated main board; full project export required for bundled delivery."
+}

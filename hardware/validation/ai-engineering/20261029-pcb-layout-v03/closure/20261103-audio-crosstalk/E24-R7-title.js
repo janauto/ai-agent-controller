@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.tabId!=='fee77b071a08564b@584e735356994bad95ca9e4e224750d0')throw Error('wrong');const name='01-E24-R7电池直焊-候选勿打板';return{id,name,changed:await eda.dmt_Pcb.modifyPcbName(id.uuid,name)};

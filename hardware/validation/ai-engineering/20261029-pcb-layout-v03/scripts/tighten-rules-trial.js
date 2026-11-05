@@ -1,0 +1,10 @@
+if(identity.uuid!=='183eade16289b6d5')throw Error('Wrong trial PCB');
+const before=await eda.pcb_Drc.getCurrentRuleConfiguration();
+const config=JSON.parse(JSON.stringify(before.config));
+const spacing=config.Spacing['Safe Spacing'].copperThickness1oz;
+if(!spacing.isSetDefault||spacing.unit!=='mm'||spacing.row[0]!=='Track'||spacing.column[0]!=='Track')throw Error('Unexpected rule schema');
+spacing.tables['1'].content[0][0]=0.15200122;
+const tr=config.Physics.Track.copperThickness1oz.form.data['1'];tr.minValue=0.15200122;tr.defaultValue=0.16;
+const via=config.Physics['Via Size'].viaSize.form;via.viaOuterdiameterDefault=.6;via.viaInnerdiameterDefault=.3;
+const edge=spacing.row.indexOf('Board Outline');if(edge<0)throw Error('Missing board edge rule');for(let i=0;i<spacing.tables['1'].content[edge].length;i++)spacing.tables['1'].content[edge][i]=Math.max(.3,spacing.tables['1'].content[edge][i]);
+if(!await eda.pcb_Drc.overwriteCurrentRuleConfiguration(config))throw Error('Rules update failed');if(!await eda.pcb_Document.save())throw Error('Save failed');return {identity,before,expected:config};

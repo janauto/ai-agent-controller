@@ -1,0 +1,177 @@
+{
+  "before.json": {
+    "bytes": 1456425,
+    "sha256": "8f8f8330aed0d4ca6596ddbd249725d16ede565628a61ae09b9dea9b6f7703f1",
+    "mtime": "2026-10-29T23:26:14.205106+08:00"
+  },
+  "before-screen.json": {
+    "bytes": 656136,
+    "sha256": "322cfc269c4b1367987bd96a6a6ed75260457a9127cb45c1c511dc6fa663fbee",
+    "mtime": "2026-10-29T23:27:51.043640+08:00"
+  },
+  "CL10A225KA8NNNC-特性曲线.pdf": {
+    "bytes": 46699,
+    "sha256": "1297ba8f6e28932928eb8abfef6022ead988418cffdbfb6baead03f18d84e343",
+    "mtime": "2026-10-29T23:21:48.740646+08:00"
+  },
+  "exported-project.json": {
+    "bytes": 841786,
+    "sha256": "6dc1c46a647481953cc119133aca2c4f5abd881c8271c9076b7fa3d01b69be15",
+    "mtime": "2026-10-29T23:35:22.073462+08:00"
+  },
+  "verified.json": {
+    "bytes": 1455241,
+    "sha256": "b1694df7d738acb23ab88186a32246cc77aa6c32957b131ec9bfb3f508756374",
+    "mtime": "2026-10-29T23:30:45.518383+08:00"
+  },
+  "reopen.js": {
+    "bytes": 170,
+    "sha256": "aff7462f4a465fb0c2f5354124873ed7ec6d667b06b524b75a6f02318f9e0de9",
+    "mtime": "2026-10-29T23:31:39.326409+08:00"
+  },
+  "修改后-重开画布.png": {
+    "bytes": 536501,
+    "sha256": "6e32fcc0ff6151859324be8c77301501f99eeae4a687051e5b64adece945fb9e",
+    "mtime": "2026-10-29T23:34:57.109420+08:00"
+  },
+  "export-project.js": {
+    "bytes": 316,
+    "sha256": "c35ad13576930a6d0ef1a91f480531623eb53f38aeb06dbf7611bfc919c5b943",
+    "mtime": "2026-10-29T23:35:19.835464+08:00"
+  },
+  "修改前-画布.png": {
+    "bytes": 492000,
+    "sha256": "e9ea52cbfb5e87728f028b5ad476fc1fc2b06caa1a07c0095c533d401fe4ff68",
+    "mtime": "2026-10-29T23:30:17.800868+08:00"
+  },
+  "failed-reopened-verified.json": {
+    "bytes": 129,
+    "sha256": "e290787532cccb5da3ea5629ddaaac17474ecf80375bffc12e78115f52ba4161",
+    "mtime": "2026-10-29T23:32:03.972369+08:00"
+  },
+  "after-detail-screen.json": {
+    "bytes": 509140,
+    "sha256": "03b611308ad0cca2d42ea2d8eb065f1681366db6e817b3b457bcfa7c8bff4d28",
+    "mtime": "2026-10-29T23:35:20.228546+08:00"
+  },
+  "reopened-verified.json": {
+    "bytes": 1455241,
+    "sha256": "27c95ece7967b7acd11bf922ed961b14d218da77b4a4bdbf42e887b7314a22bf",
+    "mtime": "2026-10-29T23:34:45.668582+08:00"
+  },
+  "verify-readonly.js": {
+    "bytes": 521,
+    "sha256": "15154448320bcb4a0d5c3d1c273094fd1462295fcabb3ccb2060bd70ea919b5a",
+    "mtime": "2026-10-29T23:34:44.791873+08:00"
+  },
+  "verification-summary.json": {
+    "bytes": 1484,
+    "sha256": "a9b1106edd756f02f7c639e1a4ed1d4862660d276b98f1ffe7d00e03fa04fd47",
+    "mtime": "2026-10-29T23:37:20.146773+08:00"
+  },
+  "任务归档.md": {
+    "bytes": 5481,
+    "sha256": "774fb54b79dad87d4b764c1d102aefbea3ea1f799cfc33040d114f37fef9715d",
+    "mtime": "2026-10-29T23:37:20.147912+08:00"
+  },
+  "request.py": {
+    "bytes": 1256,
+    "sha256": "ebfe1ad48736076854e7990aaea5e3640e79309537ff8bb78c6562c506bfd6f6",
+    "mtime": "2026-10-29T23:34:44.762851+08:00"
+  },
+  "GRM188R61E475KE11D.pdf": {
+    "bytes": 4426361,
+    "sha256": "f7d46ecff4291a82e843c992a3174cc7c098187400e7c4f4dbe5850dad120ce5",
+    "mtime": "2026-10-29T23:24:45.307383+08:00"
+  },
+  "finalize.py": {
+    "bytes": 3869,
+    "sha256": "43de2529142db3b31d7edffaf3be3a5f0773e69fad7032d0dd4c7a3e2d2fd914",
+    "mtime": "2026-10-29T23:37:19.596996+08:00"
+  },
+  "failed-after-screen.json": {
+    "bytes": 129,
+    "sha256": "226576c8e75128f76fc2f992ea19ed3970061b20e24e36ea48792903f1c5a2b9",
+    "mtime": "2026-10-29T23:32:04.073664+08:00"
+  },
+  "修改前-P1.esch": {
+    "bytes": 1110937,
+    "sha256": "a6cf40e5ba08dc185ff01512256e62174c47ee09e7826d525b36070e2b78068b",
+    "mtime": "2026-10-29T23:26:47.829989+08:00"
+  },
+  "after.json": {
+    "bytes": 1456840,
+    "sha256": "96b84cfe7a58e93da4f454ea93e00b3fecfc9380df06e9a6e8a7a2da79fbd486",
+    "mtime": "2026-10-29T23:30:17.694572+08:00"
+  },
+  "screenshot.js": {
+    "bytes": 225,
+    "sha256": "70e4f45253a9cceb2ddd693cd8e07061a0f678172286cc1a0abdce5b0ba5ac53",
+    "mtime": "2026-10-29T23:35:19.827449+08:00"
+  },
+  "修改后-P1.esch": {
+    "bytes": 1111107,
+    "sha256": "5ddd5651b8f2d7d0fa62dfa847f171786ec95640002dc3e5b3e19edc5c8f8455",
+    "mtime": "2026-10-29T23:31:12.618699+08:00"
+  },
+  "select.js": {
+    "bytes": 356,
+    "sha256": "2486a846d0c6064ace84fb0c898a2b4cee38ce0aa74c91d861ebdb6750e294f0",
+    "mtime": "2026-10-29T23:27:49.263445+08:00"
+  },
+  "read.js": {
+    "bytes": 273,
+    "sha256": "a245dec802002b861133f4ddaef22112621d9f0056714a9a2283755c43ae9b91",
+    "mtime": "2026-10-29T23:26:13.401160+08:00"
+  },
+  "reopened.json": {
+    "bytes": 17,
+    "sha256": "7550368a3dd929b92569b19b8488ccd2a911c1364fdff3e991bf4d99899be643",
+    "mtime": "2026-10-29T23:32:09.637040+08:00"
+  },
+  "重开后-P1.esch": {
+    "bytes": 1111107,
+    "sha256": "f7d1045de950deaa36c3a63b0916d94a75b31ee9b9a48e30917edc997f5e5feb",
+    "mtime": "2026-10-29T23:34:57.111232+08:00"
+  },
+  "修改后-C9局部.png": {
+    "bytes": 381752,
+    "sha256": "9cbd1196b6c2bf09a0b154b844375765ae45be51dec00e5aaf81a5e650bb99ed",
+    "mtime": "2026-10-29T23:35:42.087966+08:00"
+  },
+  "after-screen.json": {
+    "bytes": 715472,
+    "sha256": "0b35e5f147d3bdf895e4ca0e53172c2c1351659370e9413bd819dc451885124f",
+    "mtime": "2026-10-29T23:34:46.512120+08:00"
+  },
+  "AI控制器v0.1-C9修订.epro2": {
+    "bytes": 631186,
+    "sha256": "cda3ec5bfeda71bc14647819b4c5a42b19936cba2d35390f9bcc642121ff93a8",
+    "mtime": "2026-10-29T23:35:42.094980+08:00"
+  },
+  "GRM188-曲线.pdf": {
+    "bytes": 105397,
+    "sha256": "4d23eabd4c83a17daae964ec7a595b17f7a1e6818b0a79c30bbd29b799aaef57",
+    "mtime": "2026-10-29T23:26:18.760465+08:00"
+  },
+  "source-url.txt": {
+    "bytes": 94,
+    "sha256": "b3771261abac6050c02392916786e494f5bdc734937b818b1d51ba48144c8a92",
+    "mtime": "2026-10-29T23:24:45.308661+08:00"
+  },
+  "candidate-search.json": {
+    "bytes": 2024,
+    "sha256": "0a1bd1f18227f3356c7e14b110ad3e455b2fe00042ba8f69cd9eccf6ca8ba0b1",
+    "mtime": "2026-10-29T23:21:29.873466+08:00"
+  },
+  "verify-save.js": {
+    "bytes": 582,
+    "sha256": "95326ce8e7c8330da2669a7682cac9c0aa6bb4cae3a71daaddc48f05c1be9707",
+    "mtime": "2026-10-29T23:30:44.218290+08:00"
+  },
+  "candidate-4u7.json": {
+    "bytes": 2037,
+    "sha256": "d4762cb2447c192456514a496aad93a787216945063ae285c9089c9e0e85e2a5",
+    "mtime": "2026-10-29T23:22:44.434028+08:00"
+  }
+}

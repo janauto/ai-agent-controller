@@ -1,0 +1,9 @@
+{
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA.FCStd",
+  "scope": "nominal geometry only; no tolerance or assembly-path approval",
+  "intersection_threshold_mm3": 0.0001,
+  "parts": 27,
+  "candidate_pairs_checked": 58,
+  "collisions": [],
+  "status": "NOMINAL_INTERSECTION_CHECK_PASS"
+}

@@ -1,0 +1,1 @@
+if(identity.uuid!=='8d568d130b8828f8')throw Error('Wrong trial');const rebuilt=[];for(const p of await eda.pcb_PrimitivePour.getAll())rebuilt.push(await p.rebuildCopperRegion());await eda.pcb_Document.save();return {identity,rebuilt};

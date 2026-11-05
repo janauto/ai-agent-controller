@@ -1,0 +1,32 @@
+{
+  "pass": true,
+  "source_snapshot": "snapshots/main-r7-r8b-final-reopened.json",
+  "source_snapshot_sha256": "c969cdd3e393ad8bf2b143095e3beefc3cfe4964ac5e1dcbb7096db6b35d38d9",
+  "export_evidence": "snapshots/main-r7-r8b-gerber-export.json",
+  "export_evidence_sha256": "71ec225153ecba58f0251712b1dbd12b3057dfebdec56e0a2f73773449b380e9",
+  "assembly_evidence": "snapshots/main-r7-r8b-assembly-export.json",
+  "final_snapshot_normalized_sha256": "e8ad272b16a8398161d4304e86ab90151f85777b09f48fae2e791cfd50a17412",
+  "export_source_before_normalized_sha256": "e8ad272b16a8398161d4304e86ab90151f85777b09f48fae2e791cfd50a17412",
+  "export_source_after_normalized_sha256": "e8ad272b16a8398161d4304e86ab90151f85777b09f48fae2e791cfd50a17412",
+  "assembly_source_normalized_sha256": "e8ad272b16a8398161d4304e86ab90151f85777b09f48fae2e791cfd50a17412",
+  "four_normalized_hashes_equal": true,
+  "native_file_sha256": {
+    "Gerber_TopSilkscreenLayer.GTO": "f26f59e3a317b5c11797cb7971fa303eec4413548c6826849b598317d2b1316a",
+    "Gerber_BottomLayer.GBL": "521088ec4ff6157ac0b10ba02ab0f21dd09c13c0ca7fbaf184a49f59ffbabcd3",
+    "Gerber_BottomSolderMaskLayer.GBS": "b09016c304f79b74fa93de759f1d0dd003b11747be5327589836a01f17abdef1",
+    "Gerber_TopLayer.GTL": "a3ee560e7c590e5ae4d951eb80924ef2c955c068c953cafb921275a1b5e111e3",
+    "Drill_NPTH_Through.DRL": "cae2be911c8946aa6fecbc2d7cedde2854d685c31dfe84a5aeaf0ad6230e833e",
+    "Gerber_BoardOutlineLayer.GKO": "d5c6a49860cf4ecc344459bd02aba9ac0757d70eeb06d744364c15c359f9daf6",
+    "Drill_PTH_Through_Via.DRL": "f1db905335268d19bd8c8cef7e936c7ff1e2c05a5c40a8fe49a47eb1b62b43b4",
+    "Gerber_TopPasteMaskLayer.GTP": "5d5c1fa38c4d9010524984492cc3585628760b691811393a4c17cebd43ddc353",
+    "Drill_PTH_Through.DRL": "d71118e93690c8756435ece4a150decd8faf7ffece6e45f5c4a889242adc9d3a",
+    "Gerber_DrillDrawingLayer.GDD": "431fd693674eeed82dabb4a9876b57fecb210ea28ee5fa01ae92f19073721bd7",
+    "FlyingProbeTesting.json": "60a89d61d242b30267778804b4215e83b190a2bcbd044e1c1c572b5c34a13d19",
+    "Gerber_BottomSilkscreenLayer.GBO": "06244e2229b29b14ddde51a4a4c8a8967bb22c15293b35fb701f656cdf346bfc",
+    "Gerber_DocumentLayer.GDL": "c1f3f9b4870790637dd1943a0b9b6b56c31c31a5c646edb4813585ac28241476",
+    "Gerber_TopSolderMaskLayer.GTS": "3d7fbad8a2c4d5b9184aee6ce68ab1a21708b422dc41d4c6a3e30facb63fcdb6",
+    "Gerber_BottomPasteMaskLayer.GBP": "b47d64f480ad2946394a04bf1438053071e954eecd45afb4482a3133ca3a8009",
+    "PCB下单必读.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+  },
+  "scope": "CAM provenance only; schematic ATTRMATCHCODE deviations remain visible and need disposition; not physical acceptance"
+}

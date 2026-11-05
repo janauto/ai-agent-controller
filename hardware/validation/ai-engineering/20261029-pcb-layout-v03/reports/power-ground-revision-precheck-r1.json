@@ -1,0 +1,47 @@
+{
+  "against_existing": [
+    {
+      "new": "L12",
+      "net": "VSYS",
+      "other": "7c9a20a863e4d5cd",
+      "other_net": "BUCK_L1",
+      "other_kind": "line",
+      "gap_mm": 0.110037,
+      "required_mm": 0.15200122
+    },
+    {
+      "new": "L13",
+      "net": "VSYS",
+      "other": "14e9ac51522cd727",
+      "other_net": "BUCK_L1",
+      "other_kind": "line",
+      "gap_mm": 0.149463,
+      "required_mm": 0.15200122
+    },
+    {
+      "new": "L13",
+      "net": "VSYS",
+      "other": "7c9a20a863e4d5cd",
+      "other_net": "BUCK_L1",
+      "other_kind": "line",
+      "gap_mm": 0.060052,
+      "required_mm": 0.15200122
+    }
+  ],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "moved_pad_conflicts": [],
+  "pass": false,
+  "coverage": {
+    "default_spacing_rule": "copperThickness1oz",
+    "native_regions": 9,
+    "manufacturer_keepouts_recomputed": 6,
+    "saved_pour_clearance_checked": false,
+    "proposed_route_note": "A proposed-route precheck excludes existing poured copper because it must be rebuilt. Audit the saved result afterwards.",
+    "native_drc_counts": {
+      "Connection Error": 85
+    },
+    "scope": "Geometry precheck or saved route audit; NOT whole-board release. Native DRC is required separately."
+  }
+}

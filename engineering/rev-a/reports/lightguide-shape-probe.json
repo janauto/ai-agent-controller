@@ -1,0 +1,28 @@
+[
+  {
+    "part": "guide",
+    "valid": true,
+    "solids": 1,
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 7.317786666666622
+      }
+    ]
+  },
+  {
+    "part": "shield",
+    "valid": true,
+    "solids": 1,
+    "hits": [
+      {
+        "part": "MainPCBAssembly",
+        "mm3": 0.023936298736916363
+      },
+      {
+        "part": "TopCoverSupported",
+        "mm3": 20.084150847393417
+      }
+    ]
+  }
+]

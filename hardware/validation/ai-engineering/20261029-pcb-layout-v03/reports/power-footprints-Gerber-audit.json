@@ -1,0 +1,772 @@
+{
+  "input": "reports/power-footprints-radius-r2-fabrication-probe/WIP-NOT-FOR-FAB.zip",
+  "sha256": "4c1a1ac754fbea99910c8573f39a441f1fb4abbac8d478c8eb1b6945fa8ba385",
+  "scope": "45 selected copper pads, 36 automatic paste apertures, 18 custom paste windows and absence of holes at those pad centres; not full-board manufacturing acceptance",
+  "pads": [
+    {
+      "ref": "U4",
+      "pad": "1",
+      "xy_mm": [
+        12.7499745,
+        68.92500058
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "2",
+      "xy_mm": [
+        12.24997296,
+        68.92500058
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "3",
+      "xy_mm": [
+        11.74997396,
+        68.92500058
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "4",
+      "xy_mm": [
+        11.249972419999999,
+        68.92500058
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "5",
+      "xy_mm": [
+        10.5749725,
+        68.25000066
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "6",
+      "xy_mm": [
+        10.5749725,
+        67.74999912
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "7",
+      "xy_mm": [
+        10.5749725,
+        67.25000012
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "8",
+      "xy_mm": [
+        10.5749725,
+        66.74999858
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "9",
+      "xy_mm": [
+        11.249972419999999,
+        66.07499865999999
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "10",
+      "xy_mm": [
+        11.74997396,
+        66.07499865999999
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "11",
+      "xy_mm": [
+        12.24997296,
+        66.07499865999999
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "12",
+      "xy_mm": [
+        12.7499745,
+        66.07499865999999
+      ],
+      "copper_width_height_mm": [
+        0.3,
+        0.8
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "13",
+      "xy_mm": [
+        13.42497442,
+        66.74999858
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "14",
+      "xy_mm": [
+        13.42497442,
+        67.25000012
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "15",
+      "xy_mm": [
+        13.42497442,
+        67.74999912
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "16",
+      "xy_mm": [
+        13.42497442,
+        68.25000066
+      ],
+      "copper_width_height_mm": [
+        0.8,
+        0.3
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U4",
+      "pad": "17",
+      "xy_mm": [
+        11.99997346,
+        67.49999962
+      ],
+      "copper_width_height_mm": [
+        1.23,
+        1.23
+      ],
+      "corner_radius_mm": 0,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "D2",
+      "xy_mm": [
+        6.5999868,
+        61.699998519999994
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "D1",
+      "xy_mm": [
+        6.5999868,
+        61.29999932
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "C1",
+      "xy_mm": [
+        6.1999876,
+        61.29999932
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "C2",
+      "xy_mm": [
+        6.1999876,
+        61.699998519999994
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "B2",
+      "xy_mm": [
+        5.7999884,
+        61.699998519999994
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "B1",
+      "xy_mm": [
+        5.7999884,
+        61.29999932
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "A1",
+      "xy_mm": [
+        5.3999892,
+        61.29999932
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U5",
+      "pad": "A2",
+      "xy_mm": [
+        5.3999892,
+        61.699998519999994
+      ],
+      "copper_width_height_mm": [
+        0.23,
+        0.23
+      ],
+      "corner_radius_mm": null,
+      "automatic_paste_checked": false
+    },
+    {
+      "ref": "U6",
+      "pad": "1",
+      "xy_mm": [
+        20.00000064,
+        69.7000003
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "2",
+      "xy_mm": [
+        19.4999991,
+        69.7000003
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "3",
+      "xy_mm": [
+        19.0000001,
+        69.7000003
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "4",
+      "xy_mm": [
+        18.500001100000002,
+        69.7000003
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "5",
+      "xy_mm": [
+        17.999999560000003,
+        69.7000003
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "6",
+      "xy_mm": [
+        17.999999560000003,
+        65.29999894
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "7",
+      "xy_mm": [
+        18.500001100000002,
+        65.29999894
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "8",
+      "xy_mm": [
+        19.0000001,
+        65.29999894
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "9",
+      "xy_mm": [
+        19.4999991,
+        65.29999894
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U6",
+      "pad": "10",
+      "xy_mm": [
+        20.00000064,
+        65.29999894
+      ],
+      "copper_width_height_mm": [
+        0.30000000000000004,
+        1.4500000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "1",
+      "xy_mm": [
+        13.3999732,
+        59.49502198
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "2",
+      "xy_mm": [
+        13.3999732,
+        59.99502352
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "3",
+      "xy_mm": [
+        13.3999732,
+        60.49502252
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "4",
+      "xy_mm": [
+        13.3999732,
+        60.99502152
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "5",
+      "xy_mm": [
+        13.3999732,
+        61.49502306
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "6",
+      "xy_mm": [
+        10.59997372,
+        61.49502306
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "7",
+      "xy_mm": [
+        10.59997372,
+        60.99502152
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "8",
+      "xy_mm": [
+        10.59997372,
+        60.49502252
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "10",
+      "xy_mm": [
+        10.59997372,
+        59.49502198
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    },
+    {
+      "ref": "U8",
+      "pad": "9",
+      "xy_mm": [
+        10.59997372,
+        59.99502352
+      ],
+      "copper_width_height_mm": [
+        0.6,
+        0.24000000000000002
+      ],
+      "corner_radius_mm": 0.05,
+      "automatic_paste_checked": true
+    }
+  ],
+  "custom_paste": [
+    {
+      "ref": "U4_EP",
+      "windows": 4,
+      "area_mm2": 0.9978318959500003,
+      "bounds_mm": [
+        [
+          12.05997,
+          67.56,
+          12.55997,
+          68.06
+        ],
+        [
+          12.05997,
+          66.94,
+          12.55997,
+          67.44
+        ],
+        [
+          11.43997,
+          67.56,
+          11.93997,
+          68.06
+        ],
+        [
+          11.43997,
+          66.94,
+          11.93997,
+          67.44
+        ]
+      ]
+    },
+    {
+      "ref": "U5",
+      "windows": 8,
+      "area_mm2": 0.48265307765000054,
+      "bounds_mm": [
+        [
+          5.27499,
+          61.175,
+          5.52499,
+          61.425
+        ],
+        [
+          5.27499,
+          61.575,
+          5.52499,
+          61.825
+        ],
+        [
+          5.67499,
+          61.175,
+          5.92499,
+          61.425
+        ],
+        [
+          5.67499,
+          61.575,
+          5.92499,
+          61.825
+        ],
+        [
+          6.07499,
+          61.175,
+          6.32499,
+          61.425
+        ],
+        [
+          6.07499,
+          61.575,
+          6.32499,
+          61.825
+        ],
+        [
+          6.47499,
+          61.175,
+          6.72499,
+          61.425
+        ],
+        [
+          6.47499,
+          61.575,
+          6.72499,
+          61.825
+        ]
+      ]
+    },
+    {
+      "ref": "U8_EP",
+      "windows": 6,
+      "area_mm2": 3.5069886332000038,
+      "bounds_mm": [
+        [
+          11.24997,
+          60.59502,
+          12.74997,
+          61.65502
+        ],
+        [
+          11.24997,
+          59.33502,
+          12.74997,
+          60.39502
+        ],
+        [
+          12.12497,
+          61.85502,
+          12.37497,
+          62.19502
+        ],
+        [
+          12.12497,
+          58.79502,
+          12.37497,
+          59.13502
+        ],
+        [
+          11.62497,
+          61.85502,
+          11.87497,
+          62.19502
+        ],
+        [
+          11.62497,
+          58.79502,
+          11.87497,
+          59.13502
+        ]
+      ]
+    }
+  ],
+  "selected_pad_count": 45,
+  "unexpected_holes_at_selected_pad_centres": [],
+  "limited_checks_passed": true,
+  "manufacturing_release": false
+}

@@ -1,0 +1,327 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-05T02:12:14",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "aikey_main.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 2.9698 mm",
+                    "pos": {
+                        "x": 56.9,
+                        "y": 73.99
+                    },
+                    "uuid": "2cef3b47-3583-4358-be51-c3979adae546"
+                },
+                {
+                    "description": "走線 [/GND] (B.Cu), 長度: 0.8007 mm",
+                    "pos": {
+                        "x": 53.5,
+                        "y": 76.49
+                    },
+                    "uuid": "e55665f8-22ec-47c1-b0b5-121f055ffb23"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.8947 mm",
+                    "pos": {
+                        "x": 59.6372,
+                        "y": 74.4781
+                    },
+                    "uuid": "c0ce1a98-28c9-48ad-b8a3-4a2fe43b6d54"
+                },
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.3634 mm",
+                    "pos": {
+                        "x": 61.5,
+                        "y": 75.0491
+                    },
+                    "uuid": "0b0591e8-fccd-4b85-a1be-682c07fe6e9e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_TMR] (F.Cu), 長度: 0.1339 mm",
+                    "pos": {
+                        "x": 55.5439,
+                        "y": 76.6
+                    },
+                    "uuid": "5a17755d-14a5-45e4-9eba-cec98e280ec8"
+                },
+                {
+                    "description": "14 上 [/CHG_TMR] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 56.25,
+                        "y": 78.5625
+                    },
+                    "uuid": "6be86e8c-ffb2-4e87-b718-a6476dcec410"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 上 [/PGOOD_N] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 56.25,
+                        "y": 81.4375
+                    },
+                    "uuid": "8fea4c36-3e57-482f-9c94-25454739120a"
+                },
+                {
+                    "description": "走線 [/PGOOD_N] (B.Cu), 長度: 1.3426 mm",
+                    "pos": {
+                        "x": 56.9241,
+                        "y": 85.2767
+                    },
+                    "uuid": "e932c2c5-a945-4322-8eb5-a67b9e5852ff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 上 [/CHG_EN2] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 81.4375
+                    },
+                    "uuid": "9162c7f7-5855-4397-a375-a4a07d05b9e5"
+                },
+                {
+                    "description": "1 上 [/CHG_EN2] 的焊盤 R10 B.Cu",
+                    "pos": {
+                        "x": 56.51,
+                        "y": 82.5
+                    },
+                    "uuid": "4d985fa3-9940-4e6a-885d-df925cb843d0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_EN2] (F.Cu), 長度: 0.3079 mm",
+                    "pos": {
+                        "x": 69.4806,
+                        "y": 59.2803
+                    },
+                    "uuid": "bb6d9ef0-1062-4534-b6d2-f3d5efdd566b"
+                },
+                {
+                    "description": "5 上 [/CHG_EN2] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 55.25,
+                        "y": 81.4375
+                    },
+                    "uuid": "9162c7f7-5855-4397-a375-a4a07d05b9e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/SYS] (F.Cu), 長度: 0.7000 mm",
+                    "pos": {
+                        "x": 67.75,
+                        "y": 82.0
+                    },
+                    "uuid": "b15a8222-7cb1-42fb-9e7d-cc000a188314"
+                },
+                {
+                    "description": "1 上 [/SYS] 的焊盤 TP11 B.Cu",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 90.5
+                    },
+                    "uuid": "52e3de17-2fbe-4d51-9e14-010e964b4fe6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "12 上 [/CHG_ILIM] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 57.4375,
+                        "y": 79.25
+                    },
+                    "uuid": "17afc692-cd5d-4087-a3fa-e1fd58b49888"
+                },
+                {
+                    "description": "1 上 [/CHG_ILIM] 的焊盤 R12 F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 81.01
+                    },
+                    "uuid": "cae5d83a-ecb2-49be-9c40-87d49206f44a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "走線寬度 (電路板中的約束 最小寬度 0.1500 mm; 實際 0.1200 mm)",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.5141 mm",
+                    "pos": {
+                        "x": 56.3691,
+                        "y": 80.5943
+                    },
+                    "uuid": "3e5eead2-1039-4eca-b9f3-eaf8c84a2350"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (電路板中的約束 最小寬度 0.1500 mm; 實際 0.1200 mm)",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.0248 mm",
+                    "pos": {
+                        "x": 56.7326,
+                        "y": 80.9578
+                    },
+                    "uuid": "952fb868-3296-4337-ae49-4b39ce30eecf"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (電路板中的約束 最小寬度 0.1500 mm; 實際 0.1200 mm)",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 1.1034 mm",
+                    "pos": {
+                        "x": 55.8224,
+                        "y": 79.9524
+                    },
+                    "uuid": "9c7c72a9-6f23-4d43-a4fb-c5336331fe63"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "走線寬度 (電路板中的約束 最小寬度 0.1500 mm; 實際 0.1200 mm)",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.0248 mm",
+                    "pos": {
+                        "x": 55.0422,
+                        "y": 80.7326
+                    },
+                    "uuid": "b10af9d8-15b7-4f80-923a-282c497f179d"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/IMU_MOSI] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 60.095,
+                        "y": 71.6118
+                    },
+                    "uuid": "ae7f7342-f326-4f41-bd63-525637c502d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_TMR] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 55.5439,
+                        "y": 76.6
+                    },
+                    "uuid": "bcf6f7d3-2185-4843-a0e5-0b54e090cf25"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_EN2] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 69.4806,
+                        "y": 59.2803
+                    },
+                    "uuid": "b8a1a548-1d2d-441b-a0cb-938d57f800d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        }
+    ]
+}

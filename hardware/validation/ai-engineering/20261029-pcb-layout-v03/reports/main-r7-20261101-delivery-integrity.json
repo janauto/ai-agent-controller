@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "checked_local_links": 54,
+  "checked_manifest_files": 43,
+  "zip_entries": [
+    "Drill_NPTH_Through.DRL",
+    "Drill_PTH_Through.DRL",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_BottomPasteMaskLayer.GBP",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_TopLayer.GTL",
+    "Gerber_TopPasteMaskLayer.GTP",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "PACK-V03-R7-NETTEST.356a"
+  ],
+  "zip_crc": true,
+  "test_point_net_map_checked": true,
+  "scope": "Delivery-file integrity and documentation links, not physical qualification"
+}

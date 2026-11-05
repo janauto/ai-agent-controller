@@ -1,0 +1,31 @@
+function updateDocumentSource(
+	footprintUuid: string,
+	libraryUuid: string,
+	documentSource: string,
+): Promise<boolean | undefined>;
+// 1. 获取个人库 UUID 并新建封装
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+const footprintUuid = await eda.lib_Footprint.create(
+	libraryUuid,
+	`嘉立创示例_源码封装_${Date.now()}`,
+	[]
+);
+
+// 2. 在编辑器中打开封装，等待文档加载完成
+const tabId = await eda.lib_Footprint.openInEditor(footprintUuid, libraryUuid);
+await new Promise(r => setTimeout(r, 1500));
+
+// 3. 读取当前打开封装的文档源码
+const documentSource = await eda.sys_FileManager.getDocumentSource();
+
+// 4. 把源码写回库中的封装（此处原样写回；实际使用时可先改写 documentSource）
+const updated = await eda.lib_Footprint.updateDocumentSource(footprintUuid, libraryUuid, documentSource);
+
+// 5. 关闭编辑器标签页（封装本体保留在库中）
+await eda.dmt_EditorControl.closeDocument(tabId);
+
+// 修改类保留现场
+
+console.log('footprintUuid:', footprintUuid);
+console.log('sourceLength:', documentSource.length);
+console.log('updated:', updated);

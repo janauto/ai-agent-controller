@@ -1,0 +1,19 @@
+{
+  "type": "result",
+  "id": "486c4bc5-5695-4601-9924-8f4a9d27c985",
+  "result": {
+    "id": {
+      "documentType": 3,
+      "uuid": "fee77b071a08564b",
+      "tabId": "fee77b071a08564b@584e735356994bad95ca9e4e224750d0",
+      "parentProjectUuid": "584e735356994bad95ca9e4e224750d0"
+    },
+    "file": {
+      "name": "E24-R4-U3-CANDIDATE-HOLD",
+      "sha256": "76c955f1f7238a68ace15e2ec597374a9ff595c67cb98295383352b40d56a56c",
+      "path": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261103-audio-crosstalk/E24-bom-r4-cam-check.epro2"
+    },
+    "release_authorized": false
+  },
+  "timestamp": 1793757332946
+}

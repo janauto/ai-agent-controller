@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.parentProjectUuid!=='375bb4bec66f4b64846bc12e73fca996'||id.uuid!=='fee77b071a08564b')throw Error('wrong doc');return{id,drc:await eda.pcb_Drc.check(true,false,true)};

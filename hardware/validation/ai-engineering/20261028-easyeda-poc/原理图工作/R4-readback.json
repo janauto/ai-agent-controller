@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "1e2f0f46-47f7-4803-b381-9daf1d1f0b97",
+  "result": {
+    "id": "78e7db49fd82f1ff",
+    "ref": "R4",
+    "part": "0603WAF1002T5E",
+    "c": "C25804",
+    "pins": [
+      {
+        "number": "2",
+        "name": "2",
+        "x": 320,
+        "y": 1400,
+        "type": "IN"
+      },
+      {
+        "number": "1",
+        "name": "1",
+        "x": 280,
+        "y": 1400,
+        "type": "IN"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197382965
+}

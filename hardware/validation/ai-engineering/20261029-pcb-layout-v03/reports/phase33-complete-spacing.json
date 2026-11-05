@@ -1,0 +1,232 @@
+{
+  "against_existing": [],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pour_to_pad_clearance": [],
+  "pour_keepout": [],
+  "pour_edge": [],
+  "pass": false,
+  "coverage": {
+    "default_spacing_rule": "copperThickness1oz",
+    "native_regions": 10,
+    "manufacturer_keepouts_recomputed": 6,
+    "saved_pour_clearance_checked": true,
+    "proposed_route_note": "A proposed-route precheck excludes existing poured copper because it must be rebuilt. Audit the saved result afterwards.",
+    "native_drc_counts": {
+      "Clearance Error": 5,
+      "Connection Error": 78
+    },
+    "scope": "Geometry precheck or saved route audit; NOT whole-board release. Native DRC is required separately."
+  },
+  "provenance": {
+    "snapshot": "snapshots/usb-input-power-r2-recovered-readback.json",
+    "snapshot_sha256": "66e53ed4c90836f41d2d3769ca15199bafb1a06b5029f00c0c418e28de6e1db3",
+    "plan": "snapshots/phase33-actual-copper-plan.json",
+    "plan_sha256": "08fd553b036d84f99b61e660e6f0d9156b43d458d4b28e8c7336026986dcafe0",
+    "checker_sha256": "76a9d5ec6c1298bd46812ff1c4db50018c7bcde512cf5b2c32babaac6852c9b3",
+    "active_default_spacing": {
+      "editName": "copperThickness1oz",
+      "unit": "mm",
+      "isSetDefault": true,
+      "column": [
+        "Track",
+        "SMD Pad",
+        "TH Pad",
+        "SMD Test Point",
+        "TH Test Point",
+        "Via",
+        "Fill Region/Teardrop",
+        "Copper/Plane Zone",
+        "Slot Region",
+        "Line",
+        "Text/Image",
+        "Board Outline"
+      ],
+      "row": [
+        "Track",
+        "SMD Pad",
+        "TH Pad",
+        "SMD Test Point",
+        "TH Test Point",
+        "Via",
+        "Fill Region/Teardrop",
+        "Copper/Plane Zone",
+        "Slot Region",
+        "Line",
+        "Text/Image",
+        "Board Outline",
+        "Hole"
+      ],
+      "status": 0,
+      "tables": {
+        "1": {
+          "status": 1,
+          "content": [
+            [
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254
+            ],
+            [
+              0.29999939999999997,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.15239999999999998
+            ],
+            [
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.29999939999999997,
+              0.15239999999999998
+            ],
+            [
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998
+            ],
+            [
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997
+            ],
+            [
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.254,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966
+            ]
+          ]
+        }
+      }
+    },
+    "native_primitive_counts": {
+      "DOCHEAD": 1,
+      "CANVAS": 1,
+      "LAYER": 62,
+      "LAYER_PHYS": 9,
+      "ACTIVE_LAYER": 1,
+      "NET": 35,
+      "RULE_TEMPLATE": 1,
+      "RULE": 16,
+      "RULE_SELECTOR": 39,
+      "PRIMITIVE": 50,
+      "SILK_OPTS": 2,
+      "D3_ATTRIBUTE": 1,
+      "PREFERENCE": 1,
+      "PANELIZE": 1,
+      "VIA": 72,
+      "PAD": 3,
+      "LINE": 329,
+      "REGION": 10,
+      "POLY": 1,
+      "POUR": 2,
+      "COMPONENT": 56,
+      "ATTR": 168,
+      "PAD_NET": 255,
+      "POURED": 2
+    }
+  },
+  "u8_left_pad_pour_measurements": [
+    {
+      "pour": "pour.cabe4ec0782ae06e",
+      "pad": "U8.6",
+      "gap_mm": 0.38411404000000005,
+      "required_mm": 0.254
+    },
+    {
+      "pour": "pour.cabe4ec0782ae06e",
+      "pad": "U8.8",
+      "gap_mm": 0.5324449432899862,
+      "required_mm": 0.254
+    },
+    {
+      "pour": "pour.cabe4ec0782ae06e",
+      "pad": "U8.10",
+      "gap_mm": 0.4913420885576108,
+      "required_mm": 0.254
+    }
+  ]
+}

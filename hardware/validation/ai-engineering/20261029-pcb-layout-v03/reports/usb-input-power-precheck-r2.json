@@ -1,0 +1,209 @@
+{
+  "against_existing": [],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": true,
+  "coverage": {
+    "default_spacing_rule": "copperThickness1oz",
+    "native_regions": 10,
+    "manufacturer_keepouts_recomputed": 6,
+    "saved_pour_clearance_checked": false,
+    "proposed_route_note": "A proposed-route precheck excludes existing poured copper because it must be rebuilt. Audit the saved result afterwards.",
+    "native_drc_counts": {
+      "Connection Error": 85
+    },
+    "scope": "Geometry precheck or saved route audit; NOT whole-board release. Native DRC is required separately."
+  },
+  "provenance": {
+    "snapshot": "snapshots/resume-after-phase32.json",
+    "snapshot_sha256": "6fbf50054b38afb0fe4e1309f58a2c12b8f4f02834d66ecbef326e32ba3bb8a3",
+    "plan": "snapshots/usb-input-power-plan-r2.json",
+    "plan_sha256": "8debbbf78bb985f775a8bc7dd6991b4f6d43890f01ab34004d9a2fe3b0879910",
+    "checker_sha256": "76a9d5ec6c1298bd46812ff1c4db50018c7bcde512cf5b2c32babaac6852c9b3",
+    "active_default_spacing": {
+      "editName": "copperThickness1oz",
+      "unit": "mm",
+      "isSetDefault": true,
+      "column": [
+        "Track",
+        "SMD Pad",
+        "TH Pad",
+        "SMD Test Point",
+        "TH Test Point",
+        "Via",
+        "Fill Region/Teardrop",
+        "Copper/Plane Zone",
+        "Slot Region",
+        "Line",
+        "Text/Image",
+        "Board Outline"
+      ],
+      "row": [
+        "Track",
+        "SMD Pad",
+        "TH Pad",
+        "SMD Test Point",
+        "TH Test Point",
+        "Via",
+        "Fill Region/Teardrop",
+        "Copper/Plane Zone",
+        "Slot Region",
+        "Line",
+        "Text/Image",
+        "Board Outline",
+        "Hole"
+      ],
+      "status": 0,
+      "tables": {
+        "1": {
+          "status": 1,
+          "content": [
+            [
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122,
+              0.15200122
+            ],
+            [
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254,
+              0.254
+            ],
+            [
+              0.29999939999999997,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.15239999999999998
+            ],
+            [
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.29999939999999997,
+              0.15239999999999998
+            ],
+            [
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.254,
+              0.15239999999999998,
+              0.15239999999999998,
+              0.15239999999999998
+            ],
+            [
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997,
+              0.29999939999999997
+            ],
+            [
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.254,
+              0.1759966,
+              0.1759966,
+              0.1759966,
+              0.1759966
+            ]
+          ]
+        }
+      }
+    },
+    "native_primitive_counts": {
+      "DOCHEAD": 1,
+      "CANVAS": 1,
+      "LAYER": 62,
+      "LAYER_PHYS": 9,
+      "ACTIVE_LAYER": 1,
+      "NET": 35,
+      "RULE_TEMPLATE": 1,
+      "RULE": 16,
+      "RULE_SELECTOR": 39,
+      "PRIMITIVE": 50,
+      "SILK_OPTS": 2,
+      "D3_ATTRIBUTE": 1,
+      "PREFERENCE": 1,
+      "PANELIZE": 1,
+      "VIA": 67,
+      "PAD": 3,
+      "LINE": 308,
+      "REGION": 10,
+      "POLY": 1,
+      "POUR": 2,
+      "COMPONENT": 56,
+      "ATTR": 168,
+      "PAD_NET": 255,
+      "POURED": 2
+    }
+  },
+  "u8_left_pad_pour_measurements": []
+}

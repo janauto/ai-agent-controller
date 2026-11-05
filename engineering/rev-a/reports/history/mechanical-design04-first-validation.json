@@ -1,0 +1,40 @@
+{
+  "status": "FAIL",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN04.FCStd",
+  "sha256": "2d7f8c090dbe7c3a18c99532d6866ae1da1631c611c2dcaf1a0edbddee62d7ba",
+  "parts": 48,
+  "invalid": [],
+  "static": {
+    "candidate_pairs": 175,
+    "collisions": [
+      {
+        "a": "AntennaPSA",
+        "b": "FingerShellSupported",
+        "overlap_mm3": 0.3809902095892398
+      },
+      {
+        "a": "AntennaFPC",
+        "b": "FingerShellSupported",
+        "overlap_mm3": 0.25399347305949715
+      },
+      {
+        "a": "FingerShellSupported",
+        "b": "TopCoverSupported",
+        "overlap_mm3": 34.00836666146445
+      }
+    ]
+  },
+  "key_sweeps": {
+    "method": "Exact union of parallel extruded key primitives expanded by 0.55 mm, including simultaneous key sweeps",
+    "switch_interface": "Only centered actuator compression cylinder is treated as moving; all guide, fastener, board, shell and other module solids checked",
+    "collisions": [
+      {
+        "key": "Voice",
+        "other": "TopCoverSupported",
+        "swept_overlap_mm3": 0.0011481404443352968
+      }
+    ]
+  },
+  "scope": "Nominal rigid geometry only. Does not prove printed tolerance, friction, return force, switch overtravel or RF performance.",
+  "elapsed_s": 574.8024315830116
+}

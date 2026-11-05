@@ -1,0 +1,34 @@
+function create(
+	libraryUuid: string,
+	deviceName: string,
+	classification?: ILIB_ClassificationIndex | Array<string>,
+	association?: {
+		symbolType?: ELIB_SymbolType;
+		symbolUuid?: string;
+		symbol?: { uuid: string; libraryUuid: string };
+		footprintUuid?: string;
+		footprint?: { uuid: string; libraryUuid: string };
+		model3D?: { uuid: string; libraryUuid: string };
+		imageData?: File | Blob;
+	},
+	description?: string,
+	property?: ILIB_DeviceExtendPropertyItem,
+): Promise<string | undefined>;
+// 1. 获取个人库 UUID
+const libraryUuid = await eda.lib_LibrariesList.getPersonalLibraryUuid();
+
+// 2. 创建器件：新建元件符号（symbolType: 2）并设置默认属性
+const deviceName = `嘉立创示例_新器件_${Date.now()}`;
+const deviceUuid = await eda.lib_Device.create(
+	libraryUuid,
+	deviceName,
+	[],
+	{ symbolType: 2 },
+	'示例器件描述',
+	{ designator: 'R', addIntoBom: true, addIntoPcb: true }
+);
+
+// 创建类保留现场（新器件留在个人库中供观察）
+
+console.log('deviceUuid:', deviceUuid);
+console.log('deviceName:', deviceName);

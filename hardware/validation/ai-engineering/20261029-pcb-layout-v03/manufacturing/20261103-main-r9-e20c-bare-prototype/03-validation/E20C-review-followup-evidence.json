@@ -1,0 +1,118 @@
+{
+  "before": [
+    {
+      "power_id": "76c3ddb49493e3d6",
+      "usb_id": "fa996b830c4ad137",
+      "usb_net": "USB_D_MINUS",
+      "x_power_mm": 1.00000054,
+      "x_usb_mm": 1.21000012,
+      "y0_mm": 29.900001160000002,
+      "y1_mm": 59.40000058,
+      "parallel_overlap_length_mm": 29.499999419999995,
+      "projected_overlap_width_mm": 0.13999972000000002
+    }
+  ],
+  "after": [
+    {
+      "power_id": "0c410a6aeba341a2",
+      "usb_id": "fa996b830c4ad137",
+      "usb_net": "USB_D_MINUS",
+      "x_power_mm": 1.00000054,
+      "x_usb_mm": 1.21000012,
+      "y0_mm": 52.00000014,
+      "y1_mm": 54.20000081999999,
+      "parallel_overlap_length_mm": 2.2000006799999996,
+      "projected_overlap_width_mm": 0.13999972000000002
+    },
+    {
+      "power_id": "466bf167670f4b3a",
+      "usb_id": "8bc68c2099362493",
+      "usb_net": "USB_D_PLUS",
+      "x_power_mm": 2.00000108,
+      "x_usb_mm": 1.6699992000000001,
+      "y0_mm": 56.8000007,
+      "y1_mm": 58.20000044,
+      "parallel_overlap_length_mm": 1.3999997400000035,
+      "projected_overlap_width_mm": 0.019997420000000047
+    }
+  ],
+  "mask_nominal": {
+    "U6": [
+      {
+        "pad": "1",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "2",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "3",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "4",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "5",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "6",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "7",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "8",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "9",
+        "top_mask_expansion_mm": 0.0510032
+      },
+      {
+        "pad": "10",
+        "top_mask_expansion_mm": 0.0510032
+      }
+    ],
+    "U10": [
+      {
+        "pad": "1",
+        "top_mask_expansion_mm": 0.0
+      },
+      {
+        "pad": "2",
+        "top_mask_expansion_mm": 0.0
+      },
+      {
+        "pad": "3",
+        "top_mask_expansion_mm": 0.0
+      },
+      {
+        "pad": "4",
+        "top_mask_expansion_mm": 0.0
+      },
+      {
+        "pad": "5",
+        "top_mask_expansion_mm": 0.0
+      },
+      {
+        "pad": "6",
+        "top_mask_expansion_mm": 0.0
+      }
+    ]
+  },
+  "scope": "Exact current raw native source geometry; parallel vertical projection only, not an SI simulation",
+  "board_vendor_source": {
+    "url": "https://jlcpcb.com/capabilities/pcb-capabilities/",
+    "checked": "2026-11-03",
+    "section": "FR4 Routed",
+    "minimum_copper_edge_mm": 0.2,
+    "regular_outline_tolerance_mm": 0.2,
+    "note": "Do not use FPC or V-cut section. Board remains routed; no V-score."
+  }
+}

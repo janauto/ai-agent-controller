@@ -1,0 +1,6 @@
+{
+  "u6_ground_to_motor_pad_actual_rounded_gap_mm": 0.1962299138425617,
+  "ordinary_required_mm": 0.15200122,
+  "motor_n_to_actual_board_edge_min_mm": 0.6000010799999984,
+  "edge_required_mm": 0.2999994
+}

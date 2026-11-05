@@ -1,0 +1,47 @@
+{
+  "status": "PINNED_NATIVE_ENGINES_VERIFIED",
+  "cache": "/Users/linxiansheng/.cache/ai-key-rev-a/local-ai",
+  "engines": [
+    {
+      "name": "whisper",
+      "repo": "https://github.com/ggml-org/whisper.cpp.git",
+      "folder": "whisper.cpp",
+      "tag": "v1.9.4",
+      "commit": "927cfce34f31707e17f2bff35c349632fb9e2c3a",
+      "targets": [
+        "whisper-cli"
+      ],
+      "extra": [
+        "-DWHISPER_BUILD_TESTS=OFF"
+      ],
+      "source_clean": true,
+      "head": "927cfce34f31707e17f2bff35c349632fb9e2c3a",
+      "binary_sha256": {
+        "whisper-cli": "ca0cb1f9a28a3fa186e464918bbe1c328a14ef37323265ac9160dd9dcc9227a3"
+      }
+    },
+    {
+      "name": "llama",
+      "repo": "https://github.com/ggml-org/llama.cpp.git",
+      "folder": "llama.cpp",
+      "tag": "v0.5.0",
+      "commit": "7fe450e19305b828c199d602c23a8337aaa1f03b",
+      "targets": [
+        "llama-cli",
+        "llama-server"
+      ],
+      "extra": [
+        "-DLLAMA_BUILD_TESTS=OFF",
+        "-DLLAMA_BUILD_SERVER=ON"
+      ],
+      "source_clean": true,
+      "head": "7fe450e19305b828c199d602c23a8337aaa1f03b",
+      "binary_sha256": {
+        "llama-cli": "641d9a6264c1c398cea5d126a93a682993a47e99ccd19416121bab7f543a41fa",
+        "llama-server": "12b48dfea894c84b4d1e38c2e9ef133984e12efffdb71ab3179418f5c33cfe89"
+      }
+    }
+  ],
+  "models": "tools/fetch_local_model.py asr and text; publisher size and SHA256 required before activation",
+  "network": "Model downloads fetch public weights. Inference binds only to 127.0.0.1 and sends no user context externally."
+}

@@ -1,0 +1,61 @@
+Bosch Sensortec | BMI270 Datasheet                                                                                                       135 | 150
+
+
+
+
+                                                                 Table 22: Pin-out and pin connections
+
+ Pin#        Name            I/O              Interface Description                               Connect to
+                             Type                                                                 in SPI4W       In SPI3W           in I²C
+     1          SDO             Digital          Primary          SDO Serial data output in              SDO         DNC              GND for
+                                 I/O                                       SPI 4W                                                    default I2C
+                                                                  I2C Address bit-0 select in                                         address
+                                                                          I2C mode
+     2         ASDx             Digital        Secondary             Aux interface / OIS             VDDIO or     VDDIO or           VDDIO or
+                                 I/O                                     interface**                  DNC or       DNC or              DNC
+                                                                                                    Aux SDA or   Aux SDA or             or
+                                                                                                      OIS SDI      OIS SDI          Aux SDA or
+                                                                                                                                      OIS SDI
+     3         ASCx             Digital        Secondary              Aux interface / OIS            VDDIO or     VDDIO or           VDDIO or
+                                 I/O                                      interface**                 DNC or        DNC                DNC
+                                                                                                    Aux SCL or       or                 or
+                                                                                                     OIS SCK     Aux SCL or         Aux SCL or
+                                                                                                                  OIS SCK            OIS SCK
+     4          INT1           Digital                -                  Interrupt pin 1*                INT1       INT1               INT1
+                                I/O
+     5        VDDIO            Supply                 -            Digital I/O supply voltage            VDDIO      VDDIO              VDDIO
+                                                                          (1.2 … 3.6V)
+     6        GNDIO           Ground                  -                  Ground for I/O                  GNDIO      GNDIO              GNDIO
+     7         GND            Ground                  -           Ground for digital & analog             GND        GND                GND
+     8         VDD            Supply                  -             Power supply analog &                 VDD        VDD                VDD
+                                                                    digital domain (1.71V –
+                                                                              3.6V)
+     9          INT2           Digital                -                 Interrupt pin 2 *                INT2        INT2               INT2
+                                I/O
+    10         OCSB           Digital in       Secondary                 OIS interface              DNC*** or     DNC*** or          DNC*** or
+                                                                                                    OIS CSB       OIS CSB             OIS CSB
+    11         OSDO             Digital        Secondary                 OIS interface              DNC*** or     DNC*** or          DNC*** or
+                                 out                                                                OIS SDO       OIS SDO            OIS SDO
+    12          CSB           Digital in         Primary           Chip select for SPI mode           CSB           CSB              VDDIO****
+    13          SCx           Digital in         Primary           SCK for SPI serial clock           SCK           SCK                 SCL
+                                                                   SCL for I²C serial clock
+    14          SDx             Digital          Primary          SDA serial data I/O in I2C              SDI        SDIO                SDA
+                                 I/O                              SDI serial data input in SPI
+                                                                              4W
+                                                                  SDA serial data I/O in SPI
+                                                                              3W
+
+*) If INT1 and/or INT2 are not used, please do not connect them (DNC). INT1 and/or INT2 can also be configured as input in case
+the external data synchronization of FIFO is used.
+**) If secondary interface is unused, ASDx and ASCx can be connected to VDDIO or left unconnected. Do not connect to GND. If
+configured as AUX I/F to connect and I2C slave sensor device, ASCx operates in push/pull-mode, ASDA operates in open-drain-
+mode. The internal pull-up resistor of the device is configured in Register AUX_IF_TRIM.asda_pupsel.
+***) Can be tied to GND only if register IF_CONF.ois_en = 0
+****) DNC is not recommended, but possible, if the system design ensures that the voltage never drops below VIH (internal pull-up
+available).
+
+
+
+
+Modifications reserved | Data subject to change without notice                                                   Document number: BST-BMI270-DS000-08
+

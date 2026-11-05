@@ -1,0 +1,1 @@
+const i=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(i.parentProjectUuid!=='fcdb968b44ed42aea16e526ed94a0932'||i.uuid!=='84f6d612d3f054de')throw Error('wrong schematic');return {identity:i,drc:await eda.sch_Drc.check(true,false,true),source:await eda.sys_FileManager.getDocumentSource()};

@@ -1,0 +1,164 @@
+{
+  "type": "result",
+  "id": "34310a23-bb28-4600-8c67-6c97c3934c47",
+  "result": {
+    "pass": true,
+    "report": [
+      {
+        "ref": "U1",
+        "pin": "4",
+        "expected": "I2S_BCLK",
+        "actual": "I2S_BCLK",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "pin": "5",
+        "expected": "I2S_WS",
+        "actual": "I2S_WS",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "pin": "6",
+        "expected": "MIC_DOUT",
+        "actual": "MIC_DOUT",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "pin": "7",
+        "expected": "SPK_DIN",
+        "actual": "SPK_DIN",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "pin": "12",
+        "expected": "I2C_SDA",
+        "actual": "I2C_SDA",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "pin": "17",
+        "expected": "I2C_SCL",
+        "actual": "I2C_SCL",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "pin": "18",
+        "expected": "IMU_INT",
+        "actual": "IMU_INT",
+        "pass": true
+      },
+      {
+        "ref": "U1",
+        "pin": "19",
+        "expected": "CHG_INT",
+        "actual": "CHG_INT",
+        "pass": true
+      },
+      {
+        "ref": "U2",
+        "pin": "4",
+        "expected": "IMU_INT",
+        "actual": "IMU_INT",
+        "pass": true
+      },
+      {
+        "ref": "U2",
+        "pin": "13",
+        "expected": "I2C_SCL",
+        "actual": "I2C_SCL",
+        "pass": true
+      },
+      {
+        "ref": "U2",
+        "pin": "14",
+        "expected": "I2C_SDA",
+        "actual": "I2C_SDA",
+        "pass": true
+      },
+      {
+        "ref": "U3",
+        "pin": "1",
+        "expected": "I2S_WS",
+        "actual": "I2S_WS",
+        "pass": true
+      },
+      {
+        "ref": "U3",
+        "pin": "4",
+        "expected": "I2S_BCLK",
+        "actual": "I2S_BCLK",
+        "pass": true
+      },
+      {
+        "ref": "U3",
+        "pin": "6",
+        "expected": "MIC_DOUT",
+        "actual": "MIC_DOUT",
+        "pass": true
+      },
+      {
+        "ref": "U4",
+        "pin": "1",
+        "expected": "SPK_DIN",
+        "actual": "SPK_DIN",
+        "pass": true
+      },
+      {
+        "ref": "U4",
+        "pin": "14",
+        "expected": "I2S_WS",
+        "actual": "I2S_WS",
+        "pass": true
+      },
+      {
+        "ref": "U4",
+        "pin": "16",
+        "expected": "I2S_BCLK",
+        "actual": "I2S_BCLK",
+        "pass": true
+      },
+      {
+        "ref": "U5",
+        "pin": "B1",
+        "expected": "I2C_SCL",
+        "actual": "I2C_SCL",
+        "pass": true
+      },
+      {
+        "ref": "U5",
+        "pin": "C1",
+        "expected": "I2C_SDA",
+        "actual": "I2C_SDA",
+        "pass": true
+      },
+      {
+        "ref": "U5",
+        "pin": "A1",
+        "expected": "CHG_INT",
+        "actual": "CHG_INT",
+        "pass": true
+      },
+      {
+        "ref": "U6",
+        "pin": "2",
+        "expected": "I2C_SCL",
+        "actual": "I2C_SCL",
+        "pass": true
+      },
+      {
+        "ref": "U6",
+        "pin": "3",
+        "expected": "I2C_SDA",
+        "actual": "I2C_SDA",
+        "pass": true
+      }
+    ]
+  },
+  "timestamp": 1793197157914
+}

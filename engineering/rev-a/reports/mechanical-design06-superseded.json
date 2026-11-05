@@ -1,0 +1,6 @@
+{
+  "status": "FAILED_STATIC_CHECK_SUPERSEDED",
+  "reason": "Exact static collisions detected in log; full sweep not completed. Superseded by cavity and clamp access correction.",
+  "log": "reports/mechanical-design06-validation.log",
+  "sha256": "580cd2d5c3a3b6781c4415996a7a25aea0dc31e9ea0b956494dcc554f7ce2c7d"
+}

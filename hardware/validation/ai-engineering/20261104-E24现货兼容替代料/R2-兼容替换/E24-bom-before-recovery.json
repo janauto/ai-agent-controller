@@ -1,0 +1,18 @@
+{
+  "type": "result",
+  "id": "6cfd3526-6fc2-4fc9-93bc-120fc5edc3ae",
+  "result": {
+    "id": {
+      "documentType": 3,
+      "uuid": "fee77b071a08564b",
+      "tabId": "fee77b071a08564b@584e735356994bad95ca9e4e224750d0",
+      "parentProjectUuid": "584e735356994bad95ca9e4e224750d0"
+    },
+    "file": {
+      "sha256": "d62e1079b221a90a19c56471ea017cb09522e89034b68de9a14bcce3e87eb878",
+      "path": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261103-audio-crosstalk/E24-bom-before-recovery.epro2"
+    },
+    "release_authorized": false
+  },
+  "timestamp": 1793752171718
+}

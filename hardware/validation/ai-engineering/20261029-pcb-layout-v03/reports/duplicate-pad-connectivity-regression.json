@@ -1,0 +1,53 @@
+{
+  "scope": "Offline fixture only; no PCB changed",
+  "physical_U1_pad41_count": 9,
+  "one_duplicate_connected_must_fail": true,
+  "all_duplicates_connected_must_pass": true,
+  "negative": [
+    {
+      "net": "GND",
+      "nodes": [
+        "U1.1",
+        "U1.41"
+      ],
+      "expanded_nodes": [
+        "U1.1",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]"
+      ],
+      "missing": [],
+      "connected": false
+    }
+  ],
+  "positive": [
+    {
+      "net": "GND",
+      "nodes": [
+        "U1.1",
+        "U1.41"
+      ],
+      "expanded_nodes": [
+        "U1.1",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]"
+      ],
+      "missing": [],
+      "connected": true
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,18 @@
+{
+  "type": "result",
+  "id": "2a781c1a-86a9-489f-b538-dbf3b539ce7e",
+  "result": {
+    "id": {
+      "documentType": 3,
+      "uuid": "fee77b071a08564b",
+      "tabId": "fee77b071a08564b@584e735356994bad95ca9e4e224750d0",
+      "parentProjectUuid": "584e735356994bad95ca9e4e224750d0"
+    },
+    "file": {
+      "sha256": "3c985601a580805fd3591a06a4ae89777768add152bb7f8cbf5090a3ab74c597",
+      "path": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261103-audio-crosstalk/E24-bom-r4-final-project.epro2"
+    },
+    "release_authorized": false
+  },
+  "timestamp": 1793757945514
+}

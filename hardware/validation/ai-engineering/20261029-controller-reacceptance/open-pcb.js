@@ -1,0 +1,1 @@
+const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(d.parentProjectUuid!=='da0f3deddf6b4ffa81a00b0b085918dd')throw Error('wrong project');await eda.dmt_EditorControl.openDocument('9ad23b749a0c2b40');return await eda.dmt_SelectControl.getCurrentDocumentInfo();

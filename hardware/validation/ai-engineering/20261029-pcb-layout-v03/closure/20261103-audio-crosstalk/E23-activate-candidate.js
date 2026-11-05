@@ -1,0 +1,1 @@
+if((await eda.dmt_Project.getCurrentProjectInfo()).uuid!=='6f9c0ddc95f84532bd1c097ab7285e02')throw Error('wrong project');return{opened:await eda.dmt_EditorControl.openDocument('fee77b071a08564b')};

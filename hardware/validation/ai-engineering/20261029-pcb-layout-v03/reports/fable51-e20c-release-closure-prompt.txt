@@ -1,0 +1,17 @@
+请继续实际 Claude Fable 5.1 定点闭环，不改文件，不重做整板长审查。先读 reports/fable51-e20c-final-review.md，然后读本次新增精确证据（全部在 closure/20261102-independent-fixes/）：
+E20C-independent-reimport-verification.json
+E20C-review-followup-evidence.json
+E20C-reimport-cam-geometry-delta.json
+E20C-final-silkscreen-validation.json
+E20C-marker-reopened-final.json（只需开头DRC和相关字段；不要为了很长source浪费轮次）
+E20C-add-D1-cathode-marker-r2.json（实际native marker）
+E20C-final-CAM-details.png（旧版本尚无D1阴极条，仅作为发现问题的before；已补native bottom silk x9.4,y9.7–11.3,w.15）
+本次补充/纠正：
+- 独立新工程99387c22eda1480dbc72a11b2276c97f实际导入主PCB及P1/P2，原生关联Board后保存/真实关闭/重开，主PCB和完整SCH都是[]。65实体、269物理焊盘全部字段与源相等。SW3/4库缓存UUID迁移但所有几何逐记录相等。原生RULE等没改。一次copySchematicPage未载入源页失败，载入后成功，不隐瞒失败。
+- 新工程最新Gerber与原E20C导出字节不同（时间戳及光圈序列不同），不能说跨导出逐字节一致。独立解析六层顶/底铜、阻焊、锡膏的几何对称差**全是0mm²**。最终CAM与自己对应的native包除丝印外逐字节不变，两个命题须区分。
+- 目视D1单向TVS SMF6.0A-T13原有丝印阴极不明确，已原生加阴极条，D1.1接VBUS_FUSED，D1.2接GND。原生再保存重开DRC0，组件/焊盘全部没变，editable source仅新增1POLY；DOCHEAD/POURED缓存重生有差异，不冒充全source字节不变。
+- R15铜边距约.35mm；2026-11-03实际查询JLCPCB官方FR4 Routed能力 https://jlcpcb.com/capabilities/pcb-capabilities/ 要求>=.2mm、普通锣边±.2mm。原生规则仍.3mm；不采用FPC/V-cut要求。不强行建议在24mm板用50×50mm起的高精度选项。
+- 逐原生坐标核算发现除2.2mm VBUS/D-局部投影外，还有1.4mm VBUS/D+的0.020mm宽投影重合；原来漏述，现明确补充，见evidence JSON。原长29.5mm叠置已消除。没有SI仿真或实测，不能把估算耦合电容/“全速不敏感”说成已证明。
+- U10源封装topSolderExpansion实际为0，先前.0508的前提不正确；0是否代表继承默认须以制造文件为准，不猜。当前两版制造层几何全等，U10已在既有电气与几何评审中通过。U6实际.0510032mm对TI示例.05max按上一轮说明记录；不宣称严格同值，不改检查规则或隐藏警告。
+- L1料号XFL4020-222MEC，封装沿用XAL4030-332MEC命名、推荐焊盘几何相容，装配说明将明确采购按BOM的2.2uH料号，不能按封装名称买3.3uH。
+请最多1000–1600中文字，指出上述闭环是否足以冻结**仅裸板原型试制**版本，实际整机性能/产品交付仍HOLD。若还需工程修改请具体说明。不要为迎合而忽略新证据，也不要要求打样前先完成只能样板完成的实验。

@@ -1,0 +1,81 @@
+{
+  "status": "SCHEMATIC_SAVED_SOURCE_TERMINALS_MATCH_ERC_PENDING",
+  "source_boards": [
+    {
+      "board": "aikey_main",
+      "terminal_nets": {
+        "TP29": "3V3",
+        "TP6": "BATT_NTC",
+        "TP22": "BOOT_N",
+        "TP13": "GND",
+        "TP15": "GND",
+        "TP17": "GND",
+        "TP19": "GND",
+        "TP2": "GND",
+        "TP21": "GND",
+        "TP26": "GND",
+        "TP30": "GND",
+        "TP7": "GND",
+        "TP12": "KEY_L",
+        "TP14": "KEY_R",
+        "TP18": "KEY_SIDE",
+        "TP16": "KEY_VOICE",
+        "TP9": "LRA_N",
+        "TP8": "LRA_P",
+        "TP20": "MCU_EN",
+        "TP27": "MIC_CLK",
+        "TP25": "MIC_VDD",
+        "TP28": "PDM_DATA",
+        "TP10": "PWR_EN",
+        "TP11": "SYS",
+        "TP24": "UART_RX",
+        "TP23": "UART_TX",
+        "TP4": "USB_DM",
+        "TP3": "USB_DP",
+        "TP5": "VBAT",
+        "TP1": "VBUS"
+      }
+    },
+    {
+      "board": "aikey_power",
+      "terminal_nets": {
+        "TP3": "GND",
+        "TP2": "PWR_EN",
+        "TP1": "SYS"
+      }
+    },
+    {
+      "board": "aikey_usb",
+      "terminal_nets": {
+        "TP2": "GND",
+        "TP4": "USB_DM",
+        "TP3": "USB_DP",
+        "TP1": "VBUS"
+      }
+    },
+    {
+      "board": "aikey_mic",
+      "terminal_nets": {
+        "TP3": "GND",
+        "TP2": "MIC_CLK",
+        "TP1": "MIC_VDD",
+        "TP4": "PDM_DATA"
+      }
+    },
+    {
+      "board": "aikey_back_key",
+      "terminal_nets": {
+        "TP2": "GND",
+        "TP1": "KEY"
+      }
+    },
+    {
+      "board": "aikey_top_key",
+      "terminal_nets": {
+        "TP2": "GND",
+        "TP1": "KEY"
+      }
+    }
+  ],
+  "battery": "Supplier pack and NTC grade remain qualification items"
+}

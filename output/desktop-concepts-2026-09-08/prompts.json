@@ -1,0 +1,42 @@
+{
+  "date": "2026-09-08",
+  "mode": "built-in image_gen",
+  "reference_images": [
+    "reference/selected-ID01-six-views.png",
+    "prototype/output/structure02/AI键盘-C结构草案02-assembled.png"
+  ],
+  "purpose": "桌面停放外观图片评估；未建立新3D；尺寸、键位与结构不作为工程依据",
+  "base_prompt": "Use case: product-mockup. Create a beautiful, photorealistic industrial design concept photograph for a HANDHELD AI CODING CONTROLLER resting on a desk. This is a 2D mood/concept study, not engineering CAD.\nReference image 1 is the identity / ID reference with six views. Reference image 2 is the current prototype: use its RECESSED flush voice key below the head and low drawing key, not the old protruding trigger. Preserve the same handheld device identity and proportions in every image: 116 mm high, about 52 mm wide, waisted one-hand grip, tilted oval head with precisely TWO dark diagonal thumb buttons (larger near L and smaller far R), tiny cyan status slit, warm satin grey shell, charcoal palm grip and dark woven hand strap. Compact and refined, clear shoulder, crisp parting line, no bulbous redesign. Reference text, diagrams and panels are NOT to be copied.\nThe design problem is making the controller look intentional, quiet and sophisticated on a desk instead of a freestanding awkward handle. Design ONLY the requested docking/resting accessory and the resting orientation. Show the entire device including head, grip and strap, readable and physically plausible, with unobstructed keys. Support the NON-BUTTON areas of the housing, never rest its weight on a button. No charging/contact details needed; no lights added on the accessory.\nScene: real minimalist AI coding desk, warm light-grey desktop, subtle out-of-focus lower edge of a large monitor at the far back and an edge of a slim keyboard for honest scale. Product + stand together prominently fill about 65% of image. Premium understated industrial product photography, realistic injection-molded parts and thin anodized metal where useful, controlled 3/4 view, soft daylight, natural contact shadows. Match the pale grey/charcoal palette of the reference. No people, no hands, no brand names, no promotional copy, no technical dimensions, no exploded views. Include only a small clean scheme number at upper left as specified. Landscape 3:2 image, high detail.",
+  "variants": [
+    {
+      "id": "01",
+      "name": "低卧斜托",
+      "detail": "Scheme 01 — LOW RECLINED CRADLE. Render the controller reclining almost horizontally, its long axis only 20 degrees above the desktop, NOT standing vertically. A very low angular wedge cradle holds the palm-facing side on two small soft support patches; head raised slightly, dark diagonal thumb keys clearly visible at far end. Entire grip exposed for easy pickup; slim shallow charcoal cradle and warm grey bevel, about 130 x 66 mm footprint. Its silhouette should evoke a refined desktop instrument, NOT a mouse or a toothbrush. Strap neatly nested into a channel under the body. Minimal accessory under only the lower half, no high backrest. Small upper-left number \"01\"."
+    },
+    {
+      "id": "02",
+      "name": "浅盘归位",
+      "detail": "Scheme 02 — DESKTOP VALET TRAY. Render the controller lying fully horizontally, long axis parallel to desktop, diagonally placed in a low rectangular 160 x 85 mm precision tray with clean chamfered corners. The tray is low, around 10 mm, warm grey hard outer shell with a charcoal custom-shaped soft insert. Use a camera high enough to clearly see the entire tray and the two-button head. Device is resting on its palm-side non-button shell pads with a discreet pocket for the strap; low back keys are relieved in the insert, visible controls never touch tray. Tray leaves a small finger pickup notch. Product should read as a composed desktop tool, not a utensil holder. Entire object visible. Small upper-left number \"02\"."
+    },
+    {
+      "id": "03",
+      "name": "偏心斜立座",
+      "detail": "Scheme 03 — CANTED SCULPTURAL PEDESTAL. Render the exact controller at 60 degrees to the tabletop, thus tilted back 30 degrees from vertical. Small asymmetric low faceted weighted plinth, about 90 x 75 mm and 12 mm tall, a shallow heel socket and a short discreet palm-side spine hold the lower non-button housing. Device angled with intention as a sculptural desk instrument. Tiny lower shell insertion only, most of grip fully visible; support spine concealed by the grip from this view. Avoid round toothbrush charging cup, huge pedestal, speaker or joystick visual; accessory uses planar facets and delicate bevels contrasting with waisted shell. Buttons and strap remain in same identity. Small upper-left number \"03\"."
+    },
+    {
+      "id": "04",
+      "name": "极简桥托",
+      "detail": "Scheme 04 — OPEN BRIDGE SADDLE. This design must look substantially LIGHTER and OPEN compared to a tray or wedge. Controller is horizontal with a slight 10-degree tilt, held at TWO very small soft saddles on its non-button shell regions; the saddles sit on two thin folded brushed aluminium ribs connected by a near-invisible flat bottom rail. Large see-through negative space beneath most of the grip; NO bowl, NO enclosing tray walls, NO thick base. Keep actual gravity and two supported contact points plausible, do not levitate. Thin metal edges with safe small rounded chamfers, charcoal replaceable pads. The side of the grip is completely accessible for grasping. Entire body and two-button sloped head visible. Position diagonally on the desk near keyboard. Small upper-left number \"04\"."
+    },
+    {
+      "id": "05",
+      "name": "桌沿侧挂",
+      "detail": "Scheme 05 — DESK-EDGE SIDE CADDY. Photograph the edge of a minimalist light-grey desk, a sliver of keyboard and monitor visible ON TOP. The controller hangs/rests vertically on the OUTSIDE of the desk edge, directly BELOW the tabletop plane, with the sloped two-button head just below that plane; it is not blocking the desktop. A compact sophisticated C-shaped desk clamp in matte charcoal with a very thin grey top lip and a small rigid lower supporting heel cup holds its lower non-button housing. Clamp underside visible enough to understand how it holds the desk; face the controller toward the viewer. A slender palm-side backplate connects heel cup to the clamp and prevents swinging. Strap is not load-bearing. The controller is held by the support and gravity, no floating object, no hook through any button. Show desktop edge and entire device from useful 3/4 angle. Small upper-left number \"05\"."
+    },
+    {
+      "id": "06",
+      "name": "翻盖收纳盒",
+      "detail": "Scheme 06 — PRECISION STORAGE CASE. A beautiful shallow rigid clamshell case on the desktop, like a refined architectural instrument case, rectangular with softly chamfered corners, slim warm-grey satin hard shell. Main hero shows case OPEN with exact controller lying horizontally in charcoal fitted soft liner, completely visible head and two diagonal thumb buttons, recessed voice key and neat strap channel. Hinge along the long rear side. The lid is open 105 degrees, plain graphite lining, restrained mechanical hinge, no text or logo. All key areas have clearance, held by non-button shell. Case no larger than necessary about 155 x 80 mm. At back right include a SMALL SECOND VIEW of same case CLOSED (no second controller), to show a quiet cohesive object on the desk when not in use; do not make it a split grid, arrange both as a tasteful design concept photographic scene. Closed lid fully hides controller, clean single seam, no latch clutter. Small upper-left number \"06\"."
+    }
+  ]
+}

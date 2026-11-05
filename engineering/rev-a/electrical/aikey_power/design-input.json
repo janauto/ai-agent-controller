@@ -1,0 +1,118 @@
+{
+  "title": "AI KEY power-enable switch",
+  "size_mm": [
+    14,
+    7
+  ],
+  "parts": [
+    {
+      "ref": "SW1",
+      "symbol": "PowerSwitch",
+      "value": "SS12SDP4",
+      "nets": {
+        "1": null,
+        "2": "PWR_EN",
+        "3": "SYS"
+      },
+      "sch": [
+        101.6,
+        63.5
+      ],
+      "pcb": [
+        57,
+        53.5
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "SS12SDP4",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R1",
+      "symbol": "Resistor",
+      "value": "10k 1%",
+      "nets": {
+        "1": "PWR_EN",
+        "2": "GND"
+      },
+      "sch": [
+        101.6,
+        96.52
+      ],
+      "pcb": [
+        57,
+        51
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "TP1",
+      "symbol": "Terminal",
+      "value": "SYS_WIRE",
+      "nets": {
+        "1": "SYS"
+      },
+      "sch": [
+        160.02,
+        50.8
+      ],
+      "pcb": [
+        63.2,
+        51.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP2",
+      "symbol": "Terminal",
+      "value": "PWR_EN_WIRE",
+      "nets": {
+        "1": "PWR_EN"
+      },
+      "sch": [
+        160.02,
+        76.2
+      ],
+      "pcb": [
+        63.2,
+        53.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP3",
+      "symbol": "Terminal",
+      "value": "GND_WIRE",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        160.02,
+        101.6
+      ],
+      "pcb": [
+        63.2,
+        55.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    }
+  ],
+  "status": "routing and ERC/DRC must be checked separately"
+}

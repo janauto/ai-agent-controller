@@ -1,0 +1,47 @@
+[
+  {
+    "part": "CL10A106KP8NNN",
+    "voltage_V": 3.3,
+    "nominal_uF": 10,
+    "typical_bias_change_percent": -55.71168912559489,
+    "typical_biased_uF": 4.4288310874405115,
+    "tolerance_factor": 0.9,
+    "temperature_allowance_factor": 0.85,
+    "additional_aging_reserve_factor": 0.9,
+    "engineering_screen_uF": 3.049250203702792,
+    "required_effective_uF": 1,
+    "guaranteed_minimum": false,
+    "source": "sources/Samsung-CL10A106KP8NNN-curves.json",
+    "source_sha256": "aa80f57cecc565fa23ac369f66137dfcac3dd1d641c24f8233fe812a2e4ee934"
+  },
+  {
+    "part": "CL10A106KP8NNN",
+    "voltage_V": 4.5,
+    "nominal_uF": 10,
+    "typical_bias_change_percent": -68.03684927209999,
+    "typical_biased_uF": 3.1963150727900014,
+    "tolerance_factor": 0.9,
+    "temperature_allowance_factor": 0.85,
+    "additional_aging_reserve_factor": 0.9,
+    "engineering_screen_uF": 2.2006629276159164,
+    "required_effective_uF": 1,
+    "guaranteed_minimum": false,
+    "source": "sources/Samsung-CL10A106KP8NNN-curves.json",
+    "source_sha256": "aa80f57cecc565fa23ac369f66137dfcac3dd1d641c24f8233fe812a2e4ee934"
+  },
+  {
+    "part": "CL10A106KP8NNN",
+    "voltage_V": 5.25,
+    "nominal_uF": 10,
+    "typical_bias_change_percent": -73.32252265619546,
+    "typical_biased_uF": 2.6677477343804545,
+    "tolerance_factor": 0.9,
+    "temperature_allowance_factor": 0.85,
+    "additional_aging_reserve_factor": 0.9,
+    "engineering_screen_uF": 1.836744315120943,
+    "required_effective_uF": 1,
+    "guaranteed_minimum": false,
+    "source": "sources/Samsung-CL10A106KP8NNN-curves.json",
+    "source_sha256": "aa80f57cecc565fa23ac369f66137dfcac3dd1d641c24f8233fe812a2e4ee934"
+  }
+]

@@ -1,0 +1,24 @@
+import FreeCAD as App
+import FreeCADGui as Gui
+from pathlib import Path
+root=Path('/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/engineering/rev-a')
+doc=App.openDocument(str(root/'mechanical/AIKEY_REVA.FCStd'))
+for o in doc.Objects:
+    if o.ViewObject:o.ViewObject.Visibility=False
+for o in doc.getObject('Assembly').Group:
+    o.ViewObject.Visibility=True
+    o.ViewObject.DisplayMode='Flat Lines'
+    o.ViewObject.LineWidth=1.0
+    color=(.65,.67,.68)
+    if 'Shell' in o.Name or o.Name=='TopCover':color=(.76,.75,.71)
+    elif 'Key' in o.Name:color=(.20,.24,.25)
+    elif 'PCB' in o.Name:color=(.08,.4,.3)
+    elif 'Battery' in o.Name:color=(.3,.42,.52)
+    o.ViewObject.ShapeColor=color
+doc.getObject('Assembly').ViewObject.Visibility=True
+view=Gui.activeDocument().activeView()
+view.setCameraOrientation(App.Rotation(App.Vector(0,0,1),App.Vector(1,.55,1.8)).Q)
+view.fitAll()
+Gui.activeDocument().activeView().redraw()
+doc.save()
+view.saveImage(str(root/'reports/mechanical-assembled.png'),1400,1100,'White')

@@ -1,0 +1,40 @@
+{
+  "status": "PROPOSAL_NOT_WRITTEN_OR_GEOMETRY_VALIDATED",
+  "units": "mm in native PCB XY",
+  "main_board": {"copper_layers": 2, "width": 24, "height": 94.5, "thickness": 1.2},
+  "usb_series": {
+    "designators": ["R15", "R16"],
+    "manufacturer_part": "0603WAF220JT5E", "supplier_id": "C23345", "ohms": 22,
+    "device_uuid": "dc350a4449fc446cb76492694e54aa4c",
+    "system_library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "mcu_nets": ["USB_D_N_MCU", "USB_D_P_MCU"],
+    "placement_candidates": [[3.8,78], [3.8,76.6]], "layer": 2
+  },
+  "vbus_detector": {
+    "status": "requires full datasheet and GPIO NC verification before implementation",
+    "Q1": {"manufacturer": "CJ", "part": "2N7002", "supplier_id": "C8545", "device_uuid": "f8007837564a4f1fa0e6b57b81dccb0d", "pins": {"1": "USB_VBUS_GATE", "2": "GND", "3": "USB_VBUS_PRESENT_N"}},
+    "R17": {"ohms":10000,"from":"3V3","to":"USB_VBUS_PRESENT_N","supplier_id":"C25804"},
+    "R18": {"ohms":100000,"from":"USB_VBUS_RAW","to":"USB_VBUS_GATE","supplier_id":null},
+    "R19": {"ohms":1000000,"from":"USB_VBUS_GATE","to":"GND","supplier_id":null},
+    "datasheet":"https://www.jscj-elec.com/gallery/file/2N7002%20SOT-23%20V2.0.pdf",
+    "gpio":null
+  },
+  "key_harness": {
+    "status":"candidate coordinates require all-copper/keepout and MCAD validation",
+    "pin_rule":{"1":"corresponding KEY signal","2":"GND"},
+    "main_pad_size":[1.5,2.0], "main_layer":2,
+    "main_terminations":[
+      {"main":"J5","key":"J9","switch":"SW1","net":"KEY_LEFT","pads":[[18,75.2],[21,75.2]]},
+      {"main":"J6","key":"J10","switch":"SW2","net":"KEY_RIGHT","pads":[[19.5,69],[22.5,69]]},
+      {"main":"J7","key":"J11","switch":"SW3","net":"KEY_VOICE","pads":[[22.32,53.7],[22.32,56.7]]},
+      {"main":"J8","key":"J12","switch":"SW4","net":"KEY_SIDE","pads":[[4.5,38],[4.5,41]]}
+    ],
+    "key_boards":[{"name":"KEY_L","size":[9,6.8,0.8]},{"name":"KEY_R","size":[9,6.8,0.8]},{"name":"KEY_V","size":[9,6.8,0.8]},{"name":"KEY_S","size":[9,9,0.8]}],
+    "key_wire_pads_local_centres":[[-1.5,0],[1.5,0]],
+    "key_wire_pad_size":[1.5,2.0], "key_wire_layer":2,
+    "key_via_candidates_local":[[0,2.8],[0,-2.8]],
+    "mechanical_pending":"Validate bottom solder/wire pocket >= 1 mm; existing 0.2 mm holder gap does not accommodate wires. Update holder and wire trajectories, preserve outer envelope and demonstrate clearance."
+  },
+  "expected_counts_if_all_parts_adopted":{"main_components":62,"key_components_total":8,"all_components":70,"all_physical_pads":284},
+  "release":false
+}

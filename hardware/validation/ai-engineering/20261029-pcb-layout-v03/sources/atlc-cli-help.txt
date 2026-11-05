@@ -1,0 +1,40 @@
+/private/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pack-v03-atlc-ccd5btzh/atlc-4.6.1/src/atlc: illegal option -- h
+atlc 4.6.1: options are:
+  -C       
+      Print Licence and copying information
+  -s       
+      Skip writing the Ex, Ey, E, V, U and Er files bitmap (.bmp) files
+  -S       
+      Skip writing the Ex, Ey, E, V, U and Er files binary (.bin) files
+  -v       
+      Be verbose (-vv -vvv or -vvvv gives progressively more information)
+  -c cutoff
+      where 'cutoff' sets the cutoff criteria - see html docs or man page.
+  -d rrggbb=Er
+      where the colour rrggbb (in hex) is a (d)ielectric of permittivity Er.
+  -i factor
+      which lightens (factor>2.0) or darkens (1.0 <factor<2.0) output bitmaps.
+  -p prefix
+      where 'prefix' is a name (normally a directory) added in front of output files
+  -r rate_multiplier
+      where 'rate_multiplier' sets the rate multipler (1 <= r < 2)
+ atlc 4.6.1: options are:
+  -C       
+      Print Licence and copying information
+  -s       
+      Skip writing the Ex, Ey, E, V, U and Er files bitmap (.bmp) files
+  -S       
+      Skip writing the Ex, Ey, E, V, U and Er files binary (.bin) files
+  -v       
+      Be verbose (-vv -vvv or -vvvv gives progressively more information)
+  -c cutoff
+      where 'cutoff' sets the cutoff criteria - see html docs or man page.
+  -d rrggbb=Er
+      where the colour rrggbb (in hex) is a (d)ielectric of permittivity Er.
+  -i factor
+      which lightens (factor>2.0) or darkens (1.0 <factor<2.0) output bitmaps.
+  -p prefix
+      where 'prefix' is a name (normally a directory) added in front of output files
+  -r rate_multiplier
+      where 'rate_multiplier' sets the rate multipler (1 <= r < 2)
+ 

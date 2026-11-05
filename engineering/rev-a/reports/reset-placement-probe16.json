@@ -1,0 +1,12 @@
+[
+  {
+    "part": "reset_board_y2_6",
+    "outside_mm3": 0.0,
+    "collisions": []
+  },
+  {
+    "part": "reset_switch_y1_1",
+    "outside_mm3": 0.0,
+    "collisions": []
+  }
+]

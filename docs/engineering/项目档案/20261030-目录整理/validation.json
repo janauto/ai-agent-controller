@@ -1,0 +1,61 @@
+{
+  "pass": true,
+  "links_checked": 63,
+  "broken_links": [],
+  "moved_files": [
+    {
+      "target": "archive/20260908-id01-research/design-brief.md",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "archive/20260908-id01-research/design-prompts.md",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "archive/20260908-id01-research/research-market.md",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "archive/20260908-id01-research/research-controllers.md",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "archive/20260908-id01-research/research-ergonomics.md",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "archive/20260908-id01-research/research-ergonomic-variants.md",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "archive/20260908-id01-research/AI键盘-ID01-六视图.png",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "archive/20260908-id01-research/AI键盘-ID01-握持交互.png",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "scripts/research/build_review_pdf.py",
+      "sha_ok": true,
+      "old_path_absent": true
+    },
+    {
+      "target": "scripts/research/fetch-product-shots.py",
+      "sha_ok": true,
+      "old_path_absent": true
+    }
+  ],
+  "pdf_cli_help_pass": true,
+  "image_fetch_dry_run_pass": true,
+  "native_CAD_moved": false,
+  "initial_failure": "One newly authored relative link had an extra parent component; corrected without moving any further source."
+}

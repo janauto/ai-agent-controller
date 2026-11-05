@@ -1,0 +1,14 @@
+{
+  "native_rows": 65,
+  "excluded": [
+    "J2",
+    "J5",
+    "J6",
+    "J7",
+    "J8"
+  ],
+  "CPL_rows": 60,
+  "BOM_refs": 60,
+  "same_designators": true,
+  "CPL_sha256": "e1cbdb839d6b1438c886471a771c4a3ff04f159e39c2018928effafe8d82dfbc"
+}

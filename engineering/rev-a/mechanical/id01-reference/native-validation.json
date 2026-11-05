@@ -1,0 +1,214 @@
+{
+  "status": "NATIVE_EXTERIOR_SAVED_REOPENED_VALID_SOLIDS",
+  "native_file": "/Users/linxiansheng/.cache/ai-key-rev-a/id01-reference/AIKEY_ID01_REFERENCE_04.FCStd",
+  "sha256": "b99c578823b57203402a6e21a64535036baed119a3a027419f74829507b8c19b",
+  "native_gui_saved": true,
+  "source_image_sha256": "97d5b01755bf8b65d162aa572840c70510ab536295d32cb31e01278db791a385",
+  "parts": [
+    {
+      "name": "PalmGrip",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4616.702496792368
+    },
+    {
+      "name": "VoiceTrigger",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5992.309321413662
+    },
+    {
+      "name": "DrawingKeyGoldBezel",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 38.18439093300934
+    },
+    {
+      "name": "DrawingKey",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 212.50237629548332
+    },
+    {
+      "name": "ThumbL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1356.558172343552
+    },
+    {
+      "name": "ThumbLSeal",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 20.515255963327746
+    },
+    {
+      "name": "LegendL",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.12514847701869708
+    },
+    {
+      "name": "TactileDot",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.0966329052493606
+    },
+    {
+      "name": "ThumbR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1006.7291629469931
+    },
+    {
+      "name": "ThumbRSeal",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 17.565495931017495
+    },
+    {
+      "name": "LegendR",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.24856819323620255
+    },
+    {
+      "name": "StatusLightWindow",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 21.052745028423324
+    },
+    {
+      "name": "TopCover",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4558.882441307888
+    },
+    {
+      "name": "USBRim",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5.061365440504085
+    },
+    {
+      "name": "USBCavity",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.2211970760617785
+    },
+    {
+      "name": "LanyardRim",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4.358566131202264
+    },
+    {
+      "name": "LanyardCavity",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.0191422746429832
+    },
+    {
+      "name": "USBTongue",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.8610686437204863
+    },
+    {
+      "name": "MainHousing",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 26533.838995810875
+    },
+    {
+      "name": "HandStrap",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1925.922904800612
+    },
+    {
+      "name": "StrapUpperBase",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 115.95948629922884
+    },
+    {
+      "name": "StrapUpperRing",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19.20232795006256
+    },
+    {
+      "name": "StrapUpperButton",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.081124768869074
+    },
+    {
+      "name": "StrapLowerBase",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 115.95948629922867
+    },
+    {
+      "name": "StrapLowerRing",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19.202327950062692
+    },
+    {
+      "name": "StrapLowerButton",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 35.081124768869074
+    },
+    {
+      "name": "RearPartingLine",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.706117413237084
+    },
+    {
+      "name": "FootPartingLine",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1.482930303025354
+    },
+    {
+      "name": "MicSymbolCapsule",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.33830767679975915
+    },
+    {
+      "name": "MicSymbolArc",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.485547876547184
+    },
+    {
+      "name": "MicSymbolStem",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.02674813273815277
+    },
+    {
+      "name": "MicSymbolBase",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 0.05937810066948958
+    }
+  ],
+  "dimensions": {
+    "cap_width_x_mm": 52.00000000013662,
+    "cap_depth_z_mm": 57.999999947958955,
+    "assembled_height_y_mm": 116.00000000069019,
+    "swept_grip_depth_z_mm": 71.63212442827962,
+    "including_strap_xyz_mm": [
+      52.80535514521395,
+      116.00000000069019,
+      71.63212442827962
+    ]
+  },
+  "scope": "Native exterior and exchange-file readback only; reference image fit and internal assembly qualification are separate.",
+  "dimension_priority": "User explicitly selected reference image visual proportions; original 46 mm cap label is not retained."
+}

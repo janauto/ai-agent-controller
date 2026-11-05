@@ -1,0 +1,16 @@
+{
+  "against_existing": [
+    {
+      "new": "L11",
+      "net": "IMU_INT",
+      "other": "SW7.3",
+      "other_net": "GND",
+      "other_kind": "pad",
+      "gap_mm": 0.126312
+    }
+  ],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": false
+}

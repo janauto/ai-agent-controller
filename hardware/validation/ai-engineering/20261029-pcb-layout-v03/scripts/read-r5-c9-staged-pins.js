@@ -1,0 +1,1 @@
+if(identity.uuid!=='84f6d612d3f054de')throw Error('Wrong R5 P1');return {old:await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId('24e80a5e22b82467'),staged:await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId('7fc4b61b0f7ac913')};

@@ -1,0 +1,6 @@
+if(identity.uuid!=='fee77b071a08564b')throw Error('Wrong PCB');
+const before=await eda.sys_FileManager.getDocumentSource(); if(!await eda.pcb_Document.save())throw Error('Save failed');
+const file=await eda.sys_FileManager.getDocumentFile('PACK-V03-R7-R8-CURRENT-MAIN-HOLD',undefined,'epro2');
+async function encode(f){if(!f)return null;const b=new Uint8Array(await f.arrayBuffer());let s='';for(let i=0;i<b.length;i+=32768)s+=String.fromCharCode(...b.subarray(i,i+32768));return {name:f.name,size:f.size,base64:btoa(s)};}
+let footprintFile=null,footprintError=null;try{footprintFile=await encode(await eda.sys_FileManager.getFootprintFileByFootprintUuid(["11a95e7bf310ca85", "145883715a3a5ce3", "1614a89380853d40", "18b9400c0e71ad83", "1b8e367c1bf5a038", "1ffe26dbb9a179e5", "24d4ae8facf91e57", "2fb167db39f5d5b9", "39458653f716ed64", "3f8729a778148053", "500954ce9d2c7738", "585aaa85e41104e5", "652f1b3324a3593a", "85f9914adad26bc7", "89e54ab0c306cde0", "8a56f9ba59db6df1", "8daf9ebbd141117f", "bf623448d19a8750", "cbc2853ae7812d3d", "dcaef99926b915ab", "de6f81dcf7b5714b", "e1e99c4bf48ac88e", "f608a6318bf9825c", "f64a6776405cfc8d"],'fcdb968b44ed42aea16e526ed94a0932','elibz2'));}catch(e){footprintError=String(e);}
+return {identity,before,after:await eda.sys_FileManager.getDocumentSource(),file:await encode(file),footprintFile,footprintError};

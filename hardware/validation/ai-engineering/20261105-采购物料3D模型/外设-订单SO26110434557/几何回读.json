@@ -1,0 +1,35 @@
+[
+  {
+    "file": "C262419-SKHLAJA010-外形占位.step",
+    "sha256": "1e85128f398fe53f4abb2e634bd22dc693d5a543e94c9b3114675210113e9367",
+    "bounds_mm": [
+      6.0,
+      3.5,
+      4.3
+    ],
+    "readback": "PASS",
+    "kind": "nominal simplified envelope; no leads, connector, mounting details or tolerances"
+  },
+  {
+    "file": "C2682305-LD0832AA-外形占位.step",
+    "sha256": "236ba0e72d3c807ddf66b07c0d22290a8a014009759b6cb0e364766e82323d1f",
+    "bounds_mm": [
+      8.0,
+      8.0,
+      3.2
+    ],
+    "readback": "PASS",
+    "kind": "nominal simplified envelope; no leads, connector, mounting details or tolerances"
+  },
+  {
+    "file": "C49246984-1510-外形占位.step",
+    "sha256": "6465ebee96e4e37e43eb2115447b92efccae464072785a253b634b8d1c91000b",
+    "bounds_mm": [
+      15.0,
+      10.0,
+      3.5
+    ],
+    "readback": "PASS",
+    "kind": "nominal simplified envelope; no leads, connector, mounting details or tolerances"
+  }
+]

@@ -1,0 +1,3 @@
+const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(d.uuid!=='8c7883d2e7a5118d')throw Error('wrong');
+const texts=JSON.parse(JSON.stringify(await eda.sch_PrimitiveText.getAll()));if(texts.length!==12)throw Error('Unexpected text set');for(const t of texts){await eda.sch_PrimitiveText.delete(t.primitiveId);const isTitle=t.fontSize===24&&!t.content.startsWith('AI ');await eda.sch_PrimitiveText.create(t.x,t.y,t.content,t.rotation,t.textColor,t.fontName,t.fontSize,t.bold,t.italic,t.underLine,isTitle?6:1);}
+await eda.sch_Document.save();return{sheet:JSON.parse(JSON.stringify(await eda.sch_PrimitiveComponent.getAll())).filter(c=>c.componentType==='sheet'),zoom:await eda.dmt_EditorControl.zoomToRegion(-50,2190,2010,80)};

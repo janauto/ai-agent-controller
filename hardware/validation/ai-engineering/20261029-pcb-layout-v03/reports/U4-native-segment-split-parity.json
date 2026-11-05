@@ -1,0 +1,33 @@
+{
+  "plan": "snapshots/u4-local-power-plan-r2.json",
+  "after": "snapshots/u4-local-power-r2-reopened-readback.json",
+  "planned_segments": 32,
+  "actual_added_segments": 33,
+  "groups": [
+    {
+      "net": "VSYS",
+      "layer": 1,
+      "hausdorff_mm": 1.6922807609420886e-06,
+      "symmetric_difference_mm2": 1.2586590700357212e-05
+    },
+    {
+      "net": "VSYS",
+      "layer": 2,
+      "hausdorff_mm": 1.8148523582752357e-06,
+      "symmetric_difference_mm2": 1.1283515729827017e-05
+    },
+    {
+      "net": "PA_GAIN",
+      "layer": 1,
+      "hausdorff_mm": 1.0599792324069338e-06,
+      "symmetric_difference_mm2": 2.964293310912052e-06
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "hausdorff_mm": 5.325879161495547e-06,
+      "symmetric_difference_mm2": 1.5182436222455357e-05
+    }
+  ],
+  "pass": true
+}

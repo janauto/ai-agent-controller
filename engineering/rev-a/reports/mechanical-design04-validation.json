@@ -1,0 +1,18 @@
+{
+  "status": "NOMINAL_STATIC_AND_KEY_SWEEP_PASS",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN04.FCStd",
+  "sha256": "6c8532550914edd62646d8fab31b40cb47de505a93667c3dd13324801435f117",
+  "parts": 48,
+  "invalid": [],
+  "static": {
+    "candidate_pairs": 175,
+    "collisions": []
+  },
+  "key_sweeps": {
+    "method": "Exact union of parallel extruded key primitives expanded by 0.55 mm, including simultaneous key sweeps",
+    "switch_interface": "Only centered actuator compression cylinder is treated as moving; all guide, fastener, board, shell and other module solids checked",
+    "collisions": []
+  },
+  "scope": "Nominal rigid geometry only. Does not prove printed tolerance, friction, return force, switch overtravel or RF performance.",
+  "elapsed_s": 655.3140287909919
+}

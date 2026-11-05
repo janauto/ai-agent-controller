@@ -1,0 +1,2312 @@
+[
+  {
+    "name": "KEY_L",
+    "color": [
+      0.9,
+      0.89,
+      0.86
+    ],
+    "group": "ID_PROPOSED",
+    "note": "ID key skin only; actuator/guide/stroke MD work; position tentative"
+  },
+  {
+    "name": "KEY_R",
+    "color": [
+      0.9,
+      0.89,
+      0.86
+    ],
+    "group": "ID_PROPOSED",
+    "note": "ID key skin only; actuator/guide/stroke MD work; position tentative"
+  },
+  {
+    "name": "KEY_VOICE",
+    "color": [
+      0.48,
+      0.49,
+      0.48
+    ],
+    "group": "ID_PROPOSED",
+    "note": "ID key skin only; actuator/guide/stroke MD work; position tentative"
+  },
+  {
+    "name": "KEY_DRAW",
+    "color": [
+      0.48,
+      0.49,
+      0.48
+    ],
+    "group": "ID_PROPOSED",
+    "note": "ID key skin only; actuator/guide/stroke MD work; position tentative"
+  },
+  {
+    "name": "FRONT_SHELL",
+    "color": [
+      0.9,
+      0.89,
+      0.86
+    ],
+    "group": "ID_PROPOSED",
+    "note": "ID shell construction; 1.6 mm profile inset is not minimum-wall certification"
+  },
+  {
+    "name": "REAR_GRIP",
+    "color": [
+      0.48,
+      0.49,
+      0.48
+    ],
+    "group": "ID_PROPOSED",
+    "note": "R2 flowing rear-panel boundary from shoulder to waist; surfacing proposal aligned to selected art"
+  },
+  {
+    "name": "PCB_SOURCE_000",
+    "color": [
+      0.05,
+      0.4,
+      0.27
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 0; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_001",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 1; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_002",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 2; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_003",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 3; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_004",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 4; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_005",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 5; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_006",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 6; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_007",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 7; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_008",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 8; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_009",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 9; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_010",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 10; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_011",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 11; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_012",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 12; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_013",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 13; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_014",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 14; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_015",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 15; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_016",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 16; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_017",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 17; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_018",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 18; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_019",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 19; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_020",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 20; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_021",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 21; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_022",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 22; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_023",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 23; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_024",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 24; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_025",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 25; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_026",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 26; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_027",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 27; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_028",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 28; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_029",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 29; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_030",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 30; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_031",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 31; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_032",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 32; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_033",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 33; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_034",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 34; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_035",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 35; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_036",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 36; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_037",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 37; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_038",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 38; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_039",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 39; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_040",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 40; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_041",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 41; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_042",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 42; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_043",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 43; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_044",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 44; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_045",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 45; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_046",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 46; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_047",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 47; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_048",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 48; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_049",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 49; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_050",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 50; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_051",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 51; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_052",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 52; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_053",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 53; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_054",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 54; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_055",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 55; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_056",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 56; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_057",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 57; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_058",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 58; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_059",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 59; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_060",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 60; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_061",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 61; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_062",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 62; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_063",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 63; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_064",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 64; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_065",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 65; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_066",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 66; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_067",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 67; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_068",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 68; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_069",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 69; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_070",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 70; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_071",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 71; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_072",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 72; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_073",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 73; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_074",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 74; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_075",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 75; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_076",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 76; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_077",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 77; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_078",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 78; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_079",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 79; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_080",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 80; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_081",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 81; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_082",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 82; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_083",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 83; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_084",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 84; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_085",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 85; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_086",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 86; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_087",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 87; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_088",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 88; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_089",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 89; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_090",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 90; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_091",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 91; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_092",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 92; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_093",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 93; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_094",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 94; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_095",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 95; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_096",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 96; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_097",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 97; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_098",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 98; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_099",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 99; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_100",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 100; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_101",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 101; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_102",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 102; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_103",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 103; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_104",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 104; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_105",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 105; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_106",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 106; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_107",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 107; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_108",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 108; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_109",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 109; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_110",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 110; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_111",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 111; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_112",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 112; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_113",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 113; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_114",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 114; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_115",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 115; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_116",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 116; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_117",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 117; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_118",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 118; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_119",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 119; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_120",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 120; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_121",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 121; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_122",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 122; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_123",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 123; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_124",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 124; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_125",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 125; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_126",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 126; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_127",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 127; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_128",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 128; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_129",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 129; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_130",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 130; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_131",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 131; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_132",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 132; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_133",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 133; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_134",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 134; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_135",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 135; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_136",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 136; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_137",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 137; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_138",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 138; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_139",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 139; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_140",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 140; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_141",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 141; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_142",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 142; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_143",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 143; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_144",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 144; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_145",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 145; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_146",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 146; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_147",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 147; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_148",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 148; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_149",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 149; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_150",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 150; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_151",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 151; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_152",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 152; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_153",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 153; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_154",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 154; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_155",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 155; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_156",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 156; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_157",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 157; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_158",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 158; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_159",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 159; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_160",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 160; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_161",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 161; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_162",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 162; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_163",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 163; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_164",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 164; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_165",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 165; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_166",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 166; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_167",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 167; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_168",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 168; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_169",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 169; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_170",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 170; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_171",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 171; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_172",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 172; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_173",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 173; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_174",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 174; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_175",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 175; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_176",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 176; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_177",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 177; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_178",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 178; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_179",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 179; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_180",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 180; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_181",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 181; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_182",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 182; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_183",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 183; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_184",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 184; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_185",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 185; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_186",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 186; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_187",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 187; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_188",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 188; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_189",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 189; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_190",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 190; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_191",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 191; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_192",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 192; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_193",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 193; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_194",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 194; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_195",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 195; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_196",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 196; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_197",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 197; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_198",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 198; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_199",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 199; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_200",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 200; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_201",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 201; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_202",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 202; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_203",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 203; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_204",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 204; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_205",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 205; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_206",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 206; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_207",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 207; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_208",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 208; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_209",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 209; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_210",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 210; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_211",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 211; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_212",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 212; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_213",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 213; rigid translation only"
+  },
+  {
+    "name": "PCB_SOURCE_214",
+    "color": [
+      0.25,
+      0.28,
+      0.29
+    ],
+    "group": "SOURCE_PCB",
+    "note": "SOURCE CAD solid 214; rigid translation only"
+  },
+  {
+    "name": "SW_L",
+    "color": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "group": "PERIPHERAL_PROPOSALS",
+    "note": "CONCEPT placement of supplied nominal envelope; measured real part required"
+  },
+  {
+    "name": "SW_R",
+    "color": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "group": "PERIPHERAL_PROPOSALS",
+    "note": "CONCEPT placement of supplied nominal envelope; measured real part required"
+  },
+  {
+    "name": "SW_VOICE",
+    "color": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "group": "PERIPHERAL_PROPOSALS",
+    "note": "CONCEPT placement of supplied nominal envelope; measured real part required"
+  },
+  {
+    "name": "SW_DRAW",
+    "color": [
+      0.24,
+      0.24,
+      0.24
+    ],
+    "group": "PERIPHERAL_PROPOSALS",
+    "note": "CONCEPT placement of supplied nominal envelope; measured real part required"
+  },
+  {
+    "name": "SPEAKER_1510",
+    "color": [
+      0.4,
+      0.43,
+      0.46
+    ],
+    "group": "PERIPHERAL_PROPOSALS",
+    "note": "CONCEPT placement of supplied nominal envelope; measured real part required"
+  },
+  {
+    "name": "MOTOR_LD0832",
+    "color": [
+      0.52,
+      0.52,
+      0.56
+    ],
+    "group": "PERIPHERAL_PROPOSALS",
+    "note": "CONCEPT placement of supplied nominal envelope; measured real part required"
+  },
+  {
+    "name": "BATTERY_UNCONFIRMED",
+    "color": [
+      0.6,
+      0.5,
+      0.28
+    ],
+    "group": "PERIPHERAL_PROPOSALS",
+    "note": "UNCONFIRMED 20x40x6 nominal battery only; supplier pack/PCM/leads/swelling pending"
+  },
+  {
+    "name": "USB_ACCESS_RESERVE",
+    "color": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "group": "MD_INTERFACE_ZONES",
+    "note": "USB access/plug working volume, NOT exact opening; source assembly has no reliable USB mating model"
+  },
+  {
+    "name": "SPEAKER_FRONT_CHAMBER",
+    "color": [
+      0.65,
+      0.45,
+      0.3
+    ],
+    "group": "MD_INTERFACE_ZONES",
+    "note": "Acoustic cavity reserve; grille on lower front/heel pending acoustic MD"
+  },
+  {
+    "name": "ANTENNA_REVIEW_ZONE",
+    "color": [
+      0.8,
+      0.3,
+      0.25
+    ],
+    "group": "MD_INTERFACE_ZONES",
+    "note": "Review-only antenna region around module overhang; NOT certified RF keepout"
+  }
+]

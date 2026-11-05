@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "ada25775-0a6d-4846-96c0-8fd318ab1f40",
+  "result": {
+    "id": "dacb61a77e20059c",
+    "ref": "R6",
+    "part": "0603WAF1002T5E",
+    "c": "C25804",
+    "pins": [
+      {
+        "number": "2",
+        "name": "2",
+        "x": 320,
+        "y": 720,
+        "type": "IN"
+      },
+      {
+        "number": "1",
+        "name": "1",
+        "x": 280,
+        "y": 720,
+        "type": "IN"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197743693
+}

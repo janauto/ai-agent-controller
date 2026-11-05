@@ -1,0 +1,1 @@
+const names=['CL10B104KB8NNNC','CL10A106KP8NNNC','0603WAF4701T5E','RT9013-33GB','USB TYPE-C 16P','SKQGABE010','SKSCLBE010'];const out={};for(const name of names){const r=await eda.lib_Device.search(name,undefined,undefined,undefined,5,1);out[name]=r.map(x=>({name:x.name,c:x.supplierId,manufacturer:x.manufacturer,uuid:x.uuid,library:x.libraryUuid}))}return out;

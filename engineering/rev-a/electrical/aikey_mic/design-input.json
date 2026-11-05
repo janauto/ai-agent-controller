@@ -1,0 +1,199 @@
+{
+  "title": "AI KEY switched PDM microphone",
+  "size_mm": [
+    7,
+    7
+  ],
+  "parts": [
+    {
+      "ref": "MK1",
+      "symbol": "MIC",
+      "value": "IM69D130",
+      "nets": {
+        "1": "PDM_RAW",
+        "2": "MIC_VDD",
+        "3": "MIC_CLK",
+        "4": "GND",
+        "5": "GND"
+      },
+      "sch": [
+        101.6,
+        76.2
+      ],
+      "pcb": [
+        53.5,
+        53.5
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "IM69D130V01XTSA1",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C1",
+      "symbol": "C",
+      "value": "100nF 10V",
+      "nets": {
+        "1": "MIC_VDD",
+        "2": "GND"
+      },
+      "sch": [
+        152.4,
+        76.2
+      ],
+      "pcb": [
+        53,
+        51.4
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "GRM155R71A104KA01D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R1",
+      "symbol": "R",
+      "value": "33",
+      "nets": {
+        "1": "PDM_RAW",
+        "2": "PDM_DATA"
+      },
+      "sch": [
+        203.2,
+        76.2
+      ],
+      "pcb": [
+        51.3,
+        52.8
+      ],
+      "angle": 270,
+      "back": true,
+      "mpn": "RC0402FR-0733RL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "TP1",
+      "symbol": "TP",
+      "value": "MIC_VDD",
+      "nets": {
+        "1": "MIC_VDD"
+      },
+      "sch": [
+        63.5,
+        119.38
+      ],
+      "pcb": [
+        56.2,
+        55.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP2",
+      "symbol": "TP",
+      "value": "MIC_CLK",
+      "nets": {
+        "1": "MIC_CLK"
+      },
+      "sch": [
+        104.14,
+        119.38
+      ],
+      "pcb": [
+        52.6,
+        55.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP3",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        144.78,
+        119.38
+      ],
+      "pcb": [
+        54.4,
+        56.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP4",
+      "symbol": "TP",
+      "value": "PDM_DATA",
+      "nets": {
+        "1": "PDM_DATA"
+      },
+      "sch": [
+        185.42000000000002,
+        119.38
+      ],
+      "pcb": [
+        50.8,
+        56.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "#FLG01",
+      "symbol": "PWR",
+      "value": "PWR_FLAG",
+      "nets": {
+        "1": "MIC_VDD"
+      },
+      "sch": [
+        104.14,
+        157.48
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "#FLG02",
+      "symbol": "PWR",
+      "value": "PWR_FLAG",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        144.78,
+        157.48
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    }
+  ],
+  "status": "routing and ERC/DRC must be checked separately"
+}

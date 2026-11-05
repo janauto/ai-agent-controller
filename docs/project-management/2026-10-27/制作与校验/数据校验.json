@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "milestones": 8,
+  "tasks": 52,
+  "dependencies": "Valid and acyclic including gate completion",
+  "confirmed_tasks": [
+    "P01",
+    "P02"
+  ],
+  "engineering_tests_rerun": false,
+  "scope": "Planning artifact consistency only"
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "A01",
+    "name": "工程身份、输入文件与版本完整性",
+    "stage": "schematic",
+    "basis": "项目工作台/版本管理",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A02",
+    "name": "非空器件集、唯一位号",
+    "stage": "schematic",
+    "basis": "原始网表",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A03",
+    "name": "封装引用与转板属性",
+    "stage": "schematic",
+    "basis": "EDA符号/封装映射规则",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A04",
+    "name": "严格原理图DRC",
+    "stage": "schematic",
+    "basis": "SCH_Drc.check 官方定义",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A05",
+    "name": "引脚电气类型覆盖",
+    "stage": "schematic",
+    "basis": "EDA引脚连接矩阵；M07补充语义复核",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A06",
+    "name": "USB源网络至少有外部器件端点",
+    "stage": "schematic",
+    "basis": "当前原理图；M03/M04复核完整电源路径",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A07",
+    "name": "电池连接器信号针连接完整性",
+    "stage": "schematic",
+    "basis": "JST SH图纸；M04复核极性和NTC",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A08",
+    "name": "指定模组USB引脚网络",
+    "stage": "schematic",
+    "basis": "ESP32-S3-WROOM规格书；当前网络命名约定",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "A09",
+    "name": "产品PCB非空转入",
+    "stage": "layout",
+    "basis": "实际产品PCB回读；M13复核网络一致性",
+    "acceptance": "脚本必要条件通过，且相关工程语义规则通过",
+    "mandatory": true
+  },
+  {
+    "id": "M01",
+    "name": "需求与冲突关闭",
+    "stage": "schematic",
+    "basis": "当前需求/结构资料",
+    "acceptance": "功能、准确型号、负载、接口、温度与版本已冻结；冲突有决定及依据",
+    "mandatory": true
+  },
+  {
+    "id": "M02",
+    "name": "规格书与BOM覆盖",
+    "stage": "schematic",
+    "basis": "每个准确订货型号的原厂资料",
+    "acceptance": "所有器件含无源件的额定/公差/封装和资料版本可追溯；厂商与型号正确",
+    "mandatory": true
+  },
+  {
+    "id": "M03",
+    "name": "电源最坏工况计算",
+    "stage": "schematic",
+    "basis": "稳压器、负载、连接器、电池规格书",
+    "acceptance": "各供电模式下最小输入/最大负载/瞬态/压差/容差/损耗/温升与有效电容有计算和依据",
+    "mandatory": true
+  },
+  {
+    "id": "M04",
+    "name": "充电、保护与上电默认状态",
+    "stage": "schematic",
+    "basis": "BQ25180、电池、NTC、USB及保护器件资料",
+    "acceptance": "电源路径、电压/电流限制、NTC、热、固件未启动时默认值和异常恢复均可接受",
+    "mandatory": true
+  },
+  {
+    "id": "M05",
+    "name": "GPIO、启动、按键与固件接口",
+    "stage": "schematic",
+    "basis": "ESP32-S3模组、GPIO及产品按键需求",
+    "acceptance": "PSRAM/绑带占用、EN、下载恢复、按键数和功能、GPIO分配与固件接口逐项一致",
+    "mandatory": true
+  },
+  {
+    "id": "M06",
+    "name": "外设接口电气与拓扑",
+    "stage": "schematic",
+    "basis": "BMI270/SPH0645/MAX98357A/DRV2605L原厂资料",
+    "acceptance": "电平阈值、时序、I2C地址/上拉、I2S主从、去耦、音频及马达负载/参数逐项验证",
+    "mandatory": true
+  },
+  {
+    "id": "M07",
+    "name": "全引脚语义及未用脚处置",
+    "stage": "schematic",
+    "basis": "各器件引脚表和原始网表",
+    "acceptance": "所有引脚分类；NC、未用IO和机械焊盘均有依据；不得以批量NC或修改规则掩盖缺线",
+    "mandatory": true
+  },
+  {
+    "id": "M08",
+    "name": "符号到焊盘完整映射",
+    "stage": "schematic",
+    "basis": "原厂封装图/推荐焊盘图",
+    "acceptance": "全部信号、EP、外壳焊盘编号与尺寸/方向/间距/阻焊/钢网核验，替代封装单独复核",
+    "mandatory": true
+  },
+  {
+    "id": "M09",
+    "name": "结构与天线约束冻结",
+    "stage": "layout",
+    "basis": "当前C背键结构、模组天线指南、连接器图纸",
+    "acceptance": "板框/孔位/厚度/定位/坐标/高度/插拔包络与天线禁布区有版本化原生依据",
+    "mandatory": true
+  },
+  {
+    "id": "M10",
+    "name": "可执行PCB约束",
+    "stage": "layout",
+    "basis": "芯片布局指南、板厂能力与真实叠层",
+    "acceptance": "电源线宽/铜厚/温升、USB差分阻抗/间距/回流、间隙/过孔/禁布区写入规则并回读",
+    "mandatory": true
+  },
+  {
+    "id": "M11",
+    "name": "原生工程保存重开",
+    "stage": "schematic",
+    "basis": "本次原生工程",
+    "acceptance": "重开后器件、库依赖、网络和规则与同版证据一致；保留原生备份",
+    "mandatory": true
+  },
+  {
+    "id": "M12",
+    "name": "审阅与变更影响记录",
+    "stage": "schematic",
+    "basis": "本准则与全部规则结果",
+    "acceptance": "工程审阅者逐项复核适用条件与证据；问题有修复和复测，变更使受影响证据失效",
+    "mandatory": true
+  },
+  {
+    "id": "M13",
+    "name": "转板器件与网表一致",
+    "stage": "layout",
+    "basis": "同版原理图/PCB原始回读",
+    "acceptance": "位号、器件、焊盘网络、DNP策略和规则一致；数量相同不足以证明通过",
+    "mandatory": true
+  }
+]

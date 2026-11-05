@@ -1,0 +1,94 @@
+{
+  "continuous_recording": false,
+  "missing_capture_disclosed": true,
+  "excluded_misleading_before_names": [
+    "04-E20-before-3V3.png",
+    "05-E20-before-3V3-wide.png"
+  ],
+  "frames": [
+    {
+      "file": "01-E20-before-main.png",
+      "label": "修改前：R9E19主板恢复点",
+      "file_time": "2026-11-02T16:58:35+08:00",
+      "sha256": "284db11ae2463f0b18717675475fffd00f61ccdd64b6ac8c84553723ec0d1af1",
+      "duration_ms": 2500
+    },
+    {
+      "file": "02-E20-before-usb.png",
+      "label": "修改前：USB局部",
+      "file_time": "2026-11-02T17:15:51+08:00",
+      "sha256": "b619292b245498deffe89da4c7531571dfec86dad140d568e071046cf4f9f195",
+      "duration_ms": 2500
+    },
+    {
+      "file": "03-E20-after-usb-DRC0.png",
+      "label": "过程：USB改线后DRC0，尚非最终验收",
+      "file_time": "2026-11-02T17:51:58+08:00",
+      "sha256": "f7b5050845615d05f8c3c74eccbb55565f53bb150ce3f3a14470a6912de2e6a0",
+      "duration_ms": 2500
+    },
+    {
+      "file": "06-instance-sync-preview.jpg",
+      "label": "过程：原生实例与原理图同步预览",
+      "file_time": "2026-11-02T19:14:57+08:00",
+      "sha256": "5ae9ecb1bca9f1bf35fca994d9bb9f2daca2c4d0f728cd7b5b1e7dbcb1686a23",
+      "duration_ms": 2500
+    },
+    {
+      "file": "07-SCH-native-zero-reopened.jpg",
+      "label": "过程：原理图重开后零警告",
+      "file_time": "2026-11-02T20:39:57+08:00",
+      "sha256": "b27cf6f9fbdfcbd32f269bd2d993a487a9c7efcc6afaff5f6c20bc4e7a314009",
+      "duration_ms": 2500
+    },
+    {
+      "file": "08-main-sync-scope.jpg",
+      "label": "过程：65主板实体与73系统器件范围核对",
+      "file_time": "2026-11-02T21:04:47+08:00",
+      "sha256": "16781412bebd43d679abbc4c070f40ecc140268408a87562d0f13ae3f5340ec6",
+      "duration_ms": 2500
+    },
+    {
+      "file": "09-R15-label-before-fix.jpg",
+      "label": "问题留档：R15位号尚待调整",
+      "file_time": "2026-11-02T22:05:03+08:00",
+      "sha256": "58182ae8d0fd5550f6dcf260fd6dd0ee7c48bf23279b6b93c810c61f9a68cebf",
+      "duration_ms": 2500
+    },
+    {
+      "file": "10-E20C-final-SCH-zero.jpg",
+      "label": "结果：完整原理图原生零警告",
+      "file_time": "2026-11-03T00:52:03+08:00",
+      "sha256": "b2a236b803150498ab6100285edb0c984b298dbbbe5c371ae1b6d5ba0aea1191",
+      "duration_ms": 2500
+    },
+    {
+      "file": "11-E20C-independent-PCB-zero.jpg",
+      "label": "结果：独立重导入、极性修复后PCB零错误",
+      "file_time": "2026-11-03T02:30:20+08:00",
+      "sha256": "a1417f4a7f64d18a62c4fa895d83ca7e7c67953fa3fb481f1102eee52c39eb22",
+      "duration_ms": 2500
+    },
+    {
+      "file": "12-E20C-delivery-sidebar-PCB-v4193-zero.jpg",
+      "label": "结果：V4.1.93主板再验收",
+      "file_time": "2026-11-03T03:01:28+08:00",
+      "sha256": "4ddef63c0f855ca829cd70a55ea2bc30c7875b34e7f9a063ff3c456301967dbf",
+      "duration_ms": 2500
+    },
+    {
+      "file": "13-E20C-delivery-SCH-v4193-zero.jpg",
+      "label": "结果：V4.1.93完整原理图再验收",
+      "file_time": "2026-11-03T03:03:24+08:00",
+      "sha256": "ffd466ae3a4c059375d2c4a3ae2717801fc0b1067ea7184d394eb11bc092c50b",
+      "duration_ms": 2500
+    },
+    {
+      "file": "14-E20C-final-delivery-sidebar.jpg",
+      "label": "交付：E20C仅裸板试制可用，整机实测待完成",
+      "file_time": "2026-11-03T03:06:07+08:00",
+      "sha256": "33ca005cdb029d51624530909f81c1bd1bfcd82881f52f6fa988a15b06a6a9a9",
+      "duration_ms": 5000
+    }
+  ]
+}

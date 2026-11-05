@@ -1,0 +1,21 @@
+Exported R5 passive-only verification
+Vusb bus 0 PULSE(0 5 1u 1n 1n 200m 400m)
+R17 bus sense 221000.0
+R18 sense 0 24300.0
+C22 sense 0 1e-09
+V33 v33 0 PULSE(0 3.3 1u 1n 1n 200m 400m)
+R6 v33 en 10000.0
+C16 en 0 1e-06
+Vsys sys 0 PULSE(0 4.5 1u 1n 1n 200m 400m)
+R9 sys vina 100.0
+C20 vina 0 1.0000000000000001e-07
+.control
+set noaskquit
+tran 1u 100m uic
+meas tran sense_final FIND v(sense) AT=100m
+meas tran sense_t90 WHEN v(sense)=0.44578067672238075 RISE=1
+meas tran en_10ms FIND v(en) AT=10.001m
+meas tran vina_final FIND v(vina) AT=100m
+quit
+.endc
+.end

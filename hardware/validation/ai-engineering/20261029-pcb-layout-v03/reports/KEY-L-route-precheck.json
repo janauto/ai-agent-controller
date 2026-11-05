@@ -1,0 +1,23 @@
+{
+  "pass": true,
+  "scope": "Geometry precheck",
+  "snapshot": "snapshots/key-l-stack-corrected-readback.json",
+  "snapshot_sha256": "8075334b03e2f50c08e71b0ed4cc2bfd2621259206893e41e056587598cf244c",
+  "plan": "snapshots/key-l-route-plan.json",
+  "board_mm": [
+    9,
+    6.8,
+    0.7999983999999999
+  ],
+  "copper_layers": [
+    1,
+    2
+  ],
+  "manufacturer_keepouts": 2,
+  "no_via_in_pad": true,
+  "errors": [],
+  "connectivity": null,
+  "native_drc": {
+    "Connection Error": 6
+  }
+}

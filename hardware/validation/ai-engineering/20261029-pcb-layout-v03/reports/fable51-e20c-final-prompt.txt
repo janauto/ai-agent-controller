@@ -1,0 +1,22 @@
+请实际使用 Claude Fable 5.1 对 E20C 当前候选做独立电气/制造放行复审。只读 Read/Glob/Grep，不改文件。请优先读下列精确文件，避免扫描大量历史：
+closure/20261102-independent-fixes/E20C-final-electrical-verification.json
+closure/20261102-independent-fixes/E20C-final-cam-audit.json
+closure/20261102-independent-fixes/E20-cam-silkscreen-validation.json
+closure/20261102-independent-fixes/E20C-final-BOM-CPL-verification.json
+closure/20261102-independent-fixes/E20C-final-reopened-check.json
+closure/20261102-independent-fixes/E20C-final-schematic-reopened.json
+reports/fable51-e20-independent-review.md
+reports/fable51-e20-instance-workflow-review.md
+必要时按报告追索 sources/ 与 ../20261029-datasheet-audit/ 原厂资料；不要用记忆替代数据手册。16轮限制，请集中形成可执行结论。
+本次事实与重点：
+1. 当前真实原理图是权威，主板2层24×94.5×1.2mm，手工烙铁/热风。正式R9E19未动仍HOLD，E20隔离候选。
+2. 原生13库警告已全部消除：U6/U10换真实catalog；其余11元件SCH绑定真catalog；U4/U5/U8/D1/SW5–7由原生GUI生成 genuine PCB_UUID_COMPONENT_ID 实例，再在该原生封装编辑器内保留经过验证的原厂私有几何，META.source继承真base。非伪造UUID或同名替换。E20-schematic-reopened-native-verify.json是在所有73颗仍Convert to PCB=yes时已经零警告的证据。
+3. 后续正确关联SCH与主PCB时Native Netlist Error暴露外板8颗范围。SW1–4/J9–12明确外板，保持全部电气连接与BOM属性，仅Convert to PCB=no。主板65实体（其中J5–8为不采购的手焊线铜焊盘），BOM61颗/32组；系统73。不是为清13警告删除外板。全SCH和PCB实际保存、关闭、重开最终DRC均[]；269物理焊盘逐一比较含重复编号，负例能检测；原生RULE/SELECTOR/TEMPLATE与正式基线完全相同。
+4. 主板原生importChanges对7特殊实例不请求覆盖；R17/R18确实catalog几何全等后应用，其字体被同步重置45mil，已还原60。Native实例同步闭环已通过，独立干净工程重导入正在补证，不把未完成写完成。
+5. USB：U9 D±过孔距离2.651886→.948684mm，删7段D+补偿圈，R15靠近U1，保留22Ω。长差分width .30mm/center distance .46mm(gap .16)，J1 D−via(15.8,8.7)未进一步内移。Native差分长度规则未变且通过。不是90Ω实测/阻抗已认证。
+6. VBUS_FUSED原先约29.5mm平行叠USB区域已改绕；保留底层GND guard x2.08,y26.5–74.5。现顶层VBUS x1.0,y52–54.2与底层D−x1.21仍有2.2mm局部投影重叠。进一步左移会撞顶层既有GND guard a8121a2c99a6b22e，未破坏地线。请判断这是否工程release阻塞，给出有依据最小修复，而非泛称不能交叉。上方3V3短颈.6→.8mm，未大面积跨网铺3V3。
+7. 实际原生Gerber审查发现SW5禁铜区有多余GNDvia侵入.1395685mm²；已删除该冗余via，保留(4.5,55.8)既有接地via与C9显式回路。最终三开关禁区铜0。所有焊盘铜、paste比较通过。
+8. 原生Gerber轮廓丝印越板/压mask，最终CAM只裁剪丝印（距mask>=.150012mm，板内退.3mm），65位号保留，其他所有文件逐字节不变；原始native与最终CAM分开归档，不把原生导出说成天然合格。R15原生丝印实际移开，R17/R18font还原。此CAM加工可以接受吗？
+9. U6catalog几何0.30×1.30mm、row4.70，与TI example0.30×1.45、row4.40不同但上次支持overlap；U6mask expansion约.0510032mm，TI示例.05max。U10同样catalog mask约.0508；请判断须不须调整为.05，给出准确限定。必要时用实例机制修正，不能用微小差异借口隐藏。
+10. 之前电池NTC/OCP/峰值、speaker/motor真实规格与充电固件/实物测试仍未新增；用户要求按现有原理图/硬件需求，不凭空冻结。请区分：设计静态验收、可下单裸板打样、整机通电/交付。请明确哪一项真正阻塞哪一级，不把所有实体实验必须预先完成当成禁止做任何原型，也不以DRC0宣称可保证硬件通过。
+输出中文约1500–2500字：每个新问题列严重度、精确证据、修复条件；逐项回应上一轮意见；判断可否裸板试制、是否仍HOLD正式产品。不要为了迎合强行放行。有文档看不到或unsupported应明确。

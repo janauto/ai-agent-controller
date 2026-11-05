@@ -1,0 +1,76 @@
+{
+  "status": "STEP_SOLIDS_READBACK_PASS_ASSEMBLY_ALIGNMENT_PENDING",
+  "origin": "KiCad drill origin; native STEP y reversed; actual component/standoff Z must be measured",
+  "boards": [
+    {
+      "board": "aikey_main",
+      "valid": true,
+      "solids": 66,
+      "bounds_mm": [
+        0.0,
+        24.0,
+        -42.0,
+        0.0,
+        -1.2850000000000001,
+        4.195
+      ],
+      "step_sha256": "58bcf34caf149b631f817b17f083c456da423b702b40cb61237901f50436738a"
+    },
+    {
+      "board": "aikey_usb",
+      "valid": true,
+      "solids": 40,
+      "bounds_mm": [
+        0.0,
+        16.0,
+        -13.0,
+        1.0750000000000013,
+        -0.15500000000000008,
+        4.105
+      ],
+      "step_sha256": "a1e81ed32bb7b868416b1c3077e2edbe10eff5c2eefbcf8cc10207ff1fabd846"
+    },
+    {
+      "board": "aikey_mic",
+      "valid": true,
+      "solids": 4,
+      "bounds_mm": [
+        0.0,
+        7.0,
+        -7.0,
+        0.0,
+        -0.5850000000000001,
+        1.995
+      ],
+      "step_sha256": "bfc2609cdf5dd985168b87279d9b7db05ed5a19341d63035581e9d45f2798856"
+    },
+    {
+      "board": "aikey_top_key",
+      "valid": true,
+      "solids": 2,
+      "bounds_mm": [
+        0.0,
+        9.0,
+        -9.0,
+        0.0,
+        0.0,
+        2.295
+      ],
+      "step_sha256": "87fc9fc2739128d5903f612ac4f83160678652d35c88b3aeb6657c954c883d81"
+    },
+    {
+      "board": "aikey_back_key",
+      "valid": true,
+      "solids": 2,
+      "bounds_mm": [
+        0.0,
+        9.0,
+        -9.0,
+        0.0,
+        0.0,
+        2.295
+      ],
+      "step_sha256": "3fe93cd8a7170d280062053541cae589717d18247a4e073943b255ecd2db95a2"
+    }
+  ]
+}

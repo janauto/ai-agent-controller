@@ -1,0 +1,859 @@
+[
+  [
+    {
+      "type": "DOCHEAD",
+      "ticket": 771
+    },
+    {
+      "docType": "FOOTPRINT",
+      "client": "b5e97b804e9195e4",
+      "uuid": "de6f81dcf7b5714b",
+      "updateTime": 1793197180248,
+      "version": "1734501471000",
+      "editVersion": "4.1.78",
+      "user": {
+        "uuid": "de6f81dcf7b5714b"
+      }
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 41,
+      "id": "e14"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "2",
+      "centerX": 27.56,
+      "centerY": 0,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 31.496,
+        "height": 35.433,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": -0.005,
+      "padOffsetY": 0,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": null,
+      "bottomSolderExpansion": null,
+      "topPasteExpansion": null,
+      "bottomPasteExpansion": null,
+      "locked": false,
+      "zIndex": 14,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 42,
+      "id": "e15"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "1",
+      "centerX": -27.56,
+      "centerY": 0,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 31.496,
+        "height": 35.433,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.005,
+      "padOffsetY": 0,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": null,
+      "bottomSolderExpansion": null,
+      "topPasteExpansion": null,
+      "bottomPasteExpansion": null,
+      "locked": false,
+      "zIndex": 15,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "META",
+      "ticket": 770,
+      "id": "META"
+    },
+    {
+      "title": "C0603",
+      "description": ";0603;1206;0805;0201;/;---;-;SMD;C0603;AAAAAA1;c0603;0603封装;Cap;CAP;0604;C0603_L;0603-CAP;1608;0704",
+      "tags": [
+        "CAP-SMD"
+      ],
+      "source": "76d6c29a47804db487f8a92b2621751b|0819f05c4eef4c71ace90d822a990e87"
+    }
+  ],
+  [
+    {
+      "type": "DOCHEAD",
+      "ticket": 2381
+    },
+    {
+      "docType": "FOOTPRINT",
+      "client": "b5e97b804e9195e4",
+      "uuid": "3f8729a778148053",
+      "updateTime": 1793197503652,
+      "version": "1739260238000",
+      "editVersion": "4.1.78",
+      "user": {
+        "uuid": "3f8729a778148053"
+      }
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 75,
+      "id": "e42"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "B1-A12",
+      "centerX": 125.987,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 23.622,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": -0.007,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 42,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 76,
+      "id": "e43"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "B4-A9",
+      "centerX": 94.487,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 23.622,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 43,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 77,
+      "id": "e44"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "A1-B12",
+      "centerX": -125.983,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 23.622,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": -0.007,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 44,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 78,
+      "id": "e45"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "A4-B9",
+      "centerX": -94.493,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 23.622,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 45,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 79,
+      "id": "e46"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "B5",
+      "centerX": 68.897,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 46,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 80,
+      "id": "e47"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "A8",
+      "centerX": 49.207,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 47,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 81,
+      "id": "e48"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "B6",
+      "centerX": 29.527,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 48,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 82,
+      "id": "e49"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "A7",
+      "centerX": 9.837,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 49,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 83,
+      "id": "e50"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "A6",
+      "centerX": -9.843,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 50,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 84,
+      "id": "e51"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "B7",
+      "centerX": -29.533,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 51,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 85,
+      "id": "e52"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "A5",
+      "centerX": -49.213,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 52,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 86,
+      "id": "e53"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 1,
+      "num": "B8",
+      "centerX": -68.903,
+      "centerY": 93.608,
+      "padAngle": 0,
+      "hole": null,
+      "defaultPad": {
+        "padType": "RECT",
+        "width": 11.811,
+        "height": 45.276,
+        "radius": 0
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.005,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": -3937.0080000000003,
+      "bottomPasteExpansion": -3937.0080000000003,
+      "locked": false,
+      "zIndex": 53,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 88,
+      "id": "e58"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 12,
+      "num": "3",
+      "centerX": 170.077,
+      "centerY": -93.602,
+      "padAngle": 0,
+      "hole": {
+        "holeType": "SLOT",
+        "width": 55.118,
+        "height": 23.622
+      },
+      "defaultPad": {
+        "padType": "OVAL",
+        "width": 39.37,
+        "height": 70.866
+      },
+      "specialPad": [],
+      "padOffsetX": -0.001,
+      "padOffsetY": -0.001,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": 0,
+      "bottomPasteExpansion": 0,
+      "locked": false,
+      "zIndex": 58,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 89,
+      "id": "e59"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 12,
+      "num": "2",
+      "centerX": -170.083,
+      "centerY": -93.602,
+      "padAngle": 0,
+      "hole": {
+        "holeType": "SLOT",
+        "width": 55.118,
+        "height": 23.622
+      },
+      "defaultPad": {
+        "padType": "OVAL",
+        "width": 39.37,
+        "height": 70.866
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.001,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": 0,
+      "bottomPasteExpansion": 0,
+      "locked": false,
+      "zIndex": 59,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 90,
+      "id": "e60"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 12,
+      "num": "4",
+      "centerX": 170.077,
+      "centerY": 70.968,
+      "padAngle": 0,
+      "hole": {
+        "holeType": "SLOT",
+        "width": 66.929,
+        "height": 23.622
+      },
+      "defaultPad": {
+        "padType": "OVAL",
+        "width": 39.37,
+        "height": 82.677
+      },
+      "specialPad": [],
+      "padOffsetX": -0.001,
+      "padOffsetY": -0.008,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": 0,
+      "bottomPasteExpansion": 0,
+      "locked": false,
+      "zIndex": 60,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "PAD",
+      "ticket": 91,
+      "id": "e61"
+    },
+    {
+      "groupId": 0,
+      "netName": "",
+      "layerId": 12,
+      "num": "1",
+      "centerX": -170.083,
+      "centerY": 70.968,
+      "padAngle": 0,
+      "hole": {
+        "holeType": "SLOT",
+        "width": 66.93,
+        "height": 23.622
+      },
+      "defaultPad": {
+        "padType": "OVAL",
+        "width": 39.37,
+        "height": 82.677
+      },
+      "specialPad": [],
+      "padOffsetX": 0.003,
+      "padOffsetY": -0.007,
+      "relativeAngle": 90,
+      "plated": true,
+      "padType": "NORMAL",
+      "topSolderExpansion": 1.9685,
+      "bottomSolderExpansion": 1.9685,
+      "topPasteExpansion": 0,
+      "bottomPasteExpansion": 0,
+      "locked": false,
+      "zIndex": 61,
+      "connectMode": null,
+      "spokeSpace": null,
+      "spokeWidth": null,
+      "spokeAngle": null,
+      "padLen": 0
+    }
+  ],
+  [
+    {
+      "type": "META",
+      "ticket": 2380,
+      "id": "META"
+    },
+    {
+      "title": "USB-C-SMD_MC-311D",
+      "description": ";SMD",
+      "tags": [
+        "USB-C-SMD"
+      ],
+      "source": "a6fb42b58a6249778417c2c5e706694f|0819f05c4eef4c71ace90d822a990e87"
+    }
+  ],
+  [
+    {
+      "type": "DOCHEAD",
+      "ticket": 1615
+    },
+    {
+      "docType": "DEVICE",
+      "client": "b5e97b804e9195e4",
+      "uuid": "ef7155001de7efc8",
+      "updateTime": 1793197362616,
+      "version": "1658259901000",
+      "editVersion": "4.1.78",
+      "user": {
+        "uuid": "ef7155001de7efc8"
+      }
+    }
+  ],
+  [
+    {
+      "type": "META",
+      "ticket": 1615,
+      "id": "META"
+    },
+    {
+      "title": "CL10A105KA8NNNC",
+      "tags": [
+        "电容",
+        "贴片电容(MLCC)"
+      ],
+      "source": "5789829e8cd54757af5939cfb9b9b920|0819f05c4eef4c71ace90d822a990e87",
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20250520/69EE6FB65CCD00E328FE99C0B0850571.jpg"
+      ],
+      "attributes": {
+        "LCSC Part Name": "1uF ±10% 25V",
+        "Supplier Part": "C5673",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A105KA8NNNC",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "c91b197a59b86c93",
+        "Designator": "C?",
+        "Footprint": "de6f81dcf7b5714b",
+        "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "1uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "25V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+        "SymbolName": "{\"name\":\"CL10A105KA8NNNC\",\"uuid\":\"c91b197a59b86c93\",\"source\":\"\"}",
+        "FootprintName": "{\"name\":\"C0603\",\"uuid\":\"de6f81dcf7b5714b\",\"source\":\"\"}"
+      }
+    }
+  ]
+]

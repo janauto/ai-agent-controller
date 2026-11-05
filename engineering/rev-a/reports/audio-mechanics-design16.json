@@ -1,0 +1,90 @@
+{
+  "status": "NOMINAL_ACOUSTIC_PATH_SEAL_CONTACT_AND_MAX_LRA_FIT_PASS",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN16.FCStd",
+  "sha256": "19dc49abc6efd6268d73d0c97c37ff18f52ee76540878df4bcafd485a014db67",
+  "air_gauge": {
+    "diameter_mm": 1.3,
+    "from_mm": [
+      -13,
+      107.5,
+      -6
+    ],
+    "to_mm": [
+      -13,
+      120.5,
+      -6
+    ],
+    "obstructions": []
+  },
+  "native_mic_port_mm": [
+    -13.0,
+    107.5,
+    -6.0
+  ],
+  "gasket_volume_mm3": 2.764601535159018,
+  "gasket_contact_distance_mm": {
+    "MicPCBAssembly": 0.0,
+    "TopCoverSupported": 0.0
+  },
+  "max_lra_body_mm": [
+    10.1,
+    3.85
+  ],
+  "max_lra_collisions": [],
+  "adhesive_contact_distance_mm": {
+    "LRA": 0.0,
+    "FingerShellSupported": 0.0
+  },
+  "mic_wire_solder_access": [
+    {
+      "pad": "TP1",
+      "net": "/MIC_VDD",
+      "world_mm": [
+        -10.979999999999997,
+        107.5,
+        -7.700000000000003
+      ],
+      "clearance_gauge_diameter_mm": 1.2,
+      "depth_mm": 1.3,
+      "collisions": []
+    },
+    {
+      "pad": "TP4",
+      "net": "/PDM_DATA",
+      "world_mm": [
+        -16.380000000000003,
+        107.5,
+        -8.700000000000003
+      ],
+      "clearance_gauge_diameter_mm": 1.2,
+      "depth_mm": 1.3,
+      "collisions": []
+    },
+    {
+      "pad": "TP2",
+      "net": "/MIC_CLK",
+      "world_mm": [
+        -14.579999999999998,
+        107.5,
+        -7.700000000000003
+      ],
+      "clearance_gauge_diameter_mm": 1.2,
+      "depth_mm": 1.3,
+      "collisions": []
+    },
+    {
+      "pad": "TP3",
+      "net": "/GND",
+      "world_mm": [
+        -12.780000000000001,
+        107.5,
+        -8.700000000000003
+      ],
+      "clearance_gauge_diameter_mm": 1.2,
+      "depth_mm": 1.3,
+      "collisions": []
+    }
+  ],
+  "failures": [],
+  "scope": "Rigid nominal geometry and manufacturer maximum LRA body only. Gasket compression/leak, adhesive grade/peel, sound transfer, vibration strength, lead fit and physical assembly remain untested."
+}

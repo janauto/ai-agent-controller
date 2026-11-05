@@ -1,0 +1,75 @@
+{
+  "type": "result",
+  "id": "4dbe0ede-7722-4df6-8533-8e5ae463ff46",
+  "result": {
+    "id": {
+      "documentType": 1,
+      "uuid": "88935316f2530796",
+      "tabId": "88935316f2530796@584e735356994bad95ca9e4e224750d0",
+      "parentProjectUuid": "584e735356994bad95ca9e4e224750d0"
+    },
+    "C136423": [
+      {
+        "uuid": "f8355a709f20408c80f29870bd049ea5",
+        "ordinal": 1,
+        "name": "MC-311D",
+        "symbolName": "",
+        "symbolUuid": "",
+        "symbol": {
+          "name": "MC-311D",
+          "uuid": "936105eedeab482cbfadb80417ab513f"
+        },
+        "footprintUuid": "",
+        "footprint": {
+          "name": "USB-C-SMD_MC-311D",
+          "uuid": "a6fb42b58a6249778417c2c5e706694f"
+        },
+        "model3DUuid": "",
+        "model3D": {
+          "name": "USB-3.1-SMD_16P-L8.9-W7.3-H3.3-P0.5",
+          "uuid": "723f9981c26c4a8ebbd1194447206995",
+          "libraryUuid": ""
+        },
+        "imageUuid": [
+          "https://alimg.szlcsc.com/upload/public/product/middle/20230109/D15609B4CAC33DCD7B7F5EC0D7CCAD39.jpg"
+        ],
+        "description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-35℃~+75℃;",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Supplier Part": "C136423",
+          "Manufacturer": "SOFNG(硕方)",
+          "Manufacturer Part": "MC-311D",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/MC-311D/147739.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "936105eedeab482cbfadb80417ab513f",
+          "Designator": "USBC?",
+          "Footprint": "a6fb42b58a6249778417c2c5e706694f",
+          "3D Model": "723f9981c26c4a8ebbd1194447206995",
+          "3D Model Title": "USB-3.1-SMD_16P-L8.9-W7.3-H3.3-P0.5",
+          "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-44.213,-39.37",
+          "Connector Type": "Type-C",
+          "Protocol Standard": "-",
+          "Gender": "母",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Current Rating-Power": "5A",
+          "Voltage Rating": "12V",
+          "Connect-Disconnect Life": "8千次；1万次",
+          "Supplementary Features": "-",
+          "Center Height": "-",
+          "Length": "7.35mm",
+          "Detection color": "黑色",
+          "Operating Temperature": "-35℃~+75℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-35℃~+75℃;"
+        }
+      }
+    ]
+  },
+  "timestamp": 1793753950564
+}

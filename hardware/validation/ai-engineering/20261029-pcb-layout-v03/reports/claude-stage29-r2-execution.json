@@ -1,0 +1,9 @@
+{
+  "version": "2.1.139 (Claude Code)",
+  "exit_code": 1,
+  "elapsed_seconds": 5.864502906799316,
+  "is_error": true,
+  "subtype": "success",
+  "num_turns": 1,
+  "models": []
+}

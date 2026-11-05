@@ -1,0 +1,11 @@
+{
+  "mechanical-r1/outer-reference.brep": "7939d7332fc80f2ef7ca54971e3a1e426f36ce1da08b58e063b6b04f30952c59",
+  "mechanical-r1/input-manifest.json": "c72262b85702941293cbad1a16cbd0f410b7b93645ced67564a0d48c3fa80360",
+  "mechanical-r1/inner-cavity.brep": "083e6079973273ff7ba9b537e6ed9fef3c48709335b8448064fea9d93de01dde",
+  "mechanical-r1/shell-blank.brep": "c2f83dad535bd9e47beecffa1b7b80b5fd02ac43e230dc79d541966c371be058",
+  "mechanical-r1/check_assembly.py": "f02247c8f364224f2f76a5f020cbcb26ff28fe167c578d87f184d172b2810a50",
+  "mechanical-r1/layout-v03.json": "ae3e2e15525307a02b5a007e811f983e08bcc751916f1c0e49162d7c365bb308",
+  "mechanical-r1/build_assembly.py": "5a4715c29d1ec0021e0ced2ab64a3a2b70274c0b3b0071f6f091c6f7d518fad2",
+  "mechanical-r1/check_handoff.py": "d2b6d26ffc7a50f4de22db7960b2a85f53aca41e27e178f741938467329135f5",
+  "mechanical-r1/key-contours.json": "e4d55c1934036c19f122b1c914f05372b9c8ee4b34edd1a240b3de1b3a67b0e1"
+}

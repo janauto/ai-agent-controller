@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-04",
+  "evidence": "本次公开页面DOM读取后的人工摘录；非完整页面导出；工具调用保留查询过程",
+  "items": [
+    {
+      "code": "C15849",
+      "url": "https://item.szlcsc.com/16531.html",
+      "stock": 584450,
+      "moq": 50,
+      "unit_cny": 0.0884,
+      "lead": "最快4小时发货"
+    },
+    {
+      "code": "C6012410",
+      "url": "https://item.szlcsc.com/6950807.html",
+      "stock": 3953,
+      "moq": 1,
+      "unit_cny": 37.26,
+      "tier1000_cny": 23.95,
+      "lead": "最快4小时发货"
+    },
+    {
+      "code": "C2047420",
+      "url": "https://item.szlcsc.com/2138987.html",
+      "stock": 91,
+      "moq": 1,
+      "unit_cny": 13.15,
+      "lead": "最快4小时发货"
+    },
+    {
+      "code": "C45337831",
+      "url": "https://item.szlcsc.com/47424416.html",
+      "stock": 0,
+      "moq": 1,
+      "unit_cny": 12.53
+    },
+    {
+      "code": "C5184243",
+      "url": "https://item.szlcsc.com/5849584.html",
+      "stock_channel": 1600,
+      "moq": 800,
+      "unit_cny": 3.8646,
+      "lead": "订货3–5工作日"
+    },
+    {
+      "code": "C705748",
+      "url": "https://item.szlcsc.com/742268.html",
+      "local_stock": 0,
+      "digikey_stock": 19802,
+      "digikey_lead": "8–14工作日"
+    },
+    {
+      "code": "C19190864",
+      "url": "https://item.szlcsc.com/20428820.html",
+      "stock": 0,
+      "unit_cny": 8.5
+    },
+    {
+      "code": "C1977303",
+      "url": "https://item.szlcsc.com/2068841.html",
+      "stock": 0,
+      "unit_cny": 0.2394
+    }
+  ]
+}

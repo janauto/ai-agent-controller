@@ -1,0 +1,71 @@
+{
+  "baseline_status": "DRAFT_NOT_FROZEN",
+  "product": "AI Agent 控制器",
+  "target": "原理图转板与开始PCB布局的准入，后续制造交付另验收",
+  "source_note": "读取2026-10-28 Obsidian选型及既有工程约束；采集资料不代表采用其中全部数值",
+  "preserve": [
+    "用户指定ESP32-S3",
+    "已采用C背键交互，不以侧键方案静默替代"
+  ],
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "item": "主控及天线",
+      "candidate": "ESP32-S3-WROOM-1-N8R8 板载天线",
+      "status": "CONFLICT",
+      "conflict": "既有工程接口表为1U-N16R8外置天线；须形成变更决定及天线结构依据",
+      "needed": "准确模组完整订货型号、天线形式、禁布区及结构整合图"
+    },
+    {
+      "id": "REQ-02",
+      "item": "板框与叠层",
+      "candidate": "85×28mm、2层，最新笔记初版",
+      "status": "CONFLICT",
+      "conflict": "旧26×62/24×42mm结构预算；不得按文件日期自动冻结",
+      "needed": "板框孔位原生源、板厚铜厚、器件高度及板厂叠层与工艺"
+    },
+    {
+      "id": "REQ-03",
+      "item": "按键与结构",
+      "candidate": "最新选型列5个功能按键；既有采用C背键",
+      "status": "CONFLICT",
+      "needed": "保留C背键的功能-开关-针脚-结构对应表、是否采用侧键及扳机的决定"
+    },
+    {
+      "id": "REQ-04",
+      "item": "电池及温度保护",
+      "candidate": "3.7V 400–600mAh",
+      "status": "MISSING",
+      "conflict": "旧700mAh包络；容量不能代替额定电压电流和保护参数",
+      "needed": "电池准确型号、最高充电电压、最大充放电电流、保护板、NTC曲线、线束针序和实际包络"
+    },
+    {
+      "id": "REQ-05",
+      "item": "马达",
+      "candidate": "LRA ELM040E；DRV2605L目前在图",
+      "status": "MISSING",
+      "needed": "原厂型号/手册、额定与过驱电压、谐振频率、阻抗、尺寸；笔记将驱动列为可选，需明确驱动方案"
+    },
+    {
+      "id": "REQ-06",
+      "item": "音频",
+      "candidate": "SPH0645单麦、MAX98357A、8Ω1W扬声器",
+      "status": "PARTIAL",
+      "needed": "可访问麦克风原厂资料、扬声器型号曲线/包络、目标声压/增益和功耗；MAX厂商修正为ADI"
+    },
+    {
+      "id": "REQ-07",
+      "item": "使用工况",
+      "candidate": "macOS优先、语音/指向/按键控制",
+      "status": "PARTIAL",
+      "needed": "BLE/WiFi是否并发、最大音量/触觉占空、续航目标、充电时使用、最低电池电压和环境温度"
+    },
+    {
+      "id": "REQ-08",
+      "item": "USB与调试",
+      "candidate": "USB-C数据和充电",
+      "status": "PARTIAL",
+      "needed": "USB供电角色/取电上限、ESD/限流策略、无固件时安全状态、下载与恢复操作定义"
+    }
+  ]
+}

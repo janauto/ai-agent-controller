@@ -1,0 +1,514 @@
+{
+  "analyzer_type": "gerber",
+  "schema_version": "1.4.0",
+  "directory": "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber",
+  "generator": null,
+  "layer_count": 2,
+  "board_dimensions": {},
+  "statistics": {
+    "gerber_files": 9,
+    "drill_files": 2,
+    "total_holes": 180,
+    "total_flashes": 1070,
+    "total_draws": 295239
+  },
+  "completeness": {
+    "found_layers": [
+      "B.Cu",
+      "B.Mask",
+      "B.Paste",
+      "B.SilkS",
+      "Edge.Cuts",
+      "F.Cu",
+      "F.Mask",
+      "F.Paste",
+      "F.SilkS"
+    ],
+    "expected_layers": [],
+    "missing_required": [],
+    "missing_recommended": [],
+    "has_pth_drill": true,
+    "has_npth_drill": true,
+    "complete": true,
+    "source": "defaults"
+  },
+  "alignment": {
+    "aligned": true,
+    "issues": [],
+    "layer_extents": {
+      "Edge.Cuts": {
+        "width": 0,
+        "height": 0
+      },
+      "B.Cu": {
+        "width": 0,
+        "height": 0
+      },
+      "B.Paste": {
+        "width": 0,
+        "height": 0
+      },
+      "B.SilkS": {
+        "width": 21.852,
+        "height": 93.9
+      },
+      "B.Mask": {
+        "width": 0,
+        "height": 0
+      },
+      "F.Cu": {
+        "width": 0,
+        "height": 0
+      },
+      "F.Paste": {
+        "width": 0,
+        "height": 0
+      },
+      "F.SilkS": {
+        "width": 22.856,
+        "height": 87.178
+      },
+      "F.Mask": {
+        "width": 0,
+        "height": 0
+      },
+      "drill_NPTH": {
+        "width": 14.29,
+        "height": 66.098
+      },
+      "drill_PTH": {
+        "width": 22.5,
+        "height": 91.378
+      }
+    }
+  },
+  "drill_classification": {
+    "vias": {
+      "count": 170,
+      "tools": [
+        {
+          "diameter_mm": 0.3,
+          "count": 170
+        }
+      ]
+    },
+    "component_holes": {
+      "count": 7,
+      "tools": [
+        {
+          "diameter_mm": 0.4,
+          "count": 1,
+          "type": "NPTH"
+        },
+        {
+          "diameter_mm": 0.6,
+          "count": 4
+        },
+        {
+          "diameter_mm": 0.65,
+          "count": 2,
+          "type": "NPTH"
+        }
+      ]
+    },
+    "mounting_holes": {
+      "count": 3,
+      "tools": [
+        {
+          "diameter_mm": 2.2,
+          "count": 3,
+          "type": "NPTH"
+        }
+      ]
+    },
+    "classification_method": "diameter_heuristic"
+  },
+  "pad_summary": {
+    "smd_apertures": 181,
+    "via_apertures": 0,
+    "heatsink_apertures": 0,
+    "tht_holes": 7,
+    "smd_source": "paste_layer_flashes",
+    "smd_ratio": 0.96
+  },
+  "gerbers": [
+    {
+      "filename": "Gerber_BoardOutlineLayer.GKO",
+      "layer_type": "Edge.Cuts",
+      "units": "mm",
+      "aperture_count": 2,
+      "flash_count": 0,
+      "draw_count": 6,
+      "region_count": 0,
+      "aperture_analysis": {
+        "min_feature_mm": 0.1
+      }
+    },
+    {
+      "filename": "Gerber_BottomLayer.GBL",
+      "layer_type": "B.Cu",
+      "units": "mm",
+      "aperture_count": 25,
+      "flash_count": 275,
+      "draw_count": 3247,
+      "region_count": 31,
+      "aperture_analysis": {
+        "min_feature_mm": 0.16
+      }
+    },
+    {
+      "filename": "Gerber_BottomPasteMaskLayer.GBP",
+      "layer_type": "B.Paste",
+      "units": "mm",
+      "aperture_count": 7,
+      "flash_count": 46,
+      "draw_count": 944,
+      "region_count": 48,
+      "aperture_analysis": {
+        "min_feature_mm": 0.27
+      }
+    },
+    {
+      "filename": "Gerber_BottomSilkscreenLayer.GBO",
+      "layer_type": "B.SilkS",
+      "units": "mm",
+      "aperture_count": 0,
+      "flash_count": 0,
+      "draw_count": 144293,
+      "region_count": 209
+    },
+    {
+      "filename": "Gerber_BottomSolderMaskLayer.GBS",
+      "layer_type": "B.Mask",
+      "units": "mm",
+      "aperture_count": 16,
+      "flash_count": 105,
+      "draw_count": 0,
+      "region_count": 0,
+      "aperture_analysis": {
+        "min_feature_mm": 0.2
+      }
+    },
+    {
+      "filename": "Gerber_TopLayer.GTL",
+      "layer_type": "F.Cu",
+      "units": "mm",
+      "aperture_count": 36,
+      "flash_count": 340,
+      "draw_count": 4158,
+      "region_count": 41,
+      "aperture_analysis": {
+        "min_feature_mm": 0.16
+      }
+    },
+    {
+      "filename": "Gerber_TopPasteMaskLayer.GTP",
+      "layer_type": "F.Paste",
+      "units": "mm",
+      "aperture_count": 17,
+      "flash_count": 135,
+      "draw_count": 1364,
+      "region_count": 40,
+      "aperture_analysis": {
+        "min_feature_mm": 0.2
+      }
+    },
+    {
+      "filename": "Gerber_TopSilkscreenLayer.GTO",
+      "layer_type": "F.SilkS",
+      "units": "mm",
+      "aperture_count": 0,
+      "flash_count": 0,
+      "draw_count": 140871,
+      "region_count": 176
+    },
+    {
+      "filename": "Gerber_TopSolderMaskLayer.GTS",
+      "layer_type": "F.Mask",
+      "units": "mm",
+      "aperture_count": 26,
+      "flash_count": 169,
+      "draw_count": 356,
+      "region_count": 5,
+      "aperture_analysis": {
+        "min_feature_mm": 0.2
+      }
+    }
+  ],
+  "drills": [
+    {
+      "filename": "Drill_NPTH_Through.DRL",
+      "type": "NPTH",
+      "units": "mm",
+      "hole_count": 6,
+      "tools": {
+        "T01": {
+          "diameter_mm": 0.4,
+          "hole_count": 1
+        },
+        "T02": {
+          "diameter_mm": 0.65,
+          "hole_count": 2
+        },
+        "T03": {
+          "diameter_mm": 2.2,
+          "hole_count": 3
+        }
+      }
+    },
+    {
+      "filename": "Drill_PTH_Through.DRL",
+      "type": "PTH",
+      "units": "mm",
+      "hole_count": 174,
+      "tools": {
+        "T01": {
+          "diameter_mm": 0.3,
+          "hole_count": 170
+        },
+        "T02": {
+          "diameter_mm": 0.6,
+          "hole_count": 4
+        }
+      }
+    }
+  ],
+  "drill_tools": {
+    "0.4mm": {
+      "diameter_mm": 0.4,
+      "count": 1,
+      "type": "NPTH"
+    },
+    "0.65mm": {
+      "diameter_mm": 0.65,
+      "count": 2,
+      "type": "NPTH"
+    },
+    "2.2mm": {
+      "diameter_mm": 2.2,
+      "count": 3,
+      "type": "NPTH"
+    },
+    "0.3mm": {
+      "diameter_mm": 0.3,
+      "count": 170,
+      "type": "PTH"
+    },
+    "0.6mm": {
+      "diameter_mm": 0.6,
+      "count": 4,
+      "type": "PTH"
+    }
+  },
+  "findings": [
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "B paste layer: 46 flashes vs 275 copper (17%)",
+      "description": "B-side paste layer has significantly fewer flashes (46) than copper layer (275). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:6dc6e91bf591"
+    },
+    {
+      "detector": "analyze_gerbers",
+      "rule_id": "GR-004",
+      "category": "gerber_completeness",
+      "severity": "warning",
+      "confidence": "heuristic",
+      "evidence_source": "topology",
+      "summary": "F paste layer: 135 flashes vs 340 copper (40%)",
+      "description": "F-side paste layer has significantly fewer flashes (135) than copper layer (340). This may indicate missing solder paste apertures.",
+      "components": [],
+      "nets": [],
+      "pins": [],
+      "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+      "report_context": {
+        "section": "Gerber Completeness",
+        "impact": "Assembly solder joint quality",
+        "standard_ref": ""
+      },
+      "stages": [
+        "pre_fab"
+      ],
+      "finding_id": "gerber:GR-004:eedbd1b5d26c"
+    }
+  ],
+  "assessments": [],
+  "summary": {
+    "total_findings": 2,
+    "by_severity": {
+      "error": 0,
+      "warning": 2,
+      "info": 0
+    }
+  },
+  "trust_summary": {
+    "total_findings": 2,
+    "trust_level": "low",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 2,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 2,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": 0.0
+  },
+  "inputs": {
+    "source_files": [
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Drill_NPTH_Through.DRL",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Drill_PTH_Through.DRL",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BoardOutlineLayer.GKO",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomLayer.GBL",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomPasteMaskLayer.GBP",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomSilkscreenLayer.GBO",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomSolderMaskLayer.GBS",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopLayer.GTL",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopPasteMaskLayer.GTP",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopSilkscreenLayer.GTO",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopSolderMaskLayer.GTS"
+    ],
+    "source_hashes": {
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Drill_NPTH_Through.DRL": "cae2be911c8946aa6fecbc2d7cedde2854d685c31dfe84a5aeaf0ad6230e833e",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Drill_PTH_Through.DRL": "d71118e93690c8756435ece4a150decd8faf7ffece6e45f5c4a889242adc9d3a",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BoardOutlineLayer.GKO": "d5c6a49860cf4ecc344459bd02aba9ac0757d70eeb06d744364c15c359f9daf6",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomLayer.GBL": "521088ec4ff6157ac0b10ba02ab0f21dd09c13c0ca7fbaf184a49f59ffbabcd3",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomPasteMaskLayer.GBP": "b47d64f480ad2946394a04bf1438053071e954eecd45afb4482a3133ca3a8009",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomSilkscreenLayer.GBO": "a77d043bed9b003deb71fa1a9a623b58987d6fcf7e63a1cd26b93ab40d6aa590",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_BottomSolderMaskLayer.GBS": "b09016c304f79b74fa93de759f1d0dd003b11747be5327589836a01f17abdef1",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopLayer.GTL": "a3ee560e7c590e5ae4d951eb80924ef2c955c068c953cafb921275a1b5e111e3",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopPasteMaskLayer.GTP": "5d5c1fa38c4d9010524984492cc3585628760b691811393a4c17cebd43ddc353",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopSilkscreenLayer.GTO": "a76475a2057e981c67186ec584eeb0a13ffbd5b03e46df449366efdafa13d1ef",
+      "/private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs---/7f84639e-7914-497e-85a0-c7cce6e5df43/scratchpad/untrusted/gerber/Gerber_TopSolderMaskLayer.GTS": "3d7fbad8a2c4d5b9184aee6ce68ab1a21708b422dc41d4c6a3e30facb63fcdb6"
+    },
+    "run_id": "20261102T020751Z-14cbde",
+    "config_hash": null,
+    "upstream_artifacts": {}
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "audience_summary": {
+    "designer": {
+      "total_findings": 2,
+      "by_severity": {
+        "error": 0,
+        "warning": 2,
+        "info": 0
+      },
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "B paste layer: 46 flashes vs 275 copper (17%)",
+          "description": "B-side paste layer has significantly fewer flashes (46) than copper layer (275). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:6dc6e91bf591"
+        },
+        {
+          "detector": "analyze_gerbers",
+          "rule_id": "GR-004",
+          "category": "gerber_completeness",
+          "severity": "warning",
+          "confidence": "heuristic",
+          "evidence_source": "topology",
+          "summary": "F paste layer: 135 flashes vs 340 copper (40%)",
+          "description": "F-side paste layer has significantly fewer flashes (135) than copper layer (340). This may indicate missing solder paste apertures.",
+          "components": [],
+          "nets": [],
+          "pins": [],
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "report_context": {
+            "section": "Gerber Completeness",
+            "impact": "Assembly solder joint quality",
+            "standard_ref": ""
+          },
+          "stages": [
+            "pre_fab"
+          ],
+          "finding_id": "gerber:GR-004:eedbd1b5d26c"
+        }
+      ]
+    },
+    "reviewer": {
+      "total_findings": 2,
+      "by_category": {
+        "gerber_completeness": 2
+      },
+      "top_issues": [
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "B paste layer: 46 flashes vs 275 copper (17%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        },
+        {
+          "rule_id": "GR-004",
+          "severity": "warning",
+          "summary": "F paste layer: 135 flashes vs 340 copper (40%)",
+          "recommendation": "Check solder paste aperture generation \u2014 missing apertures cause assembly defects.",
+          "category": "gerber_completeness"
+        }
+      ]
+    },
+    "manager": {
+      "risk_level": "low",
+      "blocker_count": 0,
+      "warning_count": 2,
+      "stage_readiness": {
+        "schematic": "pass",
+        "layout": "pass",
+        "pre_fab": "needs_review",
+        "bring_up": "pass"
+      },
+      "one_liner": "2 warnings across 1 category."
+    }
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261102T020751Z-14cbde"
+  }
+}

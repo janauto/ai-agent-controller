@@ -1,0 +1,1 @@
+/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/calculations/usb-impedance/candidate-r7-domain-runtime/cross-section.bmp 3 Er_odd=   2.937 Er_even=   2.952 Zodd=  45.273 Zeven=  95.333 Zo=  65.697 Zdiff=  90.547 Zcomm=  47.666 Ohms VERSION=4.6.1

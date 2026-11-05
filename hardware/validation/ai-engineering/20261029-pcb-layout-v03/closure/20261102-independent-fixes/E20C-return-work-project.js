@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='99387c22eda1480dbc72a11b2276c97f')throw Error('wrong source');return{opened:await eda.dmt_Project.openProject('bc7a57808c7f42a395cfb9b79722e494')};

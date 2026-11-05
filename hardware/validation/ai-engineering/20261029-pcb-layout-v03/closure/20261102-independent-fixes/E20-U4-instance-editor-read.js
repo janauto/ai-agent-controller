@@ -1,0 +1,1 @@
+const identity=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(identity.documentType!==4||identity.tabId!=='fee77b071a08564b_8c600f27bed9abfb@bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong instance editor');return{identity,source:await eda.sys_FileManager.getDocumentSource()};

@@ -1,0 +1,16 @@
+from pathlib import Path
+import json,uuid,hashlib
+C=Path('/tmp/pack-v03-e21-cache');plan=json.loads((C/'E22-local-completion-shift-plan.json').read_text());source=json.loads((C/'E22-partial-recovery.json').read_text())['result']['source'];rows=[[json.loads(l)for l in row.split('||',1)]for row in source.split('|\n')if row.strip()];selected=sorted([[h['id'],b]for h,b in rows if h['type']in ['LINE','VIA']],key=lambda r:r[0]);sha=hashlib.sha256(json.dumps(selected,ensure_ascii=False,separators=(',',':')).encode()).hexdigest();adds=[]
+for q in plan['add']:
+ if q['type']=='line':
+  for p1,p2 in zip(q['points'],q['points'][1:]):
+   if p1==p2:continue
+   body={'partitionId':'','groupId':0,'netName':q['net'],'layerId':q['layers'][0],'startX':p1[0]/.0254,'startY':p1[1]/.0254,'endX':p2[0]/.0254,'endY':p2[1]/.0254,'width':q['width']/.0254,'locked':False,'zIndex':-1};adds.append([{'type':'LINE','ticket':999999,'id':uuid.uuid4().hex[:16]},body])
+ else:
+  x,y=q['points'][0];body={'partitionId':'','groupId':0,'netName':q['net'],'ruleName':'','centerX':x/.0254,'centerY':y/.0254,'holeDiameter':.3/.0254,'viaDiameter':q.get('diameter',.5)/.0254,'viaType':'NORMAL','topSolderExpansion':None,'bottomSolderExpansion':None,'locked':False,'unusedInnerLayers':[],'propagationDelay':0};adds.append([{'type':'VIA','ticket':999999,'id':uuid.uuid4().hex[:16]},body])
+nets=json.loads((C/'E22-stage-plan.json').read_text())['nets']
+old=json.loads((C/'E22-routing-progress.json').read_text())['result']['source'];oldrows=[[json.loads(l)for l in row.split('||',1)]for row in old.split('|\n')if row.strip()]
+adds += [[h,b]for h,b in oldrows if h['type']in ['LINE','VIA']and b.get('netName')in nets and h['id']not in plan['remove']]
+remove=[h['id']for h,b in rows if h['type']in ['LINE','VIA']and b.get('netName')in nets]+[x[0]['id']for x in json.loads((C/'E22-stage-plan.json').read_text())['guides']]
+code="""const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.parentProjectUuid!=='375bb4bec66f4b64846bc12e73fca996'||id.uuid!=='fee77b071a08564b')throw Error('wrong doc');let rows=(await eda.sys_FileManager.getDocumentSource()).split('\\n').filter(Boolean).map(l=>{let i=l.indexOf('||');return[JSON.parse(l.slice(0,i)),JSON.parse(l.slice(i+2).replace(/\\|$/,''))]});const selected=rows.filter(([h,b])=>['LINE','VIA'].includes(h.type)).map(([h,b])=>[h.id,b]).sort((a,b)=>a[0]<b[0]?-1:1);const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(selected)))),b=>b.toString(16).padStart(2,'0')).join('');if(hash!=='HASH')throw Error('geometry changed '+hash);const remove=REMOVE;rows=rows.filter(([h,b])=>!remove.includes(h.id));const additions=ADDS;rows.push(...additions);await eda.sys_FileManager.setDocumentSource(rows.map(([h,b])=>JSON.stringify(h)+'||'+JSON.stringify(b)).join('|\\n'));await eda.pcb_Document.save();return{id,source:await eda.sys_FileManager.getDocumentSource(),added:additions.length,removed:remove};""".replace('HASH',sha).replace('REMOVE',json.dumps(remove)).replace('ADDS',json.dumps(adds,separators=(',',':')))
+(C/'E22-complete-local.js').write_text(code);(C/'E22-complete-local-plan.json').write_text(json.dumps({'add':adds,'remove':remove,'guard_sha256':sha},indent=2));print('add',len(adds),'remove',len(remove),'script bytes',len(code))

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "ALPS-SKQGABE010-land",
+    "url": "https://tech.alpsalpine.com/cms.media/product_detail_fig_skqg_d_22_en_d0a5372452.gif",
+    "sha256": "6c78515c049710cca1e083d856b9fa6abe8499cfff702edc052ea4d3a78e08b8"
+  },
+  {
+    "name": "ALPS-SKQGABE010-circuit",
+    "url": "https://tech.alpsalpine.com/cms.media/product_detail_fig_skqg_c_1_en_d7448a0d71.gif",
+    "sha256": "514c1a627df7bf8f6fe8a3f01adbd59764736e31d6abe01883d7511536a9865b"
+  }
+]

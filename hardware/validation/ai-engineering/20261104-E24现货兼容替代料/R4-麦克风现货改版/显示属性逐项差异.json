@@ -1,0 +1,182 @@
+[
+  {
+    "type": "LAYER",
+    "id": "[\"LAYER\",10]",
+    "before": {
+      "layerId": 10,
+      "layerType": "BOT_ASSEMBLY",
+      "layerName": "Bottom Assembly Layer",
+      "use": true,
+      "show": false,
+      "locked": false,
+      "activeColor": "#5555ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#2a2a7f",
+      "inactiveTransparency": 1
+    },
+    "after": {
+      "layerId": 10,
+      "layerType": "BOT_ASSEMBLY",
+      "layerName": "Bottom Assembly Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#5555ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#2a2a7f",
+      "inactiveTransparency": 1
+    }
+  },
+  {
+    "type": "LAYER",
+    "id": "[\"LAYER\",2]",
+    "before": {
+      "layerId": 2,
+      "layerType": "BOTTOM",
+      "layerName": "Bottom Layer",
+      "use": true,
+      "show": false,
+      "locked": false,
+      "activeColor": "#0000ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#00007f",
+      "inactiveTransparency": 1
+    },
+    "after": {
+      "layerId": 2,
+      "layerType": "BOTTOM",
+      "layerName": "Bottom Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#0000ff",
+      "activateTransparency": 1,
+      "inactiveColor": "#00007f",
+      "inactiveTransparency": 1
+    }
+  },
+  {
+    "type": "LAYER",
+    "id": "[\"LAYER\",4]",
+    "before": {
+      "layerId": 4,
+      "layerType": "BOT_SILK",
+      "layerName": "Bottom Silkscreen Layer",
+      "use": true,
+      "show": false,
+      "locked": false,
+      "activeColor": "#66cc33",
+      "activateTransparency": 1,
+      "inactiveColor": "#336619",
+      "inactiveTransparency": 1
+    },
+    "after": {
+      "layerId": 4,
+      "layerType": "BOT_SILK",
+      "layerName": "Bottom Silkscreen Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#66cc33",
+      "activateTransparency": 1,
+      "inactiveColor": "#336619",
+      "inactiveTransparency": 1
+    }
+  },
+  {
+    "type": "LAYER",
+    "id": "[\"LAYER\",6]",
+    "before": {
+      "layerId": 6,
+      "layerType": "BOT_SOLDER_MASK",
+      "layerName": "Bottom Solder Mask Layer",
+      "use": true,
+      "show": false,
+      "locked": false,
+      "activeColor": "#aa00ff",
+      "activateTransparency": 0.7,
+      "inactiveColor": "#55007f",
+      "inactiveTransparency": 1
+    },
+    "after": {
+      "layerId": 6,
+      "layerType": "BOT_SOLDER_MASK",
+      "layerName": "Bottom Solder Mask Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#aa00ff",
+      "activateTransparency": 0.7,
+      "inactiveColor": "#55007f",
+      "inactiveTransparency": 1
+    }
+  },
+  {
+    "type": "LAYER",
+    "id": "[\"LAYER\",8]",
+    "before": {
+      "layerId": 8,
+      "layerType": "BOT_PASTE_MASK",
+      "layerName": "Bottom Paste Mask Layer",
+      "use": true,
+      "show": false,
+      "locked": false,
+      "activeColor": "#800000",
+      "activateTransparency": 1,
+      "inactiveColor": "#400000",
+      "inactiveTransparency": 1
+    },
+    "after": {
+      "layerId": 8,
+      "layerType": "BOT_PASTE_MASK",
+      "layerName": "Bottom Paste Mask Layer",
+      "use": true,
+      "show": true,
+      "locked": false,
+      "activeColor": "#800000",
+      "activateTransparency": 1,
+      "inactiveColor": "#400000",
+      "inactiveTransparency": 1
+    }
+  },
+  {
+    "type": "PRIMITIVE",
+    "id": "[\"PRIMITIVE\",\"10-ALL\",10]",
+    "before": {
+      "display": false
+    },
+    "after": null
+  },
+  {
+    "type": "PRIMITIVE",
+    "id": "[\"PRIMITIVE\",\"2-ALL\",2]",
+    "before": {
+      "display": false
+    },
+    "after": null
+  },
+  {
+    "type": "PRIMITIVE",
+    "id": "[\"PRIMITIVE\",\"4-ALL\",4]",
+    "before": {
+      "display": false
+    },
+    "after": null
+  },
+  {
+    "type": "PRIMITIVE",
+    "id": "[\"PRIMITIVE\",\"6-ALL\",6]",
+    "before": {
+      "display": false
+    },
+    "after": null
+  },
+  {
+    "type": "PRIMITIVE",
+    "id": "[\"PRIMITIVE\",\"8-ALL\",8]",
+    "before": {
+      "display": false
+    },
+    "after": null
+  }
+]

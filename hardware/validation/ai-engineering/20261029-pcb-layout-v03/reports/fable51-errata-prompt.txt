@@ -1,0 +1,3 @@
+只读定点终核，约 600 字，不重审整板。请核实你上轮 fable51-closure-review.md 中的页码更正：原 PDF 的第 135 页顶部是 135 | 150，并包含 Table 22，第 136 页顶部是 136 | 150，是 7.2 连接图。请直接读 sources/BMI270-exact-PDF-page-135.txt 和 sources/BMI270-exact-PDF-page-136.txt、reports/fable51-bmi-page-proof.json。必要时读原 PDF（位置见 reports/fable51-primary-source-index.json）。上一轮把下一页的顶部标号当成上一页页脚，因此“应改 136”并不成立；不要迎合，请依实际文档确认。
+同时读 reports/20261101-Fable51反馈处置.md 的末两段与 reports/Fable51补充验收约束.md：TI 过流章节已改为 8.3.7.5，USB 对地电容未预留/布局建议未单独验收已补记。新写逐针检查曾有同号焊盘覆盖问题，已逐个检查 269 个物理焊盘、258 个逻辑组，反例证明 U1.41 的第一块错网不会被最后一块覆盖，见 reports/fable51-schematic-pcb-net-consistency.json。
+检查这些更正是否准确，列出剩余实质问题；所有 13 项原生库警告、电池/NTC/固件/实体测试等仍开放。没有原生电路修改，没有发板。不要把文件更正完成称为硬件验收完成。实际使用 Fable 5.1，工具只读，不写入。

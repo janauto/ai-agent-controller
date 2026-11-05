@@ -1,0 +1,930 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "f4a03697-f6d3-52e9-98d4-d9284dc0e16b")
+  (paper "A4")
+  (title_block
+    (title "AI KEY power-enable switch")
+    (rev "A.2")
+  )
+  (lib_symbols
+    (symbol "AIKEY:PowerSwitch"
+      (pin_names
+        (offset 0.508)
+      )
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "PowerSwitch"
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:NKK_SS12SDP4_2.54mm"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Datasheet" "https://www.nkkswitches.co.jp/product/detailed/SS-12SDP4.html"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (property "Description" "NKK gold SPDT MBB. OFF throw must remain unconnected; do not ground it."
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (hide yes)
+        )
+      )
+      (symbol "PowerSwitch_0_1"
+        (rectangle
+          (start -10.16 2.54)
+          (end 10.16 -2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+      )
+      (symbol "PowerSwitch_1_1"
+        (pin passive line
+          (at -12.7 1.27 0)
+          (length 2.54)
+          (name "OFF_OPEN"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -12.7 -1.27 0)
+          (length 2.54)
+          (name "COM_ENABLE"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 12.7 0.0 180)
+          (length 2.54)
+          (name "ON_SYS"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1 1)
+              )
+            )
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:Resistor"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:R_0402_1005Metric"
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "Resistor_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "Resistor_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:Terminal"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.762)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "test point"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "Terminal_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "Terminal_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+  (no_connect
+    (at 88.9 62.23)
+    (uuid "03b41d3f-de10-5d4e-988f-c89dd0126674")
+  )
+  (wire
+    (pts
+      (xy 88.9 64.77)
+      (xy 83.82 64.77)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "08a76a43-6ff0-5f3b-bd53-cb752096419b")
+  )
+  (label "PWR_EN"
+    (at 83.82 64.77 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "220ebaeb-482f-580e-8166-6f45dc1f73c1")
+  )
+  (wire
+    (pts
+      (xy 114.3 63.5)
+      (xy 119.38 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3dbc0165-c6ab-5d6a-b122-128576f31525")
+  )
+  (label "SYS"
+    (at 119.38 63.5 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "f632d4b6-2963-597c-970c-c0f7d6cfe37d")
+  )
+  (symbol
+    (lib_id "AIKEY:PowerSwitch")
+    (at 101.6 63.5 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b0fa40b4-f713-528e-b24c-164f7ff1ecc6")
+    (property "Reference" "SW1"
+      (at 101.6 57.15 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "SS12SDP4"
+      (at 101.6 59.69 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:NKK_SS12SDP4_2.54mm"
+      (at 101.6 63.5 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.nkkswitches.co.jp/product/detailed/SS-12SDP4.html"
+      (at 101.6 63.5 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "NKK gold SPDT MBB. OFF throw must remain unconnected; do not ground it."
+      (at 101.6 63.5 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "SS12SDP4"
+      (at 101.6 63.5 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "efa76fb1-7cb5-5c9c-904b-69f5b197513f")
+    )
+    (pin "2"
+      (uuid "2f0214d7-7bb8-56e6-b4e4-a0daf6fc88cc")
+    )
+    (pin "3"
+      (uuid "efa5ecc6-70dc-5417-ae74-782130961658")
+    )
+    (instances
+      (project "aikey_power"
+        (path "/f4a03697-f6d3-52e9-98d4-d9284dc0e16b"
+          (reference "SW1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 101.6 92.71)
+      (xy 101.6 87.63)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f443bbf8-314a-5a91-84e9-db5012a82cec")
+  )
+  (label "PWR_EN"
+    (at 101.6 87.63 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "48c6d5e8-6a1e-593a-a694-e1175e9c8a1c")
+  )
+  (wire
+    (pts
+      (xy 101.6 100.33)
+      (xy 101.6 105.41)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "216fed23-02ec-5887-9896-99f948d0f226")
+  )
+  (label "GND"
+    (at 101.6 105.41 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "40ccfab0-92cd-54de-952a-0bd43073fb6f")
+  )
+  (symbol
+    (lib_id "AIKEY:Resistor")
+    (at 101.6 96.52 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4ce95be2-0192-5446-9a9b-f9ca372edda2")
+    (property "Reference" "R1"
+      (at 103.63199999999999 96.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "10k 1%"
+      (at 101.6 96.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:R_0402_1005Metric"
+      (at 99.82199999999999 96.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 101.6 96.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 101.6 96.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0402FR-0710KL"
+      (at 101.6 96.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "171bc924-05e5-5592-b8ed-9f7a87ef4df5")
+    )
+    (pin "2"
+      (uuid "dca89864-ef1a-5727-868d-214e46fde389")
+    )
+    (instances
+      (project "aikey_power"
+        (path "/f4a03697-f6d3-52e9-98d4-d9284dc0e16b"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 160.02 50.8)
+      (xy 160.02 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "a9c0b7ff-284b-51a4-8354-e5a599848c5e")
+  )
+  (label "SYS"
+    (at 160.02 55.88 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "13f2cf09-32d5-5cd3-bca9-6d9f75c25a9f")
+  )
+  (symbol
+    (lib_id "AIKEY:Terminal")
+    (at 160.02 50.8 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "c0e67609-9be3-53b5-8896-4e8689a2cc10")
+    (property "Reference" "TP1"
+      (at 160.02 43.942 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "SYS_WIRE"
+      (at 160.02 45.72 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 165.10000000000002 50.8 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 165.10000000000002 50.8 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 160.02 50.8 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 160.02 50.8 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "458c4727-001c-538e-919d-fb324bd9ed28")
+    )
+    (instances
+      (project "aikey_power"
+        (path "/f4a03697-f6d3-52e9-98d4-d9284dc0e16b"
+          (reference "TP1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 160.02 76.2)
+      (xy 160.02 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6265a789-4867-542b-a174-21cc166116fc")
+  )
+  (label "PWR_EN"
+    (at 160.02 81.28 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "94e941fb-e14d-5288-980d-726f232080a3")
+  )
+  (symbol
+    (lib_id "AIKEY:Terminal")
+    (at 160.02 76.2 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "bb22f10e-b014-54ad-9020-06aaebb9183f")
+    (property "Reference" "TP2"
+      (at 160.02 69.342 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "PWR_EN_WIRE"
+      (at 160.02 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 165.10000000000002 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 165.10000000000002 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 160.02 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 160.02 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "6c2964f4-3883-50e4-8a8d-85c2ea2600e2")
+    )
+    (instances
+      (project "aikey_power"
+        (path "/f4a03697-f6d3-52e9-98d4-d9284dc0e16b"
+          (reference "TP2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 160.02 101.6)
+      (xy 160.02 106.68)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "eae96cbf-6d17-58e6-80a7-e611aefaf090")
+  )
+  (label "GND"
+    (at 160.02 106.68 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "4b4c6a5d-5b8c-5c23-ad12-c8c44c68d56d")
+  )
+  (symbol
+    (lib_id "AIKEY:Terminal")
+    (at 160.02 101.6 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "8c7ec0be-ba27-5f5b-b035-9dff364e1705")
+    (property "Reference" "TP3"
+      (at 160.02 94.74199999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "GND_WIRE"
+      (at 160.02 96.52 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 165.10000000000002 101.6 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 165.10000000000002 101.6 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 160.02 101.6 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 160.02 101.6 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "05f07c51-0d0c-5bdc-9b93-5f00e15d095d")
+    )
+    (instances
+      (project "aikey_power"
+        (path "/f4a03697-f6d3-52e9-98d4-d9284dc0e16b"
+          (reference "TP3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (text "Mainboard TP11 -> TP1 SYS; TP10 -> TP2 PWR_EN; TP7 -> TP3 GND.\nOFF: pin1 open. ON: pin2-pin3. MBB must never short SYS to GND.\nR1 provides 0.30..0.44 mA contact load at SYS 3.0..4.4 V;\nmainboard R19 100k is in parallel (total 0.33..0.484 mA).\nSwitch controls TPS63802 EN; charger and fuel gauge remain powered.\nNominal supplied lead envelope extends 3.0 mm behind mounting plane.\n14 x 7 x 0.8 mm, 2-layer FR4; solder wire strain relief required."
+    (at 50.8 127 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "649a2143-0aca-57ef-b76d-1cfbc4e4fa29")
+  )
+)

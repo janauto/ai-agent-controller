@@ -1,0 +1,695 @@
+{
+  "status": "NATIVE_NET_PIN_GPIO_AND_NOMINAL_POWER_CALCULATIONS_PASS_QUALIFICATION_PENDING",
+  "provenance": [
+    {
+      "board": "aikey_main",
+      "pcb_sha256": "9e65a2084f10835a3fe105112a8839cd9cdf4a6f63a543cbcf4fede35650fe8e",
+      "schematic_sha256": "aaa573549e2f9868bfcd8db788a80804d9c1704e59ff905531fbbef3778357b2",
+      "netlist_sha256": "6e730dbb55e793eee69f073c9694f4ea43c9362f83280a35bd7448ad4d81a7a7"
+    },
+    {
+      "board": "aikey_usb",
+      "pcb_sha256": "10dd4cdb7ed63dc132e102e02bb2aa91dec0b55cbd062eb09060a89d811d41af",
+      "schematic_sha256": "171909ea8888a49447ecaae8218f0372493bace5d137473bd11e89747cd7d092",
+      "netlist_sha256": "c44f6bd8126bcbc50d42417e3cdc1117c892b6c11ab96b90d00c36277ddd354f"
+    },
+    {
+      "board": "aikey_mic",
+      "pcb_sha256": "8cb6b699641f414a358c9e1380c402d121c6766c0719720c4f92ca9b8f8c022b",
+      "schematic_sha256": "141fa0918d2226c9dcb5e125832a44e6e9c9d8abba21c62d031c7bc473b82241",
+      "netlist_sha256": "0d83cf1ab38dc5b7f2ef579464a454491573bd2ba9ff84c4b8c018832e7160e8"
+    },
+    {
+      "board": "aikey_top_key",
+      "pcb_sha256": "634a627527ab8dadcb1c3dcbbf1b952d9f3e565453c14497ac8a036762750127",
+      "schematic_sha256": "92d40d5d542cee7fadce99e0751a8a4ae9e4f9bdc5ea01528e5a117443e9b731",
+      "netlist_sha256": "0d82b097f2e906b477b5f56ac82f17d9f2aaf6f3e74c8a1f8bd8e122df1835cf"
+    },
+    {
+      "board": "aikey_back_key",
+      "pcb_sha256": "f88168a37dc5b88be787f8e97d6c4e92912c574a3ad8ddda5200b9b1d21b9980",
+      "schematic_sha256": "dcb09e180fe5ba4119ac26b75c46fe7f8922a9e4699cbb1ae7c102e6746dedfd",
+      "netlist_sha256": "d5f0baff2a65ec5adc6b037d991e78652de7c57281c686e32cdde915dcb6f528"
+    }
+  ],
+  "native_pads_matched": 329,
+  "gpio_count": 28,
+  "gpio_mapping": [
+    {
+      "signal": "CHG_EN1",
+      "gpio": 41,
+      "module_pin": "34",
+      "schematic_net": "/CHG_EN1",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "CHG_EN2",
+      "gpio": 42,
+      "module_pin": "35",
+      "schematic_net": "/CHG_EN2",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "CHG_N",
+      "gpio": 18,
+      "module_pin": "11",
+      "schematic_net": "/CHG_N",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "GAUGE_ALRT_N",
+      "gpio": 47,
+      "module_pin": "24",
+      "schematic_net": "/GAUGE_ALRT_N",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "HAPTIC_EN",
+      "gpio": 17,
+      "module_pin": "10",
+      "schematic_net": "/HAPTIC_EN",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "I2C_SCL",
+      "gpio": 9,
+      "module_pin": "17",
+      "schematic_net": "/I2C_SCL",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "I2C_SDA",
+      "gpio": 8,
+      "module_pin": "12",
+      "schematic_net": "/I2C_SDA",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "IMU_CS",
+      "gpio": 10,
+      "module_pin": "18",
+      "schematic_net": "/IMU_CS",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "IMU_INT1",
+      "gpio": 14,
+      "module_pin": "22",
+      "schematic_net": "/IMU_INT1",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "IMU_MISO",
+      "gpio": 13,
+      "module_pin": "21",
+      "schematic_net": "/IMU_MISO",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "IMU_MOSI",
+      "gpio": 11,
+      "module_pin": "19",
+      "schematic_net": "/IMU_MOSI",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "IMU_SCLK",
+      "gpio": 12,
+      "module_pin": "20",
+      "schematic_net": "/IMU_SCLK",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "KEY_L",
+      "gpio": 4,
+      "module_pin": "4",
+      "schematic_net": "/KEY_L",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "KEY_R",
+      "gpio": 5,
+      "module_pin": "5",
+      "schematic_net": "/KEY_R",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "KEY_SIDE",
+      "gpio": 7,
+      "module_pin": "7",
+      "schematic_net": "/KEY_SIDE",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "KEY_VOICE",
+      "gpio": 6,
+      "module_pin": "6",
+      "schematic_net": "/KEY_VOICE",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "LED_B",
+      "gpio": 40,
+      "module_pin": "33",
+      "schematic_net": "/LED_B",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "LED_G",
+      "gpio": 39,
+      "module_pin": "32",
+      "schematic_net": "/LED_G",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "LED_R",
+      "gpio": 38,
+      "module_pin": "31",
+      "schematic_net": "/LED_R",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "USB_DM",
+      "gpio": 19,
+      "module_pin": "13",
+      "schematic_net": "/MCU_USB_DM",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "USB_DP",
+      "gpio": 20,
+      "module_pin": "14",
+      "schematic_net": "/MCU_USB_DP",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "MIC_EN",
+      "gpio": 21,
+      "module_pin": "23",
+      "schematic_net": "/MIC_EN",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "PDM_CLK",
+      "gpio": 15,
+      "module_pin": "8",
+      "schematic_net": "/PDM_CLK",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "PDM_DATA",
+      "gpio": 16,
+      "module_pin": "9",
+      "schematic_net": "/PDM_DATA",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "PGOOD_N",
+      "gpio": 48,
+      "module_pin": "25",
+      "schematic_net": "/PGOOD_N",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "UART_RX",
+      "gpio": 44,
+      "module_pin": "36",
+      "schematic_net": "/UART_RX",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "UART_TX",
+      "gpio": 43,
+      "module_pin": "37",
+      "schematic_net": "/UART_TX",
+      "firmware_define_matches": true
+    },
+    {
+      "signal": "USB_VBUS",
+      "gpio": 1,
+      "module_pin": "39",
+      "schematic_net": "/USB_VBUS",
+      "firmware_define_matches": true
+    }
+  ],
+  "reviewed_pin_nets": [
+    {
+      "ref": "U2",
+      "pin": 1,
+      "pin_function": "TS_1",
+      "net": "BATT_NTC"
+    },
+    {
+      "ref": "U2",
+      "pin": 2,
+      "pin_function": "BAT_2",
+      "net": "VBAT"
+    },
+    {
+      "ref": "U2",
+      "pin": 3,
+      "pin_function": "BAT_3",
+      "net": "VBAT"
+    },
+    {
+      "ref": "U2",
+      "pin": 4,
+      "pin_function": "~{CE}_4",
+      "net": "GND"
+    },
+    {
+      "ref": "U2",
+      "pin": 5,
+      "pin_function": "EN2_5",
+      "net": "CHG_EN2"
+    },
+    {
+      "ref": "U2",
+      "pin": 6,
+      "pin_function": "EN1_6",
+      "net": "CHG_EN1"
+    },
+    {
+      "ref": "U2",
+      "pin": 7,
+      "pin_function": "~{PGOOD}_7",
+      "net": "PGOOD_N"
+    },
+    {
+      "ref": "U2",
+      "pin": 8,
+      "pin_function": "VSS_8",
+      "net": "GND"
+    },
+    {
+      "ref": "U2",
+      "pin": 9,
+      "pin_function": "~{CHG}_9",
+      "net": "CHG_N"
+    },
+    {
+      "ref": "U2",
+      "pin": 10,
+      "pin_function": "OUT_10",
+      "net": "SYS"
+    },
+    {
+      "ref": "U2",
+      "pin": 11,
+      "pin_function": "OUT_11",
+      "net": "SYS"
+    },
+    {
+      "ref": "U2",
+      "pin": 12,
+      "pin_function": "ILIM_12",
+      "net": "CHG_ILIM"
+    },
+    {
+      "ref": "U2",
+      "pin": 13,
+      "pin_function": "IN_13",
+      "net": "VBUS"
+    },
+    {
+      "ref": "U2",
+      "pin": 14,
+      "pin_function": "TMR_14",
+      "net": "CHG_TMR"
+    },
+    {
+      "ref": "U2",
+      "pin": 15,
+      "pin_function": "ITERM_15",
+      "net": "CHG_ITERM"
+    },
+    {
+      "ref": "U2",
+      "pin": 16,
+      "pin_function": "ISET_16",
+      "net": "CHG_ISET"
+    },
+    {
+      "ref": "U2",
+      "pin": 17,
+      "pin_function": "VSS_17",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": 1,
+      "pin_function": "EN_1",
+      "net": "PWR_EN"
+    },
+    {
+      "ref": "U3",
+      "pin": 2,
+      "pin_function": "MODE_2",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": 3,
+      "pin_function": "AGND_3",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": 4,
+      "pin_function": "FB_4",
+      "net": "REG_FB"
+    },
+    {
+      "ref": "U3",
+      "pin": 5,
+      "pin_function": "PG_5",
+      "net": "REG_PG"
+    },
+    {
+      "ref": "U3",
+      "pin": 6,
+      "pin_function": "VOUT_6",
+      "net": "3V3"
+    },
+    {
+      "ref": "U3",
+      "pin": 7,
+      "pin_function": "L2_7",
+      "net": "SW_L2"
+    },
+    {
+      "ref": "U3",
+      "pin": 8,
+      "pin_function": "GND_8",
+      "net": "GND"
+    },
+    {
+      "ref": "U3",
+      "pin": 9,
+      "pin_function": "L1_9",
+      "net": "SW_L1"
+    },
+    {
+      "ref": "U3",
+      "pin": 10,
+      "pin_function": "VIN_10",
+      "net": "SYS"
+    },
+    {
+      "ref": "U7",
+      "pin": 1,
+      "pin_function": "IN_1",
+      "net": "3V3"
+    },
+    {
+      "ref": "U7",
+      "pin": 2,
+      "pin_function": "GND_2",
+      "net": "GND"
+    },
+    {
+      "ref": "U7",
+      "pin": 3,
+      "pin_function": "ON_3",
+      "net": "MIC_EN"
+    },
+    {
+      "ref": "U7",
+      "pin": 5,
+      "pin_function": "QOD_5",
+      "net": "MIC_QOD"
+    },
+    {
+      "ref": "U7",
+      "pin": 6,
+      "pin_function": "OUT_6",
+      "net": "MIC_VDD"
+    },
+    {
+      "ref": "U8",
+      "pin": 1,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "U8",
+      "pin": 2,
+      "pin_function": null,
+      "net": "PDM_CLK"
+    },
+    {
+      "ref": "U8",
+      "pin": 3,
+      "pin_function": "GND_3",
+      "net": "GND"
+    },
+    {
+      "ref": "U8",
+      "pin": 4,
+      "pin_function": null,
+      "net": "PDM_CLK_BUFFER"
+    },
+    {
+      "ref": "U8",
+      "pin": 5,
+      "pin_function": "VCC_5",
+      "net": "MIC_VDD"
+    },
+    {
+      "ref": "R1",
+      "pin": 1,
+      "pin_function": null,
+      "net": "3V3"
+    },
+    {
+      "ref": "R1",
+      "pin": 2,
+      "pin_function": null,
+      "net": "MCU_EN"
+    },
+    {
+      "ref": "C1",
+      "pin": 1,
+      "pin_function": null,
+      "net": "MCU_EN"
+    },
+    {
+      "ref": "C1",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R9",
+      "pin": 1,
+      "pin_function": null,
+      "net": "CHG_EN1"
+    },
+    {
+      "ref": "R9",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R10",
+      "pin": 1,
+      "pin_function": null,
+      "net": "CHG_EN2"
+    },
+    {
+      "ref": "R10",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R11",
+      "pin": 1,
+      "pin_function": null,
+      "net": "CHG_ISET"
+    },
+    {
+      "ref": "R11",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R12",
+      "pin": 1,
+      "pin_function": null,
+      "net": "CHG_ILIM"
+    },
+    {
+      "ref": "R12",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R13",
+      "pin": 1,
+      "pin_function": null,
+      "net": "CHG_ITERM"
+    },
+    {
+      "ref": "R13",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R14",
+      "pin": 1,
+      "pin_function": null,
+      "net": "CHG_TMR"
+    },
+    {
+      "ref": "R14",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R17",
+      "pin": 1,
+      "pin_function": null,
+      "net": "3V3"
+    },
+    {
+      "ref": "R17",
+      "pin": 2,
+      "pin_function": null,
+      "net": "REG_FB"
+    },
+    {
+      "ref": "R18",
+      "pin": 1,
+      "pin_function": null,
+      "net": "REG_FB"
+    },
+    {
+      "ref": "R18",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R19",
+      "pin": 1,
+      "pin_function": null,
+      "net": "PWR_EN"
+    },
+    {
+      "ref": "R19",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R27",
+      "pin": 1,
+      "pin_function": null,
+      "net": "HAPTIC_EN"
+    },
+    {
+      "ref": "R27",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R28",
+      "pin": 1,
+      "pin_function": null,
+      "net": "MIC_EN"
+    },
+    {
+      "ref": "R28",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "R29",
+      "pin": 1,
+      "pin_function": null,
+      "net": "MIC_QOD"
+    },
+    {
+      "ref": "R29",
+      "pin": 2,
+      "pin_function": null,
+      "net": "MIC_VDD"
+    },
+    {
+      "ref": "L1",
+      "pin": 1,
+      "pin_function": "1_1",
+      "net": "SW_L1"
+    },
+    {
+      "ref": "L1",
+      "pin": 2,
+      "pin_function": "2_2",
+      "net": "SW_L2"
+    },
+    {
+      "ref": "C7",
+      "pin": 1,
+      "pin_function": null,
+      "net": "SYS"
+    },
+    {
+      "ref": "C7",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    },
+    {
+      "ref": "C8",
+      "pin": 1,
+      "pin_function": null,
+      "net": "3V3"
+    },
+    {
+      "ref": "C8",
+      "pin": 2,
+      "pin_function": null,
+      "net": "GND"
+    }
+  ],
+  "calculations": {
+    "charge_current_A": 0.34901960784313724,
+    "charge_with_factor_and_1pct_resistor_extremes_A": [
+      0.30945447485925065,
+      0.38621509209744503
+    ],
+    "resistor_programmed_input_A": 0.49050632911392406,
+    "input_mode_note": "External ILIM mode is not selected by firmware; USB100 default, USB500 only after enumeration, suspend=11.",
+    "termination_usb500_A": 0.03541176470588235,
+    "termination_usb100_A": 0.011803921568627451,
+    "fast_charge_timer_hours": 6.653333333333333,
+    "precharge_timer_minutes": 39.919999999999995,
+    "regulator_nominal_V": 3.3076923076923075,
+    "vbus_sense_5V_V": 2.9761904761904763,
+    "inductor_mpn": "XFL4015-471MEC",
+    "input_cap_mpn": "GRM188R60J106ME84D",
+    "output_cap_mpn": "GRM188R60J226MEA0D"
+  },
+  "sources": {
+    "BQ24074": "https://www.ti.com/lit/ds/symlink/bq24074.pdf",
+    "TPS63802": "https://www.ti.com/lit/ds/symlink/tps63802.pdf",
+    "mic_switch": "https://www.ti.com/lit/ds/symlink/tps22919.pdf",
+    "clock_buffer": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf"
+  },
+  "remaining": [
+    "Protected pack must permit worst-case charge current, include correct 10k NTC curve/protection/lead polarity; supplier not frozen",
+    "Nominal capacitors match TI recommended parts; exact bias/temperature/lot and transient response require validation",
+    "Copper current capacity, converter/charger layout thermals and simultaneous radio/haptic peak load require detailed review and prototype measurements",
+    "External power/reset switch and final harness/strain relief still under mechanical integration",
+    "Manufacturing outputs, assembler review, controlled impedance and physical ESD/USB/radio qualification pending"
+  ],
+  "scope": "Saved native schematic netlists, independently read PCB pad nets and compiled-source GPIO definitions. Component calculations are not measured electrical performance."
+}

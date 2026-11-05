@@ -1,0 +1,221 @@
+{
+  "plan": "snapshots/power-ground-revision-plan-r2.json",
+  "after": "snapshots/power-ground-revision-r2-reopened-readback.json",
+  "scope": "Validate total copper geometry after native same-net splitting/merging.\n\nThe expected geometry is the saved baseline minus explicit removals plus the plan.\nNative IDs may change at T junctions. Component poses/nets and via drill/mask\nproperties are checked separately; continuity and DRC are separate reports.\n",
+  "groups": [
+    {
+      "net": "HAP_REG",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 1,
+      "hausdorff_mm": 2.0612154008758658e-06,
+      "symmetric_difference_mm2": 4.045826415742385e-06,
+      "nonempty": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 2,
+      "hausdorff_mm": 1.7440221599430115e-06,
+      "symmetric_difference_mm2": 2.1546804694117763e-06,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_P",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "GND",
+      "layer": 2,
+      "hausdorff_mm": 2.157941037972707e-06,
+      "symmetric_difference_mm2": 7.0295859129297035e-06,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_N",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_VINA",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_P",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "PA_GAIN",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "hausdorff_mm": 0.000559429966296185,
+      "symmetric_difference_mm2": 6.76913129120263e-05,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_N",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 2,
+      "hausdorff_mm": 2.0612154008758658e-06,
+      "symmetric_difference_mm2": 2.035816233860753e-05,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_L1",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_L2",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    }
+  ],
+  "components_identical": false,
+  "components_match_explicit_plan": true,
+  "component_differences": [],
+  "planned_component_moves": [
+    {
+      "ref": "R4",
+      "id": "eb0928d98f7244c6",
+      "from": {
+        "x": 2.99999908,
+        "y": 58.00000083999999,
+        "rotation": 0
+      },
+      "to": {
+        "x": 4.5,
+        "y": 74.5,
+        "rotation": 180
+      },
+      "mechanical_note": "B support station DXF Y72.5 ±1.2; resistor body/pads start above Y74.09, nominal clearance >0.39 mm. Final MCAD must synchronize this pose."
+    }
+  ],
+  "via_drill_and_mask_parity": true,
+  "changed_or_split_old_record_ids": [
+    "b1cc55a38d5c6cd7"
+  ],
+  "native_drc": {
+    "Connection Error": 87
+  },
+  "planned_removed_ids": [
+    "002f32e512395eae",
+    "0238a2eb9d0da30c",
+    "14269d5a9043a5f6",
+    "1472aa135e1b9916",
+    "1a0d5b36b7ac1a04",
+    "24e9bd57350cc2e7",
+    "3e3a53ebbf8ab1d1",
+    "43ea1d05400c1071",
+    "46343b072183589b",
+    "4c0b0aae22b8d55e",
+    "4cdbd15400ae9ab3",
+    "513b512597b6eea4",
+    "695fa22a0b884b1a",
+    "734628134fe44308",
+    "767847001455ece0",
+    "7b15b0203905e15f",
+    "89651387c2a36f50",
+    "92f58d9032ff8f5a",
+    "94462726ce8d72bd",
+    "960e08380e367b90",
+    "97e9c5bd90298c95",
+    "a2af8d5fda5022e0",
+    "ac9bdfbf623973e5",
+    "b5c31c5706575bf2",
+    "bc39a5bef734a9d7",
+    "cb55d51bb95ccfbf",
+    "d19bb493f2c39273",
+    "f32468b2b44caa2c",
+    "f9df8f345a850127"
+  ],
+  "removed_ids_absent": true,
+  "pass": true
+}

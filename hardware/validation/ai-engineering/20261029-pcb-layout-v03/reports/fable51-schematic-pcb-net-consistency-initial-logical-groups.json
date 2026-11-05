@@ -1,0 +1,1825 @@
+{
+  "pass": true,
+  "components": 65,
+  "pin_pad_pairs": 258,
+  "errors": [],
+  "rows": [
+    {
+      "ref": "C1",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C1",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C2",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C2",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C3",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C3",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C4",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C4",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C5",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C5",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C6",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C6",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C7",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C7",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C8",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C8",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C10",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C10",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C11",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C11",
+      "pin": "1",
+      "logical_net": "VBAT",
+      "physical_net": "VBAT",
+      "pass": true
+    },
+    {
+      "ref": "C12",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C12",
+      "pin": "1",
+      "logical_net": "HAP_REG",
+      "physical_net": "HAP_REG",
+      "pass": true
+    },
+    {
+      "ref": "C13",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C13",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C14",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C14",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C15",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C15",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C16",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C16",
+      "pin": "1",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "C17",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C17",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C18",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C18",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C19",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C19",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C20",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C20",
+      "pin": "1",
+      "logical_net": "BUCK_VINA",
+      "physical_net": "BUCK_VINA",
+      "pass": true
+    },
+    {
+      "ref": "D1",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "D1",
+      "pin": "1",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "F1",
+      "pin": "2",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "F1",
+      "pin": "1",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B6",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B1-A12",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A5",
+      "logical_net": "USB_CC1",
+      "physical_net": "USB_CC1",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A4-B9",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A7",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A6",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A8",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B8",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B7",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "4",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B5",
+      "logical_net": "USB_CC2",
+      "physical_net": "USB_CC2",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "3",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A1-B12",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B4-A9",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "5",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "logical_net": "VBAT",
+      "physical_net": "VBAT",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "2",
+      "logical_net": "SPK_OUT_N",
+      "physical_net": "SPK_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "1",
+      "logical_net": "SPK_OUT_P",
+      "physical_net": "SPK_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "4",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "2",
+      "logical_net": "MOTOR_OUT_N",
+      "physical_net": "MOTOR_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "1",
+      "logical_net": "MOTOR_OUT_P",
+      "physical_net": "MOTOR_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "4",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "3",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "L1",
+      "pin": "2",
+      "logical_net": "BUCK_L2",
+      "physical_net": "BUCK_L2",
+      "pass": true
+    },
+    {
+      "ref": "L1",
+      "pin": "1",
+      "logical_net": "BUCK_L1",
+      "physical_net": "BUCK_L1",
+      "pass": true
+    },
+    {
+      "ref": "R1",
+      "pin": "2",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "R1",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R2",
+      "pin": "2",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "R2",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R3",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R3",
+      "pin": "1",
+      "logical_net": "MIC_DOUT",
+      "physical_net": "MIC_DOUT",
+      "pass": true
+    },
+    {
+      "ref": "R4",
+      "pin": "2",
+      "logical_net": "CHG_INT",
+      "physical_net": "CHG_INT",
+      "pass": true
+    },
+    {
+      "ref": "R4",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R5",
+      "pin": "2",
+      "logical_net": "PA_GAIN",
+      "physical_net": "PA_GAIN",
+      "pass": true
+    },
+    {
+      "ref": "R5",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "R6",
+      "pin": "2",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "R6",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R7",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R7",
+      "pin": "1",
+      "logical_net": "USB_CC1",
+      "physical_net": "USB_CC1",
+      "pass": true
+    },
+    {
+      "ref": "R8",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R8",
+      "pin": "1",
+      "logical_net": "USB_CC2",
+      "physical_net": "USB_CC2",
+      "pass": true
+    },
+    {
+      "ref": "R9",
+      "pin": "2",
+      "logical_net": "BUCK_VINA",
+      "physical_net": "BUCK_VINA",
+      "pass": true
+    },
+    {
+      "ref": "R9",
+      "pin": "1",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "R10",
+      "pin": "2",
+      "logical_net": "KEY_LEFT",
+      "physical_net": "KEY_LEFT",
+      "pass": true
+    },
+    {
+      "ref": "R10",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R11",
+      "pin": "2",
+      "logical_net": "KEY_RIGHT",
+      "physical_net": "KEY_RIGHT",
+      "pass": true
+    },
+    {
+      "ref": "R11",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R12",
+      "pin": "2",
+      "logical_net": "KEY_VOICE",
+      "physical_net": "KEY_VOICE",
+      "pass": true
+    },
+    {
+      "ref": "R12",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R13",
+      "pin": "2",
+      "logical_net": "KEY_DRAW",
+      "physical_net": "KEY_DRAW",
+      "pass": true
+    },
+    {
+      "ref": "R13",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R14",
+      "pin": "2",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "R14",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "2",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "1",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "4",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "3",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "2",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "1",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "4",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "3",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "2",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "1",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "4",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "3",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "33",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "24",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "38",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "29",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "5",
+      "logical_net": "I2S_WS",
+      "physical_net": "I2S_WS",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "14",
+      "logical_net": "USB_D_PLUS_MCU",
+      "physical_net": "USB_D_PLUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "23",
+      "logical_net": "KEY_DRAW",
+      "physical_net": "KEY_DRAW",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "39",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "2",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "40",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "34",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "27",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "32",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "22",
+      "logical_net": "KEY_VOICE",
+      "physical_net": "KEY_VOICE",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "35",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "18",
+      "logical_net": "IMU_INT",
+      "physical_net": "IMU_INT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "30",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "36",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "17",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "15",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "10",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "6",
+      "logical_net": "MIC_DOUT",
+      "physical_net": "MIC_DOUT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "37",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "1",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "9",
+      "logical_net": "AMP_EN",
+      "physical_net": "AMP_EN",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "21",
+      "logical_net": "KEY_RIGHT",
+      "physical_net": "KEY_RIGHT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "16",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "20",
+      "logical_net": "KEY_LEFT",
+      "physical_net": "KEY_LEFT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "31",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "7",
+      "logical_net": "SPK_DIN",
+      "physical_net": "SPK_DIN",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "13",
+      "logical_net": "USB_D_MINUS_MCU",
+      "physical_net": "USB_D_MINUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "11",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "12",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "26",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "19",
+      "logical_net": "CHG_INT",
+      "physical_net": "CHG_INT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "4",
+      "logical_net": "I2S_BCLK",
+      "physical_net": "I2S_BCLK",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "8",
+      "logical_net": "USB_VBUS_PRESENT",
+      "physical_net": "USB_VBUS_PRESENT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "28",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "25",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "3",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "2",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "13",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "11",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "12",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "14",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "4",
+      "logical_net": "IMU_INT",
+      "physical_net": "IMU_INT",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "5",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "10",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "6",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "1",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "9",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "3",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "4",
+      "logical_net": "I2S_BCLK",
+      "physical_net": "I2S_BCLK",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "5",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "6",
+      "logical_net": "MIC_DOUT",
+      "physical_net": "MIC_DOUT",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "1",
+      "logical_net": "I2S_WS",
+      "physical_net": "I2S_WS",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "3",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "17",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "5",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "15",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "10",
+      "logical_net": "SPK_OUT_N",
+      "physical_net": "SPK_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "6",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "1",
+      "logical_net": "SPK_DIN",
+      "physical_net": "SPK_DIN",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "9",
+      "logical_net": "SPK_OUT_P",
+      "physical_net": "SPK_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "14",
+      "logical_net": "I2S_WS",
+      "physical_net": "I2S_WS",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "2",
+      "logical_net": "PA_GAIN",
+      "physical_net": "PA_GAIN",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "16",
+      "logical_net": "I2S_BCLK",
+      "physical_net": "I2S_BCLK",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "7",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "13",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "11",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "12",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "4",
+      "logical_net": "AMP_SD",
+      "physical_net": "AMP_SD",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "8",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "3",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "A1",
+      "logical_net": "CHG_INT",
+      "physical_net": "CHG_INT",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "D2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "B1",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "C2",
+      "logical_net": "VBAT",
+      "physical_net": "VBAT",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "B2",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "D1",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "A2",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "C1",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "2",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "7",
+      "logical_net": "MOTOR_OUT_P",
+      "physical_net": "MOTOR_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "4",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "5",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "8",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "10",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "6",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "1",
+      "logical_net": "HAP_REG",
+      "physical_net": "HAP_REG",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "9",
+      "logical_net": "MOTOR_OUT_N",
+      "physical_net": "MOTOR_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "3",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "2",
+      "logical_net": "BUCK_L2",
+      "physical_net": "BUCK_L2",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "11",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "4",
+      "logical_net": "BUCK_L1",
+      "physical_net": "BUCK_L1",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "5",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "8",
+      "logical_net": "BUCK_VINA",
+      "physical_net": "BUCK_VINA",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "10",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "6",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "9",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "3",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "4",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "5",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "6",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "1",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "3",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "C9",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C9",
+      "pin": "1",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "C21",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C21",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C22",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C22",
+      "pin": "1",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "J5",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J5",
+      "pin": "1",
+      "logical_net": "KEY_LEFT",
+      "physical_net": "KEY_LEFT",
+      "pass": true
+    },
+    {
+      "ref": "J6",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J6",
+      "pin": "1",
+      "logical_net": "KEY_RIGHT",
+      "physical_net": "KEY_RIGHT",
+      "pass": true
+    },
+    {
+      "ref": "J7",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J7",
+      "pin": "1",
+      "logical_net": "KEY_VOICE",
+      "physical_net": "KEY_VOICE",
+      "pass": true
+    },
+    {
+      "ref": "J8",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J8",
+      "pin": "1",
+      "logical_net": "KEY_DRAW",
+      "physical_net": "KEY_DRAW",
+      "pass": true
+    },
+    {
+      "ref": "R15",
+      "pin": "2",
+      "logical_net": "USB_D_MINUS_MCU",
+      "physical_net": "USB_D_MINUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "R15",
+      "pin": "1",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "R16",
+      "pin": "2",
+      "logical_net": "USB_D_PLUS_MCU",
+      "physical_net": "USB_D_PLUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "R16",
+      "pin": "1",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "R17",
+      "pin": "2",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "R17",
+      "pin": "1",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "R18",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R18",
+      "pin": "1",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "R19",
+      "pin": "2",
+      "logical_net": "USB_VBUS_PRESENT",
+      "physical_net": "USB_VBUS_PRESENT",
+      "pass": true
+    },
+    {
+      "ref": "R19",
+      "pin": "1",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "2",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "4",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "5",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "6",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "1",
+      "logical_net": "USB_VBUS_PRESENT",
+      "physical_net": "USB_VBUS_PRESENT",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "3",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R20",
+      "pin": "2",
+      "logical_net": "AMP_SD",
+      "physical_net": "AMP_SD",
+      "pass": true
+    },
+    {
+      "ref": "R20",
+      "pin": "1",
+      "logical_net": "AMP_EN",
+      "physical_net": "AMP_EN",
+      "pass": true
+    }
+  ],
+  "paused_external_refs": [
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4"
+  ],
+  "source_sha256": {
+    "snapshots/r5-r8-final-reopened.json": "be965554b7c19cda2ee32e1e0d20970b5e32c3ba6ec109ee8a8218c4ac8b758a",
+    "snapshots/main-r7-r8b-final-reopened.json": "c969cdd3e393ad8bf2b143095e3beefc3cfe4964ac5e1dcbb7096db6b35d38d9"
+  },
+  "scope": "Logical net assignment equality; independent connectivity geometry audit remains separately required."
+}

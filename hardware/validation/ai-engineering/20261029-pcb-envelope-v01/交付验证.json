@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-10-29T11:51:19+08:00",
+  "links_pass": true,
+  "56_part_refs_and_mpn_exact_match": true,
+  "source_hashes_unchanged": true,
+  "files": {
+    "布局说明.md": "6e955a7823779eedbd6d2e0eafad00a3fee94d375a12a293b6617e9e39005cd0",
+    "任务归档.md": "a9b928eee96d4605b2cdc9fb6a547f6592adb6eb120621d945ce841d56e3d664",
+    "01_板框限高与装配堆叠.png": "10c56a9910ad53f8f4ea4ca532a2388559ddbf99990b0bebb40c694fc2bf8e67",
+    "02_56件器件预布局.png": "606ded468f28466149786d85c5481a985121f63b5e7cacf9a1c8293f02a98fca",
+    "01_板框限高与装配堆叠.svg": "8af5569dda405edd2b869dcc53b96b7bb2c40a637119bb90941b4d9a46f988bc",
+    "02_56件器件预布局.svg": "57020b157325acf1f280c0feae132794aeeea6c0aadf0203c24a1cd1fec249ca",
+    "MAIN_24x48mm_候选板框.dxf": "ddf52425c6664a75af36f2facf51443046efe864b21bf3f1b88e703095fabb27",
+    "56件预布局坐标.csv": "9024be3741e9378e5b1162b77df107281be990d5f42721edb873369aa8392715",
+    "layout-v01.json": "acb6132f90b8cef419936a7ce6b01e02d8278b973a42b59dae1bd3f37edf35bc",
+    "export-id.mjs": "203ea28d0ae515c708e2b3b2c33ee049cfa8ff3d50f32e1345b687a2b67f57d9",
+    "build_layout.py": "e53905fa07bc71453f3c4227ef039b510c408022194423b413349f28384b38cd",
+    "check_layout.py": "a276f04ec8fd9251bfb80e83fc6efb39fbc081691f6ed21afd66b3ebd865ca60",
+    "几何检查.json": "9650a3d1cb04d2af9927d5fb01e6772dcc59f4b056c23a833688916c5d1dffe6"
+  }
+}

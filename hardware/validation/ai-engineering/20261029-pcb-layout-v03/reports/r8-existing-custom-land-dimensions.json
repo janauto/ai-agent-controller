@@ -1,0 +1,984 @@
+[
+  {
+    "ref": "U4",
+    "footprint": {
+      "uuid": "1ffe26dbb9a179e5",
+      "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+      "name": "PACK_V03_MAX98357A_T1633_R1"
+    },
+    "pads": [
+      {
+        "num": "1",
+        "xy": [
+          -0.75,
+          -1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "2",
+        "xy": [
+          -0.25,
+          -1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "3",
+        "xy": [
+          0.25,
+          -1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "4",
+        "xy": [
+          0.75,
+          -1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "5",
+        "xy": [
+          1.425,
+          -0.75
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "6",
+        "xy": [
+          1.425,
+          -0.25
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "7",
+        "xy": [
+          1.425,
+          0.25
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "8",
+        "xy": [
+          1.425,
+          0.75
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "9",
+        "xy": [
+          0.75,
+          1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "10",
+        "xy": [
+          0.25,
+          1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "11",
+        "xy": [
+          -0.25,
+          1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "12",
+        "xy": [
+          -0.75,
+          1.425
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "13",
+        "xy": [
+          -1.425,
+          0.75
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "14",
+        "xy": [
+          -1.425,
+          0.25
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "15",
+        "xy": [
+          -1.425,
+          -0.25
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "16",
+        "xy": [
+          -1.425,
+          -0.75
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 31.4961,
+          "radius": 0
+        },
+        "angle": 90
+      },
+      {
+        "num": "17",
+        "xy": [
+          0.0,
+          0.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 48.4252,
+          "height": 48.4252,
+          "radius": 0
+        },
+        "angle": 0
+      }
+    ]
+  },
+  {
+    "ref": "U5",
+    "footprint": {
+      "uuid": "dcaef99926b915ab",
+      "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+      "name": "PACK_V03_BQ25180_YBG_R1"
+    },
+    "pads": [
+      {
+        "num": "D2",
+        "xy": [
+          0.6,
+          0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      },
+      {
+        "num": "D1",
+        "xy": [
+          0.6,
+          -0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      },
+      {
+        "num": "C1",
+        "xy": [
+          0.2,
+          -0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      },
+      {
+        "num": "C2",
+        "xy": [
+          0.2,
+          0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      },
+      {
+        "num": "B2",
+        "xy": [
+          -0.2,
+          0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      },
+      {
+        "num": "B1",
+        "xy": [
+          -0.2,
+          -0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      },
+      {
+        "num": "A1",
+        "xy": [
+          -0.6,
+          -0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      },
+      {
+        "num": "A2",
+        "xy": [
+          -0.6,
+          0.2
+        ],
+        "shape": {
+          "padType": "ELLIPSE",
+          "width": 9.0551,
+          "height": 9.0551
+        },
+        "angle": 0
+      }
+    ]
+  },
+  {
+    "ref": "U6",
+    "footprint": {
+      "uuid": "8a56f9ba59db6df1",
+      "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+      "name": "PACK_V03_DRV2605L_DGS_R2"
+    },
+    "pads": [
+      {
+        "num": "1",
+        "xy": [
+          -1.0,
+          -2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "2",
+        "xy": [
+          -0.5,
+          -2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "3",
+        "xy": [
+          0.0,
+          -2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "4",
+        "xy": [
+          0.5,
+          -2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "5",
+        "xy": [
+          1.0,
+          -2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "6",
+        "xy": [
+          1.0,
+          2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "7",
+        "xy": [
+          0.5,
+          2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "8",
+        "xy": [
+          0.0,
+          2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "9",
+        "xy": [
+          -0.5,
+          2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      },
+      {
+        "num": "10",
+        "xy": [
+          -1.0,
+          2.2
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 11.811,
+          "height": 57.0866,
+          "radius": 33.33340000013334
+        },
+        "angle": 0
+      }
+    ]
+  },
+  {
+    "ref": "D1",
+    "footprint": {
+      "uuid": "c00517a46e191477",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "SOD-123F_L2.7-W1.7-LS3.6-RD"
+    },
+    "pads": [
+      {
+        "num": "2",
+        "xy": [
+          1.4249,
+          0.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 39.37,
+          "height": 47.244,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "1",
+        "xy": [
+          -1.4249,
+          0.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 39.37,
+          "height": 47.244,
+          "radius": 0
+        },
+        "angle": 0
+      }
+    ]
+  },
+  {
+    "ref": "U8",
+    "footprint": {
+      "uuid": "585aaa85e41104e5",
+      "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+      "name": "PACK_V03_TPS63001_DRC_R2"
+    },
+    "pads": [
+      {
+        "num": "1",
+        "xy": [
+          -1.4,
+          1.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "2",
+        "xy": [
+          -1.4,
+          0.5
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "3",
+        "xy": [
+          -1.4,
+          0.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "4",
+        "xy": [
+          -1.4,
+          -0.5
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "5",
+        "xy": [
+          -1.4,
+          -1.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "6",
+        "xy": [
+          1.4,
+          -1.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "7",
+        "xy": [
+          1.4,
+          -0.5
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "8",
+        "xy": [
+          1.4,
+          0.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "11",
+        "xy": [
+          0.0,
+          0.0
+        ],
+        "shape": {
+          "padType": "POLYGON",
+          "path": [
+            -14.7638,
+            -47.2441,
+            "L",
+            -32.4803,
+            -47.2441,
+            -32.4803,
+            47.2441,
+            -14.7638,
+            47.2441,
+            -14.7638,
+            66.9291,
+            -4.9213,
+            66.9291,
+            -4.9213,
+            47.2441,
+            4.9213,
+            47.2441,
+            4.9213,
+            66.9291,
+            14.7638,
+            66.9291,
+            14.7638,
+            47.2441,
+            32.4803,
+            47.2441,
+            32.4803,
+            -47.2441,
+            14.7638,
+            -47.2441,
+            14.7638,
+            -66.9291,
+            4.9213,
+            -66.9291,
+            4.9213,
+            -47.2441,
+            -4.9213,
+            -47.2441,
+            -4.9213,
+            -66.9291,
+            -14.7638,
+            -66.9291,
+            -14.7638,
+            -47.2441
+          ]
+        },
+        "angle": 0
+      },
+      {
+        "num": "10",
+        "xy": [
+          1.4,
+          1.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      },
+      {
+        "num": "9",
+        "xy": [
+          1.4,
+          0.5
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 9.4488,
+          "radius": 41.666750000166665
+        },
+        "angle": 0
+      }
+    ]
+  },
+  {
+    "ref": "SW1",
+    "footprint": {
+      "uuid": "1b8e367c1bf5a038",
+      "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+      "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+    },
+    "pads": [
+      {
+        "num": "1",
+        "xy": [
+          -3.1,
+          1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "3",
+        "xy": [
+          -3.1,
+          -1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "2",
+        "xy": [
+          3.1,
+          1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "4",
+        "xy": [
+          3.1,
+          -1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      }
+    ]
+  },
+  {
+    "ref": "SW4",
+    "footprint": {
+      "uuid": "00f8e6ff3db5d4dc",
+      "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+      "name": "PACK_V03_SKQGAFE_RECOMMENDED_R1"
+    },
+    "pads": [
+      {
+        "num": "1",
+        "xy": [
+          -3.1,
+          1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "2",
+        "xy": [
+          3.1,
+          1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "3",
+        "xy": [
+          -3.1,
+          -1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      },
+      {
+        "num": "4",
+        "xy": [
+          3.1,
+          -1.85
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 70.8661,
+          "height": 43.3071,
+          "radius": 0
+        },
+        "angle": 0
+      }
+    ]
+  },
+  {
+    "ref": "U10",
+    "footprint": {
+      "uuid": "f64a6776405cfc8d",
+      "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+      "name": "PACK_V03_R5_TPS3808_DBV6"
+    },
+    "pads": [
+      {
+        "num": "3",
+        "xy": [
+          1.3,
+          0.95
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 43.3071,
+          "height": 23.622,
+          "radius": 16.666666666666668
+        },
+        "angle": 0
+      },
+      {
+        "num": "2",
+        "xy": [
+          1.3,
+          0.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 43.3071,
+          "height": 23.622,
+          "radius": 16.666666666666668
+        },
+        "angle": 0
+      },
+      {
+        "num": "1",
+        "xy": [
+          1.3,
+          -0.95
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 43.3071,
+          "height": 23.622,
+          "radius": 16.666666666666668
+        },
+        "angle": 0
+      },
+      {
+        "num": "6",
+        "xy": [
+          -1.3,
+          -0.95
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 43.3071,
+          "height": 23.622,
+          "radius": 16.666666666666668
+        },
+        "angle": 0
+      },
+      {
+        "num": "5",
+        "xy": [
+          -1.3,
+          0.0
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 43.3071,
+          "height": 23.622,
+          "radius": 16.666666666666668
+        },
+        "angle": 0
+      },
+      {
+        "num": "4",
+        "xy": [
+          -1.3,
+          0.95
+        ],
+        "shape": {
+          "padType": "RECT",
+          "width": 43.3071,
+          "height": 23.622,
+          "radius": 16.666666666666668
+        },
+        "angle": 0
+      }
+    ]
+  }
+]

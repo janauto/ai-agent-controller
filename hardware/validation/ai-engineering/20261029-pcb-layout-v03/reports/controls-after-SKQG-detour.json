@@ -1,0 +1,132 @@
+{
+  "scope": "Six control nets only; no power integrity, EMC, thermal or full manufacturing acceptance",
+  "input": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/skqg-detour-reopened-readback.json",
+  "pose_net_parity": true,
+  "existing_power_geometry_unchanged": true,
+  "edge_or_mount_violations": [],
+  "via_body_intersections": [
+    {
+      "via": "via6",
+      "net": "MCU_EN",
+      "ref": "U1",
+      "xy_mm": [
+        4.315449839999999,
+        90.79664086
+      ]
+    },
+    {
+      "via": "via8",
+      "net": "BOOT_N",
+      "ref": "U1",
+      "xy_mm": [
+        19.5206112,
+        78.34787988
+      ]
+    },
+    {
+      "via": "via9",
+      "net": "I2C_SDA",
+      "ref": "U6",
+      "xy_mm": [
+        18.99991374,
+        68.88360874
+      ]
+    },
+    {
+      "via": "via14",
+      "net": "I2C_SDA",
+      "ref": "U1",
+      "xy_mm": [
+        4.4589598399999995,
+        77.12614242
+      ]
+    },
+    {
+      "via": "via15",
+      "net": "IMU_INT",
+      "ref": "U1",
+      "xy_mm": [
+        11.40711206,
+        77.74945588
+      ]
+    }
+  ],
+  "nets": {
+    "MCU_EN": {
+      "pad_groups": [
+        [
+          "C16.1",
+          "R6.2",
+          "SW7.1",
+          "SW7.2",
+          "U1.3"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 20
+    },
+    "I2C_SDA": {
+      "pad_groups": [
+        [
+          "R1.2",
+          "U1.12",
+          "U2.14",
+          "U5.C1",
+          "U6.3"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 42
+    },
+    "I2C_SCL": {
+      "pad_groups": [
+        [
+          "R2.2",
+          "U1.17",
+          "U2.13",
+          "U5.B1",
+          "U6.2"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 36
+    },
+    "CHG_INT": {
+      "pad_groups": [
+        [
+          "R4.2",
+          "U1.19",
+          "U5.A1"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 16
+    },
+    "BOOT_N": {
+      "pad_groups": [
+        [
+          "R14.2",
+          "SW6.1",
+          "SW6.2",
+          "U1.27"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 19
+    },
+    "IMU_INT": {
+      "pad_groups": [
+        [
+          "U1.18",
+          "U2.4"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 23
+    }
+  },
+  "unsupported": [],
+  "manufacturer_keepout_violations": [],
+  "baseline": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/u8-power-ground-reopened-readback.json",
+  "pass": true
+}

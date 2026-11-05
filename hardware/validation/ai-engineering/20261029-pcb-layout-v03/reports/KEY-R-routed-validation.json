@@ -1,0 +1,137 @@
+{
+  "pass": true,
+  "scope": "Native PCB DRC and independent saved-copper check; mechanics, soldering and hardware remain separate",
+  "snapshot": "snapshots/key-r-routed-reopened-readback.json",
+  "snapshot_sha256": "389ac9f8cac1d91fef1b2b8b56db912ff33bf5afa880e30db29e76f51dbbc5d0",
+  "plan": null,
+  "board_mm": [
+    9,
+    6.8,
+    0.8000237999999998
+  ],
+  "copper_layers": [
+    1,
+    2
+  ],
+  "manufacturer_keepouts": 2,
+  "no_via_in_pad": true,
+  "errors": [],
+  "connectivity": {
+    "scope": "Native copper topology, with explicit required local connections.\n\nChecks drawn copper continuity, not current capacity, impedance or hardware.\nRounded pad corners and sampled saved pours are included. Every net and every\ncopper component is reported. Local requirements are not a board release gate.\nNative disconnected-component representatives are reconciled with geometry.",
+    "contact_tolerance_mm": 0.0001,
+    "minimum_contact_width_screen_mm": 0.076,
+    "duplicate_pad_aliases": {},
+    "nets": {
+      "GND": {
+        "pad_and_pour_groups": [
+          [
+            "J10.2",
+            "SW2.3",
+            "SW2.4"
+          ]
+        ],
+        "all_copper_groups": [
+          [
+            "J10.2",
+            "SW2.3",
+            "SW2.4",
+            "23ef2e869cad3fe1",
+            "894519917cd8d5a1",
+            "9cff880363500dcc",
+            "e9c1c1e175bfca2a",
+            "930b428717c7adb8",
+            "5072f61e354a8dfb"
+          ]
+        ],
+        "drawn_nodes": 9,
+        "all_pad_and_pour_groups_connected": true,
+        "all_copper_connected": true,
+        "orphan_copper_groups": []
+      },
+      "KEY_RIGHT": {
+        "pad_and_pour_groups": [
+          [
+            "J10.1",
+            "SW2.1",
+            "SW2.2"
+          ]
+        ],
+        "all_copper_groups": [
+          [
+            "J10.1",
+            "SW2.1",
+            "SW2.2",
+            "976010793d4e113f",
+            "88685421f9193a36",
+            "4390195804bb879c",
+            "a165338f09a66f6d",
+            "a1a6ab4aa8213e18",
+            "e5bf85accf2f4848"
+          ]
+        ],
+        "drawn_nodes": 9,
+        "all_pad_and_pour_groups_connected": true,
+        "all_copper_connected": true,
+        "orphan_copper_groups": []
+      }
+    },
+    "requirements": [
+      {
+        "net": "KEY_RIGHT",
+        "nodes": [
+          "SW2.1",
+          "SW2.2",
+          "J10.1"
+        ],
+        "expanded_nodes": [
+          "SW2.1",
+          "SW2.2",
+          "J10.1"
+        ],
+        "missing": [],
+        "connected": true
+      },
+      {
+        "net": "GND",
+        "nodes": [
+          "SW2.3",
+          "SW2.4",
+          "J10.2"
+        ],
+        "expanded_nodes": [
+          "SW2.3",
+          "SW2.4",
+          "J10.2"
+        ],
+        "missing": [],
+        "connected": true
+      }
+    ],
+    "rejected_weak_contacts": [],
+    "required_connections_pass": true,
+    "native_drc_counts": {},
+    "native_group_reconciliation": [
+      {
+        "net": "GND",
+        "geometry_components": 1,
+        "native_representatives": [],
+        "expected_native_count": 0,
+        "native_count": 0,
+        "consistent": true
+      },
+      {
+        "net": "KEY_RIGHT",
+        "geometry_components": 1,
+        "native_representatives": [],
+        "expected_native_count": 0,
+        "native_count": 0,
+        "consistent": true
+      }
+    ],
+    "native_geometry_agree": true,
+    "all_nets_connected": true,
+    "connectivity_release_pass": true,
+    "release_scope": "Copper connectivity and native PCB DRC only; ERC, DFM, mechanics, load ratings and hardware tests remain separate."
+  },
+  "native_drc": {}
+}

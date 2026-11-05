@@ -1,0 +1,87 @@
+# 仓库只跟踪源码、文档、脚本与配置；大二进制由 iCloud 备份，不进 git
+# （GitHub 单文件上限 100MB，整个文件夹 6.8GB）
+
+# 系统与本地状态
+.DS_Store
+.kbsync/
+.local/
+tmp/
+**/tmp/
+
+# 依赖与构建产物
+node_modules/
+managed_components/
+build/
+dist/
+__pycache__/
+*.pyc
+!上位机恢复_GRIP_Capture/**/*.pyc
+.venv/
+venv/
+
+# 打包与归档
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# 机械 / 3D / 制造文件
+*.FCStd
+*.FCStd1
+*.FCBak
+*.step
+*.stp
+*.STEP
+*.brep
+*.stl
+*.3mf
+*.obj
+*.glb
+*.gltf
+*.iges
+*.igs
+
+# 大文档与媒体
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.mp4
+*.mov
+*.gif
+
+# 选图包等大批量图片目录
+底座30款_横排四触点_PNG选图包/
+
+# 密钥与环境变量
+.env
+.env.*
+*.pem
+*.key
+
+# 图片、日志、数值缓存（体积大且多为生成物）
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.npz
+*.log
+*.jsonl
+*mesh*.json
+
+# 知识库上传包是对原始资料的整理副本
+知识库整理/
+
+# EDA 自动化过程快照：每份 2~4MB，数千份，留在 iCloud 不进 git
+hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/
+hardware/validation/ai-engineering/20261029-pcb-layout-v03/archive-checkpoints/
+hardware/validation/ai-engineering/20261029-pcb-layout-v03/archive-manufacturing/
+hardware/validation/ai-engineering/20261029-pcb-layout-v03/archival/
+hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/**/*.json
+hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/**/checks/
+*-reopen.json
+*-sch.json
+*-export.json
+*.json.gz

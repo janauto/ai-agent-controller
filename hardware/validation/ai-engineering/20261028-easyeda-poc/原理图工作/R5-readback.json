@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "8a165884-24c8-4bd8-90aa-6043962080eb",
+  "result": {
+    "id": "5955d1df29ca6cd9",
+    "ref": "R5",
+    "part": "0603WAF1003T5E",
+    "c": "C25803",
+    "pins": [
+      {
+        "number": "2",
+        "name": "2",
+        "x": 2420,
+        "y": 700,
+        "type": "IN"
+      },
+      {
+        "number": "1",
+        "name": "1",
+        "x": 2380,
+        "y": 700,
+        "type": "IN"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197452168
+}

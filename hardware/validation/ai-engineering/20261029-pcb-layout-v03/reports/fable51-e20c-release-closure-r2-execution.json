@@ -1,0 +1,14 @@
+{
+  "requested_model": "claude-fable-5-1",
+  "assistant_models": [
+    "claude-fable-5-1"
+  ],
+  "model_verified": true,
+  "started_utc": "2026-11-02T18:35:08.910984+00:00",
+  "duration_seconds": 65.71373581886292,
+  "exit_code": 0,
+  "is_error": false,
+  "prompt_sha256": "1a0b6a88bdfe6619db2456738fb1478188c6d8c0928a2acd8f30593b8acda388",
+  "release_authorized": false,
+  "zero_native_warnings_required": true
+}

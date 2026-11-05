@@ -1,0 +1,37 @@
+{
+  "status": "NATIVE_ERC_DRC_PASS_LAYOUT_REVIEW_PENDING",
+  "pcb_sha256": "5a63188924edc7518a28c242955c32fb7b1f5cceefe5fca52cea707705286f7b",
+  "copper_layers": 6,
+  "board_thickness_mm": 1.0,
+  "drc": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "planes": [
+    {
+      "net": "/GND",
+      "layer": "In1.Cu",
+      "filled_regions": 1
+    },
+    {
+      "net": "/3V3",
+      "layer": "In2.Cu",
+      "filled_regions": 1
+    },
+    {
+      "net": "/GND",
+      "layer": "In4.Cu",
+      "filled_regions": 1
+    }
+  ],
+  "segments_on_reserved_planes": [],
+  "scope": "24x42mm routed mainboard, real KiCad 10.0.6 reports. Not physical acceptance or fabrication release.",
+  "remaining_reviews": [
+    "fabricator stackup and full-speed USB impedance",
+    "datasheet land patterns and polarity including IMU",
+    "BOM and fabrication exports",
+    "ECAD/MCAD alignment and component/harness clearances",
+    "power/thermal and prototype verification"
+  ]
+}

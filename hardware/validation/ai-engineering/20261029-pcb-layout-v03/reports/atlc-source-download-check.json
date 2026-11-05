@@ -1,0 +1,7 @@
+{
+  "gzip_source": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/sources/atlc-4.6.1-truncated.tar.gz",
+  "bytes": 1378078,
+  "sha256": "069209a49a6e8feee8901895b9b9c742b4159679e460125fa429b4661411a370",
+  "validation": "gzip EOFError before end-of-stream; no extraction or execution",
+  "next": "Use the separately published tar.bz2 archive"
+}

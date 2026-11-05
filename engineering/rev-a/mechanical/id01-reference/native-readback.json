@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "checks": {
+    "all_native_parts_valid": true,
+    "main_housing_single_solid": true,
+    "cap_width_52mm": true,
+    "visual_priority_cap_depth_58mm": true,
+    "assembled_height_116mm": true,
+    "step_readback_valid": true,
+    "step_solid_count_matches": true,
+    "native_gui_state_present": true
+  },
+  "dimensions": {
+    "cap_width_x_mm": 52.00000000013662,
+    "cap_depth_z_mm": 57.999999947958955,
+    "assembled_height_y_mm": 116.00000000069019,
+    "swept_grip_depth_z_mm": 71.63212442827962,
+    "including_strap_xyz_mm": [
+      52.80535514521395,
+      116.00000000069019,
+      71.63212442827962
+    ]
+  },
+  "native_file": "/Users/linxiansheng/.cache/ai-key-rev-a/id01-reference/AIKEY_ID01_REFERENCE_04.FCStd",
+  "sha256": "b99c578823b57203402a6e21a64535036baed119a3a027419f74829507b8c19b",
+  "step_sha256": "bf8e7c6b07c372df331f917a8a78eea469822dcec670d62d62a1c84be975ef2a",
+  "native_part_count": 32,
+  "solid_count": 32,
+  "invalid": [],
+  "scope": "Native exterior and exchange-file readback only; reference image fit and internal assembly qualification are separate."
+}

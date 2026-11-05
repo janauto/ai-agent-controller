@@ -1,0 +1,60 @@
+{
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA.FCStd",
+  "scope": "nominal geometry only; no tolerance or assembly-path approval",
+  "intersection_threshold_mm3": 0.0001,
+  "parts": 27,
+  "candidate_pairs_checked": 61,
+  "collisions": [
+    {
+      "a": "VoiceKey",
+      "b": "VoiceSwitch",
+      "intersection_mm3": 0.7839999999999806
+    },
+    {
+      "a": "VoiceSwitch",
+      "b": "VoiceGuide",
+      "intersection_mm3": 13.439999999999943
+    },
+    {
+      "a": "SideKey",
+      "b": "SideSwitch",
+      "intersection_mm3": 0.7839999999999864
+    },
+    {
+      "a": "SideSwitch",
+      "b": "SideGuide",
+      "intersection_mm3": 13.439999999999992
+    },
+    {
+      "a": "FingerShell",
+      "b": "USBBoard",
+      "intersection_mm3": 7.680000000000003
+    },
+    {
+      "a": "FingerShell",
+      "b": "USBConnector",
+      "intersection_mm3": 11.443200000000001
+    },
+    {
+      "a": "PalmShell",
+      "b": "BatteryPack",
+      "intersection_mm3": 27.72010970697508
+    },
+    {
+      "a": "PalmShell",
+      "b": "BatteryTray",
+      "intersection_mm3": 440.30973534262455
+    },
+    {
+      "a": "LeftThumbKey",
+      "b": "LeftSwitch",
+      "intersection_mm3": 3.919999999999974
+    },
+    {
+      "a": "RightThumbKey",
+      "b": "RightSwitch",
+      "intersection_mm3": 3.9199999999999937
+    }
+  ],
+  "status": "FAIL"
+}

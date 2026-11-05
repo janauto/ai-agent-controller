@@ -1,0 +1,318 @@
+{
+  "pass": true,
+  "project_sha256": "6c134fdebbb30d8ef6868d96d5a3e1dab3f75b6d46bb31742019747470fbbfc6",
+  "footprint_library_sha256": "dfa58c727471efef8b1153b9378275b96570a907b59925fcb0b8c673e75855c0",
+  "full_project_crc": "pass",
+  "library_crc": "pass",
+  "full_schematic_pages": [
+    "616bf5662e49badb",
+    "88935316f2530796"
+  ],
+  "system_designators": [
+    "C1",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C2",
+    "C20",
+    "C21",
+    "C22",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "D1",
+    "F1",
+    "J1",
+    "J10",
+    "J11",
+    "J12",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "L1",
+    "R1",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R2",
+    "R20",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4",
+    "SW5",
+    "SW6",
+    "SW7",
+    "U1",
+    "U10",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U8",
+    "U9"
+  ],
+  "main_entities": 65,
+  "physical_pad_nets": 269,
+  "main_geometry_and_rules_equal_to_reopened_final": true,
+  "active_footprint_count": 26,
+  "including_base_footprint_count": 31,
+  "all_exported_library_geometry_equal": true,
+  "native_board_association": "98c047fd5d930875",
+  "archive_only_schematic": "73b0d3d6ee3a8334",
+  "native_package_reimport_project": "e2219daca505415e9a0e0d57bbb42d32",
+  "native_package_reimport_drc": [],
+  "native_package_schematic_drc": [],
+  "serialized_representation_delta": [
+    {
+      "key": [
+        "RULE_SELECTOR",
+        "[\"RULE_SELECTOR\",[\"NET\",\"USB_D_PLUS_MCU\"]]"
+      ],
+      "editor": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      },
+      "serialized": null
+    },
+    {
+      "key": [
+        "RULE_SELECTOR",
+        "[\"RULE_SELECTOR\",[\"NET\",\"USB_VBUS_SENSE\"]]"
+      ],
+      "editor": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      },
+      "serialized": null
+    },
+    {
+      "key": [
+        "RULE_SELECTOR",
+        "[\"RULE_SELECTOR\",[\"NET\",\"AMP_SD\"]]"
+      ],
+      "editor": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      },
+      "serialized": null
+    },
+    {
+      "key": [
+        "RULE_SELECTOR",
+        "[\"RULE_SELECTOR\",[\"NET\",\"\"]]"
+      ],
+      "editor": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {
+          "NET_LENGTH_TOLERANCE": [
+            "default",
+            null
+          ]
+        },
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      },
+      "serialized": null
+    },
+    {
+      "key": [
+        "LINE",
+        "afccaee20e0d3072"
+      ],
+      "editor": null,
+      "serialized": {
+        "partitionId": "",
+        "groupId": 0,
+        "netName": "GND",
+        "layerId": 1,
+        "startX": 476.4,
+        "startY": 2279.5055,
+        "endX": 476.378,
+        "endY": 2279.5275,
+        "width": 15.748,
+        "locked": false,
+        "zIndex": -1
+      }
+    },
+    {
+      "key": [
+        "LINE",
+        "a60a8462abe457e0"
+      ],
+      "editor": null,
+      "serialized": {
+        "partitionId": "",
+        "groupId": 0,
+        "netName": "USB_D_PLUS",
+        "layerId": 1,
+        "startX": 513.8,
+        "startY": 348.5039,
+        "endX": 513.7795,
+        "endY": 348.5039,
+        "width": 7.874,
+        "locked": false,
+        "zIndex": -1
+      }
+    },
+    {
+      "key": [
+        "LINE",
+        "b928de86a3b6f7e7"
+      ],
+      "editor": null,
+      "serialized": {
+        "partitionId": "",
+        "groupId": 0,
+        "netName": "USB_D_MINUS",
+        "layerId": 1,
+        "startX": 588.6024,
+        "startY": 438.8976,
+        "endX": 588.5827,
+        "endY": 438.8976,
+        "width": 7.874,
+        "locked": false,
+        "zIndex": -1
+      }
+    },
+    {
+      "key": [
+        "LINE",
+        "1c5c481feccf5091"
+      ],
+      "editor": null,
+      "serialized": {
+        "partitionId": "",
+        "groupId": 0,
+        "netName": "USB_D_MINUS",
+        "layerId": 1,
+        "startX": 588.6039,
+        "startY": 348.5039,
+        "endX": 588.5827,
+        "endY": 348.5039,
+        "width": 7.874,
+        "locked": false,
+        "zIndex": -1
+      }
+    },
+    {
+      "key": [
+        "RULE",
+        "[\"RULE\",\"HEIGHT\",\"height\"]"
+      ],
+      "editor": null,
+      "serialized": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "maxHeight": 0
+        }
+      }
+    },
+    {
+      "key": [
+        "RULE_SELECTOR",
+        "[\"RULE_SELECTOR\",[\"NET\",\"USB_VBUS_PRESENT\"]]"
+      ],
+      "editor": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      },
+      "serialized": null
+    },
+    {
+      "key": [
+        "RULE_SELECTOR",
+        "[\"RULE_SELECTOR\",[\"NET\",\"USB_D_MINUS_MCU\"]]"
+      ],
+      "editor": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      },
+      "serialized": null
+    },
+    {
+      "key": [
+        "LINE",
+        "8d95d83fa6a55c6f"
+      ],
+      "editor": null,
+      "serialized": {
+        "partitionId": "",
+        "groupId": 0,
+        "netName": "USB_D_PLUS",
+        "layerId": 1,
+        "startX": 513.8,
+        "startY": 438.8976,
+        "endX": 513.7795,
+        "endY": 438.8976,
+        "width": 7.874,
+        "locked": false,
+        "zIndex": -1
+      }
+    },
+    {
+      "key": [
+        "RULE_SELECTOR",
+        "[\"RULE_SELECTOR\",[\"NET\",\"AMP_EN\"]]"
+      ],
+      "editor": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      },
+      "serialized": null
+    }
+  ],
+  "serialized_representation_explanation": "Full EPRU retains five sub-micron historical line records and default rule records omitted/normalized by native loading. Reimported native source equals final editor source in every field except DOCHEAD; all native rules and pins identical. Raw serialized records are not claimed byte-equal.",
+  "note": "Archive P2 fragment retained and labelled 99; only associated complete two-page schematic is release schematic. No fabrication data taken from archive."
+}

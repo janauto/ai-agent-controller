@@ -1,0 +1,271 @@
+<title>AI 画板十日记</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* 版式：单栏长文，像一块板的丝印说明；正文窄栏，图片放宽；“坑”用顶层铜的红色，结构用阻焊绿 */
+:root{
+  --bg:#F1F3EF; --paper:#FFFFFF; --ink:#15201B; --muted:#56635C; --line:#D5DBD5;
+  --mask:#0D5C3A; --mask-soft:#E1EDE5; --pit:#C8253A; --pit-soft:#FBE8EA; --silk:#9A7400;
+  --display:"Noto Serif SC","Songti SC","STSong",serif;
+  --body:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0D1512; --paper:#131D19; --ink:#E6ECE8; --muted:#9BA9A1; --line:#26332D;
+  --mask:#5CC796; --mask-soft:#163126; --pit:#FF7A85; --pit-soft:#3A1A1F; --silk:#F2C94C; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1512; --paper:#131D19; --ink:#E6ECE8; --muted:#9BA9A1; --line:#26332D;
+  --mask:#5CC796; --mask-soft:#163126; --pit:#FF7A85; --pit-soft:#3A1A1F; --silk:#F2C94C; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.85;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+.wrap{max-width:960px;margin:0 auto}
+.col{max-width:680px;margin:0 auto}
+h1,h2,h3{text-wrap:balance}
+p{margin:0}
+.stack{display:flex;flex-direction:column;gap:18px}
+
+/* 头部 */
+header{padding-block:56px 28px;display:flex;flex-direction:column;gap:22px}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;color:var(--mask);text-transform:uppercase}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(34px,6.4vw,58px);line-height:1.18;margin:0;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--mask)}
+.lede{font-size:clamp(17px,2.2vw,19.5px);color:var(--ink);max-width:680px}
+.lede b{color:var(--pit);font-weight:700}
+
+.hero{margin:8px 0 0;display:flex;flex-direction:column;gap:8px}
+.hero img{width:100%;border-radius:4px;display:block}
+
+.specs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-top:8px}
+.spec{padding:14px 12px 14px 0;display:flex;flex-direction:column;gap:2px;min-width:0}
+.spec+.spec{padding-left:14px;border-left:1px solid var(--line)}
+.spec .v{font-family:var(--mono);font-weight:700;font-size:clamp(18px,2.6vw,26px);font-variant-numeric:tabular-nums;line-height:1.2}
+.spec .k{font-size:13px;color:var(--muted)}
+.spec.state .v{color:var(--pit);font-family:var(--body)}
+
+/* 段落 */
+section{padding-block:48px 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:22px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.sec-head .tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--mask);border:1.5px solid var(--mask);padding:1px 7px;border-radius:2px;white-space:nowrap}
+h2{font-family:var(--display);font-weight:900;font-size:clamp(25px,3.6vw,34px);line-height:1.3;margin:0}
+h3{font-size:18.5px;font-weight:700;margin:0;line-height:1.5}
+.muted{color:var(--muted)}
+
+figure{margin:0;display:flex;flex-direction:column;gap:8px}
+figure img{width:100%;display:block;border-radius:3px;border:1px solid var(--line)}
+figcaption{font-size:13.5px;color:var(--muted);line-height:1.6}
+figcaption b{color:var(--ink);font-weight:500}
+.wide{max-width:960px;margin-inline:auto}
+
+/* 六步 */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:34px}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 18px}
+.step .n{font-family:var(--mono);font-weight:700;font-size:15px;color:var(--paper);background:var(--mask);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;margin-top:2px}
+.step .body{display:flex;flex-direction:column;gap:10px;min-width:0}
+.step figure{margin-top:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair figure img{aspect-ratio:auto}
+
+/* 坑 */
+.pits{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.pit{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pit .id{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--pit);padding-top:4px;letter-spacing:.02em}
+.pit .t{font-weight:700;font-size:17.5px;line-height:1.5}
+.pit p{color:var(--muted);font-size:16px;line-height:1.75}
+.note{background:var(--mask-soft);border-radius:4px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.note .h{font-weight:700;color:var(--mask)}
+
+/* 供应链 */
+.twist{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding-block:34px;padding-inline:clamp(16px,4vw,40px);display:flex;flex-direction:column;gap:22px}
+.twist h2{font-size:clamp(26px,4.2vw,40px)}
+.twist h2 span{color:var(--pit)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:4px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.04em;background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;white-space:nowrap}
+td.bad{color:var(--pit)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:700}
+.money{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.money div{border-top:2px solid var(--ink);padding-top:10px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.money .v{font-family:var(--mono);font-weight:700;font-size:clamp(22px,3.4vw,30px);font-variant-numeric:tabular-nums}
+.money .k{font-size:13.5px;color:var(--muted);line-height:1.55}
+.lesson{font-family:var(--display);font-weight:700;font-size:clamp(19px,2.6vw,23px);line-height:1.6;border-left:4px solid var(--pit);padding-left:18px}
+
+/* 问题与下一步 */
+.issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.issue{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.issue .s{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:var(--pit);font-weight:700}
+.next{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.next li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
+.next li::before{content:"";width:12px;height:12px;border-radius:50%;border:2.5px solid var(--mask);margin-top:9px;justify-self:center}
+.next b{font-weight:700}
+
+.closing{padding-block:56px 12px;text-align:left}
+.closing p.big{font-family:var(--display);font-weight:900;font-size:clamp(24px,3.8vw,34px);line-height:1.45}
+.fine{font-size:13px;color:var(--muted);line-height:1.7;border-top:1px solid var(--line);padding-top:14px;margin-top:36px}
+
+a{color:var(--mask)}
+:focus-visible{outline:2px solid var(--mask);outline-offset:2px}
+
+@media (max-width:720px){
+  .specs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec,.spec+.spec{padding:12px 10px 12px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .spec.state{grid-column:1/-1;border-bottom:0}
+  .pair{grid-template-columns:1fr}
+  .issues{grid-template-columns:1fr}
+  .money{grid-template-columns:1fr}
+  .step{grid-template-columns:44px minmax(0,1fr);gap:4px 12px}
+  .step .n{width:34px;height:34px;font-size:13px}
+  .pit{grid-template-columns:1fr;gap:4px}
+  body{font-size:16.5px}
+}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">AI EDA 实录 · 手持 AI 控制器主板 · 2026.10.28 – 11.06</div>
+  <h1>让 AI 从一张白纸开始，<br><em>画一块电路板</em></h1>
+  <p class="lede">我们让 ChatGPT 直接操作嘉立创 EDA，给一个握在手里的 AI 控制器画主板。从空白图纸到送去打样用了 8 天，一路踩过的坑都记了下来。最意外的收获出现在最后：板子画完去下单，才发现 AI 挑的“好零件”，<b>很多买不到、等不起、也买不起</b>。</p>
+  <figure class="hero">
+    <img src="{{hero.jpg}}" alt="白色手持控制器的外观概念渲染，拇指位置有两个按键">
+    <figcaption>外观方案“拇指弧”。这是概念渲染，不是实物。</figcaption>
+  </figure>
+  <div class="specs" role="list">
+    <div class="spec" role="listitem"><span class="v">24×94.5</span><span class="k">主板尺寸（毫米）</span></div>
+    <div class="spec" role="listitem"><span class="v">65</span><span class="k">个元件</span></div>
+    <div class="spec" role="listitem"><span class="v">30</span><span class="k">个登记在案的坑</span></div>
+    <div class="spec" role="listitem"><span class="v">100+</span><span class="k">张阶段截图</span></div>
+    <div class="spec state" role="listitem"><span class="v">打样中</span><span class="k">还没焊接、没上电</span></div>
+  </div>
+</header>
+
+<section class="col">
+  <div class="sec-head"><span class="tag">板子</span><h2>先认识这块板</h2></div>
+  <div class="stack">
+    <p>这是一个握在手里的 AI 控制器：按住说话、在屏幕上圈画、用按键操作电脑。外壳留给主板的空间只有两指宽、一掌长，也就是 24 × 94.5 毫米，厚 1.2 毫米。</p>
+    <p>这么小的板子上要放下：负责 Wi‑Fi 和蓝牙的主控芯片、麦克风、小喇叭、震动马达、电池充电电路，还有四个按键。</p>
+  </div>
+</section>
+
+<section class="col">
+  <div class="sec-head"><span class="tag">0 → 1</span><h2>从白纸到打样，六步</h2></div>
+  <ol class="steps">
+    <li class="step"><span class="n">1</span><div class="body">
+      <h3>让 AI 自己动手</h3>
+      <p>我们没有让 AI 生成一张“电路板图片”，而是让它通过嘉立创 EDA 的官方接口，像工程师一样在软件里放元件、连线、保存。第一天光是“连上”就花了不少功夫：插件装好、开关打开，并不代表 AI 真能干活，得先在一张测试图上把最小的操作跑通。</p>
+    </div></li>
+    <li class="step"><span class="n">2</span><div class="body">
+      <h3>画原理图：先画对，再画得让人看懂</h3>
+      <p>原理图是电路的说明书。AI 的第一版连接关系没错，但只有机器看得懂：元件散落在一大张纸上，靠几十个标签“隔空”相连。我们要求它按功能分成 8 个模块框、配上中文标题，这才成了一张人能审的图。</p>
+      <div class="pair">
+        <figure><img src="{{sch-machine.jpg}}" alt="早期原理图，元件零散分布在大片空白中"><figcaption><b>之前</b>：机器能懂，人看不懂</figcaption></figure>
+        <figure><img src="{{sch-human.jpg}}" alt="整理后的原理图，分为八个带中文标题的模块"><figcaption><b>之后</b>：8 个功能模块，中文标题</figcaption></figure>
+      </div>
+    </div></li>
+    <li class="step"><span class="n">3</span><div class="body">
+      <h3>摆元件：先和外壳对齐</h3>
+      <p>先跟外壳核对尺寸：USB 口开在哪、天线要留多大的空、按键在什么位置。确认后，再把五十多个元件塞进这块窄板。</p>
+    </div></li>
+    <li class="step"><span class="n">4</span><div class="body">
+      <h3>布线：来回改了几十轮</h3>
+      <p>这是双层板，正面的线是红色，背面是蓝色。线和线不能碰，需要换到另一面时就打一个小孔，叫“过孔”。这一步最耗时，也最容易出事。</p>
+      <figure><img src="{{fail.jpg}}" alt="电路板布线局部截图，红色和蓝色走线交错"><figcaption><b>一次失败现场</b>：新画的一小段线顶替了旧线，一个电容的正极被悄悄断开。（阶段截图）</figcaption></figure>
+    </div></li>
+    <li class="step"><span class="n">5</span><div class="body">
+      <h3>检查：从两百多条错误清到 0</h3>
+      <p>软件自带的规则检查一度报出 217 条连接错误，AI 一条条修到 0。之后我们又请另一个 AI（Claude）做独立审稿，专门挑毛病。</p>
+      <figure><img src="{{drc.jpg}}" alt="EDA 软件界面，下方列出大量检查记录"><figcaption>阶段截图：这一轮保存重开后，检查列表里仍有 165 条记录。</figcaption></figure>
+    </div></li>
+    <li class="step"><span class="n">6</span><div class="body">
+      <h3>出文件、下单</h3>
+      <p>最后生成给工厂的制造文件、物料清单和贴片坐标。11 月 4 日，首板送去打样，板上的元件也已经下单。</p>
+      <figure><img src="{{cam.jpg}}" alt="绿色电路板正反两面的制造预览图"><figcaption>制造文件预览，左为正面、右为背面。由制造数据生成，不是实物照片；图为较早的 E20C 版本。</figcaption></figure>
+    </div></li>
+  </ol>
+</section>
+
+<section class="col">
+  <div class="sec-head"><span class="tag">坑</span><h2>踩过的坑，说人话版</h2></div>
+  <p class="muted" style="margin-bottom:16px">一共登记了 30 个，编号从 EDA-001 到 EDA-030。挑 6 个最有代表性的：</p>
+  <div class="pits">
+    <div class="pit"><span class="id">EDA-002</span><div class="stack" style="gap:4px"><span class="t">“超时了”不等于“没做成”</span><p>AI 调用软件时超时，以为失败了就再做一次，结果同一个东西画了两遍。现在的规矩是先回头查，再决定要不要重做。</p></div></div>
+    <div class="pit"><span class="id">EDA-007</span><div class="stack" style="gap:4px"><span class="t">说改好了，刷新一看又回来了</span><p>画面上删掉的旧标题，刷新页面后又出现了。从那以后，每次修改都要保存、关掉、重新打开，再看一遍。</p></div></div>
+    <div class="pit"><span class="id">EDA-006</span><div class="stack" style="gap:4px"><span class="t">动一根线，另一根悄悄断了</span><p>软件会自动把线切成小段，AI 记着的还是旧编号。看上去都连着，其实已经断开。</p></div></div>
+    <div class="pit"><span class="id">EDA-016</span><div class="stack" style="gap:4px"><span class="t">说是双层板，厚度却不对</span><p>层数改成了 2，旧的板层却没删干净，板子厚度变成约 2.19 毫米，目标是 1.2 毫米。只看“2 层”这个标签发现不了。</p></div></div>
+    <div class="pit"><span class="id">EDA-012</span><div class="stack" style="gap:4px"><span class="t">“0 个错误”不等于“能用”</span><p>规则检查只查它会查的东西。零件参数对不对、装不装得进外壳、实际通电后会怎样，它都不管。</p></div></div>
+    <div class="pit"><span class="id">EDA-028</span><div class="stack" style="gap:4px"><span class="t">AI 审 AI，也会看错</span><p>审稿的 AI 凭记忆建议给某个引脚加电阻，原厂手册写的是可以不接；它还把 PDF 的页眉当成上一页，引错了页码。最后一律以原厂资料为准，不按“AI 投票”改电路。</p></div></div>
+  </div>
+  <div class="note" style="margin-top:22px">
+    <span class="h">我们的应对：每一步都留痕</span>
+    <p>改之前存一个能退回去的版本；改完由另一个程序独立读一遍，再保存、重开、检查一遍；出了错就登记编号，连失败的截图一起保留。30 个坑就是这样攒下来的。</p>
+  </div>
+</section>
+
+<section class="wide">
+  <div class="twist">
+    <div class="eyebrow">最意外的一课</div>
+    <h2>AI 挑了最好的零件，<span>下单时才发现买不到</span></h2>
+    <div class="col stack" style="margin:0;max-width:720px">
+      <p>选型的时候，AI 看的是参数：麦克风的灵敏度、电阻的精度、电感的效率，每一项都挑表现好的。等板子画完，我们把物料清单放进立创商城配单，问题却全出在别处。</p>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>零件</th><th>设计时</th><th>下单时遇到的问题</th><th>最后怎么办</th></tr></thead>
+        <tbody>
+          <tr><td>麦克风</td><td>指定型号</td><td class="bad">缺货，要等 7–10 个工作日</td><td>换成有现货、4 小时发货的型号，单价从 <span class="num">8.50</span> 元涨到 <span class="num">28.13</span> 元</td></tr>
+          <tr><td>USB 接口</td><td>指定型号</td><td class="bad">有货，但最少要买 800 个</td><td>换成现货型号，5 个共 <span class="num">4.74</span> 元</td></tr>
+          <tr><td>精密电阻</td><td>精度 0.1%</td><td class="bad">国内没货，海外代购要 8–14 天</td><td>放宽到 0.5%，重新算了一遍误差是否够用</td></tr>
+          <tr><td>保护二极管</td><td>指定型号</td><td class="bad">缺货</td><td>换成现货型号</td></tr>
+          <tr><td>电感</td><td>进口高性能款</td><td class="bad">一个 <span class="num">25.19</span> 元；厂家推荐的升级款反而要 <span class="num">37.26</span> 元</td><td>暂时保留；国产候选 <span class="num">13.15</span> 元，尺寸还在核对</td></tr>
+          <tr><td>电池插座</td><td>指定型号</td><td class="bad">找不到能快速到货、又不用改板的替代</td><td>干脆不装插座，电池线直接焊在板上</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="money">
+      <div><span class="v">¥203.30</span><span class="k">一套物料的商城报价（34 行）</span></div>
+      <div><span class="v">≈¥138</span><span class="k">真正焊到一块板上的零件</span></div>
+      <div><span class="v">差额</span><span class="k">主要花在最低起订量和多买的备料上</span></div>
+    </div>
+    <figure style="max-width:620px">
+      <img src="{{j2.jpg}}" alt="电池线直焊示意图：三个焊盘分别接正极、负极、温度">
+      <figcaption>电池插座买不到，就改成三根线直接焊：正极、负极、温度检测。</figcaption>
+    </figure>
+    <p class="lesson">交期、起订量、单价、有没有国产替代，本来是供应链在项目一开始就该回答的问题。让 AI 从零做设计，绕了一圈，反而把这些问题提前逼了出来。</p>
+    <p class="muted" style="max-width:720px">下次选型，“国内有现货、几小时能发货、单板成本不超过多少”，应该和性能参数一起，写进给 AI 的第一条要求里。</p>
+  </div>
+</section>
+
+<section class="col">
+  <div class="sec-head"><span class="tag">现状</span><h2>现在还不完美的地方</h2></div>
+  <div class="stack">
+    <figure><img src="{{vias.jpg}}" alt="布线局部截图，有许多灰色圆圈状的过孔"><figcaption>灰色小圆圈就是过孔。阶段截图。</figcaption></figure>
+    <div class="issues">
+      <div class="issue"><span class="s">不够好看</span><h3>过孔太多</h3><p class="muted">这块板上有 192 个过孔、1208 段走线。板子窄、只有两层，AI 遇到交叉就打孔换面，再加上大量接地孔，看上去密密麻麻。</p></div>
+      <div class="issue"><span class="s">整改中</span><h3>音频干扰还没处理完</h3><p class="muted">项目群里登记了两条麦克风和喇叭相关的干扰问题，几段并排走得很长的信号线还在调整。</p></div>
+      <div class="issue"><span class="s">未验证</span><h3>首板还没上电</h3><p class="muted">板子在打样，元件已下单，还没有焊接、上电、录音测试。所有“通过”目前都还停留在电脑里。</p></div>
+      <div class="issue"><span class="s">刚起步</span><h3>程序还没烧进板子</h3><p class="muted">固件框架已经搭好，在电脑上测试通过，等板子回来再上板验证。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="col">
+  <div class="sec-head"><span class="tag">下一版</span><h2>后续可以怎么优化</h2></div>
+  <ul class="next">
+    <li><div><b>试试四层板。</b>中间加两整层，一层接地、一层供电，换面的需求会少很多，过孔和绕线都能减少，音频也更干净。代价是打样贵一些。</div></li>
+    <li><div><b>人先画路网，AI 再布线。</b>由人规划元件分区和主要走线通道，AI 负责填细节，过孔按规矩排整齐。</div></li>
+    <li><div><b>把“好看”也写进规则。</b>限制每条线的过孔数量，统一走线角度，过孔对齐排布，让检查不只看对错。</div></li>
+    <li><div><b>供应链放到第一步。</b>选型时就让 AI 查库存、交期、起订量和价格，每个关键零件都备一个国产现货备选。</div></li>
+    <li><div><b>回到实物。</b>焊板、上电、录音测干扰，把实测结果交给 AI 改下一版。</div></li>
+  </ul>
+</section>
+
+<section class="col closing">
+  <p class="big">AI 已经能把一块板子从白纸画到可以打样。能不能买到、造得出、用得好，还要一项项去验证。</p>
+  <p class="fine">说明：文中截图均为过程中的真实阶段截图，不是连续录屏；外观图为概念渲染；价格与库存为 2026 年 11 月 4 日商城页面查询时的情况，不代表现在的报价。设计由 ChatGPT 完成，Claude 参与独立审稿。</p>
+</section>
+</div>

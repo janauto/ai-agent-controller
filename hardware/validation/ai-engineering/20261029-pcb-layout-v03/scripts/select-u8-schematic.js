@@ -1,0 +1,1 @@
+if(identity.uuid!=='f23f330afa40ba2e')throw Error('Wrong R4');return await eda.sch_SelectControl.doSelectPrimitives('27e06979d061f6e8');

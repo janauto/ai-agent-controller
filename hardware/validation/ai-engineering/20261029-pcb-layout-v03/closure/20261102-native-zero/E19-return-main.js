@@ -1,0 +1,1 @@
+const i=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(i.parentProjectUuid!=='fcdb968b44ed42aea16e526ed94a0932')throw Error('wrong project');await eda.dmt_EditorControl.activateDocument('fee77b071a08564b@fcdb968b44ed42aea16e526ed94a0932');return await eda.dmt_SelectControl.getCurrentDocumentInfo();

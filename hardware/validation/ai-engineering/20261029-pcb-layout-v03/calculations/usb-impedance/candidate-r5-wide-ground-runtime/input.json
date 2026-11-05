@@ -1,0 +1,65 @@
+{
+  "assumptions": {
+    "name": "candidate-r5-wide-ground-runtime",
+    "pitch": 0.01,
+    "width": 0.3,
+    "gap": 0.16,
+    "side_gap": 0.16,
+    "right_guard": 2.0,
+    "core": 1.1,
+    "er": 4.6,
+    "margin": 2,
+    "without_back_ground": false
+  },
+  "units": "mm",
+  "left_guard_x": [
+    0.3,
+    0.9
+  ],
+  "signal_x": [
+    [
+      1.06,
+      1.36
+    ],
+    [
+      1.52,
+      1.82
+    ]
+  ],
+  "right_guard_x": [
+    1.98,
+    3.98
+  ],
+  "copper_thickness": 0.035,
+  "mask_above_substrate": 0.03048,
+  "mask_above_copper": 0.01524,
+  "mask_er": 3.8,
+  "pixel_size": 0.01,
+  "rasterized_conductors": {
+    "ground_left": {
+      "width_mm": 0.6,
+      "height_mm": 0.04
+    },
+    "positive": {
+      "width_mm": 0.3,
+      "height_mm": 0.04
+    },
+    "negative": {
+      "width_mm": 0.3,
+      "height_mm": 0.04
+    },
+    "ground_right": {
+      "width_mm": 2.0,
+      "height_mm": 0.04
+    },
+    "ground_back": {
+      "width_mm": 5.98,
+      "height_mm": 0.03
+    }
+  },
+  "boundary": "Far enclosing grounded boundary; convergence must be checked by enlarging domain and refining pixels",
+  "status": "UNIFORM SECTION CANDIDATE ONLY; PCB routes, transitions, actual laminate and fabrication tolerance not verified",
+  "source_note": "FR4 and mask values are engineering assumptions guided by JLC published multilayer data, not confirmation of this two-layer stack",
+  "executable_sha256": "c42354a203132cd1f39f2fe8df48a82ff7339ed89b294ab7bdbae853e8811286",
+  "input_sha256": "b9024f670df2dd4cee011b826cff68b1217f5ed8bab2aee5e29f8e64ba37ce9e"
+}

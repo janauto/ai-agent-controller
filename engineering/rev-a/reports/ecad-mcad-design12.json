@@ -1,0 +1,623 @@
+{
+  "status": "NATIVE_ECAD_MCAD_FIDUCIAL_SHAPE_AND_THICKNESS_GAUGE_PASS",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN12.FCStd",
+  "sha256": "968588261b93f6a00a75d92f4aefaec2487c5264ab51b218107661899210e223",
+  "source_report_sha256": "8a00bf058607ce845bfd4856138d0f5008ae6477b8700ca1283df8dbce7183c7",
+  "assemblies": [
+    {
+      "object": "MainPCBAssembly",
+      "board": "aikey_main",
+      "native_board_sha256": "9e65a2084f10835a3fe105112a8839cd9cdf4a6f63a543cbcf4fede35650fe8e",
+      "native_frame_translation_mm": [
+        -12.0,
+        98.0,
+        -8.5
+      ],
+      "native_frame_rotation_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          24.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -42.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          -12.0,
+          98.0,
+          -8.5
+        ],
+        [
+          12.0,
+          98.0,
+          -8.5
+        ],
+        [
+          -12.0,
+          56.0,
+          -8.5
+        ]
+      ],
+      "native_fiducial_distances_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finished_board_thickness_mm": 1.0,
+      "exported_body_thickness_mm": 0.91,
+      "step_shape_comparison_errors": [],
+      "finished_thickness_gauge_collisions": [],
+      "holes": [
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            9.100000000000001,
+            -9.61,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            9.100000000000001,
+            -11.009999999999998,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            9.799999999999997,
+            -8.909999999999997,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            9.799999999999997,
+            -10.310000000000002,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            9.799999999999997,
+            -11.71,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            10.5,
+            -9.61,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            10.5,
+            -11.009999999999998,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            11.200000000000003,
+            -8.909999999999997,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            11.200000000000003,
+            -10.310000000000002,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            11.200000000000003,
+            -11.71,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            11.899999999999999,
+            -9.61,
+            0.455
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "U1",
+          "pin": "41",
+          "local_mm": [
+            11.899999999999999,
+            -11.009999999999998,
+            0.455
+          ],
+          "void_at_centre": true
+        }
+      ]
+    },
+    {
+      "object": "USBPCBAssembly",
+      "board": "aikey_usb",
+      "native_board_sha256": "10dd4cdb7ed63dc132e102e02bb2aa91dec0b55cbd062eb09060a89d811d41af",
+      "native_frame_translation_mm": [
+        8.0,
+        2.0,
+        -0.4
+      ],
+      "native_frame_rotation_xyzw": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          16.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -13.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          8.0,
+          2.0,
+          -0.4
+        ],
+        [
+          -8.0,
+          2.0,
+          -0.4
+        ],
+        [
+          8.0,
+          15.0,
+          -0.4
+        ]
+      ],
+      "native_fiducial_distances_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finished_board_thickness_mm": 0.8,
+      "exported_body_thickness_mm": 0.71,
+      "step_shape_comparison_errors": [],
+      "finished_thickness_gauge_collisions": [],
+      "holes": [
+        {
+          "ref": "J1",
+          "pin": "",
+          "local_mm": [
+            10.89,
+            -5.204999999999998,
+            0.355
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "J1",
+          "pin": "",
+          "local_mm": [
+            5.109999999999999,
+            -5.204999999999998,
+            0.355
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "J1",
+          "pin": "SH",
+          "local_mm": [
+            12.32,
+            -5.704999999999998,
+            0.355
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "J1",
+          "pin": "SH",
+          "local_mm": [
+            12.32,
+            -1.5249999999999986,
+            0.355
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "J1",
+          "pin": "SH",
+          "local_mm": [
+            3.6799999999999997,
+            -5.704999999999998,
+            0.355
+          ],
+          "void_at_centre": true
+        },
+        {
+          "ref": "J1",
+          "pin": "SH",
+          "local_mm": [
+            3.6799999999999997,
+            -1.5249999999999986,
+            0.355
+          ],
+          "void_at_centre": true
+        }
+      ]
+    },
+    {
+      "object": "MicPCBAssembly",
+      "board": "aikey_mic",
+      "native_board_sha256": "8cb6b699641f414a358c9e1380c402d121c6766c0719720c4f92ca9b8f8c022b",
+      "native_frame_translation_mm": [
+        -17.18,
+        107.5,
+        -2.5
+      ],
+      "native_frame_rotation_xyzw": [
+        0.7071067811865475,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          7.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -7.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          -17.18,
+          107.5,
+          -2.5
+        ],
+        [
+          -10.18,
+          107.5,
+          -2.5
+        ],
+        [
+          -17.18,
+          107.5,
+          -9.5
+        ]
+      ],
+      "native_fiducial_distances_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finished_board_thickness_mm": 0.8,
+      "exported_body_thickness_mm": 0.71,
+      "step_shape_comparison_errors": [],
+      "finished_thickness_gauge_collisions": [],
+      "holes": [
+        {
+          "ref": "MK1",
+          "pin": "",
+          "local_mm": [
+            4.18,
+            -3.5,
+            0.355
+          ],
+          "void_at_centre": true
+        }
+      ]
+    },
+    {
+      "object": "LeftPCBAssembly",
+      "board": "aikey_top_key",
+      "native_board_sha256": "634a627527ab8dadcb1c3dcbbf1b952d9f3e565453c14497ac8a036762750127",
+      "native_frame_translation_mm": [
+        -8.722099037005021,
+        104.32839558675596,
+        0.43964034946891
+      ],
+      "native_frame_rotation_xyzw": [
+        -0.5898744156810902,
+        -0.23235771163402474,
+        -0.28343084347793635,
+        0.719531114361622
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          9.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -9.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          -8.722099037005021,
+          104.32839558675596,
+          0.43964034946891
+        ],
+        [
+          -2.13991572243249,
+          103.12463764384162,
+          6.4584300640405745
+        ],
+        [
+          -14.860084277567514,
+          103.03752323433096,
+          6.894002111593943
+        ]
+      ],
+      "native_fiducial_distances_mm": [
+        3.885780586188048e-16,
+        3.76822190084106e-15,
+        2.5121479338940403e-15
+      ],
+      "finished_board_thickness_mm": 0.8,
+      "exported_body_thickness_mm": 0.71,
+      "step_shape_comparison_errors": [],
+      "finished_thickness_gauge_collisions": [],
+      "holes": []
+    },
+    {
+      "object": "RightPCBAssembly",
+      "board": "aikey_top_key",
+      "native_board_sha256": "634a627527ab8dadcb1c3dcbbf1b952d9f3e565453c14497ac8a036762750127",
+      "native_frame_translation_mm": [
+        8.277900962994979,
+        107.92839558675595,
+        -17.56035965053109
+      ],
+      "native_frame_rotation_xyzw": [
+        -0.5898744156810902,
+        -0.23235771163402474,
+        -0.28343084347793635,
+        0.719531114361622
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          9.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -9.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          8.277900962994979,
+          107.92839558675595,
+          -17.56035965053109
+        ],
+        [
+          14.860084277567509,
+          106.72463764384162,
+          -11.541569935959426
+        ],
+        [
+          2.1399157224324856,
+          106.63752323433096,
+          -11.105997888406057
+        ]
+      ],
+      "native_fiducial_distances_mm": [
+        0.0,
+        2.5121479338940403e-15,
+        2.5121479338940403e-15
+      ],
+      "finished_board_thickness_mm": 0.8,
+      "exported_body_thickness_mm": 0.71,
+      "step_shape_comparison_errors": [],
+      "finished_thickness_gauge_collisions": [],
+      "holes": []
+    },
+    {
+      "object": "VoicePCBAssembly",
+      "board": "aikey_back_key",
+      "native_board_sha256": "f88168a37dc5b88be787f8e97d6c4e92912c574a3ad8ddda5200b9b1d21b9980",
+      "native_frame_translation_mm": [
+        -4.499999999999785,
+        97.51748655647819,
+        11.149870006233549
+      ],
+      "native_frame_rotation_xyzw": [
+        0.2942848116000228,
+        0.0,
+        0.0,
+        0.9557177667395009
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          9.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -9.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          -4.499999999999785,
+          97.51748655647819,
+          11.149870006233549
+        ],
+        [
+          4.500000000000215,
+          97.51748655647819,
+          11.149870006233549
+        ],
+        [
+          -4.499999999999785,
+          90.07635046257049,
+          6.087311993534435
+        ]
+      ],
+      "native_fiducial_distances_mm": [
+        0.0,
+        1.7763568394002505e-15,
+        0.0
+      ],
+      "finished_board_thickness_mm": 0.8,
+      "exported_body_thickness_mm": 0.71,
+      "step_shape_comparison_errors": [],
+      "finished_thickness_gauge_collisions": [],
+      "holes": []
+    },
+    {
+      "object": "SidePCBAssembly",
+      "board": "aikey_back_key",
+      "native_board_sha256": "f88168a37dc5b88be787f8e97d6c4e92912c574a3ad8ddda5200b9b1d21b9980",
+      "native_frame_translation_mm": [
+        -4.499999999999788,
+        44.35116464934921,
+        7.818273954149026
+      ],
+      "native_frame_rotation_xyzw": [
+        -0.01094562534548866,
+        0.0,
+        0.0,
+        0.9999400948485845
+      ],
+      "source_fiducials_mm": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          9.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -9.0,
+          0.0
+        ]
+      ],
+      "assembly_fiducials_mm": [
+        [
+          -4.499999999999788,
+          44.35116464934921,
+          7.818273954149026
+        ],
+        [
+          4.5000000000002105,
+          44.35116464934921,
+          7.818273954149026
+        ],
+        [
+          -4.499999999999788,
+          35.35332117020488,
+          8.015283407779636
+        ]
+      ],
+      "native_fiducial_distances_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finished_board_thickness_mm": 0.8,
+      "exported_body_thickness_mm": 0.71,
+      "step_shape_comparison_errors": [],
+      "finished_thickness_gauge_collisions": [],
+      "holes": []
+    }
+  ],
+  "failures": [],
+  "scope": "Seven placed PCB assemblies from five saved KiCad board types. Exact re-exported component shape comparison, three noncollinear outline fiducials, native hole-centre voids and nominal finished-thickness rectangular gauges. Copper/mask topography, finished-board tolerance and physical assembly are not proven."
+}

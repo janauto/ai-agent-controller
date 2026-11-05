@@ -1,0 +1,301 @@
+{
+  "type": "result",
+  "id": "bc9785ad-f3a6-450c-a947-abda6a13c326",
+  "result": {
+    "id": "df484fe6549e6b7c",
+    "ref": "U1",
+    "part": "ESP32-S3-WROOM-1-N8R8",
+    "c": "C2913201",
+    "pins": [
+      {
+        "number": "1",
+        "name": "GND",
+        "x": 420,
+        "y": 630,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "3V3",
+        "x": 420,
+        "y": 620,
+        "type": "Undefined"
+      },
+      {
+        "number": "3",
+        "name": "EN",
+        "x": 420,
+        "y": 610,
+        "type": "Undefined"
+      },
+      {
+        "number": "4",
+        "name": "IO4",
+        "x": 420,
+        "y": 600,
+        "type": "Undefined"
+      },
+      {
+        "number": "5",
+        "name": "IO5",
+        "x": 420,
+        "y": 590,
+        "type": "Undefined"
+      },
+      {
+        "number": "6",
+        "name": "IO6",
+        "x": 420,
+        "y": 580,
+        "type": "Undefined"
+      },
+      {
+        "number": "7",
+        "name": "IO7",
+        "x": 420,
+        "y": 570,
+        "type": "Undefined"
+      },
+      {
+        "number": "8",
+        "name": "IO15",
+        "x": 420,
+        "y": 560,
+        "type": "Undefined"
+      },
+      {
+        "number": "9",
+        "name": "IO16",
+        "x": 420,
+        "y": 550,
+        "type": "Undefined"
+      },
+      {
+        "number": "10",
+        "name": "IO17",
+        "x": 420,
+        "y": 540,
+        "type": "Undefined"
+      },
+      {
+        "number": "11",
+        "name": "IO18",
+        "x": 420,
+        "y": 530,
+        "type": "Undefined"
+      },
+      {
+        "number": "12",
+        "name": "IO8",
+        "x": 420,
+        "y": 520,
+        "type": "Undefined"
+      },
+      {
+        "number": "13",
+        "name": "IO19",
+        "x": 420,
+        "y": 510,
+        "type": "Undefined"
+      },
+      {
+        "number": "14",
+        "name": "IO20",
+        "x": 420,
+        "y": 500,
+        "type": "Undefined"
+      },
+      {
+        "number": "15",
+        "name": "IO3",
+        "x": 445,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "16",
+        "name": "IO46",
+        "x": 455,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "17",
+        "name": "IO9",
+        "x": 465,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "18",
+        "name": "IO10",
+        "x": 475,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "19",
+        "name": "IO11",
+        "x": 485,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "20",
+        "name": "IO12",
+        "x": 495,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "21",
+        "name": "IO13",
+        "x": 505,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "22",
+        "name": "IO14",
+        "x": 515,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "23",
+        "name": "IO21",
+        "x": 525,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "24",
+        "name": "IO47",
+        "x": 535,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "25",
+        "name": "IO48",
+        "x": 545,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "26",
+        "name": "IO45",
+        "x": 555,
+        "y": 450,
+        "type": "Undefined"
+      },
+      {
+        "number": "27",
+        "name": "IO0",
+        "x": 580,
+        "y": 500,
+        "type": "Undefined"
+      },
+      {
+        "number": "28",
+        "name": "IO35",
+        "x": 580,
+        "y": 510,
+        "type": "Undefined"
+      },
+      {
+        "number": "29",
+        "name": "IO36",
+        "x": 580,
+        "y": 520,
+        "type": "Undefined"
+      },
+      {
+        "number": "30",
+        "name": "IO37",
+        "x": 580,
+        "y": 530,
+        "type": "Undefined"
+      },
+      {
+        "number": "31",
+        "name": "IO38",
+        "x": 580,
+        "y": 540,
+        "type": "Undefined"
+      },
+      {
+        "number": "32",
+        "name": "IO39",
+        "x": 580,
+        "y": 550,
+        "type": "Undefined"
+      },
+      {
+        "number": "33",
+        "name": "IO40",
+        "x": 580,
+        "y": 560,
+        "type": "Undefined"
+      },
+      {
+        "number": "34",
+        "name": "IO41",
+        "x": 580,
+        "y": 570,
+        "type": "Undefined"
+      },
+      {
+        "number": "35",
+        "name": "IO42",
+        "x": 580,
+        "y": 580,
+        "type": "Undefined"
+      },
+      {
+        "number": "36",
+        "name": "RXD0",
+        "x": 580,
+        "y": 590,
+        "type": "Undefined"
+      },
+      {
+        "number": "37",
+        "name": "TXD0",
+        "x": 580,
+        "y": 600,
+        "type": "Undefined"
+      },
+      {
+        "number": "38",
+        "name": "IO2",
+        "x": 580,
+        "y": 610,
+        "type": "Undefined"
+      },
+      {
+        "number": "39",
+        "name": "IO1",
+        "x": 580,
+        "y": 620,
+        "type": "Undefined"
+      },
+      {
+        "number": "40",
+        "name": "GND",
+        "x": 580,
+        "y": 630,
+        "type": "Undefined"
+      },
+      {
+        "number": "41",
+        "name": "GND",
+        "x": 500,
+        "y": 650,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793196991338
+}

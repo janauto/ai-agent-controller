@@ -1,0 +1,1 @@
+return {symbol:await eda.lib_Symbol.getDocumentSource('f9ddf8f3b9334ffd96caeb6ad11cc5ac','0819f05c4eef4c71ace90d822a990e87'),footprint:await eda.lib_Footprint.getDocumentSource('a2072b8041654a84b864cdc8f343deb2','0819f05c4eef4c71ace90d822a990e87')};

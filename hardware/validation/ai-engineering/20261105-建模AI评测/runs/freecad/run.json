@@ -1,0 +1,20 @@
+{
+  "tool": "FreeCAD 1.1.3（自带 Python，无界面，Part 工作台 / OCCT）",
+  "invocation": "cd /private/tmp && /Applications/FreeCAD.app/Contents/Resources/bin/python runs/freecad/build.py T1|T2|T3 ；T4：build.py T1 --clearance 0.5 --wall 2.0 --out T4_tray.step 与 build.py T3 --wall 1.6 --prefix T4",
+  "tasks": {
+    "T1": {"status": "done", "attempts": 1, "notes": "尖角偏移自写（逐边法向平移后求交），单实体 valid，包围盒 (-1.9,-1.9,-5.6)-(25.9,96.4,1.2)，与板框实体（含孔）common 体积 0。"},
+    "T2": {"status": "done", "attempts": 2, "notes": "第 1 次用两圆柱求差，圆柱接缝把顶面劈成两块，只倒圆了半圈；改为 XZ 截面拉伸后顶面为单一圆柱面、4 条边全部倒圆 0.3。单实体 valid，包围盒 (-11,-7.5,-3.5)-(11,7.5,0.9)。"},
+    "T3": {"status": "done", "attempts": 2, "notes": "第 1 次用 makeLoft 默认 maxDegree=5：截面间过冲至 X=±29.4，并在 Y≈64.6 处与主板棱边干涉约 0.0053 mm^3（两半壳各一份）。改为 LOFT_MAX_DEGREE=3（仍为光滑、非直纹、穿过 5 截面），前/后壳各 1 个 valid 实体，主板干涉 0。"},
+    "T4": {"status": "done", "attempts": 2, "notes": "同一 build.py 仅改命令行参数重跑：T1 clearance=0.5/wall=2.0 → T4_tray.step（干涉 0）；T3 wall=1.6 → T4_front/back.step（干涉 0）。"}
+  },
+  "started_at": "2026-11-05T06:15:48Z",
+  "finished_at": "2026-11-05T06:20:43Z",
+  "human_intervention": "无",
+  "known_issues": [
+    "T3 放样为 3 阶 B 样条插值，截面间仍有过冲：外形最宽 X=±27.0、Z=±24.0（最宽截面标称 ±25/±22）；截面处尺寸精确，截面之间形状取决于 OCCT ThruSections 算法。",
+    "T3 选 maxDegree=3 是为满足主板零干涉而做的建模决定；默认 5 阶在 wall=2.0 时有 0.005 mm^3 级干涉（wall=1.6 时默认阶数也无干涉）。",
+    "T3 前壳与后壳体积相差约 6 mm^3（16848.8 vs 16843.0），推测来自椭圆接缝/B 样条面布尔误差，未深究。",
+    "STEP 先导出到 /private/tmp 再拷贝到本目录（规避中文/iCloud 路径），并回读校验实体数与体积。",
+    "另有 2 个诊断脚本（diag/probe_t3*.py）用于定位 T3 干涉、比较放样阶数，未计入 attempts。"
+  ]
+}

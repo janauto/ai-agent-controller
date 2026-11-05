@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-09-08T21:11:11+08:00",
+  "inputChangesSinceRunEnd": [
+    {
+      "path": "hardware/src/data.js",
+      "runEndSha256": "25ff85277b13f977296e93b12722c2c1e9a9b5a52e94d8c658c334cee7bbb781",
+      "archiveReadbackSha256": "de4a977d664bcc5cd7b8eeaa9d3dccb2cc38d4fb719c2d282a63c780c6a2abe9"
+    }
+  ],
+  "rawLogHashesValid": true,
+  "artifactHashStillMatches": true,
+  "note": "Inputs were unchanged during all three target commands; this separate readback records later concurrent edits, not edits by the validation runner."
+}

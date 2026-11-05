@@ -1,0 +1,1 @@
+const d=(await eda.lib_Device.searchByProperties({supplierId:'C7430445'},undefined,undefined,undefined,5,1))[0];if(!d)throw Error('missing');return {device:d,footprint:await eda.lib_Footprint.getDocumentSource(d.footprint.uuid,'0819f05c4eef4c71ace90d822a990e87'),symbol:await eda.lib_Symbol.getDocumentSource(d.symbol.uuid,'0819f05c4eef4c71ace90d822a990e87')};

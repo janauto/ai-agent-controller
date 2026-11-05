@@ -1,0 +1,27 @@
+{
+ "freecad": {
+  "subagent_tokens": 91095,
+  "tool_uses": 14,
+  "duration_s": 356.3
+ },
+ "rhino": {
+  "subagent_tokens": 129583,
+  "tool_uses": 20,
+  "duration_s": 677.7
+ },
+ "build123d": {
+  "subagent_tokens": 91892,
+  "tool_uses": 14,
+  "duration_s": 369.6
+ },
+ "openscad": {
+  "subagent_tokens": 101413,
+  "tool_uses": 20,
+  "duration_s": 928.9
+ },
+ "cadquery": {
+  "subagent_tokens": 92602,
+  "tool_uses": 13,
+  "duration_s": 554.9
+ }
+}

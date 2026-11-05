@@ -1,0 +1,2 @@
+https://prodocs.lceda.cn/cn/api/reference/pro-api.epcb_autoroutingexistingprimitivemode.html
+Home > EPCB_AutoRoutingExistingPrimitiveMode EPCB_AutoRoutingExistingPrimitiveMode enum ​ 自动布线对已有导线/过孔的处理方式 签名 ​ typescript enum EPCB_AutoRoutingExistingPrimitiveMode 1 枚举成员 ​ 成员 值 描述 KEEP 'keep' 保留已有导线和过孔（在其基础上继续布线） REMOVE 'remove' 移除已有导线和过孔（推倒重布）

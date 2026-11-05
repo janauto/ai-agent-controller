@@ -1,0 +1,27 @@
+{
+  "scope": "Nominal native envelope check only; no physical or electrical layout release",
+  "native_objects": 108,
+  "real_assembly_step_solids": 96,
+  "printable_single_closed_solids": 20,
+  "unintended_static_overlap_over_0p001_mm3": 0,
+  "internal_parts_outside_id_envelope": 0,
+  "mount_and_support_keepout_violations": 0,
+  "discrete_motion_other_than_own_actuator_intersections": 0,
+  "step_volume_difference_percent": -0.0037436849910614345,
+  "minimum_rf_clearance": {
+    "ref": "WIRE_L",
+    "clearance_mm": 15.36095846501553
+  },
+  "authority": {
+    "source_sha256": "c2132da6e1089edd24037f58adbfd41ff1ca610345cd821d54624394e3c70d3d",
+    "count": 56,
+    "refs_match": true,
+    "mpn_mismatch": []
+  },
+  "open_gates": [
+    "final vendor footprints and all mated envelopes",
+    "actual key trigger/overtravel and continuous assembly paths",
+    "tolerance and post-cut wall thickness",
+    "RF/acoustic/USB load/strength/drop/physical assembly tests"
+  ]
+}

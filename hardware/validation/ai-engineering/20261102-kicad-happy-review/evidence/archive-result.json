@@ -1,0 +1,12 @@
+{
+  "repository": "janauto/-",
+  "branch": "main",
+  "status": "committed_pending_remote_access",
+  "commit": "8de9d9b70c7722fca9bedae8c3b38e3f5be8fc86",
+  "task": "20261102-kicad-happy-review",
+  "date": "2026-11-02 Asia/Taipei",
+  "remote_private_verified": false,
+  "remote_error": "GitHub API HTTP 404; git fetch Repository not found",
+  "push_performed": false,
+  "scope": "Four task-owned Markdown sources plus exporter manifest; two unrelated pending task documents excluded"
+}

@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');const t=await eda.dmt_EditorControl.openDocument('2ec912b3cca6ccf0');const pins=await eda.pcb_PrimitiveComponent.getAllPinsByPrimitiveId('6795687923e2fa43');return {tabId:t,pins,closed:await eda.dmt_EditorControl.closeDocument(t)};

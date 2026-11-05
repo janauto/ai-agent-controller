@@ -1,0 +1,98 @@
+{
+  "time": "2026-10-30T05:20:46.326857+08:00",
+  "component_count": 56,
+  "pcb_pad_count": 255,
+  "pcb_pad_net_parity": true,
+  "approved_pose_change": {
+    "ref": "C11",
+    "id": "4bd31854ff7bd70a",
+    "old_x_mil": 283.4646,
+    "new_x_mil": 281.49609606299214,
+    "old_y_mil": 2480.315,
+    "new_y_mil": 2484.252007874016,
+    "delta_mm": [
+      -0.05,
+      0.1
+    ]
+  },
+  "other_51_pad_geometries_unchanged": true,
+  "part_identifiers_unchanged": true,
+  "schematic_pin_count": 244,
+  "schematic_pin_properties_unchanged": true,
+  "footprints": {
+    "U4": "1ffe26dbb9a179e5",
+    "U5": "dcaef99926b915ab",
+    "U6": "8a56f9ba59db6df1",
+    "U8": "585aaa85e41104e5"
+  },
+  "radius_revision_tracks_and_vias_unchanged": true,
+  "pcb_drc": {
+    "Connection Error": 152
+  },
+  "schematic_drc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "f58532fa44fc6033",
+          "sheet": "f23f330afa40ba2e",
+          "name": "U4($1I5)"
+        },
+        {
+          "primitiveId": "1510ae06cd178a4a",
+          "sheet": "f23f330afa40ba2e",
+          "name": "U5($1I6)"
+        },
+        {
+          "primitiveId": "17b831073f1f6e75",
+          "sheet": "f23f330afa40ba2e",
+          "name": "U6($1I7)"
+        },
+        {
+          "primitiveId": "27e06979d061f6e8",
+          "sheet": "f23f330afa40ba2e",
+          "name": "U8($1I172)"
+        },
+        {
+          "primitiveId": "02adfc9594bbbbfb",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW1($1I211)"
+        },
+        {
+          "primitiveId": "42e13f8b4cfba813",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW2($1I212)"
+        },
+        {
+          "primitiveId": "5232633a34cc1d8f",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW3($1I213)"
+        },
+        {
+          "primitiveId": "396f16887ebf81ce",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW4($1I214)"
+        },
+        {
+          "primitiveId": "ab914ca4c4f2c078",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW5($1I215)"
+        },
+        {
+          "primitiveId": "51baa295fd3e7872",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW6($1I216)"
+        },
+        {
+          "primitiveId": "809ede46139f2faa",
+          "sheet": "f23f330afa40ba2e",
+          "name": "SW7($1I217)"
+        }
+      ]
+    }
+  ],
+  "schematic_full_drc_passed": false,
+  "limited_checks_passed": true,
+  "manufacturing_release": false
+}

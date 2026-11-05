@@ -1,0 +1,3 @@
+const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(d.uuid!=='8c7883d2e7a5118d')throw Error('wrong');
+let count=0;for(const w of await eda.sch_PrimitiveWire.getAll()){const l=w.getState_Line();if(l.some((v,i)=>i%2===0&&v===650&&l[i+1]>=1330&&l[i+1]<=1430)){const y=l.find((v,i)=>i%2===1&&v>=1330&&v<=1430);const x=375+(y-1330)/2;await eda.sch_PrimitiveWire.delete(w.getState_PrimitiveId());await eda.sch_PrimitiveWire.create([x,1500,x,y]);await eda.sch_PrimitiveWire.create([x,y,570,y]);count++;}}
+await eda.sch_Document.save();await eda.dmt_EditorControl.closeDocument(d.tabId);await eda.dmt_EditorControl.openDocument(d.uuid);return{count};

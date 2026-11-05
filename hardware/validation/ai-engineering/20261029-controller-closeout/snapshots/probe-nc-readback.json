@@ -1,0 +1,29 @@
+{
+  "type": "result",
+  "id": "9a5e0b81-77f3-4538-9c2a-3e692e377470",
+  "result": {
+    "pin": {
+      "async": true,
+      "primitiveType": "Pin",
+      "x": 380,
+      "y": -370,
+      "pinNumber": "39",
+      "pinName": "IO1",
+      "rotation": 0,
+      "pinLength": 10,
+      "pinColor": null,
+      "pinShape": "None",
+      "pinType": "Undefined",
+      "primitiveId": "eaa1845415dac217-e157",
+      "otherProperty": {},
+      "noConnected": true
+    },
+    "doc": {
+      "documentType": 1,
+      "uuid": "8c7883d2e7a5118d",
+      "tabId": "8c7883d2e7a5118d@da0f3deddf6b4ffa81a00b0b085918dd",
+      "parentProjectUuid": "da0f3deddf6b4ffa81a00b0b085918dd"
+    }
+  },
+  "timestamp": 1793204683408
+}

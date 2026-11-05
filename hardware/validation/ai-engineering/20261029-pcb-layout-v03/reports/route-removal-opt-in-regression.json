@@ -1,0 +1,5 @@
+{
+  "pass": true,
+  "native_write": false,
+  "stderr": "Traceback (most recent call last):\n  File \"/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/hardware/validation/ai-engineering/20261029-pcb-layout-v03/scripts/generate_additive_route.py\", line 8, in <module>\n    assert not removals or args.allow_explicit_removals, 'Explicit removals require opt-in'\nAssertionError: Explicit removals require opt-in\n"
+}

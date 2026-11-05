@@ -1,0 +1,18 @@
+{
+  "continuous_recording": false,
+  "source_counts": [
+    93,
+    12
+  ],
+  "frame_count": 105,
+  "historical_source": "PCB-layout-progress-r17.gif",
+  "historical_manifest": "frames-r17.json",
+  "latest_source": "../closure/20261102-independent-fixes/E20C-真实阶段截图-非连续录屏.gif",
+  "latest_manifest": "../closure/20261102-independent-fixes/E20C-GIF-frames.json",
+  "source_sha256": [
+    "71569466657233751c72470a4da85b240c9e128e7b1e2b9fa36a064846e78bef",
+    "34908324278777efd76700031d3e1f413d14ce36f9c24be6c840e651ffbca1a3"
+  ],
+  "output_sha256": "67ac319a702c5883bdd82312bbc78b58f4007afce8a33d0b1c08ac974fabe134",
+  "note": "真实阶段截图回放；不是连续录屏。旧阶段保持历史状态，E20C最后12帧更新打样状态。"
+}

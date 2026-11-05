@@ -1,0 +1,15 @@
+{
+  "source": "https://gitlab.com/kicad/code/kicad/-/tree/10.0.0/common/transline_calculations",
+  "version": "10.0.0",
+  "modified_upstream_files": false,
+  "license": "GPL-2.0-or-later",
+  "files": {
+    "common/transline_calculations/coupled_microstrip.h": "86f42f122935b234761442d9291e3a933c221d74360e7b6dbc48b95e71a10a8d",
+    "common/transline_calculations/transline_calculation_base.h": "dc0d65cf136e117dd05f8d97640b286e9a50bc1863bd4fa4378a1fc78eb9edda",
+    "common/transline_calculations/transline_calculation_base.cpp": "9a21f6653653559ab0bbe4719aab6f38db2aac1487fd068042e5fd3102d2d56a",
+    "common/transline_calculations/coupled_microstrip.cpp": "68e377f0b373c7da48a48e9113ff82a000fefc534dfb413b1134d1c8c21e69d2",
+    "common/transline_calculations/microstrip.h": "65ffe756c50c0a8991981414115696d47a7b2b45dca0ba2140935f7abc729c6a",
+    "common/transline_calculations/units.h": "e1c16d0ada9b5691bdd128875205c3d7d45facd4c30bd5d330ef82fd059e4899",
+    "common/transline_calculations/microstrip.cpp": "bbc553dd9f74217b868d3025e10a418df2b9bd898e9ad20bc8fc421e86a2a277"
+  }
+}

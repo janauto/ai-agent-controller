@@ -1,0 +1,13 @@
+{
+  "scope": "Offline parser failure, not a proven PCB short",
+  "invalid_rings": [
+    {
+      "fill_index": 1,
+      "path_index": 0,
+      "error": "Self-intersection[0.358140000000004 59.6735438274243]",
+      "points": 1426,
+      "area_mm2": 81.61438367351603,
+      "duplicate_vertices": []
+    }
+  ]
+}

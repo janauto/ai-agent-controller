@@ -1,0 +1,41 @@
+[
+  {
+    "ref": "U4",
+    "private_uuid": "fc1751e2bd854f7f81097b626ca18fad",
+    "source": "ADI 90-0031 Rev C, T1633+4; four EP paste windows are an engineering choice",
+    "pads": 17,
+    "explicit_paste_windows": 4,
+    "explicit_paste_area_mm2": 0.9978280460173359,
+    "automatic_pad_paste_count": 16,
+    "ep_paste_fraction": 0.6595465966140102,
+    "holes": 0,
+    "pass": true,
+    "scope": "Private geometry only; not yet installed on PCB; physical reflow untested"
+  },
+  {
+    "ref": "U5",
+    "private_uuid": "72151e3400c94f429e86407a9f2e40a1",
+    "source": "TI BQ25180YBGR Rev C pages 52-54, YBG0008-C01 4229296/A 12/2022",
+    "pads": 8,
+    "explicit_paste_windows": 8,
+    "explicit_paste_area_mm2": 0.48265134460505754,
+    "automatic_pad_paste_count": 0,
+    "ep_paste_fraction": null,
+    "holes": 0,
+    "pass": true,
+    "scope": "Private geometry only; not yet installed on PCB; physical reflow untested"
+  },
+  {
+    "ref": "U6",
+    "private_uuid": "7b98c5946d98453785a1344836898168",
+    "source": "TI DRV2605LDGSR page 70, DGS0010A 4221984/A 05/2015",
+    "pads": 10,
+    "explicit_paste_windows": 0,
+    "explicit_paste_area_mm2": 0,
+    "automatic_pad_paste_count": 10,
+    "ep_paste_fraction": null,
+    "holes": 0,
+    "pass": true,
+    "scope": "Private geometry only; not yet installed on PCB; physical reflow untested"
+  }
+]

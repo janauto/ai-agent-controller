@@ -1,0 +1,95 @@
+{
+  "continuous_recording": false,
+  "routing_complete": false,
+  "frames": [
+    {
+      "frame": 1,
+      "source": "../screenshots/01-schematic-baseline.png",
+      "captured_at": "2026-10-29T23:11:14+08:00",
+      "caption": "原理图基线；后续检查发现电气类型覆盖不足",
+      "sha256": "39c97b2514e0bc3903f1cfdbdc0ebe83bb32709137646800ec711e9f88322840"
+    },
+    {
+      "frame": 2,
+      "source": "../screenshots/02-layout-copy-initial.png",
+      "captured_at": "2026-10-29T23:16:21+08:00",
+      "caption": "创建 PCB 工作副本，保留原件",
+      "sha256": "bfaad4f86fd373fc792c2dfbe8ca0a329e95e5f9486f519bb00f32d57c3c5a0b"
+    },
+    {
+      "frame": 3,
+      "source": "../screenshots/03-interface-placement.png",
+      "captured_at": "2026-10-29T23:23:36+08:00",
+      "caption": "接口和主板轮廓的初步摆放",
+      "sha256": "36bd3a67fd9aa85c0e6354955c01bd54639e64361b5a218a8959dbe1ef6e8669"
+    },
+    {
+      "frame": 4,
+      "source": "../screenshots/04-active-placement.png",
+      "captured_at": "2026-10-29T23:24:21+08:00",
+      "caption": "四层阶段摆件草稿；不是最终布线",
+      "sha256": "ad4fd9f6b09fc74ed81075bc41a1026b8ff8988887a4d694bbcbaf49990e5146"
+    },
+    {
+      "frame": 5,
+      "source": "../screenshots/05-stackup-1.2mm.png",
+      "captured_at": "2026-10-29T23:39:46+08:00",
+      "caption": "历史四层叠层界面；随后按用户要求改双层",
+      "sha256": "42da9347d6ab48c3c9cb75b440ca3eba383cbdd631e9242ff9c731a36853e9a9"
+    },
+    {
+      "frame": 6,
+      "source": "../screenshots/06-two-layer-stack-1.2mm.png",
+      "captured_at": "2026-10-29T23:57:42+08:00",
+      "caption": "双层物理叠层确认：标称 1.2 mm",
+      "sha256": "49fb264f77ed74038fc36f53619835db7d4ac977a8d7eda45042862e4940031e"
+    },
+    {
+      "frame": 7,
+      "source": "../screenshots/09-r4-full-verified.png",
+      "captured_at": "2026-10-30T00:44:52+08:00",
+      "caption": "R4 修正引脚电气类型，网络/NC 保持；原理图 DRC 为空",
+      "sha256": "015ddaa735fce0e51cc89468542998d55409754ecf5ed851e02952464404c9dc"
+    },
+    {
+      "frame": 8,
+      "source": "../screenshots/11-two-layer-full-wip.png",
+      "captured_at": "2026-10-30T00:49:55+08:00",
+      "caption": "主板预布局；右侧四颗开关为独立小板暂存",
+      "sha256": "db83f5fb0ae4bba20a4d8138659a77854b2c8d9cd696306b3d2ab36ef8b94101"
+    },
+    {
+      "frame": 9,
+      "source": "../screenshots/12-imu-before-routing.png",
+      "captured_at": "2026-10-30T01:08:26+08:00",
+      "caption": "IMU 局部布线前：真实全板截图",
+      "sha256": "b137c66876cc8ea1c88b9a1878f09336444792726f1565cc9ecf48cacd6ebd37"
+    },
+    {
+      "frame": 10,
+      "source": "../screenshots/13-imu-supply-routes.png",
+      "captured_at": "2026-10-30T01:10:09+08:00",
+      "caption": "先画 C1→VDD、C2→VDDIO 去耦短线",
+      "sha256": "08980f3993dc8f7f51d0cfec993f976463a7eeaa6d29279ff19109c2da439160"
+    },
+    {
+      "frame": 11,
+      "source": "../screenshots/14-imu-local-ground-vias.png",
+      "captured_at": "2026-10-30T01:11:25+08:00",
+      "caption": "首次地过孔有一处碰 C2 焊盘；保留失败画面",
+      "sha256": "b4120bf275dd942548af7809314b75a678beff4e8a8574ce813692ca529fb2b8"
+    },
+    {
+      "frame": 12,
+      "source": "../screenshots/15-imu-local-ground-pour.png",
+      "captured_at": "2026-10-30T01:27:05+08:00",
+      "caption": "移开冲突过孔、连接局部 3V3 并铺 IMU 地铜",
+      "sha256": "a12a97984da25b3824efbc7aa9e10710d59285d980363c3f47e6ee9f48e94452"
+    }
+  ],
+  "gaps": [
+    "Not every operation was captured.",
+    "07/08 show clipped schematic views; 10/11 include view-framing limits. Originals retained.",
+    "Some API changes between 14 and 15 share one final capture; no interpolated or fabricated steps."
+  ]
+}

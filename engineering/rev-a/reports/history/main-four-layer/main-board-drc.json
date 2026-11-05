@@ -1,0 +1,417 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-05T02:51:10",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "aikey_main.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/GND] 的焊盤 C10 F.Cu",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 74.02
+                    },
+                    "uuid": "c6b272e1-08d8-4ae3-b29e-1d7c5d5300f8"
+                },
+                {
+                    "description": "走線 [/GND] (B.Cu), 長度: 1.9028 mm",
+                    "pos": {
+                        "x": 64.7504,
+                        "y": 75.0
+                    },
+                    "uuid": "d373a4b4-ea32-4cc5-8fa7-d130e69aa6fb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 0.7208 mm",
+                    "pos": {
+                        "x": 64.2792,
+                        "y": 74.98
+                    },
+                    "uuid": "2e747b65-f4d5-46d6-952c-44180cb7f4b1"
+                },
+                {
+                    "description": "走線 [/3V3] (B.Cu), 長度: 1.4904 mm",
+                    "pos": {
+                        "x": 65.4833,
+                        "y": 73.1333
+                    },
+                    "uuid": "ffe6238e-5fc7-4a97-bdb2-02b6e5f64cab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "6 上 [/3V3] 的焊盤 U5 B.Cu",
+                    "pos": {
+                        "x": 65.35,
+                        "y": 73.0
+                    },
+                    "uuid": "64dbb4b1-ab30-4cc2-998c-8580ff7cbe33"
+                },
+                {
+                    "description": "走線 [/3V3] (B.Cu), 長度: 3.1888 mm",
+                    "pos": {
+                        "x": 62.1612,
+                        "y": 71.0
+                    },
+                    "uuid": "28d5c8f7-4bb9-4579-bbc5-4a95a470c3de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_EN1] (In2.Cu), 長度: 4.6962 mm",
+                    "pos": {
+                        "x": 55.0663,
+                        "y": 76.0278
+                    },
+                    "uuid": "e0314f51-b0e0-45c6-87cc-4169972d1789"
+                },
+                {
+                    "description": "6 上 [/CHG_EN1] 的焊盤 U2 F.Cu",
+                    "pos": {
+                        "x": 55.75,
+                        "y": 81.4375
+                    },
+                    "uuid": "f03a1153-de29-416e-b4bd-58a4f0e64e01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_ITERM] (F.Cu), 長度: 0.4032 mm",
+                    "pos": {
+                        "x": 55.75,
+                        "y": 78.5625
+                    },
+                    "uuid": "4ec6c3a4-3be6-4842-94a2-05213619dd7e"
+                },
+                {
+                    "description": "1 上 [/CHG_ITERM] 的焊盤 R13 F.Cu",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 77.01
+                    },
+                    "uuid": "4f9fb79a-aeab-4eb7-b02f-55b8d8a2cffc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/KEY_VOICE] (B.Cu), 長度: 0.2537 mm",
+                    "pos": {
+                        "x": 59.715,
+                        "y": 65.0
+                    },
+                    "uuid": "7a1e22a3-3ce8-4cd2-832b-f56d1a83adfe"
+                },
+                {
+                    "description": "走線 [/KEY_VOICE] (F.Cu), 長度: 1.2555 mm",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 58.94
+                    },
+                    "uuid": "9f7252fd-ecba-46d4-bade-a90969205163"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/GND] (F.Cu), 長度: 0.0054 mm",
+                    "pos": {
+                        "x": 60.2875,
+                        "y": 77.4
+                    },
+                    "uuid": "c35d6dd9-63a7-444e-9674-c127f9af245a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 80.5
+                    },
+                    "uuid": "31483a7c-6177-4895-8374-a949a908c373"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 66.8,
+                        "y": 85.8
+                    },
+                    "uuid": "54f15d55-0e0a-4cae-b332-644398e62456"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 54.5,
+                        "y": 53.86
+                    },
+                    "uuid": "bb050730-6c57-4bec-9187-31afd2e884a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 59.51,
+                        "y": 68.8375
+                    },
+                    "uuid": "cc76f5e1-a981-4888-b1f5-fcfda908f3c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 66.9737,
+                        "y": 73.1333
+                    },
+                    "uuid": "e3bb924e-336a-4b51-b3b0-f2429bf51b3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/IMU_INT1] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 63.905,
+                        "y": 69.1412
+                    },
+                    "uuid": "776b6774-40b7-4187-bb4c-26810972c99c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_EN1] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 69.545,
+                        "y": 60.2502
+                    },
+                    "uuid": "7f998f1d-43a7-4fa8-9b18-3d86fcdb712a"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/I2C_SCL] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 57.555,
+                        "y": 69.1482
+                    },
+                    "uuid": "913840f9-5416-4b15-89b2-182019525acd"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/CHG_ITERM] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 54.0121,
+                        "y": 77.2125
+                    },
+                    "uuid": "02183614-9221-47e2-a432-2eda7a51a5d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/KEY_VOICE] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 54.5769,
+                        "y": 58.8686
+                    },
+                    "uuid": "25e1021a-cbc2-4208-9a99-9b9e2ff7e35a"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/KEY_VOICE] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 59.5356,
+                        "y": 65.1794
+                    },
+                    "uuid": "4e0086df-6b4e-4e80-acf9-5b82f0b42923"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/HAPTIC_EN] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 67.6167,
+                        "y": 74.3933
+                    },
+                    "uuid": "e3d9491d-1434-43d4-a671-ac9d7fba5c62"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/BOOT_N] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 69.7733,
+                        "y": 73.6072
+                    },
+                    "uuid": "ebfae2cb-ffb5-4f53-8868-e9f5aca7155c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/LED_B] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 66.4375,
+                        "y": 55.5135
+                    },
+                    "uuid": "189f4733-0cb2-4a11-8e65-6a491e144abd"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/LED_G_A] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 63.7787,
+                        "y": 50.9947
+                    },
+                    "uuid": "57a9ab21-f012-4266-b866-e29bb4cd1975"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        }
+    ]
+}

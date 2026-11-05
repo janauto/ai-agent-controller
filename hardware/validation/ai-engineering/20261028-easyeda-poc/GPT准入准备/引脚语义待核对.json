@@ -1,0 +1,1426 @@
+{
+  "U1.1": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.2": {
+    "name": "3V3",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.3": {
+    "name": "EN",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.4": {
+    "name": "IO4",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.5": {
+    "name": "IO5",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.6": {
+    "name": "IO6",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.7": {
+    "name": "IO7",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.8": {
+    "name": "IO15",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.9": {
+    "name": "IO16",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.10": {
+    "name": "IO17",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.11": {
+    "name": "IO18",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.12": {
+    "name": "IO8",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.13": {
+    "name": "IO19",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.14": {
+    "name": "IO20",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.15": {
+    "name": "IO3",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.16": {
+    "name": "IO46",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.17": {
+    "name": "IO9",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.18": {
+    "name": "IO10",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.19": {
+    "name": "IO11",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.20": {
+    "name": "IO12",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.21": {
+    "name": "IO13",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.22": {
+    "name": "IO14",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.23": {
+    "name": "IO21",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.24": {
+    "name": "IO47",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.25": {
+    "name": "IO48",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.26": {
+    "name": "IO45",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.27": {
+    "name": "IO0",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.28": {
+    "name": "IO35",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.29": {
+    "name": "IO36",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.30": {
+    "name": "IO37",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.31": {
+    "name": "IO38",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.32": {
+    "name": "IO39",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.33": {
+    "name": "IO40",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.34": {
+    "name": "IO41",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.35": {
+    "name": "IO42",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.36": {
+    "name": "RXD0",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.37": {
+    "name": "TXD0",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.38": {
+    "name": "IO2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.39": {
+    "name": "IO1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.40": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U1.41": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.1": {
+    "name": "SDO",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.2": {
+    "name": "ASDX",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.3": {
+    "name": "ASCX",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.4": {
+    "name": "INT1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.5": {
+    "name": "VDDIO",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.6": {
+    "name": "GNDIO",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.7": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.8": {
+    "name": "VDD",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.9": {
+    "name": "INT2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.10": {
+    "name": "OCSB",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.11": {
+    "name": "OSDO",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.12": {
+    "name": "CSB",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.13": {
+    "name": "SCX",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U2.14": {
+    "name": "SDX",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U3.1": {
+    "name": "WS",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U3.4": {
+    "name": "BCLK",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U3.6": {
+    "name": "Data_Out",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U3.2": {
+    "name": "SELECT",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U3.5": {
+    "name": "VDD",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U3.3": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.1": {
+    "name": "DIN",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.2": {
+    "name": "GAIN_SLOT",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.3": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.4": {
+    "name": "SD_MODE#",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.5": {
+    "name": "N.C.",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.6": {
+    "name": "N.C.",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.7": {
+    "name": "VDD",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.8": {
+    "name": "VDD",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.9": {
+    "name": "OUTP",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.10": {
+    "name": "OUTN",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.11": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.12": {
+    "name": "N.C.",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.13": {
+    "name": "N.C.",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.14": {
+    "name": "LRCLK",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.15": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.16": {
+    "name": "BCLK",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U4.17": {
+    "name": "EP",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.B1": {
+    "name": "SCL",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.C1": {
+    "name": "SDA",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.B2": {
+    "name": "SYS",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.D2": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.D1": {
+    "name": "TS/MR",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.A2": {
+    "name": "IN",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.C2": {
+    "name": "BAT",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U5.A1": {
+    "name": "/INT",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.1": {
+    "name": "REG",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.2": {
+    "name": "SCL",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.3": {
+    "name": "SDA",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.4": {
+    "name": "IN/TRIG",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.5": {
+    "name": "EN",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.6": {
+    "name": "VDD/NC",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.7": {
+    "name": "OUT+",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.8": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.9": {
+    "name": "OUT-",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U6.10": {
+    "name": "VDD",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C1.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C1.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C2.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C2.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C3.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C3.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C4.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C4.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C8.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C8.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C14.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C14.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R1.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R1.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R2.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R2.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R3.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R3.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R5.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R5.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U7.1": {
+    "name": "VIN",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U7.2": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U7.3": {
+    "name": "EN",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U7.4": {
+    "name": "NC",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "U7.5": {
+    "name": "VOUT",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C5.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C5.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C6.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C6.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C7.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C7.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C10.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C10.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C15.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C15.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C9.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C9.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C11.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C11.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C12.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C12.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C13.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C13.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C16.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "C16.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R4.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R4.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R6.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R6.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.B5": {
+    "name": "CC2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.B6": {
+    "name": "Dp2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.B7": {
+    "name": "Dn2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.B8": {
+    "name": "SBU2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.B1-A12": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.B4-A9": {
+    "name": "VBUS",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.2": {
+    "name": "EH",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.1": {
+    "name": "EH",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.A1-B12": {
+    "name": "GND",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.A4-B9": {
+    "name": "VBUS",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.A5": {
+    "name": "CC1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.A6": {
+    "name": "Dp1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.A7": {
+    "name": "Dn1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.A8": {
+    "name": "SBU1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.3": {
+    "name": "EH",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J1.4": {
+    "name": "EH",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J2.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J2.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J2.3": {
+    "name": "3",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J2.4": {
+    "name": "4",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J2.5": {
+    "name": "5",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J3.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J3.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J3.3": {
+    "name": "3",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J3.4": {
+    "name": "4",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J4.1": {
+    "name": "1",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J4.2": {
+    "name": "2",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J4.3": {
+    "name": "3",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "J4.4": {
+    "name": "4",
+    "eda_type": "Undefined",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R7.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R7.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R8.2": {
+    "name": "2",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  },
+  "R8.1": {
+    "name": "1",
+    "eda_type": "IN",
+    "type": null,
+    "source_id": null,
+    "locator": null,
+    "disposition": null
+  }
+}

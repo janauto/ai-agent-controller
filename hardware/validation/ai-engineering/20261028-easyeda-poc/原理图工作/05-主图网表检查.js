@@ -1,0 +1,1 @@
+await eda.dmt_EditorControl.openDocument('8c7883d2e7a5118d');const f=await eda.sch_ManufactureData.getNetlistFile('main','JLCEDA');const n=JSON.parse(await f.text());return {components:Object.entries(n.components).map(([key,c])=>({key,ref:c.props.Designator,part:c.props['Manufacturer Part'],id:c.props['Unique ID']}))};

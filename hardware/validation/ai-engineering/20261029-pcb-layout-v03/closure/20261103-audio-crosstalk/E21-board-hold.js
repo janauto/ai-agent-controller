@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='4300396265414fefbdf471330479f17a')throw Error('wrong project');const renamed=await eda.dmt_Board.modifyBoardName('01交付-E20C主板-仅裸板试制','01-E21音频整改中-暂缓打板');return{renamed,project:await eda.dmt_Project.getCurrentProjectInfo()};

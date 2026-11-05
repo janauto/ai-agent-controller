@@ -1,0 +1,57 @@
+﻿位号,准确型号,引脚与网络,手册状态,审查状态
+U1,ESP32-S3-WROOM-1-N8R8,1 GND=GND; 2 3V3=3V3; 3 EN=MCU_EN; 4 IO4=I2S_BCLK; 5 IO5=I2S_WS; 6 IO6=MIC_DOUT; 7 IO7=SPK_DIN; 8 IO15=未连接; 9 IO16=未连接; 10 IO17=未连接; 11 IO18=未连接; 12 IO8=I2C_SDA; 13 IO19=USB_D_MINUS; 14 IO20=USB_D_PLUS; 15 IO3=未连接; 16 IO46=未连接; 17 IO9=I2C_SCL; 18 IO10=IMU_INT; 19 IO11=CHG_INT; 20 IO12=KEY_LEFT; 21 IO13=KEY_RIGHT; 22 IO14=KEY_VOICE; 23 IO21=KEY_DRAW; 24 IO47=未连接; 25 IO48=未连接; 26 IO45=未连接; 27 IO0=BOOT_N; 28 IO35=未连接; 29 IO36=未连接; 30 IO37=未连接; 31 IO38=未连接; 32 IO39=未连接; 33 IO40=未连接; 34 IO41=未连接; 35 IO42=未连接; 36 RXD0=未连接; 37 TXD0=未连接; 38 IO2=未连接; 39 IO1=未连接; 40 GND=GND; 41 GND=GND,ESP32-S3-WROOM-1.pdf,关键连接抽查，未完成逐脚和封装验收
+U2,BMI270,1 SDO=GND; 2 ASDX=未连接; 3 ASCX=未连接; 4 INT1=IMU_INT; 5 VDDIO=3V3; 6 GNDIO=GND; 7 GND=GND; 8 VDD=3V3; 9 INT2=未连接; 10 OCSB=未连接; 11 OSDO=未连接; 12 CSB=3V3; 13 SCX=I2C_SCL; 14 SDX=I2C_SDA,BMI270.pdf,关键连接抽查，未完成逐脚和封装验收
+U3,SPH0645LM4H-B-8,1 WS=I2S_WS; 2 SELECT=GND; 3 GND=GND; 4 BCLK=I2S_BCLK; 5 VDD=3V3; 6 Data_Out=MIC_DOUT,SPH0645LM4H-B-8.pdf,关键连接抽查，未完成逐脚和封装验收
+U4,MAX98357AETE+T,1 DIN=SPK_DIN; 2 GAIN_SLOT=PA_GAIN; 3 GND=GND; 4 SD_MODE#=VSYS; 5 N.C.=未连接; 6 N.C.=未连接; 7 VDD=VSYS; 8 VDD=VSYS; 9 OUTP=SPK_OUT_P; 10 OUTN=SPK_OUT_N; 11 GND=GND; 12 N.C.=未连接; 13 N.C.=未连接; 14 LRCLK=I2S_WS; 15 GND=GND; 16 BCLK=I2S_BCLK; 17 EP=GND,MAX98357A.pdf,关键连接抽查，未完成逐脚和封装验收
+U5,BQ25180YBGR,B1 SCL=I2C_SCL; C1 SDA=I2C_SDA; B2 SYS=VSYS; D2 GND=GND; D1 TS/MR=BAT_NTC; A2 IN=VBUS_FUSED; C2 BAT=VBAT; A1 /INT=CHG_INT,BQ25180YBGR.pdf,关键连接抽查，未完成逐脚和封装验收
+U6,DRV2605LDGSR,1 REG=HAP_REG; 2 SCL=I2C_SCL; 3 SDA=I2C_SDA; 4 IN/TRIG=GND; 5 EN=3V3; 6 VDD/NC=3V3; 7 OUT+=MOTOR_OUT_P; 8 GND=GND; 9 OUT-=MOTOR_OUT_N; 10 VDD=3V3,DRV2605LDGSR.pdf,关键连接抽查，未完成逐脚和封装验收
+C1,CL10B104KB8NNNC,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html,手册缺失，未完成核查
+C2,CL10B104KB8NNNC,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html,手册缺失，未完成核查
+R1,0603WAF4701T5E,1 1=3V3; 2 2=I2C_SDA,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html,手册缺失，未完成核查
+R2,0603WAF4701T5E,1 1=3V3; 2 2=I2C_SCL,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF4701T5E/23889.html,手册缺失，未完成核查
+C3,CL10B104KB8NNNC,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html,手册缺失，未完成核查
+R3,0603WAF1003T5E,1 1=MIC_DOUT; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1003T5E/26546.html,手册缺失，未完成核查
+C4,CL10B104KB8NNNC,1 1=VSYS; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html,手册缺失，未完成核查
+C5,CL10A106KP8NNNC,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,手册缺失，未完成核查
+C6,CL10A106KP8NNNC,1 1=VSYS; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,手册缺失，未完成核查
+C7,CL10A106KP8NNNC,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,手册缺失，未完成核查
+C8,CL10B104KB8NNNC,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html,手册缺失，未完成核查
+C9,CL10A105KA8NNNC,1 1=VBUS_FUSED; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html,手册缺失，未完成核查
+C10,CL10A106KP8NNNC,1 1=VSYS; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,手册缺失，未完成核查
+C11,CL10A105KA8NNNC,1 1=VBAT; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html,手册缺失，未完成核查
+R4,0603WAF1002T5E,1 1=3V3; 2 2=CHG_INT,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html,手册缺失，未完成核查
+C12,CL10A105KA8NNNC,1 1=HAP_REG; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html,手册缺失，未完成核查
+C13,CL10A105KA8NNNC,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html,手册缺失，未完成核查
+C14,CL10B104KB8NNNC,1 1=VSYS; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html,手册缺失，未完成核查
+C15,CL10A106KP8NNNC,1 1=VSYS; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,手册缺失，未完成核查
+R5,0603WAF1003T5E,1 1=VSYS; 2 2=PA_GAIN,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1003T5E/26546.html,手册缺失，未完成核查
+J1,USB4105-GF-A-120,1 EH=GND; 2 EH=GND; 3 EH=GND; 4 EH=GND; B5 CC2=USB_CC2; B6 Dp2=USB_D_PLUS; B7 Dn2=USB_D_MINUS; B8 SBU2=未连接; B1-A12 GND=GND; B4-A9 VBUS=USB_VBUS_RAW; A1-B12 GND=GND; A4-B9 VBUS=USB_VBUS_RAW; A5 CC1=USB_CC1; A6 Dp1=USB_D_PLUS; A7 Dn1=USB_D_MINUS; A8 SBU1=未连接,USB4105-GF-A-120.pdf,关键连接抽查，未完成逐脚和封装验收
+J2,SM03B-SRSS-TB(LF)(SN),1 1=VBAT; 2 2=GND; 3 3=BAT_NTC; 4 4=未连接; 5 5=未连接,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/SM03B-SRSS-TB(LF)(SN)/171783.html,手册缺失，未完成核查
+J3,SM02B-SRSS-TB(LF)(SN),1 1=SPK_OUT_P; 2 2=SPK_OUT_N; 3 3=未连接; 4 4=未连接,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/SM02B-SRSS-TB(LF)(SN)/171782.html,手册缺失，未完成核查
+J4,SM02B-SRSS-TB(LF)(SN),1 1=MOTOR_OUT_P; 2 2=MOTOR_OUT_N; 3 3=未连接; 4 4=未连接,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/SM02B-SRSS-TB(LF)(SN)/171782.html,手册缺失，未完成核查
+R6,0603WAF1002T5E,1 1=3V3; 2 2=MCU_EN,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html,手册缺失，未完成核查
+C16,CL10A105KA8NNNC,1 1=MCU_EN; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10A105KA8NNNC/6132.html,手册缺失，未完成核查
+R7,0603WAF5101T5E,1 1=USB_CC1; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html,手册缺失，未完成核查
+R8,0603WAF5101T5E,1 1=USB_CC2; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF5101T5E/23913.html,手册缺失，未完成核查
+F1,MF-MSMF075-2,1 1=USB_VBUS_RAW; 2 2=VBUS_FUSED,MF-MSMF075-2.pdf,关键连接抽查，未完成逐脚和封装验收
+D1,SMF5.0A-T13,1 1=VBUS_FUSED; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/SMF5.0A-T13/2069203.html,手册缺失，未完成核查
+U9,USBLC6-2SC6,1 1=USB_D_PLUS; 2 2=GND; 3 3=USB_D_MINUS; 4 4=USB_D_MINUS; 5 5=USB_VBUS_RAW; 6 6=USB_D_PLUS,USBLC6-2SC6.pdf,关键连接抽查，未完成逐脚和封装验收
+U8,TPS63001DRCR,1 VOUT=3V3; 2 L2=BUCK_L2; 3 PGND=GND; 4 L1=BUCK_L1; 5 VIN=VSYS; 6 EN=VSYS; 7 PS/SYNC=GND; 8 VINA=BUCK_VINA; 9 GND=GND; 10 FB=3V3; 11 PAD=GND,TPS63001DRCR.pdf,关键连接抽查，未完成逐脚和封装验收
+L1,XFL4020-222MEC,1 1=BUCK_L1; 2 2=BUCK_L2,XFL4020-222MEC.pdf,关键连接抽查，未完成逐脚和封装验收
+R9,0603WAF1000T5E,1 1=VSYS; 2 2=BUCK_VINA,0603WAF1000T5E.pdf,关键连接抽查，未完成逐脚和封装验收
+C17,GRM21BR61A226ME51L,1 1=VSYS; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,手册缺失，未完成核查
+C18,GRM21BR61A226ME51L,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,手册缺失，未完成核查
+C19,GRM21BR61A226ME51L,1 1=3V3; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,手册缺失，未完成核查
+C20,CL10B104KB8NNNC,1 1=BUCK_VINA; 2 2=GND,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html,手册缺失，未完成核查
+SW1,SKQGABE010,1 1=KEY_LEFT; 2 2=KEY_LEFT; 3 3=GND; 4 4=GND,SKQGABE010.pdf,关键连接抽查，未完成逐脚和封装验收
+SW2,SKQGABE010,1 1=KEY_RIGHT; 2 2=KEY_RIGHT; 3 3=GND; 4 4=GND,SKQGABE010.pdf,关键连接抽查，未完成逐脚和封装验收
+SW3,SKQGAFE010,1 1=KEY_VOICE; 2 2=KEY_VOICE; 3 3=GND; 4 4=GND,SKQGAFE010.pdf,关键连接抽查，未完成逐脚和封装验收
+SW4,SKQGAFE010,1 1=KEY_DRAW; 2 2=KEY_DRAW; 3 3=GND; 4 4=GND,SKQGAFE010.pdf,关键连接抽查，未完成逐脚和封装验收
+SW5,SKQGABE010,1 1=BAT_NTC; 2 2=BAT_NTC; 3 3=GND; 4 4=GND,SKQGABE010.pdf,关键连接抽查，未完成逐脚和封装验收
+SW6,SKQGABE010,1 1=BOOT_N; 2 2=BOOT_N; 3 3=GND; 4 4=GND,SKQGABE010.pdf,关键连接抽查，未完成逐脚和封装验收
+SW7,SKQGABE010,1 1=MCU_EN; 2 2=MCU_EN; 3 3=GND; 4 4=GND,SKQGABE010.pdf,关键连接抽查，未完成逐脚和封装验收
+R10,0603WAF1002T5E,1 1=3V3; 2 2=KEY_LEFT,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html,手册缺失，未完成核查
+R11,0603WAF1002T5E,1 1=3V3; 2 2=KEY_RIGHT,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html,手册缺失，未完成核查
+R12,0603WAF1002T5E,1 1=3V3; 2 2=KEY_VOICE,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html,手册缺失，未完成核查
+R13,0603WAF1002T5E,1 1=3V3; 2 2=KEY_DRAW,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html,手册缺失，未完成核查
+R14,0603WAF1002T5E,1 1=3V3; 2 2=BOOT_N,未取得: 405 Client Error: Not Allowed for url: https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html,手册缺失，未完成核查

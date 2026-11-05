@@ -1,0 +1,101 @@
+{
+  "pass": true,
+  "pth_features": 174,
+  "npth_features": 6,
+  "round_plated_vias": 170,
+  "plated_slots": 4,
+  "redundant_file": "Drill_PTH_Through_Via.DRL",
+  "redundant_file_is_exact_subset": true,
+  "excluded_from_fabrication_zip_to_avoid_duplicate_drill_instructions": true,
+  "npth": [
+    {
+      "kind": "round",
+      "diameter": 0.4,
+      "start": [
+        4.71032,
+        68.50001
+      ],
+      "end": [
+        4.71032,
+        68.50001
+      ]
+    },
+    {
+      "kind": "round",
+      "diameter": 0.64999,
+      "start": [
+        9.11006,
+        6.40246
+      ],
+      "end": [
+        9.11006,
+        6.40246
+      ]
+    },
+    {
+      "kind": "round",
+      "diameter": 0.64999,
+      "start": [
+        14.89009,
+        6.40246
+      ],
+      "end": [
+        14.89009,
+        6.40246
+      ]
+    },
+    {
+      "kind": "round",
+      "diameter": 2.2,
+      "start": [
+        5.0,
+        14.5
+      ],
+      "end": [
+        5.0,
+        14.5
+      ]
+    },
+    {
+      "kind": "round",
+      "diameter": 2.2,
+      "start": [
+        19.0,
+        14.5
+      ],
+      "end": [
+        19.0,
+        14.5
+      ]
+    },
+    {
+      "kind": "round",
+      "diameter": 2.2,
+      "start": [
+        12.0,
+        72.5
+      ],
+      "end": [
+        12.0,
+        72.5
+      ]
+    }
+  ],
+  "fabrication_zip": "manufacturing/20261101-main-r7-r8-candidate/PACK-V03-R7-R8-\u53cc\u5c42\u4e3b\u677f-\u5019\u9009Gerber.zip",
+  "fabrication_zip_sha256": "0f6e11ee99f1459f88e9edecb30f9f9dea064cb18d035e5326513071f5ba402b",
+  "zip_entries": [
+    "Drill_NPTH_Through.DRL",
+    "Drill_PTH_Through.DRL",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_BottomPasteMaskLayer.GBP",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_TopLayer.GTL",
+    "Gerber_TopPasteMaskLayer.GTP",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "PACK-V03-R7-NETTEST.356a"
+  ],
+  "zip_crc_pass": true
+}

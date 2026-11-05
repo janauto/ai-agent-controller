@@ -1,0 +1,2460 @@
+{
+  "pass": true,
+  "components": 65,
+  "logical_pin_groups": 258,
+  "physical_pads_checked": 269,
+  "errors": [],
+  "rows": [
+    {
+      "ref": "C1",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "ede921087558d791e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C1",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "ede921087558d791e15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C2",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "558d3af6edcdfcbbe14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C2",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "558d3af6edcdfcbbe15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C3",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "23d258a5f4105fc3e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C3",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "23d258a5f4105fc3e15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C4",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "ae76d43348a9000de14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C4",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "ae76d43348a9000de15",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C5",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "992a968675d6047ce14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C5",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "992a968675d6047ce15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C6",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "1b0615706691536ae14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C6",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "1b0615706691536ae15",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C7",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "b4d265bdd4243e00e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C7",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "b4d265bdd4243e00e15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C8",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "b7c73f074ba81d02e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C8",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "b7c73f074ba81d02e15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C10",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "8464f12ee46f2453e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C10",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "8464f12ee46f2453e15",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C11",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "4bd31854ff7bd70ae14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C11",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "4bd31854ff7bd70ae15",
+      "logical_net": "VBAT",
+      "physical_net": "VBAT",
+      "pass": true
+    },
+    {
+      "ref": "C12",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "bdeb1f9dfd1365b8e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C12",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "bdeb1f9dfd1365b8e15",
+      "logical_net": "HAP_REG",
+      "physical_net": "HAP_REG",
+      "pass": true
+    },
+    {
+      "ref": "C13",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "b7b4cf408b61f648e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C13",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "b7b4cf408b61f648e15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C14",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "34d243f1ee54a9f4e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C14",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "34d243f1ee54a9f4e15",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C15",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "44328d5abcfafbd0e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C15",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "44328d5abcfafbd0e15",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C16",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "0be538203cd7ebd4e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C16",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "0be538203cd7ebd4e15",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "C17",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "dc7a9adb3e9144c7e15",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C17",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "dc7a9adb3e9144c7e16",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "C18",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "c76ce2f9e65237c0e15",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C18",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "c76ce2f9e65237c0e16",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C19",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "a5f10ee593e424ece15",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C19",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "a5f10ee593e424ece16",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C20",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "09eb8ffd56ea220be14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C20",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "09eb8ffd56ea220be15",
+      "logical_net": "BUCK_VINA",
+      "physical_net": "BUCK_VINA",
+      "pass": true
+    },
+    {
+      "ref": "D1",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "d30bdf0be0ce1667e6",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "D1",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "d30bdf0be0ce1667e7",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "F1",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "651824e8e0eaaf7be7",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "F1",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "651824e8e0eaaf7be8",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B1-A12",
+      "physical_index": 0,
+      "physical_id": "456cca5153e5954ee42",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B4-A9",
+      "physical_index": 1,
+      "physical_id": "456cca5153e5954ee43",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A1-B12",
+      "physical_index": 2,
+      "physical_id": "456cca5153e5954ee44",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A4-B9",
+      "physical_index": 3,
+      "physical_id": "456cca5153e5954ee45",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B5",
+      "physical_index": 4,
+      "physical_id": "456cca5153e5954ee46",
+      "logical_net": "USB_CC2",
+      "physical_net": "USB_CC2",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A8",
+      "physical_index": 5,
+      "physical_id": "456cca5153e5954ee47",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B6",
+      "physical_index": 6,
+      "physical_id": "456cca5153e5954ee48",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A7",
+      "physical_index": 7,
+      "physical_id": "456cca5153e5954ee49",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A6",
+      "physical_index": 8,
+      "physical_id": "456cca5153e5954ee50",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B7",
+      "physical_index": 9,
+      "physical_id": "456cca5153e5954ee51",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "A5",
+      "physical_index": 10,
+      "physical_id": "456cca5153e5954ee52",
+      "logical_net": "USB_CC1",
+      "physical_net": "USB_CC1",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "B8",
+      "physical_index": 11,
+      "physical_id": "456cca5153e5954ee53",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "3",
+      "physical_index": 12,
+      "physical_id": "456cca5153e5954ee58",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "physical_index": 13,
+      "physical_id": "456cca5153e5954ee59",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "4",
+      "physical_index": 14,
+      "physical_id": "456cca5153e5954ee60",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "physical_index": 15,
+      "physical_id": "456cca5153e5954ee61",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "31a2460ad066d144e8",
+      "logical_net": "VBAT",
+      "physical_net": "VBAT",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "31a2460ad066d144e9",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "physical_index": 2,
+      "physical_id": "31a2460ad066d144e10",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "31a2460ad066d144e11",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J2",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "31a2460ad066d144e12",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "4",
+      "physical_index": 0,
+      "physical_id": "4c24a696ef9ffeb1e10",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "physical_index": 1,
+      "physical_id": "4c24a696ef9ffeb1e11",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "2",
+      "physical_index": 2,
+      "physical_id": "4c24a696ef9ffeb1e12",
+      "logical_net": "SPK_OUT_N",
+      "physical_net": "SPK_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "J3",
+      "pin": "1",
+      "physical_index": 3,
+      "physical_id": "4c24a696ef9ffeb1e13",
+      "logical_net": "SPK_OUT_P",
+      "physical_net": "SPK_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "4",
+      "physical_index": 0,
+      "physical_id": "71019e1d68e7b3c4e10",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "3",
+      "physical_index": 1,
+      "physical_id": "71019e1d68e7b3c4e11",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "2",
+      "physical_index": 2,
+      "physical_id": "71019e1d68e7b3c4e12",
+      "logical_net": "MOTOR_OUT_N",
+      "physical_net": "MOTOR_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "J4",
+      "pin": "1",
+      "physical_index": 3,
+      "physical_id": "71019e1d68e7b3c4e13",
+      "logical_net": "MOTOR_OUT_P",
+      "physical_net": "MOTOR_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "L1",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "5ff18f440e616f28e5",
+      "logical_net": "BUCK_L1",
+      "physical_net": "BUCK_L1",
+      "pass": true
+    },
+    {
+      "ref": "L1",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "5ff18f440e616f28e6",
+      "logical_net": "BUCK_L2",
+      "physical_net": "BUCK_L2",
+      "pass": true
+    },
+    {
+      "ref": "R1",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "84d85d478e961b25e7",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "R1",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "84d85d478e961b25e8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R2",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "5aed8544524ce50de7",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "R2",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "5aed8544524ce50de8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R3",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "47b2bc35caa118e8e7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R3",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "47b2bc35caa118e8e8",
+      "logical_net": "MIC_DOUT",
+      "physical_net": "MIC_DOUT",
+      "pass": true
+    },
+    {
+      "ref": "R4",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "eb0928d98f7244c6e7",
+      "logical_net": "CHG_INT",
+      "physical_net": "CHG_INT",
+      "pass": true
+    },
+    {
+      "ref": "R4",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "eb0928d98f7244c6e8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R5",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "0ab02da9ab83ac4ae7",
+      "logical_net": "PA_GAIN",
+      "physical_net": "PA_GAIN",
+      "pass": true
+    },
+    {
+      "ref": "R5",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "0ab02da9ab83ac4ae8",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "R6",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "f07f7b5ed7f49111e7",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "R6",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "f07f7b5ed7f49111e8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R7",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "68e3dff1e6e07a43e7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R7",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "68e3dff1e6e07a43e8",
+      "logical_net": "USB_CC1",
+      "physical_net": "USB_CC1",
+      "pass": true
+    },
+    {
+      "ref": "R8",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "f96520b449087627e7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R8",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "f96520b449087627e8",
+      "logical_net": "USB_CC2",
+      "physical_net": "USB_CC2",
+      "pass": true
+    },
+    {
+      "ref": "R9",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "417519126d5a3bbfe7",
+      "logical_net": "BUCK_VINA",
+      "physical_net": "BUCK_VINA",
+      "pass": true
+    },
+    {
+      "ref": "R9",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "417519126d5a3bbfe8",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "R10",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "ffb6087eaf7c7ce1e7",
+      "logical_net": "KEY_LEFT",
+      "physical_net": "KEY_LEFT",
+      "pass": true
+    },
+    {
+      "ref": "R10",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "ffb6087eaf7c7ce1e8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R11",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "418883cf15daf213e7",
+      "logical_net": "KEY_RIGHT",
+      "physical_net": "KEY_RIGHT",
+      "pass": true
+    },
+    {
+      "ref": "R11",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "418883cf15daf213e8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R12",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "c0f8295886bc53dce7",
+      "logical_net": "KEY_VOICE",
+      "physical_net": "KEY_VOICE",
+      "pass": true
+    },
+    {
+      "ref": "R12",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "c0f8295886bc53dce8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R13",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "4f4a16501857da80e7",
+      "logical_net": "KEY_DRAW",
+      "physical_net": "KEY_DRAW",
+      "pass": true
+    },
+    {
+      "ref": "R13",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "4f4a16501857da80e8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "R14",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "52bf0ac61c8cedbfe7",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "R14",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "52bf0ac61c8cedbfe8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "cbe20aa718d2ed4be11",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "3",
+      "physical_index": 1,
+      "physical_id": "cbe20aa718d2ed4be12",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "2",
+      "physical_index": 2,
+      "physical_id": "cbe20aa718d2ed4be13",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "SW5",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "cbe20aa718d2ed4be14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "01af8d1427e44acce11",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "3",
+      "physical_index": 1,
+      "physical_id": "01af8d1427e44acce12",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "2",
+      "physical_index": 2,
+      "physical_id": "01af8d1427e44acce13",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "SW6",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "01af8d1427e44acce14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "a1ac59fdef844a46e11",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "3",
+      "physical_index": 1,
+      "physical_id": "a1ac59fdef844a46e12",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "2",
+      "physical_index": 2,
+      "physical_id": "a1ac59fdef844a46e13",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "SW7",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "a1ac59fdef844a46e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "3b72e31b5ca7ca9ee54",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "3b72e31b5ca7ca9ee55",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "3",
+      "physical_index": 2,
+      "physical_id": "3b72e31b5ca7ca9ee56",
+      "logical_net": "MCU_EN",
+      "physical_net": "MCU_EN",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "3b72e31b5ca7ca9ee57",
+      "logical_net": "I2S_BCLK",
+      "physical_net": "I2S_BCLK",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "3b72e31b5ca7ca9ee58",
+      "logical_net": "I2S_WS",
+      "physical_net": "I2S_WS",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "6",
+      "physical_index": 5,
+      "physical_id": "3b72e31b5ca7ca9ee59",
+      "logical_net": "MIC_DOUT",
+      "physical_net": "MIC_DOUT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "7",
+      "physical_index": 6,
+      "physical_id": "3b72e31b5ca7ca9ee60",
+      "logical_net": "SPK_DIN",
+      "physical_net": "SPK_DIN",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "8",
+      "physical_index": 7,
+      "physical_id": "3b72e31b5ca7ca9ee61",
+      "logical_net": "USB_VBUS_PRESENT",
+      "physical_net": "USB_VBUS_PRESENT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "9",
+      "physical_index": 8,
+      "physical_id": "3b72e31b5ca7ca9ee62",
+      "logical_net": "AMP_EN",
+      "physical_net": "AMP_EN",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "10",
+      "physical_index": 9,
+      "physical_id": "3b72e31b5ca7ca9ee63",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "11",
+      "physical_index": 10,
+      "physical_id": "3b72e31b5ca7ca9ee64",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "12",
+      "physical_index": 11,
+      "physical_id": "3b72e31b5ca7ca9ee65",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "13",
+      "physical_index": 12,
+      "physical_id": "3b72e31b5ca7ca9ee66",
+      "logical_net": "USB_D_MINUS_MCU",
+      "physical_net": "USB_D_MINUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "14",
+      "physical_index": 13,
+      "physical_id": "3b72e31b5ca7ca9ee67",
+      "logical_net": "USB_D_PLUS_MCU",
+      "physical_net": "USB_D_PLUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "15",
+      "physical_index": 14,
+      "physical_id": "3b72e31b5ca7ca9ee68",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "16",
+      "physical_index": 15,
+      "physical_id": "3b72e31b5ca7ca9ee69",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "17",
+      "physical_index": 16,
+      "physical_id": "3b72e31b5ca7ca9ee70",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "18",
+      "physical_index": 17,
+      "physical_id": "3b72e31b5ca7ca9ee71",
+      "logical_net": "IMU_INT",
+      "physical_net": "IMU_INT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "19",
+      "physical_index": 18,
+      "physical_id": "3b72e31b5ca7ca9ee72",
+      "logical_net": "CHG_INT",
+      "physical_net": "CHG_INT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "20",
+      "physical_index": 19,
+      "physical_id": "3b72e31b5ca7ca9ee73",
+      "logical_net": "KEY_LEFT",
+      "physical_net": "KEY_LEFT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "21",
+      "physical_index": 20,
+      "physical_id": "3b72e31b5ca7ca9ee74",
+      "logical_net": "KEY_RIGHT",
+      "physical_net": "KEY_RIGHT",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "22",
+      "physical_index": 21,
+      "physical_id": "3b72e31b5ca7ca9ee75",
+      "logical_net": "KEY_VOICE",
+      "physical_net": "KEY_VOICE",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "23",
+      "physical_index": 22,
+      "physical_id": "3b72e31b5ca7ca9ee76",
+      "logical_net": "KEY_DRAW",
+      "physical_net": "KEY_DRAW",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "24",
+      "physical_index": 23,
+      "physical_id": "3b72e31b5ca7ca9ee77",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "25",
+      "physical_index": 24,
+      "physical_id": "3b72e31b5ca7ca9ee78",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "26",
+      "physical_index": 25,
+      "physical_id": "3b72e31b5ca7ca9ee79",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "27",
+      "physical_index": 26,
+      "physical_id": "3b72e31b5ca7ca9ee80",
+      "logical_net": "BOOT_N",
+      "physical_net": "BOOT_N",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "28",
+      "physical_index": 27,
+      "physical_id": "3b72e31b5ca7ca9ee81",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "29",
+      "physical_index": 28,
+      "physical_id": "3b72e31b5ca7ca9ee82",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "30",
+      "physical_index": 29,
+      "physical_id": "3b72e31b5ca7ca9ee83",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "31",
+      "physical_index": 30,
+      "physical_id": "3b72e31b5ca7ca9ee84",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "32",
+      "physical_index": 31,
+      "physical_id": "3b72e31b5ca7ca9ee85",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "33",
+      "physical_index": 32,
+      "physical_id": "3b72e31b5ca7ca9ee86",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "34",
+      "physical_index": 33,
+      "physical_id": "3b72e31b5ca7ca9ee87",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "35",
+      "physical_index": 34,
+      "physical_id": "3b72e31b5ca7ca9ee88",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "36",
+      "physical_index": 35,
+      "physical_id": "3b72e31b5ca7ca9ee89",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "37",
+      "physical_index": 36,
+      "physical_id": "3b72e31b5ca7ca9ee90",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "38",
+      "physical_index": 37,
+      "physical_id": "3b72e31b5ca7ca9ee91",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "39",
+      "physical_index": 38,
+      "physical_id": "3b72e31b5ca7ca9ee92",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "40",
+      "physical_index": 39,
+      "physical_id": "3b72e31b5ca7ca9ee93",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 40,
+      "physical_id": "3b72e31b5ca7ca9ee94",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 41,
+      "physical_id": "3b72e31b5ca7ca9ee95",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 42,
+      "physical_id": "3b72e31b5ca7ca9ee96",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 43,
+      "physical_id": "3b72e31b5ca7ca9ee97",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 44,
+      "physical_id": "3b72e31b5ca7ca9ee98",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 45,
+      "physical_id": "3b72e31b5ca7ca9ee99",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 46,
+      "physical_id": "3b72e31b5ca7ca9ee100",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 47,
+      "physical_id": "3b72e31b5ca7ca9ee101",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U1",
+      "pin": "41",
+      "physical_index": 48,
+      "physical_id": "3b72e31b5ca7ca9ee102",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "57b8cd5be63256ade13",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "57b8cd5be63256ade14",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "3",
+      "physical_index": 2,
+      "physical_id": "57b8cd5be63256ade15",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "57b8cd5be63256ade16",
+      "logical_net": "IMU_INT",
+      "physical_net": "IMU_INT",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "57b8cd5be63256ade17",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "6",
+      "physical_index": 5,
+      "physical_id": "57b8cd5be63256ade18",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "7",
+      "physical_index": 6,
+      "physical_id": "57b8cd5be63256ade19",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "8",
+      "physical_index": 7,
+      "physical_id": "57b8cd5be63256ade20",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "9",
+      "physical_index": 8,
+      "physical_id": "57b8cd5be63256ade21",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "10",
+      "physical_index": 9,
+      "physical_id": "57b8cd5be63256ade22",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "11",
+      "physical_index": 10,
+      "physical_id": "57b8cd5be63256ade23",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "12",
+      "physical_index": 11,
+      "physical_id": "57b8cd5be63256ade24",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "13",
+      "physical_index": 12,
+      "physical_id": "57b8cd5be63256ade25",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U2",
+      "pin": "14",
+      "physical_index": 13,
+      "physical_id": "57b8cd5be63256ade26",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "09569df65b604b4ce13",
+      "logical_net": "I2S_WS",
+      "physical_net": "I2S_WS",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "09569df65b604b4ce14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "4",
+      "physical_index": 2,
+      "physical_id": "09569df65b604b4ce15",
+      "logical_net": "I2S_BCLK",
+      "physical_net": "I2S_BCLK",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "5",
+      "physical_index": 3,
+      "physical_id": "09569df65b604b4ce16",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "6",
+      "physical_index": 4,
+      "physical_id": "09569df65b604b4ce17",
+      "logical_net": "MIC_DOUT",
+      "physical_net": "MIC_DOUT",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "3",
+      "physical_index": 5,
+      "physical_id": "09569df65b604b4ce18",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "3",
+      "physical_index": 6,
+      "physical_id": "09569df65b604b4ce19",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "3",
+      "physical_index": 7,
+      "physical_id": "09569df65b604b4ce20",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U3",
+      "pin": "3",
+      "physical_index": 8,
+      "physical_id": "09569df65b604b4ce21",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "8c600f27bed9abfbe30",
+      "logical_net": "SPK_DIN",
+      "physical_net": "SPK_DIN",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "8c600f27bed9abfbe31",
+      "logical_net": "PA_GAIN",
+      "physical_net": "PA_GAIN",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "3",
+      "physical_index": 2,
+      "physical_id": "8c600f27bed9abfbe32",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "8c600f27bed9abfbe33",
+      "logical_net": "AMP_SD",
+      "physical_net": "AMP_SD",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "8c600f27bed9abfbe34",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "6",
+      "physical_index": 5,
+      "physical_id": "8c600f27bed9abfbe35",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "7",
+      "physical_index": 6,
+      "physical_id": "8c600f27bed9abfbe36",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "8",
+      "physical_index": 7,
+      "physical_id": "8c600f27bed9abfbe37",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "9",
+      "physical_index": 8,
+      "physical_id": "8c600f27bed9abfbe38",
+      "logical_net": "SPK_OUT_P",
+      "physical_net": "SPK_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "10",
+      "physical_index": 9,
+      "physical_id": "8c600f27bed9abfbe39",
+      "logical_net": "SPK_OUT_N",
+      "physical_net": "SPK_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "11",
+      "physical_index": 10,
+      "physical_id": "8c600f27bed9abfbe40",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "12",
+      "physical_index": 11,
+      "physical_id": "8c600f27bed9abfbe41",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "13",
+      "physical_index": 12,
+      "physical_id": "8c600f27bed9abfbe42",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "14",
+      "physical_index": 13,
+      "physical_id": "8c600f27bed9abfbe43",
+      "logical_net": "I2S_WS",
+      "physical_net": "I2S_WS",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "15",
+      "physical_index": 14,
+      "physical_id": "8c600f27bed9abfbe44",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "16",
+      "physical_index": 15,
+      "physical_id": "8c600f27bed9abfbe45",
+      "logical_net": "I2S_BCLK",
+      "physical_net": "I2S_BCLK",
+      "pass": true
+    },
+    {
+      "ref": "U4",
+      "pin": "17",
+      "physical_index": 16,
+      "physical_id": "8c600f27bed9abfbe46",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "D2",
+      "physical_index": 0,
+      "physical_id": "c515bb6fe80b2079e12",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "D1",
+      "physical_index": 1,
+      "physical_id": "c515bb6fe80b2079e13",
+      "logical_net": "BAT_NTC",
+      "physical_net": "BAT_NTC",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "C1",
+      "physical_index": 2,
+      "physical_id": "c515bb6fe80b2079e14",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "C2",
+      "physical_index": 3,
+      "physical_id": "c515bb6fe80b2079e15",
+      "logical_net": "VBAT",
+      "physical_net": "VBAT",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "B2",
+      "physical_index": 4,
+      "physical_id": "c515bb6fe80b2079e16",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "B1",
+      "physical_index": 5,
+      "physical_id": "c515bb6fe80b2079e17",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "A1",
+      "physical_index": 6,
+      "physical_id": "c515bb6fe80b2079e18",
+      "logical_net": "CHG_INT",
+      "physical_net": "CHG_INT",
+      "pass": true
+    },
+    {
+      "ref": "U5",
+      "pin": "A2",
+      "physical_index": 7,
+      "physical_id": "c515bb6fe80b2079e19",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "a4b9224601fe291ce24",
+      "logical_net": "HAP_REG",
+      "physical_net": "HAP_REG",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "a4b9224601fe291ce25",
+      "logical_net": "I2C_SCL",
+      "physical_net": "I2C_SCL",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "3",
+      "physical_index": 2,
+      "physical_id": "a4b9224601fe291ce26",
+      "logical_net": "I2C_SDA",
+      "physical_net": "I2C_SDA",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "a4b9224601fe291ce27",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "a4b9224601fe291ce28",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "6",
+      "physical_index": 5,
+      "physical_id": "a4b9224601fe291ce29",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "7",
+      "physical_index": 6,
+      "physical_id": "a4b9224601fe291ce30",
+      "logical_net": "MOTOR_OUT_P",
+      "physical_net": "MOTOR_OUT_P",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "8",
+      "physical_index": 7,
+      "physical_id": "a4b9224601fe291ce31",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "9",
+      "physical_index": 8,
+      "physical_id": "a4b9224601fe291ce32",
+      "logical_net": "MOTOR_OUT_N",
+      "physical_net": "MOTOR_OUT_N",
+      "pass": true
+    },
+    {
+      "ref": "U6",
+      "pin": "10",
+      "physical_index": 9,
+      "physical_id": "a4b9224601fe291ce33",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "1d0c4d9d7f9599f6e11",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "1d0c4d9d7f9599f6e12",
+      "logical_net": "BUCK_L2",
+      "physical_net": "BUCK_L2",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "3",
+      "physical_index": 2,
+      "physical_id": "1d0c4d9d7f9599f6e13",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "1d0c4d9d7f9599f6e14",
+      "logical_net": "BUCK_L1",
+      "physical_net": "BUCK_L1",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "1d0c4d9d7f9599f6e15",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "6",
+      "physical_index": 5,
+      "physical_id": "1d0c4d9d7f9599f6e16",
+      "logical_net": "VSYS",
+      "physical_net": "VSYS",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "7",
+      "physical_index": 6,
+      "physical_id": "1d0c4d9d7f9599f6e17",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "8",
+      "physical_index": 7,
+      "physical_id": "1d0c4d9d7f9599f6e18",
+      "logical_net": "BUCK_VINA",
+      "physical_net": "BUCK_VINA",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "11",
+      "physical_index": 8,
+      "physical_id": "1d0c4d9d7f9599f6e19",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "10",
+      "physical_index": 9,
+      "physical_id": "1d0c4d9d7f9599f6e20",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U8",
+      "pin": "9",
+      "physical_index": 10,
+      "physical_id": "1d0c4d9d7f9599f6e21",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "1",
+      "physical_index": 0,
+      "physical_id": "d13527fc0d9adf57e7",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "d13527fc0d9adf57e8",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "3",
+      "physical_index": 2,
+      "physical_id": "d13527fc0d9adf57e9",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "4",
+      "physical_index": 3,
+      "physical_id": "d13527fc0d9adf57e10",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "d13527fc0d9adf57e11",
+      "logical_net": "USB_VBUS_RAW",
+      "physical_net": "USB_VBUS_RAW",
+      "pass": true
+    },
+    {
+      "ref": "U9",
+      "pin": "6",
+      "physical_index": 5,
+      "physical_id": "d13527fc0d9adf57e12",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "C9",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "b46eeceb5cb4882ee15",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C9",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "b46eeceb5cb4882ee16",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "C21",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "8c632d4eff1ae74be14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C21",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "8c632d4eff1ae74be15",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "C22",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "ccf8993d9c6fdf97e14",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "C22",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "ccf8993d9c6fdf97e15",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "J5",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "492d3a044e1baca8e7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J5",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "492d3a044e1baca8e8",
+      "logical_net": "KEY_LEFT",
+      "physical_net": "KEY_LEFT",
+      "pass": true
+    },
+    {
+      "ref": "J6",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "de867db6b9548e6ae7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J6",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "de867db6b9548e6ae8",
+      "logical_net": "KEY_RIGHT",
+      "physical_net": "KEY_RIGHT",
+      "pass": true
+    },
+    {
+      "ref": "J7",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "9c65bf8c20ab0b1fe7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J7",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "9c65bf8c20ab0b1fe8",
+      "logical_net": "KEY_VOICE",
+      "physical_net": "KEY_VOICE",
+      "pass": true
+    },
+    {
+      "ref": "J8",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "59c4c8d5fc8a1f63e7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "J8",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "59c4c8d5fc8a1f63e8",
+      "logical_net": "KEY_DRAW",
+      "physical_net": "KEY_DRAW",
+      "pass": true
+    },
+    {
+      "ref": "R15",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "a84fe3fa691f8733e7",
+      "logical_net": "USB_D_MINUS_MCU",
+      "physical_net": "USB_D_MINUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "R15",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "a84fe3fa691f8733e8",
+      "logical_net": "USB_D_MINUS",
+      "physical_net": "USB_D_MINUS",
+      "pass": true
+    },
+    {
+      "ref": "R16",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "694b308eeb920565e7",
+      "logical_net": "USB_D_PLUS_MCU",
+      "physical_net": "USB_D_PLUS_MCU",
+      "pass": true
+    },
+    {
+      "ref": "R16",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "694b308eeb920565e8",
+      "logical_net": "USB_D_PLUS",
+      "physical_net": "USB_D_PLUS",
+      "pass": true
+    },
+    {
+      "ref": "R17",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "cbe238b4d88b2a47e7",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "R17",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "cbe238b4d88b2a47e8",
+      "logical_net": "VBUS_FUSED",
+      "physical_net": "VBUS_FUSED",
+      "pass": true
+    },
+    {
+      "ref": "R18",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "9c02aa8868a8eca6e7",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "R18",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "9c02aa8868a8eca6e8",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "R19",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "6ddc50cc9e4e48d9e7",
+      "logical_net": "USB_VBUS_PRESENT",
+      "physical_net": "USB_VBUS_PRESENT",
+      "pass": true
+    },
+    {
+      "ref": "R19",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "6ddc50cc9e4e48d9e8",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "3",
+      "physical_index": 0,
+      "physical_id": "aea4981e45ab5dfce7",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "2",
+      "physical_index": 1,
+      "physical_id": "aea4981e45ab5dfce8",
+      "logical_net": "GND",
+      "physical_net": "GND",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "1",
+      "physical_index": 2,
+      "physical_id": "aea4981e45ab5dfce9",
+      "logical_net": "USB_VBUS_PRESENT",
+      "physical_net": "USB_VBUS_PRESENT",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "6",
+      "physical_index": 3,
+      "physical_id": "aea4981e45ab5dfce10",
+      "logical_net": "3V3",
+      "physical_net": "3V3",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "5",
+      "physical_index": 4,
+      "physical_id": "aea4981e45ab5dfce11",
+      "logical_net": "USB_VBUS_SENSE",
+      "physical_net": "USB_VBUS_SENSE",
+      "pass": true
+    },
+    {
+      "ref": "U10",
+      "pin": "4",
+      "physical_index": 5,
+      "physical_id": "aea4981e45ab5dfce12",
+      "logical_net": "",
+      "physical_net": "",
+      "pass": true
+    },
+    {
+      "ref": "R20",
+      "pin": "2",
+      "physical_index": 0,
+      "physical_id": "57583b32cfb4a2b8e7",
+      "logical_net": "AMP_SD",
+      "physical_net": "AMP_SD",
+      "pass": true
+    },
+    {
+      "ref": "R20",
+      "pin": "1",
+      "physical_index": 1,
+      "physical_id": "57583b32cfb4a2b8e8",
+      "logical_net": "AMP_EN",
+      "physical_net": "AMP_EN",
+      "pass": true
+    }
+  ],
+  "duplicate_groups": {
+    "U1.41": 9,
+    "U3.3": 4
+  },
+  "negative_test": {
+    "modified_only_in_memory": true,
+    "first_of_nine_U1_41_pads_wrong_net_detected": true,
+    "failures": [
+      {
+        "ref": "U1",
+        "pin": "41",
+        "physical_index": 40,
+        "physical_id": "3b72e31b5ca7ca9ee94",
+        "logical_net": "GND",
+        "physical_net": "INJECTED_WRONG_NET_FOR_NEGATIVE_TEST",
+        "pass": false
+      }
+    ]
+  },
+  "paused_external_refs": [
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4"
+  ],
+  "source_sha256": {
+    "snapshots/r5-r8-final-reopened.json": "be965554b7c19cda2ee32e1e0d20970b5e32c3ba6ec109ee8a8218c4ac8b758a",
+    "snapshots/main-r7-r8b-final-reopened.json": "c969cdd3e393ad8bf2b143095e3beefc3cfe4964ac5e1dcbb7096db6b35d38d9"
+  },
+  "scope": "Each physical pad checked against schematic logical net. Geometric connectivity remains separately audited."
+}

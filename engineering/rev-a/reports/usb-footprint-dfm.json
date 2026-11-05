@@ -1,0 +1,10 @@
+{
+  "source": "KiCad 10.0.6 official GCT USB4105 footprint",
+  "manufacturer_drawing": "https://gct.co/files/drawings/usb4105.pdf",
+  "variant": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_GroundCornerDFM",
+  "change": "Only peg-facing corners of duplicated GND pads A1/B12/A12/B1 receive a 0.48-width chamfer. NPTH and pad centers, pad size, signal and VBUS lands unchanged.",
+  "reason": "Maintain project 0.25 mm drill-to-copper clearance; no DRC exclusions or relaxed clearances.",
+  "affected_pad_nominal_area_mm2": 0.69,
+  "maximum_removed_triangle_mm2": 0.041471999999999995,
+  "qualification": "Native DRC to be rerun; solder joint assembly validation requires prototype."
+}

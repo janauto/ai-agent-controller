@@ -1,0 +1,1 @@
+const tab=await eda.dmt_EditorControl.openDocument('0133d0f8cb5cbe71'); if(!tab)throw Error('No tab');await eda.dmt_EditorControl.activateDocument(tab);return {identity:await eda.dmt_SelectControl.getCurrentDocumentInfo(),tab};

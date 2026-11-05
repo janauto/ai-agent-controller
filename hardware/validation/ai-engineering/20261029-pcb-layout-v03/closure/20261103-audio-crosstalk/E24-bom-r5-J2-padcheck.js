@@ -1,0 +1,1 @@
+return {r9:await eda.pcb_PrimitiveComponent.getAllPinsByPrimitiveId('417519126d5a3bbf'),j2:await eda.pcb_PrimitiveComponent.getAllPinsByPrimitiveId('1c5d262786e9ffd5'),source:await eda.sys_FileManager.getDocumentSource()};

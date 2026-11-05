@@ -1,0 +1,1 @@
+const uuid=await eda.lib_Device.copy('77b91314289740e28c9c1ea8bf0a43c9','97be4eb72ce146b1b2c83b2b56b91851','97be4eb72ce146b1b2c83b2b56b91851',[],'PACK_V03_R8_TPS3808G01_CT20MS');return {uuid,lib:'97be4eb72ce146b1b2c83b2b56b91851'};

@@ -1,0 +1,82 @@
+{
+  "hardware/src/data.js": {
+    "sha256": "25ff85277b13f977296e93b12722c2c1e9a9b5a52e94d8c658c334cee7bbb781",
+    "bytes": 25252
+  },
+  "prototype/build.mjs": {
+    "sha256": "755aea6c24bb535395256332cf34e90fb7f0db1885fe4a5fef7dfd8fc41af922",
+    "bytes": 951
+  },
+  "prototype/package-lock.json": {
+    "sha256": "16f737fb3e82786a4ea19c23938a18dd0ba180673c2b11e2990babc722c32637",
+    "bytes": 14825
+  },
+  "prototype/package.json": {
+    "sha256": "61086a31738f6a988deb2eb0adb27010f30c39767eae18df899a92e3e6cc6743",
+    "bytes": 1120
+  },
+  "prototype/scripts/verify-model.mjs": {
+    "sha256": "f965af3cd07887b1a9f5eaa5c51b4aa3f5d0aa62208a3ccec65c56a1af4a960d",
+    "bytes": 9354
+  },
+  "prototype/scripts/verify-stack.mjs": {
+    "sha256": "5df98097973f8ee03d09dfac15f5e24e7c0dc0f19a4c4e948091b7c6dfb75fd8",
+    "bytes": 17445
+  },
+  "prototype/src/angular-product.js": {
+    "sha256": "06de2e54bac0eaaba8675a2a36aab7482ad80d0187dc571643d5e1070f6e8af7",
+    "bytes": 14572
+  },
+  "prototype/src/demo.js": {
+    "sha256": "526c3c10eaf0a43a6204a218341bebd5dd9c46bae80197906b528a43fc255b23",
+    "bytes": 2240
+  },
+  "prototype/src/ergonomic-product.js": {
+    "sha256": "82c77726ca758cbb2d2e7d249ac2d291c401c2396a527dfd791a178bbb4ef783",
+    "bytes": 17990
+  },
+  "prototype/src/hand.js": {
+    "sha256": "d5fc1407722d586b22d8b116940738e0901e0700d822fcf30c85d646cf698d84",
+    "bytes": 24567
+  },
+  "prototype/src/internal-stack.js": {
+    "sha256": "29642463ffe54df34df16b5ab45bc775a9987145d4a549e51a379c0190bdf3ed",
+    "bytes": 32261
+  },
+  "prototype/src/main.js": {
+    "sha256": "8722091ae5aec824c34d7a1f56e09539a5c9d778ff8d129fcb9d9b3275a1277b",
+    "bytes": 38718
+  },
+  "prototype/src/product.js": {
+    "sha256": "23c017e38238283422e9cd3ca62606aeba31a0db09479b3b0c83636726c25233",
+    "bytes": 19742
+  },
+  "prototype/src/reference-product.js": {
+    "sha256": "215d6a7dac90f193fedf4eefadeb48c83ae8cdcff8c0a3eb6e49bfbbce2d90f9",
+    "bytes": 26833
+  },
+  "prototype/src/six-view-board.js": {
+    "sha256": "5d8513f854870718e2d09af08251eae917fdf0dc5ce13e3c937c2e33c599cfc0",
+    "bytes": 12609
+  },
+  "prototype/src/style.css": {
+    "sha256": "b24672410e08fae7c31f58f1288e535406964cd304c60aecab929dcd15899b5c",
+    "bytes": 29876
+  },
+  "prototype/src/template.html": {
+    "sha256": "ffcec96733c11be55679b8d8ca4bbcb7795c1272b446c253ff115b4401aaaea6",
+    "bytes": 16888
+  },
+  "prototype/src/variant-preview.js": {
+    "sha256": "86f3591c1fbf6bcdb0031c53971ead5dcc0b14dd8a9fcf70b24116ed9a01aac3",
+    "bytes": 7535
+  },
+  "prototype/src/variants.js": {
+    "sha256": "b66696eb07e52b5deb54855eb116f42e4b666d5c6f1885681ed209a5e61ff8a9",
+    "bytes": 706
+  },
+  "reference/selected-ID01-six-views.png": {
+    "sha256": "e96fefb0e760a480fffce59870bf0b17ef144a2e827cee1d1376fcb4ea91af3f",
+    "bytes": 1876368
+  }
+}

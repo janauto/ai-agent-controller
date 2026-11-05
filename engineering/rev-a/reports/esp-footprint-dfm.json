@@ -1,0 +1,9 @@
+{
+  "source": "KiCad 10.0.6 official ESP32-S3-WROOM-1U footprint",
+  "source_sha256": "df15405c34139c9da4f5e42d1f365db450ecb42e44192a38e85e1a3fba2d18d2",
+  "variant": "ESP32-S3-WROOM-1U_ThermalVia03.kicad_mod",
+  "variant_sha256": "0ca5917778f0ce165cd3c396d8fe1140a98fd8d604abca3c5cc2da3b531b5d0d",
+  "change": "12 plated thermal drills enlarged from 0.20 to 0.30 mm. Pad centers and 0.60 mm copper land diameters unchanged. Annular ring is 0.15 mm. Module external lands and paste windows unchanged.",
+  "reason": "Use the project 0.30 mm minimum drill without relaxing DRC.",
+  "qualification": "Engineering DFM derivative. Via tenting/plugging, solder wicking and voiding require assembler review and prototype verification."
+}

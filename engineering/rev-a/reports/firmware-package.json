@@ -1,0 +1,8 @@
+{
+  "status": "PACKAGE_HASH_AND_ZIP_READBACK_PASS",
+  "directory": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/firmware/dist/aikey-rev-a-212acc181d57",
+  "zip": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/firmware/dist/aikey-rev-a-212acc181d57.zip",
+  "zip_sha256": "96a5e27a2e9c1adf44461169615813e76645d5815f8dccfe5ed4065c6ace91a1",
+  "elf_sha256": "212acc181d576f9ef0fe090d9a1432354f71b559db36fa9aa58fc07b81a784d4",
+  "physical_flash_executed": false
+}

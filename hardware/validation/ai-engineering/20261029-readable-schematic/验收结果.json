@@ -1,0 +1,15 @@
+{
+  "devices": 56,
+  "pins": 244,
+  "pin_net_map_unchanged": true,
+  "device_properties_unchanged": true,
+  "drc_passed": true,
+  "drc_findings": 0,
+  "frames": 8,
+  "text_objects": 12,
+  "sheet_mm": [
+    560,
+    520
+  ],
+  "verified_after_browser_reload": true
+}

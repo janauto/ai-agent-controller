@@ -1,0 +1,33 @@
+{
+  "status": "REGISTER_CALCULATIONS_AND_NATIVE_TESTS_PASS_PHYSICAL_CALIBRATION_PENDING",
+  "device": "C10-100 with DRV2605L",
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+    "https://www.precisionmicrodrives.com/datasheets/C10-100%20-%20datasheet-006.pdf",
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf"
+  ],
+  "inputs": {
+    "rated_rms_v": 2,
+    "max_operating_rms_v": 2.05,
+    "resonance_hz": 175,
+    "sample_s": 0.0003
+  },
+  "registers": {
+    "rated": 83,
+    "clamp": 136,
+    "drive_time": 23,
+    "library": 6,
+    "cal_time": 3
+  },
+  "computed": {
+    "rated_rms_v": 1.9890351155731392,
+    "clamp_peak_v": 2.88592,
+    "initial_half_period_ms": 2.8000000000000003
+  },
+  "limits": [
+    "Motor startup, actual voltage, mechanical calibration, braking residual and audible noise require the assembled prototype.",
+    "Calibration executes only after 1 s without raw voice/side key inhibition; interrupted or failed calibration never reports ready.",
+    "Gauge uses factory battery model; battery-specific SOC and temperature compensation await the selected cell supplier.",
+    "Native tests execute real driver state machine against a fake I2C register bus, not a simulated motor."
+  ]
+}

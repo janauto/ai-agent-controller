@@ -1,0 +1,1669 @@
+{
+  "scope": "Native pin/net/footprint identity and frozen-checkpoint delta only; not physical continuity or full electrical acceptance",
+  "inputs": {
+    "evidence/current-main.epro2": "754996f013cfb7e034d43c2fae48e0218eaf295e6d925bfe7ad7c4434e58e0a4",
+    "evidence/current-P2.epro2": "646de9e526e048b756f76c9ce9c126b36f7259ac4c672f2557effd73c266c0f1",
+    "evidence/current-P1.epro2": "e2b855cad3ae1b97611abbf961eeb67bcd9be9d010e03f0696100a848a325d66",
+    "evidence/current-schematic.enet": "2af5b1fdb9bbf76a822c516ddd521c41a639bde75de72239c21456d94708a6f2"
+  },
+  "schematic_component_count": 73,
+  "main_component_count": 65,
+  "excluded_schematic_refs": [
+    "J10",
+    "J11",
+    "J12",
+    "J9",
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4"
+  ],
+  "physical_pad_nets_checked": 269,
+  "logical_pin_groups": 258,
+  "parity_differences": [
+    {
+      "ref": "R17",
+      "issue": "footprint uuid mismatch",
+      "pcb": "cbc2853ae7812d3d",
+      "schematic": "8daf9ebbd141117f",
+      "geometry_and_pad_properties_equal": true,
+      "disposition": "namespace alias only"
+    },
+    {
+      "ref": "R18",
+      "issue": "footprint uuid mismatch",
+      "pcb": "cbc2853ae7812d3d",
+      "schematic": "8daf9ebbd141117f",
+      "geometry_and_pad_properties_equal": true,
+      "disposition": "namespace alias only"
+    }
+  ],
+  "checkpoint_delta": [],
+  "schematic_checkpoint_delta": [
+    {
+      "page": "84f6d612d3f054de",
+      "effective_changes": []
+    },
+    {
+      "page": "502319e8b5256f52",
+      "effective_changes": []
+    }
+  ],
+  "network_parity_pass": true,
+  "footprint_identity_pass": false,
+  "footprint_geometry_parity_pass": true,
+  "record_counts": {
+    "DOCHEAD": 1,
+    "PRIMITIVE": 76,
+    "CANVAS": 1,
+    "LAYER": 262,
+    "LAYER_PHYS": 13,
+    "ACTIVE_LAYER": 1,
+    "RULE_TEMPLATE": 1,
+    "RULE": 17,
+    "SILK_OPTS": 2,
+    "D3_ATTRIBUTE": 1,
+    "PREFERENCE": 1,
+    "PANELIZE": 1,
+    "NET": 41,
+    "PAD_NET": 378,
+    "COMPONENT": 65,
+    "ATTR": 195,
+    "ELE_PLACEHOLDER": 179,
+    "RULE_SELECTOR": 38,
+    "POLY": 1,
+    "PAD": 3,
+    "REGION": 12,
+    "LINE": 917,
+    "VIA": 170,
+    "POUR": 2,
+    "POURED": 2,
+    "META": 1
+  },
+  "tracks": {
+    "GND": {
+      "segments": 135,
+      "length_mm": 194.89621045779447,
+      "widths_mm": [
+        0.16,
+        0.2,
+        0.249999,
+        0.299999,
+        0.399999,
+        0.499999,
+        0.599999
+      ]
+    },
+    "3V3": {
+      "segments": 94,
+      "length_mm": 150.56981902209992,
+      "widths_mm": [
+        0.16,
+        0.2,
+        0.299999,
+        0.399999,
+        0.499999,
+        0.599999
+      ]
+    },
+    "VSYS": {
+      "segments": 44,
+      "length_mm": 55.07043960560484,
+      "widths_mm": [
+        0.16,
+        0.2,
+        0.299999,
+        0.399999,
+        0.499999
+      ]
+    },
+    "USB_VBUS_RAW": {
+      "segments": 14,
+      "length_mm": 11.599604792067169,
+      "widths_mm": [
+        0.249999,
+        0.399999,
+        0.499999
+      ]
+    },
+    "VBUS_FUSED": {
+      "segments": 14,
+      "length_mm": 60.280759404688666,
+      "widths_mm": [
+        0.16,
+        0.399999,
+        0.499999
+      ]
+    },
+    "USB_D_PLUS": {
+      "segments": 23,
+      "length_mm": 84.8600004258046,
+      "widths_mm": [
+        0.2,
+        0.299999
+      ]
+    },
+    "USB_D_MINUS": {
+      "segments": 21,
+      "length_mm": 84.86033671953788,
+      "widths_mm": [
+        0.2,
+        0.299999
+      ]
+    },
+    "USB_D_MINUS_MCU": {
+      "segments": 3,
+      "length_mm": 3.2117545131800083,
+      "widths_mm": [
+        0.2
+      ]
+    },
+    "USB_D_PLUS_MCU": {
+      "segments": 5,
+      "length_mm": 3.2117546197620217,
+      "widths_mm": [
+        0.2
+      ]
+    },
+    "USB_CC1": {
+      "segments": 11,
+      "length_mm": 5.751399312934794,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "USB_CC2": {
+      "segments": 8,
+      "length_mm": 2.5899493937621796,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "VBAT": {
+      "segments": 18,
+      "length_mm": 13.42592598414984,
+      "widths_mm": [
+        0.16,
+        0.499999
+      ]
+    },
+    "BUCK_L1": {
+      "segments": 3,
+      "length_mm": 4.6836971931160685,
+      "widths_mm": [
+        0.16,
+        0.599999
+      ]
+    },
+    "BUCK_L2": {
+      "segments": 3,
+      "length_mm": 4.6836989891689615,
+      "widths_mm": [
+        0.16,
+        0.599999
+      ]
+    },
+    "PA_GAIN": {
+      "segments": 3,
+      "length_mm": 3.2834984985122517,
+      "widths_mm": [
+        0.16,
+        0.249999
+      ]
+    },
+    "AMP_SD": {
+      "segments": 3,
+      "length_mm": 4.151537659626807,
+      "widths_mm": [
+        0.16,
+        0.249999
+      ]
+    },
+    "BUCK_VINA": {
+      "segments": 6,
+      "length_mm": 7.621324985132398,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "HAP_REG": {
+      "segments": 2,
+      "length_mm": 2.541412192637639,
+      "widths_mm": [
+        0.2
+      ]
+    },
+    "MOTOR_OUT_P": {
+      "segments": 6,
+      "length_mm": 32.19068835357838,
+      "widths_mm": [
+        0.16,
+        0.399999
+      ]
+    },
+    "MOTOR_OUT_N": {
+      "segments": 6,
+      "length_mm": 33.02812205788641,
+      "widths_mm": [
+        0.16,
+        0.399999
+      ]
+    },
+    "SPK_OUT_P": {
+      "segments": 12,
+      "length_mm": 16.798273105485826,
+      "widths_mm": [
+        0.399999
+      ]
+    },
+    "SPK_OUT_N": {
+      "segments": 14,
+      "length_mm": 17.969597238507234,
+      "widths_mm": [
+        0.249999
+      ]
+    },
+    "I2C_SDA": {
+      "segments": 37,
+      "length_mm": 68.22640606859758,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "I2C_SCL": {
+      "segments": 73,
+      "length_mm": 73.63523119833803,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "BAT_NTC": {
+      "segments": 13,
+      "length_mm": 14.135537475137896,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "BOOT_N": {
+      "segments": 18,
+      "length_mm": 36.752186030418564,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "MIC_DOUT": {
+      "segments": 11,
+      "length_mm": 27.91837907401458,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "USB_VBUS_SENSE": {
+      "segments": 14,
+      "length_mm": 18.633809780609567,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "KEY_DRAW": {
+      "segments": 12,
+      "length_mm": 79.61173260294126,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "IMU_INT": {
+      "segments": 30,
+      "length_mm": 46.23578545622448,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "CHG_INT": {
+      "segments": 20,
+      "length_mm": 37.30665250345695,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "KEY_LEFT": {
+      "segments": 7,
+      "length_mm": 14.016959068517705,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "KEY_RIGHT": {
+      "segments": 12,
+      "length_mm": 19.99304767372867,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "KEY_VOICE": {
+      "segments": 17,
+      "length_mm": 31.640716334987136,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "SPK_DIN": {
+      "segments": 41,
+      "length_mm": 67.46835626895756,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "I2S_BCLK": {
+      "segments": 35,
+      "length_mm": 74.8937615015557,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "USB_VBUS_PRESENT": {
+      "segments": 41,
+      "length_mm": 81.52127304706937,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "I2S_WS": {
+      "segments": 18,
+      "length_mm": 84.6552352520383,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "AMP_EN": {
+      "segments": 42,
+      "length_mm": 82.36356327982344,
+      "widths_mm": [
+        0.16
+      ]
+    },
+    "MCU_EN": {
+      "segments": 28,
+      "length_mm": 68.41050606608748,
+      "widths_mm": [
+        0.16
+      ]
+    }
+  },
+  "regions": [
+    {
+      "id": "52607b6ddcb88c88",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 12,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COMPONENT",
+          "COPPER",
+          "FILL",
+          "PLANE"
+        ],
+        "path": [
+          [
+            "CIRCLE",
+            196.8504,
+            570.8661,
+            98.4252
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "b4619ff2a3a83ad8",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 12,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COMPONENT",
+          "COPPER",
+          "FILL",
+          "PLANE"
+        ],
+        "path": [
+          [
+            "CIRCLE",
+            748.0315,
+            570.8661,
+            98.4252
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "a35050fe759d3502",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 12,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COMPONENT",
+          "COPPER",
+          "FILL",
+          "PLANE"
+        ],
+        "path": [
+          [
+            "CIRCLE",
+            472.4409,
+            2854.3307,
+            98.4252
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "938d4c171e502be4",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 2,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COPPER",
+          "FILL"
+        ],
+        "path": [
+          [
+            145.6693,
+            1948.8189,
+            "L",
+            248.0315,
+            1948.8189,
+            248.0315,
+            1830.7087,
+            145.6693,
+            1830.7087,
+            145.6693,
+            1948.8189
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "f3dc407d03d420e7",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 2,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COPPER",
+          "FILL"
+        ],
+        "path": [
+          [
+            145.6693,
+            2145.6693,
+            "L",
+            248.0315,
+            2145.6693,
+            248.0315,
+            2027.5591,
+            145.6693,
+            2027.5591,
+            145.6693,
+            2145.6693
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "7ca496c5e80ae55f",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 2,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COPPER",
+          "FILL"
+        ],
+        "path": [
+          [
+            421.2598,
+            1948.8189,
+            "L",
+            523.622,
+            1948.8189,
+            523.622,
+            1830.7087,
+            421.2598,
+            1830.7087,
+            421.2598,
+            1948.8189
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "d9858f8d33845623",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 2,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COPPER",
+          "FILL"
+        ],
+        "path": [
+          [
+            421.2598,
+            2145.6693,
+            "L",
+            523.622,
+            2145.6693,
+            523.622,
+            2027.5591,
+            421.2598,
+            2027.5591,
+            421.2598,
+            2145.6693
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "785a74e03a626c55",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 2,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COPPER",
+          "FILL"
+        ],
+        "path": [
+          [
+            696.8504,
+            1948.8189,
+            "L",
+            799.2126,
+            1948.8189,
+            799.2126,
+            1830.7087,
+            696.8504,
+            1830.7087,
+            696.8504,
+            1948.8189
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "73e3fc2057f68471",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 2,
+        "width": 0.2,
+        "prohibitType": [
+          "TRACK",
+          "COPPER",
+          "FILL"
+        ],
+        "path": [
+          [
+            696.8504,
+            2145.6693,
+            "L",
+            799.2126,
+            2145.6693,
+            799.2126,
+            2027.5591,
+            696.8504,
+            2027.5591,
+            696.8504,
+            2145.6693
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "8646dfeba101528b",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 1,
+        "width": 0.2,
+        "prohibitType": [
+          "COPPER"
+        ],
+        "path": [
+          [
+            512.5984,
+            2460.6299,
+            "L",
+            512.5984,
+            2578.7402,
+            557.874,
+            2578.7402,
+            557.874,
+            2460.6299,
+            512.5984,
+            2460.6299
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "8a3f5148a301eea9",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 1,
+        "width": 0.2,
+        "prohibitType": [
+          "COPPER"
+        ],
+        "path": [
+          [
+            623.2283,
+            2460.6299,
+            "L",
+            623.2283,
+            2578.7402,
+            668.5039,
+            2578.7402,
+            668.5039,
+            2460.6299,
+            623.2283,
+            2460.6299
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    },
+    {
+      "id": "712efdeea13c0b23",
+      "body": {
+        "partitionId": "",
+        "groupId": 0,
+        "layerId": 2,
+        "width": 0.2,
+        "prohibitType": [
+          "COPPER"
+        ],
+        "path": [
+          [
+            230.315,
+            2212.5984,
+            "L",
+            230.315,
+            2220.4724,
+            242.126,
+            2220.4724,
+            242.126,
+            2212.5984,
+            230.315,
+            2212.5984
+          ]
+        ],
+        "locked": true,
+        "name": "PROHIBIT",
+        "regionType": "PROHIBIT"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "[\"RULE\",\"SAFE\",\"copperThickness1oz\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "isForAll": "ALL",
+          "safeSpacing": [
+            {
+              "layerId": 1,
+              "isOpen": true,
+              "content": [
+                [
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10
+                ],
+                [
+                  11.811,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  10,
+                  6
+                ],
+                [
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  10,
+                  11.811,
+                  6
+                ],
+                [
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  10,
+                  6,
+                  6,
+                  6
+                ],
+                [
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811
+                ],
+                [
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  10,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929
+                ]
+              ],
+              "columnNames": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"SAFE\",\"copperThickness2oz\"]",
+      "body": {
+        "ruleState": "NORMAL",
+        "ruleContext": {
+          "unit": "mm",
+          "isForAll": "ALL",
+          "safeSpacing": [
+            {
+              "layerId": 1,
+              "isOpen": true,
+              "content": [
+                [
+                  7.9921
+                ],
+                [
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10
+                ],
+                [
+                  11.811,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  10,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  10,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  10,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  10,
+                  11.811,
+                  11.811,
+                  11.811
+                ],
+                [
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  10,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929
+                ]
+              ],
+              "columnNames": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"OTHER\",\"otherClearance\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "deviceClearance": 0,
+          "thru2SmdClearance": 0,
+          "holeClearance": 11.811
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"CREEPAGE\",\"creepage\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "creepageDistance": 0,
+          "ignoreLayer": true
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"TRACK\",\"copperThickness1oz\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "track": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "stroMin": 5.9843,
+                "stroDef": 6.2992,
+                "stroMax": 100
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"TRACK\",\"copperThickness2oz\"]",
+      "body": {
+        "ruleState": "NORMAL",
+        "ruleContext": {
+          "unit": "mm",
+          "track": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "stroMin": 7.9921,
+                "stroDef": 10,
+                "stroMax": 100
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"NET_LENGTH\",\"netLength\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "netLenMin": 0,
+          "netLenMax": 0
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"NET_LENGTH_TOLERANCE\",\"netLengthTolerance\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "netLengthTolerance": 1000
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"DIFFER_ENTAIL\",\"differentialPair\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "stroWidth": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "stroMin": 5,
+                "stroMax": 100,
+                "stroDef": 10
+              }
+            ]
+          },
+          "spacing": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "spacMin": 6,
+                "spacDef": 6
+              }
+            ]
+          },
+          "differPairLenTolerMax": 10,
+          "toleranceUnit": "mm"
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"BLIND\",\"blindVia\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "blinds": {
+            "content": []
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"RADIUS\",\"viaSize\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "minRadius": 9.8425,
+          "defRadius": 11.811,
+          "maxRadius": 196.8504,
+          "minInner": 5.9055,
+          "defInner": 5.9055,
+          "maxInner": 124.0157
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"PLANE\",\"innerPlane\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "mulPad": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIVERGENCE",
+                "spoSpac": 10,
+                "spoWidth": 10,
+                "spoAng": 90
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"COPPER\",\"copperRegion\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "sglPad": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIVERGENCE",
+                "spoSpac": 10,
+                "spoWidth": 10,
+                "spoAng": 90
+              }
+            ]
+          },
+          "mulPad": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIVERGENCE",
+                "spoSpac": 10,
+                "spoWidth": 10,
+                "spoAng": 90
+              }
+            ]
+          },
+          "track": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIRECT"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"PASTE\",\"pasteMaskExpansion\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "padTopExpan": 0,
+          "padBotExpan": 0,
+          "testPointTopExpan": -1000,
+          "testPointBotExpan": -1000
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"SOLDER\",\"solderMaskExpansion\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "padTopExpan": 2,
+          "padBotExpan": 2,
+          "viaTopExpan": -1000,
+          "viaBotExpan": -1000,
+          "testPointTopExpan": 2,
+          "testPointBotExpan": 2
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"AUTO_ROUTER\",\"Common\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "routingCorner": "L45",
+          "isKeep": 1,
+          "viaQuantity": "LESS",
+          "routingEffectPriority": "COMPLETION_FIRST",
+          "layers": [
+            1,
+            2,
+            12
+          ],
+          "ignoreNets": []
+        }
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"DIFF_PAIR\",\"USB2_FS\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"USB_VBUS_RAW\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"VBUS_FUSED\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"VBAT\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"VSYS\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"3V3\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET_CLASS\",\"电源网络\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"I2S_BCLK\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"I2S_WS\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET_CLASS\",\"音频时钟\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"SPK_OUT_P\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"SPK_OUT_N\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"MOTOR_OUT_P\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"MOTOR_OUT_N\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET_CLASS\",\"桥接负载\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE\",\"HEIGHT\",\"height\"]",
+      "body": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "maxHeight": 0
+        }
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"GND\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"HAP_REG\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"MCU_EN\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"BUCK_VINA\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"USB_CC2\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"USB_D_PLUS\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"USB_D_MINUS\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"USB_CC1\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"BAT_NTC\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"BUCK_L1\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"BUCK_L2\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"I2C_SDA\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"I2C_SCL\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"MIC_DOUT\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"CHG_INT\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"PA_GAIN\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"KEY_LEFT\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"KEY_RIGHT\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"KEY_VOICE\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"KEY_DRAW\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"BOOT_N\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"SPK_DIN\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    },
+    {
+      "id": "[\"RULE_SELECTOR\",[\"NET\",\"IMU_INT\"]]",
+      "body": {
+        "ruleOrder": 4,
+        "ruleKeyValue": {},
+        "copperValue": {},
+        "innerPlaneValue": {},
+        "parent": null
+      }
+    }
+  ]
+}

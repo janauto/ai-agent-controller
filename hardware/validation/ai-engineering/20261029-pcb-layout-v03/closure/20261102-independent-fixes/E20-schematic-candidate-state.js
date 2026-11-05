@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');const renamed=await eda.dmt_Schematic.modifySchematicName('fe1502894b1a6ebf','02原理图-E20-零警告-待总验收');return{renamed,schematics:await eda.dmt_Schematic.getAllSchematicsInfo(),opened:await eda.dmt_EditorControl.openDocument('fee77b071a08564b')};

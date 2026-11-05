@@ -1,0 +1,73 @@
+{
+  "repository": "https://github.com/aklofas/kicad-happy",
+  "commit": "2fd9aa0fe2d620f36627d9221e8b1393987ae38e",
+  "version": "2.3.2",
+  "skills": [
+    {
+      "skill": "bom",
+      "files": 9,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/bom"
+    },
+    {
+      "skill": "datasheets",
+      "files": 60,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/datasheets"
+    },
+    {
+      "skill": "digikey",
+      "files": 3,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/digikey"
+    },
+    {
+      "skill": "element14",
+      "files": 3,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/element14"
+    },
+    {
+      "skill": "emc",
+      "files": 9,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/emc"
+    },
+    {
+      "skill": "jlcpcb",
+      "files": 1,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/jlcpcb"
+    },
+    {
+      "skill": "kicad",
+      "files": 82,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/kicad"
+    },
+    {
+      "skill": "lcsc",
+      "files": 5,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/lcsc"
+    },
+    {
+      "skill": "mouser",
+      "files": 3,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/mouser"
+    },
+    {
+      "skill": "pcbway",
+      "files": 1,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/pcbway"
+    },
+    {
+      "skill": "spice",
+      "files": 13,
+      "mismatches": [],
+      "path": "/Users/linxiansheng/.codex/skills/spice"
+    }
+  ]
+}

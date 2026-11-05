@@ -1,0 +1,300 @@
+{
+  "00-baseline.epro2": {
+    "bytes": 404432,
+    "sha256": "3f8b3fe0697030723a1aa27e0d356eaee8d263a04e56fed27f32b1278163efdc"
+  },
+  "01-placement.epro2": {
+    "bytes": 631848,
+    "sha256": "f49749987f51acc5b747f900862edfea0a390bd1dd72307caa9c0a80351ebc79"
+  },
+  "03-two-layer-1.2mm.epro2": {
+    "bytes": 763158,
+    "sha256": "77878e6f246587a758a367cc61190c50736b4ae75760355ea60f3ec17d0b5e19"
+  },
+  "04-before-erc-batch.epro2": {
+    "bytes": 772323,
+    "sha256": "ceb42fc7036d2cf570387b96ce414ac689c3e0ae0a4cb3347e7f95898e1daef5"
+  },
+  "05-PACK_V03_2L_R4-WIP.epro2": {
+    "bytes": 809802,
+    "sha256": "36266e3dc49653097d7c1683095fd1488981574a41590ddfd866fe6eb3c456ac"
+  },
+  "06-before-routing.epro2": {
+    "bytes": 864355,
+    "sha256": "4afe34433cc6a14fd3ceda33b58f710a06d1f9ef163d7dfac5b7a9746c6571b2"
+  },
+  "07-before-imu-pour.epro2": {
+    "bytes": 868634,
+    "sha256": "1ae31e201049785f7587f0e42eaf4ecd2214a0712c9776f478e61c2292f05f70"
+  },
+  "08-before-control-routing.epro2": {
+    "bytes": 1064505,
+    "sha256": "652a7b4f76c62ae63ea1cc294e1d0a658710cf7fba5f13b6af02275086297aa4"
+  },
+  "09-control-routes.epro2": {
+    "bytes": 1060750,
+    "sha256": "ccd2be0472507436ec42923ab2a91a574dd5abf232eea97af58a812955d26edb"
+  },
+  "10-U8-before-reopen-recovery.epro2": {
+    "bytes": 1061201,
+    "sha256": "7ed4e991541c7b4828e45d2f287b4091ae471422e6117ab030a71a0634dcc8d6"
+  },
+  "11-before-U8-power.epro2": {
+    "bytes": 1060929,
+    "sha256": "18522e41b4879ef6cd941f2571696abae2d5affd5e7a0ac7475903fbe1dca4ac"
+  },
+  "12-U8-power-before-main-ground.epro2": {
+    "bytes": 1062375,
+    "sha256": "64fb8b472fbe89de229c0d2ac17c4bcd242751a061d60325f09bc04df96902a6"
+  },
+  "13-U8-power-bottom-ground.epro2": {
+    "bytes": 1076905,
+    "sha256": "47b36ef444ac6f8bfe1401da5f79ea2d07732a87b823ff0e816fd16e70b6037c"
+  },
+  "14-SKQG-main-keepouts-detour.epro2": {
+    "bytes": 1079006,
+    "sha256": "a7b9cf55a34a6fc40f9034b8298a2227169a527757692055c70a7f71892ab859"
+  },
+  "15-SKQG-footprints-PCB.epro2": {
+    "bytes": 1084737,
+    "sha256": "493f1f2d9b003d90d7f8d988131b9f9517ced68ae256d11bf4138c1cebcb3b4c"
+  },
+  "16-SKQG-schematic-PCB-sync.epro2": {
+    "bytes": 1084867,
+    "sha256": "e711143287e44676c36da7f5ce0da5d2a5dfc2621eb322d293a2db4eaf8f7fd2"
+  },
+  "17-IMU-ground-bridge.epro2": {
+    "bytes": 1085150,
+    "sha256": "2aba36c07c86a9327a745c63079e4f2373f0817f3eeb6dba53555f32c7ee0ccc"
+  },
+  "18-IMU-ground-final.epro2": {
+    "bytes": 1084868,
+    "sha256": "121bfc4b1ada21a3cdb99963cb47ec8be90b611ed7a80f72fa0165381f47f65c"
+  },
+  "19-before-U4-U5-U6-application.epro2": {
+    "bytes": 1092228,
+    "sha256": "9ce025838dbdf24945c58b4733f151802abd97939408cd759cf6f7f17d5639b8"
+  },
+  "20-U4-U5-U6-footprints-PCB.epro2": {
+    "bytes": 1092815,
+    "sha256": "57645f7fa2c70a22c9e39334825f3b391cefb53aae94144075d4a9a2af9b2fa6"
+  },
+  "21-power-footprints-R4-PCB-sync.epro2": {
+    "bytes": 1092899,
+    "sha256": "a45a692c11cb7618f7accbe85331095afbad6f3efb845c8464a30934eaee1dba"
+  },
+  "22-power-footprints-radius-R2.epro2": {
+    "bytes": 1096615,
+    "sha256": "92181fd4b535dbd6281606969268e2613fcaab3665aa67d357a76f3215574ee3"
+  },
+  "23-U5-local-power.epro2": {
+    "bytes": 1097029,
+    "sha256": "8b63b75813b354923a217689bb2689a91014f96b7f28e06e407382f9d92bde6c"
+  },
+  "24-U6-power-first-and-motor.epro2": {
+    "bytes": 1098679,
+    "sha256": "56790729ef06c72e00333aa93a3711826169f72b5c32d6c81bdd664ec8ea32a3"
+  },
+  "25-U4-local-power.epro2": {
+    "bytes": 1101531,
+    "sha256": "df106842a2ca4806399c1c0d6a8b669780638d470f9bff0738b027c38f5bf2e7"
+  },
+  "26-FAILED-VBAT-native-merge.epro2": {
+    "bytes": 1104484,
+    "sha256": "a52507f6eacba702ff5f73a8bfedc08849704a62a755a462d17e0cf1a26c88f7"
+  },
+  "26-VSYS-battery-fixed.epro2": {
+    "bytes": 1103809,
+    "sha256": "c56c012bdac5a550f38e121668f88f2c88ee315e3f0dd57aa2b1a80d5bfa6ad2"
+  },
+  "27-3V3-core-ground-WIP.epro2": {
+    "bytes": 1106944,
+    "sha256": "7bc24ba27d47d37d3559e5fa0f19678f0ddd34255577549f6c7a3b82e6a48e19"
+  },
+  "28-tightened-routing-rules.epro2": {
+    "bytes": 1087071,
+    "sha256": "cbffb183616c1cf8fe6db80cbc0fdf2772984f73b4075ed9ff95865438a1cb1d"
+  },
+  "29-FAILED-speaker-C6-ground-island.epro2": {
+    "bytes": 1089333,
+    "sha256": "bb16478fce8a7fe5e5aedf180a8877c5d3f474cb536ebff052609b6604746d9f"
+  },
+  "29-speaker-and-C6-ground-fixed.epro2": {
+    "bytes": 1089001,
+    "sha256": "703c3fbae0088303194f40484b8cc3f35c3936e5693d15240539ac8962a9d993"
+  },
+  "30-USB-corridor-power-revision.epro2": {
+    "bytes": 1089461,
+    "sha256": "a65b61a9a0635e3a260179720bd0fda0847b859e38c05d29c564c0ad5168524c"
+  },
+  "31-USB-ESD-ground-reconciled.epro2": {
+    "bytes": 1089407,
+    "sha256": "2e0e36cf5a8757d6b5488112a6d992770324d26e9785b82264be6a28f16c99e5"
+  },
+  "32-FAILED-power-ground-islands.epro2": {
+    "bytes": 1090066,
+    "sha256": "24c4f0d5b7e49b78ae98cd70ef0f139eae03a0327291ff374dafe0fe9c193703"
+  },
+  "32-power-ground-repaired-WIP.epro2": {
+    "bytes": 1132917,
+    "sha256": "84788656829d93b1ab69dd0738d7aec86f7458c7b8fd6f328fb4a72bac671e7b"
+  },
+  "33-FAILED-usb-locating-slot-conflict.epro2": {
+    "bytes": 1133894,
+    "sha256": "6071b8d71ae00008842be96f380ba28431cbed86d62a5525bce6d6e6cefcb999"
+  },
+  "33-usb-input-power-repaired-WIP.epro2": {
+    "bytes": 1133527,
+    "sha256": "06d4ac720fbcbe8d656087117f1fd0f28b9966fc35a53fcc7250f6d497cb6b56"
+  },
+  "34-R5-USB-key-harness-schematic-WIP.epro2": {
+    "size": 1384891,
+    "sha256": "2a1bf58dde8abf71407f102238d12560c3948e51beb78457597a7e558f5c097d",
+    "scope": "R5 72-component schematic; PCB remains phase33 WIP; native ERC 0 electrical errors, 18 ATTRMATCHCODE component warnings; no manufacturing release"
+  },
+  "35-FAILED-R5-trial-initial-placement.epro2": {
+    "size": 1724080,
+    "sha256": "96790756f0597748f6052fe9150878133552d89bc21ea16aa6fdce89d2ce9b7f",
+    "scope": "Failure preserved: R5 trial 18 clearance records, main phase33 unchanged; four independent key schematics wired"
+  },
+  "36-R5-trial-clearance-and-key-L-placement-WIP.epro2": {
+    "size": 1797525,
+    "sha256": "24e14ee645f662ad4e4f2c433928959f65dfc73827f6b329ffd0fe4030b56265",
+    "scope": "R5 trial 64 parts, native clearance zero, connections pending; key L 9x6.8mm placed but physical stack still 1.6mm and must be corrected to target 0.8mm; four key schematics complete"
+  },
+  "37-main-USB-routed-WIP.epro2": {
+    "sha256": "016ac078f8db82a19ca8c94adf5fa6afdc14b718fd16c82fdbbe23e4dc74b93b",
+    "bytes": 1717335,
+    "created_utc": "2026-10-30T06:28:30.831785+00:00",
+    "scope": "R5 main: USB routed, control nets not yet complete. Two copper layers. Key boards paused by user."
+  },
+  "38-main-USB-matched-before-electrical-fixes-WIP.epro2": {
+    "sha256": "47848435b5caa130c4d26f102111b9a6644f60029f310a16fe1b284004fde333",
+    "bytes": 1710576,
+    "created_at": "2026-10-30T07:16:57.476630+00:00",
+    "scope": "WIP project export before electrical corrections; main USB matched state, controls autorouter in separate window not completed"
+  },
+  "39-main-r6-amplifier-ECO-WIP.epro2": {
+    "sha256": "bb51a95dc4f724a99164a517fa804068eb7e7a0fcd4188e58394c37810e8c1b2",
+    "bytes": 1846070,
+    "scope": "R6 amplifier ECO WIP, not manufacturing release",
+    "report": "../reports/checkpoint39-export.json"
+  },
+  "40-main-r6-before-assembly-spacing-WIP.epro2": {
+    "sha256": "532709604ea3ff9a96541e3f8b7412c55fa6514ab650b99298de338d1c2eb43f",
+    "bytes": 1851912,
+    "scope": "WIP; 68 connection objects, not manufacturing released",
+    "report": "../reports/checkpoint40-export.json"
+  },
+  "41-main-r7-hand-solder-placement-WIP.epro2": {
+    "bytes": 2178182,
+    "sha256": "2138bb21ae48b41c7e1199f7cc63d85692d64bdf508957db47de7705accca668",
+    "source": "snapshots/main-r7-hand-placement-project-export-r2.json",
+    "state": "R7 manual-solder placement; 160 LINE/46 VIA; 202 connection +1 differential error; independent U8 pour gaps ~0.253mm versus 0.254mm unresolved; NOT FOR FAB",
+    "project_uuid": "fcdb968b44ed42aea16e526ed94a0932",
+    "pcb_uuid": "fee77b071a08564b",
+    "zip_valid": true
+  },
+  "42-main-r7-hand-solder-reviewed-placement-WIP.epro2": {
+    "sha256": "0394cf692d48fd75d513d6059cda35194c378eb53584c86bf50d08e694aaf504",
+    "created_at": "2026-10-30T20:44:37.680519+08:00",
+    "pcb_uuid": "fee77b071a08564b",
+    "bytes": 2177327,
+    "state": "R7 hand-solder placement with support clearance and Claude R3 orientation fixes; WIP 207 connection errors and 1 differential pair error; no release approval",
+    "project_uuid": "fcdb968b44ed42aea16e526ed94a0932",
+    "zip_valid": true,
+    "source": "snapshots/main-r7-manual-final-placement-project-export.json"
+  },
+  "43-main-r7-hand-solder-local-routes-WIP.epro2": {
+    "bytes": 2178682,
+    "sha256": "0900b41aef0378e1662ee1f621f8631fd26d41c9151340abec5a9e4cf76ce7a9",
+    "source": "snapshots/main-r7-local-routes-project-export.json",
+    "project_uuid": "fcdb968b44ed42aea16e526ed94a0932",
+    "pcb_uuid": "fee77b071a08564b",
+    "zip_valid": true,
+    "state": "R7 manual-solder placement, U5/U8/U4 local power and U6 motor routes; 251 LINE,57 VIA;165 connection errors,1 USB differential error,0 native clearance;NOT FOR FAB"
+  },
+  "44-main-r7-hand-solder-claude-r4-fixes-WIP.epro2": {
+    "bytes": 2178869,
+    "sha256": "9b2d930a457243a0b7080e51e7bbcb8f8dd7f1f24bc5ff9a06cf56db7cdc321f",
+    "purpose": "R7 hand solder placement and Claude R4 local fixes; WIP; 158 connection and 1 differential error",
+    "zip_crc_valid": true
+  },
+  "45-main-r7-before-silkscreen-routing-20261101.epro2": {
+    "bytes": 2179747,
+    "sha256": "7f31ad3075b904187f12bf319f5ec4666a153090a7c39ec92b59dc4d43dba2a9",
+    "purpose": "2026-11-01 current R7 before silkscreen and routing continuation"
+  },
+  "46-main-r7-silkscreen-repositioned-20261101.epro2": {
+    "bytes": 2183688,
+    "sha256": "cc0679b8e83f54b5bcfeca6e5017e2417bdc9c859a7a23babde38ef8c7654927",
+    "purpose": "65 designators repositioned; saved/reloaded; copper unchanged; DRC still open"
+  },
+  "47-main-r7-silkscreen-gerber-calibrated-20261101.epro2": {
+    "bytes": 2035257,
+    "sha256": "37cfd3489880beaa7a0c082a9c4bf9e85b7c39651556fbf89209e974ba6287dd",
+    "purpose": "65 designators at 60 mil nominal with corrected bottom mirroring; actual Gerber audit underway; before copper continuation"
+  },
+  "48-main-r7-power-controls-drc54-20261101.epro2": {
+    "bytes": 2057429,
+    "sha256": "59123fc6be09670607762fc3c386262109bf138d6d67c4f31bf1fc9977302467",
+    "purpose": "Power/control routed, geometry parity passed, saved/reopened DRC 54 connections + 1 differential"
+  },
+  "49-main-r7-all-signal-nets-ground22-20261101.epro2": {
+    "sha256": "3c81b5c6eda5d133bd8b41ebe9127f0f1f677d6d2ef55e18124098a218350c59",
+    "bytes": 2176840,
+    "created_utc": "2026-11-01T05:54:49.991379+00:00",
+    "scope": "Native project export; all signal nets connected, GND22 + USB differential1 remain; WIP NOT FOR FAB",
+    "source": "snapshots/main-r7-20261101-controls-usb-export-r2.json"
+  },
+  "50-main-r7-native-drc-zero-20261101.epro2": {
+    "sha256": "0974a50450a24e9d13e72f258cfc0a76ee799e86cd87f89ccfb342053d69bf88",
+    "source": "snapshots/main-r7-20261101-native-drc-zero-export.json",
+    "bytes": 2174930,
+    "scope": "Saved and reopened native DRC zero. Geometry/pose/via parity and full spacing audit pass; independent graph still flags one tiny poured lobe overlapping GND traces. Electrical round-5 changes not yet applied.",
+    "created_utc": "2026-11-01T06:14:39.917260+00:00"
+  },
+  "51-main-r7-all-nets-drc-zero-20261101.epro2": {
+    "bytes": 2172615,
+    "sha256": "8553672acf62b013c3c076203ef6adbde87d71b35bc97436be65dea6e3c484fc",
+    "created_utc": "2026-11-01T06:19:55.420167+00:00",
+    "source": "snapshots/main-r7-20261101-copper-clean-export.json",
+    "scope": "Native DRC zero; all 40 nonempty copper nets connected; all 16 critical connections pass; native/independent graph agree. Electrical R5b fixes and full manufacturing gates remain."
+  },
+  "52-main-r7-electrical-fixed-drc-zero-20261101.epro2": {
+    "bytes": 2055350,
+    "sha256": "e20f017d52e1c7b2af9c938376bf2cea4ebc25054f046ee4d174a56a6acaef69",
+    "created_utc": "2026-11-01T06:37:07.929187+00:00",
+    "source": "snapshots/main-r7-20261101-electrical-fixed-export.json",
+    "scope": "R5 and R7 C11 4.7uF/25V, D1 SMF6.0A, divider 221k/24.3k synchronized. PCB DRC zero and all 40 nets connected; manufacturing/electrical final review pending."
+  },
+  "53-main-r7-electrical-bom-synced-20261101.epro2": {
+    "bytes": 2055358,
+    "sha256": "18518c50b51e85901a08e42c58816d29e5e09b594ebc88a804a0ff58b9eeb853",
+    "created_utc": "2026-11-01T06:44:47.088168+00:00",
+    "source": "snapshots/main-r7-20261101-supplier-fixed-export.json",
+    "scope": "Supplier IDs restored separately after value updates. SCH-PCB metadata and net topology verified; PCB DRC zero; silk CAM candidate passed. USB actual return corridor remains under audit."
+  },
+  "54-main-r7-usb-guard-pending-ground-20261101.epro2": {
+    "sha256": "a966b0ebaef96c4b5efa367dd218fe20e53cf4462f51ec2e14b2f17717288c53",
+    "bytes": 2057235,
+    "created_utc": "2026-11-01T07:03:00.649052+00:00",
+    "scope": "USB guard applied; native GND has 2 groups, not released",
+    "source": "snapshots/main-r7-20261101-usb-guard-export.json"
+  },
+  "55-main-r7-usb-ground-closed-20261101.epro2": {
+    "sha256": "6aca21f86700d528ca7bfcac0b94bd001d4d5e5f494b7a642f9acf0f796eb42c",
+    "bytes": 2057085,
+    "created_utc": "2026-11-01T07:07:01.254080+00:00",
+    "scope": "USB guard and ground bridge; reopened native DRC zero, 40 nets connected",
+    "source": "snapshots/main-r7-20261101-usb-guard-final-export.json"
+  },
+  "56-main-r7-library-r8a-20261101.epro2": {
+    "bytes": 2074578,
+    "sha256": "8e645da27864b8967d724680bccd1cd04bddbe03644471573c41e72ad6b88239"
+  },
+  "57-main-r7-procurement-r8-20261101.epro2": {
+    "bytes": 2075114,
+    "sha256": "6da7a824e558c21b7bdab0c7c5f406971883772a45efc53e042fe3e69fb2939c"
+  }
+}

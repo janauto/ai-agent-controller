@@ -1,0 +1,16 @@
+[Unit]
+Description=AI controller PCB MCP isolated TLS proxy
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=forking
+PIDFile=/run/pcb-mcp-nginx.pid
+ExecStartPre=/usr/sbin/nginx -t -c /opt/ai-controller-pcb-mcp/pcb-mcp-nginx.conf
+ExecStart=/usr/sbin/nginx -c /opt/ai-controller-pcb-mcp/pcb-mcp-nginx.conf
+ExecReload=/usr/sbin/nginx -s reload -c /opt/ai-controller-pcb-mcp/pcb-mcp-nginx.conf
+ExecStop=/usr/sbin/nginx -s quit -c /opt/ai-controller-pcb-mcp/pcb-mcp-nginx.conf
+
+[Install]
+WantedBy=multi-user.target

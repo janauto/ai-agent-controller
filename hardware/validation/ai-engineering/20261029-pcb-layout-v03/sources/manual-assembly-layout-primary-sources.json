@@ -1,0 +1,14 @@
+[
+  {
+    "name": "TI-TPS63001-RevC",
+    "url": "https://www.ti.com/lit/ds/symlink/tps63001.pdf",
+    "bytes": 1220074,
+    "sha256": "9cac9b7c360f493fcd5a765c25718ce6df4fc26134e7d7ca39ced0dcfc760b95"
+  },
+  {
+    "name": "TI-DRV2605L-RevD",
+    "url": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+    "bytes": 2642481,
+    "sha256": "0597de48de2dd1d08d3d2a801ced819c1c756f152916367608b9146c927bb290"
+  }
+]

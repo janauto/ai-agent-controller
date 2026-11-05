@@ -1,0 +1,110 @@
+[
+  {
+    "outlet_xz": [
+      -4,
+      -12
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.329094447819237
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -5,
+      -12
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.398513095393163
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -6,
+      -12
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.48234863830992
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -4,
+      -13
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.377515394259911
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -5,
+      -13
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.398513095389513
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -6,
+      -13
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.48234863830163
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -4,
+      -14
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.514092047410043
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -5,
+      -14
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.398513095389225
+      }
+    ]
+  },
+  {
+    "outlet_xz": [
+      -6,
+      -14
+    ],
+    "hits": [
+      {
+        "part": "TopCoverSupported",
+        "mm3": 6.48234863830673
+      }
+    ]
+  }
+]

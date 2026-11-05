@@ -1,0 +1,1 @@
+const tab=await eda.dmt_EditorControl.openDocument('183eade16289b6d5');if(!tab)throw Error('No trial tab');await eda.dmt_EditorControl.activateDocument(tab);return {identity:await eda.dmt_SelectControl.getCurrentDocumentInfo(),tab,rules:await eda.pcb_Drc.getCurrentRuleConfiguration(),source:await eda.sys_FileManager.getDocumentSource()};

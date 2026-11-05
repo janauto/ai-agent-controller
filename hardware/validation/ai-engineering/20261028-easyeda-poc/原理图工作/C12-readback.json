@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "7c2e53a5-63f0-435d-8e3b-5424bf4d5e89",
+  "result": {
+    "id": "e40a29f764403e10",
+    "ref": "C12",
+    "part": "CL10A105KA8NNNC",
+    "c": "C5673",
+    "pins": [
+      {
+        "number": "1",
+        "name": "1",
+        "x": 1735,
+        "y": 1100,
+        "type": "IN"
+      },
+      {
+        "number": "2",
+        "name": "2",
+        "x": 1765,
+        "y": 1100,
+        "type": "IN"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197429251
+}

@@ -1,0 +1,119 @@
+{
+  "duration_api_ms": 71723,
+  "stop_reason": "end_turn",
+  "session_id": "8e80645e-8239-4470-9742-d9cc340081ad",
+  "total_cost_usd": 0.5131275,
+  "usage": {
+    "input_tokens": 34,
+    "cache_creation_input_tokens": 14548,
+    "cache_read_input_tokens": 13310,
+    "output_tokens": 4370,
+    "output_tokens_details": {
+      "thinking_tokens": 2365
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 14548,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 3686,
+        "cache_read_input_tokens": 10087,
+        "cache_creation_input_tokens": 7684,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7684
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 34,
+      "outputTokens": 4370,
+      "cacheReadInputTokens": 13310,
+      "cacheCreationInputTokens": 14548,
+      "webSearchRequests": 0,
+      "costUSD": 0.5131275,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 2365,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 14548,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**结论：停止在 H21 继续打补丁，保留 H21 失败记录，回收到 E21 零 DRC 基线，按\"地先于信号、一网一验\"的小步重做。**\n\n**依据（已证实）**\n- H20 结果文件显示 U3 脚2 和 C22 脚2 的 GND 均 no route。麦克风地在接任何控制线之前就已不通，H21 地环只是把失败推迟，不是修复。\n- H21 日志显示 CHG_INT 两段都 no route，USB_VBUS_SENSE no route，SCL 最长一次 33.5mm/6 过孔，SDA 44mm。日志中越往后展开节点越多、长度越长，说明通道已被早期走线占满，继续\"先信号后地\"只会把地回流挤到最后无路可走。\n- 当前 23 项全是连接错误、无间距报错。这意味着问题是通道占用和顺序，不是元件摆放违规。原地修几条线不改变通道占用，不能收敛。\n- H19 截图只能看到两面叠加和麦克风区域密集过孔，不能据此断言短路或串扰，这两项仍是假设，非已证实。\n\n**推荐实验（可复现）**\n1. 从 E21 零 DRC 工程另存副本，只施加 H2 的 5 件移动：U4、C14、C15、R5、R20。只撕掉与这 5 件焊盘直接相连的网络，其余走线不动。记录 DRC 数，预期应等于被撕网络的开路数。若多出任何间距错误，说明移动本身与旧走线冲突，先解决这一点再继续。\n2. 先接地：U4 脚17、C14/C15 脚2 各自就近打独立过孔到底面主地，不绕环。然后 PA_GAIN，再功放输出。每接一网跑一次 DRC，只允许数字单调下降。\n3. 麦克风：U3 脚2、C22 脚2 就近过孔到主地。声孔和 U3 位置不动。若 2 过孔、3mm 内无法接通，停止，改为只移动 C22 的位置重试一次，不动其他器件。\n4. 控制线只在 1 到 3 全部回到零 DRC 后处理。基线里 CHG、I2C、USB 检测本来是通的，只有被新布局物理挡住的段才重布。R1/R2 移到 y=40 自由区继续作离线候选，只在 I2C 实测确实被 U4 挡住时才写入。\n\n**停止条件**\n- 任一步 DRC 上升，立即撤销该步，不往前修。\n- 单网尝试 3 次仍 no route，或长度超过 E21 基线 2 倍、过孔超过 3 个，停止布线，回到摆放层面检查，不靠继续绕行硬凑。\n- 零 DRC 不等于通过。必须附每网长度和过孔数对比表，以及 U3.2、C22.2、C14.2、C15.2、U4.17 到主地的连通列表。\n\n**布局备注**\nR5 与 U4 中心距约 3.9mm，R20 约 3.4mm，名义满足 1mm 间隙，但 B 面 1.5mm 高度需逐件核对实际最大高度和焊料高度，目前只有名义二维数据。C14/C15 距 U4 约 3.4mm 偏远，实验 1 中若不与旧走线冲突可暂留，不建议本轮再动。\n\n**保存与导出**\n两次导出 Internal Server Error 后的\"Saved successfully\"不能等同于原生工程已持久化。任何进一步编辑前，先保存、关闭、重开、重跑 DRC，确认仍为 23 项，并尝试导出 H21 状态的 EPRO2 作为失败存档。若导出仍失败，记录错误原文，落盘源码回读只作参考，不作为版本依据。\n\n本诊断是策略建议，不是发板放行。实物串扰、USB、EMC 和手工装配均未测试，HOLD 状态不变。",
+  "ttft_ms": 2161,
+  "type": "result",
+  "duration_ms": 71834,
+  "uuid": "fcd882a1-7109-49c8-88c1-c362f964cb10",
+  "ttft_stream_ms": 1304,
+  "time_to_request_ms": 63,
+  "first_content_frame_ms": 1305,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-fable-5-1": {
+      "inputTokens": 34,
+      "outputTokens": 4370,
+      "cacheReadInputTokens": 13310,
+      "cacheCreationInputTokens": 14548,
+      "webSearchRequests": 0,
+      "costUSD": 0.5131275,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 2365,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 14548,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  }
+}

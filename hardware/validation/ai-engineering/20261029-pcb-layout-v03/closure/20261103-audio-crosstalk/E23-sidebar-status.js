@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='6f9c0ddc95f84532bd1c097ab7285e02')throw Error('wrong project');await eda.dmt_Board.modifyBoardName('01-E21音频整改中-暂缓打板','01-E23局部布局整改中-暂缓打板');await eda.dmt_Pcb.modifyPcbName('fee77b071a08564b','01-E23双层音频整改-未完成勿打板');return{project:await eda.dmt_Project.getCurrentProjectInfo()};

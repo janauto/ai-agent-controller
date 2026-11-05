@@ -1,0 +1,126 @@
+{
+  "type": "result",
+  "id": "cf7dd910-07a9-4391-8071-205145ee8517",
+  "result": {
+    "id": "d749567e14dcbf44",
+    "ref": "J1",
+    "part": "USB4105-GF-A-120",
+    "c": "C5184243",
+    "pins": [
+      {
+        "number": "B5",
+        "name": "CC2",
+        "x": 140,
+        "y": 1220,
+        "type": "Undefined"
+      },
+      {
+        "number": "B6",
+        "name": "Dp2",
+        "x": 140,
+        "y": 1240,
+        "type": "Undefined"
+      },
+      {
+        "number": "B7",
+        "name": "Dn2",
+        "x": 140,
+        "y": 1270,
+        "type": "Undefined"
+      },
+      {
+        "number": "B8",
+        "name": "SBU2",
+        "x": 140,
+        "y": 1290,
+        "type": "Undefined"
+      },
+      {
+        "number": "B1-A12",
+        "name": "GND",
+        "x": 140,
+        "y": 1200,
+        "type": "Undefined"
+      },
+      {
+        "number": "B4-A9",
+        "name": "VBUS",
+        "x": 140,
+        "y": 1210,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "EH",
+        "x": 220,
+        "y": 1210,
+        "type": "Undefined"
+      },
+      {
+        "number": "1",
+        "name": "EH",
+        "x": 220,
+        "y": 1200,
+        "type": "Undefined"
+      },
+      {
+        "number": "A1-B12",
+        "name": "GND",
+        "x": 140,
+        "y": 1310,
+        "type": "Undefined"
+      },
+      {
+        "number": "A4-B9",
+        "name": "VBUS",
+        "x": 140,
+        "y": 1300,
+        "type": "Undefined"
+      },
+      {
+        "number": "A5",
+        "name": "CC1",
+        "x": 140,
+        "y": 1280,
+        "type": "Undefined"
+      },
+      {
+        "number": "A6",
+        "name": "Dp1",
+        "x": 140,
+        "y": 1260,
+        "type": "Undefined"
+      },
+      {
+        "number": "A7",
+        "name": "Dn1",
+        "x": 140,
+        "y": 1250,
+        "type": "Undefined"
+      },
+      {
+        "number": "A8",
+        "name": "SBU1",
+        "x": 140,
+        "y": 1230,
+        "type": "Undefined"
+      },
+      {
+        "number": "3",
+        "name": "EH",
+        "x": 220,
+        "y": 1300,
+        "type": "Undefined"
+      },
+      {
+        "number": "4",
+        "name": "EH",
+        "x": 220,
+        "y": 1310,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197505209
+}

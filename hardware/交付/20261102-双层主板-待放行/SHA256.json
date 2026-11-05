@@ -1,0 +1,23 @@
+{
+  "01-PCB/PACK-V03-R7-R8-CURRENT-MAIN-HOLD.epro2": "4f69ba85733a5391c21fe3894c2c7ec18877ac2ad4db323ca4b7631ed804bcdd",
+  "02-在用封装/PACK-V03-24种在用封装.elibz2": "b574938a9ea906fd3c8f600eba6219f33b57c21bacfe96e5c60c5f5ba98a35d8",
+  "02-在用封装/README.md": "31f9d0fe90e91fbc84b422c3c20271bbf2e6ba00d506d978a4a57857e126b78e",
+  "02-在用封装/位号-封装-采购料号.csv": "262b02ffed16196791b9f3fe7e4b1b5af15ac09c173ce72c7ddd72a3beef3f23",
+  "03-制造候选/Gerber-双面制造预览.png": "cc6b2a0739abb96890af3add2c9409a401d41a569a23cb71062088c9046f5c2c",
+  "03-制造候选/PACK-V03-R7-R8-双层主板-候选Gerber.zip": "0f6e11ee99f1459f88e9edecb30f9f9dea064cb18d035e5326513071f5ba402b",
+  "03-制造候选/RELEASE-HOLD.json": "93d345485a8383361b78a15f78f55a921af6bcc55bb5881a59ab07b426acee1f",
+  "03-制造候选/assembly/BOM-footprint-MPN-crosscheck.csv": "a0a4d0a635d3d6ff668b241afbb3977f21cf51674755eefbe18bfa710403bd70",
+  "03-制造候选/assembly/BOM-采购清单-UTF8.csv": "99e5cf645ba01947796b0991233c6a8c6f7bd989e8929b18aa8303a17e10fd01",
+  "03-制造候选/assembly/CPL-mm-UTF8.csv": "ba8a3ce9f404d92f17000578bc3c3cdb93c1ad7bd6af738df3b423c864dbc74d",
+  "03-制造候选/assembly/PACK-V03-R7-BOM.csv": "c71583dc21551eaa59df7421c0b309d180625a4fb00f96f288ec91882caea902",
+  "03-制造候选/assembly/PACK-V03-R7-CPL": "46c2e6b6773d8dde2ead7c5edcd11ad1a7c6813b99984a14b63b6ac45a36a33e",
+  "03-制造候选/assembly/PACK-V03-R7-NETTEST.356a": "457fdf9619cc7a54ecfbef6f69f1b37293f4cbd7f6f543988776a4b523faff47",
+  "03-制造候选/制板与装配说明.md": "f5b4bf42d7d9da2419aa311c3d00f63884299131e734e29f378d50abb60a0193",
+  "03-制造候选/库属性匹配差异清单.md": "22351053c987cfb44edb425c0c3426e5d6f3d5287b50bcaea2cfb7fc1ba5abfe",
+  "03-制造候选/首板验收清单.md": "676c398ad26b98ac0d90c84975ddede9627c3e631677f52ee82a64bbcfdc9a37",
+  "04-验收/主板保存重开-DRC0.png": "6c5e7c2d0cc88073a718c3f0129517431e093958e690bbde1b260334e6855b46",
+  "04-验收/归档核验.json": "456b0c4eee744131eb1289e2ec9291e2a8b10dac979d2f13b5d2262a7c216ec5",
+  "04-验收/放行判定.md": "5095ab102cf1b7fe7bfdf40675d601195b70ab55326371286aff651f047b90ba",
+  "05-历史索引/README.md": "6599d74478f282f997443c9470e8cbc56ec1dbaf9806e1782bc6e88c6218a24b",
+  "README.md": "8d62a96f230a8bfcf9e4e6e3271a16ccde2b5284b5c1bce802872862d748e955"
+}

@@ -1,0 +1,284 @@
+{
+  "placement_board_local_mouth": [
+    0.4,
+    53.75
+  ],
+  "source": "PACK_V03.FCStd",
+  "record": {
+    "body_with_0p25_design_allowance": {
+      "KEY_L": {
+        "gap_mm": 42.1195,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "KEY_R": {
+        "gap_mm": 42.5661,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "KEY_V": {
+        "gap_mm": 13.2311,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "KEY_S": {
+        "gap_mm": 10.0454,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "BAT": {
+        "gap_mm": 1.9,
+        "intersection_mm3": 0,
+        "category": "loads"
+      },
+      "SPK": {
+        "gap_mm": 15.6541,
+        "intersection_mm3": 0,
+        "category": "loads"
+      },
+      "MOTOR": {
+        "gap_mm": 23.8046,
+        "intersection_mm3": 0,
+        "category": "loads"
+      },
+      "MIC_DUCT_LOWER": {
+        "gap_mm": 7.343,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "MIC_DUCT_UPPER": {
+        "gap_mm": 6.597,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "MIC_GASKET": {
+        "gap_mm": 7.4967,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "BAT_TRAY": {
+        "gap_mm": 0.3,
+        "intersection_mm3": 0,
+        "category": "structure"
+      },
+      "KEY_LEFT_LINK": {
+        "gap_mm": 41.3714,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "KEY_RIGHT_LINK": {
+        "gap_mm": 42.053,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "KEY_V_CAP": {
+        "gap_mm": 10.1947,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "KEY_S_CAP": {
+        "gap_mm": 14.0383,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "VOICE_PIVOT_PIN": {
+        "gap_mm": 8.4915,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "SPK_GASKET": {
+        "gap_mm": 17.3046,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "FRONT_SHELL": {
+        "gap_mm": 0.0,
+        "intersection_mm3": 4.5641,
+        "category": "housing"
+      },
+      "REAR_SHELL": {
+        "gap_mm": 1.5,
+        "intersection_mm3": 0,
+        "category": "housing"
+      },
+      "WIRE_L": {
+        "gap_mm": 3.1671,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_R": {
+        "gap_mm": 13.3828,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_V": {
+        "gap_mm": 3.0876,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_S": {
+        "gap_mm": 0.0,
+        "intersection_mm3": 0.0098,
+        "category": "wires"
+      },
+      "WIRE_BAT": {
+        "gap_mm": 0.0,
+        "intersection_mm3": 2.8597,
+        "category": "wires"
+      },
+      "WIRE_SPK": {
+        "gap_mm": 2.95,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_MOTOR": {
+        "gap_mm": 10.546,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "RF_ANTENNA": {
+        "gap_mm": 35.2,
+        "intersection_mm3": 0,
+        "category": "rf"
+      }
+    },
+    "left_mating_corridor_proxy_8mm": {
+      "KEY_L": {
+        "gap_mm": 42.4432,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "KEY_R": {
+        "gap_mm": 44.7395,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "KEY_V": {
+        "gap_mm": 15.5741,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "KEY_S": {
+        "gap_mm": 12.5908,
+        "intersection_mm3": 0,
+        "category": "pcb"
+      },
+      "BAT": {
+        "gap_mm": 2.68,
+        "intersection_mm3": 0,
+        "category": "loads"
+      },
+      "SPK": {
+        "gap_mm": 15.9726,
+        "intersection_mm3": 0,
+        "category": "loads"
+      },
+      "MOTOR": {
+        "gap_mm": 25.0009,
+        "intersection_mm3": 0,
+        "category": "loads"
+      },
+      "MIC_DUCT_LOWER": {
+        "gap_mm": 7.5619,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "MIC_DUCT_UPPER": {
+        "gap_mm": 6.8398,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "MIC_GASKET": {
+        "gap_mm": 8.0808,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "BAT_TRAY": {
+        "gap_mm": 0.55,
+        "intersection_mm3": 0,
+        "category": "structure"
+      },
+      "KEY_LEFT_LINK": {
+        "gap_mm": 41.6673,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "KEY_RIGHT_LINK": {
+        "gap_mm": 44.4839,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "KEY_V_CAP": {
+        "gap_mm": 17.2125,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "KEY_S_CAP": {
+        "gap_mm": 16.3076,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "VOICE_PIVOT_PIN": {
+        "gap_mm": 14.7629,
+        "intersection_mm3": 0,
+        "category": "keys"
+      },
+      "SPK_GASKET": {
+        "gap_mm": 17.5933,
+        "intersection_mm3": 0,
+        "category": "acoustic"
+      },
+      "FRONT_SHELL": {
+        "gap_mm": 0.0,
+        "intersection_mm3": 51.8518,
+        "category": "housing"
+      },
+      "REAR_SHELL": {
+        "gap_mm": 0.0,
+        "intersection_mm3": 126.0691,
+        "category": "housing"
+      },
+      "WIRE_L": {
+        "gap_mm": 3.9393,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_R": {
+        "gap_mm": 21.3114,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_V": {
+        "gap_mm": 4.8342,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_S": {
+        "gap_mm": 3.0424,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_BAT": {
+        "gap_mm": 3.5,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_SPK": {
+        "gap_mm": 11.0,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "WIRE_MOTOR": {
+        "gap_mm": 18.596,
+        "intersection_mm3": 0,
+        "category": "wires"
+      },
+      "RF_ANTENNA": {
+        "gap_mm": 35.5452,
+        "intersection_mm3": 0,
+        "category": "rf"
+      }
+    }
+  },
+  "mating_proxy": "8 mm provisional longitudinal envelope; actual plug, cable bends and end stops unverified"
+}

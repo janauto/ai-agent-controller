@@ -1,0 +1,245 @@
+{
+  "type": "result",
+  "id": "8f9fd074-90ef-42a5-a6b0-d1cb45d122ca",
+  "result": {
+    "id": {
+      "documentType": 1,
+      "uuid": "88935316f2530796",
+      "tabId": "88935316f2530796@584e735356994bad95ca9e4e224750d0",
+      "parentProjectUuid": "584e735356994bad95ca9e4e224750d0"
+    },
+    "C1509572": [
+      {
+        "uuid": "f5f851de2eed49128bed4c697ba07749",
+        "ordinal": 1,
+        "name": "SMF6.0A_C1509572",
+        "symbolName": "",
+        "symbolUuid": "",
+        "symbol": {
+          "name": "SMF6.0A_C1509572",
+          "uuid": "8c02f6ba391145d19c0b2927c16dac82"
+        },
+        "footprintUuid": "",
+        "footprint": {
+          "name": "SOD-123FL_L2.8-W1.8-LS3.7-RD",
+          "uuid": "4870fc8f52b4422d9c2cea42c52be41e"
+        },
+        "model3DUuid": "",
+        "model3D": {
+          "name": "SOD-123FL_L2.8-W1.8-LS3.7-RD",
+          "uuid": "b8c4b3388b3d4c198b22b876116f592b",
+          "libraryUuid": ""
+        },
+        "imageUuid": [
+          "https://alimg.szlcsc.com/upload/public/product/middle/20230105/D2B24D3C3172DFF94E29F1605D2FA6E3.jpg"
+        ],
+        "description": "极性:单向;反向截止电压(Vrwm):6V;钳位电压:10.3V;峰值脉冲电流(Ipp):19.4A@10/1000us;峰值脉冲功率(Ppp):200W@10/1000us;击穿电压(VBR):7.37V;",
+        "otherProperty": {
+          "LCSC Part Name": "单向TVS 6V截止 峰值浪涌电流：19.4A@10/1000us",
+          "Supplier Part": "C1509572",
+          "Manufacturer": "CJ(江苏长电/长晶)",
+          "Manufacturer Part": "SMF6.0A",
+          "Supplier Footprint": "SOD-123FL",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMF6.0A/1600217.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "8c02f6ba391145d19c0b2927c16dac82",
+          "Designator": "D?",
+          "Footprint": "4870fc8f52b4422d9c2cea42c52be41e",
+          "3D Model": "b8c4b3388b3d4c198b22b876116f592b",
+          "3D Model Title": "SOD-123FL_L2.8-W1.8-LS3.7-RD",
+          "3D Model Transform": "145.669,70.866,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "6V",
+          "Clamping Voltage": "10.3V",
+          "Peak Pulse Current (Ipp)": "19.4A@10/1000us",
+          "Peak Pulse Power Dissipation (Ppp)": "200W@10/1000us",
+          "Voltage - Breakdown": "7.37V",
+          "Reverse Leakage Current (Ir)": "800uA",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-55℃~+150℃",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):6V;钳位电压:10.3V;峰值脉冲电流(Ipp):19.4A@10/1000us;峰值脉冲功率(Ppp):200W@10/1000us;击穿电压(VBR):7.37V;"
+        }
+      }
+    ],
+    "C708002": [
+      {
+        "uuid": "ffb2945e923040e598f290b87ff9ec8e",
+        "ordinal": 1,
+        "name": "SMF6.0A_C708002",
+        "symbolName": "",
+        "symbolUuid": "",
+        "symbol": {
+          "name": "SMF6.0A_C708002",
+          "uuid": "d49496ebdb3a4124927b9f782e62f40a"
+        },
+        "footprintUuid": "",
+        "footprint": {
+          "name": "SOD-123FL_L2.8-W1.8-LS3.7-RD-1",
+          "uuid": "1a3eeece9ff540119c3bd8b22639f74f"
+        },
+        "model3DUuid": "",
+        "model3D": {
+          "name": "SOD-123FL_L2.8-W1.8-LS3.7-RD-1",
+          "uuid": "321bc188a2eb4b418ce08d06d1c3a1f1",
+          "libraryUuid": ""
+        },
+        "imageUuid": [
+          "https://alimg.szlcsc.com/upload/public/product/middle/20230104/B4475B5B50DC17C887EDAF83C0C6241C.jpg"
+        ],
+        "description": "极性:单向;反向截止电压(Vrwm):6V;钳位电压:10.3V;峰值脉冲电流(Ipp):19.4A;峰值脉冲功率(Ppp):200W@10/1000us;击穿电压(VBR):6.7V;",
+        "otherProperty": {
+          "LCSC Part Name": "单向TVS 6V截止 峰值浪涌电流：19.4A",
+          "Supplier Part": "C708002",
+          "Manufacturer": "FTR(乔光电子)",
+          "Manufacturer Part": "SMF6.0A",
+          "Supplier Footprint": "SOD-123FL",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMF6.0A/745270.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "d49496ebdb3a4124927b9f782e62f40a",
+          "Designator": "D?",
+          "Footprint": "1a3eeece9ff540119c3bd8b22639f74f",
+          "3D Model": "321bc188a2eb4b418ce08d06d1c3a1f1",
+          "3D Model Title": "SOD-123FL_L2.8-W1.8-LS3.7-RD-1",
+          "3D Model Transform": "145.669,70.866,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "6V",
+          "Clamping Voltage": "10.3V",
+          "Peak Pulse Current (Ipp)": "19.4A",
+          "Peak Pulse Power Dissipation (Ppp)": "200W@10/1000us",
+          "Voltage - Breakdown": "6.7V",
+          "Reverse Leakage Current (Ir)": "800uA",
+          "Number of Channels": "单路",
+          "level of protection": "IEC 61000-4-2",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):6V;钳位电压:10.3V;峰值脉冲电流(Ipp):19.4A;峰值脉冲功率(Ppp):200W@10/1000us;击穿电压(VBR):6.7V;"
+        }
+      }
+    ],
+    "C914434": [
+      {
+        "uuid": "653df94217d54421a5b91c18134648c0",
+        "ordinal": 1,
+        "name": "SMF6.0A-TP",
+        "symbolName": "",
+        "symbolUuid": "",
+        "symbol": {
+          "name": "SMF6.0A-TP",
+          "uuid": "f9ddf8f3b9334ffd96caeb6ad11cc5ac"
+        },
+        "footprintUuid": "",
+        "footprint": {
+          "name": "SOD-123FL_L2.8-W1.8-LS3.8-RD",
+          "uuid": "a2072b8041654a84b864cdc8f343deb2"
+        },
+        "model3DUuid": "",
+        "model3D": {
+          "name": "SOD-123FL_L2.8-W1.8-LS3.8-RD",
+          "uuid": "c9a38256a2424d8b9727054099342ef3",
+          "libraryUuid": ""
+        },
+        "imageUuid": [
+          "https://alimg.szlcsc.com/upload/public/product/middle/20230104/02CE1D7A9CC9A455851DE55844D13761.jpg"
+        ],
+        "description": "极性:单向;反向截止电压(Vrwm):6V;钳位电压:10.3V;峰值脉冲电流(Ipp):19.4A;峰值脉冲功率(Ppp):200W;击穿电压(VBR):6.67V;",
+        "otherProperty": {
+          "LCSC Part Name": "单向TVS 6V截止 峰值浪涌电流：19.4A",
+          "Supplier Part": "C914434",
+          "Manufacturer": "MCC(美微科)",
+          "Manufacturer Part": "SMF6.0A-TP",
+          "Supplier Footprint": "SOD-123FL",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/SMF6.0A-TP/985114.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "f9ddf8f3b9334ffd96caeb6ad11cc5ac",
+          "Designator": "U?",
+          "Footprint": "a2072b8041654a84b864cdc8f343deb2",
+          "3D Model": "c9a38256a2424d8b9727054099342ef3",
+          "3D Model Title": "SOD-123FL_L2.8-W1.8-LS3.8-RD",
+          "3D Model Transform": "141.732,70.866,0,0,0,0,0,0,0",
+          "Polarity": "单向",
+          "Reverse Stand-Off Voltage (Vrwm)": "6V",
+          "Clamping Voltage": "10.3V",
+          "Peak Pulse Current (Ipp)": "19.4A",
+          "Peak Pulse Power Dissipation (Ppp)": "200W",
+          "Voltage - Breakdown": "6.67V",
+          "Reverse Leakage Current (Ir)": "400uA",
+          "Number of Channels": "单路",
+          "Operating Temperature": "-65℃~+175℃",
+          "level of protection": "IEC 61000-4-2",
+          "Type": "TVS",
+          "Name": "={Manufacturer Part}",
+          "Description": "极性:单向;反向截止电压(Vrwm):6V;钳位电压:10.3V;峰值脉冲电流(Ipp):19.4A;峰值脉冲功率(Ppp):200W;击穿电压(VBR):6.67V;"
+        }
+      }
+    ],
+    "C52766457": [
+      {
+        "uuid": "e23cc2a174474ffa997f19ce36b83cbe",
+        "ordinal": 1,
+        "name": "MLD-TYPE-C-3.1-16PIN-L7.35",
+        "symbolName": "",
+        "symbolUuid": "",
+        "symbol": {
+          "name": "MLD-TYPE-C-3.1-16PIN-L7.35",
+          "uuid": "3d8468697b8341bf92387317705c843c"
+        },
+        "footprintUuid": "",
+        "footprint": {
+          "name": "TYPE-C-SMD_TYPE-C-3.1-16PIN",
+          "uuid": "4b0e238517fa42d3abb85781eb182748"
+        },
+        "model3DUuid": "",
+        "model3D": {
+          "name": "TYPE-C-SMD_TYPE-C-3.1-16PIN",
+          "uuid": "1357a93fae48478eb480e8a0f8ce49f8",
+          "libraryUuid": ""
+        },
+        "imageUuid": [
+          "https://alimg.szlcsc.com/upload/public/product/middle/20251204/A71B444BADA19A3A1A338E280207F9F0.jpg"
+        ],
+        "description": "连接器类型:Type-C;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+85℃;",
+        "otherProperty": {
+          "LCSC Part Name": "Type-C 母 卧贴",
+          "Supplier Part": "C52766457",
+          "Manufacturer": "Minlenda(敏连达)",
+          "Manufacturer Part": "MLD-TYPE-C-3.1-16PIN-L7.35",
+          "Supplier Footprint": "SMD",
+          "JLCPCB Part Class": "Extended Part",
+          "Datasheet": "https://item.szlcsc.com/datasheet/MLD-TYPE-C-3.1-16PIN-L7.35/55672784.html",
+          "Supplier": "LCSC",
+          "Add into BOM": "yes",
+          "Convert to PCB": "yes",
+          "Symbol": "3d8468697b8341bf92387317705c843c",
+          "Designator": "USB?",
+          "Footprint": "4b0e238517fa42d3abb85781eb182748",
+          "3D Model": "1357a93fae48478eb480e8a0f8ce49f8",
+          "3D Model Title": "TYPE-C-SMD_TYPE-C-3.1-16PIN",
+          "3D Model Transform": "351.9678,305.118,0,0,0,0,0,-43.307,-37.402",
+          "Connector Type": "Type-C",
+          "Gender": "母",
+          "Mounting Type": "卧贴",
+          "Number of Contacts": "16P",
+          "Number of Ports": "1",
+          "Current Rating-Power": "3A",
+          "Length": "7.35mm",
+          "Detection color": "黑色",
+          "Operating Temperature": "-30℃~+85℃",
+          "Name": "={Manufacturer Part}",
+          "Description": "连接器类型:Type-C;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:3A;工作温度:-30℃~+85℃;"
+        }
+      }
+    ]
+  },
+  "timestamp": 1793753577296
+}

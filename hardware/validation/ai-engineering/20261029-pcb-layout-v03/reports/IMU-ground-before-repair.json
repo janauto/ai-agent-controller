@@ -1,0 +1,332 @@
+{
+  "snapshot": "snapshots/u8-power-ground-reopened-readback.json",
+  "units": "mm",
+  "scope": "Sampled bottom pour plus native GND tracks/vias and rectangular bottom GND pads; not full-board electrical or impedance validation",
+  "area_mm2": 1733.2144379819217,
+  "bounds_mm": [
+    0.35814,
+    0.3581399999999991,
+    23.641860260000005,
+    94.14185896
+  ],
+  "bottom_copper_components": 2,
+  "targets": [
+    {
+      "id": "a8b711aee6f2e767",
+      "xy_mm": [
+        15.300959999999998,
+        39.79999914
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.270010164105278,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "ed66c443452a678a",
+      "xy_mm": [
+        20.599999439999998,
+        38.1
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.28262867360784155,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "f6ef2c19cbcde932",
+      "xy_mm": [
+        21.000001179999998,
+        42.25036
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.15784265998143016,
+      "connected_to_main_ground_in_geometry": false
+    },
+    {
+      "id": "4506011bfbd1d8f2",
+      "xy_mm": [
+        18.39999876,
+        39.649999439999995
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2795142458590397,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "2dfddb77efaaa1c6",
+      "xy_mm": [
+        11.74999936,
+        62.69999906
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2826286736078416,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "b16a17fa0e0cf966",
+      "xy_mm": [
+        12.4500005,
+        62.69999906
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2826286736078417,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "beb3ffe935444843",
+      "xy_mm": [
+        15.20000008,
+        57.299499319999995
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2826286736078417,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "9b5f545b96ffbb5c",
+      "xy_mm": [
+        13.2999988,
+        64.39920064
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2826286736078424,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "b47c44c0e2359dc4",
+      "xy_mm": [
+        9.750000819999999,
+        61.50099967999999
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2826286736078417,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C1.2",
+      "xy_mm": [
+        15.300959999999998,
+        40.800019999999996
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.29749166308000097,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C2.2",
+      "xy_mm": [
+        19.49958,
+        38.1
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2977355335600034,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C4.2",
+      "xy_mm": [
+        5.999479999999999,
+        59.70016
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2977761786400023,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C5.2",
+      "xy_mm": [
+        4.0005,
+        85.69959999999999
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2976335982799886,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C6.2",
+      "xy_mm": [
+        6.70052,
+        57.000139999999995
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2124299427076341,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C7.2",
+      "xy_mm": [
+        3.40106,
+        93.49994
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.22838663999999165,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C8.2",
+      "xy_mm": [
+        5.40004,
+        93.49994
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.22838663999999165,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "C16.2",
+      "xy_mm": [
+        3.5001200000000003,
+        89.29878
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2980452103599964,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "D1.2",
+      "xy_mm": [
+        13.4239,
+        10.500359999999999
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.49419256000000195,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "J1.B1-A12",
+      "xy_mm": [
+        8.8011,
+        7.477759999999999
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.17148426313526172,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "J1.A1-B12",
+      "xy_mm": [
+        15.199359999999999,
+        7.477759999999999
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.17148426313526172,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "R7.2",
+      "xy_mm": [
+        8.19912,
+        11.2522
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.28938135672000115,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "R8.2",
+      "xy_mm": [
+        15.7988,
+        11.2522
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.2893813567200009,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "SW5.3",
+      "xy_mm": [
+        3.1496,
+        47.398939999999996
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.697417960000005,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "SW5.4",
+      "xy_mm": [
+        3.1496,
+        53.599079999999994
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.6974179600000054,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "SW6.3",
+      "xy_mm": [
+        10.14984,
+        47.398939999999996
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.6974179600000064,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "SW6.4",
+      "xy_mm": [
+        10.14984,
+        53.599079999999994
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.6974179600000064,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "SW7.3",
+      "xy_mm": [
+        17.15008,
+        47.398939999999996
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.6974179600000019,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "SW7.4",
+      "xy_mm": [
+        17.15008,
+        53.599079999999994
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.6974179600000019,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "U2.1",
+      "xy_mm": [
+        20.17014,
+        42.25036
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.025310362019043114,
+      "connected_to_main_ground_in_geometry": false
+    },
+    {
+      "id": "U2.6",
+      "xy_mm": [
+        18.9992,
+        40.57904
+      ],
+      "copper_gap_mm": 0.2377820999999933,
+      "contact_area_mm2": 0.0,
+      "connected_to_main_ground_in_geometry": true
+    },
+    {
+      "id": "U2.7",
+      "xy_mm": [
+        18.49882,
+        40.57904
+      ],
+      "copper_gap_mm": 0.0,
+      "contact_area_mm2": 0.025520684095265277,
+      "connected_to_main_ground_in_geometry": true
+    }
+  ],
+  "IMU_critical_ground": {
+    "U2.1": false,
+    "U2.6": true,
+    "U2.7": true,
+    "f6ef2c19cbcde932": false
+  },
+  "IMU_critical_ground_connected": false
+}

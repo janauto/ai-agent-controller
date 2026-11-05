@@ -1,0 +1,1 @@
+if((await eda.dmt_SelectControl.getCurrentDocumentInfo()).uuid!=='8c7883d2e7a5118d')throw Error('wrong');for(const c of await eda.sch_PrimitiveComponent.getAll()){const r=c.getState_Designator();if(r==='SW6')await c.toSync().setState_X(560).setState_Y(1720).done();if(r==='R14')await c.toSync().setState_X(560).setState_Y(1810).done();}return await eda.sch_Document.save();

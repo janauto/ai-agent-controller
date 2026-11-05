@@ -1,0 +1,24 @@
+{
+  "returncode": 0,
+  "seconds": 117.39553380012512,
+  "args": [
+    "/Users/linxiansheng/.hermes/node/bin/claude",
+    "-p",
+    "--output-format",
+    "json",
+    "--tools",
+    "Read",
+    "--allowedTools",
+    "Read",
+    "--permission-mode",
+    "dontAsk",
+    "--strict-mcp-config",
+    "--mcp-config",
+    "{\"mcpServers\":{}}",
+    "--settings",
+    "{\"disableAllHooks\":true}",
+    "--no-chrome",
+    "--no-session-persistence",
+    "--disable-slash-commands"
+  ]
+}

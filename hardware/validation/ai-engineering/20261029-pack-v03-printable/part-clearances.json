@@ -1,0 +1,68 @@
+[
+  {
+    "ref": "SW5",
+    "outer_surface_distance": 6.2012230958695085,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 41.217472023402884
+  },
+  {
+    "ref": "SW6",
+    "outer_surface_distance": 11.042293058693396,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 41.217472023402884
+  },
+  {
+    "ref": "SW7",
+    "outer_surface_distance": 6.200782784718702,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 41.217472023402884
+  },
+  {
+    "ref": "SW1",
+    "outer_surface_distance": 2.3164969054709306,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 16.731664833744972
+  },
+  {
+    "ref": "SW2",
+    "outer_surface_distance": 2.3164969054709306,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 16.731664833744972
+  },
+  {
+    "ref": "SW3",
+    "outer_surface_distance": 2.282634497653071,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 18.707217858356174
+  },
+  {
+    "ref": "SW4",
+    "outer_surface_distance": 4.211777441294496,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 55.93631554216988
+  },
+  {
+    "ref": "KEY_L",
+    "outer_surface_distance": 2.9793949429078292,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 15.787579248595598
+  },
+  {
+    "ref": "KEY_R",
+    "outer_surface_distance": 3.8164969054709315,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 15.787579248595598
+  },
+  {
+    "ref": "KEY_V",
+    "outer_surface_distance": 3.679546241053196,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 17.62384748004816
+  },
+  {
+    "ref": "KEY_S",
+    "outer_surface_distance": 5.458610464040122,
+    "outside_cavity_volume": 0,
+    "antenna_mm": 53.90939703823651
+  }
+]

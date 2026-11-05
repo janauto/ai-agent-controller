@@ -1,0 +1,22 @@
+{
+  "status": "PUBLISHER_SIZE_AND_SHA256_VERIFIED",
+  "kind": "asr",
+  "model": {
+    "repo": "ggerganov/whisper.cpp",
+    "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "filename": "ggml-small.bin",
+    "metadata": {
+      "rfilename": "ggml-small.bin",
+      "blobId": "bc4c4d96b528654fb067e2b243bdc438cfaf0072",
+      "size": 487601967,
+      "lfs": {
+        "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+        "size": 487601967,
+        "pointerSize": 134
+      }
+    }
+  },
+  "path": "/Users/linxiansheng/.cache/ai-key-rev-a/local-ai/models/ggml-small.bin",
+  "elapsed_s": 185.039946917,
+  "inference_test": "not yet run"
+}

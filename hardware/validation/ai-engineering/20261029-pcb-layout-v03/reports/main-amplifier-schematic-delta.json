@@ -1,0 +1,28 @@
+{
+  "pass": true,
+  "source": "main-amplifier-reopened-readback.json",
+  "parts": 73,
+  "existing_parts_preserved": 72,
+  "expected_pin_net_changes": [
+    [
+      "gge1",
+      "9",
+      "",
+      "AMP_EN"
+    ],
+    [
+      "gge4",
+      "4",
+      "VSYS",
+      "AMP_SD"
+    ]
+  ],
+  "new_component": {
+    "ref": "R20",
+    "manufacturer_part": "RT0603BRD072K21L",
+    "value": "2.21k"
+  },
+  "electrical_errors": 0,
+  "attribute_warnings": 19,
+  "PCB_synchronized": false
+}

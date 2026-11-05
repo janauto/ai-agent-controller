@@ -1,0 +1,119 @@
+{
+  "duration_api_ms": 486339,
+  "stop_reason": "end_turn",
+  "session_id": "1f1eebfd-9ddb-44d6-a8fa-bd24304295c4",
+  "total_cost_usd": 3.7842149999999997,
+  "usage": {
+    "input_tokens": 258,
+    "cache_creation_input_tokens": 91577,
+    "cache_read_input_tokens": 282980,
+    "output_tokens": 37587,
+    "output_tokens_details": {
+      "thinking_tokens": 24473
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 91577,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 8522,
+        "cache_read_input_tokens": 78094,
+        "cache_creation_input_tokens": 16706,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 16706
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 258,
+      "outputTokens": 37587,
+      "cacheReadInputTokens": 282980,
+      "cacheCreationInputTokens": 91577,
+      "webSearchRequests": 0,
+      "costUSD": 3.7842149999999997,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 24473,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 91577,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 47,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**结论：E24 当前局部整改不具备放行条件，继续 HOLD。** 原生 DRC 0 与保存重开一致属实，见 checks/E24-scope-reopen-verification.json。但两处关键指标仍是\"投影 0\"和\"同层 0.174\"，且 DRC 0 有一部分是靠三条细地桥换来的。\n\n## 一、指标口径先纠正\n\n指标脚本 attempts/e24_current_metrics.py 第 7 行对全部障碍物直接取 XY 距离，不做层交集判断。所以 checks 里的 min_copper_gap_xy_mm 一律是跨层投影距离，不是同层间距。README 第 19 行承认了这点，但 JSON 字段名容易被误读成电气间距。\n\n按 E24-BCLK-local-geometry.json 的源记录还原三处\"最小值\"的真实性质：\n\n| 网络 | 最近对 | 性质 | 范围 |\n|---|---|---|---|\n| I2S_WS | 主干 f2fbc9…，TOP，x=1.45，y 67.4→87.2；对 USB_D_PLUS 8bc68…，BOTTOM，x=1.67，y 25.6→75.7 | 跨层、长平行、宽边 | 重叠约 8.3 mm，WS 恰在 D-（x=1.21）与 D+ 正中 |\n| I2S_BCLK | 斜线 448c…，BOTTOM，(3.40,73.95)→(5.95,76.50)；对 R16.2，USB_D_PLUS_MCU | 同层、焊盘角点、点状 | 0.174 mm，不是平行段 |\n| MIC_DOUT | U3.6 焊盘 TOP 对 D+ BOTTOM | 跨层 | 0.559 mm；真正同层的是 MIC 在 BOTTOM x=2.85 与 D+ 平行约 2 mm，边距约 0.95 mm |\n\nline_sum_mm 是全网两条支路之和。README 的 57.6→39.8 是功放支路，84.66→66.80 是全网，不能混。WS 缩短的 18 mm 全部在功放支路，与 USB 问题无关，SPK_DIN 离 USB 有 6.6 mm。\n\n## 二、是否以过孔和地切割换 DRC 0\n\n部分是。证据：\n- **MIC 改动新增 1 条地桥**：BOTTOM，宽 0.16 mm，8 折阶梯，全长约 0.4 mm，末端打一个过孔。见 checks/E24-local-ground-bridge-plan.json。\n- **WS 功放段新增 2 条地桥**：TOP 一段与 BOTTOM 一段，各约 0.5 mm 长、0.25 mm 宽。见 checks/E24-WS-plane-bridges-clean-plan.json。\n\n这些把\"GND 不连通\"变成\"连通\"，但 0.16 到 0.25 mm 的颈不是回流路径，等于地铺铜被新走线切成孤岛后用细线缝了一针。\n\n**真正必须修的三项：**\n1. **BCLK 斜线对 R16.2 同层 0.174 mm。** 原生间距阈值 0.152 mm（route_audio 校验值），余量 0.022 mm。R16 是 0603 手焊件，阻焊单边扩展 2 mil 后，焊盘开窗到走线的阻焊坝只剩约 0.12 mm，处在常见工艺下限边缘，手焊连锡风险实在。改法是把这段斜线向左下平移，使其与 R15/R16 焊盘同层距离不小于 0.3 mm，只移线不动过孔。\n2. **三条地桥所在孤岛的审计。** 用 native_route_model.load 的 ground_pours 分支读 POURED，算出每个桥两侧铜岛面积及跨越它的信号。若孤岛只是碎铜，删碎铜而不是加桥；若承载 TOP 信号的回流，桥要加宽到 0.5 mm 以上或改走线避免切铺铜。这步不做，DRC 0 没有电气意义。\n3. **WS 功放段 4→10 过孔、两条地桥换 18 mm 长度，收益不成立。** WS 是 48 kHz 帧时钟，长度无电气收益。若孤岛审计不利，单独回退这个子改动，它与 USB 整改无耦合。\n\n**待测而非必修：** WS 对 USB 跨层 8.3 mm 宽边重叠。两层板隔 FR4 的宽边耦合取决于板厚和底层铺铜连续性，要靠 USB 眼图或误码与 I2S 误码实测判断，不是 DRC 能回答的；0.508 只是离线筛查值。\n\n## 三、下一步最小局部调整\n\n不要再跑固定布局 A*。checks 下 E24-WS-MCU 系列日志已有 8 次 no route，状态数 739k 到 946k，再跑结果可预期。\n\n**方案 A，0 新过孔的 WS 右移，待验证假设：** WS 主干在 y 约 70.7→75.5 这段从 x=1.45 右移到 x 约 2.3，仍在 TOP，其余不动。预期对 D+ 投影边距从 0 变为约 0.40 mm，重叠从 8.3 mm 缩到约 3.3 mm；剩余 3.3 mm 紧贴 U3，不动 U3 无法消除。已查到的约束：MIC_DOUT 过孔 (2.85,72.43) 限制 x 不超过 2.3；I2C_SDA 的 TOP 斜线从 (2.20,76.70) 到 (8.30,70.60)，要求在 y 约 75.6 前回到 x=1.45；USB_VBUS_PRESENT 过孔 (3.35,74.75) 与之同层边距约 0.4 mm。未验证：该窗口内 TOP 焊盘与铺铜占用，我的焊盘字段检索未命中，不能断言无焊盘。\n\n**方案 B，若要彻底解除重叠，先承认瓶颈是颈部双层封堵：** E24-WS-MCU-soft10-diagnostic.log 里 27.8 mm、5 过孔的可行路径恰好穿过 BOTTOM 的 3V3 粗线（x 4.5→7.2，y 72.5→74.4）与 BCLK 阶梯（x 8.7→9.5，y 78.0→78.6），而同一位置 TOP 被 I2C_SDA 斜线占据。做法是先移 3V3 或 SDA 其一，例如 SDA 改 L 形沿 y 约 76.7 走，再按 WS、BCLK、3V3 顺序重布。这是布线顺序问题，不是容量证明，仍属假设。\n\n**不建议：** GPIO47 替代，已被 USB_VBUS_SENSE 阻断且要改原理图；移动 U3 或 U4。\n\n## 四、放行条件，当前均未满足\n\n1. R16 同层 0.174 修正后 DRC 0 且保存重开。\n2. 孤岛审计结果写入 checks，附每条桥的处置。\n3. WS 跨层重叠给出实测数据，或留下明确的风险接受记录。\n4. 新的 CAM 与原生完整导出。\n5. 实物测试目前不存在，不能计入任何验收。",
+  "ttft_ms": 1815,
+  "type": "result",
+  "duration_ms": 486606,
+  "uuid": "afe95f16-a548-4637-b7e8-744229660d0e",
+  "ttft_stream_ms": 1138,
+  "time_to_request_ms": 34,
+  "first_content_frame_ms": 1138,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-fable-5-1": {
+      "inputTokens": 258,
+      "outputTokens": 37587,
+      "cacheReadInputTokens": 282980,
+      "cacheCreationInputTokens": 91577,
+      "webSearchRequests": 0,
+      "costUSD": 3.7842149999999997,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 24473,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 91577,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  }
+}

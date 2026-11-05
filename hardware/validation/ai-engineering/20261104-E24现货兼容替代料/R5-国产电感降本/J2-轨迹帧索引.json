@@ -1,0 +1,39 @@
+[
+  {
+    "snapshot": "E24-bom-r5-read.json",
+    "sha256": "090445fa63a3f758adaf48346b480cc8a32e35db3e7d0ed649a14d2ce5a7954d",
+    "drc": {}
+  },
+  {
+    "snapshot": "E24-bom-r5-J2-install.json",
+    "sha256": "fe862f9e99df0e4afb9cb658e527165c2eb08bc782148d57d24806a0a35683fb",
+    "drc": {
+      "Clearance Error": 57,
+      "Connection Error": 4,
+      "Netlist Error": 1
+    }
+  },
+  {
+    "snapshot": "E24-bom-r5-J2-route-check.json",
+    "sha256": "81b3210cd08854361f58600717ae28f7f33b11feca2802fc270c2bb2608dcfe6",
+    "drc": {
+      "Clearance Error": 14,
+      "Connection Error": 6,
+      "Netlist Error": 1
+    }
+  },
+  {
+    "snapshot": "E24-bom-r5-J2-v2-check.json",
+    "sha256": "6e6dfb2e975bdc733f568b7e74b6d625fdf61108b866e4d73573964d5597465c",
+    "drc": {
+      "Clearance Error": 1,
+      "Connection Error": 6,
+      "Netlist Error": 1
+    }
+  },
+  {
+    "snapshot": "E24-bom-r5-withdraw-TH-check.json",
+    "sha256": "e177ed08e8b1ad4659d3c3a2b4bc7286cb9b06377c7777ca46185b1dd0dcf546",
+    "drc": {}
+  }
+]

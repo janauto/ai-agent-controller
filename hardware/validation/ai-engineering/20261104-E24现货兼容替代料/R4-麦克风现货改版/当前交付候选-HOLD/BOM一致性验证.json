@@ -1,0 +1,46 @@
+{
+  "schematic_pcb_components_matching": 65,
+  "pin_networks_matching": true,
+  "bom_refs": 61,
+  "bom_lines": 32,
+  "excluded_no_purchase": [
+    "J5",
+    "J6",
+    "J7",
+    "J8"
+  ],
+  "changed_codes": {
+    "C136423": {
+      "moq": 5,
+      "unit": 0.9484,
+      "stock": 18610,
+      "url": "https://item.szlcsc.com/147739.html",
+      "note": "MC-311D；固定脚与1.2mm板厚需样板检查；未付款锁货"
+    },
+    "C705957": {
+      "moq": 50,
+      "unit": 0.0978,
+      "stock": 4150,
+      "url": "https://item.szlcsc.com/742477.html",
+      "note": "221k 0.5%；精度如实更新，弱USB供电边界见报告"
+    },
+    "C914434": {
+      "moq": 10,
+      "unit": 0.4146,
+      "stock": 2260,
+      "url": "https://item.szlcsc.com/985114.html",
+      "note": "MCC 6V单向TVS；保留原铜盘，真实原生实例"
+    },
+    "C5656610": {
+      "moq": 1,
+      "unit": 28.13,
+      "stock": 2381,
+      "url": "https://item.szlcsc.com/6577565.html",
+      "note": "ICS-43434；声孔改0.5mm；本次满足页面快发，成本上升"
+    }
+  },
+  "pending": [
+    "J2 C160403 4-hour drop-in not approved"
+  ],
+  "release_authorized": false
+}

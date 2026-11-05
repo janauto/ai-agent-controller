@@ -1,0 +1,119 @@
+{
+  "duration_api_ms": 331403,
+  "stop_reason": "end_turn",
+  "session_id": "b981af43-d00e-4d5a-9b89-19540fe78db0",
+  "total_cost_usd": 2.1156302499999997,
+  "usage": {
+    "input_tokens": 258,
+    "cache_creation_input_tokens": 55103,
+    "cache_read_input_tokens": 258961,
+    "output_tokens": 18925,
+    "output_tokens_details": {
+      "thinking_tokens": 6021
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 55103,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 5399,
+        "cache_read_input_tokens": 56266,
+        "cache_creation_input_tokens": 2060,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2060
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 258,
+      "outputTokens": 18925,
+      "cacheReadInputTokens": 258961,
+      "cacheCreationInputTokens": 55103,
+      "webSearchRequests": 0,
+      "costUSD": 2.1156302499999997,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 6021,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 55103,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 49,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "结论先行：**可继续试验**。官方实例工作流在原则上属于原生、可追溯的工程手段，不是改名、屏蔽或放宽规则，但目前只有单焊盘持久化证据，离“可采用”还缺整条验收链。以下按四个问题逐项给证据和判断。\n\n## 1. 是否诚实满足“不屏蔽不放宽”\n\n**判断：原则上诚实，不应仅因原理图封装名沿用目录而拒绝。** 理由是两条证据链能区分“实例继承”和“冒名”：\n\n- **官方语义明确。** `sources/native-instance-pads.md:17` 写明在 PCB 内改焊盘“不会影响其他相同的封装”，右键编辑封装打开的是“修改前的模板”，并提供恢复按钮。`sources/native-instance-footprint-primitive.md:6` 写明修改数据“自动存入特殊封装模板”。这是工具自带的派生机制，不是用户绕过检查。\n- **实例模板是真实库对象且记录了血统。** 特殊模板 docType 为 FOOTPRINT，自身 UUID 为 PCB UUID 加元件 ID 拼接，META.source 指向原目录模板加项目库 UUID。标题仍为目录名，但来源字段把它标为“派生自某目录模板”，与此前 TPS63001 试验里“自建几何改标题大小写就改变警告结果”的冒名路径有本质区别。\n- **原理图侧没有被改动。** 导出里器件仍是 BQ25180YBGR，目录器件 UUID 不变，封装名不变。ATTRMATCHCODE 比的是原理图器件与库绑定，这条链没有被动过，所以警告消失不是靠改名达成。\n\n必须同时承认的风险：封装名与目录相同而几何不同，是**可追溯性风险**，不是规则规避。它必须靠第 2 项的差异台账弥补，否则采购、复用或他人打开工程时会误以为是目录几何。\n\n## 2. 可接受的前提下，最小验收与差异记录\n\n当前试验只在无网络、无原理图的孤立 PCB 上验证了一个焊盘。以下为必须补齐的最小验收，缺一项即不进入发板讨论：\n\n- **同步保留。** 在正式工程的隔离克隆上做实例修改，然后执行原理图到 PCB 更新，再执行“从库更新封装”一类操作，比对前后封装 UUID 与焊盘几何。两者任一把实例重置回目录模板，方案即失败。\n- **逐焊盘几何对照。** 读实例模板源文件而非 API 回读值。API 把 9.0551 mil 四舍五入成 9.1，不能作为验收数。按铜、阻焊、锡膏三层逐盘列表，与 TI 第 53 页和 ALPS 图纸对照。\n- **独立重导入。** 导出 epro2，在另一会话或账号导入为新工程，确认特殊模板随项目库一起迁移，重开后几何不变。实例模板存于项目库，不是公共库，迁移性必须实测。\n- **原生全规则零结果。** 在合并图页的正式克隆上跑 PCB DRC 与原理图检查，附规则集未改动的证明。\n- **BOM、CPL、CAM。** BOM 封装列会显示目录名，必须附差异说明；CPL 取元件原点，实例不改原点，但要回读确认；Gerber 层面重做 E15 式 CAM 检查，确认 ALPS 禁布区无铜侵入。\n- **序列化细节。** 实例模板中 D2 的 hole 字段为 null，基模板为 ROUND 零孔；基模板 padOffsetY 为 0.001，实例为 0。需确认这类差异不触发 DRC 或 CAM 差别。\n\n差异记录的最小格式，与工程一起归档且在每次导出前重新核验：\n\n| 字段 | 内容 |\n|---|---|\n| 位号 | U5、SW5 等 |\n| 目录模板 UUID | 原模板 |\n| 实例模板 UUID 与 META.source | 实例及血统 |\n| 逐焊盘差异 | 铜、阻焊、锡膏，单位 mm，附源文件 mil 值 |\n| 依据 | 原厂图纸页码 |\n| 恢复警戒 | 属性面板“恢复”按钮会抹掉实例，验收脚本须用几何校验值拦截 |\n\n## 3. BQ25180 与 ALPS 几何不得退让\n\n验收目标是原厂几何，零警告是约束而非目标。现有试验还没有覆盖完整 BQ 几何：\n\n| 项目 | TI 要求 | 当前实例试验 |\n|---|---|---|\n| 铜盘 | 0.23 mm 圆 | 仅 D2 为 0.23，其余 7 盘仍 0.184 |\n| 阻焊扩展 | 0.03 mm | 2 mil，约 0.0508 mm |\n| 锡膏 | 0.25 mm 方圆角 | 扩展 0，随铜盘为圆形 |\n\n锡膏形状与铜盘不同，需要验证实例工作流能否通过解锁封装内图元编辑锡膏层图元或特殊焊盘表达。若实例路径表达不了方圆角锡膏，正确结论是“该路径不满足”，转向平台工单或其他原生方式，而不是退回 0.184 或更大铜盘。ALPS 侧目录 1.8×1.2 已被 E15 的 CAM 判定侵入禁布区，实例改为 1.8×1.1 是对症的，但禁布区本身和铜侵入必须在 CAM 层面复验，不能只看 DRC。\n\n## 4. API 不持久化是工具路径失败，不能推广为 GUI 失败\n\n证据直接支持这一区分：\n\n- API 路径的重开导出里，元件封装 UUID 仍是原目录模板 389347f6608c6ed0，Footprint 属性值同样是原模板。说明 pcb_PrimitivePad.modify 只改了内存中的焊盘状态，从未创建实例模板，所以无物可保存。\n- GUI 路径的导出与重开导出里，封装 UUID 都是实例模板，关闭结果 renamed、saved、closed 三项为真，文档已改名为“勿打板”。\n- 在 GUI 已创建的实例上再用 API 改 D1 仍丢失，说明该 API 对 ComponentPad 不触发实例写入。结论是 API 只能用于回读核验，不能用于批量修改，也不能把 API 结果冒充 GUI 结果。\n\nGUI 成功目前是单焊盘、单文档的 n=1 证据。正式应用需逐位号、逐焊盘手工操作并逐项回读。\n\n## 最终判定与阻断门槛\n\n**可继续试验。** 不是“可采用”，更不是发板通过。进入“可采用”前的阻断门槛：\n\n1. 原理图到 PCB 更新与库更新后实例保留，封装 UUID 与几何不变。\n2. BQ25180 全部 8 盘铜、阻焊、锡膏与 TI 图纸一致，方圆角锡膏可被实例表达。\n3. ALPS 1.8×1.1 实例在 Gerber 层面无禁布区铜侵入。\n4. 导出 epro2 在独立环境重导入后实例模板完整。\n5. 正式克隆上 PCB DRC 与原理图检查全零，规则集证明未改。\n6. 差异台账随工程归档，验收脚本从模板源文件取值并带恢复警戒。\n7. 所有修改经 GUI 完成，API 仅回读，记录每盘关闭重开后的真实布尔结果。\n\n任一项未达成即停留在试验状态。另外注意本目录不在 git 管理下，这批 E20 证据文件和两份官方文档摘录目前只在 iCloud 一份，建议纳入版本管理后再推进下一轮。",
+  "ttft_ms": 6156,
+  "type": "result",
+  "duration_ms": 342771,
+  "uuid": "aa996656-ed19-4567-94b7-c0e205741448",
+  "ttft_stream_ms": 4149,
+  "time_to_request_ms": 97,
+  "first_content_frame_ms": 4149,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-fable-5-1": {
+      "inputTokens": 258,
+      "outputTokens": 18925,
+      "cacheReadInputTokens": 258961,
+      "cacheCreationInputTokens": 55103,
+      "webSearchRequests": 0,
+      "costUSD": 2.1156302499999997,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 6021,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 55103,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  }
+}

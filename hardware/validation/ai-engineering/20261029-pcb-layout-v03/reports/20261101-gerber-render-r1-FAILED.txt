@@ -1,0 +1,25 @@
+/tmp/pack-v03-gerbonara/gerbonara/excellon.py:548: SyntaxWarning: /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/manufacturing/20261101-main-r7-release/cam-gerber/Drill_NPTH_Through.DRL:15 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/tmp/pack-v03-gerbonara/gerbonara/excellon.py:548: SyntaxWarning: /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/manufacturing/20261101-main-r7-release/cam-gerber/Drill_PTH_Through_Via.DRL:11 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+/tmp/pack-v03-gerbonara/gerbonara/excellon.py:548: SyntaxWarning: /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/manufacturing/20261101-main-r7-release/cam-gerber/Drill_PTH_Through.DRL:13 "G90": G90 header statement found after end of header
+  warnings.warn(f'{self.filename}:{self.lineno} "{self.line}": {msg}', SyntaxWarning)
+Traceback (most recent call last):
+  File "/tmp/pack-v03-gerbonara/gerbonara/excellon.py", line 579, in do_parse
+    raise ValueError('Unknown excellon statement:', line)
+ValueError: ('Unknown excellon statement:', 'X7.68007Y2.32248G85X7.68007Y3.12248')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/scripts/render_release_gerber.py", line 16, in <module>
+    holes=unary_union([shape(q)for p in G.glob('*.DRL')for obj in ExcellonFile.open(p).objects for q in obj.to_primitives(unit=MM)])
+  File "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/scripts/render_release_gerber.py", line 16, in <listcomp>
+    holes=unary_union([shape(q)for p in G.glob('*.DRL')for obj in ExcellonFile.open(p).objects for q in obj.to_primitives(unit=MM)])
+  File "/tmp/pack-v03-gerbonara/gerbonara/excellon.py", line 332, in open
+    return kls.from_string(filename.read_text(), settings=settings,
+  File "/tmp/pack-v03-gerbonara/gerbonara/excellon.py", line 344, in from_string
+    parser.do_parse(data, filename=filename)
+  File "/tmp/pack-v03-gerbonara/gerbonara/excellon.py", line 581, in do_parse
+    raise SyntaxError(f'{filename}:{lineno} "{line}": {e}') from e
+SyntaxError: /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/manufacturing/20261101-main-r7-release/cam-gerber/Drill_PTH_Through.DRL:186 "X7.68007Y2.32248G85X7.68007Y3.12248": ('Unknown excellon statement:', 'X7.68007Y2.32248G85X7.68007Y3.12248')

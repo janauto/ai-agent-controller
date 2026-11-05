@@ -1,0 +1,119 @@
+{
+  "duration_api_ms": 21312,
+  "stop_reason": "end_turn",
+  "session_id": "fe336cb4-e1cb-45b3-aa0e-78c6c0eaed6c",
+  "total_cost_usd": 0.215466,
+  "usage": {
+    "input_tokens": 34,
+    "cache_creation_input_tokens": 7388,
+    "cache_read_input_tokens": 16064,
+    "output_tokens": 1267,
+    "output_tokens_details": {
+      "thinking_tokens": 569
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7388,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 1106,
+        "cache_read_input_tokens": 9326,
+        "cache_creation_input_tokens": 4800,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4800
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 34,
+      "outputTokens": 1267,
+      "cacheReadInputTokens": 16064,
+      "cacheCreationInputTokens": 7388,
+      "webSearchRequests": 0,
+      "costUSD": 0.215466,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 569,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 7388,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**结论：纠正 U10 的解释，裸板试制放行判断不变，无需改板。**\n\n**纠正：** 上一轮报告把 U10 `source=0` 写成「走规则默认 0.0508mm」是未经验证的假设。本次直接量实际 GTS：U10 六个焊盘的阻焊开窗与铜边重合，四向外扩约 0 ±0.000003mm，`missing_copper_opening` 均为 0。U6 十个焊盘实测四向外扩约 0.051mm，与源值 2.008mil 一致。\n\n**对裸板试制的影响：** 不改变放行结论。理由如下。\n\n- 开窗完整覆盖铜面，无缺口、无偏移，不存在电气或铜层问题。本轮也无电气/铜层变更。\n- 0 外扩是「1:1 开窗」，它落在 TI DBV0006A 示例 mask .07MAX 的上限之内，但示例未给出下限，不能据此说 0 外扩已匹配所有制程。\n- 实际可焊余量取决于板厂阻焊对位公差。若板厂对位偏差大于 0，阻焊可能略盖到 U10 焊盘边缘，这只影响贴装余量，不影响裸板本身。\n\n**建议：** 不改板，但在制板备注里明确 U10 阻焊为 1:1 开窗，允许板厂按其最小阻焊外扩能力调整。是否实际出现盖盘，以板厂反馈和来板目检为准，当前没有制造实测数据。整机实测继续 HOLD。",
+  "ttft_ms": 1891,
+  "type": "result",
+  "duration_ms": 22510,
+  "uuid": "76fd7dba-82ff-4eec-8cb3-e6516c5b0413",
+  "ttft_stream_ms": 1245,
+  "time_to_request_ms": 50,
+  "first_content_frame_ms": 1246,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-fable-5-1": {
+      "inputTokens": 34,
+      "outputTokens": 1267,
+      "cacheReadInputTokens": 16064,
+      "cacheCreationInputTokens": 7388,
+      "webSearchRequests": 0,
+      "costUSD": 0.215466,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 569,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 7388,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  }
+}

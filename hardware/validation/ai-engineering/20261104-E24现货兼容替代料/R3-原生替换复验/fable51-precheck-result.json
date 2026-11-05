@@ -1,0 +1,119 @@
+{
+  "duration_api_ms": 586113,
+  "stop_reason": "end_turn",
+  "session_id": "b156c7cd-30a3-4980-b632-02741574581f",
+  "total_cost_usd": 6.7499287500000005,
+  "usage": {
+    "input_tokens": 290,
+    "cache_creation_input_tokens": 255860,
+    "cache_read_input_tokens": 970315,
+    "output_tokens": 27745,
+    "output_tokens_details": {
+      "thinking_tokens": 14783
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 255860,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 8603,
+        "cache_read_input_tokens": 246178,
+        "cache_creation_input_tokens": 12905,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 12905
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 290,
+      "outputTokens": 27745,
+      "cacheReadInputTokens": 970315,
+      "cacheCreationInputTokens": 255860,
+      "webSearchRequests": 0,
+      "costUSD": 6.7499287500000005,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 14783,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 255860,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 56,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "读取完成，数据足以独立重算。下面是审核报告。\n\n**总结论**：R17 改为 0.5% 的 RT0603DRD07221KL 在电气上可采纳为采购替代，但接受理由不是 56 mV 裕量，而是它只把门限最坏值推高 15 到 20 mV，而弱电源场景的真实瓶颈是 F1 压降和充电电流，这是上轮已登记、与 R17 精度无关的待测项。J1 的 MLD 候选焊盘几何与原厂图完全一致，但 0.95 mm 固定脚在 1.2 mm 板上只能作为样板回流装配的有条件替代。U3 的 -1 版本本地没有任何原厂证据，不能判定兼容。D1 的 800 µA 档本身不是阻断项，真正必要的是四项证据。整板因音频回流未闭环继续 HOLD，本报告不是放行单。\n\n## R17 门限误差预算（独立重算）\n\n原理图实际拓扑已核对：R17 为 VBUS_FUSED 到 USB_VBUS_SENSE 上臂，R18 24.3 kΩ 0.1% 下臂，U10 为 TPS3808G01，C22 1 nF 在 SENSE 上，CT 悬空。候选料号按 Yageo RT 系列编码解析为 0603、±0.5%、纸带、±25 ppm/°C、221 kΩ，该规格书的 0603/25 ppm 表中 0.1% 与 0.5% 的阻值覆盖范围都是 1 Ω 到 1 MΩ，候选在量产范围内。\n\n误差项取自 TI Rev N：可调型 VIT 全温 ±2%，迟滞最大 3%，SENSE 电流 ±25 nA。电阻项我分两档：A 档只含初始公差和 25 ppm×100 °C 温漂，与上轮方法一致；B 档再叠加 Yageo 规格书的寿命、高温、湿热、热冲击、焊接热各项验收限 ±0.5%，这是上轮没有计入的老化项。SENSE 电流折算到 VBUS 节点约 5.5 mV。\n\n| 项目 | 原 0.1%，A 档 | 候选 0.5%，A 档 | 原 0.1%，B 档 | 候选 0.5%，B 档 |\n|---|---:|---:|---:|---:|\n| 分压比误差 | 0.63% | 0.99% | 1.53% | 1.89% |\n| 下降门限下界 | 3.976 V | 3.961 V | 3.940 V | 3.925 V |\n| 下降门限上界 | 4.202 V | 4.217 V | 4.240 V | 4.255 V |\n| 上升门限上界 | 4.328 V | 4.343 V | 4.367 V | 4.382 V |\n| 对 4.40 V 空载裕量 | 72 mV | 57 mV | 33 mV | 18 mV |\n\n4.40 V 这个边界来自既有审核采用的 USB 低功率口下限，它是接口处的电压，而 SENSE 看的是 F1 之后的节点。按 Bourns 手册，MF-MSMF075-2 的初始最小电阻和跳脱后最大电阻分别为 0.11 Ω 和 0.45 Ω。\n\n| 充电电流 | F1 压降范围 | 4.40 V 源到达 VBUS_FUSED |\n|---:|---:|---:|\n| 100 mA | 11 到 45 mV | 4.355 到 4.389 V |\n| 500 mA | 55 到 225 mV | 4.175 到 4.345 V |\n\n这说明在 4.40 V 弱源下以 500 mA 充电时，原 0.1% 配置的上升门限上界 4.328 V 已经与节点电压重叠，候选只是把重叠再加深 15 mV。两者在该场景下都不能保证释放 RESET，差别不在精度档位上。高功率口 4.75 V 减最大压降后仍高于候选 B 档上界，该场景两者都通过。线缆压降未计入，会进一步压缩弱源场景。\n\n失效后果是 USB_VBUS_PRESENT 误报“未接入”或充电中误报“拔出”，不造成损坏。SENSE 节点电压最高约 0.55 V，远低于 6.5 V 限值。戴维南阻抗 21.9 kΩ 与 1 nF 的时间常数约 22 µs，候选不改变此值，也不影响复位延时。若整机工作温度按 U3 的 0 到 45 °C 保证范围收窄，温漂项只剩约四分之一，候选 B 档裕量回升到约 30 mV，但这需要先由负责人定义产品温度范围。\n\n**判断**：可在不改网络、不改封装的前提下采纳，条件是原理图 Tolerance 属性如实写 ±0.5%，供应商料号同步改为 C705957，R18 保持 0.1% 不动，并把“弱源 + 500 mA 充电 + PTC 跳脱后电阻”的慢扫测试写进样板验收。此前文档中“禁止未复核改 1%”的约束与本次 0.5% 经复核采纳不冲突。\n\n## J1、U3、D1 判断\n\n**J1 MLD-TYPE-C-3.1-16PIN-L7.35**。将敏连达图纸的推荐布局逐项与 GCT USB4105 图纸对照，总宽 8.64、电源地焊盘跨距 6.40 与 4.80、信号间距 0.50、信号焊盘 0.30×1.15、宽焊盘 0.60、外壳脚横向 5.78、纵向 3.68 与 4.18、定位孔 Ø0.65 和外壳槽 0.60 宽等全部相同，只有 3.49 对 3.50 的 0.01 mm 差异。原生封装的焊盘尺寸和间距与之一致，可以保持封装不动。PCB 数据中叠层物理层写明 FR4 两层 1.2 mm 标称。\n\n固定脚问题的实质：图纸左上视图标注 0.95，未标公差，也未说明适用板厚。GCT 订购表对同一外形提供 0.60、0.95、1.20 三档，原生 BOM 选 -120 与 1.2 mm 板对应。0.95 mm 脚在 1.2 mm 板上尖端停在底面以上约 0.25 mm，底面无法补焊，机械保持力完全依赖顶面向槽内的填锡，槽内有效啮合约八成。回流或热风装配可以成立，手工烙铁返修的保持力无法保证。另外原生封装后排外壳槽长 1.70 mm，两家图纸都是 1.80 mm，这是既有 0.1 mm 偏差，对两家连接器影响相同，不是本次引入的。\n\nMLD 图纸缺少耐久插拔次数、拔出力、适用板厚三项，额定 3 A 对 ≤0.5 A 充电无影响，-30 °C 下限只对低温产品定义有影响。**判断**：可作为样板回流装配的有条件替代，不能升为正式 BOM；放行前需要供应商书面确认适用板厚和脚长公差，加样板拉力或剖面填锡检查。\n\n**U3 SPH0645LM4H-1-8**。本地证据包只有 -B 版 Rev C 手册文本，没有任何 -1 版原厂资料，Knowles 也没有本地保存的变更通知，所以“兼容”目前没有任何依据，只能列为缺证据。原板 I²S 时钟与 BCLK/64 字选共享给功放，-1 版必须在以下项目上逐条对照 -B 版：引脚定义与顺序、封装 3.50×2.65×0.98 与底部进音孔位置、焊盘与钢网图、VDD 范围与板上实际供电网络、时钟范围 1.024 到 4.096 MHz、I²S 数据延迟与接收建立保持时间、18 位有效 24 位帧格式、SELECT 极性、睡眠阈值、灵敏度与 AOP、MSL 与回流次数。商城该料 10 个起订、1 到 3 工作日、整包四百余元，也不满足低价现货目标。**判断**：未采纳，无证据。\n\n**D1 漏电 400 到 800 µA**。原生 D1 已是 SMF6.0A-T13，Littelfuse 表格给出 Vrwm 6 V、漏电 400 µA 最大、击穿 6.67 到 7.37 V、钳位 10.3 V，国内 0 库存。800 µA 档替代中，以下四项是实质必要的：\n\n- **USB 挂起电流预算**。漏电是在 6 V 下给的上限，5 V 下更低但无保证；多出的 400 µA 占挂起允许值 2.5 mA 的约 16%。整板挂起电流本来就是未关闭项，接受前必须拿到整板预算。\n- **击穿与钳位**。候选 Vrwm 必须 ≥6 V，击穿下限必须高于 USB 5.25 V 上限，钳位电压在额定脉冲电流下要低于 BQ25180 IN 脚和 U9 的承受值；U9 在 F1 之前、击穿下限 6 V 的既有配合问题与 D1 选型无关。\n- **封装与极性**。SOD-123FL 本体与引脚尺寸要对照原生 2.7×1.8 封装，色环方向一致。\n- **浪涌等级**。若项目继续声称 IEC 61000-4-2/4-4 防护，需候选 200 W 10/1000 µs 与 Ipp 数据。\n\n不必要的担忧：发热只有约 4 mW；经 F1 的额外压降可忽略；漏电位于 VBUS 节点而非 SENSE 节点，不影响分压精度；漏电增大反而缩短拔线后 C9 放电时间。**判断**：800 µA 档不构成阻断，但 FTR、长晶、SEMIWARE 的候选手册都不在证据包内，上述四项全部待证据。\n\n## 分类清单与整板状态\n\n确定缺陷：\n\n- **R17 弱源场景裕量判断不完整**。上轮 56 mV 是空载、无老化的数值；计入电阻老化只剩 18 mV，计入 500 mA 充电的 F1 压降后为负。这是既有设计状态，不是候选引入，但必须写进验收条件。\n\n待证据：\n\n- **J1 候选固定脚**。供应商确认 0.95 mm 脚的适用板厚和公差，样板拉力或剖面检查，耐久与拔出力参数。\n- **U3 -1 版**。上述全部原厂对照项，一项都没有。\n- **D1 800 µA 候选**。四项必要证据，以及整板挂起电流预算。\n- **C15849**。国内 0 库存，本轮不采纳，C12/C13/C16 维持 C5673。\n\n可执行修复建议：\n\n- **R17 采纳流程**。只改元件属性与供应商料号，Tolerance 写 ±0.5%，不动焊盘、位置、网络、布线和 DRC 规则；保存重开后跑完整原理图与 PCB 检查；R17 候选现货 4150、50 颗起购、每颗 0.0978 元，整包 4.89 元。\n- **样板验收增项**。弱源慢扫按 4.40 V 和 4.75 V 两档，叠加 100 mA 与 500 mA 充电电流，PTC 常温与跳脱后各测一次，记录 RESET 释放与再断言电压。\n- **J1 样板用法**。若用 MLD 候选，限回流或热风装配，装配后做拉力或剖面检查，手工返修不计入保持力验证。\n\n整板状态：当前 SCH 与 PCB DRC 均为 0，但音频回流未整板闭环，恢复点与备份未变，本轮未修改任何文件、未启动其他代理、未下单。整板继续 HOLD。",
+  "ttft_ms": 4400,
+  "type": "result",
+  "duration_ms": 609664,
+  "uuid": "0959c41e-7192-4e13-bafd-e44254beb717",
+  "ttft_stream_ms": 3781,
+  "time_to_request_ms": 2805,
+  "first_content_frame_ms": 3781,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-fable-5-1": {
+      "inputTokens": 290,
+      "outputTokens": 27745,
+      "cacheReadInputTokens": 970315,
+      "cacheCreationInputTokens": 255860,
+      "webSearchRequests": 0,
+      "costUSD": 6.7499287500000005,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 14783,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 255860,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  }
+}

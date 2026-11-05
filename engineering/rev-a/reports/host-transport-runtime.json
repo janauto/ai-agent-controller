@@ -1,0 +1,12 @@
+{
+  "scope": "Native HIDAPI library import and read-only AI KEY USB enumeration; no device opened or claimed",
+  "versions": {
+    "hidapi": "0.15.0",
+    "bleak": "3.0.2",
+    "pyobjc-core": "12.2.2",
+    "pyobjc-framework-CoreBluetooth": "12.2.2"
+  },
+  "matching_ai_key_interfaces": 0,
+  "darwin_shared_open_verified": true,
+  "note": "Read-only enumeration found no AI KEY; shared-open API state read back without opening any device."
+}

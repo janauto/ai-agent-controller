@@ -1,0 +1,90 @@
+{
+  "SIDE_V": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 193.59894975022252,
+    "step_volume": 193.59894042400705,
+    "delta": -9.32621546212431e-06,
+    "relative_delta": -4.817286185775701e-08
+  },
+  "SIDE_S_TRIM": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 30.897353093822733,
+    "step_volume": 30.897046292908676,
+    "delta": -0.0003068009140569927,
+    "relative_delta": -9.929682750666788e-06
+  },
+  "SIDE_S": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 220.04208252911565,
+    "step_volume": 220.04206818715897,
+    "delta": -1.4341956671160005e-05,
+    "relative_delta": -6.51782445717505e-08
+  },
+  "TOP_LEFT": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 453.60369719996976,
+    "step_volume": 453.6036972026948,
+    "delta": 2.7250166567682754e-09,
+    "relative_delta": 6.0074833463426565e-12
+  },
+  "TOP_RIGHT": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 321.28504200454785,
+    "step_volume": 321.28504200589856,
+    "delta": 1.35071331897052e-09,
+    "relative_delta": 4.2040964949479365e-12
+  },
+  "ID_SHELL": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 35514.04731210098,
+    "step_volume": 35536.06778823616,
+    "delta": 22.020476135185163,
+    "relative_delta": 0.0006200497493757056
+  },
+  "PALM_PAD": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 987.6026546244957,
+    "step_volume": 987.471513476864,
+    "delta": -0.13114114763175166,
+    "relative_delta": -0.00013278735837502775
+  },
+  "HAND_STRAP": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 289.45001026769216,
+    "step_volume": 289.4500102743939,
+    "delta": 6.701725396851543e-09,
+    "relative_delta": 2.3153308547661077e-11
+  },
+  "STRAP_LOWER": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 108.87503500280783,
+    "step_volume": 108.87503500280778,
+    "delta": -5.684341886080802e-14,
+    "relative_delta": -5.220978239808791e-16
+  },
+  "STRAP_UPPER": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 108.87503500280783,
+    "step_volume": 108.87503500280778,
+    "delta": -5.684341886080802e-14,
+    "relative_delta": -5.220978239808791e-16
+  },
+  "STATUS_LIGHT": {
+    "valid": true,
+    "solids": 1,
+    "native_volume": 3.366294902125806,
+    "step_volume": 3.3662948693816657,
+    "delta": -3.274414028808792e-08,
+    "relative_delta": -9.727056375069838e-09
+  }
+}

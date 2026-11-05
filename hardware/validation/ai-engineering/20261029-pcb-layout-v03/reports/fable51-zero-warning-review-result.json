@@ -1,0 +1,119 @@
+{
+  "duration_api_ms": 651109,
+  "stop_reason": "end_turn",
+  "session_id": "361bb6f6-aed5-4cde-a7e1-563c64e69755",
+  "total_cost_usd": 5.51842375,
+  "usage": {
+    "input_tokens": 258,
+    "cache_creation_input_tokens": 150742,
+    "cache_read_input_tokens": 695215,
+    "output_tokens": 46544,
+    "output_tokens_details": {
+      "thinking_tokens": 31466
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 150742,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 5867,
+        "cache_read_input_tokens": 151017,
+        "cache_creation_input_tokens": 6463,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6463
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 258,
+      "outputTokens": 46544,
+      "cacheReadInputTokens": 695215,
+      "cacheCreationInputTokens": 150742,
+      "webSearchRequests": 0,
+      "costUSD": 5.51842375,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 31466,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 150742,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 61,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**复核结论先行**：按用户门槛不能发板，原理图仍 13 项，未屏蔽、未放宽。U8 的根因实验成立，且比文档描述更干净，但《诊断与处置》有两处事实偏差需要改写。E2 不是阴性结果而是无效实验。尚有一条正当本地路径和一项关键实验没有被排除。F7 清理本身关闭成立，但留下了诊断残留物必须处理。\n\n## 一、实验能证明什么，不能推广什么\n\n**对 U8 已证实的链条**。E1 回读显示 U8 实例确已改绑私有器件 PACK_V03_R9_TPS63001_DRC_R2_20261102，符号与焊盘均为私有，仍 13。正式 P2 的 U10 实例绑定私有器件 93af4b4d、私有封装 f64a6776，与云端 78a92d23 同名，仍报警。这两点一起把\"重建一致私有实体即可清零\"的假设否定了两次。E4 目录封装 12，E5 大写 12，E6 小写 13。E5 清除时器件仍是诊断器件、符号仍是 PACK_V03_ERC_U8，所以比对键只有封装库标题，区分大小写，与几何、实体绑定、符号名、器件名无关。别名也不算数，私有封装的描述已含三个目录别名却照样报警。\n\n**文档偏差一**。《诊断与处置》写 E6\"同步库内 Footprint 属性\"，源文件不支持。E6 库文件的 before 与 after 里内部 Footprint 属性都是 undefined，E5-case-correction 文件根本不含源。E6 的 before 就是 E5 大写态，所以 E5 大写与 E6 小写的内部属性同为 undefined。这反而是更干净的单变量对照，还顺带证明库内 Footprint 属性不是键。请按事实改写，不要保留\"已同步\"说法。\n\n**文档偏差二**。E2 脚本请求的是 VSON-10-EP(3x3)，回读标题却是小写 vson-10-ep(3x3)，复制接口把名字降成了小写，再叠加 undefined 属性。按 E5 与 E6 的大小写敏感结论，E2 的 13 什么也区分不了。\"平台是否接受封装族名\"仍然未知。这是目前唯一还有信息量的实验。它只能在副本做，做完必须删库项。如果族名能清零，那是平台自己定义的匹配粒度，族名对 R2 也属实，可以作为用户决策的候选，但我不替用户批准。\n\n**不能推广的部分**。其余 11 项没有一项做过 E4 型测试。D1 与 SW 的目录参照物还不确定，默认库查询里 C1977303 和 C115351 的记录都没有封装，系统库记录没有读到。项目归档里同时存在 SOD-123FL_L2.7-W1.8-LS3.7-RD 与 SOD-123F_L2.7-W1.7-LS3.6-RD 两个候选，说明参照存在但具体是谁未定。建议逐件做 E4 型实验，只在副本把实例指向归档中的目录封装，看计数是否减一。不建议逐件做 E5 型，因为那会在共享库里制造带目录名的假封装。\n\n**仍未排除的正当路径**只有两条本地的和一条平台侧的。第一，逐件比对自建与目录封装的制造层记录，审计脚本的 digest 可直接复用，完全一致的直接改绑目录封装。第二，不一致的按目录几何做真实再设计验证后采用。第三，向平台申请目录更正或换同 MPN 的其他编号，不属本地。删采购编号、换供应商、改规则、改名不改几何，这四条已被排除或被用户禁止。\n\n**不采用同名清零是正确的**。界线可以写成充要条件：改名合法，当且仅当改名后该封装在铜、阻焊、锡膏、孔、外形与装配层上与目录中同名封装逐记录相同。满足时改名没有必要，直接改绑目录封装即可。不满足时名字向 DFM、SMT 与 BOM 传递假信息，等同屏蔽。还要分清\"规范命名\"与\"目录精确名\"。按嘉立创命名法，R2 的真实规范名应是不带 TPS62410DRCR 后缀的 VSON-10 族名，它同样不会精确匹配。能清零的只有目录那一串，U8 已知几何不同，所以没有任何诚实的改名方案。\n\n## 二、F7 清理与 D1\n\n**F7 关闭成立**。源级比对只允许三个 COMPONENT 属性字段变化，其他任何记录差异都会触发断言。器件清单在还原图框日期后全等，DRC 全等，铺铜重建差异只有生成 id 与不超过 9.95e-13 的舍入。采购编号、网络、焊盘、走线没有动。\n\n两个保留意见。一是验证脚本对 CANVAS 差异静默跳过，应把内容列出来，哪怕只是视图状态。二是清理后没有重跑原理图与 PCB 一致性检查，PCB 侧的 Footprints 属性被编辑器整体删除，虽无害，仍要确认\"更新 PCB\"没有待处理项。\n\n**D1 的子部件名**。SMF5.0A-T13.1 来自私有符号 PACK_V03_ERC_D1，不是采购备选，不进网表、BOM 或采购。保留不算错误，但与\"无陈旧引用\"的目标不符。正确修法是在库编辑器里改该符号的子部件名，再更新实例，核对引脚 uuid 与网络不变，不做文本替换。D1 是否因符号名触发报警尚未证明，上述 D1 的 E4 型测试可一并回答。\n\n**必须立即处理的残留**。全部脚本里没有任何库删除调用。E5 的云端封装 33068bf7 仍在共享私有库里，E6 只是把标题改回小写，它仍带 undefined 属性和诊断字段。E2 的 vson-10-ep(3x3)、E1 器件、两个诊断器件也都还在。诊断原理图 99_DIAGNOSTIC 仍留在正式工程内。这些正是\"隐瞒\"路径的半成品，应删除或隔离并留痕。\n\n## 三、目录封装能否恢复，以及发板结论\n\n| 项目 | TI DRC0010J | 目录封装 | 自建 R2 |\n|---|---|---|---|\n| 引脚焊盘 mm | 0.24×0.60 | 0.24×0.85 与 0.23×0.80 | 0.24×0.60 |\n| 行距 mm | 2.80 | 3.00 | 2.80 |\n| 焊盘内缘 mm | 1.10 | 1.075 与 1.10 | 1.10 |\n| EP 铜 mm | 1.65×2.40 | 1.52×1.78 加四条宽 0.29 伸到 ±1.71 的臂 | 按 TI |\n| EP 锡膏 | 约 80% 分窗 | 整铜 | 6 窗 78.6% |\n\n目录版焊盘内缘与 TI 相同，只是趾部外延约 0.2 mm，EP 缩小并带伸出本体 0.21 mm 的烙铁接触臂。这是手焊取向的变体，引脚 1 在左上、逆时针编号，与 DRC0010J 一致。TPS62410 后缀只表示来源，同属 DRC0010J，没有电气错误的证据。两侧焊盘尺寸不对称是绘制粗糙，不是失效。\n\n但它不能\"有依据直接恢复\"。U8 布线预检与 Gerber 探针都只针对 R2 几何做过。目录版外扩与 EP 臂需要重做间距核对、网络映射核对、锡膏策略决定与制造文件探针。换掉 U8 也只减一项。结论是\"可在再设计验证后采用\"，不是\"可恢复\"。\n\n**不能发板**。门槛是 0 且不屏蔽，现状 13。未解决事项如下。\n\n1. 13 项警告仍在，门槛未达。\n2. 11 项未做 E4 型根因测试，D1 与 SW 的目录参照未定。\n3. E2 需用显式大写标题重做，做完删库项。\n4. 诊断库项与诊断原理图未删除，必须处理并留痕。\n5. 《诊断与处置》关于 E6 属性同步与 E2 性质的表述要改正。\n6. D1 子部件名在库编辑器修正并核对引脚。\n7. 清理后重跑原理图与 PCB 一致性，列出 CANVAS 差异。\n8. 新制造候选包尚未导出核对，旧包不是交付物。\n\n本文是对诊断与清理的复核意见，不是项目验收通过。",
+  "ttft_ms": 1762,
+  "type": "result",
+  "duration_ms": 651608,
+  "uuid": "35e63cf0-241a-4863-934f-9057b577e23d",
+  "ttft_stream_ms": 1588,
+  "time_to_request_ms": 47,
+  "first_content_frame_ms": 1588,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-fable-5-1": {
+      "inputTokens": 258,
+      "outputTokens": 46544,
+      "cacheReadInputTokens": 695215,
+      "cacheCreationInputTokens": 150742,
+      "webSearchRequests": 0,
+      "costUSD": 5.51842375,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 31466,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 150742,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  }
+}

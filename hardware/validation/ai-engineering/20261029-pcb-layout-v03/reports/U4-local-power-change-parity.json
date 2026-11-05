@@ -1,0 +1,16 @@
+{
+  "before": "u6-power-first-r2-reopened-readback.json",
+  "after": "u4-local-power-r2-reopened-readback.json",
+  "old_route_count": 141,
+  "changed_old_route_ids": [],
+  "added": {
+    "VIA": 7,
+    "LINE": 33
+  },
+  "all_component_geometry_and_pads_identical": true,
+  "native_drc": {
+    "Connection Error": 144
+  },
+  "new_vias_tented": true,
+  "pass": true
+}

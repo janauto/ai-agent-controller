@@ -1,0 +1,3 @@
+const doc=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(doc.uuid!=='8c7883d2e7a5118d')throw Error('wrong document');
+const components=await eda.sch_PrimitiveComponent.getAll();const devices=[];for(const c of components){const ref=c.getState_Designator();if(ref)devices.push({ref,id:c.getState_PrimitiveId(),pins:await eda.sch_PrimitiveComponent.getAllPinsByPrimitiveId(c.getState_PrimitiveId())});}
+return{doc,netlist:JSON.parse(await(await eda.sch_ManufactureData.getNetlistFile('controller','JLCEDA')).text()),devices,drc:await eda.sch_Drc.check(true,false,true),passed:await eda.sch_Drc.check(true,false,false),texts:await eda.sch_PrimitiveText.getAll(),rectangles:await eda.sch_PrimitiveRectangle.getAll(),source:await eda.sys_FileManager.getDocumentSource()};

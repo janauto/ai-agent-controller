@@ -1,0 +1,82 @@
+{
+  "status": "DRAFT_NOT_FROZEN",
+  "board_outline": null,
+  "stackup": null,
+  "copper_thickness_um": null,
+  "antenna_keepout": null,
+  "coordinate_system": null,
+  "connector_poses": null,
+  "max_component_heights": null,
+  "net_classes": {
+    "USB_D_PLUS/USB_D_MINUS": {
+      "type": "differential",
+      "target_impedance_ohm": null,
+      "width_mm": null,
+      "gap_mm": null,
+      "length_skew_mm": null,
+      "reference_plane": null,
+      "basis": "准确模组/USB约束+真实叠层，尚未计算，不直接套固定线宽"
+    },
+    "3V3/VSYS/VBAT/VBUS": {
+      "type": "power",
+      "peak_current_a": null,
+      "width_mm": null,
+      "allowed_temperature_rise_c": null
+    },
+    "I2C_SDA/I2C_SCL": {
+      "type": "single_ended",
+      "speed_hz": null,
+      "capacitance_pf": null,
+      "rise_time_ns": null
+    },
+    "I2S": {
+      "type": "single_ended",
+      "clock_hz": null,
+      "timing_budget_ns": null
+    }
+  },
+  "power_cases": [
+    {
+      "name": "USB供电+系统峰值+充电",
+      "inputs": null,
+      "calculations": null,
+      "datasheet_locators": null,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "name": "仅电池高电压",
+      "inputs": null,
+      "calculations": null,
+      "datasheet_locators": null,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "name": "仅电池截止前低电压",
+      "inputs": null,
+      "calculations": null,
+      "datasheet_locators": null,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "name": "无线发射+最大音频+触觉并发",
+      "inputs": null,
+      "calculations": null,
+      "datasheet_locators": null,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "name": "冷启动/固件未配置",
+      "inputs": null,
+      "calculations": null,
+      "datasheet_locators": null,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "name": "休眠/关机/故障恢复",
+      "inputs": null,
+      "calculations": null,
+      "datasheet_locators": null,
+      "verdict": "UNKNOWN"
+    }
+  ]
+}

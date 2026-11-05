@@ -1,0 +1,21 @@
+{
+  "selected_sources": [
+    "docs/engineering/03-踩坑库.md",
+    "docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+    "hardware/validation/ai-engineering/20261102-kicad-happy-review/任务归档.md",
+    "hardware/validation/ai-engineering/20261102-kicad-happy-review/审核报告.md"
+  ],
+  "written_targets": [
+    "projects/ai-controller/archive-manifest.json",
+    "projects/ai-controller/docs/engineering/03-踩坑库.md",
+    "projects/ai-controller/docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261102-kicad-happy-review/任务归档.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261102-kicad-happy-review/审核报告.md"
+  ],
+  "unrelated_pending_targets_excluded": [
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261102-native-zero/任务归档.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/fable51-zero-warning-diagnostic-review.md"
+  ],
+  "push_performed": false,
+  "remote_private_verified": false
+}

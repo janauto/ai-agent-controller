@@ -1,0 +1,20 @@
+{
+  "private_geometry_checks": [
+    {
+      "ref": "U6",
+      "uuid": "7b5396d3d85c4e41ae0e6c4a4513e75b",
+      "corrected_leads": 10,
+      "radius_mm": 0.05,
+      "all_other_pad_fields_unchanged": true
+    },
+    {
+      "ref": "U8",
+      "uuid": "b53db35c942c425f9c86f87c16260c5c",
+      "corrected_leads": 10,
+      "radius_mm": 0.05,
+      "all_other_pad_fields_unchanged": true
+    }
+  ],
+  "pass": true,
+  "manufacturing_release": false
+}

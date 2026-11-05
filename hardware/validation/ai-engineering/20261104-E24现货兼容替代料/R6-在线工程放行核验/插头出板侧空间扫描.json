@@ -1,0 +1,42 @@
+[
+  {
+    "length": 0.5,
+    "outside_outer_mm3": 0.0,
+    "outside_cavity_mm3": 0.0
+  },
+  {
+    "length": 1,
+    "outside_outer_mm3": 0.0,
+    "outside_cavity_mm3": 0.0
+  },
+  {
+    "length": 1.5,
+    "outside_outer_mm3": 0.0,
+    "outside_cavity_mm3": 0.0
+  },
+  {
+    "length": 2,
+    "outside_outer_mm3": 0.0,
+    "outside_cavity_mm3": 0.0
+  },
+  {
+    "length": 3,
+    "outside_outer_mm3": 0.0,
+    "outside_cavity_mm3": 0.312
+  },
+  {
+    "length": 4,
+    "outside_outer_mm3": 0.0,
+    "outside_cavity_mm3": 36.431
+  },
+  {
+    "length": 6,
+    "outside_outer_mm3": 24.621,
+    "outside_cavity_mm3": 150.671
+  },
+  {
+    "length": 8,
+    "outside_outer_mm3": 138.842,
+    "outside_cavity_mm3": 264.911
+  }
+]

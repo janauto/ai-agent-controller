@@ -1,0 +1,9 @@
+{
+  "text": "請把按鈕顏色從灰色改成藍色,保留其他內容。",
+  "engine": "whisper.cpp v1.9.4 / small multilingual / local",
+  "duration_s": 5.090375,
+  "elapsed_s": 45.304377709,
+  "wav_sha256": "733daa9ed108f85ef1e879497d8adec37d187938895c53c362e4e92519d0b17c",
+  "fixture": "macOS Tingting synthesized speech; not microphone hardware",
+  "spoken_text": "请把按钮颜色从灰色改成蓝色，保留其他内容。"
+}

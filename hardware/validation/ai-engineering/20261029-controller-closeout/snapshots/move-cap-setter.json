@@ -1,0 +1,53 @@
+{
+  "type": "result",
+  "id": "1a3e938b-a134-40bc-9888-55efd81152c3",
+  "result": {
+    "async": false,
+    "primitiveType": "Component",
+    "primitiveId": "18f271941f4682b4",
+    "componentType": "part",
+    "x": 350,
+    "y": 2900,
+    "subPartName": "CL10A106KP8NNNC.1",
+    "rotation": 0,
+    "mirror": false,
+    "addIntoBom": true,
+    "addIntoPcb": true,
+    "net": "",
+    "component": {
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "uuid": "284f29361b596b67",
+      "name": "CL10A106KP8NNNC"
+    },
+    "symbol": {
+      "uuid": "5a97c55dd2d6becd",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "CL10A106KP8NNNC"
+    },
+    "footprint": {
+      "uuid": "de6f81dcf7b5714b",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "name": "C0603"
+    },
+    "designator": "C7",
+    "name": "={Value}",
+    "uniqueId": "gge17",
+    "manufacturer": "SAMSUNG(三星)",
+    "manufacturerId": "CL10A106KP8NNNC",
+    "supplier": "LCSC",
+    "supplierId": "C19702",
+    "otherProperty": {
+      "PCB Layer": "Default",
+      "LCSC Part Name": "10uF ±10% 10V",
+      "Supplier Footprint": "0603",
+      "JLCPCB Part Class": "Basic Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html",
+      "Value": "10uF",
+      "Tolerance": "±10%",
+      "Voltage Rating": "10V",
+      "Temperature Coefficient": "X5R",
+      "Description": "容值:10uF;精度:±10%;额定电压:10V;温度系数:X5R;"
+    }
+  },
+  "timestamp": 1793205070109
+}

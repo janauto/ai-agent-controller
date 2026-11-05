@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-10-29T23:47:23.753070+08:00",
+  "stage": "Final packaging",
+  "observed_failure": "TimeoutError: [Errno 60] Operation timed out while Path.read_bytes collected delivery files",
+  "observed_file_state": "iCloud compressed,dataless flags on multiple generated STL/source files",
+  "recovery": [
+    "Requested brctl downloads of task files",
+    "Read complete files into local temporary staging",
+    "Hashed actual bytes and built ZIP from local staging",
+    "ZIP CRC tested; copied via same-directory temporary file, SHA-256 compared, then os.replace published"
+  ],
+  "scope": "File availability recovery; CAD geometry unchanged; no synthetic substitute for missing file",
+  "result": "Recovered; delivery archive verified"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "FAIL_EXTERNAL_ENVELOPE",
+  "native_collision_scope": "reports/mechanical-design11-validation.json remains a valid nominal collision/sweep pass",
+  "outside_outer_envelope_mm3": {
+    "BatteryKeeper": 15.325418353141279,
+    "BatteryScrewL": 0.6162102841647105,
+    "BatteryScrewR": 0.6161649910042738
+  },
+  "disposition": "Superseded for release. DESIGN12 moves keeper to Y20, fastener axes to X +/-16.7, puts nuts below pouch, confines upper posts and beam to interior envelope."
+}

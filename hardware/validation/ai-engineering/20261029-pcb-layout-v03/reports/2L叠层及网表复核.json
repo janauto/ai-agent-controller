@@ -1,0 +1,117 @@
+{
+  "scope": "Stackup and pin-net parity only, not electrical or manufacturing release",
+  "document_uuid": "0133d0f8cb5cbe71",
+  "physical_layers": [
+    [
+      3,
+      {
+        "material": "",
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1
+      }
+    ],
+    [
+      7,
+      {
+        "material": "",
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 2
+      }
+    ],
+    [
+      5,
+      {
+        "material": "",
+        "thickness": 0.598,
+        "permittivity": 3.8,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 3
+      }
+    ],
+    [
+      1,
+      {
+        "material": "Outer layer thickness 1oz",
+        "thickness": 1.378,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1000
+      }
+    ],
+    [
+      361,
+      {
+        "material": "FR4 - 2 layer 1.2mm nominal; impedance pending",
+        "thickness": 43.291,
+        "permittivity": 4.6,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1001
+      }
+    ],
+    [
+      2,
+      {
+        "material": "Outer layer thickness 1oz",
+        "thickness": 1.378,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 9000
+      }
+    ],
+    [
+      6,
+      {
+        "material": "",
+        "thickness": 0.598,
+        "permittivity": 3.8,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10000
+      }
+    ],
+    [
+      8,
+      {
+        "material": "",
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10001
+      }
+    ],
+    [
+      4,
+      {
+        "material": "",
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10002
+      }
+    ]
+  ],
+  "thickness_mm": 1.1999722,
+  "copper_layers": [
+    1,
+    2
+  ],
+  "component_count": 56,
+  "pads_count": 255,
+  "net_count": 34,
+  "pin_net_parity": true,
+  "save_reopen_verified": true,
+  "H3_drill_mm": 2.20000068,
+  "H3_npth_pad_mm": 2.20000068
+}

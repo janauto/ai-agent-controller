@@ -1,0 +1,48 @@
+{
+  "scope": "J2 direct-solder battery leads; product fabrication HOLD",
+  "schematic_and_pcb_native_checks": {
+    "P1": [],
+    "P2": [],
+    "PCB": []
+  },
+  "pcb_uuid": "fee77b071a08564b",
+  "pcb_display_name": "01-E24-R7电池直焊-候选勿打板",
+  "J2_add_into_BOM": false,
+  "J2_pad_nets": {
+    "1": "VBAT",
+    "2": "GND",
+    "3": "BAT_NTC",
+    "4": "",
+    "5": ""
+  },
+  "installed_L1": "C53285367",
+  "geometry_vs_pre_PH_L1_checkpoint": {
+    "LINE": true,
+    "VIA": true,
+    "POLY": true,
+    "REGION": true,
+    "RULE": true,
+    "NET": true,
+    "PAD_NET": true,
+    "POUR": true,
+    "PAD": true
+  },
+  "all_component_XY_restored": true,
+  "line_count": 1208,
+  "via_count": 192,
+  "CAM_copper_side_files": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_BottomLayer.GBL"
+  ],
+  "BOM_supplier_codes": 31,
+  "BOM_placement_count": 60,
+  "source_sha256": "029c829bcb5706a59eeb54f03a45cb862ce98e2499ff3000041d9042deeb04a6",
+  "cam_sha256": "78894ed76214820c6d6da5c248f3fb55d2d01ef0b32fc3ec2a895161fc7ff4ba",
+  "open_checks": [
+    "actual battery harness pinout and strain relief",
+    "audio/USB return-path validation",
+    "board-house microphone-port DFM",
+    "assembled board functional test",
+    "freeze actual wire gauge against battery peak current, voltage drop and pad fit"
+  ]
+}

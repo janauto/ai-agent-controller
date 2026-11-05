@@ -1,0 +1,11 @@
+{
+  "scope": "real temporary filesystem operations; local exact replacement adapter, not AI or physical hardware",
+  "status": "PASS",
+  "exit_code": 0,
+  "log": "test_adapter_failure_no_write (__main__.Transactions) ... ok\ntest_ambiguous_replace_rejected (__main__.Transactions) ... ok\ntest_binary_and_limit (__main__.Transactions) ... ok\ntest_cancel_during_inference_discards_late_result (__main__.Transactions) ... ok\ntest_cancel_invalidates_tokens (__main__.Transactions) ... ok\ntest_changed_after_preview (__main__.Transactions) ... ok\ntest_concurrent_apply_at_most_once (__main__.Transactions) ... ok\ntest_context_stale_before_send (__main__.Transactions) ... ok\ntest_duplicate_send_cannot_run_two_models (__main__.Transactions) ... ok\ntest_hard_link_rejected (__main__.Transactions) ... ok\ntest_malformed_adapter_result (__main__.Transactions) ... ok\ntest_missing_apply_permission (__main__.Transactions) ... ok\ntest_no_automatic_replay_after_restart (__main__.Transactions) ... ok\ntest_receipt_failure_never_report_success (__main__.Transactions) ... ok\ntest_symlink_and_traversal (__main__.Transactions) ... ok\ntest_two_confirmations_and_verified_undo (__main__.Transactions) ... ok\ntest_undo_preserves_newer_edit (__main__.Transactions) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 0.087s\n\nOK\n",
+  "sha256": {
+    "host/transactions.py": "c29cfdde98de4b5b094afef42b2d6dd0e329e574b074efff34c63893102326de",
+    "host/local_adapter.py": "637ce158801b3edfe25867e086a204e7659d82a34ef9cc386b776379a3e91681",
+    "tests/host_transactions_test.py": "1e53e61d4b09476a07b83830e56e79c6f7a5f7c40848000ac8b3f3b4c7540d57"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "duration_api_ms": 217785,
+  "stop_reason": "end_turn",
+  "session_id": "5bc69bf9-d072-4b80-8bfc-54f52fcb9709",
+  "total_cost_usd": 2.6457005,
+  "usage": {
+    "input_tokens": 162,
+    "cache_creation_input_tokens": 89467,
+    "cache_read_input_tokens": 259762,
+    "output_tokens": 15796,
+    "output_tokens_details": {
+      "thinking_tokens": 9152
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 89467,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 9507,
+        "cache_read_input_tokens": 91556,
+        "cache_creation_input_tokens": 4649,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4649
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 162,
+      "outputTokens": 15796,
+      "cacheReadInputTokens": 259762,
+      "cacheCreationInputTokens": 89467,
+      "webSearchRequests": 0,
+      "costUSD": 2.6457005,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 9152,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 89467,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 31,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "复审完成。以下为独立结论，全部基于实际读取的附件与源文件。\n\n## 1 官方依据证明了什么、没证明什么\n\n**图1** 是封装向导截图，页签为 BGA121C40P11X…，不是 BQ25180。圈选项只是「应用 IPC-7351B 封装名」的命名开关，底部还注明「生成的焊盘尺寸将稍微大于填写的尺寸」。它不显示任何焊盘参数。\n\n**图2** 与当前 TI 图纸不一致。对照 `sources/BQ25180-package-52.png`：\n\n| 项目 | 图2 | TI 4229296/A（2022-12） |\n|---|---|---|\n| 球径 | 0.21–0.25 | 0.23–0.27 |\n| D | 1.531–1.592 | 1.570–1.610 |\n| E | 0.836–0.896 | 1.020–1.060 |\n\n图2 没有图号、版本和 TI 页眉。目录封装名 L1.6-W0.9 与图2 吻合，说明 0.184 是按图2 球标称 0.23 × 80% 算出来的，而不是按现行图纸。按嘉立创自己的「缩 20%」规则套现行图纸的标称球 0.25，结果应是 0.20，不是 0.184。\n\n**图3** 表格内部自相矛盾：标称球 0.23 乘 0.8 得 0.184，表里却写标称焊盘 0.20、范围 0.20–0.17。这两个数正是 IPC-7351A 表中 0.25 球那一行，见 `sources/TI-SPRACA4-2017.txt:76` 和 `sources/IPC-Midwest2007-BGA.txt:43`。所以这不是 IPC-7351B 原文，而是 7351A 近似表的转抄，且行号对错了。\n\n综上，官方回信证明的只有一点：0.184 来自通用「球径缩 20%」法，这是行业常见做法，不是胡来。它没有证明：目录封装对应现行 TI 图纸版本；目录封装的阻焊和锡膏参数；ATTRMATCHCODE 比较哪些字段；以及自建封装的正规绑定路径。您 14:30 邮件的三个问题一个都没被回答。\n\n## 2 「0.17–0.20 是制造变动，非设计目标」的适用范围\n\n这句话在 SPRACA4 第 2 页表 1 之后，`TI-SPRACA4-2017.txt:87-89`。它是 TI 对 AM57xx 0.8 mm 间距 BGA 如何读 7351A 表的说明，教人取「标称焊盘」列为目标。Midwest 资料把同一列叫 Land Variation，并说 7351A 计算器用这张表。\n\n适用范围：它说明如何使用那张近似表，不是标准条款，也不针对 DSBGA。关键是 0.184 和 0.23 都不是那张表直接产出的值。表里没有 0.23 球这一行，0.25 球给 0.20，0.20 球给 0.17；而 TI 示例 0.23 约为标称球 0.25 的 92%，也不是 20% 缩减。因此用这句话判 0.184 违规是过度解读，用 IPC 表判 TI 0.23 违规同样是过度解读。TI 图纸第 53 页 note 3 明确写「最终尺寸可因制造公差与布线约束而变」，并指向 SNVA009。两者都是合法区间内的工程选择，没有唯一绝对值。\n\n## 3 能否直接换 0.184 正式放行 U5\n\n不能仅凭本轮回信正式放行，但理由不是 0.184 不可焊。理由有三：\n\n- **来源版本不符。** 目录封装源图与现行 4229296/A 的球径和 E 尺寸都不同，LCSC 字段又写 DSBGA-8(1.1x1.6)，三个宽度各不相同。\n- **阻焊参数未知。** `E18-native-footprints.json:935-937` 显示目录封装阻焊、锡膏扩展均为 null，实际开窗由工程规则决定。0.4 间距下若按常见 0.1 mm 默认扩展，相邻开窗之间的阻焊桥会接近于零。自建 0.23 版扩展为 0.03 mm，见同文件 3661 行，阻焊桥约 0.11 mm。这点必须用真实工程规则核算。\n- **匹配警告消失只证明 UUID 与目录一致**，`E18-matrix-audit.json:106-129` 已说明，不证明几何已验证。\n\n保持 TI 0.23 在工艺上是稳妥选择，有 TI 示例和 note 3 支持。但在嘉立创不修目录或不给绑定路径之前，它做不到原生零警告，这是工具约束，不是焊接问题。两个目标目前无法同时满足，应如实记录，不要为了零警告去换几何，也不要把单个 U5 警告当成整板不可放行的理由。\n\n**不必要的阻塞有三处：** 向客服索要 IPC-7351B 原文，对方拿不出也不需要；要求 0.184 先有工艺验证才能上任何板，试验板本身就是获取验证的方式；把 ATTRMATCHCODE 当作整板门禁，它只影响 U5 一个库属性一致性项。\n\n## 4 推荐最小后续验证\n\n1. **回信收窄到三问**：目录封装 81f3…的源图号与版本，其阻焊和锡膏扩展值，自建封装保留 C3682423 的正规绑定路径。附上图2 与 4229296/A 的尺寸差异表。\n2. **本地只读核算**：在真实工程规则下算出 0.184 封装的实际阻焊开窗和相邻阻焊桥宽度，与嘉立创最小阻焊桥对比。0.23 版同样核算一次。\n3. **试验板可以现在做**：同一板放 0.184 目录版和 0.23 自建版各至少一片，手工双层热风焊接后做导通、倾斜推力和边缘显微检查。试验板允许带警告，须在闭环文件中标注。\n4. **正式释放**只在试验结果出来后决定几何，并把所选封装 UUID、铜、阻焊、锡膏值和源图版本写入闭环记录。若保留 0.23，U5 的匹配警告作为已记录、未屏蔽的开放项挂在工单下，不能宣称整板零警告；若改 0.184，须先完成第 2 步核算并拿到第 1 步的版本答复。\n\n另注意：自建 0.23 版锡膏扩展为 -1000 mil，即无钢网开口，手工焊接可接受，若日后交嘉立创贴片须改回。",
+  "ttft_ms": 2468,
+  "type": "result",
+  "duration_ms": 228045,
+  "uuid": "6dde6836-4bb7-40f6-ac9a-a5ede233701a",
+  "ttft_stream_ms": 1313,
+  "time_to_request_ms": 57,
+  "first_content_frame_ms": 1313,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+    "claude-fable-5-1": {
+      "inputTokens": 162,
+      "outputTokens": 15796,
+      "cacheReadInputTokens": 259762,
+      "cacheCreationInputTokens": 89467,
+      "webSearchRequests": 0,
+      "costUSD": 2.6457005,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 9152,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 89467,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  }
+}

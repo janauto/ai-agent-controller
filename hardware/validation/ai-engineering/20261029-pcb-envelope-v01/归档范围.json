@@ -1,0 +1,30 @@
+{
+  "selected": [
+    "projects/ai-controller/docs/engineering/05-接口与待定项.md",
+    "projects/ai-controller/docs/engineering/09-项目全程归档与AI-EDA踩坑.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-envelope-v01/布局说明.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-envelope-v01/任务归档.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-layout-frontload-review/PCB-Layout前置判断.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-layout-frontload-review/任务归档.md",
+    "projects/ai-controller/archive-manifest.json"
+  ],
+  "deferred_other_changes": [
+    "projects/ai-controller/hardware/validation/ai-engineering/2026-10-05-rev-a-ble-wifi-battery/失败与恢复.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/2026-10-05-rev-a-ble-wifi-battery/操作记录.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/2026-10-05-rev-a-sensors-usb-mounts/失败与恢复.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/2026-10-05-rev-a-sensors-usb-mounts/操作记录.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/DMT_EditorControl.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/DMT_Project.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/LIB_Device.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/PCB_Document.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/PCB_ManufactureData.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/SCH_Document.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/SCH_ManufactureData.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/SCH_PrimitiveComponent.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/SCH_PrimitiveText.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/SCH_PrimitiveWire.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/SYS_FileSystem.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-controller-closeout/sources/quick.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/feedback-reset/操作记录.md"
+  ]
+}

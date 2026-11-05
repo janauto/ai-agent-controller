@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.tabId!=='fee77b071a08564b@584e735356994bad95ca9e4e224750d0')throw Error('wrong');await eda.pcb_SelectControl.clearSelected();await eda.pcb_SelectControl.doSelectPrimitives(['09569df65b604b4ce13']);return {id,selected:await eda.pcb_SelectControl.getAllSelectedPrimitives_PrimitiveId()};

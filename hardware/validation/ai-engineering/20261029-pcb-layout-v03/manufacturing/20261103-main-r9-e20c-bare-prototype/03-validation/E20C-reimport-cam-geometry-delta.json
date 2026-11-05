@@ -1,0 +1,56 @@
+[
+  {
+    "file": "Gerber_BottomLayer.GBL",
+    "symmetric_difference_mm2": 0.0,
+    "loss_mm2": 0.0,
+    "gain_mm2": 0.0,
+    "diff_bounds_mm": [],
+    "loss_parts": [],
+    "gain_parts": []
+  },
+  {
+    "file": "Gerber_BottomSolderMaskLayer.GBS",
+    "symmetric_difference_mm2": 0.0,
+    "loss_mm2": 0.0,
+    "gain_mm2": 0.0,
+    "diff_bounds_mm": [],
+    "loss_parts": [],
+    "gain_parts": []
+  },
+  {
+    "file": "Gerber_TopLayer.GTL",
+    "symmetric_difference_mm2": 0.0,
+    "loss_mm2": 0.0,
+    "gain_mm2": 0.0,
+    "diff_bounds_mm": [],
+    "loss_parts": [],
+    "gain_parts": []
+  },
+  {
+    "file": "Gerber_TopPasteMaskLayer.GTP",
+    "symmetric_difference_mm2": 0.0,
+    "loss_mm2": 0.0,
+    "gain_mm2": 0.0,
+    "diff_bounds_mm": [],
+    "loss_parts": [],
+    "gain_parts": []
+  },
+  {
+    "file": "Gerber_TopSolderMaskLayer.GTS",
+    "symmetric_difference_mm2": 0.0,
+    "loss_mm2": 0.0,
+    "gain_mm2": 0.0,
+    "diff_bounds_mm": [],
+    "loss_parts": [],
+    "gain_parts": []
+  },
+  {
+    "file": "Gerber_BottomPasteMaskLayer.GBP",
+    "symmetric_difference_mm2": 0.0,
+    "loss_mm2": 0.0,
+    "gain_mm2": 0.0,
+    "diff_bounds_mm": [],
+    "loss_parts": [],
+    "gain_parts": []
+  }
+]

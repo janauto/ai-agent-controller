@@ -1,0 +1,4 @@
+{
+  "status": "INTERRUPTED_AFTER_CONFIRMED_INTERFERENCES",
+  "reason": "Source corrected after actual shell/side-guide, microphone/left-carrier and fastener interference. Complete recheck uses per-solid bounding boxes to avoid expensive unrelated compound intersections."
+}

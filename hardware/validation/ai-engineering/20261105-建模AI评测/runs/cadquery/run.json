@@ -1,0 +1,18 @@
+{
+  "tool": "CadQuery 2.8.0 (Python 3.12, OCP/OCCT 内核)",
+  "invocation": "cd /private/tmp && ~/.local/share/kb-cad-eval/venv/bin/python runs/cadquery/t1_tray.py ; ... t2_keycap.py ; ... t3_shell.py ; T4: ... t1_tray.py --clearance 0.5 --wall 2.0 --out T4_tray.step ; ... t3_shell.py --wall 1.6 --prefix T4",
+  "tasks": {
+    "T1": {"status": "done", "attempts": 1, "notes": "offset2D(kind='intersection') 尖角偏移；单实体、有效；包围盒 X -1.9..25.9 Y -1.9..96.4 Z -5.6..1.2；与主板(含孔)相交体积 0。"},
+    "T2": {"status": "done", "attempts": 1, "notes": "双圆柱环 ∩ 裁切盒得到帽体，faces('>Z').edges() 倒圆 0.3 后再融合顶柱/腿/钩；单实体、有效；包围盒 X ±11 Y ±7.5 Z -3.5..0.9。腿顶插入到 Z=-0.5（壳体材料内），避免穿出顶面。"},
+    "T3": {"status": "done", "attempts": 2, "notes": "第 1 次用 cq.Solid.makeLoft 默认（弦长参数化）放样，内腔在 Y≈63 收到半宽 11.985 < 12，主板相交体积 0.0053 mm³（非 0）。第 2 次改用 OCP BRepOffsetAPI_ThruSections + 向心参数化（仍为光滑非直纹、5 个截面精确通过），两半壳与主板相交体积均为 0。装板按考题用板底 Z=-0.6。"},
+    "T4": {"status": "done", "attempts": 2, "notes": "同一脚本命令行改参：t1_tray.py --clearance 0.5 --wall 2.0（1 次）、t3_shell.py --wall 1.6（1 次）；均单实体、有效、与主板相交体积 0。"}
+  },
+  "started_at": "2026-11-05T06:24:22Z", "finished_at": "2026-11-05T06:33:04Z",
+  "human_intervention": "无",
+  "known_issues": [
+    "T3 光滑放样在截面之间明显外鼓：外壳最大全宽约 58.9 mm（Y≈15，相邻截面仅 46/50），这是 OCCT ThruSections 插值的固有过冲，考题未约束截面之间形状，未做额外修正。",
+    "T3 放样用了底层 OCP（ThruSections 向心参数化），因为 CadQuery 的 makeLoft/loft 不暴露参数化选项；默认参数化会导致与主板 0.0053 mm³ 干涉。",
+    "参数 JSON 中 dxf_to_assembly.bottom_z = -7.4，考题 T3 写板底 Z=-0.6；按考题使用 -0.6。",
+    "T2 腿/顶柱插入帽体的深度（腿顶 Z=-0.5、柱顶 Z=t/2）是建模实现选择，考题只要求与帽体融合。"
+  ]
+}

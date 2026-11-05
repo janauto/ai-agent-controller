@@ -1,0 +1,64 @@
+{
+  "scope": "Pin metadata, net/BOM parity, selected topology and offline negative controls only",
+  "full_electrical_validation": false,
+  "physical_hardware_tested": false,
+  "components": 56,
+  "pins": 244,
+  "types": {
+    "Ground": 16,
+    "Power": 15,
+    "IN": 29,
+    "OUT": 11,
+    "BI": 33,
+    "Passive": 139,
+    "Open Collector": 1
+  },
+  "nc_count": 38,
+  "pin_geometry_and_nc_unchanged": true,
+  "pin_net_map_unchanged": true,
+  "bom_unchanged_from_C9_updated_input": true,
+  "eda_drc": [],
+  "bounded_semantic_errors": [],
+  "negative_controls": [
+    {
+      "name": "I2S clock output short",
+      "detected": [
+        "interface:U1.5",
+        "multiple_push_pull_outputs:I2S_BCLK"
+      ]
+    },
+    {
+      "name": "Charger input on ground",
+      "detected": [
+        "interface:U5.A2"
+      ]
+    },
+    {
+      "name": "Bridge output grounded",
+      "detected": [
+        "interface:U4.10",
+        "output_to_ground:U4.10"
+      ]
+    },
+    {
+      "name": "Reserved octal PSRAM pin used",
+      "detected": [
+        "nc_connected:U1.28",
+        "reserved_psram_pin:28"
+      ]
+    },
+    {
+      "name": "I2C pullup disconnected",
+      "detected": [
+        "interface:R1.1"
+      ]
+    },
+    {
+      "name": "Wrong C9 material",
+      "detected": [
+        "C9_revision"
+      ]
+    }
+  ],
+  "reopened": true
+}

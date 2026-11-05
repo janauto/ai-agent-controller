@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "Real loopback TLS 1.2 PSK-AES128-GCM-SHA256; actual portable C audio frame encoder and Python receiver; no ESP radio or PDM hardware",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "tls": "OpenSSL 3.6.4 25 Aug 2026",
+  "log": "test_cancel_closes_stream_and_late_audio_is_not_retained (__main__.WifiAudio.test_cancel_closes_stream_and_late_audio_is_not_retained) ... ok\ntest_no_audio_before_grant (__main__.WifiAudio.test_no_audio_before_grant) ... ok\ntest_real_psk_tls_fragmented_capture_and_wav (__main__.WifiAudio.test_real_psk_tls_fragmented_capture_and_wav) ... ok\ntest_reordered_frame_discards_partial_audio (__main__.WifiAudio.test_reordered_frame_discards_partial_audio) ... ok\ntest_stale_session_cannot_arm_or_complete (__main__.WifiAudio.test_stale_session_cannot_arm_or_complete) ... ok\ntest_wrong_key_cannot_authenticate (__main__.WifiAudio.test_wrong_key_cannot_authenticate) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 1.046s\n\nOK\n",
+  "source_sha256": {
+    "host/wifi_audio.py": "643db57f8d2e680a7bc58dae4c7a05707f13f1c938251670a86de01509bf34fa",
+    "tests/wifi_audio_test.py": "e9d46651145d354cf20152c63d92d22e4a90dbad5f0282aaf8cc076c3872846c",
+    "firmware/core/audio_wire.c": "257b42e6673b2db4b5a1b98e8688220324bd65d43d725145b91769f0202eaa57",
+    "firmware/core/audio_wire.h": "f57e051bcb97f3583864e237d7afd36f0d50ab17a58daf6ef99e26a1d9c4dca1"
+  }
+}

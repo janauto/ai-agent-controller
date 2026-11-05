@@ -1,0 +1,46 @@
+{
+  "removed": {
+    "aaba000419661b7a": {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "I2C_SDA",
+      "layerId": 2,
+      "startX": 774.608,
+      "startY": 1721.1356,
+      "endX": 748.0281,
+      "endY": 1747.7156,
+      "width": 9.54,
+      "locked": false,
+      "zIndex": -1
+    },
+    "a245ba5fd118ecfc": {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "I2C_SDA",
+      "layerId": 2,
+      "startX": 748.0281,
+      "startY": 1747.7156,
+      "endX": 732.2835,
+      "endY": 1763.4646,
+      "width": 9.54,
+      "locked": false,
+      "zIndex": -1
+    }
+  },
+  "added": {
+    "3c1ecad55f04b4ca": {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "I2C_SDA",
+      "layerId": 2,
+      "startX": 774.608,
+      "startY": 1721.1356,
+      "endX": 732.2835,
+      "endY": 1763.4646,
+      "width": 9.54,
+      "locked": false,
+      "zIndex": -1
+    }
+  },
+  "changed": {}
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "preview",
+  "repository": "janauto/-",
+  "selected_sources": 130,
+  "archive_bytes": 1366254,
+  "changed_files": [
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261102-native-zero/任务归档.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/fable51-zero-warning-diagnostic-review.md",
+    "projects/ai-controller/hardware/validation/ai-engineering/20261102-kicad-happy-review/任务归档.md",
+    "projects/ai-controller/archive-manifest.json"
+  ],
+  "committed": false,
+  "pushed": false
+}

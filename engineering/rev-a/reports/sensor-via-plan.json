@@ -1,0 +1,214 @@
+{
+  "status": "CANDIDATES_NATIVE_DRC_REQUIRED",
+  "source_native_sha256": "2977574e48309458a01048e597669ed4920f9a7e0303e04ba53f6724de6feb02",
+  "plans": [
+    {
+      "pad": "4",
+      "net": "/IMU_INT1",
+      "points_mm": [
+        [
+          60.1,
+          75.25
+        ],
+        [
+          60.15,
+          75.3
+        ]
+      ],
+      "via_center_mm": [
+        60.15,
+        75.3
+      ],
+      "reuse_via": false,
+      "search_expanded": 9
+    },
+    {
+      "pad": "12",
+      "net": "/IMU_CS",
+      "points_mm": [
+        [
+          62.5,
+          72.9
+        ],
+        [
+          62.5,
+          72.35
+        ],
+        [
+          62.8,
+          72.05
+        ],
+        [
+          62.8,
+          71.9
+        ],
+        [
+          63.1,
+          71.6
+        ]
+      ],
+      "via_center_mm": [
+        63.1,
+        71.6
+      ],
+      "reuse_via": false,
+      "search_expanded": 1006
+    },
+    {
+      "pad": "2",
+      "net": "/GND",
+      "points_mm": [
+        [
+          60.1,
+          74.25
+        ],
+        [
+          60.1,
+          74.3
+        ],
+        [
+          60.2,
+          74.4
+        ]
+      ],
+      "via_center_mm": [
+        60.2,
+        74.4
+      ],
+      "reuse_via": false,
+      "search_expanded": 43
+    },
+    {
+      "pad": "3",
+      "net": "/GND",
+      "points_mm": [
+        [
+          60.1,
+          74.75
+        ],
+        [
+          60.1,
+          74.65
+        ],
+        [
+          60.2,
+          74.4
+        ]
+      ],
+      "via_center_mm": [
+        60.2,
+        74.4
+      ],
+      "reuse_via": true,
+      "search_expanded": 11
+    },
+    {
+      "pad": "6",
+      "net": "/GND",
+      "points_mm": [
+        [
+          62.0,
+          76.1
+        ],
+        [
+          62.0,
+          76.15
+        ]
+      ],
+      "via_center_mm": [
+        62.0,
+        76.15
+      ],
+      "reuse_via": false,
+      "search_expanded": 4
+    },
+    {
+      "pad": "7",
+      "net": "/GND",
+      "points_mm": [
+        [
+          62.5,
+          76.1
+        ],
+        [
+          62.55,
+          76.05
+        ]
+      ],
+      "via_center_mm": [
+        62.55,
+        76.05
+      ],
+      "reuse_via": false,
+      "search_expanded": 8
+    },
+    {
+      "pad": "5",
+      "net": "/3V3",
+      "points_mm": [
+        [
+          61.5,
+          76.1
+        ],
+        [
+          60.85,
+          76.1
+        ]
+      ],
+      "via_center_mm": [
+        60.85,
+        76.1
+      ],
+      "reuse_via": false,
+      "search_expanded": 290
+    },
+    {
+      "pad": "8",
+      "net": "/3V3",
+      "points_mm": [
+        [
+          63.9,
+          75.25
+        ],
+        [
+          64.15,
+          75.25
+        ]
+      ],
+      "via_center_mm": [
+        64.15,
+        75.25
+      ],
+      "reuse_via": false,
+      "search_expanded": 81
+    },
+    {
+      "pad": "10",
+      "net": "/3V3",
+      "points_mm": [
+        [
+          63.9,
+          74.25
+        ],
+        [
+          64.15,
+          74.25
+        ]
+      ],
+      "via_center_mm": [
+        64.15,
+        74.25
+      ],
+      "reuse_via": false,
+      "search_expanded": 81
+    }
+  ],
+  "rules": {
+    "track_width_mm": 0.15,
+    "copper_clearance_mm": 0.15,
+    "via_pad_mm": 0.5,
+    "via_drill_mm": 0.3,
+    "hole_to_hole_clearance_mm": 0.25
+  },
+  "method": "Shortest local 45-degree escape paths; conservative placed-pad bounding boxes, exact straight traces and circular vias, explicit MEMS keepouts. All native layers checked for proposed via copper. Native DRC remains authoritative."
+}

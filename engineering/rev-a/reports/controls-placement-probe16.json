@@ -1,0 +1,31 @@
+[
+  {
+    "part": "power_board",
+    "outside_mm3": 0.0,
+    "collisions": []
+  },
+  {
+    "part": "power_switch",
+    "outside_mm3": 0.0,
+    "collisions": []
+  },
+  {
+    "part": "reset_board",
+    "outside_mm3": 0.0,
+    "collisions": [
+      {
+        "part": "USBClampR",
+        "overlap_mm3": 0.7280000000000009
+      },
+      {
+        "part": "USBNutR",
+        "overlap_mm3": 0.137951871041523
+      }
+    ]
+  },
+  {
+    "part": "reset_switch",
+    "outside_mm3": 0.0,
+    "collisions": []
+  }
+]

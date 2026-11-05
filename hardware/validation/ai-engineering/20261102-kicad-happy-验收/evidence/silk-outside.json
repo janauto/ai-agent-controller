@@ -1,0 +1,92 @@
+{
+ "Gerber_BottomPasteMaskLayer.GBP": {
+  "points": 1038,
+  "outside_count": 0,
+  "outside_samples": [],
+  "inside_near_edge_lt_0_3mm": 0,
+  "near_samples": [],
+  "min_edge_distance_mm": 0.75
+ },
+ "Gerber_BottomSilkscreenLayer.GBO": {
+  "points": 144502,
+  "outside_count": 0,
+  "outside_samples": [],
+  "inside_near_edge_lt_0_3mm": 6,
+  "near_samples": [
+   [
+    5.30226,
+    94.2,
+    0.3
+   ],
+   [
+    6.69735,
+    94.2,
+    0.3
+   ],
+   [
+    2.56859,
+    94.2,
+    0.3
+   ],
+   [
+    2.7555,
+    94.2,
+    0.3
+   ],
+   [
+    4.0445,
+    94.2,
+    0.3
+   ],
+   [
+    4.23101,
+    94.2,
+    0.3
+   ]
+  ],
+  "min_edge_distance_mm": 0.3
+ },
+ "Gerber_BottomSolderMaskLayer.GBS": {
+  "points": 105,
+  "outside_count": 0,
+  "outside_samples": [],
+  "inside_near_edge_lt_0_3mm": 0,
+  "near_samples": [],
+  "min_edge_distance_mm": 0.75
+ },
+ "Gerber_TopPasteMaskLayer.GTP": {
+  "points": 1539,
+  "outside_count": 0,
+  "outside_samples": [],
+  "inside_near_edge_lt_0_3mm": 0,
+  "near_samples": [],
+  "min_edge_distance_mm": 0.8
+ },
+ "Gerber_TopSilkscreenLayer.GTO": {
+  "points": 141047,
+  "outside_count": 0,
+  "outside_samples": [],
+  "inside_near_edge_lt_0_3mm": 2,
+  "near_samples": [
+   [
+    4.56141,
+    94.2,
+    0.3
+   ],
+   [
+    5.43861,
+    94.2,
+    0.3
+   ]
+  ],
+  "min_edge_distance_mm": 0.3
+ },
+ "Gerber_TopSolderMaskLayer.GTS": {
+  "points": 530,
+  "outside_count": 0,
+  "outside_samples": [],
+  "inside_near_edge_lt_0_3mm": 0,
+  "near_samples": [],
+  "min_edge_distance_mm": 0.8
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "result": "2D component screening only",
+  "native_applied": false,
+  "study_count": 22,
+  "mouth_x_mm": 0.4,
+  "mouth_y_mm": 53.75,
+  "rotation_deg": -90,
+  "body_bottom_Y_mm": 48.65,
+  "copper_nets_at_J2": [
+    "3V3",
+    "BAT_NTC",
+    "CHG_INT",
+    "GND",
+    "VBAT",
+    "VBUS_FUSED",
+    "VSYS"
+  ],
+  "moved_refs": [
+    {
+      "ref": "C9",
+      "dx_mm": 0.0,
+      "dy_mm": 0.5
+    },
+    {
+      "ref": "J3",
+      "dx_mm": 0.75,
+      "dy_mm": 0.0
+    },
+    {
+      "ref": "R9",
+      "dx_mm": 1.0,
+      "dy_mm": 0.0
+    }
+  ],
+  "sum_displacement_mm": 2.25,
+  "checks": [
+    "All moved geometries 0.5 mm clearance to fixed model outlines/copper pads and each other",
+    "Body above nominal tray edge + 0.55 mm at board Y=48.65; needs local height relief, left-facing mating mouth",
+    "Actual plug/harness tolerance, power routing and final native DRC pending"
+  ]
+}

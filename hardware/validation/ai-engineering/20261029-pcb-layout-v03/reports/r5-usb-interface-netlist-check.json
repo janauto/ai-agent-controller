@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "component_count": 72,
+  "scope": "R5 P2 interface; P1 update pending",
+  "checks": [
+    {
+      "ref": "R15",
+      "pins": {
+        "1": "USB_D_MINUS",
+        "2": "USB_D_MINUS_MCU"
+      }
+    },
+    {
+      "ref": "R16",
+      "pins": {
+        "1": "USB_D_PLUS",
+        "2": "USB_D_PLUS_MCU"
+      }
+    },
+    {
+      "ref": "R17",
+      "pins": {
+        "1": "VBUS_FUSED",
+        "2": "USB_VBUS_SENSE"
+      }
+    },
+    {
+      "ref": "R18",
+      "pins": {
+        "1": "USB_VBUS_SENSE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "R19",
+      "pins": {
+        "1": "3V3",
+        "2": "USB_VBUS_PRESENT"
+      }
+    },
+    {
+      "ref": "C21",
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "C22",
+      "pins": {
+        "1": "USB_VBUS_SENSE",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U10",
+      "pins": {
+        "1": "USB_VBUS_PRESENT",
+        "2": "GND",
+        "3": "3V3",
+        "4": "",
+        "5": "USB_VBUS_SENSE",
+        "6": "3V3"
+      }
+    }
+  ],
+  "CT_intentional_NC": true,
+  "readback": "snapshots/r5-usb-settled-readback.json",
+  "note": "Immediate netlist after drawing was stale; independent later readback confirms all eight parts."
+}

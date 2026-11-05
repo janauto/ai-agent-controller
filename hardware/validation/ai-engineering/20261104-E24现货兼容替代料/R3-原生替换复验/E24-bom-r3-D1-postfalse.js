@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.uuid!=='fee77b071a08564b')throw Error('wrong PCB');return {id,source:await eda.sys_FileManager.getDocumentSource(),parts:await eda.pcb_PrimitiveComponent.getAll()};

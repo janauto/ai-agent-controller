@@ -1,0 +1,581 @@
+{
+  "status": "INTERNAL_CONTAINMENT_AND_KEY_COLLAR_INTERFACE_PASS",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN18.FCStd",
+  "sha256": "cee7e3de655444c9bf7fcd7009cd35482716e3b7e76935792e9500ca5ac8f16f",
+  "source_top_geometry_sha256": "e92a587101486018df7ba8e2400e970ec2adf72b1943a35ad1e7d82910335893",
+  "checks": [
+    {
+      "part": "BatteryPack",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LRA",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainPCBAssembly",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "USBPCBAssembly",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MicPCBAssembly",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "VoiceGuideL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "VoiceGuideR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "VoicePCBAssembly",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "VoiceShim",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "VoiceNutL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "VoiceScrewL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "VoiceNutR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "VoiceScrewR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "SideGuideL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "SideGuideR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "SidePCBAssembly",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "SideShim",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "SideNutL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "SideScrewL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "SideNutR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "SideScrewR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LeftGuideL",
+      "outside_mm3": 0.6381478590222325,
+      "result_valid": true,
+      "method": "exact_component_shape_containment",
+      "functional_key_collar": {
+        "passed": true,
+        "outside_reduced_cap_planform_mm3": 0.0,
+        "local_z_mm": [
+          -1.4708710135364091,
+          -1.4500000000000126
+        ],
+        "continuous_key_sweep_overlap_mm3": 0.0,
+        "explanation": "Hard-stop lip within the key opening, hidden under the keycap footprint; not an internal fastener or an unintended exterior intrusion."
+      }
+    },
+    {
+      "part": "LeftGuideR",
+      "outside_mm3": 0.6381478590222308,
+      "result_valid": true,
+      "method": "exact_component_shape_containment",
+      "functional_key_collar": {
+        "passed": true,
+        "outside_reduced_cap_planform_mm3": 0.0,
+        "local_z_mm": [
+          -1.470871013536411,
+          -1.4500000000000126
+        ],
+        "continuous_key_sweep_overlap_mm3": 0.0,
+        "explanation": "Hard-stop lip within the key opening, hidden under the keycap footprint; not an internal fastener or an unintended exterior intrusion."
+      }
+    },
+    {
+      "part": "LeftPCBAssembly",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LeftShim",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LeftNutL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LeftScrewL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LeftNutR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LeftScrewR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "RightGuideL",
+      "outside_mm3": 0.638147859022434,
+      "result_valid": true,
+      "method": "exact_component_shape_containment",
+      "functional_key_collar": {
+        "passed": true,
+        "outside_reduced_cap_planform_mm3": 0.0,
+        "local_z_mm": [
+          -1.4708710135363963,
+          -1.4499999999999984
+        ],
+        "continuous_key_sweep_overlap_mm3": 0.0,
+        "explanation": "Hard-stop lip within the key opening, hidden under the keycap footprint; not an internal fastener or an unintended exterior intrusion."
+      }
+    },
+    {
+      "part": "RightGuideR",
+      "outside_mm3": 0.6381478590222431,
+      "result_valid": true,
+      "method": "exact_component_shape_containment",
+      "functional_key_collar": {
+        "passed": true,
+        "outside_reduced_cap_planform_mm3": 0.0,
+        "local_z_mm": [
+          -1.4708710135363963,
+          -1.4499999999999984
+        ],
+        "continuous_key_sweep_overlap_mm3": 0.0,
+        "explanation": "Hard-stop lip within the key opening, hidden under the keycap footprint; not an internal fastener or an unintended exterior intrusion."
+      }
+    },
+    {
+      "part": "RightPCBAssembly",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "RightShim",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "RightNutL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "RightScrewL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "RightNutR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "RightScrewR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "AntennaPSA",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "AntennaFPC",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainClampL60",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainNutL60",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "MainScrewL60",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "MainClampR60",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainNutR60",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "MainScrewR60",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "MainClampL93",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainNutL93",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainScrewL93",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainClampR93",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainNutR93",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MainScrewR93",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "USBClampL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "USBNutL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "USBScrewL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "USBClampR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "USBNutR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "USBScrewR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "BatteryNutL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "BatteryScrewL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "BatteryNutR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "BatteryScrewR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "BatteryKeeper",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "BatteryLowerPad",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "BatteryUpperPad",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LRAAdhesive",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MicNutL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MicScrewL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "MicNutR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MicScrewR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "MicRetainer",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "MicAcousticGasket",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LidPadLLower",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LidPadLUpper",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LidPadRLower",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "LidPadRUpper",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseNut1",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseScrew1",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseNut2",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseScrew2",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseNut3",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseScrew3",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_component_shape_containment"
+    },
+    {
+      "part": "CaseNut4",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseScrew4",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseLocatingSleeve1",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "CaseLocatingSleeve2",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MicWasherL",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    },
+    {
+      "part": "MicWasherR",
+      "outside_mm3": 0.0,
+      "result_valid": true,
+      "method": "exact_solid_bounding_box_containment"
+    }
+  ],
+  "failures": [],
+  "excluded": [
+    "FingerShellSupported",
+    "LeftKey",
+    "PalmShell",
+    "RightKey",
+    "SideKey",
+    "TopCoverSupported",
+    "VoiceKey"
+  ],
+  "scope": "Internal component containment only. Primary housings are the exterior itself and keycaps intentionally project beyond it; their preservation/dimensions/motion are checked separately. No tolerance or manufacturing claim."
+}

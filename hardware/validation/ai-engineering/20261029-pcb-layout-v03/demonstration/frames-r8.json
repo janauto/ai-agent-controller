@@ -1,0 +1,277 @@
+{
+  "continuous_recording": false,
+  "routing_complete": false,
+  "frames": [
+    {
+      "frame": 1,
+      "source": "../screenshots/01-schematic-baseline.png",
+      "captured_at": "2026-10-29T23:11:14+08:00",
+      "caption": "原理图基线；后续检查发现电气类型覆盖不足",
+      "sha256": "39c97b2514e0bc3903f1cfdbdc0ebe83bb32709137646800ec711e9f88322840"
+    },
+    {
+      "frame": 2,
+      "source": "../screenshots/02-layout-copy-initial.png",
+      "captured_at": "2026-10-29T23:16:21+08:00",
+      "caption": "创建 PCB 工作副本，保留原件",
+      "sha256": "bfaad4f86fd373fc792c2dfbe8ca0a329e95e5f9486f519bb00f32d57c3c5a0b"
+    },
+    {
+      "frame": 3,
+      "source": "../screenshots/03-interface-placement.png",
+      "captured_at": "2026-10-29T23:23:36+08:00",
+      "caption": "接口和主板轮廓的初步摆放",
+      "sha256": "36bd3a67fd9aa85c0e6354955c01bd54639e64361b5a218a8959dbe1ef6e8669"
+    },
+    {
+      "frame": 4,
+      "source": "../screenshots/04-active-placement.png",
+      "captured_at": "2026-10-29T23:24:21+08:00",
+      "caption": "四层阶段摆件草稿；不是最终布线",
+      "sha256": "ad4fd9f6b09fc74ed81075bc41a1026b8ff8988887a4d694bbcbaf49990e5146"
+    },
+    {
+      "frame": 5,
+      "source": "../screenshots/05-stackup-1.2mm.png",
+      "captured_at": "2026-10-29T23:39:46+08:00",
+      "caption": "历史四层叠层界面；随后按用户要求改双层",
+      "sha256": "42da9347d6ab48c3c9cb75b440ca3eba383cbdd631e9242ff9c731a36853e9a9"
+    },
+    {
+      "frame": 6,
+      "source": "../screenshots/06-two-layer-stack-1.2mm.png",
+      "captured_at": "2026-10-29T23:57:42+08:00",
+      "caption": "双层物理叠层确认：标称 1.2 mm",
+      "sha256": "49fb264f77ed74038fc36f53619835db7d4ac977a8d7eda45042862e4940031e"
+    },
+    {
+      "frame": 7,
+      "source": "../screenshots/09-r4-full-verified.png",
+      "captured_at": "2026-10-30T00:44:52+08:00",
+      "caption": "R4 电气类型修正阶段：网络/NC 保持、当时 DRC 为空",
+      "sha256": "015ddaa735fce0e51cc89468542998d55409754ecf5ed851e02952464404c9dc"
+    },
+    {
+      "frame": 8,
+      "source": "../screenshots/11-two-layer-full-wip.png",
+      "captured_at": "2026-10-30T00:49:55+08:00",
+      "caption": "主板预布局；右侧四颗开关为独立小板暂存",
+      "sha256": "db83f5fb0ae4bba20a4d8138659a77854b2c8d9cd696306b3d2ab36ef8b94101"
+    },
+    {
+      "frame": 9,
+      "source": "../screenshots/12-imu-before-routing.png",
+      "captured_at": "2026-10-30T01:08:26+08:00",
+      "caption": "IMU 局部布线前：真实全板截图",
+      "sha256": "b137c66876cc8ea1c88b9a1878f09336444792726f1565cc9ecf48cacd6ebd37"
+    },
+    {
+      "frame": 10,
+      "source": "../screenshots/13-imu-supply-routes.png",
+      "captured_at": "2026-10-30T01:10:09+08:00",
+      "caption": "先画 C1→VDD、C2→VDDIO 去耦短线",
+      "sha256": "08980f3993dc8f7f51d0cfec993f976463a7eeaa6d29279ff19109c2da439160"
+    },
+    {
+      "frame": 11,
+      "source": "../screenshots/14-imu-local-ground-vias.png",
+      "captured_at": "2026-10-30T01:11:25+08:00",
+      "caption": "首次地过孔有一处碰 C2 焊盘；保留失败画面",
+      "sha256": "b4120bf275dd942548af7809314b75a678beff4e8a8574ce813692ca529fb2b8"
+    },
+    {
+      "frame": 12,
+      "source": "../screenshots/15-imu-local-ground-pour.png",
+      "captured_at": "2026-10-30T01:27:05+08:00",
+      "caption": "移开冲突过孔、连接局部 3V3 并铺 IMU 地铜",
+      "sha256": "a12a97984da25b3824efbc7aa9e10710d59285d980363c3f47e6ee9f48e94452"
+    },
+    {
+      "frame": 13,
+      "source": "../screenshots/16-auto-routing-trial.png",
+      "captured_at": "2026-10-30T01:35:42+08:00",
+      "caption": "独立副本试跑 6 个控制网络；随后重铺铜与检查",
+      "sha256": "a17b69011934715d46c768276235ab66f6b7babe85b28e334960e82675fac3ff"
+    },
+    {
+      "frame": 14,
+      "source": "../screenshots/17-main-control-routes-reopened.png",
+      "captured_at": "2026-10-30T01:52:38+08:00",
+      "caption": "主板采纳后保存重开；六网连通，整板仍未完成",
+      "sha256": "e3f3bde863ea07420ccdf16aabf3e939eb0ace43781a26deb7b32f537b891268"
+    },
+    {
+      "frame": 15,
+      "source": "../screenshots/20-U8-copper-paste-full.png",
+      "captured_at": "2026-10-30T02:30:15+08:00",
+      "caption": "U8 铜焊盘与六窗初修；后续 Gerber 复核修正圆角",
+      "sha256": "e59f72da316573b9825ff0ace6c0f191fd0c57f8d2edd52230dbe580be8987ad"
+    },
+    {
+      "frame": 16,
+      "source": "../screenshots/21-U8-schematic-footprint-sync.png",
+      "captured_at": "2026-10-30T02:51:52+08:00",
+      "caption": "U8 新封装同步至原理图；库属性匹配告警仍待处理",
+      "sha256": "124fc21ba9cc3af31b656f610b6ab90045bf51c4efff28d8d184b28b14cfba4e"
+    },
+    {
+      "frame": 17,
+      "source": "../screenshots/22-U8-power-and-bottom-ground.png",
+      "captured_at": "2026-10-30T03:14:58+08:00",
+      "caption": "U8 电源局部走线与底层地铜；整板尚未连通",
+      "sha256": "88bd5a3bad42476d3fb24a1109992f96f672049b231b182b11d80bd9ef9a8f8d"
+    },
+    {
+      "frame": 18,
+      "source": "../screenshots/23-SW7-keepout-route-conflict.png",
+      "captured_at": "2026-10-30T03:43:02+08:00",
+      "caption": "补入开关安装面禁铜规则后发现两根底层线冲突",
+      "sha256": "72ec1e7e230d14fff2d019669537f3c3a34267d2564facd3e9dea1fb85400c19"
+    },
+    {
+      "frame": 19,
+      "source": "../screenshots/24-detour-auto-split-failure.png",
+      "captured_at": "2026-10-30T03:52:30+08:00",
+      "caption": "绕线失败记录：自动分割后的旧残段尚未删除",
+      "sha256": "7bda2f7229f56f730b10b516d01ac04d3abe5ef75b9094c0e33dc03a26f5e5ca"
+    },
+    {
+      "frame": 20,
+      "source": "../screenshots/26-SW7-detour-detail.png",
+      "captured_at": "2026-10-30T03:58:25+08:00",
+      "caption": "按实际几何清除残段；两根底层线绕开 SW7 禁区",
+      "sha256": "03de874dee8b7de6280b27f06fc73773967001ea8038d196d835c1fbf4f5447c"
+    },
+    {
+      "frame": 21,
+      "source": "../screenshots/27-SKQG-recommended-footprints.png",
+      "captured_at": "2026-10-30T04:07:40+08:00",
+      "caption": "七颗开关推荐焊盘与原理图同步；整板仍在布线",
+      "sha256": "72491e384f601a39401a784b3cc66d635da443c44921514951592be632cecf86"
+    },
+    {
+      "frame": 22,
+      "source": "../screenshots/28-IMU-ground-bridge.png",
+      "captured_at": "2026-10-30T04:22:36+08:00",
+      "caption": "IMU 地岛经三段顶层线接回主地；未增加过孔",
+      "sha256": "3a839ba2351fb87b629baff4434feb5585c11f1ef7187009c3505384feaf852a"
+    },
+    {
+      "frame": 23,
+      "source": "../screenshots/29-before-power-footprint-fit.png",
+      "captured_at": "2026-10-30T05:02:46+08:00",
+      "caption": "功放、充电和马达驱动封装修订前的主板状态",
+      "sha256": "0499b7ba5c0068b01f52a2c8c105679278140ca53403f129bc39ba555a9e8733"
+    },
+    {
+      "frame": 24,
+      "source": "../screenshots/30-power-footprints-before-detail.png",
+      "captured_at": "2026-10-30T05:03:02+08:00",
+      "caption": "充电区域旧焊盘和控制线；先预检再应用新封装",
+      "sha256": "cf7f39f31defeec52ffe31d971eefd80e5087058d92a78de9a613685bb788a9f"
+    },
+    {
+      "frame": 25,
+      "source": "../screenshots/31-power-footprints-R2-reopened.png",
+      "captured_at": "2026-10-30T05:22:51+08:00",
+      "caption": "厂家焊盘与圆角修正后重开；0 间距错误、152 未连",
+      "sha256": "1c5ee48d9ad1dd4600b58a6f0fa6d1db50324f3070e388cf7cf387c45639d350"
+    },
+    {
+      "frame": 26,
+      "source": "../screenshots/32-power-footprints-R2-detail.png",
+      "captured_at": "2026-10-30T05:23:09+08:00",
+      "caption": "封装、C11 位置及两处过孔调整；Gerber 限定复核通过",
+      "sha256": "642cb0dd7c774042bbde5387d3e77155af3218af0947688e46c210b3ff1663fb"
+    },
+    {
+      "frame": 27,
+      "source": "../screenshots/33-before-U5-power.png",
+      "captured_at": "2026-10-30T05:54:05+08:00",
+      "caption": "充电局部电源布线前；先在离线候选检查间距",
+      "sha256": "9bbe4a06b11ff8ad53067d3dba4a94c5d99e0a6ab757edbe553ac86b71993a01"
+    },
+    {
+      "frame": 28,
+      "source": "../screenshots/34-U5-power-reopened.png",
+      "captured_at": "2026-10-30T06:02:35+08:00",
+      "caption": "C11 原地旋转、充电电源接线后重开；整板仍未完成",
+      "sha256": "6fa43466d10ec17cdbed5aed77ed182181f7c51b6878fbc05bc6ad4b09e2c81c"
+    },
+    {
+      "frame": 29,
+      "source": "../screenshots/35-U5-local-power-detail.png",
+      "captured_at": "2026-10-30T06:02:47+08:00",
+      "caption": "U5 局部电源和地连通；仍有 147 条连接性记录",
+      "sha256": "0529ccfa760d99e695277b30d543ff5ebbbc3002b2a86732846b5fadb2071de9"
+    },
+    {
+      "frame": 30,
+      "source": "../screenshots/36-before-power-first-reroute.png",
+      "captured_at": "2026-10-30T06:28:45+08:00",
+      "caption": "调整布线优先级前：保留检查点，准备撤下六组控制网",
+      "sha256": "85091b388c017b33c07831ead5133b17a5892c8950a06f3b6a48c1037a8c90b4"
+    },
+    {
+      "frame": 31,
+      "source": "../screenshots/37-U6-power-first-reopened.png",
+      "captured_at": "2026-10-30T06:39:34+08:00",
+      "caption": "先完成 U6 局部电源与输出；六组控制网待重新布线",
+      "sha256": "5b7561d66d733a95423b6b835f67c6d7acdd76547603b7f22699082312abefde"
+    },
+    {
+      "frame": 32,
+      "source": "../screenshots/38-U6-power-and-motor-output.png",
+      "captured_at": "2026-10-30T06:39:54+08:00",
+      "caption": "马达两路输出绕开电感；局部连通，整板未完成",
+      "sha256": "31f920a04bd17d0a2d2d24d0e12c56c8e0392e75dc034c3e1ac66052c565ca55"
+    },
+    {
+      "frame": 33,
+      "source": "../screenshots/39-U4-local-power-reopened.png",
+      "captured_at": "2026-10-30T06:48:15+08:00",
+      "caption": "功放电源与增益布线后重开；144 条连接性记录",
+      "sha256": "06ce3f0aa3ceb00f9f68c3b07c13e17b207fad52d26965ae0c59393cc3e6f4e6"
+    },
+    {
+      "frame": 34,
+      "source": "../screenshots/40-U4-local-power-detail.png",
+      "captured_at": "2026-10-30T06:50:08+08:00",
+      "caption": "U4/U5/U6 十二项局部连接通过；丝印后续统一整理",
+      "sha256": "b6bdec0216dd7c9dea4bc7fa261073ad06e7db8dc4372fe232380bcd66a3de61"
+    },
+    {
+      "frame": 35,
+      "source": "../screenshots/41-VSYS-battery-reopened.png",
+      "captured_at": "2026-10-30T07:17:49+08:00",
+      "caption": "VSYS/BAT 候选保存后：间距无错，独立检查发现 VBAT 断线",
+      "sha256": "38156c25ba733e003f9855b33208ee1327257cf80fe3dd4c824f854a47d4e439"
+    },
+    {
+      "frame": 36,
+      "source": "../screenshots/42-VBAT-native-merge-gap.png",
+      "captured_at": "2026-10-30T07:19:11+08:00",
+      "caption": "失败现场：重合短线替换旧长线，C11 正极被断开",
+      "sha256": "faf7bcd2c9d616d1263ecf23acf82eda7025c1fb6c839ff56bf365172da76f85"
+    },
+    {
+      "frame": 37,
+      "source": "../screenshots/43-VSYS-battery-fixed-reopened.png",
+      "captured_at": "2026-10-30T07:25:47+08:00",
+      "caption": "恢复缺失线段后重开：十五项连接通过，整板仍未完成",
+      "sha256": "67575520c00a14e735778d26803e4c582b7e248653f52a374045280a60c5f78a"
+    },
+    {
+      "frame": 38,
+      "source": "../screenshots/44-VBAT-tail-restored.png",
+      "captured_at": "2026-10-30T07:25:53+08:00",
+      "caption": "修复真实细节；增加共线重合保护与物理焊盘逐项检查",
+      "sha256": "e2ad0d69926211a58a76340dd4337e32c5c9c8b3e636cd3a1b04f84b12e4ca1f"
+    }
+  ],
+  "gaps": [
+    "Not every operation was captured.",
+    "07/08 show clipped schematic views; 10/11 include view-framing limits. Originals retained.",
+    "Some API changes between 14 and 15 share one final capture; no interpolated or fabricated steps."
+  ]
+}

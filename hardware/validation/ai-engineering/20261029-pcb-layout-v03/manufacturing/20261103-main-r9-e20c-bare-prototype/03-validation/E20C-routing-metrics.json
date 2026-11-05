@@ -1,0 +1,37 @@
+{
+  "before": {
+    "VBUS_FUSED": {
+      "track_segments": 14,
+      "sum_track_length_mm": 60.280759404688666,
+      "vias": 2
+    },
+    "USB_D_PLUS": {
+      "track_segments": 21,
+      "sum_track_length_mm": 84.85895902580461,
+      "vias": 2
+    },
+    "USB_D_MINUS": {
+      "track_segments": 19,
+      "sum_track_length_mm": 84.85929785953789,
+      "vias": 2
+    }
+  },
+  "after": {
+    "VBUS_FUSED": {
+      "track_segments": 31,
+      "sum_track_length_mm": 62.35355328919179,
+      "vias": 4
+    },
+    "USB_D_PLUS": {
+      "track_segments": 15,
+      "sum_track_length_mm": 81.57228674010925,
+      "vias": 2
+    },
+    "USB_D_MINUS": {
+      "track_segments": 19,
+      "sum_track_length_mm": 81.56962094182822,
+      "vias": 2
+    }
+  },
+  "scope": "Deduplicated native LINE sum including branches; not endpoint electrical length or differential skew"
+}

@@ -1,0 +1,20 @@
+{
+  "ref": "C11",
+  "old_rotation_deg": 90,
+  "new_rotation_deg": 270,
+  "xy_unchanged": true,
+  "body_mm": [
+    1.8,
+    1.0,
+    1.2
+  ],
+  "center_mm": [
+    -4.84999906,
+    65.6000008,
+    -5.6000000000000005
+  ],
+  "xy_envelope_symmetric_difference_mm2": 0.0,
+  "height_unchanged": true,
+  "scope": "Simplified rectangular nonpolar capacitor envelope only; mechanical R2 orientation metadata remains historical and final placement data must use current PCB",
+  "pass": true
+}

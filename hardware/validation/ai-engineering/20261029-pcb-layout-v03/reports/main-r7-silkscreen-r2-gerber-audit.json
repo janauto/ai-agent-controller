@@ -1,0 +1,868 @@
+{
+  "scope": "Actual exported Gerber reference-label audit; does not close routing/electrical/manufacturing release",
+  "label_assignment_envelope_tolerance_mm": 0.03,
+  "layers": {
+    "Top": {
+      "unassigned_segments": [],
+      "reference_ink_outside_board_mm2": 0.0,
+      "all_silkscreen_outside_board_mm2": 21.680168909566625,
+      "all_silk_mask_overlap_mm2": 0.6005183560534352,
+      "reference_mask_gap_mm": 0.34215204375697744
+    },
+    "Bottom": {
+      "unassigned_segments": [],
+      "reference_ink_outside_board_mm2": 0.0,
+      "all_silkscreen_outside_board_mm2": 1.025965588563551,
+      "all_silk_mask_overlap_mm2": 0.0,
+      "reference_mask_gap_mm": 0.2774767884255878
+    }
+  },
+  "labels": [
+    {
+      "ref": "C21",
+      "side": 1,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6905799999999971,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        19.8236,
+        69.10704,
+        22.1477,
+        70.1586
+      ]
+    },
+    {
+      "ref": "C3",
+      "side": 1,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6954954873905496,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        4.96002,
+        72.47676,
+        6.71262,
+        73.52832
+      ]
+    },
+    {
+      "ref": "C20",
+      "side": 1,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6956600000000037,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        9.4236,
+        66.34648,
+        12.13378,
+        67.39804
+      ]
+    },
+    {
+      "ref": "C13",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.690570000000001,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        17.3236,
+        26.25707,
+        19.6477,
+        27.30863
+      ]
+    },
+    {
+      "ref": "C10",
+      "side": 1,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 1.0216250000000002,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        0.5871799999999999,
+        65.17676,
+        2.91128,
+        66.22832
+      ]
+    },
+    {
+      "ref": "C12",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.6956499999999934,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        19.1236,
+        38.89645,
+        21.4477,
+        39.948010000000004
+      ]
+    },
+    {
+      "ref": "C15",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.6905699999999938,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        3.3236,
+        36.75707,
+        5.6477,
+        37.80863
+      ]
+    },
+    {
+      "ref": "C11",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.7091999999999992,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        9.709999999999999,
+        60.82676,
+        11.64802,
+        61.87832
+      ]
+    },
+    {
+      "ref": "C14",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 1.7011126593238513,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        0.4372,
+        41.47676,
+        2.80448,
+        42.52832
+      ]
+    },
+    {
+      "ref": "R3",
+      "side": 1,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6956600000000037,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        7.057,
+        70.67846,
+        8.76642,
+        71.73002
+      ]
+    },
+    {
+      "ref": "R5",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.6956599999999966,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        7.357,
+        47.67846,
+        9.06642,
+        48.73002
+      ]
+    },
+    {
+      "ref": "R9",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.6905799999999971,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        7.857,
+        56.47506,
+        9.52324,
+        57.52662
+      ]
+    },
+    {
+      "ref": "R20",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.6956599999999895,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        2.6236,
+        46.87846,
+        5.2906,
+        47.93002
+      ]
+    },
+    {
+      "ref": "C17",
+      "side": 1,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.7092000000000027,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        19.765,
+        67.17676,
+        22.0891,
+        68.22832
+      ]
+    },
+    {
+      "ref": "C18",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.690570000000001,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        14.5236,
+        56.73206,
+        16.8477,
+        57.78362
+      ]
+    },
+    {
+      "ref": "C19",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.5580584161679852,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        13.6236,
+        60.62146,
+        15.90452,
+        61.67302
+      ]
+    },
+    {
+      "ref": "C9",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.8542760721404832,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        0.757,
+        63.25145,
+        2.46642,
+        64.30301
+      ]
+    },
+    {
+      "ref": "L1",
+      "side": 1,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.7963619585256146,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        21.157,
+        60.20707,
+        22.39652,
+        61.25863
+      ]
+    },
+    {
+      "ref": "F1",
+      "side": 1,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 1.3857005358053034,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        5.7044,
+        10.876759999999999,
+        6.98456,
+        11.92832
+      ]
+    },
+    {
+      "ref": "J3",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.5188934983691853,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        10.857,
+        49.85705,
+        12.39624,
+        50.90861
+      ]
+    },
+    {
+      "ref": "J4",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.5188934983691822,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        18.357,
+        49.85705,
+        19.93942,
+        50.90861
+      ]
+    },
+    {
+      "ref": "J2",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.6077420178293055,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        3.1069999999999998,
+        50.78201,
+        4.64624,
+        51.83357
+      ]
+    },
+    {
+      "ref": "U5",
+      "side": 1,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.6482299999999981,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        5.72167,
+        58.424,
+        6.77323,
+        60.13342
+      ]
+    },
+    {
+      "ref": "U9",
+      "side": 1,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.7188899999999984,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        10.60697,
+        7.02197,
+        12.27321,
+        8.07353
+      ]
+    },
+    {
+      "ref": "U10",
+      "side": 1,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6511069715774804,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        13.0236,
+        68.85707,
+        15.30452,
+        69.90863
+      ]
+    },
+    {
+      "ref": "U3",
+      "side": 1,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6812599999999946,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        4.357,
+        65.38206,
+        6.06642,
+        66.43362
+      ]
+    },
+    {
+      "ref": "U8",
+      "side": 1,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.34215204375697744,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        13.47168,
+        65.96,
+        14.52324,
+        67.66942
+      ]
+    },
+    {
+      "ref": "U4",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.34680711998543334,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        10.584999999999999,
+        42.97676,
+        12.3376,
+        44.02832
+      ]
+    },
+    {
+      "ref": "U6",
+      "side": 1,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 1.6439366623486988,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        14.954,
+        32.47676,
+        16.62024,
+        33.52832
+      ]
+    },
+    {
+      "ref": "U1",
+      "side": 1,
+      "glyph_height_mm": 1.0515599999999985,
+      "mask_gap_mm": 0.6913650000000047,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        22.24142,
+        87.03703,
+        23.29298,
+        88.36037
+      ]
+    },
+    {
+      "ref": "C16",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6562200000000046,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        2.64548,
+        86.80704,
+        4.9264,
+        87.8586
+      ]
+    },
+    {
+      "ref": "C7",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.5708799999999993,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        1.37676,
+        89.40398,
+        2.4283200000000003,
+        91.15658
+      ]
+    },
+    {
+      "ref": "C5",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 1.2113377329858936,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        5.7434,
+        84.47676,
+        7.496,
+        85.52832
+      ]
+    },
+    {
+      "ref": "C8",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 1.242842428453647,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        7.7434,
+        92.27676,
+        9.496,
+        93.32832
+      ]
+    },
+    {
+      "ref": "C22",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6956500000000005,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        6.71622,
+        71.49645,
+        9.4264,
+        72.54801
+      ]
+    },
+    {
+      "ref": "C2",
+      "side": 2,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 1.2426000000000028,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        21.2434,
+        36.97676,
+        22.996,
+        38.02832
+      ]
+    },
+    {
+      "ref": "C6",
+      "side": 2,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.6954954873905518,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        2.93056,
+        57.97676,
+        4.63998,
+        59.02832
+      ]
+    },
+    {
+      "ref": "C1",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6954954873905523,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        12.47346,
+        41.77676,
+        13.83998,
+        42.82832
+      ]
+    },
+    {
+      "ref": "C4",
+      "side": 2,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.7306920759260139,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        5.19422,
+        59.47676,
+        6.99,
+        60.52832
+      ]
+    },
+    {
+      "ref": "R17",
+      "side": 2,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.690579999999997,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        7.39548,
+        63.27506,
+        9.6764,
+        64.32662
+      ]
+    },
+    {
+      "ref": "R18",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.7091999999999999,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        3.80248,
+        67.57676,
+        6.0834,
+        68.62832
+      ]
+    },
+    {
+      "ref": "R19",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6905799999999971,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        12.43866,
+        66.37506,
+        14.6764,
+        67.42662
+      ]
+    },
+    {
+      "ref": "R15",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6956600000000037,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        3.19548,
+        79.67846,
+        5.4764,
+        80.73002
+      ]
+    },
+    {
+      "ref": "R16",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6905799999999971,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        2.48866,
+        74.07506,
+        4.7264,
+        75.12662
+      ]
+    },
+    {
+      "ref": "R4",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6956600263440009,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        6.4404,
+        75.87846,
+        8.193,
+        76.93002
+      ]
+    },
+    {
+      "ref": "R6",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 1.3376843584020115,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        8.11176,
+        88.47676,
+        9.778,
+        89.52832
+      ]
+    },
+    {
+      "ref": "R10",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6905800000000112,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        8.39548,
+        80.05046,
+        10.6764,
+        81.10202
+      ]
+    },
+    {
+      "ref": "R11",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6956500000000004,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        12.78156,
+        84.90305,
+        14.6764,
+        85.95461
+      ]
+    },
+    {
+      "ref": "R12",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6956500000000005,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        16.39548,
+        84.90305,
+        18.6764,
+        85.95461
+      ]
+    },
+    {
+      "ref": "R13",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6956500000000005,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        20.39548,
+        84.90305,
+        22.6764,
+        85.95461
+      ]
+    },
+    {
+      "ref": "R14",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.7092000000000027,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        17.4839,
+        78.07676,
+        19.808,
+        79.12832
+      ]
+    },
+    {
+      "ref": "R1",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.6905800000000113,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        16.21966,
+        63.35046,
+        17.543,
+        64.40202
+      ]
+    },
+    {
+      "ref": "R2",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.6956600000000037,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        15.83358,
+        71.70306,
+        17.543,
+        72.75462
+      ]
+    },
+    {
+      "ref": "R7",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 1.2857800000000028,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        17.56858,
+        9.97676,
+        19.278,
+        11.02832
+      ]
+    },
+    {
+      "ref": "R8",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.7091999999999992,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        5.29858,
+        9.97676,
+        7.008,
+        11.02832
+      ]
+    },
+    {
+      "ref": "D1",
+      "side": 2,
+      "glyph_height_mm": 1.0515599999999985,
+      "mask_gap_mm": 0.9456600000000002,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        11.81965,
+        12.09645,
+        13.14299,
+        13.14801
+      ]
+    },
+    {
+      "ref": "J7",
+      "side": 2,
+      "glyph_height_mm": 1.0515599999999985,
+      "mask_gap_mm": 0.41735298269809595,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        22.17676,
+        60.96,
+        23.22832,
+        62.49924
+      ]
+    },
+    {
+      "ref": "J8",
+      "side": 2,
+      "glyph_height_mm": 1.051559999999995,
+      "mask_gap_mm": 0.5637027780707985,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        2.10376,
+        35.70707,
+        3.6430000000000002,
+        36.75863
+      ]
+    },
+    {
+      "ref": "J6",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000092,
+      "mask_gap_mm": 0.417352982698113,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        18.34394,
+        67.57676,
+        19.84,
+        68.62832
+      ]
+    },
+    {
+      "ref": "J5",
+      "side": 2,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 1.0780057706701882,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        18.97676,
+        71.754,
+        20.02832,
+        73.29324
+      ]
+    },
+    {
+      "ref": "SW7",
+      "side": 2,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.28176591023075187,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        17.72676,
+        54.76,
+        18.77832,
+        57.68608
+      ]
+    },
+    {
+      "ref": "SW5",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.7253813575184903,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        5.22676,
+        42.8872,
+        6.27832,
+        45.81328
+      ]
+    },
+    {
+      "ref": "SW6",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.2774767884255878,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        12.22676,
+        54.76,
+        13.27832,
+        57.6429
+      ]
+    },
+    {
+      "ref": "J1",
+      "side": 2,
+      "glyph_height_mm": 1.0515600000000003,
+      "mask_gap_mm": 0.30481466251920275,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        5.76688,
+        3.26558,
+        6.92004,
+        4.31714
+      ]
+    },
+    {
+      "ref": "U2",
+      "side": 2,
+      "glyph_height_mm": 1.051560000000002,
+      "mask_gap_mm": 0.8157800000000002,
+      "inside_board_with_0p3_margin": true,
+      "bounds_mm": [
+        21.33658,
+        40.72676,
+        23.046,
+        41.77832
+      ]
+    }
+  ],
+  "reference_labels_pass": true
+}

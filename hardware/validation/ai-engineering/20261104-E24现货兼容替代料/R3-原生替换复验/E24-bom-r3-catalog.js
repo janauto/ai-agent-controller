@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.parentProjectUuid!=='584e735356994bad95ca9e4e224750d0')throw Error('wrong project');const out={id};for(const c of ['C705957','C15849','C1977303'])out[c]=await eda.lib_Device.searchByProperties({supplierId:c},undefined,undefined,undefined,5,1);return out;

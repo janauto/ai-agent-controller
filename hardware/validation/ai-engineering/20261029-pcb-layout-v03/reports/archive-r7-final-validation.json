@@ -1,0 +1,10 @@
+{
+  "files": 52,
+  "markdown_files": 47,
+  "local_links": 119,
+  "failures": [],
+  "source_hashes_match": true,
+  "diff_check": true,
+  "pass_": true,
+  "correction": "Initial link scan mistakenly interpreted Python source/test strings as document links. Hashes cover every file; link checks apply to Markdown."
+}

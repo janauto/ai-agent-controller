@@ -1,0 +1,1 @@
+const identity=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(identity.uuid!=='2ec912b3cca6ccf0'||identity.parentProjectUuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong test');return {saved:await eda.pcb_Document.save(),closed:await eda.dmt_EditorControl.closeDocument('2ec912b3cca6ccf0')};

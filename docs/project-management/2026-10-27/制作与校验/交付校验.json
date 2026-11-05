@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "word_pages": 8,
+  "word_visual_review": "All pages checked; final pages1-6 pixel-identical to inspected version; pages7-8 inspected after source layout repair",
+  "diagram_visual_review": "PASS",
+  "milestones": 8,
+  "tasks": 52,
+  "source_hashes_unchanged": true,
+  "csv_rows": "PASS",
+  "product_tests_rerun": false,
+  "files": [
+    {
+      "file": "任务清单.csv",
+      "bytes": 10416,
+      "sha256": "fa3635e832fa9c257c4bcc7deebf57bb1fc38b69c116e787fbd15edf6df2765f"
+    },
+    {
+      "file": "使用说明.txt",
+      "bytes": 1009,
+      "sha256": "dc828e4dc8b20e8f061e0de95097d83806ab2e28b9da3ebbc9862c7ceb9cca57"
+    },
+    {
+      "file": "里程碑数据.json",
+      "bytes": 36318,
+      "sha256": "70f054a291eff60a427e76393732dc2ad7d4ce670ba81040913ad528d2418e9a"
+    },
+    {
+      "file": "里程碑清单.csv",
+      "bytes": 2641,
+      "sha256": "decec0ff712c3bef6c65bd7f7c9c98a8dea90513d1efcac8c660c8871b104baa"
+    },
+    {
+      "file": "项目管理里程碑地图.docx",
+      "bytes": 459575,
+      "sha256": "37ccdda471c15f0be06c970aad858650dc7360b31be1531758c870a8ca57fa71"
+    },
+    {
+      "file": "项目管理里程碑地图.mmd",
+      "bytes": 736,
+      "sha256": "ba6eaafab26a2582b968bdc962eb99e4e3d78703d313970d15689ece64b23e0f"
+    },
+    {
+      "file": "项目管理里程碑地图.png",
+      "bytes": 437339,
+      "sha256": "dc0a39648317157d720aae284ea7576eaa1091b9f951c97459dad8584ed4e68b"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "input": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/placed-correction-readback.json",
+  "units": "mm",
+  "unsupported": [],
+  "body_overlap": [],
+  "copper_clearance": [
+    {
+      "a": "C2.1",
+      "b": "U2.13",
+      "nets": [
+        "3V3",
+        "I2C_SCL"
+      ],
+      "distance_mm": 0.0
+    },
+    {
+      "a": "F1.2",
+      "b": "J1.4",
+      "nets": [
+        "VBUS_FUSED",
+        "GND"
+      ],
+      "distance_mm": 0.0
+    }
+  ],
+  "pad_outside_main": [],
+  "mount_keepout": [
+    {
+      "hole": "H3",
+      "ref": "U1",
+      "kind": "body",
+      "area_mm2": 0.26314
+    },
+    {
+      "hole": "H3",
+      "ref": "U1.19",
+      "kind": "copper",
+      "area_mm2": 0.04616
+    },
+    {
+      "hole": "H3",
+      "ref": "U1.20",
+      "kind": "copper",
+      "area_mm2": 0.57849
+    },
+    {
+      "hole": "H3",
+      "ref": "U1.21",
+      "kind": "copper",
+      "area_mm2": 0.57849
+    },
+    {
+      "hole": "H3",
+      "ref": "U1.22",
+      "kind": "copper",
+      "area_mm2": 0.04616
+    }
+  ],
+  "key_board_fit": [
+    {
+      "ref": "SW1",
+      "board_mm": [
+        7.8,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -4.000068199999999,
+        -2.449957,
+        4.000068199999999,
+        2.449957
+      ],
+      "fits_without_edge_clearance": false
+    },
+    {
+      "ref": "SW2",
+      "board_mm": [
+        7.8,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -4.000068199999999,
+        -2.449957,
+        4.000068199999999,
+        2.449957
+      ],
+      "fits_without_edge_clearance": false
+    },
+    {
+      "ref": "SW3",
+      "board_mm": [
+        7.8,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -3.7899975,
+        -2.2498812,
+        3.7899975,
+        2.2498812
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW4",
+      "board_mm": [
+        9,
+        9
+      ],
+      "copper_bbox_mm": [
+        -3.7899975,
+        -2.2498812,
+        3.7899975,
+        2.2498812
+      ],
+      "fits_without_edge_clearance": true
+    }
+  ],
+  "pass": false
+}

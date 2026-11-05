@@ -1,0 +1,19 @@
+{
+  "type": "result",
+  "id": "d1cbe611-946b-4f83-a8ca-de76c648fdbc",
+  "result": {
+    "id": {
+      "documentType": 3,
+      "uuid": "fee77b071a08564b",
+      "tabId": "fee77b071a08564b@584e735356994bad95ca9e4e224750d0",
+      "parentProjectUuid": "584e735356994bad95ca9e4e224750d0"
+    },
+    "file": {
+      "name": "E24-R4-hole06-DRC0-HOLD",
+      "sha256": "2a1b66f7f5bc5f7eeca454a6f925d5f0eaf6c25ec6b0d215b3705b0bda4e0e1e",
+      "path": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261103-audio-crosstalk/E24-bom-r4-final-cam.epro2"
+    },
+    "release_authorized": false
+  },
+  "timestamp": 1793757978720
+}

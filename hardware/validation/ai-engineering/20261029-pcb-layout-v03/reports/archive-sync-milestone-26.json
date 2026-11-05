@@ -1,0 +1,20 @@
+{
+  "time": "2026-10-30T07:50:08.562823+08:00",
+  "scope": "seven task Markdown files and archive manifest only",
+  "head": "606b931a125634083407aaff67ce9a2c7bbd8009",
+  "remote_head": "606b931a125634083407aaff67ce9a2c7bbd8009",
+  "remote_evidence": "git ls-remote origin refs/heads/main matched",
+  "private_repository": true,
+  "native_and_media_uploaded": false,
+  "shared_index_deferred": true,
+  "status": "pushed_and_verified",
+  "source_hashes": {
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/任务归档.md": "d35535009c06ecda2b6c5dfefa501aa669bd21f38774c01b294c6485d6e5f64d",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/失败与修复.md": "4465e00f0ac164575c910636fdfde34712e876008983dac7d3ac6049ceb275c3",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/mechanical-r1/README.md": "619b2122d95c5b17138b3f37a9f0570922a7dc867a0114f505a934eee314fd07",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/mechanical-r2/README.md": "328a6fef00a53bb7d363b30af1f82ee548456c907ae0b65e4ded919ba4256961",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/布局布线路径记录.md": "bfaeb6fed0c72914a69f19b038fc852a95aaf25870cfa8665688a57c731dee8d",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/双层布局与可焊接性规则.md": "cd479d7063a2301dbf302be03bfee243f306284d8e4b3a90fb725e7bdfd5e883",
+    "hardware/validation/ai-engineering/20261029-pcb-layout-v03/reports/R4电气模型与验证边界.md": "27618a2ba67851789a90d022dffec47d553e1732ec53ffb8c8114db7a6fc7836"
+  }
+}

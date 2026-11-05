@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scope": "Real local HTTP and temporary files; C firmware core and protocol through native shared library; USB/BLE API adapter doubles and ACK-driven companion; no physical USB/BLE/audio peripheral",
+  "results": [
+    {
+      "test": "host_transactions_test.py",
+      "exit_code": 0,
+      "log": "test_adapter_failure_no_write (__main__.Transactions) ... ok\ntest_ambiguous_replace_rejected (__main__.Transactions) ... ok\ntest_binary_and_limit (__main__.Transactions) ... ok\ntest_cancel_during_inference_discards_late_result (__main__.Transactions) ... ok\ntest_cancel_invalidates_tokens (__main__.Transactions) ... ok\ntest_changed_after_preview (__main__.Transactions) ... ok\ntest_concurrent_apply_at_most_once (__main__.Transactions) ... ok\ntest_context_stale_before_send (__main__.Transactions) ... ok\ntest_duplicate_send_cannot_run_two_models (__main__.Transactions) ... ok\ntest_hard_link_rejected (__main__.Transactions) ... ok\ntest_malformed_adapter_result (__main__.Transactions) ... ok\ntest_missing_apply_permission (__main__.Transactions) ... ok\ntest_no_automatic_replay_after_restart (__main__.Transactions) ... ok\ntest_receipt_failure_never_report_success (__main__.Transactions) ... ok\ntest_symlink_and_traversal (__main__.Transactions) ... ok\ntest_two_confirmations_and_verified_undo (__main__.Transactions) ... ok\ntest_undo_preserves_newer_edit (__main__.Transactions) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 0.102s\n\nOK\n"
+    },
+    {
+      "test": "host_device_test.py",
+      "exit_code": 0,
+      "log": "test_decoder_corrupt_event_rejected (__main__.DeviceProtocol) ... ok\ntest_fresh_subscription_never_replays_previous_button_edges (__main__.DeviceProtocol) ... ok\ntest_held_left_cannot_be_claimed_and_has_no_replay (__main__.DeviceProtocol) ... ok\ntest_python_wire_crc_rejected_by_same_c_decoder (__main__.DeviceProtocol) ... ok\ntest_real_c_wire_ownership_and_raw_mic_cut (__main__.DeviceProtocol) ... ok\ntest_window_heartbeat_loss_cuts_recording_and_rotates_session (__main__.DeviceProtocol) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.829s\n\nOK\n"
+    },
+    {
+      "test": "host_http_test.py",
+      "exit_code": 0,
+      "log": "HTTP 200 /api/lock\nHTTP 400 /api/lock\nHTTP 400 /api/lock\nHTTP 403 /api/lock\nHTTP 403 /api/lock\nHTTP 403 /\nHTTP 200 /api/status\nHTTP 200 /api/read\nHTTP 409 /api/lock\nHTTP 200 /api/lock\nHTTP 400 /api/send\nHTTP 200 /api/send\nHTTP 400 /api/apply\nHTTP 200 /api/apply\nHTTP 200 /api/undo\ntest_annotation_text_is_derived_from_locked_file_including_trailing_line (__main__.HTTPBoundary) ... ok\ntest_external_origin_and_missing_token_cannot_lock_or_write (__main__.HTTPBoundary) ... ok\ntest_host_header_rebinding_refused (__main__.HTTPBoundary) ... ok\ntest_no_hardware_is_explicit (__main__.HTTPBoundary) ... ok\ntest_stale_visible_file_cannot_be_locked_silently (__main__.HTTPBoundary) ... ok\ntest_two_confirmations_and_real_http_undo (__main__.HTTPBoundary) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 3.093s\n\nOK\n"
+    },
+    {
+      "test": "host_physical_test.py",
+      "exit_code": 0,
+      "log": "test_ble_rejects_small_mtu (__main__.AdapterBoundary) ... ok\ntest_ble_subscribe_then_notification_and_write_response (__main__.AdapterBoundary) ... ok\ntest_usb_report_id_and_selection_and_short_write (__main__.AdapterBoundary) ... ok\ntest_ack_ownership_record_cut_and_no_injected_buttons (__main__.PhysicalControl) ... ok\ntest_corrupt_packet_fails_closed (__main__.PhysicalControl) ... ok\ntest_rejection_is_not_transport_success (__main__.PhysicalControl) ... ok\ntest_session_change_invalidates_waiting_command (__main__.PhysicalControl) ... ok\ntest_state_receipt_without_matching_ack_is_not_success (__main__.PhysicalControl) ... ok\ntest_ui_loss_releases_recording_and_next_connection_has_no_replay (__main__.PhysicalControl) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 2.428s\n\nOK\n"
+    },
+    {
+      "test": "config_protocol_test.py",
+      "exit_code": 0,
+      "log": "test_busy_or_stale_session_rejects_mutation (__main__.ConfigurationProtocol) ... ok\ntest_forget_bond_is_explicit_and_does_not_write_wifi (__main__.ConfigurationProtocol) ... ok\ntest_missing_chunk_and_duplicate_commit_do_not_persist (__main__.ConfigurationProtocol) ... ok\ntest_private_key_file_permissions_and_malformed_reply (__main__.ConfigurationProtocol) ... ok\ntest_python_upload_matches_real_c_validator_and_save_callback (__main__.ConfigurationProtocol) ... ok\ntest_storage_failure_does_not_report_saved (__main__.ConfigurationProtocol) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.010s\n\nOK\n"
+    }
+  ],
+  "sha256": {
+    "host/wifi_audio.py": "643db57f8d2e680a7bc58dae4c7a05707f13f1c938251670a86de01509bf34fa",
+    "host/configure_device.py": "00eed784ce6de1438bf075bb117b7c7d31c0df5535ade64e3425893c5eb60c16",
+    "host/server.py": "357a4a8b7c46336de6a19689554753a75f37325af3dd972e2d1ba3ed39f7248a",
+    "host/device.py": "1b838127b209fbdef4933ddc2414b6d5a25971516ea3ac18a925dc6f5cd204c7",
+    "host/transactions.py": "c29cfdde98de4b5b094afef42b2d6dd0e329e574b074efff34c63893102326de",
+    "host/ai_runtime.py": "7a2d1e8ba65706cd1c1d397faae377c76a9fd7991f366d2a049ed98b7e945017",
+    "host/local_adapter.py": "637ce158801b3edfe25867e086a204e7659d82a34ef9cc386b776379a3e91681",
+    "host/transports.py": "4378ec66edd47b209eac7a3f2cfdcd6283408a63b62492db657933c1cf622b76",
+    "host/physical_device.py": "3a2cda1427cba580d880b4926ea7dda7dab71e2d298bdbb12565a89a1e9f65c3",
+    "host/list_devices.py": "394f5cd0d1944509a703e94f55afa777b047aba1c730afcc59859e9c194597f5",
+    "host/controller_sim.c": "6373c570abd7e7206b1bd1f091afbfbef7bf903f74b6905e9448dc081a8651ca",
+    "tests/host_physical_test.py": "5a06c9f3e2ba419456623e5c00ddd083985858ccf4e4fe06fef1dea0774c7d72",
+    "tests/host_transactions_test.py": "1e53e61d4b09476a07b83830e56e79c6f7a5f7c40848000ac8b3f3b4c7540d57",
+    "tests/host_http_test.py": "a390b13f54d606bd093d60aa52d375e4e0f586d1365e7fbe0e612255899fadbb",
+    "tests/host_device_test.py": "8d82804633316efa18e3aaef9e5938837237e89dfde308825226940d900d64b8",
+    "tests/config_protocol_test.py": "3cdb0fa70403f2ee9ce0dba72118864673b0751be3c8eb9860a09d9389692bc5",
+    "firmware/core/controller.c": "621ac35a0c70bae4dc80de2d87dd36babb1612c51fdb5684934c90cc4c93754b",
+    "firmware/core/controller.h": "02acc611db3b99b08a40f4ad484f6f27527462a3216525415a89795af494c0e3",
+    "firmware/core/protocol.c": "b66d497a8ee7d56d3329dc234a0ba56b3b3fc93368911343737bff81928415f3",
+    "firmware/core/protocol.h": "7752d3c2529cf07a45ee3d34698389b165642e6f221a7e982bd7c8f375b9c561",
+    "firmware/core/board_config.h": "57e4c9afed9de3067ce14f622a2592c91ba400d061e77ddb4fb3c161a0d37108",
+    "firmware/core/settings.c": "d8b04bfa850ed3f91cdf646be75d74a5a5d652185cf9052bb963b5cfe9adc2bf",
+    "firmware/core/settings.h": "c91e4207841a72a6ed819348598f31116ffc26f1c00352533e6c1ee4e4b2bb44"
+  }
+}

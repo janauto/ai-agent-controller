@@ -1,0 +1,170 @@
+{
+  "revision": "ID07-MD-R4-RIGHT-HAND-CORRECTION",
+  "units": "mm",
+  "status": "ID concept for MD handoff; not manufacturing release",
+  "thumb_ramp_x_slope": -0.2867453857588079,
+  "side_keys": [
+    {
+      "name": "V",
+      "height": 85,
+      "z": 11,
+      "side": 1
+    },
+    {
+      "name": "S",
+      "height": 65,
+      "z": 9,
+      "side": 1
+    }
+  ],
+  "side_key_contact_yz": [
+    11.0,
+    16.0
+  ],
+  "side_key_outward_scale_x": 1.04,
+  "cavity_roof_plane_y": 107.6,
+  "pcb": {
+    "outline_dxf_xy": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        9.5
+      ],
+      [
+        0,
+        94.5
+      ],
+      [
+        24,
+        94.5
+      ],
+      [
+        24,
+        9.5
+      ],
+      [
+        22,
+        0
+      ]
+    ],
+    "thickness": 1.2,
+    "dxf_to_assembly": {
+      "x_offset": -12.0,
+      "y_offset": 2.5,
+      "bottom_z": -7.4
+    },
+    "mounting_holes": [
+      [
+        5,
+        14.5
+      ],
+      [
+        19,
+        14.5
+      ],
+      [
+        12,
+        72.5
+      ]
+    ],
+    "mounting_diameter": 2.2,
+    "other_npth": [
+      [
+        4.71032,
+        68.50001,
+        0.4
+      ],
+      [
+        9.11006,
+        6.40246,
+        0.64999
+      ],
+      [
+        14.89009,
+        6.40246,
+        0.64999
+      ]
+    ],
+    "usb_reference_dxf_xy": [
+      12.0,
+      5.1
+    ],
+    "usb_reference_layer": "B",
+    "usb_reference_rotation": 180
+  },
+  "shoulder_sections": {
+    "86": [
+      18.8,
+      13.4,
+      18.4
+    ],
+    "90": [
+      21.1,
+      17.4,
+      19.6
+    ],
+    "94": [
+      23.1,
+      20.4,
+      21.0
+    ],
+    "98": [
+      24.8,
+      22.2,
+      22.4
+    ],
+    "101": [
+      25.6,
+      23.2,
+      23.2
+    ],
+    "103.7": [
+      26.0,
+      23.7,
+      23.7
+    ],
+    "104.5": [
+      26.1,
+      23.7,
+      23.7
+    ],
+    "106.2": [
+      26.0,
+      23.5,
+      23.5
+    ],
+    "108.1": [
+      25.65,
+      22.85,
+      22.85
+    ],
+    "109.25": [
+      25.1,
+      22.2,
+      22.2
+    ],
+    "109.8": [
+      24.5,
+      21.7,
+      21.7
+    ]
+  },
+  "notes": [
+    "PCB outline/holes/pose are fixed reference; no changes to PCB source files.",
+    "Shell split, fastening, key mechanisms and detailed populated board fit are MD work.",
+    "Side-key positions and shoulder shape are proposed; physical ergonomic validation pending.",
+    "User steering: further incline the common L/R reference plane toward the human/thumb approach side. R2 lateral tilt 12 deg, R1 4.574 deg. Tentative, pending hand trial.",
+    "R3: selected in bounded synthetic fixed-bone screening. Not a measured user hand or physical ergonomic validation. See right-hand-fit.json; R2 tilt-direction assumption corrected.",
+    "User rejected R3: looked left-handed and middle/ring fingers too extended. R4 changes anatomical palm frame, wrist to +X side, fixed compact reference finger lengths, and key-side/tilt. R3 optimum claim withdrawn."
+  ],
+  "thumb_side_tilt_deg": 16,
+  "previous_thumb_side_tilt_deg": 4.573921259900861,
+  "tilt_direction": "Right hand canonical palm faces +Z, thumb radial +X before +90deg Z rotation. Grip thumb approaches from +X/top; +X lowered. R3 is user-rejected left-hand-like geometry.",
+  "waist_reduction_rx_front_mm": [
+    2,
+    3
+  ]
+}

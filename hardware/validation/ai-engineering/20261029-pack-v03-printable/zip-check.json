@@ -1,0 +1,11 @@
+{
+  "staging": "/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pack-v03-delivery-8cymwh6_",
+  "zip": "PACK_V03_FDM试装与布局机械输入.zip",
+  "files": 88,
+  "bytes": 11340211,
+  "sha256": "e2a9918c3200deff63eecfda1a5df8d46dcb6b41960f29f58c566b0525827844",
+  "crc_check": "pass",
+  "every_entry_sha256": "pass",
+  "stl_count": 20,
+  "dxf_count": 6
+}

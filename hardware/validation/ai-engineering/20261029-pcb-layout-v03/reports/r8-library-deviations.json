@@ -1,0 +1,211 @@
+{
+  "native_warning_instances": 13,
+  "mainboard_instances": 9,
+  "offboard_instances": 4,
+  "rule_enabled": true,
+  "items": [
+    {
+      "ref": "U4",
+      "mpn": "MAX98357AETE+T",
+      "supplier": "C910544",
+      "package": "TQFN-16-EP(3x3)",
+      "actual_land": {
+        "uuid": "1ffe26dbb9a179e5",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_MAX98357A_T1633_R1"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "2bc3d62d042af3278d6e770be6ca333a3c9d1f6f1ae39908d6e41dfef415955c",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "U5",
+      "mpn": "BQ25180YBGR",
+      "supplier": "C3682423",
+      "package": "DSBGA-8(1.1x1.6)",
+      "actual_land": {
+        "uuid": "dcaef99926b915ab",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_BQ25180_YBG_R1"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "47ba4fb8053ce8d606f25f3108969a366aec2095ed6fcb4bd066858b5539eddb",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "U6",
+      "mpn": "DRV2605LDGSR",
+      "supplier": "C527464",
+      "package": "VSSOP-10-0.5mm",
+      "actual_land": {
+        "uuid": "8a56f9ba59db6df1",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_DRV2605L_DGS_R2"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "f66219051c286a4fc54f0604163f96015b9e260a0f122594e9dcf9752b576d47",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "D1",
+      "mpn": "SMF6.0A-T13",
+      "supplier": "C1977303",
+      "package": "SOD-123FL",
+      "actual_land": {
+        "uuid": "145883715a3a5ce3",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SMF6_SOD123FL_LITTELFUSE_R8A"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "14ab38e8a034b2698c20cbf89252ee69283ac4b58ca8c6605619b36abc33dc27",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "U8",
+      "mpn": "TPS63001DRCR",
+      "supplier": "C28060",
+      "package": "VSON-10-EP(3x3)",
+      "actual_land": {
+        "uuid": "585aaa85e41104e5",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_TPS63001_DRC_R2"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "22ad2706a0a33dc31c8f573c081461f065d0baebf947cac14f191ed133090498",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "SW1",
+      "mpn": "SKQGABE010",
+      "supplier": "C115351",
+      "package": "SMD-4P,5.2x5.2mm",
+      "actual_land": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "scope": "OFFBOARD_PAUSED",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "b7116975a59f805c7e6bfcbd4ae9c0cc6cc937e7fa4375077c5bac9290bb9199",
+      "approval_state": "OUT_OF_SCOPE_PAUSED"
+    },
+    {
+      "ref": "SW2",
+      "mpn": "SKQGABE010",
+      "supplier": "C115351",
+      "package": "SMD-4P,5.2x5.2mm",
+      "actual_land": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "scope": "OFFBOARD_PAUSED",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "b7116975a59f805c7e6bfcbd4ae9c0cc6cc937e7fa4375077c5bac9290bb9199",
+      "approval_state": "OUT_OF_SCOPE_PAUSED"
+    },
+    {
+      "ref": "SW3",
+      "mpn": "SKQGAFE010",
+      "supplier": "C202424",
+      "package": "SMD",
+      "actual_land": {
+        "uuid": "00f8e6ff3db5d4dc",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQGAFE_RECOMMENDED_R1"
+      },
+      "scope": "OFFBOARD_PAUSED",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "9fb477844250d9411789781c44006cdc6f54d313af0f5342a1ad800ac3f05094",
+      "approval_state": "OUT_OF_SCOPE_PAUSED"
+    },
+    {
+      "ref": "SW4",
+      "mpn": "SKQGAFE010",
+      "supplier": "C202424",
+      "package": "SMD",
+      "actual_land": {
+        "uuid": "00f8e6ff3db5d4dc",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQGAFE_RECOMMENDED_R1"
+      },
+      "scope": "OFFBOARD_PAUSED",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "9fb477844250d9411789781c44006cdc6f54d313af0f5342a1ad800ac3f05094",
+      "approval_state": "OUT_OF_SCOPE_PAUSED"
+    },
+    {
+      "ref": "SW5",
+      "mpn": "SKQGABE010",
+      "supplier": "C115351",
+      "package": "SMD-4P,5.2x5.2mm",
+      "actual_land": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "b7116975a59f805c7e6bfcbd4ae9c0cc6cc937e7fa4375077c5bac9290bb9199",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "SW6",
+      "mpn": "SKQGABE010",
+      "supplier": "C115351",
+      "package": "SMD-4P,5.2x5.2mm",
+      "actual_land": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "b7116975a59f805c7e6bfcbd4ae9c0cc6cc937e7fa4375077c5bac9290bb9199",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "SW7",
+      "mpn": "SKQGABE010",
+      "supplier": "C115351",
+      "package": "SMD-4P,5.2x5.2mm",
+      "actual_land": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "b7116975a59f805c7e6bfcbd4ae9c0cc6cc937e7fa4375077c5bac9290bb9199",
+      "approval_state": "NOT_APPROVED"
+    },
+    {
+      "ref": "U10",
+      "mpn": "TPS3808G01DBVR",
+      "supplier": "C19653",
+      "package": "SOT-23-6",
+      "actual_land": {
+        "uuid": "f64a6776405cfc8d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_R5_TPS3808_DBV6"
+      },
+      "scope": "MAINBOARD",
+      "disposition": "CUSTOM_FOOTPRINT_VENDOR_LIBRARY_DIFFERENCE; native warning retained, no waiver approved",
+      "geometry_sha256": "e04d301cb34f1bc757460714359fe0fa45f868192e542772cb6811c08fe2d4aa",
+      "approval_state": "NOT_APPROVED"
+    }
+  ],
+  "supplier_codes_retained": true,
+  "approval_state": "HOLD_USER_REQUIRES_NATIVE_ZERO_WARNINGS",
+  "zero_native_warnings_required": true,
+  "approved_by": null,
+  "approval_date": null,
+  "pcb_snapshot_sha256": "c969cdd3e393ad8bf2b143095e3beefc3cfe4964ac5e1dcbb7096db6b35d38d9",
+  "gerber_zip_sha256": "0f6e11ee99f1459f88e9edecb30f9f9dea064cb18d035e5326513071f5ba402b",
+  "checkpoint_sha256": "6da7a824e558c21b7bdab0c7c5f406971883772a45efc53e042fe3e69fb2939c"
+}

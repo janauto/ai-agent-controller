@@ -1,0 +1,8 @@
+[Unit]
+Description=Renew AI controller PCB IP certificate
+After=network-online.target
+
+[Service]
+Type=oneshot
+Environment=PYTHONPATH=/opt/ai-controller-pcb-mcp/certbot-lib
+ExecStart=/usr/bin/python3 /opt/ai-controller-pcb-mcp/certbot-lib/bin/certbot renew --cert-name ai-controller-pcb-ip --non-interactive --deploy-hook "systemctl reload pcb-mcp-nginx.service"

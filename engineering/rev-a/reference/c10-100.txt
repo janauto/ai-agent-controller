@@ -1,0 +1,364 @@
+                                                                          Model No. C10-100
+
+Product
+Data Sheet
+Range:      Precision Haptic
+                                                      10mm Linear Resonant
+Title:      10mm Linear Resonant Actuator                          Actuator
+Type:       Undefined                                           4mm Type
+Model:      C10-100                             Shown on 6mm Isometric Grid
+
+KEY FEATURES
+Body Diameter                                         10 mm [+/- 0.1]
+
+Body Length                                           3.7 mm [+/- 0.15]
+
+Rated Voltage (RMS)                                   2V
+
+Rated Vibration Frequency                             175 Hz
+
+Typical Rated Operating Current                       67 mA
+
+Typical Norm. Amplitude                               1.5 G
+
+
+TYPICAL DC MOTOR PERFORMANCE CHARACTERISTICS
+
+
+
+
+ORDERING INFORMATION
+The model number fully defines the model, variant and additional features of the product. Please quote this
+number when ordering. For stocked types, testing and evaluation samples can be ordered directly through our
+online store.
+
+
+                                                                          Email: enquiries@precisionmicrodrives.com
+ FIND OUT HOW THIS PART COULD MEET YOUR SPECIFICATIONS                    Call: +44 (0) 1932 252482
+
+
+
+R006-PROD                                         © 2024                                                              1
+                                                                              Model No. C10-100
+
+Looking for the perfect design?
+We can help.
+                                               Precision Microdrives is an ISO 9001:2015 trusted designer and
+                                               manufacturer of miniature, cost-effective, and well engineered
+                                               motors and mechanisms. We are specialists in,
+
+                                               •   Trusted precision motor design
+
+                                               •   Flexible motor & mechanism manufacturing
+
+                                               •   Dependable quality control & after-sales support
+
+                                               •   Industry leading motor testing and validation
+
+                                               Our UK based motor design engineers, will support you through
+                                               the complex process of specifying, developing, validating, and
+                                               mass manufacturing, a custom motor or mechanism. The result?
+                                               A part perfect for your application.
+                                               Delivered, On-Time & To Spec.
+
+
+                                                                              Email: enquiries@precisionmicrodrives.com
+SPEAK TO OUR DESIGN ENGINEERS TODAY                                           Call: +44 (0) 1932 252482
+
+
+DESIGN FOR APPLICATION CASE STUDIES
+
+
+
+
+ENCAPSULATED VIBRATION       VIBRATION MOTOR HIGHLY        PRECISION SPEED AND           CUSTOMISED PRECISION
+MOTOR FOR A CPR TRAINING     OPTIMISED FOR                 TORQUE CONTROLLED             GEAR MOTOR WITH ROBUST
+DUMMY                        RUGGEDISED FIRE AND           SERVO WITH INTEGRATED         OPTICAL ENCODER
+
+
+•   Low volume, high value
+    manufacturing
+                             POLICE EMERGENCY
+                             RADIOS
+                                                           TUNABLE PID LOOP FOR
+                                                           SINGLE-USE SCIENTIFIC         •   High volume
+                                                                                             production
+
+•   Custom CNC machined
+    enclosure
+                             •   High volume
+                                 production
+                                                          •
+                                                           INSTRUMENT.
+
+                                                               Medium volume, high       •   Application specific
+                                                                                             output shaft
+
+•   Optimised haptic
+    performance
+                             •   Optimised for
+                                 emergency services
+                                                          •
+                                                               value assembly
+                                                               Proprietary PID           •   Tailored motor
+                                                                                             performance curves
+
+•   Custom PCB including
+    EMI filters              •
+                                 application
+                                 Ruggedised design
+                                                               controller converts
+                                                               cost-effective motor      •   Rear motor shaft with
+                                                                                             noise resistant optical
+
+•                                with custom rubber            design into a precision
+    Part no. 334-401.001                                                                     encoder
+
+                                                                                         •
+                                 ‘suspension’ cover            servo
+
+                             •   Custom PCB with
+                                 spring legs for
+                                                          •    Adapted control
+                                                               software including
+                                                                                             Part no. 212-116.001
+
+
+                                 simplified production         digital IO (to
+                                 assembly times                customer’s
+
+                             •   Part no. 308-104.001
+                                                          •
+                                                               specification)
+                                                               Part no. 132-100.001
+
+
+
+
+R006-PROD                                             © 2024                                                              2
+                                                                                        Model No. C10-100
+PHYSICAL SPECIFICATION
+PARAMETER                    CONDITIONS                                                           SPECIFICATION
+Body Diameter                Max body diameter or max face dimension where non-circular           10 mm [+/- 0.1]
+
+Body Length                  Excl. shafts, leads and terminals                                    3.7 mm [+/- 0.15]
+
+Unit Weight                                                                                       2g
+
+
+LEADS & CONNECTORS SPECIFICATION
+PARAMETER                    CONDITIONS                                                           SPECIFICATION
+                             Lead lengths defined as total length or between motor and
+Lead Length                                                                                       100 mm [+/- 2]
+                             connector
+
+Lead Wire Gauge              UL3302                                                               32 AWG
+
+Lead Configuration                                                                                Straight
+
+Lead Strip Length                                                                                 1.5 mm [+/- 0.5]
+
+
+OPERATIONAL SPECIFICATION
+PARAMETER                    CONDITIONS                                                           SPECIFICATION
+                             Certified starting voltage. Sinusoidal waveform at Rated
+Max. Start Voltage                                                                                0.5 V
+                             Vibration Frequency. Voltage specified as RMS
+
+                             Sinusoidal waveform at Rated Vibration Frequency. Voltage
+Rated Voltage (RMS)                                                                               2V
+                             specified as RMS
+
+                             Performance with drivers using auto-resonance is greatly
+Auto-Resonance Driving       influenced by the application. 30% (typ.) voltage reduction in
+                             driving voltage and case-by-case validation is required.
+
+Rated Vibration Frequency                                                                         175 Hz
+
+Max. Rated Operating
+                             RMS Value. At rated voltage using the inertial test load             90 mA
+Current
+
+                             Sinusoidal waveform at Rated Vibration Frequency. Voltage
+Max. Operating Voltage                                                                            2.05 V
+                             specified as RMS
+
+Rated Inertial Test Load     Mass of standard test sled                                           100 g
+
+Min. Insulation Resistance   At 50V DC between motor terminal and case                            1 MOhm
+
+Min. Vibration Amplitude     Peak-to-peak value at rated voltage using the inertial test load     1G
+
+Resonant Frequency                                                                                174 Hz [+/- 8]
+
+
+
+
+                                                                                        Email: enquiries@precisionmicrodrives.com
+ FIND OUT HOW THIS PART COULD MEET YOUR SPECIFICATIONS                                  Call: +44 (0) 1932 252482
+
+
+
+R006-PROD                                                  © 2024                                                                   3
+                                                                                           Model No. C10-100
+Important: The characteristics of the motor is the typical operating parameters of the product. The data
+herein offers design guidance information only and supplied batches are validated for conformity against the
+specifications on the previous page.
+
+TYPICAL PERFORMANCE CHARACTERISTICS
+ PARAMETER                      CONDITIONS                                                           SPECIFICATION
+ Typical Rated Operating
+                                RMS Value. At rated voltage using the inertial test load             67 mA
+ Current
+
+ Typical Vibration Amplitude    Peak-to-peak value at rated voltage using the inertial test load     1.5 G
+
+                                Sinusoidal waveform at Rated Vibration Frequency. Voltage
+ Typical Start Voltage                                                                               0.16 V
+                                specified as RMS
+
+ Typical Vibration Efficiency   At rated voltage using the inertial test load                        10.8 G/W
+
+                                Peak-to-peak vibration amplitude normalised by the inertial test
+ Typical Norm. Amplitude                                                                             1.5 G
+                                load at rated voltage
+
+ Typical Terminal Resistance                                                                         24.4 Ohm
+
+ Typical Terminal Inductance                                                                         85.8 uH
+
+
+TYPICAL HAPTIC CHARACTERISTICS
+ PARAMETER                      CONDITIONS                                                           SPECIFICATION
+ Typical Lag Time               At rated voltage using the inertial test load                        11 ms
+
+ Typical Rise Time              At rated voltage using the inertial test load                        37 ms
+
+ Typical Stop Time              At rated voltage using the inertial test load                        177 ms
+
+
+ENVIRONMENTAL CHARACTERISTICS
+ PARAMETER                      CONDITIONS                                                           SPECIFICATION
+ Max. Operating Temp.                                                                                70 Deg.C
+
+ Min. Operating Temp.                                                                                -25 Deg.C
+
+ Max. Storage &
+                                                                                                     85 Deg.C
+ Transportation Temp.
+
+ Min. Storage &
+                                                                                                     -40 Deg.C
+ Transportation Temp.
+
+
+TYPICAL PACKING CONDITIONS
+ PARAMETER                      CONDITIONS                                                           SPECIFICATION
+ Carton Type                                                                                         Boxed Trays
+
+
+
+
+                                                                                           Email: enquiries@precisionmicrodrives.com
+  FIND OUT HOW THIS PART COULD MEET YOUR SPECIFICATIONS                                    Call: +44 (0) 1932 252482
+
+
+
+R006-PROD                                                      © 2024                                                                  4
+                                                         Model No. C10-100
+PRODUCT DIMENSIONAL SPECIFICATION
+
+
+
+
+                                                         Email: enquiries@precisionmicrodrives.com
+ FIND OUT HOW THIS PART COULD MEET YOUR SPECIFICATIONS   Call: +44 (0) 1932 252482
+
+
+
+R006-PROD                              © 2024                                                        5
+                                                                                  Model No. C10-100
+
+ ADDITIONAL SPECIFICATIONS
+ These additional specifications are applied to the product for volume production. Where any discrepancies exist in
+ these specifications; the conformity limits specification above will take precedence.
+
+ TYPICAL RESONATOR FREQUENCY RESPONSE
+
+
+
+
+ APPLICATION NOTICE
+ This device may be driven using an LRA driver IC such as the TI DRV2605L or TI DRV2625. The performance of such
+ drivers is greatly influenced by the application - particularly in Auto-Resonance modes, which typically require the LRA
+ to be mounted to a large mass for optimal performance. The LRA's performance should be validated in the product
+ during the design phase, and a reduction in driving voltage may be necessary to prevent damage to the LRA and
+ ensure its longevity.
+
+
+
+
+                                                                                   Email: enquiries@precisionmicrodrives.com
+ FIND OUT HOW THIS PART COULD MEET YOUR SPECIFICATIONS                             Call: +44 (0) 1932 252482
+
+
+
+R006-PROD                                                © 2024                                                                6
+                                                                                                                                             Model No. C10-100
+                                   HOW TO ORDER
+                                   Call or email us with your order requirements at:
+                                   Email: enquiries@precisionmicrodrives.com
+                                   Phone: +44 (0) 1932 252482
+                                   Please quote the full part number when ordering or making an enquiry. Some products can be ordered in
+                                   smaller volumes directly from our website: www.precisionmicrodrives.com
+                                   DATASHEET REVISION AND VERSION NUMBERING
+                                   We aim to provide ou customer with the most detailed product information available. Sometimes changes are
+                                   necessary, and these will be controlled by our engineering change request and notification process. To track
+                                   datasheet versions we use both a 'production revision number' and a 'document version number'. These can
+                                   be found at the bottom of every page. Inc some cases, such as documentation errors, the document version
+                                   number can increase without triggering a product revision.
+                                   LIFE SUPPORT AND MISSION CRITICAL APPLICATION POLICY
+                                   PRECISION MICRODRIVES PRODUCTS ARE NOT AUTHORISED FOR USE AS CRITICAL COMPONENTS IN LIFE
+                                   SUPPORT DEVICES OR OTHER CRITICAL APPLICATION SYSTEMS WITHOUT THE EXPRESS WRITTEN APPROVAL
+                                   OF PRECISION MICRODRIVES LIMITED.
+                                   As used herein:
+                                                                      1. Life support devices or systems are devices or systems which,
+                                                                          1.1. are intended for surgical implant into the body, or
+                                                                          1.2. support or sustain life, and whose failure to perform when properly used in accordance with
+                                                                          instructions for use provided in the labeling, can be reasonably expected to result in a significant
+                                                                          injury to the user or a third party.
+                                                                      2. A critical component is any component of a life support device or any other system or machine whose
+                                                                      failure to perform can be reasonably expected to cause the failure of the life support device or system, or
+                                                                      to affect its safety or effectiveness.
+
+                                   BATCH NUMBERING, MANUFACTURING, TRACEABILITY AND LABELLING
+                                   Every part of manufactured by Precision Microdrives is at minimum identified and traced via a batch number.
+                                   Where physically practical, we try to make each part with a batch number. In addition, some parts carry a lot
+                                   code or barcode serial numbers. If traceability is a core requirement for your purchase, let us know and we'll
+                                   outline the production options for you.
+                                   STANDARD QUALITY CONTROLS AND ISO 9001
+                                   Precision quality control is one of our 3 key competitive advantages. All motors that we produce undergo 100%
+                                   line inspection followed by strict and detailed batch sample testing in accordance with ISO 2859. All of the
+                                   processes operated at Precision Microdrives are managed within our ISO 9001 quality system.
+
+
+
+
+                                                                               Precision Microdrives Limited                     Tel: +44 (0) 1932 252482
+                                                                               Unit 1.07, Canterbury Court                       Fax: +44 (0) 1932 325353
+                                                                               1-3 Brixton Road                                  Email: enquiries@precisionmicrodrives.com
+                                                                               London                                            Web: www.precisionmicrodrives.com
+                                   Powered by TCPDF (www.tcpdf.org)
+
+
+
+
+                                                                               SW9 6DE                                           Registered in England and Wales No. 5114621
+                                                                               United Kingdom                                    VAT Registration. GB 900 1238 84.
+
+
+                                   R006-PROD                                                                          © 2024                                                        7
+
+
+Powered by TCPDF (www.tcpdf.org)
+

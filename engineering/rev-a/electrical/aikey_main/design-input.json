@@ -1,0 +1,2207 @@
+{
+  "title": "AI KEY ESP32-S3 controller, power and sensing",
+  "size_mm": [
+    24,
+    42
+  ],
+  "parts": [
+    {
+      "ref": "U1",
+      "symbol": "ESP",
+      "value": "ESP32-S3-WROOM-1U-N16R8",
+      "nets": {
+        "1": "GND",
+        "2": "3V3",
+        "3": "MCU_EN",
+        "4": "KEY_L",
+        "5": "KEY_R",
+        "6": "KEY_VOICE",
+        "7": "KEY_SIDE",
+        "8": "PDM_CLK",
+        "9": "PDM_DATA",
+        "10": "HAPTIC_EN",
+        "11": "CHG_N",
+        "12": "I2C_SDA",
+        "13": "MCU_USB_DM",
+        "14": "MCU_USB_DP",
+        "15": null,
+        "16": null,
+        "17": "I2C_SCL",
+        "18": "IMU_CS",
+        "19": "IMU_MOSI",
+        "20": "IMU_SCLK",
+        "21": "IMU_MISO",
+        "22": "IMU_INT1",
+        "23": "MIC_EN",
+        "24": "GAUGE_ALRT_N",
+        "25": "PGOOD_N",
+        "26": null,
+        "27": "BOOT_N",
+        "28": null,
+        "29": null,
+        "30": null,
+        "31": "LED_R",
+        "32": "LED_G",
+        "33": "LED_B",
+        "34": "CHG_EN1",
+        "35": "CHG_EN2",
+        "36": "UART_RX",
+        "37": "UART_TX",
+        "38": null,
+        "39": "USB_VBUS",
+        "40": "GND",
+        "41": "GND"
+      },
+      "sch": [
+        101.6,
+        91.44
+      ],
+      "pcb": [
+        62,
+        61
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "ESP32-S3-WROOM-1U-N16R8",
+      "datasheet": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "bom": true
+    },
+    {
+      "ref": "U2",
+      "symbol": "BQ",
+      "value": "BQ24074RGTR",
+      "nets": {
+        "1": "BATT_NTC",
+        "2": "VBAT",
+        "3": "VBAT",
+        "4": "GND",
+        "5": "CHG_EN2",
+        "6": "CHG_EN1",
+        "7": "PGOOD_N",
+        "8": "GND",
+        "9": "CHG_N",
+        "10": "SYS",
+        "11": "SYS",
+        "12": "CHG_ILIM",
+        "13": "VBUS",
+        "14": "CHG_TMR",
+        "15": "CHG_ITERM",
+        "16": "CHG_ISET",
+        "17": "GND"
+      },
+      "sch": [
+        284.48,
+        76.2
+      ],
+      "pcb": [
+        56,
+        80
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "BQ24074RGTR",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "U3",
+      "symbol": "TPS63802",
+      "value": "TPS63802DLAR",
+      "nets": {
+        "1": "PWR_EN",
+        "2": "GND",
+        "3": "GND",
+        "4": "REG_FB",
+        "5": "REG_PG",
+        "6": "3V3",
+        "7": "SW_L2",
+        "8": "GND",
+        "9": "SW_L1",
+        "10": "SYS"
+      },
+      "sch": [
+        462.28,
+        76.2
+      ],
+      "pcb": [
+        67,
+        83
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "TPS63802DLAR",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "U4",
+      "symbol": "LSM6DSV16X",
+      "value": "LSM6DSV16XTR",
+      "nets": {
+        "1": "IMU_MISO",
+        "2": "GND",
+        "3": "GND",
+        "4": "IMU_INT1",
+        "5": "3V3",
+        "6": "GND",
+        "7": "GND",
+        "8": "3V3",
+        "9": null,
+        "10": "3V3",
+        "11": null,
+        "12": "IMU_CS",
+        "13": "IMU_SCLK",
+        "14": "IMU_MOSI"
+      },
+      "sch": [
+        101.6,
+        251.46
+      ],
+      "pcb": [
+        62,
+        74.5
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "LSM6DSV16XTR",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "U5",
+      "symbol": "DRV",
+      "value": "DRV2605LDGSR",
+      "nets": {
+        "1": "HAPTIC_REG",
+        "2": "I2C_SCL",
+        "3": "I2C_SDA",
+        "4": "GND",
+        "5": "HAPTIC_EN",
+        "6": "3V3",
+        "7": "LRA_P",
+        "8": "GND",
+        "9": "LRA_N",
+        "10": "3V3"
+      },
+      "sch": [
+        284.48,
+        251.46
+      ],
+      "pcb": [
+        67.5,
+        72
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "DRV2605LDGSR",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "U6",
+      "symbol": "MAX17048",
+      "value": "MAX17048G+T10",
+      "nets": {
+        "1": "GND",
+        "2": "VBAT",
+        "3": "VBAT",
+        "4": "GND",
+        "5": "GAUGE_ALRT_N",
+        "6": "GND",
+        "7": "I2C_SCL",
+        "8": "I2C_SDA",
+        "9": "GND"
+      },
+      "sch": [
+        462.28,
+        251.46
+      ],
+      "pcb": [
+        55,
+        87
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "MAX17048G+T10",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "U7",
+      "symbol": "LOAD",
+      "value": "TPS22919DCKR",
+      "nets": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "MIC_EN",
+        "4": null,
+        "5": "MIC_QOD",
+        "6": "MIC_VDD"
+      },
+      "sch": [
+        101.6,
+        411.48
+      ],
+      "pcb": [
+        56,
+        75
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "TPS22919DCKR",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "U8",
+      "symbol": "BUF",
+      "value": "SN74LVC1G125DCKR",
+      "nets": {
+        "1": "GND",
+        "2": "PDM_CLK",
+        "3": "GND",
+        "4": "PDM_CLK_BUFFER",
+        "5": "MIC_VDD"
+      },
+      "sch": [
+        193.04,
+        411.48
+      ],
+      "pcb": [
+        62,
+        78.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "SN74LVC1G125DCKR",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf",
+      "bom": true
+    },
+    {
+      "ref": "D1",
+      "symbol": "RGB",
+      "value": "APTF1616LSEEZGKQBKC",
+      "nets": {
+        "1": "3V3",
+        "2": "LED_R_A",
+        "3": "LED_G_A",
+        "4": "LED_B_A"
+      },
+      "sch": [
+        386.08,
+        411.48
+      ],
+      "pcb": [
+        62,
+        51.8
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "APTF1616LSEEZGKQBKC",
+      "datasheet": "https://www.kingbrightusa.com/images/catalog/spec/aptf1616lseezgkqbkc.pdf",
+      "bom": true
+    },
+    {
+      "ref": "L1",
+      "symbol": "L",
+      "value": "0.47uH 5.4A",
+      "nets": {
+        "1": "SW_L1",
+        "2": "SW_L2"
+      },
+      "sch": [
+        508,
+        76.2
+      ],
+      "pcb": [
+        71.1,
+        83
+      ],
+      "angle": 270,
+      "back": false,
+      "mpn": "XFL4015-471MEC",
+      "datasheet": "https://www.coilcraft.com/getmedia/84927b8b-f089-421b-a7f4-a0fa23afe908/xfl4015.pdf",
+      "bom": true
+    },
+    {
+      "ref": "R1",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "MCU_EN"
+      },
+      "sch": [
+        50.8,
+        157.48
+      ],
+      "pcb": [
+        56,
+        61
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R2",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "BOOT_N"
+      },
+      "sch": [
+        88.9,
+        157.48
+      ],
+      "pcb": [
+        56,
+        62.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R3",
+      "symbol": "R",
+      "value": "22",
+      "nets": {
+        "1": "MCU_USB_DP",
+        "2": "USB_DP"
+      },
+      "sch": [
+        127.0,
+        157.48
+      ],
+      "pcb": [
+        54.7,
+        70.7
+      ],
+      "angle": 270,
+      "back": true,
+      "mpn": "RC0402FR-0722RL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R4",
+      "symbol": "R",
+      "value": "22",
+      "nets": {
+        "1": "MCU_USB_DM",
+        "2": "USB_DM"
+      },
+      "sch": [
+        165.10000000000002,
+        157.48
+      ],
+      "pcb": [
+        55.8,
+        70.7
+      ],
+      "angle": 270,
+      "back": true,
+      "mpn": "RC0402FR-0722RL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R5",
+      "symbol": "R",
+      "value": "68k",
+      "nets": {
+        "1": "VBUS",
+        "2": "USB_VBUS"
+      },
+      "sch": [
+        50.8,
+        182.88
+      ],
+      "pcb": [
+        65,
+        62
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0768KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R6",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "USB_VBUS",
+        "2": "GND"
+      },
+      "sch": [
+        88.9,
+        182.88
+      ],
+      "pcb": [
+        68,
+        62
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R7",
+      "symbol": "R",
+      "value": "4.7k",
+      "nets": {
+        "1": "3V3",
+        "2": "I2C_SDA"
+      },
+      "sch": [
+        127.0,
+        182.88
+      ],
+      "pcb": [
+        59,
+        68
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-074K7L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R8",
+      "symbol": "R",
+      "value": "4.7k",
+      "nets": {
+        "1": "3V3",
+        "2": "I2C_SCL"
+      },
+      "sch": [
+        165.10000000000002,
+        182.88
+      ],
+      "pcb": [
+        61.5,
+        68
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-074K7L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R9",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "CHG_EN1",
+        "2": "GND"
+      },
+      "sch": [
+        50.8,
+        208.27999999999997
+      ],
+      "pcb": [
+        53,
+        80
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R10",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "CHG_EN2",
+        "2": "GND"
+      },
+      "sch": [
+        88.9,
+        208.27999999999997
+      ],
+      "pcb": [
+        62,
+        84
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R11",
+      "symbol": "R",
+      "value": "2.55k 1%",
+      "nets": {
+        "1": "CHG_ISET",
+        "2": "GND"
+      },
+      "sch": [
+        127.0,
+        208.27999999999997
+      ],
+      "pcb": [
+        54.8,
+        76.6
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "RC0402FR-072K55L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R12",
+      "symbol": "R",
+      "value": "3.16k 1%",
+      "nets": {
+        "1": "CHG_ILIM",
+        "2": "GND"
+      },
+      "sch": [
+        165.10000000000002,
+        208.27999999999997
+      ],
+      "pcb": [
+        59.5,
+        80.5
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "RC0402FR-073K16L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R13",
+      "symbol": "R",
+      "value": "3.01k 1%",
+      "nets": {
+        "1": "CHG_ITERM",
+        "2": "GND"
+      },
+      "sch": [
+        228.60000000000002,
+        157.48
+      ],
+      "pcb": [
+        60,
+        80.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-073K01L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R14",
+      "symbol": "R",
+      "value": "49.9k 1%",
+      "nets": {
+        "1": "CHG_TMR",
+        "2": "GND"
+      },
+      "sch": [
+        266.70000000000005,
+        157.48
+      ],
+      "pcb": [
+        57,
+        74.5
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "RC0402FR-0749K9L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R15",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "CHG_N"
+      },
+      "sch": [
+        304.8,
+        157.48
+      ],
+      "pcb": [
+        59,
+        84
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R16",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "PGOOD_N"
+      },
+      "sch": [
+        342.90000000000003,
+        157.48
+      ],
+      "pcb": [
+        59,
+        85.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R17",
+      "symbol": "R",
+      "value": "511k 1%",
+      "nets": {
+        "1": "3V3",
+        "2": "REG_FB"
+      },
+      "sch": [
+        228.60000000000002,
+        182.88
+      ],
+      "pcb": [
+        64,
+        82.3
+      ],
+      "angle": 270,
+      "back": false,
+      "mpn": "RC0402FR-07511KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R18",
+      "symbol": "R",
+      "value": "91k 1%",
+      "nets": {
+        "1": "REG_FB",
+        "2": "GND"
+      },
+      "sch": [
+        266.70000000000005,
+        182.88
+      ],
+      "pcb": [
+        64,
+        84.5
+      ],
+      "angle": 270,
+      "back": false,
+      "mpn": "RC0402FR-0791KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R19",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "PWR_EN",
+        "2": "GND"
+      },
+      "sch": [
+        304.8,
+        182.88
+      ],
+      "pcb": [
+        70,
+        86.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R20",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "3V3",
+        "2": "REG_PG"
+      },
+      "sch": [
+        342.90000000000003,
+        182.88
+      ],
+      "pcb": [
+        70,
+        88
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R21",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "KEY_L"
+      },
+      "sch": [
+        228.60000000000002,
+        208.27999999999997
+      ],
+      "pcb": [
+        55,
+        65
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R22",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "KEY_R"
+      },
+      "sch": [
+        266.70000000000005,
+        208.27999999999997
+      ],
+      "pcb": [
+        58,
+        65
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R23",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "KEY_VOICE"
+      },
+      "sch": [
+        304.8,
+        208.27999999999997
+      ],
+      "pcb": [
+        62,
+        65
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R24",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "KEY_SIDE"
+      },
+      "sch": [
+        342.90000000000003,
+        208.27999999999997
+      ],
+      "pcb": [
+        65,
+        65
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R25",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "IMU_CS"
+      },
+      "sch": [
+        406.40000000000003,
+        157.48
+      ],
+      "pcb": [
+        59,
+        75.5
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R26",
+      "symbol": "R",
+      "value": "10k",
+      "nets": {
+        "1": "3V3",
+        "2": "GAUGE_ALRT_N"
+      },
+      "sch": [
+        444.50000000000006,
+        157.48
+      ],
+      "pcb": [
+        58,
+        87
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0710KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R27",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "HAPTIC_EN",
+        "2": "GND"
+      },
+      "sch": [
+        482.6,
+        157.48
+      ],
+      "pcb": [
+        66.5,
+        75
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R28",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "MIC_EN",
+        "2": "GND"
+      },
+      "sch": [
+        520.7,
+        157.48
+      ],
+      "pcb": [
+        53.5,
+        74.5
+      ],
+      "angle": 90,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R29",
+      "symbol": "R",
+      "value": "100",
+      "nets": {
+        "1": "MIC_QOD",
+        "2": "MIC_VDD"
+      },
+      "sch": [
+        406.40000000000003,
+        182.88
+      ],
+      "pcb": [
+        56,
+        73
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100RL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R30",
+      "symbol": "R",
+      "value": "33",
+      "nets": {
+        "1": "PDM_CLK_BUFFER",
+        "2": "MIC_CLK"
+      },
+      "sch": [
+        444.50000000000006,
+        182.88
+      ],
+      "pcb": [
+        62,
+        80.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-0733RL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R31",
+      "symbol": "R",
+      "value": "1k",
+      "nets": {
+        "1": "LED_R_A",
+        "2": "LED_R_D"
+      },
+      "sch": [
+        482.6,
+        182.88
+      ],
+      "pcb": [
+        56.5,
+        53.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-071KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R32",
+      "symbol": "R",
+      "value": "680",
+      "nets": {
+        "1": "LED_G_A",
+        "2": "LED_G_D"
+      },
+      "sch": [
+        520.7,
+        182.88
+      ],
+      "pcb": [
+        65,
+        52.1
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07680RL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R33",
+      "symbol": "R",
+      "value": "680",
+      "nets": {
+        "1": "LED_B_A",
+        "2": "LED_B_D"
+      },
+      "sch": [
+        406.40000000000003,
+        208.27999999999997
+      ],
+      "pcb": [
+        67.5,
+        53.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07680RL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R34",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "LED_R",
+        "2": "GND"
+      },
+      "sch": [
+        444.50000000000006,
+        208.27999999999997
+      ],
+      "pcb": [
+        56,
+        58.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R35",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "LED_G",
+        "2": "GND"
+      },
+      "sch": [
+        482.6,
+        208.27999999999997
+      ],
+      "pcb": [
+        64,
+        59
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R36",
+      "symbol": "R",
+      "value": "100k",
+      "nets": {
+        "1": "LED_B",
+        "2": "GND"
+      },
+      "sch": [
+        520.7,
+        208.27999999999997
+      ],
+      "pcb": [
+        66,
+        59
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "RC0402FR-07100KL",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C1",
+      "symbol": "C",
+      "value": "1uF 25V",
+      "nets": {
+        "1": "MCU_EN",
+        "2": "GND"
+      },
+      "sch": [
+        50.8,
+        320.04
+      ],
+      "pcb": [
+        54,
+        60.5
+      ],
+      "angle": 90,
+      "back": true,
+      "mpn": "C1005X5R1E105K050BC",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C2",
+      "symbol": "C6",
+      "value": "22uF 6.3V",
+      "nets": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "sch": [
+        114.3,
+        320.04
+      ],
+      "pcb": [
+        55,
+        51.9
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "GRM188R60J226MEA0D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C3",
+      "symbol": "C",
+      "value": "100nF 10V",
+      "nets": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "sch": [
+        177.8,
+        320.04
+      ],
+      "pcb": [
+        53,
+        54
+      ],
+      "angle": 90,
+      "back": true,
+      "mpn": "GRM155R71A104KA01D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C4",
+      "symbol": "C6",
+      "value": "4.7uF 10V",
+      "nets": {
+        "1": "VBUS",
+        "2": "GND"
+      },
+      "sch": [
+        241.3,
+        320.04
+      ],
+      "pcb": [
+        52.5,
+        75.5
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "GRM188R61A475KE15D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C5",
+      "symbol": "C6",
+      "value": "4.7uF 10V",
+      "nets": {
+        "1": "SYS",
+        "2": "GND"
+      },
+      "sch": [
+        304.8,
+        320.04
+      ],
+      "pcb": [
+        59.5,
+        78
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "GRM188R61A475KE15D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C6",
+      "symbol": "C6",
+      "value": "4.7uF 10V",
+      "nets": {
+        "1": "VBAT",
+        "2": "GND"
+      },
+      "sch": [
+        368.3,
+        320.04
+      ],
+      "pcb": [
+        55.5,
+        83.5
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "GRM188R61A475KE15D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C7",
+      "symbol": "C6",
+      "value": "10uF 6.3V",
+      "nets": {
+        "1": "SYS",
+        "2": "GND"
+      },
+      "sch": [
+        431.8,
+        320.04
+      ],
+      "pcb": [
+        67.5,
+        79.5
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "GRM188R60J106ME84D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C8",
+      "symbol": "C6",
+      "value": "22uF 6.3V",
+      "nets": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "sch": [
+        495.3,
+        320.04
+      ],
+      "pcb": [
+        67.5,
+        86.5
+      ],
+      "angle": 270,
+      "back": false,
+      "mpn": "GRM188R60J226MEA0D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C9",
+      "symbol": "C",
+      "value": "100nF 10V",
+      "nets": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "sch": [
+        50.8,
+        350.52000000000004
+      ],
+      "pcb": [
+        59,
+        72.5
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "GRM155R71A104KA01D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C10",
+      "symbol": "C",
+      "value": "100nF 10V",
+      "nets": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "sch": [
+        114.3,
+        350.52000000000004
+      ],
+      "pcb": [
+        65,
+        74.5
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "GRM155R71A104KA01D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C11",
+      "symbol": "C",
+      "value": "1uF 25V",
+      "nets": {
+        "1": "HAPTIC_REG",
+        "2": "GND"
+      },
+      "sch": [
+        177.8,
+        350.52000000000004
+      ],
+      "pcb": [
+        66,
+        69.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "C1005X5R1E105K050BC",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C12",
+      "symbol": "C",
+      "value": "1uF 25V",
+      "nets": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "sch": [
+        241.3,
+        350.52000000000004
+      ],
+      "pcb": [
+        69,
+        69.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "C1005X5R1E105K050BC",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C13",
+      "symbol": "C",
+      "value": "100nF 10V",
+      "nets": {
+        "1": "VBAT",
+        "2": "GND"
+      },
+      "sch": [
+        304.8,
+        350.52000000000004
+      ],
+      "pcb": [
+        52.5,
+        87
+      ],
+      "angle": 90,
+      "back": false,
+      "mpn": "GRM155R71A104KA01D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C14",
+      "symbol": "C",
+      "value": "1uF 25V",
+      "nets": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "sch": [
+        368.3,
+        350.52000000000004
+      ],
+      "pcb": [
+        57.5,
+        70.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "C1005X5R1E105K050BC",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C15",
+      "symbol": "C",
+      "value": "1uF 25V",
+      "nets": {
+        "1": "MIC_VDD",
+        "2": "GND"
+      },
+      "sch": [
+        431.8,
+        350.52000000000004
+      ],
+      "pcb": [
+        59,
+        75
+      ],
+      "angle": 90,
+      "back": true,
+      "mpn": "C1005X5R1E105K050BC",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "C16",
+      "symbol": "C",
+      "value": "100nF 10V",
+      "nets": {
+        "1": "MIC_VDD",
+        "2": "GND"
+      },
+      "sch": [
+        495.3,
+        350.52000000000004
+      ],
+      "pcb": [
+        63,
+        76.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "GRM155R71A104KA01D",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "Q1",
+      "symbol": "FET",
+      "value": "AO3400A",
+      "nets": {
+        "1": "LED_R",
+        "2": "GND",
+        "3": "LED_R_D"
+      },
+      "sch": [
+        320.04,
+        457.2
+      ],
+      "pcb": [
+        56.5,
+        55.7
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "AO3400A",
+      "datasheet": "https://www.aosmd.com/res/data_sheets/AO3400A.pdf",
+      "bom": true
+    },
+    {
+      "ref": "Q2",
+      "symbol": "FET",
+      "value": "AO3400A",
+      "nets": {
+        "1": "LED_G",
+        "2": "GND",
+        "3": "LED_G_D"
+      },
+      "sch": [
+        370.84000000000003,
+        457.2
+      ],
+      "pcb": [
+        61,
+        55.7
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "AO3400A",
+      "datasheet": "https://www.aosmd.com/res/data_sheets/AO3400A.pdf",
+      "bom": true
+    },
+    {
+      "ref": "Q3",
+      "symbol": "FET",
+      "value": "AO3400A",
+      "nets": {
+        "1": "LED_B",
+        "2": "GND",
+        "3": "LED_B_D"
+      },
+      "sch": [
+        421.64,
+        457.2
+      ],
+      "pcb": [
+        65.5,
+        55.7
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "AO3400A",
+      "datasheet": "https://www.aosmd.com/res/data_sheets/AO3400A.pdf",
+      "bom": true
+    },
+    {
+      "ref": "TP1",
+      "symbol": "TP",
+      "value": "VBUS",
+      "nets": {
+        "1": "VBUS"
+      },
+      "sch": [
+        50.8,
+        510.54
+      ],
+      "pcb": [
+        52,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP2",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        101.6,
+        510.54
+      ],
+      "pcb": [
+        54,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP3",
+      "symbol": "TP",
+      "value": "USB_DP",
+      "nets": {
+        "1": "USB_DP"
+      },
+      "sch": [
+        152.39999999999998,
+        510.54
+      ],
+      "pcb": [
+        56,
+        90.5
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP4",
+      "symbol": "TP",
+      "value": "USB_DM",
+      "nets": {
+        "1": "USB_DM"
+      },
+      "sch": [
+        203.2,
+        510.54
+      ],
+      "pcb": [
+        58,
+        90.5
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP5",
+      "symbol": "TP",
+      "value": "VBAT",
+      "nets": {
+        "1": "VBAT"
+      },
+      "sch": [
+        254.0,
+        510.54
+      ],
+      "pcb": [
+        60,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP6",
+      "symbol": "TP",
+      "value": "BATT_NTC",
+      "nets": {
+        "1": "BATT_NTC"
+      },
+      "sch": [
+        304.8,
+        510.54
+      ],
+      "pcb": [
+        62,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP7",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        355.59999999999997,
+        510.54
+      ],
+      "pcb": [
+        64,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP8",
+      "symbol": "TP",
+      "value": "LRA_P",
+      "nets": {
+        "1": "LRA_P"
+      },
+      "sch": [
+        406.4,
+        510.54
+      ],
+      "pcb": [
+        66,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP9",
+      "symbol": "TP",
+      "value": "LRA_N",
+      "nets": {
+        "1": "LRA_N"
+      },
+      "sch": [
+        457.2,
+        510.54
+      ],
+      "pcb": [
+        68,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP10",
+      "symbol": "TP",
+      "value": "PWR_EN",
+      "nets": {
+        "1": "PWR_EN"
+      },
+      "sch": [
+        508.0,
+        510.54
+      ],
+      "pcb": [
+        70,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP11",
+      "symbol": "TP",
+      "value": "SYS",
+      "nets": {
+        "1": "SYS"
+      },
+      "sch": [
+        50.8,
+        530.86
+      ],
+      "pcb": [
+        72,
+        90.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP12",
+      "symbol": "TP",
+      "value": "KEY_L",
+      "nets": {
+        "1": "KEY_L"
+      },
+      "sch": [
+        101.6,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        53.0
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP13",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        152.39999999999998,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        55.3
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP14",
+      "symbol": "TP",
+      "value": "KEY_R",
+      "nets": {
+        "1": "KEY_R"
+      },
+      "sch": [
+        203.2,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        57.6
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP15",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        254.0,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        59.9
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP16",
+      "symbol": "TP",
+      "value": "KEY_VOICE",
+      "nets": {
+        "1": "KEY_VOICE"
+      },
+      "sch": [
+        304.8,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        62.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP17",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        355.59999999999997,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        64.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP18",
+      "symbol": "TP",
+      "value": "KEY_SIDE",
+      "nets": {
+        "1": "KEY_SIDE"
+      },
+      "sch": [
+        406.4,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        66.8
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP19",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        457.2,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        69.1
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP20",
+      "symbol": "TP",
+      "value": "MCU_EN",
+      "nets": {
+        "1": "MCU_EN"
+      },
+      "sch": [
+        508.0,
+        530.86
+      ],
+      "pcb": [
+        51.1,
+        71.4
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP21",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        50.8,
+        551.1800000000001
+      ],
+      "pcb": [
+        51.1,
+        73.7
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP22",
+      "symbol": "TP",
+      "value": "BOOT_N",
+      "nets": {
+        "1": "BOOT_N"
+      },
+      "sch": [
+        101.6,
+        551.1800000000001
+      ],
+      "pcb": [
+        51.1,
+        76.0
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP23",
+      "symbol": "TP",
+      "value": "UART_TX",
+      "nets": {
+        "1": "UART_TX"
+      },
+      "sch": [
+        152.39999999999998,
+        551.1800000000001
+      ],
+      "pcb": [
+        51.1,
+        78.3
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP24",
+      "symbol": "TP",
+      "value": "UART_RX",
+      "nets": {
+        "1": "UART_RX"
+      },
+      "sch": [
+        203.2,
+        551.1800000000001
+      ],
+      "pcb": [
+        51.1,
+        80.6
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP25",
+      "symbol": "TP",
+      "value": "MIC_VDD",
+      "nets": {
+        "1": "MIC_VDD"
+      },
+      "sch": [
+        254.0,
+        551.1800000000001
+      ],
+      "pcb": [
+        72.9,
+        53.0
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP26",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        304.8,
+        551.1800000000001
+      ],
+      "pcb": [
+        72.9,
+        55.3
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP27",
+      "symbol": "TP",
+      "value": "MIC_CLK",
+      "nets": {
+        "1": "MIC_CLK"
+      },
+      "sch": [
+        355.59999999999997,
+        551.1800000000001
+      ],
+      "pcb": [
+        72.9,
+        57.6
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP28",
+      "symbol": "TP",
+      "value": "PDM_DATA",
+      "nets": {
+        "1": "PDM_DATA"
+      },
+      "sch": [
+        406.4,
+        551.1800000000001
+      ],
+      "pcb": [
+        72.9,
+        59.9
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP29",
+      "symbol": "TP",
+      "value": "3V3",
+      "nets": {
+        "1": "3V3"
+      },
+      "sch": [
+        457.2,
+        551.1800000000001
+      ],
+      "pcb": [
+        72.9,
+        62.2
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP30",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        508.0,
+        551.1800000000001
+      ],
+      "pcb": [
+        72.9,
+        64.5
+      ],
+      "angle": 0,
+      "back": true,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "#FLG01",
+      "symbol": "PWR",
+      "value": "PWR_FLAG",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        584.2,
+        86.36000000000001
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "#FLG02",
+      "symbol": "PWR",
+      "value": "PWR_FLAG",
+      "nets": {
+        "1": "VBUS"
+      },
+      "sch": [
+        584.2,
+        106.68
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    }
+  ],
+  "status": "routing and ERC/DRC must be checked separately"
+}

@@ -1,0 +1,119 @@
+{
+  "scope": "segmented geometric hand surrogate; not tissue/pressure simulation",
+  "poses": [
+    {
+      "scale": 0.92,
+      "grip_y_mm": 12,
+      "bone_length_errors_mm": {
+        "index": 3.552713678800501e-15,
+        "middle": 1.7763568394002505e-15,
+        "ring": 3.552713678800501e-15,
+        "pinky": 3.552713678800501e-15,
+        "thumb_L": 3.552713678800501e-15,
+        "thumb_R": 1.0658141036401503e-14
+      },
+      "actual_cad_tip_clearance_mm": {
+        "middle": {
+          "centre_to_part_mm": 5.989023453563333,
+          "tip_radius_mm": 6.9,
+          "centre_distance_minus_radius_mm": -0.9109765464366673,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "ring": {
+          "centre_to_part_mm": 5.765549470693014,
+          "tip_radius_mm": 6.44,
+          "centre_distance_minus_radius_mm": -0.674450529306986,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "thumb_L": {
+          "centre_to_part_mm": 7.360000000000062,
+          "tip_radius_mm": 7.36,
+          "centre_distance_minus_radius_mm": 6.128431095930864e-14,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "thumb_R": {
+          "centre_to_part_mm": 7.3600000000000305,
+          "tip_radius_mm": 7.36,
+          "centre_distance_minus_radius_mm": 3.019806626980426e-14,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        }
+      }
+    },
+    {
+      "scale": 1.0,
+      "grip_y_mm": 12,
+      "bone_length_errors_mm": {
+        "index": 3.552713678800501e-15,
+        "middle": 0.0,
+        "ring": 1.7763568394002505e-15,
+        "pinky": 3.552713678800501e-15,
+        "thumb_L": 7.105427357601002e-15,
+        "thumb_R": 7.105427357601002e-15
+      },
+      "actual_cad_tip_clearance_mm": {
+        "middle": {
+          "centre_to_part_mm": 6.5744219278113745,
+          "tip_radius_mm": 7.5,
+          "centre_distance_minus_radius_mm": -0.9255780721886255,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "ring": {
+          "centre_to_part_mm": 7.481155736947093,
+          "tip_radius_mm": 7.0,
+          "centre_distance_minus_radius_mm": 0.4811557369470929,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "thumb_L": {
+          "centre_to_part_mm": 8.000000000000053,
+          "tip_radius_mm": 8.0,
+          "centre_distance_minus_radius_mm": 5.3290705182007514e-14,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "thumb_R": {
+          "centre_to_part_mm": 8.000000000000023,
+          "tip_radius_mm": 8.0,
+          "centre_distance_minus_radius_mm": 2.3092638912203256e-14,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        }
+      }
+    },
+    {
+      "scale": 1.08,
+      "grip_y_mm": 12,
+      "bone_length_errors_mm": {
+        "index": 7.105427357601002e-15,
+        "middle": 3.552713678800501e-15,
+        "ring": 3.552713678800501e-15,
+        "pinky": 3.552713678800501e-15,
+        "thumb_L": 3.552713678800501e-15,
+        "thumb_R": 3.552713678800501e-15
+      },
+      "actual_cad_tip_clearance_mm": {
+        "middle": {
+          "centre_to_part_mm": 9.84921458074528,
+          "tip_radius_mm": 8.100000000000001,
+          "centre_distance_minus_radius_mm": 1.749214580745278,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "ring": {
+          "centre_to_part_mm": 7.845484894575329,
+          "tip_radius_mm": 7.5600000000000005,
+          "centre_distance_minus_radius_mm": 0.2854848945753288,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "thumb_L": {
+          "centre_to_part_mm": 8.640000000000061,
+          "tip_radius_mm": 8.64,
+          "centre_distance_minus_radius_mm": 6.039613253960852e-14,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        },
+        "thumb_R": {
+          "centre_to_part_mm": 8.64000000000003,
+          "tip_radius_mm": 8.64,
+          "centre_distance_minus_radius_mm": 3.019806626980426e-14,
+          "interpretation": "positive gap / negative possible skin overlap; surrogate sphere only"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3970 @@
+{
+  "scope": "Native copper topology, with explicit required local connections.\n\nChecks drawn copper continuity, not current capacity, impedance or hardware.\nRounded pad corners and sampled saved pours are included. Every net and every\ncopper component is reported. Local requirements are not a board release gate.\nNative disconnected-component representatives are reconciled with geometry.",
+  "contact_tolerance_mm": 0.0001,
+  "minimum_contact_width_screen_mm": 0.076,
+  "duplicate_pad_aliases": {
+    "U1.41": [
+      "U1.41[1]",
+      "U1.41[2]",
+      "U1.41[3]",
+      "U1.41[4]",
+      "U1.41[5]",
+      "U1.41[6]",
+      "U1.41[7]",
+      "U1.41[8]",
+      "U1.41[9]"
+    ],
+    "U3.3": [
+      "U3.3[1]",
+      "U3.3[2]",
+      "U3.3[3]",
+      "U3.3[4]"
+    ]
+  },
+  "nets": {
+    "GND": {
+      "pad_and_pour_groups": [
+        [
+          "C1.2",
+          "C2.2",
+          "C3.2",
+          "C4.2",
+          "C5.2",
+          "C6.2",
+          "C7.2",
+          "C8.2",
+          "C10.2",
+          "C11.2",
+          "C12.2",
+          "C13.2",
+          "C14.2",
+          "C15.2",
+          "C16.2",
+          "C17.2",
+          "C18.2",
+          "C19.2",
+          "C20.2",
+          "D1.2",
+          "J1.B1-A12",
+          "J1.A1-B12",
+          "J1.3",
+          "J1.2",
+          "J1.4",
+          "J1.1",
+          "J2.2",
+          "R3.2",
+          "R7.2",
+          "R8.2",
+          "SW5.3",
+          "SW5.4",
+          "SW6.3",
+          "SW6.4",
+          "SW7.3",
+          "SW7.4",
+          "U1.1",
+          "U1.40",
+          "U1.41[1]",
+          "U1.41[2]",
+          "U1.41[3]",
+          "U1.41[4]",
+          "U1.41[5]",
+          "U1.41[6]",
+          "U1.41[7]",
+          "U1.41[8]",
+          "U1.41[9]",
+          "U2.1",
+          "U2.6",
+          "U2.7",
+          "U3.2",
+          "U3.3[1]",
+          "U3.3[2]",
+          "U3.3[3]",
+          "U3.3[4]",
+          "U4.3",
+          "U4.11",
+          "U4.15",
+          "U4.17",
+          "U5.D2",
+          "U6.4",
+          "U6.8",
+          "U8.3",
+          "U8.7",
+          "U8.11",
+          "U8.9",
+          "U9.2",
+          "C9.2",
+          "C21.2",
+          "C22.2",
+          "J5.2",
+          "J6.2",
+          "J7.2",
+          "J8.2",
+          "R18.2",
+          "U10.2",
+          "pour.55fd0d313825fcb8.0",
+          "pour.cabe4ec0782ae06e.0"
+        ],
+        [
+          "pour.55fd0d313825fcb8.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C1.2",
+          "C2.2",
+          "C3.2",
+          "C4.2",
+          "C5.2",
+          "C6.2",
+          "C7.2",
+          "C8.2",
+          "C10.2",
+          "C11.2",
+          "C12.2",
+          "C13.2",
+          "C14.2",
+          "C15.2",
+          "C16.2",
+          "C17.2",
+          "C18.2",
+          "C19.2",
+          "C20.2",
+          "D1.2",
+          "J1.B1-A12",
+          "J1.A1-B12",
+          "J1.3",
+          "J1.2",
+          "J1.4",
+          "J1.1",
+          "J2.2",
+          "R3.2",
+          "R7.2",
+          "R8.2",
+          "SW5.3",
+          "SW5.4",
+          "SW6.3",
+          "SW6.4",
+          "SW7.3",
+          "SW7.4",
+          "U1.1",
+          "U1.40",
+          "U1.41[1]",
+          "U1.41[2]",
+          "U1.41[3]",
+          "U1.41[4]",
+          "U1.41[5]",
+          "U1.41[6]",
+          "U1.41[7]",
+          "U1.41[8]",
+          "U1.41[9]",
+          "U2.1",
+          "U2.6",
+          "U2.7",
+          "U3.2",
+          "U3.3[1]",
+          "U3.3[2]",
+          "U3.3[3]",
+          "U3.3[4]",
+          "U4.3",
+          "U4.11",
+          "U4.15",
+          "U4.17",
+          "U5.D2",
+          "U6.4",
+          "U6.8",
+          "U8.3",
+          "U8.7",
+          "U8.11",
+          "U8.9",
+          "U9.2",
+          "C9.2",
+          "C21.2",
+          "C22.2",
+          "J5.2",
+          "J6.2",
+          "J7.2",
+          "J8.2",
+          "R18.2",
+          "U10.2",
+          "a8b711aee6f2e767",
+          "f6ef2c19cbcde932",
+          "4506011bfbd1d8f2",
+          "2dfddb77efaaa1c6",
+          "b16a17fa0e0cf966",
+          "beb3ffe935444843",
+          "b47c44c0e2359dc4",
+          "04757b619a048432",
+          "56e5bb201e78d27d",
+          "de169eb15053072d",
+          "d5bc85ea27572a17",
+          "5e37a055f294c210",
+          "5eb7d76a800e9f15",
+          "b0edaf7ddda38b18",
+          "a43f31dee4c29c8b",
+          "b6edc12dbfbbed3a",
+          "0f9f91e5724c43e5",
+          "5320d6d638d6743e",
+          "be2fab493230cd92",
+          "efe134790d1b8580",
+          "d6e7e247a115716b",
+          "6d73eea08a3287b3",
+          "f64decf6bfe1be88",
+          "cf7c2cea67a3d93e",
+          "1f03de9a8d7e04dc",
+          "b9ff4e08fc13448e",
+          "5be890af4e19c4b2",
+          "6124dd12948f8cd5",
+          "7715a554289ac519",
+          "2d08304f7f75c36d",
+          "0096652f1c2ecea3",
+          "6eef667fe9f3a1bf",
+          "fef581f090bdda53",
+          "e64cff6e6d17f9f5",
+          "03ab260b33e5dad3",
+          "7b0ccc20de4b00f1",
+          "8e4854724221cb38",
+          "88a3894326c68baf",
+          "c1c5207a4d42f940",
+          "8592206227cc61cf",
+          "c7982cca031c92c8",
+          "39b75106076e3feb",
+          "58a3d7dfbec5d675",
+          "2b02e671be5f8f40",
+          "2899613951bf2a8a",
+          "36633493c2c05eae",
+          "05026b608a3c0f3d",
+          "bd8b3afb2fff647e",
+          "e338978f66a2b667",
+          "ca944ca53cb5feec",
+          "5c8a31eb1fd7dcba",
+          "7aefe5eb3cae1e7d",
+          "2d82755c08d2eb85",
+          "c6a769550a5925f9",
+          "56cf53ea8315ea5e",
+          "f54d88681c8f72c5",
+          "dffba63e613ece3e",
+          "ec1804107fe40f86",
+          "77c80342466e228a",
+          "f5eff106fb989ae6",
+          "d439686fb9e6046b",
+          "c111f9aa8cc721d4",
+          "b8fa29a4a35d10c8",
+          "04bf8057676a467d",
+          "772faae60750fbe4",
+          "e444627871f6b6f7",
+          "6a9600b2bea8d148",
+          "8bf16fa2533096cb",
+          "32efbb90245ff127",
+          "8004b65658d0705a",
+          "237253902c5599be",
+          "3b292fea01c511e8",
+          "b800b061520548a7",
+          "94a77cd743d82bad",
+          "52f3d02523a31b06",
+          "44faf95f8d18d81e",
+          "77bcb89f65fa740d",
+          "035e402031b08569",
+          "1aef2e65b9f68ef6",
+          "9609d0334a3673ca",
+          "af6a8c3ea11b98f5",
+          "2f63022667b777ce",
+          "e0f98928b30d46cc",
+          "57a5b5aac77d9f50",
+          "6b530c0b19877fcd",
+          "d630220e1d335248",
+          "432708306661d715",
+          "3a4b003d890f9aa4",
+          "17b94f0b21131806",
+          "2f88c77bc7dd1db1",
+          "e7e3c2e6d8b49146",
+          "0c84f172f515bc0c",
+          "e86496c5de8983fe",
+          "bbd2ac269dda3067",
+          "ec9f1de10562e5ab",
+          "9eb6d437cc05cbe2",
+          "a2198d346dafa359",
+          "fae0f192c4796906",
+          "1f5cacd7f4917826",
+          "cdbbb97aa4617e28",
+          "a7c15890b15e2ad7",
+          "0b6706b7688b4aa9",
+          "159be6ede611cd52",
+          "df644f40868251c8",
+          "1eca1997d54379f6",
+          "d459695c63d2bfac",
+          "20f9e25959454507",
+          "8c22776edbc4cc37",
+          "6dc3c8e9b4c4e841",
+          "65fb9afa8f8db812",
+          "51b4214de42e6500",
+          "401085519ddcb213",
+          "6d6715b84f736e63",
+          "04257a8cbbb1525c",
+          "5f0dfedc578b6977",
+          "9315bd3cc3d5b11a",
+          "pour.55fd0d313825fcb8.0",
+          "pour.cabe4ec0782ae06e.0"
+        ],
+        [
+          "pour.55fd0d313825fcb8.1"
+        ]
+      ],
+      "drawn_nodes": 195,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": [
+        [
+          "pour.55fd0d313825fcb8.1"
+        ]
+      ]
+    },
+    "3V3": {
+      "pad_and_pour_groups": [
+        [
+          "C1.1"
+        ],
+        [
+          "C2.1"
+        ],
+        [
+          "C3.1"
+        ],
+        [
+          "C5.1",
+          "U1.2"
+        ],
+        [
+          "C7.1"
+        ],
+        [
+          "C8.1"
+        ],
+        [
+          "C13.1",
+          "U6.10"
+        ],
+        [
+          "C18.1",
+          "U8.1"
+        ],
+        [
+          "C19.1"
+        ],
+        [
+          "R1.1"
+        ],
+        [
+          "R2.1"
+        ],
+        [
+          "R4.1"
+        ],
+        [
+          "R6.1"
+        ],
+        [
+          "R10.1"
+        ],
+        [
+          "R11.1"
+        ],
+        [
+          "R12.1"
+        ],
+        [
+          "R13.1"
+        ],
+        [
+          "R14.1"
+        ],
+        [
+          "U2.5"
+        ],
+        [
+          "U2.8"
+        ],
+        [
+          "U2.12"
+        ],
+        [
+          "U3.5"
+        ],
+        [
+          "U6.5",
+          "U6.6"
+        ],
+        [
+          "U8.10"
+        ],
+        [
+          "C21.1"
+        ],
+        [
+          "R19.1"
+        ],
+        [
+          "U10.3"
+        ],
+        [
+          "U10.6"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C1.1"
+        ],
+        [
+          "C2.1"
+        ],
+        [
+          "C3.1"
+        ],
+        [
+          "C5.1",
+          "U1.2",
+          "e2954f63b393bcde",
+          "292914472f156340",
+          "9572c7a10eacb91a",
+          "6013790fd5f8847b",
+          "3d4b406c71f3e902",
+          "3415ea788de925a5",
+          "b791dde905125b9e",
+          "98fc1a37f3bea96e"
+        ],
+        [
+          "C7.1"
+        ],
+        [
+          "C8.1"
+        ],
+        [
+          "C13.1",
+          "U6.10",
+          "1396a4e945f6c7b0",
+          "03dd0678fd514002"
+        ],
+        [
+          "C18.1",
+          "U8.1",
+          "1309e72888effbd0",
+          "fc0e17f32ac663a4",
+          "1113a15765b353cd",
+          "1c95b70830a4fbb2",
+          "d8633ad205ca83a5"
+        ],
+        [
+          "C19.1"
+        ],
+        [
+          "R1.1",
+          "d579808edf05ef41",
+          "9c6b99b57e029aa7",
+          "10c6c25d6391a86b",
+          "7617b87e4ed3242c",
+          "7b014f8b29cf9b2c",
+          "165a87cff6d7bd40",
+          "06ae3aa6a034da53"
+        ],
+        [
+          "R2.1"
+        ],
+        [
+          "R4.1"
+        ],
+        [
+          "R6.1"
+        ],
+        [
+          "R10.1"
+        ],
+        [
+          "R11.1"
+        ],
+        [
+          "R12.1"
+        ],
+        [
+          "R13.1"
+        ],
+        [
+          "R14.1"
+        ],
+        [
+          "U2.5"
+        ],
+        [
+          "U2.8"
+        ],
+        [
+          "U2.12",
+          "179b4c5617a4fe3f",
+          "2d7d5d1d1dd445d2",
+          "d41bf54a02df50d7",
+          "1db5380a59628b60",
+          "63f697f2193de33c",
+          "751aa806d45ab7c1",
+          "2cfffefabcd7b103",
+          "ca85403859cf9bd7",
+          "9688191c89c184c4",
+          "d6461632bb19bc11"
+        ],
+        [
+          "U3.5"
+        ],
+        [
+          "U6.5",
+          "U6.6",
+          "97f2c1d35a273498",
+          "743e5341d8917f25",
+          "6effc2b2a9ce0a0b"
+        ],
+        [
+          "U8.10"
+        ],
+        [
+          "C21.1"
+        ],
+        [
+          "R19.1"
+        ],
+        [
+          "U10.3"
+        ],
+        [
+          "U10.6"
+        ],
+        [
+          "e89d1c4b85f0e0e2",
+          "2d53a4cad060f9cd",
+          "c5550a5f7c59a30d",
+          "9b71dd56c01c7c01",
+          "55966d1e1b3de719",
+          "5041cabdfb2083d9",
+          "6d982def5fe59897",
+          "4e00fe0ac27f9d48",
+          "a1bebd04305c332e",
+          "fdfc660b74842944",
+          "e299f5f57258ac18",
+          "899871feefebf6f7",
+          "dd201d05c71f3337",
+          "8c9733b3d5309185"
+        ],
+        [
+          "e3107d58164ba6a9"
+        ],
+        [
+          "fb39b553bfabb3b4"
+        ],
+        [
+          "acd72e4b363ac6e0"
+        ],
+        [
+          "efacabd8935cd1d8",
+          "9a9816dd411eea1f",
+          "b07585587664167a"
+        ]
+      ],
+      "drawn_nodes": 87,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": [
+        [
+          "e89d1c4b85f0e0e2",
+          "2d53a4cad060f9cd",
+          "c5550a5f7c59a30d",
+          "9b71dd56c01c7c01",
+          "55966d1e1b3de719",
+          "5041cabdfb2083d9",
+          "6d982def5fe59897",
+          "4e00fe0ac27f9d48",
+          "a1bebd04305c332e",
+          "fdfc660b74842944",
+          "e299f5f57258ac18",
+          "899871feefebf6f7",
+          "dd201d05c71f3337",
+          "8c9733b3d5309185"
+        ],
+        [
+          "e3107d58164ba6a9"
+        ],
+        [
+          "fb39b553bfabb3b4"
+        ],
+        [
+          "acd72e4b363ac6e0"
+        ],
+        [
+          "efacabd8935cd1d8",
+          "9a9816dd411eea1f",
+          "b07585587664167a"
+        ]
+      ]
+    },
+    "VSYS": {
+      "pad_and_pour_groups": [
+        [
+          "C4.1"
+        ],
+        [
+          "C6.1"
+        ],
+        [
+          "C10.1",
+          "U5.B2"
+        ],
+        [
+          "C14.1",
+          "C15.1",
+          "U4.7",
+          "U4.8"
+        ],
+        [
+          "C17.1",
+          "U8.5"
+        ],
+        [
+          "R5.1"
+        ],
+        [
+          "R9.1"
+        ],
+        [
+          "U8.6"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C4.1"
+        ],
+        [
+          "C6.1",
+          "a1e2648efd6d88a0"
+        ],
+        [
+          "C10.1",
+          "U5.B2",
+          "80239dfd7206bbdc",
+          "d4be01f21b0e21e3",
+          "efeb3f0a28e4607f",
+          "6f5c59c2f73973d2",
+          "19bd5abcff7c7ebc"
+        ],
+        [
+          "C14.1",
+          "C15.1",
+          "U4.7",
+          "U4.8",
+          "2f0a8d9136359411",
+          "636f707b53a45743",
+          "255cb8ac13fd2c60",
+          "a0ef08131dddc1d8",
+          "4d41ffb1bb8a5e5e",
+          "1877b9358b72f7db"
+        ],
+        [
+          "C17.1",
+          "U8.5",
+          "ff81de925400c917",
+          "e30addad7fd617d9",
+          "e67760d8947d9738",
+          "540fdaeadd055b39"
+        ],
+        [
+          "R5.1"
+        ],
+        [
+          "R9.1"
+        ],
+        [
+          "U8.6"
+        ],
+        [
+          "34de644751ce7aa7",
+          "b9f75b9dd5c19efb",
+          "5efcea67521b3b40",
+          "cd78f76d9c21f376"
+        ],
+        [
+          "77faa2620021a381",
+          "36d1efcfe274c82c",
+          "7907a930fcf1c7da",
+          "d026703e4bb1b440",
+          "fc130ecc793a316e",
+          "92961283e0f4a6e0",
+          "012cead8261a4a18"
+        ],
+        [
+          "5eb76a55462aef4c"
+        ],
+        [
+          "41c09e1a5fcc8a11"
+        ]
+      ],
+      "drawn_nodes": 42,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": [
+        [
+          "34de644751ce7aa7",
+          "b9f75b9dd5c19efb",
+          "5efcea67521b3b40",
+          "cd78f76d9c21f376"
+        ],
+        [
+          "77faa2620021a381",
+          "36d1efcfe274c82c",
+          "7907a930fcf1c7da",
+          "d026703e4bb1b440",
+          "fc130ecc793a316e",
+          "92961283e0f4a6e0",
+          "012cead8261a4a18"
+        ],
+        [
+          "5eb76a55462aef4c"
+        ],
+        [
+          "41c09e1a5fcc8a11"
+        ]
+      ]
+    },
+    "VBAT": {
+      "pad_and_pour_groups": [
+        [
+          "C11.1",
+          "J2.1",
+          "U5.C2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C11.1",
+          "J2.1",
+          "U5.C2",
+          "6132da3db34b8f1c",
+          "7415865fd7aa994a",
+          "aa9d212f4972dc69",
+          "d799544c83e12a92",
+          "37eb5bc3d61ada8a",
+          "20143b41d935a34f",
+          "17e6d4bb7cbb4ae0",
+          "ae765d9abeb90af0",
+          "2b9495e9fd16b369",
+          "5e18b312bea9aa6d",
+          "34a16555e4de8d94",
+          "19c3545e2d96b21e",
+          "57e5dc6f9ec40aad",
+          "653e3c6b188400ea",
+          "ee459a3905323035",
+          "7ce79d59446ac0d4",
+          "d9de5cf1b84e0f78",
+          "8ab42614be6f9e51",
+          "b467b83e43599353",
+          "c2011c2766518b4b",
+          "87ee4c764b15c1f9",
+          "00f9f181bade5c2b"
+        ]
+      ],
+      "drawn_nodes": 25,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "HAP_REG": {
+      "pad_and_pour_groups": [
+        [
+          "C12.1",
+          "U6.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C12.1",
+          "U6.1",
+          "75cb5851b7cacf72",
+          "6bc8f80846f6374b"
+        ]
+      ],
+      "drawn_nodes": 4,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "MCU_EN": {
+      "pad_and_pour_groups": [
+        [
+          "C16.1"
+        ],
+        [
+          "R6.2"
+        ],
+        [
+          "SW7.1"
+        ],
+        [
+          "SW7.2"
+        ],
+        [
+          "U1.3"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C16.1"
+        ],
+        [
+          "R6.2"
+        ],
+        [
+          "SW7.1"
+        ],
+        [
+          "SW7.2"
+        ],
+        [
+          "U1.3"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "BUCK_VINA": {
+      "pad_and_pour_groups": [
+        [
+          "C20.1",
+          "U8.8"
+        ],
+        [
+          "R9.2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C20.1",
+          "U8.8",
+          "7cefddee88a67ec9",
+          "b98d079a557026a4",
+          "6eeb6fa04d29a86e",
+          "e96ff462ab0ac577"
+        ],
+        [
+          "R9.2"
+        ]
+      ],
+      "drawn_nodes": 7,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "VBUS_FUSED": {
+      "pad_and_pour_groups": [
+        [
+          "D1.1"
+        ],
+        [
+          "F1.2"
+        ],
+        [
+          "U5.A2",
+          "C9.1"
+        ],
+        [
+          "R17.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "D1.1",
+          "2a9a6c92c8c75ee4",
+          "41ba16a43ad03418",
+          "1e03997ccc221c90"
+        ],
+        [
+          "F1.2"
+        ],
+        [
+          "U5.A2",
+          "C9.1",
+          "ef5d9ccfa9d3d0b2",
+          "d1b3ac19836e70a0",
+          "6c4c3edbc4ae5705"
+        ],
+        [
+          "R17.1"
+        ],
+        [
+          "163b9a4e0fe48e4b"
+        ],
+        [
+          "4abc6964d338036f"
+        ]
+      ],
+      "drawn_nodes": 13,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": [
+        [
+          "163b9a4e0fe48e4b"
+        ],
+        [
+          "4abc6964d338036f"
+        ]
+      ]
+    },
+    "USB_VBUS_RAW": {
+      "pad_and_pour_groups": [
+        [
+          "F1.1"
+        ],
+        [
+          "J1.B4-A9"
+        ],
+        [
+          "J1.A4-B9"
+        ],
+        [
+          "U9.5"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "F1.1"
+        ],
+        [
+          "J1.B4-A9"
+        ],
+        [
+          "J1.A4-B9"
+        ],
+        [
+          "U9.5",
+          "5b729e8a24c4b061",
+          "7f5f3be5997f64fc",
+          "420c21b4ed8fbf1a",
+          "2f354622623a2d79",
+          "6beb6b9462aa463c",
+          "2c55120f0cbbdb76"
+        ],
+        [
+          "47f76120f13b31fd",
+          "d996290bb05e79bc",
+          "e0ba8e0f5961bab4",
+          "8d5b199a34be4478",
+          "204e16d44e1837d5",
+          "88b9c6c70c3cfcde",
+          "2cc92fa085db5851",
+          "cb69b46f35f284e7"
+        ]
+      ],
+      "drawn_nodes": 18,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": [
+        [
+          "47f76120f13b31fd",
+          "d996290bb05e79bc",
+          "e0ba8e0f5961bab4",
+          "8d5b199a34be4478",
+          "204e16d44e1837d5",
+          "88b9c6c70c3cfcde",
+          "2cc92fa085db5851",
+          "cb69b46f35f284e7"
+        ]
+      ]
+    },
+    "USB_CC2": {
+      "pad_and_pour_groups": [
+        [
+          "J1.B5"
+        ],
+        [
+          "R8.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J1.B5"
+        ],
+        [
+          "R8.1",
+          "16726ee6d9bf4df2",
+          "c6a8761c4e493cf6",
+          "57566b51824dbafa",
+          "fb12af7a6076887f",
+          "7eef07ea66f4a0fd",
+          "d104c2cc67b584ce",
+          "fcf6d62bc23952b5"
+        ]
+      ],
+      "drawn_nodes": 9,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "USB_D_PLUS": {
+      "pad_and_pour_groups": [
+        [
+          "J1.B6"
+        ],
+        [
+          "J1.A6"
+        ],
+        [
+          "U9.1",
+          "U9.6"
+        ],
+        [
+          "R16.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J1.B6"
+        ],
+        [
+          "J1.A6"
+        ],
+        [
+          "U9.1",
+          "U9.6",
+          "fdf7cb750977dac5",
+          "7a69d22a8a75327f",
+          "879e84fa81ad37b3",
+          "8f8d3be0bb5e2449",
+          "e2967dbea38ec52b",
+          "b79fb61cb80a4c20",
+          "e134c66e6a84d1a2",
+          "52e2dbba3d33a683",
+          "c70b5c56e26dc3aa",
+          "8bc68c2099362493",
+          "2bc66215903aa9f3",
+          "63fb74b5078a3ef2",
+          "4220dac4d95812d5",
+          "d31e585b382c0278",
+          "c94502cb0312855f",
+          "6d2e3be86484a4c7",
+          "012719a990ff4b0c"
+        ],
+        [
+          "R16.1"
+        ]
+      ],
+      "drawn_nodes": 22,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "USB_D_MINUS": {
+      "pad_and_pour_groups": [
+        [
+          "J1.A7"
+        ],
+        [
+          "J1.B7"
+        ],
+        [
+          "U9.3",
+          "U9.4"
+        ],
+        [
+          "R15.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J1.A7"
+        ],
+        [
+          "J1.B7"
+        ],
+        [
+          "U9.3",
+          "U9.4",
+          "2f23314b1e1b5ce9",
+          "2213a0678c5d22f2",
+          "77c00fe020c78b57",
+          "337f2dd9a0c501f2",
+          "5866af0e1548b478",
+          "0a6947b8198be9da",
+          "fae697d810c2581d",
+          "cd26ffa47cf489b3",
+          "a984264947ba7f32",
+          "94bba446f3bb2998",
+          "16abad55e0fa672b",
+          "8a4b25d47fb9433a",
+          "a723fa0835a5cae6",
+          "9b9ed635c4b14735",
+          "fa996b830c4ad137",
+          "f88670c79eb29c8d"
+        ],
+        [
+          "R15.1"
+        ]
+      ],
+      "drawn_nodes": 21,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "USB_CC1": {
+      "pad_and_pour_groups": [
+        [
+          "J1.A5"
+        ],
+        [
+          "R7.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J1.A5"
+        ],
+        [
+          "R7.1",
+          "386b5c62722b180d",
+          "fb44039bab43e3bf",
+          "e782be64bdc8a216",
+          "cfc5b57d5e02b621",
+          "d97cf7f9595243b1",
+          "44e633ea332bbccd"
+        ]
+      ],
+      "drawn_nodes": 8,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "BAT_NTC": {
+      "pad_and_pour_groups": [
+        [
+          "J2.3"
+        ],
+        [
+          "SW5.1"
+        ],
+        [
+          "SW5.2"
+        ],
+        [
+          "U5.D1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J2.3"
+        ],
+        [
+          "SW5.1"
+        ],
+        [
+          "SW5.2"
+        ],
+        [
+          "U5.D1"
+        ]
+      ],
+      "drawn_nodes": 4,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "SPK_OUT_N": {
+      "pad_and_pour_groups": [
+        [
+          "J3.2"
+        ],
+        [
+          "U4.10"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J3.2"
+        ],
+        [
+          "U4.10"
+        ]
+      ],
+      "drawn_nodes": 2,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "SPK_OUT_P": {
+      "pad_and_pour_groups": [
+        [
+          "J3.1"
+        ],
+        [
+          "U4.9"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J3.1"
+        ],
+        [
+          "U4.9"
+        ]
+      ],
+      "drawn_nodes": 2,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "MOTOR_OUT_N": {
+      "pad_and_pour_groups": [
+        [
+          "J4.2",
+          "U6.9"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J4.2",
+          "U6.9",
+          "12790aa0f65687ce",
+          "0076d083db3ab6ec",
+          "04533dc8807eb901",
+          "81fad87470955dd9",
+          "8ce9284a48fe4941",
+          "fed031c9b81a66a5"
+        ]
+      ],
+      "drawn_nodes": 8,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "MOTOR_OUT_P": {
+      "pad_and_pour_groups": [
+        [
+          "J4.1",
+          "U6.7"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "J4.1",
+          "U6.7",
+          "9e9af185cf9d114b",
+          "56c547655ab5955c",
+          "80cf4b187e271db1",
+          "0c794ad459d822bc",
+          "ead45c8b8fc60624",
+          "8080c2e4a6286037"
+        ]
+      ],
+      "drawn_nodes": 8,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "BUCK_L1": {
+      "pad_and_pour_groups": [
+        [
+          "L1.1",
+          "U8.4"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "L1.1",
+          "U8.4",
+          "4ef87b9df2071512",
+          "97ee926ed8f5c757",
+          "6f06e8b10285e6b6"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "BUCK_L2": {
+      "pad_and_pour_groups": [
+        [
+          "L1.2",
+          "U8.2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "L1.2",
+          "U8.2",
+          "e7b13f9afead9f82",
+          "dc3ebd017753c236",
+          "d0d1d0ddd2c39fbf"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "I2C_SDA": {
+      "pad_and_pour_groups": [
+        [
+          "R1.2"
+        ],
+        [
+          "U1.12"
+        ],
+        [
+          "U2.14"
+        ],
+        [
+          "U5.C1"
+        ],
+        [
+          "U6.3"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R1.2"
+        ],
+        [
+          "U1.12"
+        ],
+        [
+          "U2.14"
+        ],
+        [
+          "U5.C1"
+        ],
+        [
+          "U6.3"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "I2C_SCL": {
+      "pad_and_pour_groups": [
+        [
+          "R2.2"
+        ],
+        [
+          "U1.17"
+        ],
+        [
+          "U2.13"
+        ],
+        [
+          "U5.B1"
+        ],
+        [
+          "U6.2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R2.2"
+        ],
+        [
+          "U1.17"
+        ],
+        [
+          "U2.13"
+        ],
+        [
+          "U5.B1"
+        ],
+        [
+          "U6.2"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "MIC_DOUT": {
+      "pad_and_pour_groups": [
+        [
+          "R3.1"
+        ],
+        [
+          "U1.6"
+        ],
+        [
+          "U3.6"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R3.1"
+        ],
+        [
+          "U1.6"
+        ],
+        [
+          "U3.6"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "CHG_INT": {
+      "pad_and_pour_groups": [
+        [
+          "R4.2"
+        ],
+        [
+          "U1.19"
+        ],
+        [
+          "U5.A1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R4.2"
+        ],
+        [
+          "U1.19"
+        ],
+        [
+          "U5.A1"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "PA_GAIN": {
+      "pad_and_pour_groups": [
+        [
+          "R5.2",
+          "U4.2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R5.2",
+          "U4.2",
+          "5b6aba3cd37b4ade",
+          "0e1415299007d021",
+          "6ed11fd20288c9fb"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "KEY_LEFT": {
+      "pad_and_pour_groups": [
+        [
+          "R10.2"
+        ],
+        [
+          "U1.20"
+        ],
+        [
+          "J5.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R10.2"
+        ],
+        [
+          "U1.20"
+        ],
+        [
+          "J5.1"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "KEY_RIGHT": {
+      "pad_and_pour_groups": [
+        [
+          "R11.2"
+        ],
+        [
+          "U1.21"
+        ],
+        [
+          "J6.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R11.2"
+        ],
+        [
+          "U1.21"
+        ],
+        [
+          "J6.1"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "KEY_VOICE": {
+      "pad_and_pour_groups": [
+        [
+          "R12.2"
+        ],
+        [
+          "U1.22"
+        ],
+        [
+          "J7.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R12.2"
+        ],
+        [
+          "U1.22"
+        ],
+        [
+          "J7.1"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "KEY_DRAW": {
+      "pad_and_pour_groups": [
+        [
+          "R13.2"
+        ],
+        [
+          "U1.23"
+        ],
+        [
+          "J8.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R13.2"
+        ],
+        [
+          "U1.23"
+        ],
+        [
+          "J8.1"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "BOOT_N": {
+      "pad_and_pour_groups": [
+        [
+          "R14.2"
+        ],
+        [
+          "SW6.1"
+        ],
+        [
+          "SW6.2"
+        ],
+        [
+          "U1.27"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "R14.2"
+        ],
+        [
+          "SW6.1"
+        ],
+        [
+          "SW6.2"
+        ],
+        [
+          "U1.27"
+        ]
+      ],
+      "drawn_nodes": 4,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "I2S_BCLK": {
+      "pad_and_pour_groups": [
+        [
+          "U1.4"
+        ],
+        [
+          "U3.4"
+        ],
+        [
+          "U4.16"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.4"
+        ],
+        [
+          "U3.4"
+        ],
+        [
+          "U4.16"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "I2S_WS": {
+      "pad_and_pour_groups": [
+        [
+          "U1.5"
+        ],
+        [
+          "U3.1"
+        ],
+        [
+          "U4.14"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.5"
+        ],
+        [
+          "U3.1"
+        ],
+        [
+          "U4.14"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "SPK_DIN": {
+      "pad_and_pour_groups": [
+        [
+          "U1.7"
+        ],
+        [
+          "U4.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.7"
+        ],
+        [
+          "U4.1"
+        ]
+      ],
+      "drawn_nodes": 2,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "USB_VBUS_PRESENT": {
+      "pad_and_pour_groups": [
+        [
+          "U1.8"
+        ],
+        [
+          "R19.2"
+        ],
+        [
+          "U10.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.8"
+        ],
+        [
+          "R19.2"
+        ],
+        [
+          "U10.1"
+        ]
+      ],
+      "drawn_nodes": 3,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "AMP_EN": {
+      "pad_and_pour_groups": [
+        [
+          "U1.9"
+        ],
+        [
+          "R20.1"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.9"
+        ],
+        [
+          "R20.1"
+        ]
+      ],
+      "drawn_nodes": 2,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "USB_D_MINUS_MCU": {
+      "pad_and_pour_groups": [
+        [
+          "U1.13"
+        ],
+        [
+          "R15.2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.13",
+          "8e29ae2214a60a82",
+          "b0bef3d22ceaa451",
+          "18238d250d96a8f3"
+        ],
+        [
+          "R15.2"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "USB_D_PLUS_MCU": {
+      "pad_and_pour_groups": [
+        [
+          "U1.14"
+        ],
+        [
+          "R16.2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.14",
+          "71c6b6f55693e078",
+          "db7f950c63ee7550"
+        ],
+        [
+          "R16.2"
+        ]
+      ],
+      "drawn_nodes": 4,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "IMU_INT": {
+      "pad_and_pour_groups": [
+        [
+          "U1.18"
+        ],
+        [
+          "U2.4"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U1.18"
+        ],
+        [
+          "U2.4"
+        ]
+      ],
+      "drawn_nodes": 2,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    },
+    "AMP_SD": {
+      "pad_and_pour_groups": [
+        [
+          "U4.4",
+          "R20.2"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "U4.4",
+          "R20.2",
+          "989d322d411b9682",
+          "e97d18ad9ce56eb7",
+          "1a2b556264472921"
+        ]
+      ],
+      "drawn_nodes": 5,
+      "all_pad_and_pour_groups_connected": true,
+      "all_copper_connected": true,
+      "orphan_copper_groups": []
+    },
+    "USB_VBUS_SENSE": {
+      "pad_and_pour_groups": [
+        [
+          "C22.1"
+        ],
+        [
+          "R17.2"
+        ],
+        [
+          "R18.1"
+        ],
+        [
+          "U10.5"
+        ]
+      ],
+      "all_copper_groups": [
+        [
+          "C22.1"
+        ],
+        [
+          "R17.2"
+        ],
+        [
+          "R18.1"
+        ],
+        [
+          "U10.5"
+        ]
+      ],
+      "drawn_nodes": 4,
+      "all_pad_and_pour_groups_connected": false,
+      "all_copper_connected": false,
+      "orphan_copper_groups": []
+    }
+  },
+  "requirements": [
+    {
+      "net": "VBAT",
+      "nodes": [
+        "J2.1",
+        "C11.1",
+        "U5.C2"
+      ],
+      "expanded_nodes": [
+        "J2.1",
+        "C11.1",
+        "U5.C2"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "3V3",
+      "nodes": [
+        "U2.12",
+        "179b4c5617a4fe3f"
+      ],
+      "expanded_nodes": [
+        "U2.12",
+        "179b4c5617a4fe3f"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "nodes": [
+        "U6.7",
+        "J4.1"
+      ],
+      "expanded_nodes": [
+        "U6.7",
+        "J4.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "nodes": [
+        "U6.9",
+        "J4.2"
+      ],
+      "expanded_nodes": [
+        "U6.9",
+        "J4.2"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "PA_GAIN",
+      "nodes": [
+        "U4.2",
+        "R5.2"
+      ],
+      "expanded_nodes": [
+        "U4.2",
+        "R5.2"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "AMP_SD",
+      "nodes": [
+        "U4.4",
+        "R20.2"
+      ],
+      "expanded_nodes": [
+        "U4.4",
+        "R20.2"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "BUCK_L1",
+      "nodes": [
+        "U8.4",
+        "L1.1"
+      ],
+      "expanded_nodes": [
+        "U8.4",
+        "L1.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "BUCK_L2",
+      "nodes": [
+        "U8.2",
+        "L1.2"
+      ],
+      "expanded_nodes": [
+        "U8.2",
+        "L1.2"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "VSYS",
+      "nodes": [
+        "U5.B2",
+        "C10.1"
+      ],
+      "expanded_nodes": [
+        "U5.B2",
+        "C10.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "VSYS",
+      "nodes": [
+        "U4.7",
+        "U4.8",
+        "C14.1",
+        "C15.1"
+      ],
+      "expanded_nodes": [
+        "U4.7",
+        "U4.8",
+        "C14.1",
+        "C15.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "VSYS",
+      "nodes": [
+        "U8.5",
+        "C17.1"
+      ],
+      "expanded_nodes": [
+        "U8.5",
+        "C17.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "3V3",
+      "nodes": [
+        "U8.1",
+        "C18.1"
+      ],
+      "expanded_nodes": [
+        "U8.1",
+        "C18.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "3V3",
+      "nodes": [
+        "U6.10",
+        "C13.1"
+      ],
+      "expanded_nodes": [
+        "U6.10",
+        "C13.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "HAP_REG",
+      "nodes": [
+        "U6.1",
+        "C12.1"
+      ],
+      "expanded_nodes": [
+        "U6.1",
+        "C12.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "nodes": [
+        "U5.A2",
+        "C9.1"
+      ],
+      "expanded_nodes": [
+        "U5.A2",
+        "C9.1"
+      ],
+      "missing": [],
+      "connected": true
+    },
+    {
+      "net": "GND",
+      "nodes": [
+        "C1.2",
+        "C2.2",
+        "C3.2",
+        "C4.2",
+        "C5.2",
+        "C6.2",
+        "C7.2",
+        "C8.2",
+        "C10.2",
+        "C11.2",
+        "C12.2",
+        "C13.2",
+        "C14.2",
+        "C15.2",
+        "C16.2",
+        "C17.2",
+        "C18.2",
+        "C19.2",
+        "C20.2",
+        "D1.2",
+        "J1.B1-A12",
+        "J1.A1-B12",
+        "J1.3",
+        "J1.2",
+        "J1.4",
+        "J1.1",
+        "J2.2",
+        "R3.2",
+        "R7.2",
+        "R8.2",
+        "SW5.3",
+        "SW5.4",
+        "SW6.3",
+        "SW6.4",
+        "SW7.3",
+        "SW7.4",
+        "U1.1",
+        "U1.40",
+        "U1.41",
+        "U1.41",
+        "U1.41",
+        "U1.41",
+        "U1.41",
+        "U1.41",
+        "U1.41",
+        "U1.41",
+        "U1.41",
+        "U2.1",
+        "U2.6",
+        "U2.7",
+        "U3.2",
+        "U3.3",
+        "U3.3",
+        "U3.3",
+        "U3.3",
+        "U4.3",
+        "U4.11",
+        "U4.15",
+        "U4.17",
+        "U5.D2",
+        "U6.4",
+        "U6.8",
+        "U8.3",
+        "U8.7",
+        "U8.11",
+        "U8.9",
+        "U9.2",
+        "C9.2",
+        "C21.2",
+        "C22.2",
+        "J5.2",
+        "J6.2",
+        "J7.2",
+        "J8.2",
+        "R18.2",
+        "U10.2"
+      ],
+      "expanded_nodes": [
+        "C1.2",
+        "C2.2",
+        "C3.2",
+        "C4.2",
+        "C5.2",
+        "C6.2",
+        "C7.2",
+        "C8.2",
+        "C10.2",
+        "C11.2",
+        "C12.2",
+        "C13.2",
+        "C14.2",
+        "C15.2",
+        "C16.2",
+        "C17.2",
+        "C18.2",
+        "C19.2",
+        "C20.2",
+        "D1.2",
+        "J1.B1-A12",
+        "J1.A1-B12",
+        "J1.3",
+        "J1.2",
+        "J1.4",
+        "J1.1",
+        "J2.2",
+        "R3.2",
+        "R7.2",
+        "R8.2",
+        "SW5.3",
+        "SW5.4",
+        "SW6.3",
+        "SW6.4",
+        "SW7.3",
+        "SW7.4",
+        "U1.1",
+        "U1.40",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U1.41[1]",
+        "U1.41[2]",
+        "U1.41[3]",
+        "U1.41[4]",
+        "U1.41[5]",
+        "U1.41[6]",
+        "U1.41[7]",
+        "U1.41[8]",
+        "U1.41[9]",
+        "U2.1",
+        "U2.6",
+        "U2.7",
+        "U3.2",
+        "U3.3[1]",
+        "U3.3[2]",
+        "U3.3[3]",
+        "U3.3[4]",
+        "U3.3[1]",
+        "U3.3[2]",
+        "U3.3[3]",
+        "U3.3[4]",
+        "U3.3[1]",
+        "U3.3[2]",
+        "U3.3[3]",
+        "U3.3[4]",
+        "U3.3[1]",
+        "U3.3[2]",
+        "U3.3[3]",
+        "U3.3[4]",
+        "U4.3",
+        "U4.11",
+        "U4.15",
+        "U4.17",
+        "U5.D2",
+        "U6.4",
+        "U6.8",
+        "U8.3",
+        "U8.7",
+        "U8.11",
+        "U8.9",
+        "U9.2",
+        "C9.2",
+        "C21.2",
+        "C22.2",
+        "J5.2",
+        "J6.2",
+        "J7.2",
+        "J8.2",
+        "R18.2",
+        "U10.2"
+      ],
+      "missing": [],
+      "connected": true
+    }
+  ],
+  "rejected_weak_contacts": [
+    {
+      "net": "GND",
+      "nodes": [
+        "pour.cabe4ec0782ae06e.0",
+        "159be6ede611cd52"
+      ]
+    },
+    {
+      "net": "USB_CC2",
+      "nodes": [
+        "fb12af7a6076887f",
+        "c6a8761c4e493cf6"
+      ]
+    },
+    {
+      "net": "USB_CC2",
+      "nodes": [
+        "d104c2cc67b584ce",
+        "fb12af7a6076887f"
+      ]
+    },
+    {
+      "net": "USB_CC1",
+      "nodes": [
+        "44e633ea332bbccd",
+        "cfc5b57d5e02b621"
+      ]
+    }
+  ],
+  "required_connections_pass": true,
+  "native_drc_counts": {
+    "Differential Pair Error": 1,
+    "Connection Error": 158
+  },
+  "native_group_reconciliation": [
+    {
+      "net": "GND",
+      "geometry_components": 2,
+      "native_representatives": [],
+      "expected_native_count": 2,
+      "native_count": 0,
+      "consistent": false
+    },
+    {
+      "net": "3V3",
+      "geometry_components": 33,
+      "native_representatives": [
+        {
+          "object": "c5550a5f7c59a30d",
+          "native_id": "c5550a5f7c59a30d",
+          "geometry_roots": [
+            62
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "e3107d58164ba6a9",
+          "native_id": "e3107d58164ba6a9",
+          "geometry_roots": [
+            55
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "fb39b553bfabb3b4",
+          "native_id": "fb39b553bfabb3b4",
+          "geometry_roots": [
+            58
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "55966d1e1b3de719",
+          "native_id": "55966d1e1b3de719",
+          "geometry_roots": [
+            62
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "fdfc660b74842944",
+          "native_id": "fdfc660b74842944",
+          "geometry_roots": [
+            62
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "acd72e4b363ac6e0",
+          "native_id": "acd72e4b363ac6e0",
+          "geometry_roots": [
+            65
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U1.2",
+          "native_id": "3b72e31b5ca7ca9ee55",
+          "geometry_roots": [
+            71
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C7.1",
+          "native_id": "b4d265bdd4243e00e15",
+          "geometry_roots": [
+            4
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "8c9733b3d5309185",
+          "native_id": "8c9733b3d5309185",
+          "geometry_roots": [
+            62
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R14.1",
+          "native_id": "52bf0ac61c8cedbfe8",
+          "geometry_roots": [
+            17
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C3.1",
+          "native_id": "23d258a5f4105fc3e15",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "b07585587664167a",
+          "native_id": "b07585587664167a",
+          "geometry_roots": [
+            74
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C1.1",
+          "native_id": "ede921087558d791e15",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "179b4c5617a4fe3f",
+          "native_id": "179b4c5617a4fe3f",
+          "geometry_roots": [
+            39
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U2.8",
+          "native_id": "57b8cd5be63256ade20",
+          "geometry_roots": [
+            20
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U2.5",
+          "native_id": "57b8cd5be63256ade17",
+          "geometry_roots": [
+            19
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "9b71dd56c01c7c01",
+          "native_id": "9b71dd56c01c7c01",
+          "geometry_roots": [
+            62
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "98fc1a37f3bea96e",
+          "native_id": "98fc1a37f3bea96e",
+          "geometry_roots": [
+            71
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U6.6",
+          "native_id": "a4b9224601fe291ce29",
+          "geometry_roots": [
+            38
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U6.10",
+          "native_id": "a4b9224601fe291ce33",
+          "geometry_roots": [
+            25
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C2.1",
+          "native_id": "558d3af6edcdfcbbe15",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "2d7d5d1d1dd445d2",
+          "native_id": "2d7d5d1d1dd445d2",
+          "geometry_roots": [
+            39
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U3.5",
+          "native_id": "09569df65b604b4ce16",
+          "geometry_roots": [
+            22
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R4.1",
+          "native_id": "eb0928d98f7244c6e8",
+          "geometry_roots": [
+            11
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U8.1",
+          "native_id": "1d0c4d9d7f9599f6e11",
+          "geometry_roots": [
+            26
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R1.1",
+          "native_id": "84d85d478e961b25e8",
+          "geometry_roots": [
+            45
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C8.1",
+          "native_id": "b7c73f074ba81d02e15",
+          "geometry_roots": [
+            5
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R2.1",
+          "native_id": "5aed8544524ce50de8",
+          "geometry_roots": [
+            10
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U10.6",
+          "native_id": "aea4981e45ab5dfce10",
+          "geometry_roots": [
+            31
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U8.10",
+          "native_id": "1d0c4d9d7f9599f6e20",
+          "geometry_roots": [
+            27
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C21.1",
+          "native_id": "8c632d4eff1ae74be15",
+          "geometry_roots": [
+            28
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R10.1",
+          "native_id": "ffb6087eaf7c7ce1e8",
+          "geometry_roots": [
+            13
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R12.1",
+          "native_id": "c0f8295886bc53dce8",
+          "geometry_roots": [
+            15
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "899871feefebf6f7",
+          "native_id": "899871feefebf6f7",
+          "geometry_roots": [
+            62
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U10.3",
+          "native_id": "aea4981e45ab5dfce7",
+          "geometry_roots": [
+            30
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "9a9816dd411eea1f",
+          "native_id": "9a9816dd411eea1f",
+          "geometry_roots": [
+            74
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U6.5",
+          "native_id": "a4b9224601fe291ce28",
+          "geometry_roots": [
+            38
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R11.1",
+          "native_id": "418883cf15daf213e8",
+          "geometry_roots": [
+            14
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "e299f5f57258ac18",
+          "native_id": "e299f5f57258ac18",
+          "geometry_roots": [
+            62
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "7b014f8b29cf9b2c",
+          "native_id": "7b014f8b29cf9b2c",
+          "geometry_roots": [
+            45
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "d579808edf05ef41",
+          "native_id": "d579808edf05ef41",
+          "geometry_roots": [
+            45
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C19.1",
+          "native_id": "a5f10ee593e424ece16",
+          "geometry_roots": [
+            8
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R6.1",
+          "native_id": "f07f7b5ed7f49111e8",
+          "geometry_roots": [
+            12
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R13.1",
+          "native_id": "4f4a16501857da80e8",
+          "geometry_roots": [
+            16
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R19.1",
+          "native_id": "6ddc50cc9e4e48d9e8",
+          "geometry_roots": [
+            29
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "06ae3aa6a034da53",
+          "native_id": "06ae3aa6a034da53",
+          "geometry_roots": [
+            45
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "9688191c89c184c4",
+          "native_id": "9688191c89c184c4",
+          "geometry_roots": [
+            39
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 33,
+      "native_count": 47,
+      "consistent": false
+    },
+    {
+      "net": "VSYS",
+      "geometry_components": 12,
+      "native_representatives": [
+        {
+          "object": "C10.1",
+          "native_id": "8464f12ee46f2453e15",
+          "geometry_roots": [
+            16
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "b9f75b9dd5c19efb",
+          "native_id": "b9f75b9dd5c19efb",
+          "geometry_roots": [
+            13
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C4.1",
+          "native_id": "ae76d43348a9000de15",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R9.1",
+          "native_id": "417519126d5a3bbfe8",
+          "geometry_roots": [
+            7
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "41c09e1a5fcc8a11",
+          "native_id": "41c09e1a5fcc8a11",
+          "geometry_roots": [
+            19
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U8.5",
+          "native_id": "1d0c4d9d7f9599f6e15",
+          "geometry_roots": [
+            11
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "77faa2620021a381",
+          "native_id": "77faa2620021a381",
+          "geometry_roots": [
+            15
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U8.6",
+          "native_id": "1d0c4d9d7f9599f6e16",
+          "geometry_roots": [
+            12
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "cd78f76d9c21f376",
+          "native_id": "cd78f76d9c21f376",
+          "geometry_roots": [
+            13
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "a1e2648efd6d88a0",
+          "native_id": "a1e2648efd6d88a0",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "36d1efcfe274c82c",
+          "native_id": "36d1efcfe274c82c",
+          "geometry_roots": [
+            15
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "5eb76a55462aef4c",
+          "native_id": "5eb76a55462aef4c",
+          "geometry_roots": [
+            17
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U4.7",
+          "native_id": "8c600f27bed9abfbe36",
+          "geometry_roots": [
+            9
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R5.1",
+          "native_id": "0ab02da9ab83ac4ae8",
+          "geometry_roots": [
+            6
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 12,
+      "native_count": 14,
+      "consistent": false
+    },
+    {
+      "net": "VBAT",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "HAP_REG",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "MCU_EN",
+      "geometry_components": 5,
+      "native_representatives": [
+        {
+          "object": "U1.3",
+          "native_id": "3b72e31b5ca7ca9ee56",
+          "geometry_roots": [
+            4
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C16.1",
+          "native_id": "0be538203cd7ebd4e15",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R6.2",
+          "native_id": "f07f7b5ed7f49111e7",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "SW7.1",
+          "native_id": "a1ac59fdef844a46e11",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "SW7.2",
+          "native_id": "a1ac59fdef844a46e13",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 5,
+      "native_count": 5,
+      "consistent": true
+    },
+    {
+      "net": "BUCK_VINA",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "R9.2",
+          "native_id": "417519126d5a3bbfe7",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C20.1",
+          "native_id": "09eb8ffd56ea220be15",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "geometry_components": 6,
+      "native_representatives": [
+        {
+          "object": "F1.2",
+          "native_id": "651824e8e0eaaf7be7",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "2a9a6c92c8c75ee4",
+          "native_id": "2a9a6c92c8c75ee4",
+          "geometry_roots": [
+            5
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U5.A2",
+          "native_id": "c515bb6fe80b2079e19",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R17.1",
+          "native_id": "cbe238b4d88b2a47e8",
+          "geometry_roots": [
+            4
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "4abc6964d338036f",
+          "native_id": "4abc6964d338036f",
+          "geometry_roots": [
+            7
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C9.1",
+          "native_id": "b46eeceb5cb4882ee16",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "163b9a4e0fe48e4b",
+          "native_id": "163b9a4e0fe48e4b",
+          "geometry_roots": [
+            6
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 6,
+      "native_count": 7,
+      "consistent": false
+    },
+    {
+      "net": "USB_VBUS_RAW",
+      "geometry_components": 5,
+      "native_representatives": [
+        {
+          "object": "47f76120f13b31fd",
+          "native_id": "47f76120f13b31fd",
+          "geometry_roots": [
+            7
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J1.B4-A9",
+          "native_id": "456cca5153e5954ee43",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "F1.1",
+          "native_id": "651824e8e0eaaf7be8",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "e0ba8e0f5961bab4",
+          "native_id": "e0ba8e0f5961bab4",
+          "geometry_roots": [
+            7
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J1.A4-B9",
+          "native_id": "456cca5153e5954ee45",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "5b729e8a24c4b061",
+          "native_id": "5b729e8a24c4b061",
+          "geometry_roots": [
+            5
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 5,
+      "native_count": 6,
+      "consistent": false
+    },
+    {
+      "net": "USB_CC2",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "fcf6d62bc23952b5",
+          "native_id": "fcf6d62bc23952b5",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J1.B5",
+          "native_id": "456cca5153e5954ee46",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "USB_D_PLUS",
+      "geometry_components": 4,
+      "native_representatives": [
+        {
+          "object": "J1.B6",
+          "native_id": "456cca5153e5954ee48",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J1.A6",
+          "native_id": "456cca5153e5954ee50",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "fdf7cb750977dac5",
+          "native_id": "fdf7cb750977dac5",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "8bc68c2099362493",
+          "native_id": "8bc68c2099362493",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R16.1",
+          "native_id": "694b308eeb920565e8",
+          "geometry_roots": [
+            4
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 4,
+      "native_count": 5,
+      "consistent": false
+    },
+    {
+      "net": "USB_D_MINUS",
+      "geometry_components": 4,
+      "native_representatives": [
+        {
+          "object": "f88670c79eb29c8d",
+          "native_id": "f88670c79eb29c8d",
+          "geometry_roots": [
+            6
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R15.1",
+          "native_id": "a84fe3fa691f8733e8",
+          "geometry_roots": [
+            4
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J1.A7",
+          "native_id": "456cca5153e5954ee49",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J1.B7",
+          "native_id": "456cca5153e5954ee51",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "77c00fe020c78b57",
+          "native_id": "77c00fe020c78b57",
+          "geometry_roots": [
+            6
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 4,
+      "native_count": 5,
+      "consistent": false
+    },
+    {
+      "net": "USB_CC1",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "J1.A5",
+          "native_id": "456cca5153e5954ee52",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "44e633ea332bbccd",
+          "native_id": "44e633ea332bbccd",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "BAT_NTC",
+      "geometry_components": 4,
+      "native_representatives": [
+        {
+          "object": "J2.3",
+          "native_id": "31a2460ad066d144e10",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "SW5.2",
+          "native_id": "cbe20aa718d2ed4be13",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U5.D1",
+          "native_id": "c515bb6fe80b2079e13",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "SW5.1",
+          "native_id": "cbe20aa718d2ed4be11",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 4,
+      "native_count": 4,
+      "consistent": true
+    },
+    {
+      "net": "SPK_OUT_N",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "U4.10",
+          "native_id": "8c600f27bed9abfbe39",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J3.2",
+          "native_id": "4c24a696ef9ffeb1e12",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "SPK_OUT_P",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "U4.9",
+          "native_id": "8c600f27bed9abfbe38",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J3.1",
+          "native_id": "4c24a696ef9ffeb1e13",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "BUCK_L1",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "BUCK_L2",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "I2C_SDA",
+      "geometry_components": 5,
+      "native_representatives": [
+        {
+          "object": "U6.3",
+          "native_id": "a4b9224601fe291ce26",
+          "geometry_roots": [
+            4
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U2.14",
+          "native_id": "57b8cd5be63256ade26",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U5.C1",
+          "native_id": "c515bb6fe80b2079e14",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R1.2",
+          "native_id": "84d85d478e961b25e7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U1.12",
+          "native_id": "3b72e31b5ca7ca9ee65",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 5,
+      "native_count": 5,
+      "consistent": true
+    },
+    {
+      "net": "I2C_SCL",
+      "geometry_components": 5,
+      "native_representatives": [
+        {
+          "object": "U2.13",
+          "native_id": "57b8cd5be63256ade25",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U6.2",
+          "native_id": "a4b9224601fe291ce25",
+          "geometry_roots": [
+            4
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U1.17",
+          "native_id": "3b72e31b5ca7ca9ee70",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R2.2",
+          "native_id": "5aed8544524ce50de7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U5.B1",
+          "native_id": "c515bb6fe80b2079e17",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 5,
+      "native_count": 5,
+      "consistent": true
+    },
+    {
+      "net": "MIC_DOUT",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "U3.6",
+          "native_id": "09569df65b604b4ce17",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R3.1",
+          "native_id": "47b2bc35caa118e8e8",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U1.6",
+          "native_id": "3b72e31b5ca7ca9ee59",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "CHG_INT",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "R4.2",
+          "native_id": "eb0928d98f7244c6e7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U1.19",
+          "native_id": "3b72e31b5ca7ca9ee72",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U5.A1",
+          "native_id": "c515bb6fe80b2079e18",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "PA_GAIN",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "KEY_LEFT",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "U1.20",
+          "native_id": "3b72e31b5ca7ca9ee73",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J5.1",
+          "native_id": "492d3a044e1baca8e8",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R10.2",
+          "native_id": "ffb6087eaf7c7ce1e7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "KEY_RIGHT",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "U1.21",
+          "native_id": "3b72e31b5ca7ca9ee74",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R11.2",
+          "native_id": "418883cf15daf213e7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J6.1",
+          "native_id": "de867db6b9548e6ae8",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "KEY_VOICE",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "U1.22",
+          "native_id": "3b72e31b5ca7ca9ee75",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R12.2",
+          "native_id": "c0f8295886bc53dce7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J7.1",
+          "native_id": "9c65bf8c20ab0b1fe8",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "KEY_DRAW",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "U1.23",
+          "native_id": "3b72e31b5ca7ca9ee76",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R13.2",
+          "native_id": "4f4a16501857da80e7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "J8.1",
+          "native_id": "59c4c8d5fc8a1f63e8",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "BOOT_N",
+      "geometry_components": 4,
+      "native_representatives": [
+        {
+          "object": "U1.27",
+          "native_id": "3b72e31b5ca7ca9ee80",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R14.2",
+          "native_id": "52bf0ac61c8cedbfe7",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "SW6.1",
+          "native_id": "01af8d1427e44acce11",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "SW6.2",
+          "native_id": "01af8d1427e44acce13",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 4,
+      "native_count": 4,
+      "consistent": true
+    },
+    {
+      "net": "I2S_BCLK",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "U1.4",
+          "native_id": "3b72e31b5ca7ca9ee57",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U3.4",
+          "native_id": "09569df65b604b4ce15",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U4.16",
+          "native_id": "8c600f27bed9abfbe45",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "I2S_WS",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "U3.1",
+          "native_id": "09569df65b604b4ce13",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U1.5",
+          "native_id": "3b72e31b5ca7ca9ee58",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U4.14",
+          "native_id": "8c600f27bed9abfbe43",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "SPK_DIN",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "U1.7",
+          "native_id": "3b72e31b5ca7ca9ee60",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U4.1",
+          "native_id": "8c600f27bed9abfbe30",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "USB_VBUS_PRESENT",
+      "geometry_components": 3,
+      "native_representatives": [
+        {
+          "object": "R19.2",
+          "native_id": "6ddc50cc9e4e48d9e7",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U10.1",
+          "native_id": "aea4981e45ab5dfce9",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U1.8",
+          "native_id": "3b72e31b5ca7ca9ee61",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 3,
+      "native_count": 3,
+      "consistent": true
+    },
+    {
+      "net": "AMP_EN",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "U1.9",
+          "native_id": "3b72e31b5ca7ca9ee62",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R20.1",
+          "native_id": "57583b32cfb4a2b8e8",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "USB_D_MINUS_MCU",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "R15.2",
+          "native_id": "a84fe3fa691f8733e7",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "8e29ae2214a60a82",
+          "native_id": "8e29ae2214a60a82",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "USB_D_PLUS_MCU",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "R16.2",
+          "native_id": "694b308eeb920565e7",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "71c6b6f55693e078",
+          "native_id": "71c6b6f55693e078",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "IMU_INT",
+      "geometry_components": 2,
+      "native_representatives": [
+        {
+          "object": "U1.18",
+          "native_id": "3b72e31b5ca7ca9ee71",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U2.4",
+          "native_id": "57b8cd5be63256ade16",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 2,
+      "native_count": 2,
+      "consistent": true
+    },
+    {
+      "net": "AMP_SD",
+      "geometry_components": 1,
+      "native_representatives": [],
+      "expected_native_count": 0,
+      "native_count": 0,
+      "consistent": true
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "geometry_components": 4,
+      "native_representatives": [
+        {
+          "object": "R18.1",
+          "native_id": "9c02aa8868a8eca6e8",
+          "geometry_roots": [
+            2
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "C22.1",
+          "native_id": "ccf8993d9c6fdf97e15",
+          "geometry_roots": [
+            0
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "R17.2",
+          "native_id": "cbe238b4d88b2a47e7",
+          "geometry_roots": [
+            1
+          ],
+          "unmapped": false
+        },
+        {
+          "object": "U10.5",
+          "native_id": "aea4981e45ab5dfce11",
+          "geometry_roots": [
+            3
+          ],
+          "unmapped": false
+        }
+      ],
+      "expected_native_count": 4,
+      "native_count": 4,
+      "consistent": true
+    }
+  ],
+  "native_geometry_agree": false,
+  "all_nets_connected": false,
+  "connectivity_release_pass": false,
+  "release_scope": "Copper connectivity and native PCB DRC only; ERC, DFM, mechanics, load ratings and hardware tests remain separate.",
+  "snapshot": "main-r7-claude-r4-repaired-reopened-readback.json",
+  "snapshot_sha256": "81e8b78d20c8bb5bf6bc9691cb097abb238710abd725db1f81813d43dfe50947"
+}

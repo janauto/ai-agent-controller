@@ -1,0 +1,16 @@
+{
+  "result": "no solution in local sampled set",
+  "native_applied": false,
+  "screen_bounds": {
+    "mouth_x_mm": [
+      0.4,
+      0.6
+    ],
+    "body_min_y_mm": 50.7,
+    "translation_grid_mm": 0.25,
+    "max_axis_translation_mm": 2.5,
+    "max_alternatives_per_part": 18,
+    "max_beam_states": 20
+  },
+  "meaning": "Heuristic bounded search; failure is not proof of infeasibility."
+}

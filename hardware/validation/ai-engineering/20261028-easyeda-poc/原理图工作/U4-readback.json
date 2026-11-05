@@ -1,0 +1,133 @@
+{
+  "type": "result",
+  "id": "057e80ea-360b-4111-8b04-ae23f1236f33",
+  "result": {
+    "id": "f58532fa44fc6033",
+    "ref": "U4",
+    "part": "MAX98357AETE+T",
+    "c": "C910544",
+    "pins": [
+      {
+        "number": "1",
+        "name": "DIN",
+        "x": 2535,
+        "y": 585,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "GAIN_SLOT",
+        "x": 2535,
+        "y": 575,
+        "type": "Undefined"
+      },
+      {
+        "number": "3",
+        "name": "GND",
+        "x": 2535,
+        "y": 565,
+        "type": "Undefined"
+      },
+      {
+        "number": "4",
+        "name": "SD_MODE#",
+        "x": 2535,
+        "y": 555,
+        "type": "Undefined"
+      },
+      {
+        "number": "5",
+        "name": "N.C.",
+        "x": 2535,
+        "y": 545,
+        "type": "Undefined"
+      },
+      {
+        "number": "6",
+        "name": "N.C.",
+        "x": 2535,
+        "y": 535,
+        "type": "Undefined"
+      },
+      {
+        "number": "7",
+        "name": "VDD",
+        "x": 2535,
+        "y": 525,
+        "type": "Undefined"
+      },
+      {
+        "number": "8",
+        "name": "VDD",
+        "x": 2535,
+        "y": 515,
+        "type": "Undefined"
+      },
+      {
+        "number": "9",
+        "name": "OUTP",
+        "x": 2665,
+        "y": 515,
+        "type": "Undefined"
+      },
+      {
+        "number": "10",
+        "name": "OUTN",
+        "x": 2665,
+        "y": 525,
+        "type": "Undefined"
+      },
+      {
+        "number": "11",
+        "name": "GND",
+        "x": 2665,
+        "y": 535,
+        "type": "Undefined"
+      },
+      {
+        "number": "12",
+        "name": "N.C.",
+        "x": 2665,
+        "y": 545,
+        "type": "Undefined"
+      },
+      {
+        "number": "13",
+        "name": "N.C.",
+        "x": 2665,
+        "y": 555,
+        "type": "Undefined"
+      },
+      {
+        "number": "14",
+        "name": "LRCLK",
+        "x": 2665,
+        "y": 565,
+        "type": "Undefined"
+      },
+      {
+        "number": "15",
+        "name": "GND",
+        "x": 2665,
+        "y": 575,
+        "type": "Undefined"
+      },
+      {
+        "number": "16",
+        "name": "BCLK",
+        "x": 2665,
+        "y": 585,
+        "type": "Undefined"
+      },
+      {
+        "number": "17",
+        "name": "EP",
+        "x": 2600,
+        "y": 495,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793196998032
+}

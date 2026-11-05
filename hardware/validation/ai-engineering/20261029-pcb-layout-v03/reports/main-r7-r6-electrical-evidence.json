@@ -1,0 +1,1115 @@
+{
+  "snapshot": "snapshots/main-r7-20261101-supplier-fixed-reopened.json",
+  "native_identity": {
+    "documentType": 3,
+    "uuid": "fee77b071a08564b",
+    "tabId": "fee77b071a08564b@fcdb968b44ed42aea16e526ed94a0932",
+    "parentProjectUuid": "fcdb968b44ed42aea16e526ed94a0932"
+  },
+  "scope": "Saved native R7 after R5b electrical corrections, 40 nets routed; physical tests not performed",
+  "components": [
+    {
+      "ref": "C1",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 2,
+      "x_mm": 15.20000008,
+      "y_mm": 40.79999968,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C10",
+      "part": "CL10A106KP8NNNC",
+      "supplier": "C19702",
+      "value": "10uF",
+      "footprint": "C0603",
+      "rating": "10V",
+      "side": 1,
+      "x_mm": 5.29999956,
+      "y_mm": 64.20000114,
+      "pins": {
+        "2": "GND",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "C11",
+      "part": "CL10A475KA8NQNC",
+      "supplier": "C69335",
+      "value": "4.7uF",
+      "footprint": "C0603",
+      "rating": "25V",
+      "side": 1,
+      "x_mm": 8.500000779999997,
+      "y_mm": 62.100000259999995,
+      "pins": {
+        "2": "GND",
+        "1": "VBAT"
+      }
+    },
+    {
+      "ref": "C12",
+      "part": "CL10A105KA8NNNC",
+      "supplier": "C5673",
+      "value": "1uF",
+      "footprint": "C0603",
+      "rating": "25V",
+      "side": 1,
+      "x_mm": 20.79999904,
+      "y_mm": 37.7000008,
+      "pins": {
+        "2": "GND",
+        "1": "HAP_REG"
+      }
+    },
+    {
+      "ref": "C13",
+      "part": "CL10A105KA8NNNC",
+      "supplier": "C5673",
+      "value": "1uF",
+      "footprint": "C0603",
+      "rating": "25V",
+      "side": 1,
+      "x_mm": 19.0000001,
+      "y_mm": 28.49999888,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C14",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 1,
+      "x_mm": 5.00000016,
+      "y_mm": 41.99999982,
+      "pins": {
+        "2": "GND",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "C15",
+      "part": "CL10A106KP8NNNC",
+      "supplier": "C19702",
+      "value": "10uF",
+      "footprint": "C0603",
+      "rating": "10V",
+      "side": 1,
+      "x_mm": 5.00000016,
+      "y_mm": 39.00000074,
+      "pins": {
+        "2": "GND",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "C16",
+      "part": "CL10A105KA8NNNC",
+      "supplier": "C5673",
+      "value": "1uF",
+      "footprint": "C0603",
+      "rating": "25V",
+      "side": 2,
+      "x_mm": 3.50000062,
+      "y_mm": 89.70000094,
+      "pins": {
+        "2": "GND",
+        "1": "MCU_EN"
+      }
+    },
+    {
+      "ref": "C17",
+      "part": "GRM21BR61A226ME51L",
+      "supplier": "C77074",
+      "value": "22uF",
+      "footprint": "C0805",
+      "rating": "10V",
+      "side": 1,
+      "x_mm": 17.30000096,
+      "y_mm": 67.69999922,
+      "pins": {
+        "2": "GND",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "C18",
+      "part": "GRM21BR61A226ME51L",
+      "supplier": "C77074",
+      "value": "22uF",
+      "footprint": "C0805",
+      "rating": "10V",
+      "side": 1,
+      "x_mm": 18.7000007,
+      "y_mm": 59.20000098,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C19",
+      "part": "GRM21BR61A226ME51L",
+      "supplier": "C77074",
+      "value": "22uF",
+      "footprint": "C0805",
+      "rating": "10V",
+      "side": 1,
+      "x_mm": 13.800000339999999,
+      "y_mm": 59.20000098,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C2",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 2,
+      "x_mm": 19.4999991,
+      "y_mm": 37.5000012,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C20",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 1,
+      "x_mm": 11.100000659999997,
+      "y_mm": 64.50000054,
+      "pins": {
+        "2": "GND",
+        "1": "BUCK_VINA"
+      }
+    },
+    {
+      "ref": "C21",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 1,
+      "x_mm": 21.500000179999997,
+      "y_mm": 72.00000078,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C22",
+      "part": "CL10B102KB8NNNC",
+      "supplier": "C1588",
+      "value": "1nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 2,
+      "x_mm": 7.999999239999999,
+      "y_mm": 70.29999910000001,
+      "pins": {
+        "2": "GND",
+        "1": "USB_VBUS_SENSE"
+      }
+    },
+    {
+      "ref": "C3",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 1,
+      "x_mm": 3.60000042,
+      "y_mm": 71.49999924,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C4",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 2,
+      "x_mm": 8.199998840000001,
+      "y_mm": 59.99999937999999,
+      "pins": {
+        "2": "GND",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "C5",
+      "part": "CL10A106KP8NNNC",
+      "supplier": "C19702",
+      "value": "10uF",
+      "footprint": "C0603",
+      "rating": "10V",
+      "side": 2,
+      "x_mm": 3.9999996199999996,
+      "y_mm": 85.00000017999999,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C6",
+      "part": "CL10A106KP8NNNC",
+      "supplier": "C19702",
+      "value": "10uF",
+      "footprint": "C0603",
+      "rating": "10V",
+      "side": 2,
+      "x_mm": 6.000000699999999,
+      "y_mm": 57.0000003,
+      "pins": {
+        "2": "GND",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "C7",
+      "part": "CL10A106KP8NNNC",
+      "supplier": "C19702",
+      "value": "10uF",
+      "footprint": "C0603",
+      "rating": "10V",
+      "side": 2,
+      "x_mm": 3.4000008200000003,
+      "y_mm": 93.04999932,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C8",
+      "part": "CL10B104KB8NNNC",
+      "supplier": "C1591",
+      "value": "100nF",
+      "footprint": "C0603",
+      "rating": "50V",
+      "side": 2,
+      "x_mm": 6.000000699999999,
+      "y_mm": 92.79999982,
+      "pins": {
+        "2": "GND",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "C9",
+      "part": "CL21B225KAFNFNE",
+      "supplier": "C364318",
+      "value": "2.2uF",
+      "footprint": "C0805",
+      "rating": "25V",
+      "side": 1,
+      "x_mm": 3.4000008200000003,
+      "y_mm": 60.80000032,
+      "pins": {
+        "2": "GND",
+        "1": "VBUS_FUSED"
+      }
+    },
+    {
+      "ref": "D1",
+      "part": "SMF6.0A-T13",
+      "supplier": "C1977303",
+      "value": null,
+      "footprint": "SOD-123F_L2.7-W1.7-LS3.6-RD",
+      "rating": null,
+      "side": 2,
+      "x_mm": 11.999986159999999,
+      "y_mm": 10.49998662,
+      "pins": {
+        "2": "GND",
+        "1": "VBUS_FUSED"
+      }
+    },
+    {
+      "ref": "F1",
+      "part": "MF-MSMF075-2",
+      "supplier": "C84140",
+      "value": null,
+      "footprint": "F1812",
+      "rating": null,
+      "side": 1,
+      "x_mm": 10.00000032,
+      "y_mm": 11.40000006,
+      "pins": {
+        "2": "VBUS_FUSED",
+        "1": "USB_VBUS_RAW"
+      }
+    },
+    {
+      "ref": "J1",
+      "part": "USB4105-GF-A-120",
+      "supplier": "C5184243",
+      "value": null,
+      "footprint": "USB-C-SMD_MC-311D",
+      "rating": "48V",
+      "side": 2,
+      "x_mm": 11.99999886,
+      "y_mm": 5.09999742,
+      "pins": {
+        "B1-A12": "GND",
+        "B4-A9": "USB_VBUS_RAW",
+        "A1-B12": "GND",
+        "A4-B9": "USB_VBUS_RAW",
+        "B5": "USB_CC2",
+        "A8": "",
+        "B6": "USB_D_PLUS",
+        "A7": "USB_D_MINUS",
+        "A6": "USB_D_PLUS",
+        "B7": "USB_D_MINUS",
+        "A5": "USB_CC1",
+        "B8": "",
+        "3": "GND",
+        "2": "GND",
+        "4": "GND",
+        "1": "GND"
+      }
+    },
+    {
+      "ref": "J2",
+      "part": "SM03B-SRSS-TB(LF)(SN)",
+      "supplier": "C160403",
+      "value": null,
+      "footprint": "CONN-SMD_SM03B-SRSS-TB-LF-SN-P",
+      "rating": "50V",
+      "side": 1,
+      "x_mm": 4.500001160000001,
+      "y_mm": 55.012457919999996,
+      "pins": {
+        "1": "VBAT",
+        "2": "GND",
+        "3": "BAT_NTC",
+        "4": "",
+        "5": ""
+      }
+    },
+    {
+      "ref": "J3",
+      "part": "SM02B-SRSS-TB(LF)(SN)",
+      "supplier": "C160402",
+      "value": null,
+      "footprint": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN",
+      "rating": "50V",
+      "side": 1,
+      "x_mm": 11.99999886,
+      "y_mm": 53.98748918,
+      "pins": {
+        "4": "",
+        "3": "",
+        "2": "SPK_OUT_N",
+        "1": "SPK_OUT_P"
+      }
+    },
+    {
+      "ref": "J4",
+      "part": "SM02B-SRSS-TB(LF)(SN)",
+      "supplier": "C160402",
+      "value": null,
+      "footprint": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN",
+      "rating": "50V",
+      "side": 1,
+      "x_mm": 19.4999991,
+      "y_mm": 53.98748918,
+      "pins": {
+        "4": "",
+        "3": "",
+        "2": "MOTOR_OUT_N",
+        "1": "MOTOR_OUT_P"
+      }
+    },
+    {
+      "ref": "J5",
+      "part": "",
+      "supplier": "",
+      "value": "WIRE_2_P3",
+      "footprint": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2",
+      "rating": null,
+      "side": 2,
+      "x_mm": 19.4999991,
+      "y_mm": 75.29999925999999,
+      "pins": {
+        "2": "GND",
+        "1": "KEY_LEFT"
+      }
+    },
+    {
+      "ref": "J6",
+      "part": "",
+      "supplier": "",
+      "value": "WIRE_2_P3",
+      "footprint": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2",
+      "rating": null,
+      "side": 2,
+      "x_mm": 21.10000098,
+      "y_mm": 68.10000096,
+      "pins": {
+        "2": "GND",
+        "1": "KEY_RIGHT"
+      }
+    },
+    {
+      "ref": "J7",
+      "part": "",
+      "supplier": "",
+      "value": "WIRE_2_P3",
+      "footprint": "PACK_V03_R5_WIRE_V_P3_PAD1_5x2",
+      "rating": null,
+      "side": 2,
+      "x_mm": 21.20000078,
+      "y_mm": 58.20000044,
+      "pins": {
+        "2": "GND",
+        "1": "KEY_VOICE"
+      }
+    },
+    {
+      "ref": "J8",
+      "part": "",
+      "supplier": "",
+      "value": "WIRE_2_P3",
+      "footprint": "PACK_V03_R5_WIRE_V_P3_PAD1_5x2",
+      "rating": null,
+      "side": 2,
+      "x_mm": 4.500001160000001,
+      "y_mm": 39.49999973999999,
+      "pins": {
+        "2": "GND",
+        "1": "KEY_DRAW"
+      }
+    },
+    {
+      "ref": "L1",
+      "part": "XFL4020-222MEC",
+      "supplier": "C122469",
+      "value": "2.2uH",
+      "footprint": "IND-SMD_L4.0-W4.0_XAL4030-332MEC",
+      "rating": null,
+      "side": 1,
+      "x_mm": 20.79999904,
+      "y_mm": 63.999998999999995,
+      "pins": {
+        "1": "BUCK_L1",
+        "2": "BUCK_L2"
+      }
+    },
+    {
+      "ref": "R1",
+      "part": "0603WAF4701T5E",
+      "supplier": "C23162",
+      "value": "4.7kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 16.40000022,
+      "y_mm": 66.29999948,
+      "pins": {
+        "2": "I2C_SDA",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R10",
+      "part": "0603WAF1002T5E",
+      "supplier": "C25804",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 8.99999978,
+      "y_mm": 82.99999910000001,
+      "pins": {
+        "2": "KEY_LEFT",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R11",
+      "part": "0603WAF1002T5E",
+      "supplier": "C25804",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 12.9999994,
+      "y_mm": 82.99999910000001,
+      "pins": {
+        "2": "KEY_RIGHT",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R12",
+      "part": "0603WAF1002T5E",
+      "supplier": "C25804",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 16.999999019999997,
+      "y_mm": 82.99999910000001,
+      "pins": {
+        "2": "KEY_VOICE",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R13",
+      "part": "0603WAF1002T5E",
+      "supplier": "C25804",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 21.000001179999998,
+      "y_mm": 82.99999910000001,
+      "pins": {
+        "2": "KEY_DRAW",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R14",
+      "part": "0603WAF1002T5E",
+      "supplier": "C25804",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 21.000001179999998,
+      "y_mm": 78.60000027999999,
+      "pins": {
+        "2": "BOOT_N",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R15",
+      "part": "0603WAF220JT5E",
+      "supplier": "C23345",
+      "value": "22",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 3.80000002,
+      "y_mm": 78.50000048,
+      "pins": {
+        "2": "USB_D_MINUS_MCU",
+        "1": "USB_D_MINUS"
+      }
+    },
+    {
+      "ref": "R16",
+      "part": "0603WAF220JT5E",
+      "supplier": "C23345",
+      "value": "22",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 3.80000002,
+      "y_mm": 76.2999998,
+      "pins": {
+        "2": "USB_D_PLUS_MCU",
+        "1": "USB_D_PLUS"
+      }
+    },
+    {
+      "ref": "R17",
+      "part": "RT0603BRD07221KL",
+      "supplier": "C705748",
+      "value": "221kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 7.999999239999999,
+      "y_mm": 65.50000108,
+      "pins": {
+        "2": "USB_VBUS_SENSE",
+        "1": "VBUS_FUSED"
+      }
+    },
+    {
+      "ref": "R18",
+      "part": "RT0603BRD0724K3L",
+      "supplier": "C136968",
+      "value": "24.3kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 7.999999239999999,
+      "y_mm": 68.10000096,
+      "pins": {
+        "2": "GND",
+        "1": "USB_VBUS_SENSE"
+      }
+    },
+    {
+      "ref": "R19",
+      "part": "0603WAF1003T5E",
+      "supplier": "C25803",
+      "value": "100k",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 12.9999994,
+      "y_mm": 68.59999996,
+      "pins": {
+        "2": "USB_VBUS_PRESENT",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R2",
+      "part": "0603WAF4701T5E",
+      "supplier": "C23162",
+      "value": "4.7kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 16.40000022,
+      "y_mm": 69.8000001,
+      "pins": {
+        "2": "I2C_SCL",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R20",
+      "part": "RT0603BRD072K21L",
+      "supplier": "C705758",
+      "value": "2.21k",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 1,
+      "x_mm": 4.29999902,
+      "y_mm": 45.700000040000006,
+      "pins": {
+        "2": "AMP_SD",
+        "1": "AMP_EN"
+      }
+    },
+    {
+      "ref": "R3",
+      "part": "0603WAF1003T5E",
+      "supplier": "C25803",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 1,
+      "x_mm": 8.199998840000001,
+      "y_mm": 69.5000007,
+      "pins": {
+        "2": "GND",
+        "1": "MIC_DOUT"
+      }
+    },
+    {
+      "ref": "R4",
+      "part": "0603WAF1002T5E",
+      "supplier": "C25804",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 6.7999991,
+      "y_mm": 74.70000046,
+      "pins": {
+        "2": "CHG_INT",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R5",
+      "part": "0603WAF1003T5E",
+      "supplier": "C25803",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 1,
+      "x_mm": 8.500000779999997,
+      "y_mm": 46.500000979999996,
+      "pins": {
+        "2": "PA_GAIN",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "R6",
+      "part": "0603WAF1002T5E",
+      "supplier": "C25804",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 6.300000099999999,
+      "y_mm": 88.9999998,
+      "pins": {
+        "2": "MCU_EN",
+        "1": "3V3"
+      }
+    },
+    {
+      "ref": "R7",
+      "part": "0603WAF5101T5E",
+      "supplier": "C23186",
+      "value": "5.1kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 15.799998879999999,
+      "y_mm": 10.49999932,
+      "pins": {
+        "2": "GND",
+        "1": "USB_CC1"
+      }
+    },
+    {
+      "ref": "R8",
+      "part": "0603WAF5101T5E",
+      "supplier": "C23186",
+      "value": "5.1kΩ",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 2,
+      "x_mm": 8.199998840000001,
+      "y_mm": 10.49999932,
+      "pins": {
+        "2": "GND",
+        "1": "USB_CC2"
+      }
+    },
+    {
+      "ref": "R9",
+      "part": "0603WAF1000T5E",
+      "supplier": "C22775",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "rating": null,
+      "side": 1,
+      "x_mm": 8.99999978,
+      "y_mm": 58.69999944,
+      "pins": {
+        "2": "BUCK_VINA",
+        "1": "VSYS"
+      }
+    },
+    {
+      "ref": "SW5",
+      "part": "SKQGABE010",
+      "supplier": "C115351",
+      "value": null,
+      "footprint": "PACK_V03_SKQG_RECOMMENDED_R1",
+      "rating": "12V",
+      "side": 2,
+      "x_mm": 5.00000016,
+      "y_mm": 50.5000006,
+      "pins": {
+        "1": "BAT_NTC",
+        "3": "GND",
+        "2": "BAT_NTC",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW6",
+      "part": "SKQGABE010",
+      "supplier": "C115351",
+      "value": null,
+      "footprint": "PACK_V03_SKQG_RECOMMENDED_R1",
+      "rating": "12V",
+      "side": 2,
+      "x_mm": 11.99999886,
+      "y_mm": 50.5000006,
+      "pins": {
+        "1": "BOOT_N",
+        "3": "GND",
+        "2": "BOOT_N",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "SW7",
+      "part": "SKQGABE010",
+      "supplier": "C115351",
+      "value": null,
+      "footprint": "PACK_V03_SKQG_RECOMMENDED_R1",
+      "rating": "12V",
+      "side": 2,
+      "x_mm": 19.0000001,
+      "y_mm": 50.5000006,
+      "pins": {
+        "1": "MCU_EN",
+        "3": "GND",
+        "2": "MCU_EN",
+        "4": "GND"
+      }
+    },
+    {
+      "ref": "U1",
+      "part": "ESP32-S3-WROOM-1-N8R8",
+      "supplier": "C2913201",
+      "value": "2.4GHz",
+      "footprint": "WIRELM-SMD_ESP32-S3-WROOM-1",
+      "rating": null,
+      "side": 1,
+      "x_mm": 11.99999886,
+      "y_mm": 84.80503486,
+      "pins": {
+        "1": "GND",
+        "2": "3V3",
+        "3": "MCU_EN",
+        "4": "I2S_BCLK",
+        "5": "I2S_WS",
+        "6": "MIC_DOUT",
+        "7": "SPK_DIN",
+        "8": "USB_VBUS_PRESENT",
+        "9": "AMP_EN",
+        "10": "",
+        "11": "",
+        "12": "I2C_SDA",
+        "13": "USB_D_MINUS_MCU",
+        "14": "USB_D_PLUS_MCU",
+        "15": "",
+        "16": "",
+        "17": "I2C_SCL",
+        "18": "IMU_INT",
+        "19": "CHG_INT",
+        "20": "KEY_LEFT",
+        "21": "KEY_RIGHT",
+        "22": "KEY_VOICE",
+        "23": "KEY_DRAW",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "BOOT_N",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": "GND",
+        "41": "GND"
+      }
+    },
+    {
+      "ref": "U10",
+      "part": "TPS3808G01DBVR",
+      "supplier": "C19653",
+      "value": "TPS3808G01DBVR",
+      "footprint": "PACK_V03_R5_TPS3808_DBV6",
+      "rating": null,
+      "side": 1,
+      "x_mm": 17.700000160000002,
+      "y_mm": 72.00000078,
+      "pins": {
+        "3": "3V3",
+        "2": "GND",
+        "1": "USB_VBUS_PRESENT",
+        "6": "3V3",
+        "5": "USB_VBUS_SENSE",
+        "4": ""
+      }
+    },
+    {
+      "ref": "U2",
+      "part": "BMI270",
+      "supplier": "C2836813",
+      "value": null,
+      "footprint": "LGA-14_L3.0-W2.5-P0.50-BR",
+      "rating": null,
+      "side": 2,
+      "x_mm": 19.0000255,
+      "y_mm": 41.500102420000005,
+      "pins": {
+        "1": "GND",
+        "2": "",
+        "3": "",
+        "4": "IMU_INT",
+        "5": "3V3",
+        "6": "GND",
+        "7": "GND",
+        "8": "3V3",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "3V3",
+        "13": "I2C_SCL",
+        "14": "I2C_SDA"
+      }
+    },
+    {
+      "ref": "U3",
+      "part": "SPH0645LM4H-B-8",
+      "supplier": "C19190864",
+      "value": null,
+      "footprint": "MIC-SMD_6P-L3.5-W2.7-P0.90-BL",
+      "rating": null,
+      "side": 1,
+      "x_mm": 3.9243203199999996,
+      "y_mm": 68.50001286,
+      "pins": {
+        "1": "I2S_WS",
+        "2": "GND",
+        "4": "I2S_BCLK",
+        "5": "3V3",
+        "6": "MIC_DOUT",
+        "3": "GND"
+      }
+    },
+    {
+      "ref": "U4",
+      "part": "MAX98357AETE+T",
+      "supplier": "C910544",
+      "value": null,
+      "footprint": "PACK_V03_MAX98357A_T1633_R1",
+      "rating": null,
+      "side": 1,
+      "x_mm": 8.500000779999997,
+      "y_mm": 41.99999982,
+      "pins": {
+        "1": "SPK_DIN",
+        "2": "PA_GAIN",
+        "3": "GND",
+        "4": "AMP_SD",
+        "5": "",
+        "6": "",
+        "7": "VSYS",
+        "8": "VSYS",
+        "9": "SPK_OUT_P",
+        "10": "SPK_OUT_N",
+        "11": "GND",
+        "12": "",
+        "13": "",
+        "14": "I2S_WS",
+        "15": "GND",
+        "16": "I2S_BCLK",
+        "17": "GND"
+      }
+    },
+    {
+      "ref": "U5",
+      "part": "BQ25180YBGR",
+      "supplier": "C3682423",
+      "value": null,
+      "footprint": "PACK_V03_BQ25180_YBG_R1",
+      "rating": null,
+      "side": 1,
+      "x_mm": 5.999988,
+      "y_mm": 61.499998919999996,
+      "pins": {
+        "D2": "GND",
+        "D1": "BAT_NTC",
+        "C1": "I2C_SDA",
+        "C2": "VBAT",
+        "B2": "VSYS",
+        "B1": "I2C_SCL",
+        "A1": "CHG_INT",
+        "A2": "VBUS_FUSED"
+      }
+    },
+    {
+      "ref": "U6",
+      "part": "DRV2605LDGSR",
+      "supplier": "C527464",
+      "value": null,
+      "footprint": "PACK_V03_DRV2605L_DGS_R2",
+      "rating": null,
+      "side": 1,
+      "x_mm": 19.0000001,
+      "y_mm": 33.00000004,
+      "pins": {
+        "1": "HAP_REG",
+        "2": "I2C_SCL",
+        "3": "I2C_SDA",
+        "4": "GND",
+        "5": "3V3",
+        "6": "3V3",
+        "7": "MOTOR_OUT_P",
+        "8": "GND",
+        "9": "MOTOR_OUT_N",
+        "10": "3V3"
+      }
+    },
+    {
+      "ref": "U8",
+      "part": "TPS63001DRCR",
+      "supplier": "C28060",
+      "value": null,
+      "footprint": "PACK_V03_TPS63001_DRC_R2",
+      "rating": null,
+      "side": 1,
+      "x_mm": 15.000000479999999,
+      "y_mm": 63.999998999999995,
+      "pins": {
+        "1": "3V3",
+        "2": "BUCK_L2",
+        "3": "GND",
+        "4": "BUCK_L1",
+        "5": "VSYS",
+        "6": "VSYS",
+        "7": "GND",
+        "8": "BUCK_VINA",
+        "11": "GND",
+        "10": "3V3",
+        "9": "GND"
+      }
+    },
+    {
+      "ref": "U9",
+      "part": "USBLC6-2SC6",
+      "supplier": "C7519",
+      "value": null,
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "rating": null,
+      "side": 1,
+      "x_mm": 14.24999944,
+      "y_mm": 10.00000032,
+      "pins": {
+        "1": "USB_D_PLUS",
+        "2": "GND",
+        "3": "USB_D_MINUS",
+        "4": "USB_D_MINUS",
+        "5": "USB_VBUS_RAW",
+        "6": "USB_D_PLUS"
+      }
+    }
+  ]
+}

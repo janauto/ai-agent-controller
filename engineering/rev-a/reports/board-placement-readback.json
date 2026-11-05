@@ -1,0 +1,955 @@
+{
+  "aikey_main": {
+    "native_sha256": "5a63188924edc7518a28c242955c32fb7b1f5cceefe5fca52cea707705286f7b",
+    "parts": {
+      "U2": {
+        "xy_mm": [
+          56.0,
+          80.0
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "C4": {
+        "xy_mm": [
+          52.5,
+          75.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "L1": {
+        "xy_mm": [
+          71.1,
+          83.0
+        ],
+        "rotation_deg": -90.0,
+        "side": "front"
+      },
+      "R9": {
+        "xy_mm": [
+          53.0,
+          80.0
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "U1": {
+        "xy_mm": [
+          62.0,
+          61.0
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "R14": {
+        "xy_mm": [
+          57.0,
+          74.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "TP4": {
+        "xy_mm": [
+          58.0,
+          90.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "C9": {
+        "xy_mm": [
+          59.0,
+          72.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "R11": {
+        "xy_mm": [
+          54.8,
+          76.6
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "C6": {
+        "xy_mm": [
+          55.5,
+          83.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "R12": {
+        "xy_mm": [
+          59.5,
+          80.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "R18": {
+        "xy_mm": [
+          64.0,
+          84.5
+        ],
+        "rotation_deg": -90.0,
+        "side": "front"
+      },
+      "R25": {
+        "xy_mm": [
+          59.0,
+          75.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "U3": {
+        "xy_mm": [
+          67.0,
+          83.0
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "U6": {
+        "xy_mm": [
+          55.0,
+          87.0
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "C10": {
+        "xy_mm": [
+          65.0,
+          74.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "C7": {
+        "xy_mm": [
+          67.5,
+          79.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "C13": {
+        "xy_mm": [
+          52.5,
+          87.0
+        ],
+        "rotation_deg": 90.0,
+        "side": "front"
+      },
+      "C5": {
+        "xy_mm": [
+          59.5,
+          78.0
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "C8": {
+        "xy_mm": [
+          67.5,
+          86.5
+        ],
+        "rotation_deg": -90.0,
+        "side": "front"
+      },
+      "TP3": {
+        "xy_mm": [
+          56.0,
+          90.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "U4": {
+        "xy_mm": [
+          62.0,
+          74.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "R17": {
+        "xy_mm": [
+          64.0,
+          82.3
+        ],
+        "rotation_deg": -90.0,
+        "side": "front"
+      },
+      "U5": {
+        "xy_mm": [
+          67.5,
+          72.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP24": {
+        "xy_mm": [
+          51.1,
+          80.6
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "U7": {
+        "xy_mm": [
+          56.0,
+          75.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP28": {
+        "xy_mm": [
+          72.9,
+          59.9
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R13": {
+        "xy_mm": [
+          60.0,
+          80.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP10": {
+        "xy_mm": [
+          70.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "Q1": {
+        "xy_mm": [
+          56.5,
+          55.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP20": {
+        "xy_mm": [
+          51.1,
+          71.4
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP22": {
+        "xy_mm": [
+          51.1,
+          76.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R16": {
+        "xy_mm": [
+          59.0,
+          85.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R15": {
+        "xy_mm": [
+          59.0,
+          84.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R33": {
+        "xy_mm": [
+          67.5,
+          53.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R3": {
+        "xy_mm": [
+          54.7,
+          70.7
+        ],
+        "rotation_deg": -90.0,
+        "side": "back"
+      },
+      "R35": {
+        "xy_mm": [
+          64.0,
+          59.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R29": {
+        "xy_mm": [
+          56.0,
+          73.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP12": {
+        "xy_mm": [
+          51.1,
+          53.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R21": {
+        "xy_mm": [
+          55.0,
+          65.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP11": {
+        "xy_mm": [
+          72.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R22": {
+        "xy_mm": [
+          58.0,
+          65.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R31": {
+        "xy_mm": [
+          56.5,
+          53.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP13": {
+        "xy_mm": [
+          51.1,
+          55.3
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP8": {
+        "xy_mm": [
+          66.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R2": {
+        "xy_mm": [
+          56.0,
+          62.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R36": {
+        "xy_mm": [
+          66.0,
+          59.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP27": {
+        "xy_mm": [
+          72.9,
+          57.6
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP2": {
+        "xy_mm": [
+          54.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP15": {
+        "xy_mm": [
+          51.1,
+          59.9
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "Q2": {
+        "xy_mm": [
+          61.0,
+          55.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R32": {
+        "xy_mm": [
+          65.0,
+          52.1
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R23": {
+        "xy_mm": [
+          62.0,
+          65.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP18": {
+        "xy_mm": [
+          51.1,
+          66.8
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP26": {
+        "xy_mm": [
+          72.9,
+          55.3
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "C3": {
+        "xy_mm": [
+          53.0,
+          54.0
+        ],
+        "rotation_deg": 90.0,
+        "side": "back"
+      },
+      "TP29": {
+        "xy_mm": [
+          72.9,
+          62.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP30": {
+        "xy_mm": [
+          72.9,
+          64.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R6": {
+        "xy_mm": [
+          68.0,
+          62.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R28": {
+        "xy_mm": [
+          53.5,
+          74.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "back"
+      },
+      "TP6": {
+        "xy_mm": [
+          62.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "C11": {
+        "xy_mm": [
+          66.0,
+          69.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP14": {
+        "xy_mm": [
+          51.1,
+          57.6
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R7": {
+        "xy_mm": [
+          59.0,
+          68.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R20": {
+        "xy_mm": [
+          70.0,
+          88.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "D1": {
+        "xy_mm": [
+          62.0,
+          51.8
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP9": {
+        "xy_mm": [
+          68.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "C1": {
+        "xy_mm": [
+          54.0,
+          60.5
+        ],
+        "rotation_deg": 90.0,
+        "side": "back"
+      },
+      "R8": {
+        "xy_mm": [
+          61.5,
+          68.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP1": {
+        "xy_mm": [
+          52.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP17": {
+        "xy_mm": [
+          51.1,
+          64.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "C12": {
+        "xy_mm": [
+          69.0,
+          69.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R24": {
+        "xy_mm": [
+          65.0,
+          65.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP25": {
+        "xy_mm": [
+          72.9,
+          53.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "C16": {
+        "xy_mm": [
+          63.0,
+          76.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R5": {
+        "xy_mm": [
+          65.0,
+          62.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "Q3": {
+        "xy_mm": [
+          65.5,
+          55.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "C15": {
+        "xy_mm": [
+          59.0,
+          75.0
+        ],
+        "rotation_deg": 90.0,
+        "side": "back"
+      },
+      "TP5": {
+        "xy_mm": [
+          60.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP19": {
+        "xy_mm": [
+          51.1,
+          69.1
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R30": {
+        "xy_mm": [
+          62.0,
+          80.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R4": {
+        "xy_mm": [
+          55.8,
+          70.7
+        ],
+        "rotation_deg": -90.0,
+        "side": "back"
+      },
+      "C14": {
+        "xy_mm": [
+          57.5,
+          70.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP16": {
+        "xy_mm": [
+          51.1,
+          62.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R10": {
+        "xy_mm": [
+          62.0,
+          84.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "U8": {
+        "xy_mm": [
+          62.0,
+          78.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R27": {
+        "xy_mm": [
+          66.5,
+          75.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP21": {
+        "xy_mm": [
+          51.1,
+          73.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP7": {
+        "xy_mm": [
+          64.0,
+          90.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R19": {
+        "xy_mm": [
+          70.0,
+          86.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R26": {
+        "xy_mm": [
+          58.0,
+          87.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP23": {
+        "xy_mm": [
+          51.1,
+          78.3
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R34": {
+        "xy_mm": [
+          56.0,
+          58.5
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R1": {
+        "xy_mm": [
+          56.0,
+          61.0
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "C2": {
+        "xy_mm": [
+          55.0,
+          51.9
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      }
+    }
+  },
+  "aikey_usb": {
+    "native_sha256": "dd53d418239fa147ecf83b2c09bf5d805908b6bb4b5e45a166cd163461b5b030",
+    "parts": {
+      "TP1": {
+        "xy_mm": [
+          52.5,
+          61.1
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "R2": {
+        "xy_mm": [
+          54.4,
+          58.6
+        ],
+        "rotation_deg": 180.0,
+        "side": "front"
+      },
+      "U1": {
+        "xy_mm": [
+          58.0,
+          59.4
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "R1": {
+        "xy_mm": [
+          61.4,
+          58.6
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "TP4": {
+        "xy_mm": [
+          60.0,
+          61.1
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "J1": {
+        "xy_mm": [
+          58.0,
+          52.6
+        ],
+        "rotation_deg": 180.0,
+        "side": "front"
+      },
+      "TP3": {
+        "xy_mm": [
+          57.5,
+          61.1
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "TP2": {
+        "xy_mm": [
+          55.0,
+          61.1
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      }
+    }
+  },
+  "aikey_mic": {
+    "native_sha256": "8cb6b699641f414a358c9e1380c402d121c6766c0719720c4f92ca9b8f8c022b",
+    "parts": {
+      "MK1": {
+        "xy_mm": [
+          53.5,
+          53.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "TP1": {
+        "xy_mm": [
+          56.2,
+          55.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "R1": {
+        "xy_mm": [
+          51.3,
+          52.8
+        ],
+        "rotation_deg": -90.0,
+        "side": "back"
+      },
+      "C1": {
+        "xy_mm": [
+          53.0,
+          51.4
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP4": {
+        "xy_mm": [
+          50.8,
+          56.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP2": {
+        "xy_mm": [
+          52.6,
+          55.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP3": {
+        "xy_mm": [
+          54.4,
+          56.2
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      }
+    }
+  },
+  "aikey_top_key": {
+    "native_sha256": "634a627527ab8dadcb1c3dcbbf1b952d9f3e565453c14497ac8a036762750127",
+    "parts": {
+      "SW1": {
+        "xy_mm": [
+          54.5,
+          54.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "TP2": {
+        "xy_mm": [
+          55.9,
+          57.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP1": {
+        "xy_mm": [
+          53.1,
+          57.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      }
+    }
+  },
+  "aikey_back_key": {
+    "native_sha256": "f88168a37dc5b88be787f8e97d6c4e92912c574a3ad8ddda5200b9b1d21b9980",
+    "parts": {
+      "SW1": {
+        "xy_mm": [
+          54.5,
+          54.5
+        ],
+        "rotation_deg": 0.0,
+        "side": "front"
+      },
+      "TP2": {
+        "xy_mm": [
+          55.9,
+          57.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      },
+      "TP1": {
+        "xy_mm": [
+          53.1,
+          57.7
+        ],
+        "rotation_deg": 180.0,
+        "side": "back"
+      }
+    }
+  }
+}

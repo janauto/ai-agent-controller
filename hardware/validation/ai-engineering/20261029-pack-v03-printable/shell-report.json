@@ -1,0 +1,14 @@
+{
+  "outer_valid": true,
+  "outer_solids": 1,
+  "inner_valid": true,
+  "shell_valid": true,
+  "shell_solids": 1,
+  "bbox_mm": [
+    52.1146817335382,
+    114.15451312398845,
+    46.08916764871735
+  ],
+  "wall_surface_min_mm": 1.2812978334216476,
+  "method": "32-point periodic BSpline section, ruled loft; 2.2mm radial inward budget, cavity roof offset2.2mm; derived from source sampled sections, not original manufacture CAD"
+}

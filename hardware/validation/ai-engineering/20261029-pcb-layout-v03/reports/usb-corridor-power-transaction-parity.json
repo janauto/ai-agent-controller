@@ -1,0 +1,183 @@
+{
+  "plan": "snapshots/usb-corridor-power-plan-r1.json",
+  "after": "snapshots/usb-corridor-power-r1-reopened-readback.json",
+  "scope": "Validate total copper geometry after native same-net splitting/merging.\n\nThe expected geometry is the saved baseline minus explicit removals plus the plan.\nNative IDs may change at T junctions. Component poses/nets and via drill/mask\nproperties are checked separately; continuity and DRC are separate reports.\n",
+  "groups": [
+    {
+      "net": "GND",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 1,
+      "hausdorff_mm": 1.1374011385791103e-06,
+      "symmetric_difference_mm2": 2.3569789585873828e-06,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_N",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VSYS",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBUS_FUSED",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_L1",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "HAP_REG",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_P",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_N",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_P",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 2,
+      "hausdorff_mm": 1.7595400736219283e-06,
+      "symmetric_difference_mm2": 4.382178927954797e-06,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_L2",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "3V3",
+      "layer": 2,
+      "hausdorff_mm": 1.7459667809393702e-06,
+      "symmetric_difference_mm2": 2.9018759586216465e-05,
+      "nonempty": true
+    },
+    {
+      "net": "GND",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "PA_GAIN",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "BUCK_VINA",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "SPK_OUT_P",
+      "layer": 1,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "MOTOR_OUT_N",
+      "layer": 2,
+      "hausdorff_mm": 0.0,
+      "symmetric_difference_mm2": 0.0,
+      "nonempty": true
+    },
+    {
+      "net": "VBAT",
+      "layer": 1,
+      "hausdorff_mm": 1.2199457787087849e-06,
+      "symmetric_difference_mm2": 3.6955606067835706e-06,
+      "nonempty": true
+    }
+  ],
+  "components_identical": true,
+  "via_drill_and_mask_parity": true,
+  "changed_or_split_old_record_ids": [],
+  "native_drc": {
+    "Connection Error": 87
+  },
+  "planned_removed_ids": [
+    "183b0f307ad4fdcf",
+    "32d700a2e41b5e8d",
+    "4146e94371b6d912",
+    "48816986d03828c9",
+    "4f41ecad4c689a3e",
+    "66d170528bb665ff",
+    "6b7ceb18004dbb0e",
+    "8c0902d577f39312",
+    "910d420dd73a1b4f",
+    "c70a280c5bab9f90",
+    "f357298d6a74889b",
+    "fa2367791f42111e"
+  ],
+  "removed_ids_absent": true,
+  "pass": true
+}

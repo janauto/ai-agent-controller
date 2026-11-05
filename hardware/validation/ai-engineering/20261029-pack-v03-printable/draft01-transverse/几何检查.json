@@ -1,0 +1,45 @@
+{
+  "component_count": 56,
+  "unique_refs": 56,
+  "board_containment_excluding_intended_U1_overhang": [],
+  "body_overlaps": [
+    [
+      "U1",
+      "SW2"
+    ],
+    [
+      "C1",
+      "R3"
+    ],
+    [
+      "C4",
+      "R4"
+    ]
+  ],
+  "assembly_overlaps": [
+    [
+      "KEY_R",
+      "U1"
+    ]
+  ],
+  "outside_ID_outer_shell": [],
+  "failed_1p8mm_conservative_margin": [
+    {
+      "ref": "KEY_V",
+      "outside_samples": 13
+    },
+    {
+      "ref": "SW1",
+      "outside_samples": 1
+    },
+    {
+      "ref": "SW3",
+      "outside_samples": 51
+    }
+  ],
+  "margin_note": "以原网页外表面为边界，采样膨胀盒1.8mm=假设壳壁1.6+装配0.8；不是制造内壳/公差验证",
+  "rf": "UNKNOWN / R键小板在天线15mm目标区域内",
+  "support_acoustic_duct_wire_collision": "NOT_RUN / reference indications only",
+  "routing": "NOT_RUN",
+  "manufacturing": "NOT_RUN"
+}

@@ -1,0 +1,197 @@
+{
+  "status": "offline only, not applied",
+  "source": "E24-bom-r5-withdraw-TH-check.json",
+  "manufacturer": "FXL v7 p5 p8 p27",
+  "tentative_pad_number_to_net": {
+    "1": "BUCK_L1",
+    "2": "BUCK_L2"
+  },
+  "new_rotation_deg": 90,
+  "nominal_mount_center_mm": [
+    20.8,
+    64.0
+  ],
+  "old_objects_to_replace": [
+    "6f06e8b10285e6b6",
+    "d0d1d0ddd2c39fbf"
+  ],
+  "proposal": {
+    "BUCK_L1": {
+      "center_mm": [
+        20.8,
+        65.85
+      ],
+      "copper_pad_mm": [
+        2.5,
+        1.5
+      ],
+      "trace_width_mm": 0.6,
+      "points_mm": [
+        [
+          17.885,
+          65.185
+        ],
+        [
+          18.55,
+          65.85
+        ],
+        [
+          20.8,
+          65.85
+        ]
+      ],
+      "nearest_other_net": [
+        [
+          0.0,
+          "VSYS",
+          "540fdaeadd055b39"
+        ],
+        [
+          0.0,
+          "VSYS",
+          "e67760d8947d9738"
+        ],
+        [
+          0.0999995800000022,
+          "GND",
+          "963d8d50c5d73b97"
+        ],
+        [
+          0.19319758028503026,
+          "GND",
+          "12c5ed67f5684839"
+        ],
+        [
+          0.6667256131504502,
+          "VSYS",
+          "e30addad7fd617d9"
+        ]
+      ],
+      "violations_below_0_152_mm": [
+        [
+          0.0,
+          "VSYS",
+          "540fdaeadd055b39"
+        ],
+        [
+          0.0,
+          "VSYS",
+          "e67760d8947d9738"
+        ],
+        [
+          0.0999995800000022,
+          "GND",
+          "963d8d50c5d73b97"
+        ]
+      ]
+    },
+    "BUCK_L2": {
+      "center_mm": [
+        20.8,
+        62.15
+      ],
+      "copper_pad_mm": [
+        2.5,
+        1.5
+      ],
+      "trace_width_mm": 0.6,
+      "points_mm": [
+        [
+          17.885,
+          62.815
+        ],
+        [
+          18.55,
+          62.15
+        ],
+        [
+          20.8,
+          62.15
+        ]
+      ],
+      "nearest_other_net": [
+        [
+          0.0,
+          "BOOT_N",
+          "b5a08ef090834c98"
+        ],
+        [
+          0.24104468964442827,
+          "3V3",
+          "1113a15765b353cd"
+        ],
+        [
+          0.24104469196686332,
+          "3V3",
+          "1c95b70830a4fbb2"
+        ],
+        [
+          0.4852316959969758,
+          "GND",
+          "710c3dda330034dd"
+        ],
+        [
+          0.67000028,
+          "BOOT_N",
+          "2053fe8616f373e3"
+        ]
+      ],
+      "violations_below_0_152_mm": [
+        [
+          0.0,
+          "BOOT_N",
+          "b5a08ef090834c98"
+        ]
+      ]
+    }
+  },
+  "steady_state_boost_estimates": [
+    {
+      "Vin_V": 1.8,
+      "Iout_A": 0.8,
+      "avg_A": 1.725,
+      "peak_A": 1.911,
+      "saturation_screen_A_with_20pct": 2.294,
+      "note": "Steady-state estimate; switch limit can prevent requested output."
+    },
+    {
+      "Vin_V": 2.4,
+      "Iout_A": 0.8,
+      "avg_A": 1.294,
+      "peak_A": 1.443,
+      "saturation_screen_A_with_20pct": 1.731,
+      "note": "Steady-state estimate; switch limit can prevent requested output."
+    },
+    {
+      "Vin_V": 2.7,
+      "Iout_A": 0.8,
+      "avg_A": 1.15,
+      "peak_A": 1.262,
+      "saturation_screen_A_with_20pct": 1.514,
+      "note": "Steady-state estimate; switch limit can prevent requested output."
+    },
+    {
+      "Vin_V": 3.0,
+      "Iout_A": 0.8,
+      "avg_A": 1.035,
+      "peak_A": 1.097,
+      "saturation_screen_A_with_20pct": 1.317,
+      "note": "Steady-state estimate; switch limit can prevent requested output."
+    }
+  ],
+  "estimation_assumptions": {
+    "efficiency": 0.85,
+    "inductance_uH": 1.76,
+    "oscillator_MHz": 1.25
+  },
+  "loss_at_2A_rms_W": {
+    "original_DCR_21.35mOhm": 0.0854,
+    "new_DCR_58mOhm": 0.232
+  },
+  "unverified": [
+    "temperature at sustained load",
+    "transient and EMI",
+    "native DRC and manufactured pads",
+    "actual battery lower cutoff and simultaneous system load"
+  ]
+}

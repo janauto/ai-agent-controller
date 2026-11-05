@@ -1,0 +1,59 @@
+{
+  "LINE": {
+    "old": 377,
+    "new": 377,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "VIA": {
+    "old": 78,
+    "new": 78,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "COMPONENT": {
+    "old": 64,
+    "new": 64,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "PAD_NET": {
+    "old": 267,
+    "new": 267,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "RULE": {
+    "old": 16,
+    "new": 16,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "POUR": {
+    "old": 2,
+    "new": 2,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "POLY": {
+    "old": 1,
+    "new": 1,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "LAYER_PHYS": {
+    "old": 9,
+    "new": 9,
+    "missing": [],
+    "added": [],
+    "changed": []
+  },
+  "all_same": true
+}

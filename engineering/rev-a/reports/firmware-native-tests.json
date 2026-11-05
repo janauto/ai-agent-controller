@@ -1,0 +1,81 @@
+{
+  "scope": "actual portable firmware code executed natively; no physical device",
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "controller",
+      "build_exit": 0,
+      "test_exit": 0,
+      "log": "PASS rated 20 ms press/release bounce; simultaneous mouse buttons; no duplicate edges\nPASS boot-held keys require release before activation\nPASS held keys are quarantined at transport resume until release\nPASS ownership ACK gates HID; no click replay after return\nPASS trigger and grant; mic warmup; raw release cutoff; mutual exclusion\nPASS rejected recording is not queued for later\nPASS haptic limit; lease timeout; stale session; reconnect-held trigger\nPASS duplicate, reordered and invalid commands have no repeated effect\nPASS timer and command sequence wraparound\nPASS driver fault fails closed\nPASS latched capture fault blocks recording after reconnect\nAll controller checks passed; 93 events inspected, 11 resets\n",
+      "source_sha256": {
+        "firmware/core/controller.c": "621ac35a0c70bae4dc80de2d87dd36babb1612c51fdb5684934c90cc4c93754b",
+        "tests/controller_test.c": "b805b099818bbe7311859b9110ede4d62aa66f9b06892d83b809888a98710871"
+      }
+    },
+    {
+      "test": "protocol",
+      "build_exit": 0,
+      "test_exit": 0,
+      "log": "PASS CRC reference vector; little-endian command; 256 bit corruptions; truncation/oversize; reserved/unknown commands; state/motion/fault frames\n",
+      "source_sha256": {
+        "firmware/core/controller.c": "621ac35a0c70bae4dc80de2d87dd36babb1612c51fdb5684934c90cc4c93754b",
+        "firmware/core/protocol.c": "b66d497a8ee7d56d3329dc234a0ba56b3b3fc93368911343737bff81928415f3",
+        "tests/protocol_test.c": "5c6ab2334f866fa91d87f08d6b570ebd5bcfd913550707b2ba1c7dcf3d019c86"
+      }
+    },
+    {
+      "test": "signal",
+      "build_exit": 0,
+      "test_exit": 0,
+      "log": "PASS stationary calibration, moving-start rejection, drift/deadband, angle integration, invalid/stalled samples, 3:1 streaming decimation and reset. 1kHz RMS 8484.206; 12kHz RMS 0.000; rejection bound -84.59 dB (0.5 LSB measurement floor)\n",
+      "source_sha256": {
+        "firmware/core/motion.c": "35c2984b6f9fa0644e323bf9d8295d3ee95d28acddaf81aa32cdfd2579464d7d",
+        "firmware/core/audio_filter.c": "2d8790ee9ad1c049f7fc3cdffcb4e0a8f2a89df7886cb337391ac1f2f9b5dc08",
+        "tests/signal_test.c": "e8d301f9da0f76eefffb3d05763fc1321bff3844fa4ae41e596415326ca2d167"
+      }
+    },
+    {
+      "test": "peripherals",
+      "build_exit": 0,
+      "test_exit": 0,
+      "log": "PASS gauge decoding/validity; haptic voltage registers, measured calibration completion, cancellation, timeout, bus failures, no replay, independent 80ms limit and clock wrap; fake I2C bus, no physical actuator\n",
+      "source_sha256": {
+        "firmware/core/peripherals.c": "c0dcf9f23b52358ab0518dfe75df786e398e8594a735ee7e0f685443d4ad5fc7",
+        "tests/peripherals_test.c": "32b614569ae713e42e37fcfefa62588cb9179a2509105addb0183419befb6aae"
+      }
+    },
+    {
+      "test": "link_policy",
+      "build_exit": 0,
+      "test_exit": 0,
+      "log": "PASS BLE-to-USB handoff releases/quarantines held input; release then new press is required\nPASS suspended USB prevents rerouting to BLE; wireless background changes do not replay input\nPASS BLE subscription/encryption generation change cuts recording and rejects stale or still-held grants\nPASS disconnect cancels drawing; a key pressed offline is quarantined after reconnect\n",
+      "source_sha256": {
+        "firmware/core/controller.c": "621ac35a0c70bae4dc80de2d87dd36babb1612c51fdb5684934c90cc4c93754b",
+        "firmware/core/link_policy.c": "9d4201a90e7f8df62d3f7d3fb6902d99744007ba1e5d7935d7943a8bf8fb5bec",
+        "tests/link_policy_test.c": "e22ccc92eae118a03a687df3e2c19f44288a7dc9798c39b28f67fd967bf9ff19"
+      }
+    },
+    {
+      "test": "settings",
+      "build_exit": 0,
+      "test_exit": 0,
+      "log": "PASS complete transaction saved exactly once; staging credentials zeroed; duplicate commit rejected\nPASS missing/reordered/duplicated chunks cannot become persisted settings\nPASS stale session, active operation and corrupted frame do not alter saved settings\nPASS storage failure, invalid network/key fields and reserved data fail closed; status exposes no credentials\n",
+      "source_sha256": {
+        "firmware/core/controller.c": "621ac35a0c70bae4dc80de2d87dd36babb1612c51fdb5684934c90cc4c93754b",
+        "firmware/core/protocol.c": "b66d497a8ee7d56d3329dc234a0ba56b3b3fc93368911343737bff81928415f3",
+        "firmware/core/settings.c": "d8b04bfa850ed3f91cdf646be75d74a5a5d652185cf9052bb963b5cfe9adc2bf",
+        "tests/settings_test.c": "9f2b7ed47f689e1d1cf640c97c19df1e16601ba0036789e1f2795b78bdced158"
+      }
+    },
+    {
+      "test": "audio_wire",
+      "build_exit": 0,
+      "test_exit": 0,
+      "log": "PASS little-endian signed PCM cross-language vector; bounded frame size/type; ACK session/stream/sequence/length validation\n",
+      "source_sha256": {
+        "firmware/core/audio_wire.c": "257b42e6673b2db4b5a1b98e8688220324bd65d43d725145b91769f0202eaa57",
+        "tests/audio_wire_test.c": "eab11b73de1a6e08fec289e556f9d54909e9bcd5003f3d03712be4ab147e1341"
+      }
+    }
+  ]
+}

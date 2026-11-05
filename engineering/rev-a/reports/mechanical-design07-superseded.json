@@ -1,0 +1,5 @@
+{
+  "status": "BUILD_SUPERSEDED_NOT_ACCEPTED",
+  "reason": "Superseded during build after DESIGN06 log also identified clamp and screw-head shell interference. No acceptance claimed.",
+  "log": "reports/mechanical-design07-build.log"
+}

@@ -1,0 +1,129 @@
+{
+  "authority": {
+    "source_sha256": "c2132da6e1089edd24037f58adbfd41ff1ca610345cd821d54624394e3c70d3d",
+    "count": 56,
+    "refs_match": true,
+    "mpn_mismatch": []
+  },
+  "outside_shell": [
+    {
+      "ref": "CASE_SCREW_3",
+      "outside_mm3": 0.20301655010913483
+    },
+    {
+      "ref": "CASE_SCREW_4",
+      "outside_mm3": 0.20287477794782086
+    }
+  ],
+  "mount_keepout": [
+    {
+      "ref": "U1",
+      "mount": [
+        0,
+        75.5
+      ]
+    }
+  ],
+  "B_support_keepout": [],
+  "height_violations": [],
+  "key_motion": [
+    {
+      "moving": "KEY_LEFT_LINK",
+      "phase": 0.5,
+      "other": "SW1",
+      "volume": 0.4237839121828574,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_LEFT_LINK",
+      "phase": 0.75,
+      "other": "SW1",
+      "volume": 1.0856758682741194,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_LEFT_LINK",
+      "phase": 1,
+      "other": "SW1",
+      "volume": 1.8853038547161884,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_RIGHT_LINK",
+      "phase": 0.5,
+      "other": "SW2",
+      "volume": 0.4237839121828574,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_RIGHT_LINK",
+      "phase": 0.75,
+      "other": "SW2",
+      "volume": 1.0856758682741194,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_RIGHT_LINK",
+      "phase": 1,
+      "other": "SW2",
+      "volume": 1.8913049666049622,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_V_CAP",
+      "phase": 0.25,
+      "other": "FRONT_SHELL",
+      "volume": 0.05147242342813851,
+      "status": "unresolved"
+    },
+    {
+      "moving": "KEY_V_CAP",
+      "phase": 0.75,
+      "other": "SW3",
+      "volume": 0.0010623628644434615,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_V_CAP",
+      "phase": 0.75,
+      "other": "FRONT_SHELL",
+      "volume": 0.028719974767813905,
+      "status": "unresolved"
+    },
+    {
+      "moving": "KEY_V_CAP",
+      "phase": 1,
+      "other": "SW3",
+      "volume": 0.057482755714688895,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_V_CAP",
+      "phase": 1,
+      "other": "WIRE_R",
+      "volume": 0.0208853814138023,
+      "status": "unresolved"
+    },
+    {
+      "moving": "KEY_S_CAP",
+      "phase": 0.75,
+      "other": "SW4",
+      "volume": 0.1632806270286002,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    },
+    {
+      "moving": "KEY_S_CAP",
+      "phase": 1,
+      "other": "SW4",
+      "volume": 0.8187931085083309,
+      "status": "actuator-contact-envelope-not-force-or-travel-validation"
+    }
+  ],
+  "step": {
+    "valid": true,
+    "solid_count": 96,
+    "volume_mm3": 49901.447028952636,
+    "native_sum_volume_mm3": 49902.48314863427,
+    "volume_error_mm3": -1.0361196816302254
+  }
+}

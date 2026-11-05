@@ -1,0 +1,57 @@
+{
+  "type": "result",
+  "id": "82f9473f-c64a-49e2-8767-6cb461c6fd07",
+  "result": [
+    {
+      "uuid": "f4744ff7405a46a48e360c2c6fadeca3",
+      "ordinal": 1,
+      "name": "CL10A105KB8NNNC",
+      "symbolName": "",
+      "symbolUuid": "",
+      "symbol": {
+        "name": "CL10A105KB8NNNC",
+        "uuid": "e92a0c4e0c82442c95b9f681928ac7a5"
+      },
+      "footprintUuid": "",
+      "footprint": {
+        "name": "C0603",
+        "uuid": "76d6c29a47804db487f8a92b2621751b"
+      },
+      "model3DUuid": "",
+      "model3D": {
+        "name": "C0603_L1.6-W0.8-H0.8",
+        "uuid": "ac125912035d415993ca9572d50418b1",
+        "libraryUuid": ""
+      },
+      "imageUuid": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221228/5F5303D0D45633FD8A94BF04275D83DA.jpg"
+      ],
+      "description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+      "otherProperty": {
+        "LCSC Part Name": "1uF ±10% 50V",
+        "Supplier Part": "C15849",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A105KB8NNNC",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL10A105KB8NNNC/16531.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "e92a0c4e0c82442c95b9f681928ac7a5",
+        "Designator": "C?",
+        "Footprint": "76d6c29a47804db487f8a92b2621751b",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "1uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "容值:1uF;精度:±10%;额定电压:50V;温度系数:X5R;"
+      }
+    }
+  ],
+  "timestamp": 1793752192227
+}

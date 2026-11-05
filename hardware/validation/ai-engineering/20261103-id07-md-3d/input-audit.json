@@ -1,0 +1,651 @@
+{
+  "root": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261103-id07-md-3d",
+  "visualization_state": "actual-solid-source-available",
+  "ready_for_actual_exploded_view": true,
+  "ready_for_visualization_only": true,
+  "change_evidence_file_present": true,
+  "category_counts": {
+    "web_3d": 2,
+    "source_cad": 47,
+    "existing_output": 25,
+    "document": 1,
+    "image": 3
+  },
+  "placeholders_or_empty": [
+    "input-audit.json"
+  ],
+  "missing_or_recommended": {
+    "source_step_stp": false,
+    "controlled_change_requirement_or_user_instruction": false,
+    "bom_or_part_name_mapping": true,
+    "local_section_or_drawing": true,
+    "reference_images": false
+  },
+  "files": [
+    {
+      "path": "ID07_MD-R2_预览.glb",
+      "size_bytes": 3191212,
+      "categories": [
+        "web_3d"
+      ],
+      "available": true
+    },
+    {
+      "path": "右手试握_标准尺度_R姿态.step",
+      "size_bytes": 630213,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "ID07_R3_右手试握.html",
+      "size_bytes": 47361374,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "parameters.json",
+      "size_bytes": 2932,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "STATUS_LIGHT.step",
+      "size_bytes": 5252656,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "LR_共同基准面_20deg.step",
+      "size_bytes": 3410,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "TOP_RIGHT.step",
+      "size_bytes": 13615,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "ID07_MD布局参考_含固定PCB.step",
+      "size_bytes": 33655652,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "STRAP_LOWER.step",
+      "size_bytes": 3510,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "任务归档.md",
+      "size_bytes": 3095,
+      "categories": [
+        "document"
+      ],
+      "available": true
+    },
+    {
+      "path": "SIDE_S.step",
+      "size_bytes": 5278865,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "右手试握_标准尺度_L姿态.step",
+      "size_bytes": 630227,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "step-volume-diagnosis.json",
+      "size_bytes": 2405,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "PALM_PAD.step",
+      "size_bytes": 5403884,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "HAND_STRAP.step",
+      "size_bytes": 20426,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "SIDE_S_TRIM.step",
+      "size_bytes": 5326569,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "STRAP_UPPER.step",
+      "size_bytes": 3505,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "step-shape-difference.json",
+      "size_bytes": 471,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "actual-cad-contacts.json",
+      "size_bytes": 5851,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "LR_共同基准面_12deg.step",
+      "size_bytes": 3393,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "ID07_外观分件.step",
+      "size_bytes": 33633784,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "handoff-check.json",
+      "size_bytes": 3337,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "object-metadata.json",
+      "size_bytes": 3765,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "ID07-六视图概念参考-v02.png",
+      "size_bytes": 1756584,
+      "categories": [
+        "image"
+      ],
+      "available": true
+    },
+    {
+      "path": "PCB_FIXED_24x94p5x1p2.step",
+      "size_bytes": 18548,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "TOP_LEFT.step",
+      "size_bytes": 13612,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "right-hand-reference-check.json",
+      "size_bytes": 4613,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "hand-mesh.json",
+      "size_bytes": 40466525,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "ID07_MD-R2_实际3D预览.png",
+      "size_bytes": 95111,
+      "categories": [
+        "image"
+      ],
+      "available": true
+    },
+    {
+      "path": "right-hand-fit.json",
+      "size_bytes": 63235,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "ID_SHELL.step",
+      "size_bytes": 6426224,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "build-report.json",
+      "size_bytes": 6662,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "input-audit.json",
+      "size_bytes": 0,
+      "categories": [
+        "existing_output"
+      ],
+      "available": false
+    },
+    {
+      "path": "mesh-preview.json",
+      "size_bytes": 6371784,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "SIDE_V.step",
+      "size_bytes": 5291041,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/parameters.json",
+      "size_bytes": 1417,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/STATUS_LIGHT.step",
+      "size_bytes": 5224962,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/TOP_RIGHT.step",
+      "size_bytes": 13626,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/ID07_MD布局参考_含固定PCB.step",
+      "size_bytes": 30588552,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/STRAP_LOWER.step",
+      "size_bytes": 3510,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/SIDE_S.step",
+      "size_bytes": 5256403,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/PALM_PAD.step",
+      "size_bytes": 5376176,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/HAND_STRAP.step",
+      "size_bytes": 20426,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/SIDE_S_TRIM.step",
+      "size_bytes": 5305832,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/STRAP_UPPER.step",
+      "size_bytes": 3505,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/ID07_外观分件.step",
+      "size_bytes": 30566685,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/object-metadata.json",
+      "size_bytes": 3765,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/PCB_FIXED_24x94p5x1p2.step",
+      "size_bytes": 18548,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/TOP_LEFT.step",
+      "size_bytes": 13642,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/ID_SHELL.step",
+      "size_bytes": 3539287,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/build-report.json",
+      "size_bytes": 6641,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/mesh-preview.json",
+      "size_bytes": 6202058,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R1-倾斜调整前/SIDE_V.step",
+      "size_bytes": 5267846,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/ID07_MD-R2_预览.glb",
+      "size_bytes": 3191212,
+      "categories": [
+        "web_3d"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/parameters.json",
+      "size_bytes": 2667,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/STATUS_LIGHT.step",
+      "size_bytes": 5248657,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/TOP_RIGHT.step",
+      "size_bytes": 13643,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/ID07_MD布局参考_含固定PCB.step",
+      "size_bytes": 30792619,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/STRAP_LOWER.step",
+      "size_bytes": 3510,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/SIDE_S.step",
+      "size_bytes": 5279246,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/step-volume-diagnosis.json",
+      "size_bytes": 2405,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/PALM_PAD.step",
+      "size_bytes": 5396616,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/HAND_STRAP.step",
+      "size_bytes": 20426,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/SIDE_S_TRIM.step",
+      "size_bytes": 5324289,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/STRAP_UPPER.step",
+      "size_bytes": 3505,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/step-shape-difference.json",
+      "size_bytes": 471,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/LR_共同基准面_12deg.step",
+      "size_bytes": 3393,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/ID07_外观分件.step",
+      "size_bytes": 30770755,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/object-metadata.json",
+      "size_bytes": 3765,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/PCB_FIXED_24x94p5x1p2.step",
+      "size_bytes": 18548,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/TOP_LEFT.step",
+      "size_bytes": 13600,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/ID07_MD-R2_实际3D预览.png",
+      "size_bytes": 95111,
+      "categories": [
+        "image"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/ID_SHELL.step",
+      "size_bytes": 3635347,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/build-report.json",
+      "size_bytes": 6633,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/mesh-preview.json",
+      "size_bytes": 6239049,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "history/R2-右手试握前/SIDE_V.step",
+      "size_bytes": 5288560,
+      "categories": [
+        "source_cad"
+      ],
+      "available": true
+    },
+    {
+      "path": "inputs/source-rings.json",
+      "size_bytes": 43794,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    },
+    {
+      "path": "inputs/key-contours.json",
+      "size_bytes": 3504,
+      "categories": [
+        "existing_output"
+      ],
+      "available": true
+    }
+  ],
+  "truncated": false
+}

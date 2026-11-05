@@ -1,0 +1,87 @@
+{
+  "method": "Physical overlap graph from saved LINE/VIA geometry and independently queried pad centres; no ground pours present",
+  "groups": [
+    {
+      "net": "GND",
+      "objects": [
+        "a8b711aee6f2e767",
+        "420e7eb25910f2ed",
+        "C1.2"
+      ],
+      "pins": [
+        "C1.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "objects": [
+        "ed66c443452a678a",
+        "2842c1b955f04959",
+        "C2.2"
+      ],
+      "pins": [
+        "C2.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "objects": [
+        "f6ef2c19cbcde932",
+        "8e4854724221cb38",
+        "U2.1"
+      ],
+      "pins": [
+        "U2.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "objects": [
+        "4506011bfbd1d8f2",
+        "88a3894326c68baf",
+        "c1c5207a4d42f940",
+        "8592206227cc61cf",
+        "c7982cca031c92c8",
+        "39b75106076e3feb",
+        "U2.6",
+        "U2.7"
+      ],
+      "pins": [
+        "U2.6",
+        "U2.7"
+      ]
+    },
+    {
+      "net": "3V3",
+      "objects": [
+        "179b4c5617a4fe3f",
+        "2d7d5d1d1dd445d2",
+        "4511e3c76500118c",
+        "6b52781f7a65575c",
+        "f990c62b368c84f3",
+        "bcdf24f6cc267cad",
+        "3eca90f78d43bc31",
+        "d41bf54a02df50d7",
+        "1db5380a59628b60",
+        "63f697f2193de33c",
+        "751aa806d45ab7c1",
+        "8c04d0c069f28a9e",
+        "e8343e0dda330138",
+        "2cfffefabcd7b103",
+        "ca85403859cf9bd7",
+        "C1.1",
+        "C2.1",
+        "U2.5",
+        "U2.8",
+        "U2.12"
+      ],
+      "pins": [
+        "C1.1",
+        "C2.1",
+        "U2.5",
+        "U2.8",
+        "U2.12"
+      ]
+    }
+  ]
+}

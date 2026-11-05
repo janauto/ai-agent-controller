@@ -1,0 +1,67 @@
+{
+  "status": "CURVED_CAP_LOCAL_STOP_PASS_FULL_ASSEMBLY_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN05.FCStd",
+  "sha256": "52de2d409349257b6849ab92f1ea8d078b27bd312ed607740c11de043196d924",
+  "keys": [
+    {
+      "key": "Voice",
+      "checks": [
+        {
+          "displacement_mm": 0,
+          "guide_overlap_mm3": 0.0
+        },
+        {
+          "displacement_mm": -0.25,
+          "guide_overlap_mm3": 0.0
+        },
+        {
+          "displacement_mm": -0.55,
+          "guide_overlap_mm3": 0.0
+        },
+        {
+          "displacement_mm": -0.56,
+          "guide_overlap_mm3": 0.6115136488553894
+        },
+        {
+          "displacement_mm": 0.01,
+          "guide_overlap_mm3": 0.351415926535995
+        }
+      ],
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "key": "Side",
+      "checks": [
+        {
+          "displacement_mm": 0,
+          "guide_overlap_mm3": 0.0
+        },
+        {
+          "displacement_mm": -0.25,
+          "guide_overlap_mm3": 0.0
+        },
+        {
+          "displacement_mm": -0.55,
+          "guide_overlap_mm3": 0.0
+        },
+        {
+          "displacement_mm": -0.56,
+          "guide_overlap_mm3": 0.6115193139246129
+        },
+        {
+          "displacement_mm": 0.01,
+          "guide_overlap_mm3": 0.35141592653591713
+        }
+      ],
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "construction": "Native shell band translated along each central plunger normal; fixed center coordinates and actuator interface retained",
+  "remaining": [
+    "full saved-native static and curved-cap continuous sweep check",
+    "native visual inspection",
+    "printed friction, force and tolerance"
+  ]
+}

@@ -1,0 +1,1 @@
+return {j:await eda.lib_Footprint.getDocumentSource('9f66c552810442f1844cc93dadebe260','0819f05c4eef4c71ace90d822a990e87'),l:await eda.lib_Footprint.getDocumentSource('51831c2b6f5243959894cc17f7d2eab8','0819f05c4eef4c71ace90d822a990e87')};

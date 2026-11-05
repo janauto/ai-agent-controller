@@ -1,0 +1,38 @@
+{
+  "release": false,
+  "native_zero_warning_required": true,
+  "pcb_drc": [],
+  "schematic_last_checked_warnings": 13,
+  "schematic_evidence": "E19-schematic-recheck.json",
+  "schematic_not_modified_in_E19": true,
+  "final_native": {
+    "name": "E19-main-r9-current-HOLD.epro2",
+    "size": 428799,
+    "sha256": "dde3116e67783608372af6cf848f0555e0caa2f92c5036d760a4d86341239ccc",
+    "path": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261102-native-zero/E19-main-r9-current-HOLD.epro2"
+  },
+  "changed_from_current_preapply": {
+    "DOCHEAD": 1,
+    "POURED": 2,
+    "POUR": 1
+  },
+  "tracks_vias_components_rules_preserved": true,
+  "sidebar": "01主板待放行-R9E19-双层",
+  "not_a_manufacturing_package": true,
+  "schematic_check_local": "2026-11-02T15:43:05+08:00",
+  "schematic_affected_refs": [
+    "U4($1I5)",
+    "U5($1I6)",
+    "U6($1I7)",
+    "D1($1I170)",
+    "U8($1I172)",
+    "SW1($1I211)",
+    "SW2($1I212)",
+    "SW3($1I213)",
+    "SW4($1I214)",
+    "SW5($1I215)",
+    "SW6($1I216)",
+    "SW7($1I217)",
+    "U10($2I26)"
+  ]
+}

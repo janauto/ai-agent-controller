@@ -1,0 +1,22 @@
+{
+  "release_authorized": false,
+  "status": "HOLD",
+  "mic_hole_mm": 0.5,
+  "files": {
+    "fable51-final-review.md": "a954f4cdb7c0fd87e5b8906cfdf60d83ae395e11c53ccd061b8f302edf6b0811",
+    "原生差异核验.json": "ecfaa5f82722aee111021738c3bc4eb1db6c5a71b28a0e91c82efe121334efd7",
+    "声孔到同器件地焊盘间距核验.json": "dab2570534040b8617ed8cc70d77eb2ac4df4e6e8a9f2e9984e562d8fba1acf9",
+    "fable51-delta-execution.json": "ed32098352c2fa81cd266fe5d42e46f0b81d47bf55b5f072f1925a460b69c667",
+    "E24-R4-重新询价BOM-合并32项.xlsx": "626ff090517d6204db3de89949b3f5c08de0a6fb1328fe4c0a0efb1c8c145c65",
+    "执行记录.md": "9a15efa82c560085d6f17cd64276a00da1e60dc4126a8709c463c61c1f8d1018",
+    "显示属性逐项差异.json": "a6a2edf6254f31483755f070ff09aaab9c947c01ad3f3d39bc72a7be5392e547",
+    "E24-R4-当前BOM与采购估算-HOLD.xlsx": "031131385f1c51009ed48de1bcb8b49daed1d3295b449062116dcd40c78c4b1c",
+    "BOM一致性验证.json": "30cfcaa9226dedf50a8ff755ca936c021b0222644c9e8e919e015658889fda50",
+    "README.md": "807041c6670f189b3cc157d99233427d973dec3de931aa7aa46fcaeae7c08ca9",
+    "E24-R4-现货替换-声孔05-DRC0-HOLD.epro2": "a919947f43bdf11569e0e49969980e41ef6246da6fc4957ee73a8ff41177618a",
+    "fable51-delta-review.md": "f97dad0c91ad6ebb3760f9105ceab3400599644f2ab69d56fd88e26b3a989335",
+    "E24-R4-Gerber-声孔05-DRC0-HOLD.zip": "9951524f8f624b839bef167aca9fcc020c1d1053da81a48f51fa106fded34caf",
+    "fable51-final-execution.json": "bc2f38115ae27c913ada17a8bdfa237647b448439dee113688a33d495c261c8a",
+    "最终声孔05-NPTH.txt": "f2400e80955d2c6a93b30ec7a723fb0614d1c6ca06fab91753dce9aff7bf0e03"
+  }
+}

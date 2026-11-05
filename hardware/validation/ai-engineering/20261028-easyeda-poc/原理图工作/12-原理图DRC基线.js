@@ -1,0 +1,1 @@
+const d=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(d?.uuid!=='8c7883d2e7a5118d')throw Error('wrong doc');const errors=await eda.sch_Drc.check(true,false,true);return {groups:errors.map(e=>({type:e.type,rule:e.rule,count:e.primitives?.length||0})),total:errors.reduce((a,e)=>a+(e.primitives?.length||0),0)};

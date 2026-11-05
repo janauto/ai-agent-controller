@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');await eda.dmt_EditorControl.openDocument("2ec912b3cca6ccf0");return {identity:await eda.dmt_SelectControl.getCurrentDocumentInfo(),devices:await eda.lib_Device.searchByProperties({supplierId:'C3682423'},undefined,undefined,undefined,5,1)};

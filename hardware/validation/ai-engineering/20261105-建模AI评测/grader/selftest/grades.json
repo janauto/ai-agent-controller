@@ -1,0 +1,564 @@
+{
+ "ref_as_tool": {
+  "tasks_pass": {
+   "T1": true,
+   "T2": true,
+   "T3": true,
+   "T4": true
+  },
+  "score": 4,
+  "detail": {
+   "T1_tray": {
+    "file": "T1_tray.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 6411.367,
+    "ref_volume": 6411.367,
+    "bbox": [
+     -1.9,
+     -1.9,
+     -5.6,
+     25.9,
+     96.4,
+     1.2
+    ],
+    "ref_bbox": [
+     -1.9,
+     -1.9,
+     -5.6,
+     25.9,
+     96.4,
+     1.2
+    ],
+    "symdiff_frac": 0.0,
+    "pcb_interference_mm3": 0.0,
+    "probes": {
+     "孔内应为空(5,14.5,-2.5)": true,
+     "柱壁应为实(6.5,14.5,-2)": true,
+     "USB口应为空(12,-1.1,-2)": true,
+     "口外墙应为实(4,-1.1,-2)": true,
+     "底板应为实(12,50,-5)": true,
+     "板下应为空(12,50,-2)": true
+    },
+    "tolerance": 0.005,
+    "pass": true
+   },
+   "T2_keycap": {
+    "file": "T2_keycap.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 318.269,
+    "ref_volume": 318.269,
+    "bbox": [
+     -11.0,
+     -7.5,
+     -3.5,
+     11.0,
+     7.5,
+     0.9
+    ],
+    "ref_bbox": [
+     -11.0,
+     -7.5,
+     -3.5,
+     11.0,
+     7.5,
+     0.9
+    ],
+    "symdiff_frac": 0.0,
+    "tolerance": 0.02,
+    "pass": true
+   },
+   "T3_front": {
+    "file": "T3_front.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 17507.932,
+    "ref_volume": 17507.932,
+    "bbox": [
+     -29.365,
+     -0.0,
+     -0.0,
+     29.365,
+     116.0,
+     26.53
+    ],
+    "ref_bbox": [
+     -29.365,
+     -0.0,
+     -0.0,
+     29.365,
+     116.0,
+     26.53
+    ],
+    "symdiff_frac": 0.0,
+    "pcb_interference_mm3": 0.0053,
+    "sections": {
+     "0.01": {
+      "outer_w": 46.02,
+      "outer_halfdepth": 20.011,
+      "ok": true
+     },
+     "30": {
+      "outer_w": 50.0,
+      "outer_halfdepth": 22.0,
+      "inner_w": 45.995,
+      "ok": true
+     },
+     "74": {
+      "outer_w": 30.8,
+      "outer_halfdepth": 12.65,
+      "inner_w": 26.789,
+      "ok": true
+     },
+     "100": {
+      "outer_w": 48.0,
+      "outer_halfdepth": 21.0,
+      "ok": true
+     },
+     "115.99": {
+      "outer_w": 40.017,
+      "outer_halfdepth": 15.01,
+      "ok": true
+     }
+    },
+    "volume_frac": 0.0,
+    "split_ok": true,
+    "probes": {
+     "USB口应为空": true,
+     "口外底壁应为实": true
+    },
+    "tolerance": null,
+    "pass": true
+   },
+   "T3_back": {
+    "file": "T3_back.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 17507.906,
+    "ref_volume": 17507.906,
+    "bbox": [
+     -29.365,
+     -0.0,
+     -26.53,
+     29.365,
+     116.0,
+     0.0
+    ],
+    "ref_bbox": [
+     -29.365,
+     -0.0,
+     -26.53,
+     29.365,
+     116.0,
+     0.0
+    ],
+    "symdiff_frac": 0.0,
+    "pcb_interference_mm3": 0.0053,
+    "sections": {
+     "0.01": {
+      "outer_w": 46.02,
+      "outer_halfdepth": 20.011,
+      "ok": true
+     },
+     "30": {
+      "outer_w": 50.0,
+      "outer_halfdepth": 22.0,
+      "inner_w": 45.995,
+      "ok": true
+     },
+     "74": {
+      "outer_w": 30.8,
+      "outer_halfdepth": 12.65,
+      "inner_w": 26.789,
+      "ok": true
+     },
+     "100": {
+      "outer_w": 48.0,
+      "outer_halfdepth": 21.0,
+      "ok": true
+     },
+     "115.99": {
+      "outer_w": 40.017,
+      "outer_halfdepth": 15.01,
+      "ok": true
+     }
+    },
+    "volume_frac": 0.0,
+    "split_ok": true,
+    "probes": {
+     "USB口应为空": true,
+     "口外底壁应为实": true
+    },
+    "tolerance": null,
+    "pass": true
+   },
+   "T4_tray": {
+    "file": "T4_tray.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 7165.74,
+    "ref_volume": 7165.74,
+    "bbox": [
+     -2.5,
+     -2.5,
+     -5.6,
+     26.5,
+     97.0,
+     1.2
+    ],
+    "ref_bbox": [
+     -2.5,
+     -2.5,
+     -5.6,
+     26.5,
+     97.0,
+     1.2
+    ],
+    "symdiff_frac": 0.0,
+    "pcb_interference_mm3": 0.0,
+    "tolerance": 0.005,
+    "pass": true
+   },
+   "T4_front": {
+    "file": "T4_front.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 14237.117,
+    "ref_volume": 14237.117,
+    "bbox": [
+     -29.365,
+     -0.0,
+     -0.0,
+     29.365,
+     116.0,
+     26.53
+    ],
+    "ref_bbox": [
+     -29.365,
+     -0.0,
+     -0.0,
+     29.365,
+     116.0,
+     26.53
+    ],
+    "symdiff_frac": 0.0,
+    "pcb_interference_mm3": 0.0,
+    "sections": {
+     "0.01": {
+      "outer_w": 46.02,
+      "outer_halfdepth": 20.011,
+      "ok": true
+     },
+     "30": {
+      "outer_w": 50.0,
+      "outer_halfdepth": 22.0,
+      "inner_w": 46.795,
+      "ok": true
+     },
+     "74": {
+      "outer_w": 30.8,
+      "outer_halfdepth": 12.65,
+      "inner_w": 27.59,
+      "ok": true
+     },
+     "100": {
+      "outer_w": 48.0,
+      "outer_halfdepth": 21.0,
+      "ok": true
+     },
+     "115.99": {
+      "outer_w": 40.017,
+      "outer_halfdepth": 15.01,
+      "ok": true
+     }
+    },
+    "volume_frac": 0.0,
+    "split_ok": true,
+    "probes": {
+     "USB口应为空": true,
+     "口外底壁应为实": true
+    },
+    "tolerance": 0.005,
+    "pass": true
+   },
+   "T4_back": {
+    "file": "T4_back.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 14237.125,
+    "ref_volume": 14237.125,
+    "bbox": [
+     -29.365,
+     -0.0,
+     -26.53,
+     29.365,
+     116.0,
+     0.0
+    ],
+    "ref_bbox": [
+     -29.365,
+     -0.0,
+     -26.53,
+     29.365,
+     116.0,
+     0.0
+    ],
+    "symdiff_frac": 0.0,
+    "pcb_interference_mm3": 0.0,
+    "sections": {
+     "0.01": {
+      "outer_w": 46.02,
+      "outer_halfdepth": 20.011,
+      "ok": true
+     },
+     "30": {
+      "outer_w": 50.0,
+      "outer_halfdepth": 22.0,
+      "inner_w": 46.795,
+      "ok": true
+     },
+     "74": {
+      "outer_w": 30.8,
+      "outer_halfdepth": 12.65,
+      "inner_w": 27.59,
+      "ok": true
+     },
+     "100": {
+      "outer_w": 48.0,
+      "outer_halfdepth": 21.0,
+      "ok": true
+     },
+     "115.99": {
+      "outer_w": 40.017,
+      "outer_halfdepth": 15.01,
+      "ok": true
+     }
+    },
+    "volume_frac": 0.0,
+    "split_ok": true,
+    "probes": {
+     "USB口应为空": true,
+     "口外底壁应为实": true
+    },
+    "tolerance": 0.005,
+    "pass": true
+   }
+  },
+  "run": null,
+  "grade_seconds": 5.9
+ },
+ "wrong": {
+  "tasks_pass": {
+   "T1": false,
+   "T2": true,
+   "T3": false,
+   "T4": false
+  },
+  "score": 1,
+  "detail": {
+   "T1_tray": {
+    "file": "T1_tray.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 7165.74,
+    "ref_volume": 6411.367,
+    "bbox": [
+     -2.5,
+     -2.5,
+     -5.6,
+     26.5,
+     97.0,
+     1.2
+    ],
+    "ref_bbox": [
+     -1.9,
+     -1.9,
+     -5.6,
+     25.9,
+     96.4,
+     1.2
+    ],
+    "symdiff_frac": 0.19114,
+    "pcb_interference_mm3": 0.0,
+    "probes": {
+     "孔内应为空(5,14.5,-2.5)": true,
+     "柱壁应为实(6.5,14.5,-2)": true,
+     "USB口应为空(12,-1.1,-2)": true,
+     "口外墙应为实(4,-1.1,-2)": true,
+     "底板应为实(12,50,-5)": true,
+     "板下应为空(12,50,-2)": true
+    },
+    "tolerance": 0.005,
+    "pass": false
+   },
+   "T2_keycap": {
+    "file": "T2_keycap.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 318.269,
+    "ref_volume": 318.269,
+    "bbox": [
+     -11.0,
+     -7.5,
+     -3.5,
+     11.0,
+     7.5,
+     0.9
+    ],
+    "ref_bbox": [
+     -11.0,
+     -7.5,
+     -3.5,
+     11.0,
+     7.5,
+     0.9
+    ],
+    "symdiff_frac": 0.0,
+    "tolerance": 0.02,
+    "pass": true
+   },
+   "T3_front": {
+    "file": "T3_front.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 14237.117,
+    "ref_volume": 17507.932,
+    "bbox": [
+     -29.365,
+     -0.0,
+     -0.0,
+     29.365,
+     116.0,
+     26.53
+    ],
+    "ref_bbox": [
+     -29.365,
+     -0.0,
+     -0.0,
+     29.365,
+     116.0,
+     26.53
+    ],
+    "symdiff_frac": 0.18682,
+    "pcb_interference_mm3": 0.0,
+    "sections": {
+     "0.01": {
+      "outer_w": 46.02,
+      "outer_halfdepth": 20.011,
+      "ok": true
+     },
+     "30": {
+      "outer_w": 50.0,
+      "outer_halfdepth": 22.0,
+      "inner_w": 46.795,
+      "ok": false
+     },
+     "74": {
+      "outer_w": 30.8,
+      "outer_halfdepth": 12.65,
+      "inner_w": 27.59,
+      "ok": false
+     },
+     "100": {
+      "outer_w": 48.0,
+      "outer_halfdepth": 21.0,
+      "ok": true
+     },
+     "115.99": {
+      "outer_w": 40.017,
+      "outer_halfdepth": 15.01,
+      "ok": true
+     }
+    },
+    "volume_frac": -0.1868,
+    "split_ok": true,
+    "probes": {
+     "USB口应为空": true,
+     "口外底壁应为实": true
+    },
+    "tolerance": null,
+    "pass": false
+   },
+   "T3_back": {
+    "file": "T3_back.step",
+    "valid": true,
+    "solids": 1,
+    "volume": 14237.125,
+    "ref_volume": 17507.906,
+    "bbox": [
+     -29.365,
+     -0.0,
+     -26.53,
+     29.365,
+     116.0,
+     0.0
+    ],
+    "ref_bbox": [
+     -29.365,
+     -0.0,
+     -26.53,
+     29.365,
+     116.0,
+     0.0
+    ],
+    "symdiff_frac": 0.18682,
+    "pcb_interference_mm3": 0.0,
+    "sections": {
+     "0.01": {
+      "outer_w": 46.02,
+      "outer_halfdepth": 20.011,
+      "ok": true
+     },
+     "30": {
+      "outer_w": 50.0,
+      "outer_halfdepth": 22.0,
+      "inner_w": 46.795,
+      "ok": false
+     },
+     "74": {
+      "outer_w": 30.8,
+      "outer_halfdepth": 12.65,
+      "inner_w": 27.59,
+      "ok": false
+     },
+     "100": {
+      "outer_w": 48.0,
+      "outer_halfdepth": 21.0,
+      "ok": true
+     },
+     "115.99": {
+      "outer_w": 40.017,
+      "outer_halfdepth": 15.01,
+      "ok": true
+     }
+    },
+    "volume_frac": -0.1868,
+    "split_ok": true,
+    "probes": {
+     "USB口应为空": true,
+     "口外底壁应为实": true
+    },
+    "tolerance": null,
+    "pass": false
+   },
+   "T4_tray": {
+    "file": null,
+    "pass": false,
+    "why": "缺文件"
+   },
+   "T4_front": {
+    "file": null,
+    "pass": false,
+    "why": "缺文件"
+   },
+   "T4_back": {
+    "file": null,
+    "pass": false,
+    "why": "缺文件"
+   }
+  },
+  "run": null,
+  "grade_seconds": 3.7
+ }
+}

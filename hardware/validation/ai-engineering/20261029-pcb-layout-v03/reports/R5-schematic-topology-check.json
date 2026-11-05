@@ -1,0 +1,227 @@
+{
+  "pass": true,
+  "scope": "72-component system schematic identity, topology, pin models and intentional NC checks; not manufacturing, USB certification or physical test acceptance",
+  "component_count": 72,
+  "logical_pins": 280,
+  "native_erc_errors": 0,
+  "native_attribute_warnings": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "f58532fa44fc6033",
+          "sheet": "84f6d612d3f054de",
+          "name": "U4($1I5)"
+        },
+        {
+          "primitiveId": "1510ae06cd178a4a",
+          "sheet": "84f6d612d3f054de",
+          "name": "U5($1I6)"
+        },
+        {
+          "primitiveId": "17b831073f1f6e75",
+          "sheet": "84f6d612d3f054de",
+          "name": "U6($1I7)"
+        },
+        {
+          "primitiveId": "27e06979d061f6e8",
+          "sheet": "84f6d612d3f054de",
+          "name": "U8($1I172)"
+        },
+        {
+          "primitiveId": "02adfc9594bbbbfb",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW1($1I211)"
+        },
+        {
+          "primitiveId": "42e13f8b4cfba813",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW2($1I212)"
+        },
+        {
+          "primitiveId": "5232633a34cc1d8f",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW3($1I213)"
+        },
+        {
+          "primitiveId": "396f16887ebf81ce",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW4($1I214)"
+        },
+        {
+          "primitiveId": "ab914ca4c4f2c078",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW5($1I215)"
+        },
+        {
+          "primitiveId": "51baa295fd3e7872",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW6($1I216)"
+        },
+        {
+          "primitiveId": "809ede46139f2faa",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW7($1I217)"
+        },
+        {
+          "primitiveId": "7fc4b61b0f7ac913",
+          "sheet": "84f6d612d3f054de",
+          "name": "C9($1I865)"
+        },
+        {
+          "primitiveId": "b0c3277913bea9e3",
+          "sheet": "502319e8b5256f52",
+          "name": "R15($2I19)"
+        },
+        {
+          "primitiveId": "7d03575ed17f8aa0",
+          "sheet": "502319e8b5256f52",
+          "name": "R16($2I20)"
+        },
+        {
+          "primitiveId": "25721013d5bb8d28",
+          "sheet": "502319e8b5256f52",
+          "name": "R17($2I21)"
+        },
+        {
+          "primitiveId": "e558691bcc9ad61c",
+          "sheet": "502319e8b5256f52",
+          "name": "R18($2I22)"
+        },
+        {
+          "primitiveId": "ef3cba06e1d61d03",
+          "sheet": "502319e8b5256f52",
+          "name": "R19($2I23)"
+        },
+        {
+          "primitiveId": "8fa3a5e18fc8d8c8",
+          "sheet": "502319e8b5256f52",
+          "name": "U10($2I26)"
+        }
+      ]
+    }
+  ],
+  "baseline_56_uid_preserved": true,
+  "expected_interfaces": {
+    "U1": {
+      "8": "USB_VBUS_PRESENT",
+      "13": "USB_D_MINUS_MCU",
+      "14": "USB_D_PLUS_MCU"
+    },
+    "R15": {
+      "1": "USB_D_MINUS",
+      "2": "USB_D_MINUS_MCU"
+    },
+    "R16": {
+      "1": "USB_D_PLUS",
+      "2": "USB_D_PLUS_MCU"
+    },
+    "R17": {
+      "1": "VBUS_FUSED",
+      "2": "USB_VBUS_SENSE"
+    },
+    "R18": {
+      "1": "USB_VBUS_SENSE",
+      "2": "GND"
+    },
+    "R19": {
+      "1": "3V3",
+      "2": "USB_VBUS_PRESENT"
+    },
+    "C21": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "C22": {
+      "1": "USB_VBUS_SENSE",
+      "2": "GND"
+    },
+    "U10": {
+      "1": "USB_VBUS_PRESENT",
+      "2": "GND",
+      "3": "3V3",
+      "4": "",
+      "5": "USB_VBUS_SENSE",
+      "6": "3V3"
+    },
+    "C9": {
+      "1": "VBUS_FUSED",
+      "2": "GND"
+    },
+    "J5": {
+      "1": "KEY_LEFT",
+      "2": "GND"
+    },
+    "J9": {
+      "1": "KEY_LEFT",
+      "2": "GND"
+    },
+    "J6": {
+      "1": "KEY_RIGHT",
+      "2": "GND"
+    },
+    "J10": {
+      "1": "KEY_RIGHT",
+      "2": "GND"
+    },
+    "J7": {
+      "1": "KEY_VOICE",
+      "2": "GND"
+    },
+    "J11": {
+      "1": "KEY_VOICE",
+      "2": "GND"
+    },
+    "J8": {
+      "1": "KEY_DRAW",
+      "2": "GND"
+    },
+    "J12": {
+      "1": "KEY_DRAW",
+      "2": "GND"
+    }
+  },
+  "negative_controls": [
+    {
+      "name": "USB_swap",
+      "detected": [
+        "interface:U1.13",
+        "net_regression:U1.13"
+      ]
+    },
+    {
+      "name": "divider_ground_short",
+      "detected": [
+        "interface:R18.1"
+      ]
+    },
+    {
+      "name": "harness_reversal",
+      "detected": [
+        "interface:J9.1"
+      ]
+    },
+    {
+      "name": "C9_reversal",
+      "detected": [
+        "interface:C9.1",
+        "net_regression:C9.1"
+      ]
+    },
+    {
+      "name": "undefined_supervisor_pin",
+      "detected": [
+        "undefined:U10.1"
+      ]
+    }
+  ],
+  "pending": [
+    "PCB update and routing",
+    "Custom footprint/supplier attribute reconciliation",
+    "C9 DC bias/aging effective capacitance",
+    "USB suspend firmware/current and unplug timing bench test",
+    "Four separate key PCB checks",
+    "Mechanical fit and final independent acceptance"
+  ]
+}

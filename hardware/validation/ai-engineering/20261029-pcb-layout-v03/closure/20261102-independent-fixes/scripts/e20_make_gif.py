@@ -1,0 +1,12 @@
+from pathlib import Path
+from PIL import Image,ImageDraw,ImageFont
+import json,hashlib,datetime
+D=Path('/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/closure/20261102-independent-fixes')
+items=[('01-E20-before-main.png','修改前：R9E19主板恢复点'),('02-E20-before-usb.png','修改前：USB局部'),('03-E20-after-usb-DRC0.png','过程：USB改线后DRC0，尚非最终验收'),('06-instance-sync-preview.jpg','过程：原生实例与原理图同步预览'),('07-SCH-native-zero-reopened.jpg','过程：原理图重开后零警告'),('08-main-sync-scope.jpg','过程：65主板实体与73系统器件范围核对'),('09-R15-label-before-fix.jpg','问题留档：R15位号尚待调整'),('10-E20C-final-SCH-zero.jpg','结果：完整原理图原生零警告'),('11-E20C-independent-PCB-zero.jpg','结果：独立重导入、极性修复后PCB零错误'),('12-E20C-delivery-sidebar-PCB-v4193-zero.jpg','结果：V4.1.93主板再验收'),('13-E20C-delivery-SCH-v4193-zero.jpg','结果：V4.1.93完整原理图再验收'),('14-E20C-final-delivery-sidebar.jpg','交付：E20C仅裸板试制可用，整机实测待完成')]
+font=ImageFont.truetype('/System/Library/Fonts/STHeiti Medium.ttc',24);small=ImageFont.truetype('/System/Library/Fonts/STHeiti Medium.ttc',17);frames=[];manifest=[]
+for i,(n,label)in enumerate(items,1):
+ p=D/n;im=Image.open(p).convert('RGB');im.thumbnail((1440,720),Image.Resampling.LANCZOS);canvas=Image.new('RGB',(1440,820),'#101a27');canvas.paste(im,((1440-im.width)//2,100+(720-im.height)//2));dr=ImageDraw.Draw(canvas);t=datetime.datetime.fromtimestamp(p.stat().st_mtime,datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec='seconds');dr.text((24,12),f'{i:02d}/{len(items)}  {label}',font=font,fill='white');dr.text((24,52),'真实阶段截图 · 非连续录屏 · 缺录步骤见任务日志 · 文件记录时间 '+t,font=small,fill='#bed2df');frames.append(canvas);manifest.append({'file':n,'label':label,'file_time':t,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'duration_ms':5000 if i==len(items)else 2500})
+frames[0].save(D/'E20C-真实阶段截图-非连续录屏.gif',save_all=True,append_images=frames[1:],duration=[x['duration_ms']for x in manifest],loop=0,optimize=False,disposal=2)
+(D/'E20C-GIF-frames.json').write_text(json.dumps({'continuous_recording':False,'missing_capture_disclosed':True,'excluded_misleading_before_names':['04-E20-before-3V3.png','05-E20-before-3V3-wide.png'],'frames':manifest},ensure_ascii=False,indent=2));sheet=Image.new('RGB',(1440,820*3),'white')
+for i,f in enumerate(frames):q=f.resize((360,205));sheet.paste(q,((i%4)*360,(i//4)*205))
+sheet=sheet.crop((0,0,1440,615));sheet.save(D/'E20C-GIF-contact-sheet.png');print('GIF frames',len(frames),'bytes',(D/'E20C-真实阶段截图-非连续录屏.gif').stat().st_size)

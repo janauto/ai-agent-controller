@@ -1,0 +1,1 @@
+const p=await eda.dmt_Project.getCurrentProjectInfo();if(p.uuid!=='bc7a57808c7f42a395cfb9b79722e494')throw Error('wrong project');const tabId=await eda.dmt_EditorControl.openDocument('5f83f8336f09f30b');const renamed=await eda.dmt_Schematic.modifySchematicName('8c90aa102fb101ba','99-E20实例同步试验-非电路验收');return {tabId,renamed};

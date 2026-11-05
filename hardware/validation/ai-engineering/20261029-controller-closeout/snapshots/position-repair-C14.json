@@ -1,0 +1,65 @@
+{
+  "networks": {
+    "1": "VSYS",
+    "2": "GND"
+  },
+  "position": {
+    "type": "result",
+    "id": "7fde66ac-886c-41ce-903a-e310ed71170a",
+    "result": {
+      "async": true,
+      "primitiveType": "Component",
+      "primitiveId": "373429011bfb99ad",
+      "componentType": "part",
+      "x": 3050,
+      "y": 2900,
+      "subPartName": "CL10B104KB8NNNC.1",
+      "rotation": 0,
+      "mirror": false,
+      "addIntoBom": true,
+      "addIntoPcb": true,
+      "net": "",
+      "component": {
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "uuid": "15263f82d041e2d9",
+        "name": "CL10B104KB8NNNC"
+      },
+      "symbol": {
+        "uuid": "800e0a856d31de52",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CL10B104KB8NNNC"
+      },
+      "footprint": {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      },
+      "designator": "C14",
+      "name": "={Value}",
+      "uniqueId": "gge25",
+      "manufacturer": "SAMSUNG(三星)",
+      "manufacturerId": "CL10B104KB8NNNC",
+      "supplier": "LCSC",
+      "supplierId": "C1591",
+      "otherProperty": {
+        "PCB Layer": "Default",
+        "LCSC Part Name": "100nF ±10% 50V",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL10B104KB8NNNC/1943.html",
+        "Value": "100nF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X7R",
+        "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;"
+      }
+    },
+    "timestamp": 1793205433087
+  },
+  "rewire": {
+    "type": "result",
+    "id": "7d48f9f9-6891-46fa-b77c-ae7b0aaf010e",
+    "result": true,
+    "timestamp": 1793205433546
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "file": "ID-V18-铝合金黑握面-胶囊按键.png",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "sha256": "f9a9ab061f583ea735f1997228b4288b28b0a1c8d14ef29445c2a2ad2eb76651",
+  "tool": "built-in image_gen",
+  "visual_review": [
+    "silver-gray metallic shell visible",
+    "black matte grip preserved visually",
+    "two front L/R metal obround keys",
+    "two black rear obround keys",
+    "same three-view design intent"
+  ],
+  "limits": [
+    "not same-CAD orthographic views",
+    "no physical materials or RF validation"
+  ]
+}

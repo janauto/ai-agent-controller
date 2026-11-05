@@ -1,0 +1,2468 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "09bf976e-1c7e-576a-ab48-9a456f3234af")
+  (paper "A3")
+  (title_block
+    (title "AI KEY USB-C full-speed interface")
+    (rev "A.2")
+  )
+  (lib_symbols
+    (symbol "AIKEY:USB"
+      (pin_names
+        (offset 1.016)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 22.225 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "USB_C_Receptacle_USB2.0_16P"
+        (at 0 19.685 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_GroundCornerDFM"
+        (at 3.81 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+        (at 3.81 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "usb universal serial bus type-C USB2.0"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "USB*C*Receptacle*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "USB_0_0"
+        (rectangle
+          (start -0.254 -17.78)
+          (end 0.254 -16.764)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 15.494)
+          (end 9.144 14.986)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 10.414)
+          (end 9.144 9.906)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 7.874)
+          (end 9.144 7.366)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 2.794)
+          (end 9.144 2.286)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 0.254)
+          (end 9.144 -0.254)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -2.286)
+          (end 9.144 -2.794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -4.826)
+          (end 9.144 -5.334)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -12.446)
+          (end 9.144 -12.954)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start 10.16 -14.986)
+          (end 9.144 -15.494)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "USB_0_1"
+        (rectangle
+          (start -10.16 17.78)
+          (end 10.16 -17.78)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (polyline
+          (pts
+            (xy -8.89 -3.81)
+            (xy -8.89 3.81)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -7.62 -3.81)
+          (end -6.35 3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (arc
+          (start -7.62 3.81)
+          (mid -6.985 4.4423)
+          (end -6.35 3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -7.62 3.81)
+          (mid -6.985 4.4423)
+          (end -6.35 3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (arc
+          (start -8.89 3.81)
+          (mid -6.985 5.7067)
+          (end -5.08 3.81)
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -5.08 -3.81)
+          (mid -6.985 -5.7067)
+          (end -8.89 -3.81)
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -6.35 -3.81)
+          (mid -6.985 -4.4423)
+          (end -7.62 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (arc
+          (start -6.35 -3.81)
+          (mid -6.985 -4.4423)
+          (end -7.62 -3.81)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy -5.08 3.81)
+            (xy -5.08 -3.81)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center -2.54 1.143)
+          (radius 0.635)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.27 4.318)
+            (xy 0 6.858)
+            (xy 1.27 4.318)
+            (xy -1.27 4.318)
+          )
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -2.032)
+            (xy 2.54 0.508)
+            (xy 2.54 1.778)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -3.302)
+            (xy -2.54 -0.762)
+            (xy -2.54 0.508)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 -5.842)
+            (xy 0 4.318)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 0 -5.842)
+          (radius 1.27)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (rectangle
+          (start 1.905 1.778)
+          (end 3.175 3.048)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+      )
+      (symbol "USB_1_1"
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 10.16 180)
+          (length 5.08)
+          (name "CC1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "D+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "D-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 -12.7 180)
+          (length 5.08)
+          (name "SBU1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          (hide yes)
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08)
+          (hide yes)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "A12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08)
+          (hide yes)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          (hide yes)
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 7.62 180)
+          (length 5.08)
+          (name "CC2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 -5.08 180)
+          (length 5.08)
+          (name "D+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B6"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 0 180)
+          (length 5.08)
+          (name "D-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B7"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin bidirectional line
+          (at 15.24 -15.24 180)
+          (length 5.08)
+          (name "SBU2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B8"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 15.24 15.24 180)
+          (length 5.08)
+          (hide yes)
+          (name "VBUS"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B9"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -22.86 90)
+          (length 5.08)
+          (hide yes)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "B12"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at -7.62 -22.86 90)
+          (length 5.08)
+          (name "SHIELD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "SH"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:R"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:R_0402_1005Metric"
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:ESD"
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "U"
+        (at 0 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "TPD2EUSB30"
+        (at 7.62 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:Texas_DRT-3"
+        (at -19.05 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "2-Channel ESD Protection for Super-Speed USB 3.0 Interface, DRT-3"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "ESD protection USB 3.0"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Texas*DRT*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "ESD_0_1"
+        (rectangle
+          (start -5.08 5.08)
+          (end 5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (polyline
+          (pts
+            (xy -5.08 0)
+            (xy -3.175 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -3.81 2.54)
+            (xy -2.54 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -3.81 -1.27)
+            (xy -2.54 -1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (rectangle
+          (start -3.175 3.81)
+          (end 3.175 -3.81)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center -3.175 0)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.54 1.27)
+            (xy -3.81 1.27)
+            (xy -3.175 2.54)
+            (xy -2.54 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.54 -2.54)
+            (xy -3.81 -2.54)
+            (xy -3.175 -1.27)
+            (xy -2.54 -2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 0 3.81)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0 3.81)
+            (xy 0 -5.08)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 0 -3.81)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.635 -0.508)
+            (xy -0.635 -0.508)
+            (xy 0 0.762)
+            (xy 0.635 -0.508)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 0.762 0.762)
+            (xy -0.762 0.762)
+            (xy -0.762 0.508)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 2.54)
+            (xy 3.81 2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 2.54 -1.27)
+            (xy 3.81 -1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 3.175 0)
+          (radius 0.2794)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type outline)
+          )
+        )
+        (polyline
+          (pts
+            (xy 3.81 1.27)
+            (xy 2.54 1.27)
+            (xy 3.175 2.54)
+            (xy 3.81 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 3.81 -2.54)
+            (xy 2.54 -2.54)
+            (xy 3.175 -1.27)
+            (xy 3.81 -2.54)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy 5.08 0)
+            (xy 3.175 0)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "ESD_1_1"
+        (pin passive line
+          (at -10.16 0 0)
+          (length 5.08)
+          (name "D+"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 10.16 0 180)
+          (length 5.08)
+          (name "D-"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -10.16 90)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:TP"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.762)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "test point"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "TP_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "TP_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+  (wire
+    (pts
+      (xy 76.2 88.9)
+      (xy 76.2 93.98)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "1413c3e3-c97f-57cf-abdc-eb22df9fa20e")
+  )
+  (label "GND"
+    (at 76.2 93.98 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "236dfc7f-92dc-53fb-af0a-7c4e45b307fd")
+  )
+  (wire
+    (pts
+      (xy 91.44 50.8)
+      (xy 96.52 50.8)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c44357f2-ab8d-5879-a371-6184262ee387")
+  )
+  (label "VBUS"
+    (at 96.52 50.8 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "388d54bd-329d-52a5-9883-8ac59531503f")
+  )
+  (wire
+    (pts
+      (xy 91.44 55.88)
+      (xy 96.52 55.88)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "638de0f0-8190-5602-9056-363f878f640d")
+  )
+  (label "CC1"
+    (at 96.52 55.88 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "86e9a2d6-7422-57f4-945c-12146fc4f508")
+  )
+  (wire
+    (pts
+      (xy 91.44 68.58)
+      (xy 96.52 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "89eaa36e-81fe-528b-a8ee-a5b57bf47086")
+  )
+  (label "USB_DP"
+    (at 96.52 68.58 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "fea46362-01a6-5b71-a64c-bb73d8332308")
+  )
+  (wire
+    (pts
+      (xy 91.44 63.5)
+      (xy 96.52 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "072fe0ef-a966-556b-a36b-b24e607b4abf")
+  )
+  (label "USB_DM"
+    (at 96.52 63.5 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "c8ad6d88-5dd1-53ff-8f3e-0697ca2be213")
+  )
+  (no_connect
+    (at 91.44 78.74)
+    (uuid "9ffeb04f-5583-5205-8de8-ddff9540ec80")
+  )
+  (wire
+    (pts
+      (xy 91.44 58.42)
+      (xy 96.52 58.42)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "8cc876be-647d-519d-9d06-433fa506293b")
+  )
+  (label "CC2"
+    (at 96.52 58.42 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "e9c48f37-884d-5881-ac94-d31951d749fa")
+  )
+  (wire
+    (pts
+      (xy 91.44 71.12)
+      (xy 96.52 71.12)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "8f0774c7-7198-56d6-bd50-4bcb6361603c")
+  )
+  (label "USB_DP"
+    (at 96.52 71.12 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "8a28c705-ca54-5928-9bcf-500bd2cfdedc")
+  )
+  (wire
+    (pts
+      (xy 91.44 66.04)
+      (xy 96.52 66.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d8c3cdda-496e-502f-b016-e43c5d7797b2")
+  )
+  (label "USB_DM"
+    (at 96.52 66.04 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "b3916f0b-2d43-59c1-a8b3-2b54d1645554")
+  )
+  (no_connect
+    (at 91.44 81.28)
+    (uuid "a4ace680-c508-5719-b715-e14146964ff7")
+  )
+  (wire
+    (pts
+      (xy 68.58 88.9)
+      (xy 68.58 93.98)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "27efce47-2e18-59e7-b366-9f365f014911")
+  )
+  (label "GND"
+    (at 68.58 93.98 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "027ff0b5-ff70-55fb-bd14-0a4c6bffcbff")
+  )
+  (symbol
+    (lib_id "AIKEY:USB")
+    (at 76.2 66.04 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5c24ab63-a959-55da-994a-a203f061b0ca")
+    (property "Reference" "J1"
+      (at 76.2 43.815000000000005 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "USB4105-GF-A"
+      (at 76.2 46.355000000000004 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal_GroundCornerDFM"
+      (at 80.01 66.04 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://gct.co/connector/usb4105"
+      (at 80.01 66.04 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+      (at 76.2 66.04 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "USB4105-GF-A"
+      (at 76.2 66.04 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "A1"
+      (uuid "ef61d6cb-d30d-5ded-8ee2-5c4de5665357")
+    )
+    (pin "A4"
+      (uuid "6136d164-e0a8-5f1f-bade-8192e879ba88")
+    )
+    (pin "A5"
+      (uuid "909fe68c-facb-59ec-8b21-f052145a9ed6")
+    )
+    (pin "A6"
+      (uuid "1f153360-ef9c-5ac3-8d89-616f81a445b1")
+    )
+    (pin "A7"
+      (uuid "e40e4ef2-b56a-5e2e-9ece-ce6f54a9f41f")
+    )
+    (pin "A8"
+      (uuid "527da053-dcd0-5749-a54e-773339d9bb76")
+    )
+    (pin "A9"
+      (uuid "76e6d508-9633-5ef3-ace1-a081ef218a23")
+    )
+    (pin "A12"
+      (uuid "9102ab49-a55f-509d-9e98-5c3c6a2e6a0a")
+    )
+    (pin "B1"
+      (uuid "d0c11277-f41f-599d-9e03-dc987b555ec8")
+    )
+    (pin "B4"
+      (uuid "989c3e5c-6670-5c6f-8405-e22bd5e3875b")
+    )
+    (pin "B5"
+      (uuid "5b99d57b-c848-5e9c-8d6d-ed2f65dc3285")
+    )
+    (pin "B6"
+      (uuid "4cfae01c-6d90-584a-a7a6-5fecbc70456c")
+    )
+    (pin "B7"
+      (uuid "88b31941-3a4e-5587-94a1-268ee84fde3c")
+    )
+    (pin "B8"
+      (uuid "c259a1ff-9c76-5087-a9ec-08d6d674d6f5")
+    )
+    (pin "B9"
+      (uuid "a423e279-8fc1-5f75-95e7-4b39e946c7b2")
+    )
+    (pin "B12"
+      (uuid "16c30ae9-dd54-5311-85af-8401ebbad513")
+    )
+    (pin "SH"
+      (uuid "fd8a7a58-21ab-5ca5-87f0-7fdd0374b3d7")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "J1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 124.46 52.07)
+      (xy 124.46 46.99)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "148ad68c-246d-54b4-9f3e-be138849ecd2")
+  )
+  (label "CC1"
+    (at 124.46 46.99 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "400cfbfd-a07e-52a6-b2e2-17b03cb13886")
+  )
+  (wire
+    (pts
+      (xy 124.46 59.69)
+      (xy 124.46 64.77)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2711c4fe-43a0-5b82-b541-ac8e103d16ec")
+  )
+  (label "GND"
+    (at 124.46 64.77 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "3efe3194-752e-5569-92ba-f568cb6c747f")
+  )
+  (symbol
+    (lib_id "AIKEY:R")
+    (at 124.46 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "af32c6b9-7290-515c-a429-35e4c5d6579b")
+    (property "Reference" "R1"
+      (at 126.49199999999999 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "5.1k 1%"
+      (at 124.46 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:R_0402_1005Metric"
+      (at 122.68199999999999 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 124.46 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 124.46 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0402FR-075K1L"
+      (at 124.46 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "f06acdd3-3450-5720-8017-f45aad4ac369")
+    )
+    (pin "2"
+      (uuid "3a07bb28-fab9-588b-a06e-2e9e2e0b8147")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 149.86 52.07)
+      (xy 149.86 46.99)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "41275c28-0261-5b59-8379-68ecbf90c58c")
+  )
+  (label "CC2"
+    (at 149.86 46.99 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "63a95b0d-b4eb-5391-891a-5bd8ff2538a2")
+  )
+  (wire
+    (pts
+      (xy 149.86 59.69)
+      (xy 149.86 64.77)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b87eaddd-89d0-5e92-aef8-f81d7b6eb437")
+  )
+  (label "GND"
+    (at 149.86 64.77 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "e1ae41ee-aae6-5866-ab25-404f0f05d4f8")
+  )
+  (symbol
+    (lib_id "AIKEY:R")
+    (at 149.86 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f908e199-9aee-5c36-904a-edb9f2acb727")
+    (property "Reference" "R2"
+      (at 151.89200000000002 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "5.1k 1%"
+      (at 149.86 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:R_0402_1005Metric"
+      (at 148.08200000000002 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 149.86 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 149.86 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0402FR-075K1L"
+      (at 149.86 55.88 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "941a3d56-0ccc-532d-8746-8ad69a8cd68f")
+    )
+    (pin "2"
+      (uuid "20de17c2-4941-5c92-b7bd-f9f7fd49d9b3")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "R2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 182.88 66.04)
+      (xy 177.8 66.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7b2e1a68-ebd4-5ff0-9a92-bea2c3a12de0")
+  )
+  (label "USB_DP"
+    (at 177.8 66.04 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify right bottom)
+    )
+    (uuid "63c9eddd-9557-55eb-916d-3b3783b6ecd0")
+  )
+  (wire
+    (pts
+      (xy 203.2 66.04)
+      (xy 208.28 66.04)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "16f72e07-78b7-5075-a360-aa617c77a31b")
+  )
+  (label "USB_DM"
+    (at 208.28 66.04 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "52f4e3f4-c3cc-512b-b59d-651997125bd4")
+  )
+  (wire
+    (pts
+      (xy 193.04 76.2)
+      (xy 193.04 81.28)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f53f0011-33af-5636-9a59-65d6f8f64ce8")
+  )
+  (label "GND"
+    (at 193.04 81.28 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "4e9e70a4-5652-5894-ace6-2e89df7190b1")
+  )
+  (symbol
+    (lib_id "AIKEY:ESD")
+    (at 193.04 66.04 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8eb66a44-294e-5c8e-8050-83666954e198")
+    (property "Reference" "U1"
+      (at 193.04 59.690000000000005 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "TPD2EUSB30DRTR"
+      (at 200.66 73.66000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:Texas_DRT-3"
+      (at 173.98999999999998 73.66000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf"
+      (at 193.04 66.04 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "2-Channel ESD Protection for Super-Speed USB 3.0 Interface, DRT-3"
+      (at 193.04 66.04 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "TPD2EUSB30DRTR"
+      (at 193.04 66.04 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "b9f8dc1c-5088-5409-99c7-610f8ab2baba")
+    )
+    (pin "2"
+      (uuid "e1282f9e-61da-5cd7-8fb9-719b27b6edeb")
+    )
+    (pin "3"
+      (uuid "43940b8e-e704-5c4d-9587-ab9f7e519c03")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "U1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 55.88 109.22)
+      (xy 55.88 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2f969e87-027b-5bf7-8c9f-e4b2b4ea59ab")
+  )
+  (label "VBUS"
+    (at 55.88 114.3 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "8804e52f-baa5-5a45-ad8f-8641beb79e6d")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 55.88 109.22 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "d08ce140-7f2f-5983-8848-390a207ba5c8")
+    (property "Reference" "TP1"
+      (at 55.88 102.362 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "VBUS"
+      (at 55.88 104.14 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 60.96 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 60.96 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 55.88 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 55.88 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "fd1cdad7-27d6-5508-8c41-7b6be4537dfc")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "TP1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 96.52 109.22)
+      (xy 96.52 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "01ca673f-8dc3-55ee-bb22-82a8abd1886a")
+  )
+  (label "GND"
+    (at 96.52 114.3 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "09321099-88dd-5419-b73f-8b412d5fcb9c")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 96.52000000000001 109.22 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "e676b6c8-4abb-5aa4-a23b-86b903e58ed6")
+    (property "Reference" "TP2"
+      (at 96.52000000000001 102.362 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "GND"
+      (at 96.52000000000001 104.14 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 101.60000000000001 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 101.60000000000001 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 96.52000000000001 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 96.52000000000001 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "296506b7-00ed-5260-a045-8d7507a0f143")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "TP2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 137.16 109.22)
+      (xy 137.16 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f05486f2-9ca4-53fb-9ff4-3f7980304a0c")
+  )
+  (label "USB_DP"
+    (at 137.16 114.3 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "e549e33a-2b71-5e8d-af30-4485eca37cb0")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 137.16 109.22 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "e95c198b-1b28-56a6-a388-98f8313bd8bd")
+    (property "Reference" "TP3"
+      (at 137.16 102.362 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "USB_DP"
+      (at 137.16 104.14 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 142.24 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 142.24 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 137.16 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 137.16 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "c57d1d02-9597-594c-a221-953dd3c836e0")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "TP3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 177.8 109.22)
+      (xy 177.8 114.3)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "374e3524-b24f-5d20-9aae-071e0456d5e1")
+  )
+  (label "USB_DM"
+    (at 177.8 114.3 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "7afa5995-9d93-56e5-b8ea-90e4b1984360")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 177.8 109.22 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "498868a2-c039-5be1-ab1f-157cb64ab99d")
+    (property "Reference" "TP4"
+      (at 177.8 102.362 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "USB_DM"
+      (at 177.8 104.14 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 182.88000000000002 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 182.88000000000002 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 177.8 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 177.8 109.22 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "f98398a5-76fd-570e-8878-6418de11cd72")
+    )
+    (instances
+      (project "aikey_usb"
+        (path "/09bf976e-1c7e-576a-ab48-9a456f3234af"
+          (reference "TP4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (text "USB 2.0 full speed, 12 Mbit/s. USB-C sink, CC1/CC2 each 5.1k.\nVBUS/GND/DP/DM solder terminals to mainboard.\nShield directly grounded. SBU1/SBU2 not connected.\nPaired 90-ohm USB cable <= 100 mm; strain relief required.\nNo USB PD, video Alt Mode, or USB 3.x support."
+    (at 50.8 137.16 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "30d2ae37-c9d8-5165-9fd2-3b920b89e9cd")
+  )
+)

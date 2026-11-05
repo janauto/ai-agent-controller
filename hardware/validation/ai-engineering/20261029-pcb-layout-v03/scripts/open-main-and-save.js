@@ -1,0 +1,1 @@
+await eda.dmt_EditorControl.openDocument('0133d0f8cb5cbe71');const active=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(active.uuid!=='0133d0f8cb5cbe71'||active.parentProjectUuid!=='fcdb968b44ed42aea16e526ed94a0932')throw Error('Wrong main');await eda.pcb_Document.save();return {active};

@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.parentProjectUuid!=='584e735356994bad95ca9e4e224750d0')throw Error('wrong');return {id,devices:await eda.lib_Device.searchByProperties({supplierId:'C5656610'},undefined,undefined,undefined,5,1),fp:await eda.lib_Footprint.getDocumentSource('e1e99c4bf48ac88e','584e735356994bad95ca9e4e224750d0')};

@@ -1,0 +1,1 @@
+if((await eda.dmt_Project.getCurrentProjectInfo()).uuid!=='4300396265414fefbdf471330479f17a')throw Error('wrong project');await eda.dmt_Project.openProject('584e735356994bad95ca9e4e224750d0');return{opened:'584e735356994bad95ca9e4e224750d0'};

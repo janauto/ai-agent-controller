@@ -1,0 +1,18 @@
+{
+  "input": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/r5-trial-recovered-placement-readback.json",
+  "units": "mm",
+  "unsupported": [],
+  "body_overlap": [],
+  "copper_clearance": [],
+  "pad_outside_main": [],
+  "edge_clearance": [],
+  "mount_keepout": [],
+  "key_board_fit": [],
+  "external_key_boards_requiring_separate_acceptance": [
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4"
+  ],
+  "pass": true
+}

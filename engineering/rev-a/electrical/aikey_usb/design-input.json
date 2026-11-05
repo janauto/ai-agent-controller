@@ -1,0 +1,198 @@
+{
+  "title": "AI KEY USB-C full-speed interface",
+  "size_mm": [
+    16,
+    13
+  ],
+  "parts": [
+    {
+      "ref": "J1",
+      "symbol": "USB",
+      "value": "USB4105-GF-A",
+      "nets": {
+        "A8": null,
+        "B8": null,
+        "A1": "GND",
+        "B1": "GND",
+        "A4": "VBUS",
+        "B4": "VBUS",
+        "A6": "USB_DP",
+        "B6": "USB_DP",
+        "A7": "USB_DM",
+        "B7": "USB_DM",
+        "A9": "VBUS",
+        "B9": "VBUS",
+        "A12": "GND",
+        "B12": "GND",
+        "A5": "CC1",
+        "B5": "CC2",
+        "SH": "GND"
+      },
+      "sch": [
+        76.2,
+        66.04
+      ],
+      "pcb": [
+        58.0,
+        52.6
+      ],
+      "angle": 180,
+      "back": false,
+      "mpn": "USB4105-GF-A",
+      "datasheet": "https://gct.co/connector/usb4105",
+      "bom": true
+    },
+    {
+      "ref": "R1",
+      "symbol": "R",
+      "value": "5.1k 1%",
+      "nets": {
+        "1": "CC1",
+        "2": "GND"
+      },
+      "sch": [
+        124.46,
+        55.88
+      ],
+      "pcb": [
+        61.4,
+        58.6
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "RC0402FR-075K1L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "R2",
+      "symbol": "R",
+      "value": "5.1k 1%",
+      "nets": {
+        "1": "CC2",
+        "2": "GND"
+      },
+      "sch": [
+        149.86,
+        55.88
+      ],
+      "pcb": [
+        54.4,
+        58.6
+      ],
+      "angle": 180,
+      "back": false,
+      "mpn": "RC0402FR-075K1L",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "U1",
+      "symbol": "ESD",
+      "value": "TPD2EUSB30DRTR",
+      "nets": {
+        "1": "USB_DP",
+        "2": "USB_DM",
+        "3": "GND"
+      },
+      "sch": [
+        193.04,
+        66.04
+      ],
+      "pcb": [
+        58.0,
+        59.4
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "TPD2EUSB30DRTR",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "TP1",
+      "symbol": "TP",
+      "value": "VBUS",
+      "nets": {
+        "1": "VBUS"
+      },
+      "sch": [
+        55.88,
+        109.22
+      ],
+      "pcb": [
+        52.5,
+        61.1
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP2",
+      "symbol": "TP",
+      "value": "GND",
+      "nets": {
+        "1": "GND"
+      },
+      "sch": [
+        96.52000000000001,
+        109.22
+      ],
+      "pcb": [
+        55.0,
+        61.1
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP3",
+      "symbol": "TP",
+      "value": "USB_DP",
+      "nets": {
+        "1": "USB_DP"
+      },
+      "sch": [
+        137.16,
+        109.22
+      ],
+      "pcb": [
+        57.5,
+        61.1
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "TP4",
+      "symbol": "TP",
+      "value": "USB_DM",
+      "nets": {
+        "1": "USB_DM"
+      },
+      "sch": [
+        177.8,
+        109.22
+      ],
+      "pcb": [
+        60.0,
+        61.1
+      ],
+      "angle": 0,
+      "back": false,
+      "mpn": "",
+      "datasheet": null,
+      "bom": false
+    }
+  ],
+  "status": "routing and ERC/DRC must be checked separately"
+}

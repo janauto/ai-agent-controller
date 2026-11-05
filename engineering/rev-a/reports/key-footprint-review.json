@@ -1,0 +1,45 @@
+{
+  "status": "DATASHEET_LAND_AND_NOMINAL_HEIGHT_CHECK_PASS",
+  "source": "https://tech.alpsalpine.com/cms.media/product_catalog_ta_02_skqg_en_d003713f01.pdf",
+  "source_date": "2510",
+  "parts": [
+    "SKQGABE010",
+    "SKQGAFE010"
+  ],
+  "land_size_mm": [
+    1.8,
+    1.1
+  ],
+  "pad_centers_mm": [
+    [
+      -3.1,
+      -1.85
+    ],
+    [
+      3.1,
+      -1.85
+    ],
+    [
+      -3.1,
+      1.85
+    ],
+    [
+      3.1,
+      1.85
+    ]
+  ],
+  "circuit": "top row common, bottom row common; key joins rows when pushed",
+  "package_nominal_mm": [
+    5.2,
+    5.2,
+    1.5
+  ],
+  "height_tolerance_mm": [
+    -0.1,
+    0.25
+  ],
+  "actuator_diameter_mm": 2,
+  "native_model": "SW_SPST_SKQG_WithStem",
+  "corrected": "Previous WithoutStem model was 0.8 mm high; replaced with 1.5 mm WithStem, both boards rebuilt and ERC/DRC passed.",
+  "remaining": "Mechanical key stack must account for 1.4 to 1.75 mm package height and solder thickness; nominal CAD does not prove the physical actuation point."
+}

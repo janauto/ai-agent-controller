@@ -1,0 +1,136 @@
+{
+  "status": "FAIL",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN03.FCStd",
+  "parts": 50,
+  "invalid": [],
+  "collisions": [
+    {
+      "a": "PalmShell",
+      "b": "MicPCBAssembly",
+      "overlap_mm3": 0.012980832023712717
+    },
+    {
+      "a": "MicPCBAssembly",
+      "b": "TopCover",
+      "overlap_mm3": 0.0019304811516710162
+    }
+  ],
+  "keys": [
+    {
+      "key": "Voice",
+      "origin_mm": [
+        2.136930445119576e-13,
+        90.0,
+        14.199443070314771
+      ],
+      "rotation_xyzw": [
+        0.2942848116000226,
+        0.0,
+        -0.0,
+        0.9557177667395009
+      ],
+      "normal": [
+        0.0,
+        -0.5625064458554568,
+        0.8267928993230783
+      ],
+      "outline_mm": [
+        22,
+        15
+      ],
+      "inward_hard_stop_mm": 0.55,
+      "nominal_switch_gap_mm": 0.055,
+      "shim_nominal_mm": 0.3
+    },
+    {
+      "key": "Side",
+      "origin_mm": [
+        2.1155547987253526e-13,
+        40.0,
+        14.665161290322581
+      ],
+      "rotation_xyzw": [
+        -0.01094562534548882,
+        0.0,
+        0.0,
+        0.9999400948485845
+      ],
+      "normal": [
+        0.0,
+        0.02188993929229032,
+        0.9997603865715924
+      ],
+      "outline_mm": [
+        8.5,
+        21
+      ],
+      "inward_hard_stop_mm": 0.55,
+      "nominal_switch_gap_mm": 0.055,
+      "shim_nominal_mm": 0.3
+    },
+    {
+      "key": "Left",
+      "origin_mm": [
+        -8.5,
+        109.7,
+        8.0
+      ],
+      "rotation_xyzw": [
+        -0.5898744156810901,
+        -0.2323577116340246,
+        -0.28343084347793635,
+        0.7195311143616221
+      ],
+      "normal": [
+        9.723887180926142e-17,
+        0.9805806756909203,
+        0.19611613513818407
+      ],
+      "outline_mm": [
+        24,
+        19
+      ],
+      "inward_hard_stop_mm": 0.55,
+      "nominal_switch_gap_mm": 0.055,
+      "shim_nominal_mm": 0.3
+    },
+    {
+      "key": "Right",
+      "origin_mm": [
+        8.5,
+        113.3,
+        -10.0
+      ],
+      "rotation_xyzw": [
+        -0.5898744156810901,
+        -0.2323577116340246,
+        -0.28343084347793635,
+        0.7195311143616221
+      ],
+      "normal": [
+        9.723887180926142e-17,
+        0.9805806756909203,
+        0.19611613513818407
+      ],
+      "outline_mm": [
+        20,
+        17
+      ],
+      "inward_hard_stop_mm": 0.55,
+      "nominal_switch_gap_mm": 0.055,
+      "shim_nominal_mm": 0.3
+    }
+  ],
+  "moving_objects": [
+    "VoiceKey",
+    "SideKey",
+    "LeftKey",
+    "RightKey"
+  ],
+  "remaining": [
+    "carrier attachment to shells",
+    "all-key movement against complete assembly",
+    "tolerance selection with measured switches",
+    "other module mounts, fasteners, seams, antenna, wiring, acoustic duct and optical path"
+  ]
+}

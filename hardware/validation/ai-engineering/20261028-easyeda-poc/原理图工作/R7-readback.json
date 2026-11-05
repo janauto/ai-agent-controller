@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "737b7a9e-8a4a-4f5a-b850-678c6ad01207",
+  "result": {
+    "id": "6ffe727dbbc4f312",
+    "ref": "R7",
+    "part": "0603WAF5101T5E",
+    "c": "C23186",
+    "pins": [
+      {
+        "number": "2",
+        "name": "2",
+        "x": 370,
+        "y": 1200,
+        "type": "IN"
+      },
+      {
+        "number": "1",
+        "name": "1",
+        "x": 330,
+        "y": 1200,
+        "type": "IN"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793199930040
+}

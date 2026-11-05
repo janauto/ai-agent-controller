@@ -1,0 +1,45 @@
+{
+  "status": "OPEN_DIGITAL_DESIGN_FINDINGS",
+  "source": "2026-10-05 native CAD and primary datasheet review",
+  "items": [
+    {
+      "id": "USB_MATING",
+      "finding": "Manufacturer1.85mm minimum mated shoulder gap leaves0.925mm nominal clearance. Native full approach gauge, plus0.15mm per-side margin, has no case intersection.",
+      "status": "NOMINAL_CASE_CLEARANCE_PASS",
+      "evidence": "reports/usb-mating-design05.json"
+    },
+    {
+      "id": "USB_LAYOUT",
+      "finding": "Main six-layer and USB daughter four-layer stackups saved with unchanged total thickness. Native DRC/parity/unrouted all zero. Main 3D path skew <0.001 mm; USB-C A/B contact-row skew -0.351/+0.357 mm. Controlled-impedance material, finite ground edges, fork stubs, vias and harness still require complete-channel review.",
+      "source": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html",
+      "status": "ROUTING_GEOMETRY_PASS_CHANNEL_SI_PENDING",
+      "evidence": [
+        "reports/usb-main-acceptance.json",
+        "reports/usb-daughter-acceptance.json",
+        "reports/usb-impedance-calculation.json"
+      ]
+    },
+    {
+      "id": "IMU_LAND",
+      "finding": "DS13510 Rev4 and TN0018 Rev8 verified; .575x.35 lands, .05mask expansion,80% paste. Added under-body keepouts.17 native keepout violations found and affected copper removed for rerouting.",
+      "sources": [
+        "https://www.st.com/resource/en/datasheet/lsm6dsv16x.pdf",
+        "https://www.st.com/resource/en/technical_note/CD00134799.pdf"
+      ],
+      "status": "MANUFACTURER_LAND_NET_ERC_DRC_PASS",
+      "evidence": "reports/sensor-land-acceptance.json"
+    },
+    {
+      "id": "MAX_LAND",
+      "finding": "Official ADI90-0065 RevE visually reviewed. Updated .70x.30 lands on1.98mm row pitch and .80x1.38 exposed pad.",
+      "status": "MANUFACTURER_LAND_NET_ERC_DRC_PASS",
+      "evidence": "reports/sensor-land-acceptance.json"
+    },
+    {
+      "id": "MECHANICAL_04",
+      "finding": "DESIGN12: 72 valid assembly parts; 275 static candidate pairs and four continuous key sweeps pass. Mainboard, USB daughter and battery keeper included; all newly added battery parts contained within outer enclosure. DESIGN11 static pass retained as evidence, but rejected for exterior protrusion.",
+      "status": "DESIGN12_NOMINAL_PASS_OTHER_RETENTION_PENDING",
+      "evidence": "reports/mechanical-design12-validation.json"
+    }
+  ]
+}

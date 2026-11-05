@@ -1,0 +1,215 @@
+{
+  "rows": [
+    {
+      "ref": "U4",
+      "supplier": "C910544",
+      "manufacturer_part": "MAX98357AETE+T",
+      "current_footprint": {
+        "uuid": "1ffe26dbb9a179e5",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_MAX98357A_T1633_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "U5",
+      "supplier": "C3682423",
+      "manufacturer_part": "BQ25180YBGR",
+      "current_footprint": {
+        "uuid": "dcaef99926b915ab",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_BQ25180_YBG_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "U6",
+      "supplier": "C527464",
+      "manufacturer_part": "DRV2605LDGSR",
+      "current_footprint": {
+        "uuid": "8a56f9ba59db6df1",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_DRV2605L_DGS_R2"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "D1",
+      "supplier": "C1977303",
+      "manufacturer_part": "SMF6.0A-T13",
+      "current_footprint": {
+        "uuid": "145883715a3a5ce3",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SMF6_SOD123FL_LITTELFUSE_R8A"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": false,
+      "manufacturer_same": null,
+      "supplier_package_same": null,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "U8",
+      "supplier": "C28060",
+      "manufacturer_part": "TPS63001DRCR",
+      "current_footprint": {
+        "uuid": "585aaa85e41104e5",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_TPS63001_DRC_R2"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "SW1",
+      "supplier": "C115351",
+      "manufacturer_part": "SKQGABE010",
+      "current_footprint": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "SW2",
+      "supplier": "C115351",
+      "manufacturer_part": "SKQGABE010",
+      "current_footprint": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "SW5",
+      "supplier": "C115351",
+      "manufacturer_part": "SKQGABE010",
+      "current_footprint": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "SW6",
+      "supplier": "C115351",
+      "manufacturer_part": "SKQGABE010",
+      "current_footprint": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "SW7",
+      "supplier": "C115351",
+      "manufacturer_part": "SKQGABE010",
+      "current_footprint": {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "SW3",
+      "supplier": "C202424",
+      "manufacturer_part": "SKQGAFE010",
+      "current_footprint": {
+        "uuid": "00f8e6ff3db5d4dc",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQGAFE_RECOMMENDED_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "SW4",
+      "supplier": "C202424",
+      "manufacturer_part": "SKQGAFE010",
+      "current_footprint": {
+        "uuid": "00f8e6ff3db5d4dc",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQGAFE_RECOMMENDED_R1"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": null,
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    },
+    {
+      "ref": "U10",
+      "supplier": "C19653",
+      "manufacturer_part": "TPS3808G01DBVR",
+      "current_footprint": {
+        "uuid": "f64a6776405cfc8d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_R5_TPS3808_DBV6"
+      },
+      "name_expression": "={Manufacturer Part}",
+      "value": "TPS3808G01DBVR",
+      "canonical_comparison_available": true,
+      "manufacturer_same": true,
+      "supplier_package_same": true,
+      "canonical_source_caveat": "Original device dump includes earlier project-private U10, and predates D1 change; do not treat every row as current official catalogue."
+    }
+  ],
+  "scope": "read-only corroboration, not a proven implementation of ATTRMATCHCODE",
+  "native_warning_count": 13,
+  "no_native_mutation": true
+}

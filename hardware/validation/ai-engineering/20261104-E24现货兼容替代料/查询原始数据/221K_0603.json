@@ -1,0 +1,154 @@
+{
+  "components": [
+    {
+      "lcsc": 5371161,
+      "mfr": "AFH05-S12FIA-1H",
+      "package": "SMD,P=0.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 7999,
+      "price": 0.1022
+    },
+    {
+      "lcsc": 2847597,
+      "mfr": "62684-502100ALF",
+      "package": "SMD,P=0.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+85℃ 0.3mm 0.5mm 2mm 50P Gold Phosphor bronze Slide Lock Surface Mount, Right Angle Top Contact SMD,P=0.5mm,卧贴 FFC, FPC (Flat Flexible) Connector Assemblies ROHS",
+      "stock": 3995,
+      "price": 0.711
+    },
+    {
+      "lcsc": 5371160,
+      "mfr": "AFH05-S10FIA-1H",
+      "package": "SMD,P=0.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 3841,
+      "price": 0.1268
+    },
+    {
+      "lcsc": 2803345,
+      "mfr": "BSMD1206-110-13.2V",
+      "package": "1206",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 1.1A 1.4mm 1.9mm 100A 13.2V 2.2A 250mΩ 3.6mm 300ms 40mΩ 800mW 1206 Resettable Fuses ROHS",
+      "stock": 2814,
+      "price": 0.0585
+    },
+    {
+      "lcsc": 522930,
+      "mfr": "BK22005002",
+      "package": "插件",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+85℃ 0.8pF 100MΩ 1kA 1kV ±20% 插件 Glass Discharge Tubes ROHS",
+      "stock": 2299,
+      "price": 0.0998
+    },
+    {
+      "lcsc": 443999,
+      "mfr": "VNN3NV04PTR-E",
+      "package": "SOT-223-4",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+150℃ 100uA 250ns 250ns MOSFET Over Voltage Protection、Over Current Protection、Overtemperature protection (OTP) SOT-223-4 Gate Drivers ROHS",
+      "stock": 1168,
+      "price": 1.1356
+    },
+    {
+      "lcsc": 504946,
+      "mfr": "307001080",
+      "package": "P=2.54mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+100℃ 2 2.54mm 2.54mm 2x4P 4 Gray Locking Without Fins P=2.54mm Housings (Wire To Board / Wire To Wire ) ROHS",
+      "stock": 188,
+      "price": 0.5955
+    },
+    {
+      "lcsc": 379006,
+      "mfr": "S3B-ZR-SM2-TF(LF)(SN)",
+      "package": "SMD,P=1.5mm,卧贴",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+85℃ 1 1.5mm 1A 1x3P 3 3.7mm 3P 50V 6.5mm 6mm Brass Glass fiber reinforced PA46 Surface Mount, Right Angle Tin UL94V-0 White With post ZH SMD,P=1.5mm,卧贴 Wire To Board Connector ROHS",
+      "stock": 70,
+      "price": 0.2359
+    },
+    {
+      "lcsc": 22767336,
+      "mfr": "TM7711-DIP8",
+      "package": "DIP-8",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 49,
+      "price": 0.5846
+    },
+    {
+      "lcsc": 3211475,
+      "mfr": "SSRH24NVS-40059",
+      "package": "插件",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-25℃~+120℃ 100MΩ 2 2.4kV 250V 250V 4A 5.9mH@10kHz 55mΩ 插件 Common Mode Filters ROHS",
+      "stock": 47,
+      "price": 5.193
+    },
+    {
+      "lcsc": 3211033,
+      "mfr": "K857PE",
+      "package": "VDFN-6-EP",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+110℃ 1nA 20V 60° 690nm~1050nm 840nm VDFN-6-EP Photodiodes ROHS",
+      "stock": 39,
+      "price": 1.7522
+    },
+    {
+      "lcsc": 3210951,
+      "mfr": "VEMD6060X01",
+      "package": "SMD-3P,3.2x1.6mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-40℃~+110℃ 20V 215mW 30pA 380nm~1070nm 70° 820nm SMD-3P,3.2x1.6mm Photodiodes ROHS",
+      "stock": 21,
+      "price": 1.7327
+    },
+    {
+      "lcsc": 49424110,
+      "mfr": "EFRA025BK471M0812",
+      "package": "插件,D8xL12mm",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "-55℃~+105℃ 12mm 2000hrs@105℃ 25V 470uF 8mm ±20% 插件,D8xL12mm Polymer Aluminum Capacitors ROHS",
+      "stock": 14,
+      "price": 0.1942
+    },
+    {
+      "lcsc": 54443060,
+      "mfr": "SFP28 2339978-3 2X4YID",
+      "package": "插件",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "插件 Optical Module Connector ROHS",
+      "stock": 12,
+      "price": 18.9596
+    },
+    {
+      "lcsc": 21262695,
+      "mfr": "X0125WC2W1",
+      "package": "插件",
+      "is_basic": false,
+      "is_preferred": false,
+      "description": "",
+      "stock": 6,
+      "price": 3.2604
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "4e05a615-d5a5-406b-9256-7847eb0d281c",
+  "result": {
+    "id": "18f271941f4682b4",
+    "ref": "C7",
+    "part": "CL10A106KP8NNNC",
+    "c": "C19702",
+    "pins": [
+      {
+        "number": "1",
+        "name": "1",
+        "x": 280,
+        "y": 350,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "2",
+        "x": 320,
+        "y": 350,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197321002
+}

@@ -1,0 +1,113 @@
+{
+  "status": "geometry checks passed; mass integration diagnostic separately reported",
+  "units": "mm",
+  "native_reopened": true,
+  "native_objects": 81,
+  "editable_loft_sections": 29,
+  "parts_valid": 16,
+  "top_common_plane_measured_lateral_deg": -20.000000000000014,
+  "top_caps": {
+    "TOP_LEFT": {
+      "measured_lateral_tilt_deg": -20.00000000000001,
+      "normal": [
+        -0.3361353565893686,
+        0.9235243021096173,
+        0.18470486042192363
+      ],
+      "parallel_error": 0.0,
+      "shell_overlap_mm3": 0.0
+    },
+    "TOP_RIGHT": {
+      "measured_lateral_tilt_deg": -20.00000000000002,
+      "normal": [
+        -0.33613535658936883,
+        0.9235243021096172,
+        0.18470486042192374
+      ],
+      "parallel_error": 0.0,
+      "shell_overlap_mm3": 0.0
+    }
+  },
+  "pcb_measured_mm": [
+    24.0,
+    94.5,
+    1.2000000000000002
+  ],
+  "pcb_shell_overlap_mm3": 0.0,
+  "PCB_STEP_symmetric_difference_mm3": 0.0,
+  "appearance_STEP_solids": 11,
+  "appearance_bbox_delta_mm": 5.6132876125047915e-12,
+  "appearance_STEP_relative_volume_delta": 0.004982377440364604,
+  "strict_mass_check_1e-4_passed": false,
+  "mass_check_note": "Do not interpret boolean equivalence as exact numerical mass equality. R2 strict mass check failed and is retained in history.",
+  "individual_STEP_boolean_differences": {
+    "SIDE_V": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 5.943047244981709e-06
+    },
+    "SIDE_S_TRIM": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 0.00014345933753360938
+    },
+    "SIDE_S": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 3.21650396830252e-06
+    },
+    "TOP_LEFT": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 3.315727916597488e-12
+    },
+    "TOP_RIGHT": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 2.5111060377028082e-12
+    },
+    "ID_SHELL": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 0.004187529513593084
+    },
+    "PALM_PAD": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 0.00046722254859640544
+    },
+    "HAND_STRAP": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 2.3153308547661077e-11
+    },
+    "STRAP_LOWER": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 5.220978239808791e-16
+    },
+    "STRAP_UPPER": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 5.220978239808791e-16
+    },
+    "STATUS_LIGHT": {
+      "native_minus_step_mm3": 0.0,
+      "step_minus_native_mm3": 0.0,
+      "relative_mass_delta": 1.199191785725236e-07
+    }
+  },
+  "appearance_total_bbox_mm": [
+    57.5470618116197,
+    120.04442156310562,
+    48.02198201341672
+  ],
+  "NOT_VALIDATED": [
+    "populated final ECAD 3D",
+    "key travel/forces/guide/linkage",
+    "full minimum wall thickness",
+    "part splitting/fasteners/draft",
+    "RF/acoustic/USB plug envelope",
+    "physical thumb placement and ergonomics"
+  ]
+}

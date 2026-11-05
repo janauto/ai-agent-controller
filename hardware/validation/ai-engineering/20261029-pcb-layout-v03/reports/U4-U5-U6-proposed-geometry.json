@@ -1,0 +1,79 @@
+{
+  "input": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/u4-u5-u6-proposed-pcb.json",
+  "units": "mm",
+  "unsupported": [],
+  "body_overlap": [],
+  "copper_clearance": [
+    {
+      "a": "C11.1",
+      "b": "U5.D2",
+      "nets": [
+        "VBAT",
+        "GND"
+      ],
+      "distance_mm": 0.135
+    }
+  ],
+  "pad_outside_main": [],
+  "edge_clearance": [],
+  "mount_keepout": [],
+  "key_board_fit": [
+    {
+      "ref": "SW1",
+      "board_mm": [
+        9.0,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -3.99999835,
+        -2.3999990099999997,
+        3.99999835,
+        2.3999990099999997
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW2",
+      "board_mm": [
+        9.0,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -3.99999835,
+        -2.3999990099999997,
+        3.99999835,
+        2.3999990099999997
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW3",
+      "board_mm": [
+        9.0,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -3.99999835,
+        -2.3999990099999997,
+        3.99999835,
+        2.3999990099999997
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW4",
+      "board_mm": [
+        9,
+        9
+      ],
+      "copper_bbox_mm": [
+        -3.99999835,
+        -2.3999990099999997,
+        3.99999835,
+        2.3999990099999997
+      ],
+      "fits_without_edge_clearance": true
+    }
+  ],
+  "pass": false
+}

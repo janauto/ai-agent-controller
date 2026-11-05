@@ -1,0 +1,289 @@
+{
+  "title": "AI KEY complete system wiring / harness",
+  "size_mm": [
+    0,
+    0
+  ],
+  "parts": [
+    {
+      "ref": "MB1",
+      "symbol": "Mainboard_Terminals",
+      "value": "aikey_main",
+      "nets": {
+        "1": "VBUS",
+        "2": "GND",
+        "3": "USB_DP",
+        "4": "USB_DM",
+        "5": "VBAT",
+        "6": "BATT_NTC",
+        "7": "GND",
+        "8": "LRA_P",
+        "9": "LRA_N",
+        "10": "PWR_EN",
+        "11": "SYS",
+        "12": "KEY_L",
+        "13": "GND",
+        "14": "KEY_R",
+        "15": "GND",
+        "16": "KEY_VOICE",
+        "17": "GND",
+        "18": "KEY_SIDE",
+        "19": "GND",
+        "20": "MCU_EN",
+        "21": "GND",
+        "22": null,
+        "23": null,
+        "24": null,
+        "25": "MIC_VDD",
+        "26": "GND",
+        "27": "MIC_CLK",
+        "28": "PDM_DATA",
+        "29": null,
+        "30": null
+      },
+      "sch": [
+        142.24,
+        93.98
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_main",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "USB1",
+      "symbol": "USB_Daughterboard",
+      "value": "aikey_usb",
+      "nets": {
+        "1": "VBUS",
+        "2": "GND",
+        "3": "USB_DP",
+        "4": "USB_DM"
+      },
+      "sch": [
+        66.04,
+        40.64
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_usb",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "KL1",
+      "symbol": "Left_Key",
+      "value": "aikey_top_key",
+      "nets": {
+        "1": "KEY_L",
+        "2": "GND"
+      },
+      "sch": [
+        66.04,
+        81.28
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_top_key",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "KR1",
+      "symbol": "Right_Key",
+      "value": "aikey_top_key",
+      "nets": {
+        "1": "KEY_R",
+        "2": "GND"
+      },
+      "sch": [
+        66.04,
+        116.84
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_top_key",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "KV1",
+      "symbol": "Voice_Key",
+      "value": "aikey_back_key",
+      "nets": {
+        "1": "KEY_VOICE",
+        "2": "GND"
+      },
+      "sch": [
+        66.04,
+        152.4
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_back_key",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "KS1",
+      "symbol": "Side_Key",
+      "value": "aikey_back_key",
+      "nets": {
+        "1": "KEY_SIDE",
+        "2": "GND"
+      },
+      "sch": [
+        66.04,
+        187.96
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_back_key",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "RST1",
+      "symbol": "Reset_Key",
+      "value": "aikey_top_key",
+      "nets": {
+        "1": "MCU_EN",
+        "2": "GND"
+      },
+      "sch": [
+        66.04,
+        223.52
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_top_key",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "MIC1",
+      "symbol": "PDM_Microphone",
+      "value": "aikey_mic",
+      "nets": {
+        "1": "MIC_VDD",
+        "2": "MIC_CLK",
+        "3": "GND",
+        "4": "PDM_DATA"
+      },
+      "sch": [
+        246.38,
+        45.72
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_mic",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "PWR1",
+      "symbol": "Power_Enable_Board",
+      "value": "aikey_power",
+      "nets": {
+        "1": "SYS",
+        "2": "PWR_EN",
+        "3": "GND"
+      },
+      "sch": [
+        246.38,
+        93.98
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "aikey_power",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "BAT1",
+      "symbol": "Protected_1S_Pack",
+      "value": "Protected 1S 700mAh target; max30x43x7 mm; 10k NTC",
+      "nets": {
+        "1": "VBAT",
+        "2": "GND",
+        "3": "BATT_NTC"
+      },
+      "sch": [
+        246.38,
+        144.78
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "Protected 1S 700mAh target; max30x43x7 mm; 10k NTC",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "M1",
+      "symbol": "LRA",
+      "value": "Precision Microdrives C10-100",
+      "nets": {
+        "1": "LRA_P",
+        "2": "LRA_N"
+      },
+      "sch": [
+        246.38,
+        187.96
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "Precision Microdrives C10-100",
+      "datasheet": null,
+      "bom": true
+    },
+    {
+      "ref": "RF1",
+      "symbol": "Module_RF_Port",
+      "value": "ESP32-S3-WROOM-1U RF connector",
+      "nets": {
+        "1": "RF_50OHM"
+      },
+      "sch": [
+        142.24,
+        236.22
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "ESP32-S3-WROOM-1U RF connector",
+      "datasheet": null,
+      "bom": false
+    },
+    {
+      "ref": "ANT1",
+      "symbol": "Flexible_Antenna",
+      "value": "Taoglas FXP73.07.0100A",
+      "nets": {
+        "1": "RF_50OHM"
+      },
+      "sch": [
+        246.38,
+        236.22
+      ],
+      "pcb": null,
+      "angle": 0,
+      "back": false,
+      "mpn": "Taoglas FXP73.07.0100A",
+      "datasheet": null,
+      "bom": true
+    }
+  ],
+  "status": "routing and ERC/DRC must be checked separately"
+}

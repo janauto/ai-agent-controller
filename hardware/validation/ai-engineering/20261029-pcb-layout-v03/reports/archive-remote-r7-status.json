@@ -1,0 +1,18 @@
+{
+  "remote": "https://github.com/janauto/-.git",
+  "api_result": "HTTP404",
+  "fetch_exit_code": 128,
+  "fetch_error": "Repository not found",
+  "push_attempted": false,
+  "private_visibility_reverified": true,
+  "status": "pushed_and_verified",
+  "account": "janauto",
+  "global_active_account_unchanged": true,
+  "repository": {
+    "default_branch": "main",
+    "full_name": "janauto/-",
+    "private": true
+  },
+  "commit": "0322ef6085a8528b9f7eaf31f4b24051d14d00da",
+  "remote_head": "0322ef6085a8528b9f7eaf31f4b24051d14d00da"
+}

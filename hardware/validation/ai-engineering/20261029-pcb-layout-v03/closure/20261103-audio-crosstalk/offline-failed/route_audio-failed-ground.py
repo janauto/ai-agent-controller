@@ -1,0 +1,101 @@
+from pathlib import Path
+import json,math,heapq,time,uuid,sys
+import numpy as np
+from shapely.geometry import Point,LineString,Polygon,box
+from shapely.affinity import rotate,translate,scale
+from shapely.ops import unary_union
+from shapely import contains_xy,prepare
+C=Path('/tmp/pack-v03-e21-cache');r=json.loads((C/'geometry.json').read_text())['result'];rows=[list(map(json.loads,l.split('||',1))) for l in r['source'].split('|\n')if l.strip()]
+NETS={'I2S_WS','I2S_BCLK','MIC_DOUT','SPK_DIN'}; obs=[];special=[]
+def pathpoly(p):
+ if p[0]=='CIRCLE':return Point(p[1]*.0254,p[2]*.0254).buffer(p[3]*.0254)
+ a=[v*.0254 for v in p if isinstance(v,(int,float))];return Polygon(list(zip(a[::2],a[1::2])))
+for h,b in rows:
+ n=b.get('netName','');t=h['type']
+ if t in ['LINE','VIA'] and n in NETS:continue
+ if t=='LINE' and n=='GND':continue
+ if t=='LINE':obs.append((n,{b['layerId']},LineString([(b['startX']*.0254,b['startY']*.0254),(b['endX']*.0254,b['endY']*.0254)]).buffer(b['width']*.0254/2),h['id']))
+ if t=='VIA':obs.append((n,{1,2},Point(b['centerX']*.0254,b['centerY']*.0254).buffer(b['viaDiameter']*.0254/2),h['id']))
+ if t=='REGION' and 'TRACK'in b.get('prohibitType',[]):
+  for p in b['path']:special.append(({b['layerId']},pathpoly(p)))
+for ref,ps in r['pins'].items():
+ for p in ps:
+  a=p['pad'];w=a[1]*.0254 if a[0]!='POLYGON'else 0;hh=a[2]*.0254 if a[0]!='POLYGON'else 0
+  if a[0]=='POLYGON':g=pathpoly(a[1])
+  else:
+   g=box(-w/2,-hh/2,w/2,hh/2)
+   if a[0] in ['ELLIPSE','ROUND']:g=scale(Point(0,0).buffer(1),w/2,hh/2)
+   if a[0]=='OVAL':g=LineString([(-max(w-hh,0)/2,-max(hh-w,0)/2),(max(w-hh,0)/2,max(hh-w,0)/2)]).buffer(min(w,hh)/2)
+   g=translate(rotate(g,p['rotation'],origin=(0,0)),p['x']*.0254,p['y']*.0254)
+  obs.append((p['net'],{1,2}if p['layer']==12 else {p['layer']},g,ref+'.'+p['padNumber']))
+for xy in [(12,72.5),(5,14.5),(19,14.5)]:special.append(({1,2},Point(*xy).buffer(2.5)))
+# Clock/data copper stays out of USB corridor on both layers; target >=0.6 mm gap.
+for n,ls,g,i in obs:
+ if n.startswith('USB_D'):special.append(({1,2},g.buffer(.6)))
+# keep audio away from class-D outputs and switching node, across both faces
+for n,ls,g,i in obs:
+ if n in ['SPK_OUT_P','SPK_OUT_N','SW']:special.append(({1,2},g.buffer(.4).difference(Point(8.5,42).buffer(3))))
+S=.025; xs=np.arange(2.15,23.451,S);ys=np.arange(32,90.601,S);X,Y=np.meshgrid(xs,ys); H,W=X.shape;SZ=H*W
+new=[];width=.16
+
+def masks(net):
+ blocked=[];via=[]
+ for layer in [1,2]:
+  parts=[g.buffer(.1521+width/2+.002)for n,ls,g,i in obs if n!=net and layer in ls]
+  parts +=[g.buffer(width/2+.012)for ls,g in special if layer in ls]
+  vg=[g.buffer(.1521+.25+.002)for n,ls,g,i in obs if n!=net and layer in ls]+[g.buffer(.25+.005)for ls,g in special if layer in ls]
+  for q in new:
+   if q['net']==net:continue
+   g=LineString(q['points']).buffer(width/2)if q['type']=='line'else Point(q['points'][0]).buffer(.25)
+   if layer in q['layers']:parts.append(g.buffer(.35+width/2+.012));vg.append(g.buffer(.35+.25+.005))
+  u=unary_union(parts);v=unary_union(vg);prepare(u);prepare(v);blocked.append(contains_xy(u,X,Y));via.append(contains_xy(v,X,Y))
+ return np.array(blocked),np.logical_or(*via)
+
+def node(pt,layer):return ((layer-1)*H+round((pt[1]-ys[0])/S))*W+round((pt[0]-xs[0])/S)
+def decode(v):l,k=divmod(v,SZ);y,x=divmod(k,W);return l,y,x
+
+def route(net,a,b):
+ block,vm=masks(net);start=node(a,1);goal=node(b,1);gl,gy,gx=decode(goal)
+ for label,v in [('start',start),('goal',goal)]:
+  l,y,x=decode(v)
+  if block[l,y,x]:raise RuntimeError((net,label,'blocked',a,b))
+ dist=np.full(2*SZ,np.inf);prev=np.full(2*SZ,-1,dtype=np.int32);dist[start]=0
+ def heuristic(l,y,x):
+  dx=abs(x-gx);dy=abs(y-gy);return S*(max(dx,dy)+.41421356237*min(dx,dy))+(0 if l==gl else 2.5)
+ sl,sy,sx=decode(start);q=[(heuristic(sl,sy,sx),0,start)];count=0;tt=time.time()
+ while q:
+  _,cost,u=heapq.heappop(q)
+  if cost>dist[u]+1e-8:continue
+  if u==goal:break
+  l,y,x=decode(u);count+=1
+  for dy,dx in [(0,1),(1,1),(1,0),(1,-1),(0,-1),(-1,-1),(-1,0),(-1,1)]:
+   yy=y+dy;xx=x+dx
+   if not(0<=yy<H and 0<=xx<W) or block[l,yy,xx]:continue
+   if dy and dx and (block[l,y,xx]or block[l,yy,x]):continue
+   v=(l*H+yy)*W+xx;nc=cost+S*(1.41421356237 if dx and dy else 1)*(1 if l==0 else 1.025)
+   if nc<dist[v]-1e-8:dist[v]=nc;prev[v]=u;heapq.heappush(q,(nc+heuristic(l,yy,xx),nc,v))
+  if not vm[y,x] and not block[1-l,y,x]:
+   v=((1-l)*H+y)*W+x;nc=cost+2.5
+   if nc<dist[v]-1e-8:dist[v]=nc;prev[v]=u;heapq.heappush(q,(nc+heuristic(1-l,y,x),nc,v))
+ else:raise RuntimeError((net,'no route',count))
+ path=[];u=goal
+ while u!=-1:path.append(decode(u));u=prev[u]
+ path.reverse();segments=[];startpt=(float(xs[path[0][2]]),float(ys[path[0][1]]));layer=path[0][0]+1;pts=[tuple(a),startpt];lastdir=None
+ for p0,p1 in zip(path,path[1:]):
+  l,y,x=p1;xy=(float(xs[x]),float(ys[y]));di=(l-p0[0],y-p0[1],x-p0[2])
+  if di[0]:
+   pts.append(xy);segments.append({'type':'line','net':net,'layers':[layer],'points':pts});segments.append({'type':'via','net':net,'layers':[1,2],'points':[xy]});layer=l+1;pts=[xy];lastdir=None
+  else:
+   if lastdir is not None and di!=lastdir:pts.append((float(xs[p0[2]]),float(ys[p0[1]])))
+   lastdir=di
+ pts.extend([(float(xs[path[-1][2]]),float(ys[path[-1][1]])),tuple(b)]);segments.append({'type':'line','net':net,'layers':[layer],'points':pts})
+ for s in segments:
+  if s['type']=='line':s['points']=[p for i,p in enumerate(s['points']) if not i or math.dist(p,s['points'][i-1])>1e-6]
+  if s['type']=='via'or len(s['points'])>1:new.append(s)
+ print(net,'length',round(sum(LineString(s['points']).length for s in segments if s['type']=='line'and len(s['points'])>1),2),'vias',sum(s['type']=='via'for s in segments),'expanded',count,'sec',round(time.time()-tt,1),flush=True)
+ (C/'audio-plan.json').write_text(json.dumps(new,indent=2,default=int))
+
+def pad(ref,n):
+ p=next(p for p in r['pins'][ref]if p['padNumber']==str(n));return(p['x']*.0254,p['y']*.0254)
+if __name__=='__main__':
+ for net,a,b in [('I2S_WS',('U3',1),('U4',14)),('I2S_BCLK',('U3',4),('U4',16)),('SPK_DIN',('U1',7),('U4',1)),('I2S_WS',('U1',5),('U3',1)),('I2S_BCLK',('U1',4),('U3',4)),('MIC_DOUT',('U1',6),('U3',6)),('MIC_DOUT',('U3',6),('R3',1))]:route(net,pad(*a),pad(*b))

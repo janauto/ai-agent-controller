@@ -1,0 +1,9 @@
+{
+  "changed": 65,
+  "attribute_readback_pass": true,
+  "errors": [],
+  "saved": true,
+  "reopened_verification": "passed after browser process restarted and document reloaded",
+  "coordinate_serialization_tolerance_mil": 0.0001,
+  "geometry_proposal": "65 placed without conservative-envelope conflicts; actual Gerber not yet verified"
+}

@@ -1,0 +1,59 @@
+{
+  "status": "BATTERY_MOUNT_LOCAL_PASS_FULL_DELTA_CHECK_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN12.FCStd",
+  "sha256": "968588261b93f6a00a75d92f4aefaec2487c5264ab51b218107661899210e223",
+  "parts": 72,
+  "fastener_centres_mm": [
+    [
+      -16.7,
+      20.0
+    ],
+    [
+      16.7,
+      20.0
+    ]
+  ],
+  "post_section_mm": [
+    4.8,
+    6
+  ],
+  "minimum_nominal_nut_pocket_side_wall_mm": 0.675,
+  "pack_target_mm": [
+    30,
+    43,
+    7
+  ],
+  "new_parts_outside_enclosure_mm3": 0.0,
+  "upper_posts": "Clipped to existing interior cavity; finger-shell skin is preserved",
+  "under_pad_mm": 0.5,
+  "upper_pad_installed_mm": 0.8,
+  "local_checks": [
+    {
+      "a": "BatteryKeeper",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "BatteryKeeper",
+      "b": "USBPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "BatteryLowerPad",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "BatteryUpperPad",
+      "b": "BatteryPack",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "assembly": "Fit USB board first. Load two keeper nuts from the open tray interior; apply lower pad, place protected pack between existing axial stops, fit upper pad and keeper beam, tighten screws onto rigid posts. Close finger shell after wiring. Keeper is removable with the case open.",
+  "remaining": [
+    "Full native assembly and key sweeps",
+    "Protected pack supplier envelope, lead exit, swelling allowance",
+    "Foam specification/preload and printed-fit qualification",
+    "Wire harness routing"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "NOMINAL_STEP_SAVE_READBACK_PASS",
+  "source": "reports/nkk-ss-official-jp.pdf page640 (PDF6)",
+  "step": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/electrical/aikey_power/libraries/models/NKK_SS12SDP4.step",
+  "sha256": "5c9544a53947466cfd9e894f0fec146da8e814e067dc172326013e6df6865269",
+  "dimensions_mm": [
+    10.2,
+    4.0,
+    9.5
+  ],
+  "body_above_board_mm": 4.5,
+  "actuator_travel_mm": 2,
+  "pin_pitch_mm": 2.54,
+  "pin_hole_mm": 0.8,
+  "nominal_envelope_only": true
+}

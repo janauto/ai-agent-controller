@@ -1,0 +1,48 @@
+{
+  "against_existing": [
+    {
+      "new": "L5",
+      "net": "I2C_SDA",
+      "other": "6f8f60bf13737d97",
+      "other_net": "MCU_EN",
+      "other_kind": "line",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "L5",
+      "net": "I2C_SDA",
+      "other": "5b6165ad15f779c2",
+      "other_net": "MCU_EN",
+      "other_kind": "line",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "L6",
+      "net": "I2C_SDA",
+      "other": "5b6165ad15f779c2",
+      "other_net": "MCU_EN",
+      "other_kind": "line",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "L13",
+      "net": "IMU_INT",
+      "other": "5b6165ad15f779c2",
+      "other_net": "MCU_EN",
+      "other_kind": "line",
+      "gap_mm": 0.0
+    },
+    {
+      "new": "L14",
+      "net": "IMU_INT",
+      "other": "5b6165ad15f779c2",
+      "other_net": "MCU_EN",
+      "other_kind": "line",
+      "gap_mm": 0.0
+    }
+  ],
+  "among_new": [],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": false
+}

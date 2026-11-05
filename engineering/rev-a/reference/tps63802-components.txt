@@ -1,0 +1,108 @@
+                                                                                                                            TPS63802
+www.ti.com                                                                             SLVSEU9D – NOVEMBER 2018 – REVISED JANUARY 2021
+
+                                             Table 10-2. List of Recommended Inductors
+   INDUCTOR         SATURATION CURRENT
+                                                   DCR [mΩ]            PART NUMBER              MANUFACTURER(1) SIZE (LxWxH mm)
+   VALUE [µH]               [A]
+       0.47                      5.4                  7.6              XFL4015-471ME                 Coilcraft          4x4x2
+       0.47                      5.5                  26                 DFE201612E                    Toko           2.0 x 1.6 x 1.2
+
+(1)    See Third-party Products Disclaimer.
+
+10.2.2.3 Output Capacitor Selection
+For the output capacitor, it is recommended to use small ceramic capacitors placed as close as possible to the
+VOUT and PGND pins of the IC. The recommended nominal output capacitor value is a single 22 µF for all
+programmed output voltages ≤ 3.6 V. Above that voltage, 2x 22 µF capacitors are recommended.
+It is important that the effective capacitance is given according to the recommended value in Section 8.3. In
+general, consider DC bias effects resulting in less effective capacitance. The choice of the output capacitance is
+mainly a trade-off between size and transient behavior since higher capacitance reduces transient response
+overshoot and undershoot and increases transient response time. Table 10-3 lists possible output capacitors.
+There is no upper limit for the output capacitance value.
+                                          Table 10-3. List of Recommended Capacitors (1)
+   CAPACITOR                                                                                                                SIZE
+                       VOLTAGE RATING [V]             ESR [mΩ]              PART NUMBER             MANUFACTURER
+      [µF]                                                                                                                (METRIC)
+         22                       6.3                       10          GRM188R60J226MEA0                Murata          0603 (1608)
+         22                       6.3                       10          GRM187R61A226ME15                Murata          0603 (1608)
+         22                          10                     40          GRM188R61A226ME15                Murata          0603 (1608)
+         22                          10                     10           GRM187R60J226ME15               Murata          0603 (1608)
+         47                       6.3                       43           GRM188R60J476ME15               Murata          0603 (1608)
+         47                       6.3                       43           GRM219R60J476ME44               Murata          0805 (2012)
+
+(1)    See Third-party Products Disclaimer.
+
+10.2.2.4 Input Capacitor Selection
+A 10 µF input capacitor is recommended to improve line transient behavior of the regulator and EMI behavior of
+the total power supply circuit. An X5R or X7R ceramic capacitor placed as close as possible to the VIN and
+PGND pins of the IC is recommended. This capacitance can be increased without limit. If the input supply is
+located more than a few inches from the TPS63802 converter, additional bulk capacitance can be required in
+addition to the ceramic bypass capacitors. An electrolytic or tantalum capacitor with a value of 47 µF is a typical
+choice.
+                                          Table 10-4. List of Recommended Capacitors (1)
+  CAPACITOR                                                                                                                 SIZE
+                    VOLTAGE RATING [V]               ESR [mΩ]             PART NUMBER              MANUFACTURER
+     [µF]                                                                                                                 (METRIC)
+        10                     6.3                      10             GRM188R60J106ME84                Murata           0603 (1608)
+        10                      10                      40             GRM188R61A106ME69                Murata           0603 (1608)
+        22                     6.3                      10             GRM188R60J226MEA0                Murata           0603 (1608)
+
+
+10.2.2.5 Setting The Output Voltage
+The output voltage is set by an external resistor divider. The resistor divider must be connected between VOUT,
+FB, and GND. The feedback voltage is 500 mV nominal. The low-side resistor R2 (between FB and GND) must
+not exceed 100 kΩ. The high-side resistor (between FB and VOUT) R1 is calculated by Equation 3.
+
+                æV       ö
+      R1 = R2 × ç OUT - 1÷
+                è VFB    ø                                                                                                     (3)
+
+
+Copyright © 2021 Texas Instruments Incorporated                                                         Submit Document Feedback        19
+                                                      Product Folder Links: TPS63802
+TPS63802
+SLVSEU9D – NOVEMBER 2018 – REVISED JANUARY 2021                                                                               www.ti.com
+
+where
+•     VFB = 500 mV
+                                        Table 10-5. Resistor Selection for Typ. Voltages
+                    VO [V]                                             R1 [kΩ]                               R2 [kΩ]
+                      2.5                                               365                                      91
+                      3.3                                               511                                      91
+                      3.6                                               562                                      91
+                       5                                                806                                      91
+
+
+10.2.3 Application Curves
+                             Table 10-6. Components for Application Characteristic Curves (1)
+ REFERENCE                     DESCRIPTION                               PART NUMBER         MANUFACTURER        COMMENT
+                               TPS63802 2 A Buck-Boost Converter (2
+                                                                         TPS63802DLA         Texas Instruments
+                               mm x 3 mm QFN)
+                               0.47 µH, 4 mm x 4 mm x 1.5 mm, 5.4 A,
+ L1                                                                      XFL4015-471ME       Coilcraft
+                               7.6 mΩ
+                               10 µF, 0603, Ceramic Capacitor, ±20%,
+ C1                                                                      GRM188R60J106ME84   Murata
+                               6.3 V
+                               1x 22 µF, 0603, Ceramic Capacitor, ±20%,
+ C2                                                                     GRM188R60J226MEA0    Murata              VO ≤ 3.6 V
+                               6.3 V
+                               2x 22 µF, 0603, Ceramic Capacitor, ±20%,
+ C2                                                                     GRM188R60J226MEA0    Murata              VO > 3.6 V
+                               6.3 V
+ R1                            511 kΩ, 0603 Resistor, 1%, 100 mW         Standard            Standard            VO = 3.3 V
+ R1                            562 kΩ, 0603 Resistor, 1%, 100 mW         Standard            Standard            VO = 3.6 V
+ R1                            806 kΩ, 0603 Resistor, 1%, 100 mW         Standard            Standard            VO = 5 V
+ R2                            91 kΩ, 0603 Resistor, 1%, 100 mW          Standard            Standard
+ R3                            100 kΩ, 0603 Resistor, 1%, 100 mW         Standard            Standard
+
+(1)    See Third-party Products Disclaimer.
+
+
+
+
+20     Submit Document Feedback                                                                Copyright © 2021 Texas Instruments Incorporated
+
+                                                        Product Folder Links: TPS63802
+

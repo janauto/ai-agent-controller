@@ -1,0 +1,32 @@
+[
+  {
+    "image": "screenshots/00-修改前.png",
+    "caption": "修改前：USB 供电、电池接口和未使用引脚仍需处理",
+    "captured_mtime": 1793203756.3331988
+  },
+  {
+    "image": "screenshots/01-模块原理图DRC通过.png",
+    "caption": "模块原理图：严格 DRC 通过，0 错误 / 0 警告",
+    "captured_mtime": 1793205466.0138247
+  },
+  {
+    "image": "screenshots/02-原理图转板变更列表.png",
+    "caption": "原理图转 PCB：在官方变更列表应用器件与网络",
+    "captured_mtime": 1793205519.3980927
+  },
+  {
+    "image": "screenshots/03-56器件完成转板.png",
+    "caption": "转板完成：56 个器件；飞线尚未布线，不可下单",
+    "captured_mtime": 1793205674.8775697
+  },
+  {
+    "image": "screenshots/04-USB电池与升降压模块.png",
+    "caption": "电源模块复查：USB 保护、电池接口与升降压电源",
+    "captured_mtime": 1793205770.3512146
+  },
+  {
+    "image": "screenshots/05-稳压模块近景.png",
+    "caption": "升降压模块近景：核对反馈、滤波和旁路连接",
+    "captured_mtime": 1793205871.2565353
+  }
+]

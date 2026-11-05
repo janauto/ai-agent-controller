@@ -1,0 +1,24 @@
+{
+  "against_existing": [],
+  "among_new": [
+    {
+      "new": "L3",
+      "net": "VSYS",
+      "other": "L8",
+      "other_net": "VBAT",
+      "other_kind": "line",
+      "gap_mm": 0.127272
+    },
+    {
+      "new": "L4",
+      "net": "VSYS",
+      "other": "L8",
+      "other_net": "VBAT",
+      "other_kind": "line",
+      "gap_mm": 0.127272
+    }
+  ],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": false
+}

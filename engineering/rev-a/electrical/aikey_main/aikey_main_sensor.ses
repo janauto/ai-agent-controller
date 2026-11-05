@@ -1,0 +1,240 @@
+(session aikey_main_sensor
+  (base_design aikey_main_sensor)
+  (placement
+    (resolution um 10)
+    (component "AIKEY:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm"
+      (place U2 560000 -800000 front 0)
+    )
+    (component AIKEY:C_0603_1608Metric
+      (place C4 525000 -755000 front 90)
+      (place C7 675000 -795000 front 90)
+    )
+    (component AIKEY:Coilcraft_XFL4015
+      (place L1 711000 -830000 front 270)
+    )
+    (component AIKEY:R_0402_1005Metric
+      (place R9 530000 -800000 front 90)
+      (place R14 570000 -745000 front 90)
+      (place R11 548000 -766000 front 90)
+      (place R12 595000 -805000 front 90)
+      (place R25 590000 -755000 front 90)
+      (place R3 547000 -707000 back 90)
+      (place R4 558000 -707000 back 90)
+    )
+    (component "AIKEY:ESP32-S3-WROOM-1U_ThermalVia03"
+      (place U1 620000 -610000 front 0)
+    )
+    (component AIKEY:TestPoint_Pad_D1.0mm
+      (place TP4 580000 -905000 front 0)
+      (place TP3 560000 -905000 front 0)
+    )
+    (component AIKEY:C_0402_1005Metric
+      (place C9 590000 -725000 front 0)
+    )
+    (component AIKEY:C_0603_1608Metric::1
+      (place C6 555000 -835000 front 0)
+      (place C5 595000 -780000 front 0)
+    )
+    (component AIKEY:R_0402_1005Metric::1
+      (place R18 640000 -845000 front 270)
+      (place R17 640000 -823000 front 270)
+      (place R28 535000 -745000 back 270)
+    )
+    (component AIKEY:TI_DLA0010A_TPS63802
+      (place U3 670000 -830000 front 0)
+    )
+    (component "AIKEY:ADI_MAX17048_90-0065_RevE"
+      (place U6 550000 -870000 front 0)
+    )
+    (component AIKEY:C_0402_1005Metric::1
+      (place C10 650000 -745000 front 90)
+      (place C13 525000 -870000 front 90)
+    )
+    (component AIKEY:C_0603_1608Metric::2
+      (place C8 675000 -865000 front 270)
+    )
+    (component AIKEY:ST_LSM6DSV16X_TN0018
+      (place U4 620000 -745000 front 0)
+    )
+    (component "AIKEY:TSSOP-10_3x3mm_P0.5mm"
+      (place U5 675000 -720000 back 0)
+    )
+    (component AIKEY:TestPoint_Pad_D1.0mm::1
+      (place TP24 511000 -806000 back 0)
+      (place TP28 729000 -599000 back 0)
+      (place TP10 700000 -905000 back 0)
+      (place TP20 511000 -714000 back 0)
+      (place TP22 511000 -760000 back 0)
+      (place TP12 511000 -530000 back 0)
+      (place TP11 720000 -905000 back 0)
+      (place TP13 511000 -553000 back 0)
+      (place TP8 660000 -905000 back 0)
+      (place TP27 729000 -576000 back 0)
+      (place TP2 540000 -905000 back 0)
+      (place TP15 511000 -599000 back 0)
+      (place TP18 511000 -668000 back 0)
+      (place TP26 729000 -553000 back 0)
+      (place TP29 729000 -622000 back 0)
+      (place TP30 729000 -645000 back 0)
+      (place TP6 620000 -905000 back 0)
+      (place TP14 511000 -576000 back 0)
+      (place TP9 680000 -905000 back 0)
+      (place TP1 520000 -905000 back 0)
+      (place TP17 511000 -645000 back 0)
+      (place TP25 729000 -530000 back 0)
+      (place TP5 600000 -905000 back 0)
+      (place TP19 511000 -691000 back 0)
+      (place TP16 511000 -622000 back 0)
+      (place TP21 511000 -737000 back 0)
+      (place TP7 640000 -905000 back 0)
+      (place TP23 511000 -783000 back 0)
+    )
+    (component "AIKEY:SOT-363_SC-70-6"
+      (place U7 560000 -750000 back 0)
+    )
+    (component AIKEY:R_0402_1005Metric::2
+      (place R13 600000 -802000 back 0)
+      (place R16 590000 -855000 back 0)
+      (place R15 590000 -840000 back 0)
+      (place R33 675000 -532000 back 0)
+      (place R35 640000 -590000 back 0)
+      (place R29 560000 -730000 back 0)
+      (place R21 550000 -650000 back 0)
+      (place R22 580000 -650000 back 0)
+      (place R31 565000 -532000 back 0)
+      (place R2 560000 -625000 back 0)
+      (place R36 660000 -590000 back 0)
+      (place R32 650000 -521000 back 0)
+      (place R23 620000 -650000 back 0)
+      (place R6 680000 -620000 back 0)
+      (place R7 590000 -680000 back 0)
+      (place R20 700000 -880000 back 0)
+      (place R8 615000 -680000 back 0)
+      (place R24 650000 -650000 back 0)
+      (place R5 650000 -620000 back 0)
+      (place R30 620000 -805000 back 0)
+      (place R10 620000 -840000 back 0)
+      (place R27 665000 -750000 back 0)
+      (place R19 700000 -865000 back 0)
+      (place R26 580000 -870000 back 0)
+      (place R34 560000 -585000 back 0)
+      (place R1 560000 -610000 back 0)
+    )
+    (component "AIKEY:SOT-23"
+      (place Q1 565000 -557000 back 0)
+      (place Q2 610000 -557000 back 0)
+      (place Q3 655000 -557000 back 0)
+    )
+    (component AIKEY:C_0402_1005Metric::2
+      (place C3 530000 -540000 back 270)
+      (place C1 540000 -605000 back 270)
+      (place C15 590000 -750000 back 270)
+    )
+    (component AIKEY:C_0402_1005Metric::3
+      (place C11 660000 -695000 back 0)
+      (place C12 690000 -695000 back 0)
+      (place C16 630000 -765000 back 0)
+      (place C14 575000 -705000 back 0)
+    )
+    (component AIKEY:Kingbright_APTF1616LSEEZGKQBKC
+      (place D1 620000 -518000 back 0)
+    )
+    (component "AIKEY:SOT-353_SC-70-5"
+      (place U8 620000 -785000 back 0)
+    )
+    (component AIKEY:C_0603_1608Metric::3
+      (place C2 550000 -519000 back 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version 10.0.6)
+    )
+    (library_out 
+      (padstack "Via[0-5]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle In3.Cu 6000 0 0)
+        )
+        (shape
+          (circle In4.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-5]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle In3.Cu 6000 0 0)
+        )
+        (shape
+          (circle In4.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net /GND
+        (wire
+          (path F.Cu 1500
+            540125 -862312
+            540100 -862337
+            540100 -862500
+          )
+        )
+        (wire
+          (path F.Cu 1500
+            540125 -877500
+            540100 -877500
+          )
+        )
+        (wire
+          (path F.Cu 1500
+            559875 -872500
+            559900 -872500
+          )
+        )
+        (wire
+          (path F.Cu 1500
+            525000 -865200
+            526044 -864156
+            526044 -863868
+          )
+        )
+      )
+      (net /GAUGE_ALRT_N
+        (wire
+          (path F.Cu 1500
+            559900 -877525
+            559900 -877500
+          )
+        )
+      )
+    )
+  )
+)

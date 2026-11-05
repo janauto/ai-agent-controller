@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 键盘 · ESP32-S3 硬件选型工作台</title>
+<meta name="description" content="基于 ID-06 C 背键交互原型的 ESP32-S3 硬件选型、概念堆叠、GPIO 与续航预算。">
+<style>/*__STYLES__*/</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<aside class="rail">
+ <a class="brand" href="#overview"><span class="brand-mark">a<span>i</span></span><span>AI KEYBOARD<small>硬件选型工作台</small></span></a>
+ <div class="edition"><span class="dot"></span> ID-06 / C 背键布局<br><small>ESP32-S3 · ENGINEERING STUDY 02</small></div>
+ <nav aria-label="方案章节">
+  <a class="active" href="#overview"><span>01</span>产品与硬件</a>
+  <a href="#feedback"><span>＋</span>反馈与针孔复位</a>
+  <a href="#architecture"><span>02</span>功能与连接</a>
+  <a href="#selection"><span>03</span>器件清单</a>
+  <a href="#pinout"><span>04</span>接口分配</a>
+  <a href="#power"><span>05</span>供电与续航</a>
+  <a href="#validation"><span>06</span>样机验证</a>
+  <a href="#references"><span>07</span>依据与边界</a>
+ </nav>
+ <div class="rail-note"><span class="eyebrow">BUILD THE FIRST PROOF</span><p>先让点击、圈画、语音<br>在同一台样机上成立。</p><div class="rail-scale"><i></i><i></i><i></i><i></i><i></i></div><small>概念选型 → POC → EVT → DVT</small></div>
+ <div class="rail-footer">REV 02 <span>2026.09.08</span></div>
+</aside>
+<main id="main">
+ <header class="topbar"><span>DESIGN ENGINEERING <b>/</b> 单手 AI 输入控制器</span><div><span class="status-pill">选型建议 · 待样机验证</span><button class="text-button" id="print">打印 / PDF ↗</button></div></header>
+ <section id="overview" class="section overview">
+  <div class="hero-heading"><div><p class="eyebrow">01 / PRODUCT → HARDWARE</p><h1>把动作、声音，<br>接到一颗 <em>S3。</em></h1><p class="lead">沿用你的六视图与 C 背键原型，构建能点击、圈画和语音输入的单手硬件。</p></div><div class="hero-spec"><span>推荐主控</span><strong>ESP32-S3<br>WROOM-1U</strong><small>N16R8 / 16 MB Flash + 8 MB PSRAM</small><p>电脑 + 配套软件作为首版假设<br>USB 联调 → BLE / Wi-Fi 无线</p></div></div>
+  <div class="assumption"><span>已锁定</span>四个操作键 · 语音长按 / 双短按居中 · 无名指背键圈画<span class="separator"></span><span>设计目标</span>主壳 116 × 52 × 46 mm · 100–120 g</div>
+  <div class="workbench">
+   <div class="stage-column">
+    <div class="stage-toolbar"><div class="segmented" role="group" aria-label="模型显示模式"><button data-view="assembled" aria-pressed="false">外观</button><button class="active" data-view="xray" aria-pressed="true">内部透视</button><button data-view="exploded" aria-pressed="false">分层展开</button></div><button id="reference-open" class="text-button">对照六视图 ↗</button></div>
+    <div id="stage" aria-label="可旋转的硬件概念模型"><div class="stage-grid"></div><div class="stage-stamp"><span>HARDWARE STACK / CONCEPT</span><small>复用 ID-06 外形 · 内部器件为占位示意</small></div><div id="stage-loading">正在装配概念模型…</div><div id="hotspots"></div><div class="stage-axis">Y ↑ 高度<br>+Z 指腹操作面</div><div class="stage-hint">拖动旋转 · 滚轮缩放 · 点击编号查看器件</div><button id="view-reset" class="view-reset" title="回到初始视角" aria-label="回到初始视角">↺</button></div>
+    <div class="stage-caption"><span class="tiny-dot"></span><span>模块封装按资料；PCB、电池、排线为概念占位。天线在外侧单独展示，尚未完成装壳与干涉校核。</span><button id="view-bottom" class="text-button">底部孔位 ↗</button></div>
+   </div>
+   <aside class="inspector"><p class="eyebrow">COMPONENT INSPECTOR</p><div id="component-buttons" class="component-buttons"></div><div id="component-detail" aria-live="polite"></div></aside>
+  </div>
+  <div class="decision-strip"><article><span>01 / 算力放在合适位置</span><h3>S3 管输入，电脑管 AI</h3><p>设备采集与传输音频、动作；电脑做转写、屏幕标注与代码服务。8 MB PSRAM 用于缓冲，不代表能本地运行大模型。</p></article><article><span>02 / 光标先做相对控制</span><h3>六轴 IMU + 软件校准</h3><p>转动手柄控制相对光标；双击同时归中与重设参考姿态。平移不能直接变成可靠的空间位置。</p></article><article><span>03 / 电源需要完整路径</span><h3>PowerPath + 升降压</h3><p>兼顾 USB 工作、充电和低电量稳定性。保护电池包、NTC、接口保护与硬件关机一起纳入首板。</p></article></div>
+ </section>
+
+ <section id="feedback" class="section feedback-section">
+  <div class="section-heading"><div><p class="eyebrow">REV 02 / FEEL · SEE · RECOVER</p><h2>看得见回应，握得到确认。</h2></div><p>RGB 灯光、LRA 震动、隐藏针孔复位<br>三项纳入标准配置。</p></div>
+  <div class="feedback-workbench">
+   <div class="feedback-simulator" id="feedback-simulator" data-event="connected">
+    <div class="feedback-eyebrow"><span>反馈体验预览</span><span>行为模拟 / 非实物</span></div>
+    <div class="feedback-stage" aria-hidden="true"><div class="feedback-grip"><div class="feedback-lamp"></div><div class="feedback-key"></div><div class="feedback-key lower"></div><div class="motor-glyph"><i></i><span>LRA</span><i></i></div><div class="feedback-port"></div><div class="feedback-hole"></div></div><div class="feedback-callout top">顶台导光窗 <span>RGB / 低亮度</span></div><div class="feedback-callout bottom">下段承力架 <span>175 Hz LRA / 待装壳</span></div></div>
+    <div class="feedback-readout" aria-live="polite"><h3 id="feedback-title"></h3><div><span id="feedback-light"></span><span id="feedback-motor"></span></div><p id="feedback-note"></p></div>
+    <div class="feedback-buttons" id="feedback-buttons" role="group" aria-label="预览反馈场景"></div>
+    <label class="feedback-interlock"><input type="checkbox" id="feedback-busy">模拟仍在录音或圈画，检查禁振</label>
+   </div>
+   <div class="feedback-specs">
+    <article><span class="feedback-index">12 / LIGHT</span><h3>一颗 RGB，复用现有灯窗</h3><p>Kingbright APTF1616LSEEZGKQBKC，1.6 × 1.6 × 0.7 mm。加扩散导光件和遮光围挡，三路 PWM 驱动。</p><small>GPIO38 / 39 / 40 · 每色 1–2 mA 起始目标</small><button class="text-button" data-inspect="led">查看器件与光学限制 ↗</button></article>
+    <article><span class="feedback-index">05 / HAPTICS</span><h3>短促震动，动作结束再确认</h3><p>DRV2605L + C10-100 线性谐振马达，Ø10 × 3.7 mm。固定在承力架上，将震动传到握持面。</p><small>I²C 0x5A + GPIO17 EN · 录音 / 圈画期间禁振</small><button class="text-button" data-inspect="haptic">查看器件与安装限制 ↗</button></article>
+    <article><span class="feedback-index">14 / RESET</span><h3>底部偏侧，一枚卡针可触达</h3><p>小孔后方设置绝缘顶杆与轻触开关。直接复位 S3，固件卡死也能重启；保留配对及设置。</p><small>模块 EN 物理引脚 3 · 不增加普通 GPIO</small><button class="text-button" data-inspect="reset">查看针孔键选型 ↗</button></article>
+   </div>
+  </div>
+  <div class="reset-panel">
+   <div class="reset-drawing"><div class="section-subhead"><h3>针孔剖面建议</h3><span>示意 / 非比例工程图</span></div>
+    <svg viewBox="0 0 600 300" role="img" aria-label="卡针通过壳体小孔，推动绝缘顶杆和限位肩，触发有刚性支撑的复位开关。">
+     <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="8" stroke="#b5bfb0" stroke-width="2"/></pattern><marker id="arrowhead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8" fill="none" stroke="#9b7a51"/></marker></defs>
+     <path d="M188 60 H230 V130 H188 Z M188 170 H230 V245 H188 Z" fill="url(#hatch)" stroke="#879681"/>
+     <path d="M230 115 H327 V142 H316 V130 H247 V142 H230 Z M230 185 H327 V158 H316 V170 H247 V158 H230 Z" fill="#d5ded0" stroke="#839d7d"/>
+     <rect x="64" y="146" width="193" height="8" rx="4" fill="#8b9998"/>
+     <path d="M257 142 H298 V133 H308 V142 H351 V158 H308 V167 H298 V158 H257 Z" fill="#b99160" stroke="#896a47"/>
+     <rect x="354" y="122" width="45" height="56" rx="4" fill="#afbaae" stroke="#637c69"/><rect x="347" y="140" width="9" height="20" rx="3" fill="#637c69"/>
+     <rect x="400" y="104" width="9" height="92" fill="#47795b"/><rect x="410" y="122" width="24" height="56" fill="url(#hatch)" stroke="#879681"/>
+     <path d="M85 183 H151" stroke="#9b7a51" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+     <g fill="#4b6154" font-size="13" font-family="sans-serif"><text x="65" y="132">手机卡针</text><text x="156" y="42">底壳小孔</text><text x="255" y="79">绝缘导向 / 顶杆</text><text x="276" y="235">限位肩承受过压</text><text x="443" y="139">常开轻触开关</text><text x="443" y="164">PCB + 刚性支撑</text><text x="65" y="265" fill="#9b7a51">候选孔径 Ø1.2–1.5 mm · 触达深度 2–3 mm · 按实物卡针打样</text></g>
+     <g fill="none" stroke="#96a28f"><path d="M209 49 V60"/><path d="M298 86 V116"/><path d="M302 222 V171"/><path d="M438 133 H424"/></g>
+    </svg>
+    <p>小孔与 USB-C、挂绳孔、电源开关错开；内置导向使卡针只接触绝缘件。具体孔位、卡针长度、开关行程、壳厚和公差由结构样机确认。</p>
+   </div>
+   <div class="reset-circuit"><p class="eyebrow">RESET / EN NETWORK</p><h3>硬件直达 EN，重启不清配置。</h3><pre aria-label="EN 复位连接">3V3 ── 10 kΩ ──┬── EN（模块引脚 3）
+               ├── 1 μF ── GND
+               └── 常开复位键 ── GND</pre><p>10 kΩ + 1 μF 是官方建议起点，需按电源上升时间调整。EN 低电平保持至少 50 μs；机械按压通常远长于该值。</p><p><strong>EN ≠ GPIO3。</strong>按住时主控保持复位，不能同时运行“长按清除配置”逻辑。恢复出厂功能如需增加，应另做 GPIO / 外部计时和软件确认。</p><p>驱动 EN、麦克风电源使能与灯珠驱动默认下拉。重启后重新初始化外设；该键不切断整机电源，也不保证清除所有外设故障。</p><a href="https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html" target="_blank" rel="noopener noreferrer">Espressif 复位设计依据 ↗</a></div>
+  </div>
+  <div class="callout"><strong>本轮验证重点</strong><p>测试灯窗日夜亮度与握持遮挡、马达对 IMU / 录音的串扰、低电量 Wi-Fi + 振动时的电源跌落；针孔测试实际卡针触达、斜插和过压、ESD、固件卡死复位及重启后配置保留。新增器件的空间尚未通过 CAD 干涉检查。</p></div>
+ </section>
+
+ <section id="architecture" class="section">
+  <div class="section-heading"><div><p class="eyebrow">02 / SIGNAL & BEHAVIOR</p><h2>每一个动作，都有完整链路。</h2></div><p>从手指与传感器，到大屏上的结果。</p></div>
+  <div class="architecture-panel"><div class="section-subhead"><h3>连接方式</h3><div class="segmented mode-controls" role="group" aria-label="连接方式"><button data-mode="usb" aria-pressed="false">USB 联调</button><button data-mode="hybrid" class="active" aria-pressed="true">BLE + Wi-Fi</button><button data-mode="wifi" aria-pressed="false">Wi-Fi 全通道</button></div></div><div id="connection-view" aria-live="polite"></div></div>
+  <div class="behavior-grid">
+   <article class="behavior"><span class="key-icon">L / R</span><div><h3>拇指点击</h3><p>瞬时开关 → 去抖 → HID 左 / 右键。按下与释放成对上报，断线、休眠、重连清空按键状态。</p><small>4 个独立 GPIO / 不需要键盘矩阵</small></div></article>
+   <article class="behavior"><span class="key-icon">↗</span><div><h3>旋转指向</h3><p>IMU → 时间戳 / 零偏 → 姿态补偿 → 速度曲线 → 相对鼠标。480 Hz 采样；USB 125 Hz、BLE 约 60–100 Hz 为初始报告目标。</p><small>端到端延迟是测试目标，不等于采样周期</small></div></article>
+   <article class="behavior"><span class="key-icon">MIC</span><div><h3>食指长按说话</h3><p>保持 300 ms → 开启麦克风 → 稳定后亮灯 → 16 kHz PCM → Wi-Fi / USB → 电脑转写。松开停止；断线取消会话。</p><small>单次短按无动作 / 不默认持续监听</small></div></article>
+   <article class="behavior"><span class="key-icon">◎</span><div><h3>两次短按居中</h3><p>每次按住 &lt;300 ms，两次释放间隔 &lt;350 ms → 重设设备参考 → 配套软件定位到目标显示器中心并确认。</p><small>相对 HID 没有通用“屏幕居中”命令</small></div></article>
+   <article class="behavior"><span class="key-icon amber">D</span><div><h3>无名指按住圈画</h3><p>保持 180 ms → 配套软件开启标注层 → 传轨迹 → 松开立即结束。普通软件内的按住左键拖拽仅作另一个模式。</p><small>录音与圈画可并行 / 圈画时禁振</small></div></article>
+   <article class="behavior"><span class="key-icon">✓</span><div><h3>灯光与触觉反馈</h3><p>屏幕文字 + 低亮度状态灯；语音结束可短振。序号、时间戳、BEGIN / END 和超时确保松手及丢包都能结束动作。</p><small>音频拥塞时控制事件优先 / 不补播过期轨迹</small></div></article>
+  </div>
+  <div class="callout"><strong>蓝牙能力边界</strong><p>ESP32-S3 提供 Bluetooth LE，不支持经典蓝牙 HFP / A2DP，不能直接成为通用蓝牙耳麦。自定义 BLE 压缩音频是后续路线，需要编解码、吞吐和电脑端开发；本版不把它当成已成立的能力。<a href="https://www.espressif.com/en/products/socs/esp32-s3" target="_blank" rel="noopener noreferrer">Espressif 规格 ↗</a></p></div>
+  <details class="technical"><summary>固件与电脑软件：首版实现范围</summary><div class="detail-columns"><div><h4>设备固件 / ESP-IDF + TinyUSB</h4><p>高优先级任务读取 IMU FIFO、按键和控制事件；麦克风用 3.072 MHz PDM 时钟，I2S0 输出 48 kHz / 16 bit PCM，再低通并按 3:1 抽取至 16 kHz。DMA 缓冲放内部可 DMA 内存，PSRAM 作二级队列。16 kHz × 16 bit 单声道 = 32 kB/s，20 ms 一帧 = 640 B；带时间戳、序号与会话 ID。</p><p>开机、唤醒与温度变化后做静止零偏校准；Wi-Fi 发送不能阻塞 HID。OTA 保留回滚分区和 UART / BOOT 恢复路径，分区大小由实际固件决定。</p></div><div><h4>电脑配套软件 / 首版默认 Windows、macOS</h4><p>管理配对、目标显示器与缩放；处理居中 ACK、屏幕标注层与轨迹；接收音频后调用本地或远程 ASR，再交给 AI 工作流。USB 模式先验证 HID + UAC 描述符和端点资源。</p><p>配置必要的输入控制、录音与屏幕访问权限；自动重连与“失联释放”。语音流采用身份配对与加密传输；系统上不能仅凭原型网页模拟认定已具备这些功能。</p></div></div></details>
+ </section>
+
+ <section id="selection" class="section">
+  <div class="section-heading"><div><p class="eyebrow">03 / BILL OF MATERIALS</p><h2>选型清单，留下取舍依据。</h2></div><button id="export-bom" class="outline-button">导出清单 CSV ↓</button></div>
+  <div class="bom-toolbar"><label class="search"><span>⌕</span><input id="part-search" type="search" placeholder="搜索型号、功能或接口" aria-label="搜索器件"></label><span class="standard-feedback">标配：灯光 + 震动 + 针孔复位</span><div class="cost-box"><span>单机电子物料工程估算</span><strong id="bom-total"></strong></div></div>
+  <p class="fineprint">预算口径：人民币 / 套，100–500 台规模的自拟区间，非实时询价、非供应商报价；库存、交期未核实。仅用于方案比较，不作为采购或定价依据。触觉项包含驱动 + 电机；被动件和负载开关计入板件辅料。</p>
+  <div class="table-wrap"><table class="bom-table"><thead><tr><th>功能 / 器件</th><th>推荐型号</th><th>接口 / 电源</th><th>数量</th><th>单价估算</th><th>选型状态</th></tr></thead><tbody id="bom-body"></tbody></table></div><p id="bom-empty" hidden>没有匹配的器件，请更换关键词。</p>
+  <p class="fineprint">点器件行可在上方模型中查看选型说明。估算不含外壳、掌带、贴片装配费、损耗、研发、模具、工装、认证、税运；POC 评估板通常更贵。CSV 导出当前筛选结果。</p>
+ </section>
+
+ <section id="pinout" class="section">
+  <div class="section-heading"><div><p class="eyebrow">04 / INTERFACE ALLOCATION</p><h2>把接口余量留给调试。</h2></div><p>面向 WROOM-1U-N16R8 的建议 GPIO，<br>下板前逐脚复核原理图与封装。</p></div>
+  <div class="pin-summary"><div><strong>4</strong><span>实体输入</span></div><div><strong>SPI2</strong><span>IMU 独占总线</span></div><div><strong>I2S0</strong><span>PDM → PCM</span></div><div><strong>19 / 20</strong><span>USB 专用 GPIO</span></div></div>
+  <div class="pin-warning"><strong>禁止当作普通外设随意占用</strong><p>GPIO35 / 36 / 37：N16R8 的 Octal PSRAM 占用。GPIO0 / 3 / 45 / 46：启动绑带脚，保留启动用途；GPIO0 接维修 BOOT 与上拉，GPIO3 按调试模式固定电平，不能悬空。GPIO26–34 属于芯片存储相关资源，模块未作为普通引脚引出。GPIO39–42 本版用于 LED / 充电，不能同时连接传统四线 JTAG；调试保留 UART0。</p></div>
+  <details class="technical" open><summary>查看 29 个功能 / 调试 / 预留信号</summary><div class="table-wrap"><table class="pin-table"><thead><tr><th>GPIO</th><th>信号</th><th>方向</th><th>连接对象</th><th>实现注意</th></tr></thead><tbody id="pin-body"></tbody></table></div></details>
+  <p class="fineprint">29 个 GPIO 分配不变；另有 1 个独立针孔复位键接 EN（模块物理引脚 3），不占普通 GPIO。四个日常操作键与复位键分开计数。EN、BOOT、3V3、GND 另留测试点。原生 USB OTG 与 USB Serial/JTAG 共享 PHY，不能假设复合设备工作时仍能独立使用 USB JTAG。</p>
+ </section>
+
+ <section id="power" class="section">
+  <div class="section-heading"><div><p class="eyebrow">05 / POWER BUDGET</p><h2>续航，先把假设摆出来。</h2></div><p>这里是预算模型。滑动参数，查看工作模式的影响。</p></div>
+  <div class="power-flow"><div><small>USB-C</small><strong>5 V</strong><span>CC 下拉 / ESD / TVS</span></div><b>→</b><div><small>BQ24074</small><strong>PowerPath</strong><span>↔ 1S 电池包 + NTC</span></div><b>→</b><div><small>TPS63802</small><strong>3.3 V</strong><span>SYS 升降压 / 硬件 EN</span></div><b>→</b><div><small>系统负载</small><strong>S3 + 外设</strong><span>峰值设计目标 ≥1 A</span></div></div>
+  <div class="power-panel"><div class="power-inputs"><label for="capacity">电池目标容量 <output id="capacity-out">700 mAh</output></label><input id="capacity" type="range" min="400" max="1000" step="50" value="700"><div class="range-labels"><span>400 mAh</span><span>1000 mAh</span></div><label for="voice-share">活跃使用中的语音占比 <output id="voice-out">20%</output></label><input id="voice-share" type="range" min="0" max="100" step="5" value="20"><div class="range-labels"><span>只用光标</span><span>持续语音</span></div><label for="power-mode">连接方式</label><select id="power-mode"><option value="hybrid">BLE 鼠标 + Wi-Fi 语音</option><option value="wifi">Wi-Fi 全通道</option><option value="usb">USB 有线联调</option></select><p>容量滑条只改变能量预算，不代表该容量电池能装入当前壳体。场景按连续活跃操作计算，不混入长时间休眠。</p></div><div class="power-result" aria-live="polite"><span class="eyebrow">ESTIMATED ACTIVE RUNTIME</span><div class="runtime"><strong id="runtime">6.0</strong><span id="runtime-unit">小时</span></div><div id="runtime-range"></div><div class="power-metrics"><div><span>3.3 V 端平均电流</span><strong id="current-out"></strong></div><div><span>负载端可用能量</span><strong id="energy-out"></strong></div></div><div id="duty-bar"><i></i><i></i></div><p id="power-assumption"></p></div></div>
+  <div class="detail-columns power-notes"><div><h4>计算口径</h4><p>续航 = 容量(Ah) × 3.7 V × 可用容量系数 0.85 × 转换效率 0.90 ÷ [3.3 V × 平均电流(A)]。BLE 指向暂按 70 mA，Wi-Fi 指向 110 mA，Wi-Fi 语音 220 mA；均为系统工程假设，已粗含 IMU、麦克风及间歇反馈平均值，非芯片典型值相加的实测结果。灯珠三色合计暂按 6 mA 名义值；LRA 电源支路暂留 150 mA 瞬态预算，属于设计余量而非电机实测电流。峰值不能用平均功耗代替。</p><p>区间按平均电流 ±25% 扫描；实测后替换。关机漏电暂定 &lt;100 μA、休眠整机 &lt;1 mA 为目标，需逐支路测量，未据此承诺待机天数。</p></div><div><h4>充电与保护</h4><p>700 mAh 电池初始设 350 mA 充电上限，理想恒流段约 2 小时，含恒压段与系统负载暂估 2.5–4 小时；100 mA 输入、工作中或热降额时会更久。500 mA 是 USB 输入限额，不是电池持续可得充电电流。</p><p>充电器线性发热应按输入、系统及电池电流分项核算；低电 3.2 V、350 mA 充电的仅电池路径功耗约 (5−3.2)×0.35 = 0.63 W，另加系统路径损耗。NTC、温升、低电量和插拔同时列入测试。</p></div></div>
+ </section>
+
+ <section id="validation" class="section">
+  <div class="section-heading"><div><p class="eyebrow">06 / BUILD & VERIFY</p><h2>先验证最可能影响体验的三件事。</h2></div><p>以下为拟定门槛，尚无样机实测结果。</p></div>
+  <div class="risk-grid"><article><span class="risk-no">A</span><h3>圈画与微小点击</h3><p>在目标屏幕、距离、缩放下，比较静止抖动、航向漂移、按压偏转与双击居中。记录 10 分钟漂移与需要重新居中的次数，再决定映射和过滤参数。</p><small>初步目标：端到端延迟 P95 &lt;50 ms；目标命中率与抖动阈值按屏幕校准。</small></article><article><span class="risk-no">B</span><h3>语音时光标仍然稳定</h3><p>默认 0.3–0.6 m 说话距离为测试假设；如果实际垂手距离更远，补 1 m 测试。叠加按键、衣物摩擦、风噪及拥挤 2.4 GHz 网络。</p><small>测 WER / 首包延迟 / 丢帧 / HID 间隔；连续 30 分钟无卡键、无录音会话残留。</small></article><article><span class="risk-no">C</span><h3>真正装得下，握得住</h3><p>先做 C 背键白模和配重，再导入厂家 STEP / 封装：检查电池膨胀、天线贴装、扳机过行程与排线。小 / 中 / 大手分别试 30 分钟。</p><small>100–120 g 仍是整机目标；重量需加总 BOM、壳体和装配件后复核。</small></article></div>
+  <div class="milestones"><article><span>01</span><div><h3>桌面 POC</h3><p>S3 开发板 + IMU / 麦克风评估板 + 四操作开关 + RGB / LRA / 针孔复位，先完成 USB HID / UAC、长按、双短按、失联释放；记录真实音频与 IMU 数据。</p></div><b>通过后 →</b></article><article><span>02</span><div><h3>无线与供电联调</h3><p>加入 BLE / Wi-Fi、配套软件、充电和电池，测并发延迟、实际功耗、温升、重连、低电及 USB 拔插；据结果冻结首板电源与天线候选。</p></div><b>通过后 →</b></article><article><span>03</span><div><h3>EVT 整机首板</h3><p>四层 PCB + C 布局结构样机，完成干涉、按键手感、声学、握持 RF、跌落 / 插拔和续航；达标后再进入 DVT 与工艺冻结。</p></div><b>再谈量产</b></article></div>
+  <details class="technical"><summary>下单前检查：需要冻结的具体项目</summary><div class="detail-columns"><div><h4>电路与器件</h4><p>实际模块后缀、3.3 V 瞬态、PSRAM GPIO、I²C 地址、PDM 启停、USB 复合描述符、ESD / VBUS 保护、CC 独立下拉、充电输入档位、NTC 网络、开关微小负载、UART / BOOT / EN 测试点。</p><p>电池包的供应商料号、最大尺寸、保护参数、允许充放电电流、温度范围和连接器极性；充电与关机均检查反灌。</p></div><div><h4>结构与生产</h4><p>电池托架与维修先断电、主板螺柱 / 应力、开关支撑与过行程、底部 USB 支撑、声道密封、天线空间与馈线弯折、手带受力路径、装配测试夹具。</p><p>确认每个关键器件生命周期、供货与替代料；电路、天线、材料与电芯资料齐备后再确定市场对应的法规测试，不把模块认证当成整机认证。</p></div></div></details>
+ </section>
+
+ <section id="references" class="section references">
+  <div class="section-heading"><div><p class="eyebrow">07 / EVIDENCE & ASSUMPTIONS</p><h2>来自你的设计，也能追溯到数据手册。</h2></div><p>官方资料核对日：2026-09-08</p></div>
+  <div class="input-records"><div><span>设计输入 01</span><h3>用户指定六视图</h3><p>reference/selected-ID01-six-views.png。外观参考，非可量测的 CAD 正投影。</p><button class="text-button" id="reference-open-bottom">查看原图 ↗</button></div><div><span>设计输入 02</span><h3>ID-06 / C 背键原型</h3><p>采用 prototype/src/reference-product.js 的同一外形与 C 布局，不回退旧侧键。</p><a href="prototype/AI键盘-握持交互原型.html" target="_blank">打开交互原型 ↗</a></div><div><span>设计输入 03</span><h3>结构堆叠与需求</h3><p>以最新交付说明、结构约束、README 和原型时序为准。旧 brief 的 250 ms 双击建议被原型 350 ms 覆盖。</p><a href="docs/结构堆叠-CMF-制造约束.md" target="_blank">查看结构约束 ↗</a></div></div>
+  <div id="sources" class="sources"></div>
+  <div class="boundary"><strong>当前交付的边界</strong><p>这是可交互的硬件选型建议与概念空间示意。尚未设计原理图 / PCB、完成结构 CAD、验证 RF / 声学 / 续航或采购器件。页面中的元件、链路和预算用于推进评审，不是已完成的硬件功能。单文件可离线查看；官方资料与原型链接需要网络或同目录文件。</p></div>
+ </section>
+ <footer class="page-footer"><span>AI KEYBOARD / HARDWARE STUDY</span><span>ESP32-S3 · REV 02 · 2026.09.08</span></footer>
+</main>
+<dialog id="reference-dialog"><div class="dialog-top"><div><strong>用户指定六视图</strong><p>外观基准保留；当前 C 布局已将绘图键移至背侧指腹操作面。</p></div><button id="reference-close" aria-label="关闭六视图">×</button></div><img src="__REFERENCE_IMAGE__" alt="用户指定的 ID-01 右手控制器六视图，具有灰色收腰壳体、斜顶双键、扳机、金边绘图键与掌带。"></dialog>
+<div id="toast" role="status"></div>
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>

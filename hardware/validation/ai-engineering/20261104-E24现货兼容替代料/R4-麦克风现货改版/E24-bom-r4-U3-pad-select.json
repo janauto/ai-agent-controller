@@ -1,0 +1,16 @@
+{
+  "type": "result",
+  "id": "c96636df-ca26-4225-a994-f61bbaca472d",
+  "result": {
+    "id": {
+      "documentType": 3,
+      "uuid": "fee77b071a08564b",
+      "tabId": "fee77b071a08564b@584e735356994bad95ca9e4e224750d0",
+      "parentProjectUuid": "584e735356994bad95ca9e4e224750d0"
+    },
+    "selected": [
+      "09569df65b604b4ce13"
+    ]
+  },
+  "timestamp": 1793757372664
+}

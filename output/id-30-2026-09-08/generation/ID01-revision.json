@@ -1,0 +1,10 @@
+{
+  "id": "01",
+  "prompt": "Use case precise-object-edit. Correct ONLY the small upper-right GRIP STUDY inset in this ID 01 design board. Keep the entire large left product-on-pedestal photo, all its geometry, colours, key positions, label ID 01 and composition unchanged. In the inset show this same controller in a relaxed anatomically correct RIGHT hand. Fix actual pad-to-button contact: thumb pad centered ON large top L; INDEX FINGER bends further around the grip and its fingertip pad actually covers/touches the upper black microphone key; RING FINGER fingertip pad actually covers/touches the lower vertical gold-bordered drawing key; MIDDLE finger rests on the fixed shell space between the two keys; LITTLE finger rests on the fixed lower grip below drawing key. Five digits total, normal bone lengths, no phantom fingers. Allow fingers to partly obscure button symbols because contact matters. Adjust inset hand rotation and camera slightly if needed, no stretched fingers, no sideways pinch, neutral wrist, palm on opposite dark pad. Labels only ID 01 and GRIP STUDY. The present inset incorrectly leaves index and ring on blank shell to the left of the keys, do not repeat that.",
+  "refs": [
+    "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/output/id-30-2026-09-08/ID01.png"
+  ],
+  "source": "/Users/linxiansheng/.codex/generated_images/01a08069-b83c-7a71-84b8-7f8da81d6207/exec-6f511e50-7c17-4439-a867-8ad432dcfeb0.png",
+  "image": "ID01.png",
+  "status": "generated"
+}

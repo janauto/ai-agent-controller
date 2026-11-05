@@ -1,0 +1,11 @@
+只读工程复审，不修改文件、不调用其他 agent。用户要求消除全部 13 项原生 ATTRMATCHCODE，不屏蔽、不放宽、不改名冒充几何，主要烙铁和热风手焊。正式主板 R9 仍13项，独立副本上正在走真实目录封装重新设计验证的路线。请读取 closure/20261102-native-zero/诊断与处置.md 与你上一轮 reports/fable51-zero-warning-review-review.md，然后重点审查：
+
+1. E9 真实采用目录开关封装 f18d8e49085f107b（SW5–7），铜焊盘 1.8x1.2 mm，原自建为1.8x1.1。原推荐图见 sources/ALPS-SKQGABE010-land.gif、dimensions.gif 和 SKQGAFE 厂家资料。新增4项原生间距错误已通过局部调整 SPK_DIN/AMP_EN/SPK_OUT_P 与一个 GND 过孔修复。E9-pcb-reopened.json 是实际关闭重开快照；E9-connectivity.json 已通过全部40网、16项局部要求及原生DRC0。各次 E9-switch-route-fix*.json 保留失败。原线宽/孔径/规则不变，实际回读的全部pad坐标和net不变（有重复引脚号码，不能用dict覆盖）。E9不是改名，它真的采用目录原始铜/阻焊/锡膏/丝印。
+2. E11 U10 采用真实目录 01c0af25c37f0053，元件旋转由90改270，6个实际焊盘位置和net逐项未变。PAD_NET按pin号映射到真实新pad id，并更新空pinSwapInfo；没有按旧图形id乱配。目录角半径不同，导致2项0.149/0.152mm间距错误，E11-u10-route-fix.json通过简化一小段GND折线修为0。E11-pcb-current.json和E11-connectivity.json是后续全部PCB快照和独立核验（若后者尚未生成，请明确标待查）。E11-cached-footprint-source.json为真实工程缓存的库源。E11-readback.json确认原理图U10匹配消除，初次CHECKFLOATPIN是已删临时probe的短暂陈旧检查；独立重查已无该项。
+3. E7真实通用大写VSON-10-EP(3x3)仍13；E8-case-00至11逐件实际目录对照，U4/U5/U6/D1及SW1–7均各减1（D1只有3bca...有效，c005...不匹配）。E10当前API返回的真实公共BQ25180库0.23mm焊盘名DSBGA-8_L1.783-W0.983-H0.5-P0.4，仍13，不应把默认API返回的公共库当作平台唯一权威记录。该实验已恢复。TI当前产品网页写1.783x0.983而RevC首页和C01图写1.6x1.1，不能仅根据网页宣布旧数据失效。所有实时返回库原文在live-catalog-footprints.json、*-live-catalog.native.jsonl。
+
+请给出具体结论：
+A. SW7个实例与U10这8项路线是否可在现有工程证据下合入正式版？确认厂家焊盘外延/绝缘禁区、手焊空间、引脚方向、阻焊锡膏、3D/CPL角度含义。还有缺口就逐项指出，不能把DRC0当硬件通过。
+B. 剩余U4/U5/U6/D1/U8是否存在可辩护的真实目录几何路线，还是必须保留厂家推荐几何、要求平台更新匹配参照？请按厂家原始图与最坏端子重叠具体判断，不能只因尺寸不同就判失效，也不能因为目录能消警告就认可。原始目录源在archive-native-sources/FOOTPRINT，当前源在closure/.../native-footprint-readback。U4厂家ADI-90-0031-page1.png、90-0031.pdf（0.3x0.8,EP1.23）、TI BQ25180 RevC与53/54页（铜0.23/锡膏0.25）、DRV2605L、TPS63001、Littelfuse SMF资料均在sources。尤其U5旧目录铜0.184，U4目录EP1.5及全窗锡膏，U8旧目录外延EP臂：是否有足够依据用于手焊打样，缺的验证具体是什么？不得建议为消警告而保留目录名又换成自建几何。
+C. 给出合法的剩余清零路径及优先级，不授权发板，不替用户豁免。区分已验证/待验证/需外部平台修正；如认为板级锡膏工艺覆盖与“同名冒用自建几何”有区别，须明确其边界和可核查性，不把它当漏洞。
+精确引用源文件与几何/引脚。无需重新审阅全部既有电路算式，聚焦真实目录采用能否满足原要求。

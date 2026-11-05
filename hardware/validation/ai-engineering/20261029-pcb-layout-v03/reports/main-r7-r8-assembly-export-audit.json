@@ -1,0 +1,88 @@
+{
+  "native_component_objects": 65,
+  "purchased_parts": 61,
+  "bom_groups": 32,
+  "native_bom_mpn_supplier_value_all_match": true,
+  "excluded_from_machine_placement": [
+    "J5",
+    "J6",
+    "J7",
+    "J8"
+  ],
+  "exclusion_reason": "Native addIntoBom=false; these are exposed wire solder pads, no component to purchase/place.",
+  "native_cpl_coordinates_layers_angles_all_match": true,
+  "coordinate_rounding_tolerance_mm": 0.00051,
+  "native_device_titles_differ_from_mpn": [
+    {
+      "ref": "L1",
+      "native_device_library_title": "XFL4020-222MEC_C122469",
+      "fitted_mpn": "XFL4020-222MEC"
+    },
+    {
+      "ref": "U9",
+      "native_device_library_title": "USBLC6-2SC6_C7519",
+      "fitted_mpn": "USBLC6-2SC6"
+    },
+    {
+      "ref": "C9",
+      "native_device_library_title": "PACK_V03_R5_TYPED_C364318_R2",
+      "fitted_mpn": "CL21B225KAFNFNE"
+    },
+    {
+      "ref": "C21",
+      "native_device_library_title": "PACK_V03_R5_TYPED_C1591",
+      "fitted_mpn": "CL10B104KB8NNNC"
+    },
+    {
+      "ref": "C22",
+      "native_device_library_title": "PACK_V03_R5_TYPED_C1588",
+      "fitted_mpn": "CL10B102KB8NNNC"
+    },
+    {
+      "ref": "J5",
+      "native_device_library_title": "PACK_V03_R5_WIRE_DEVICE_R2_H",
+      "fitted_mpn": ""
+    },
+    {
+      "ref": "J6",
+      "native_device_library_title": "PACK_V03_R5_WIRE_DEVICE_R2_H",
+      "fitted_mpn": ""
+    },
+    {
+      "ref": "J7",
+      "native_device_library_title": "PACK_V03_R5_WIRE_DEVICE_R2_V",
+      "fitted_mpn": ""
+    },
+    {
+      "ref": "J8",
+      "native_device_library_title": "PACK_V03_R5_WIRE_DEVICE_R2_V",
+      "fitted_mpn": ""
+    },
+    {
+      "ref": "R15",
+      "native_device_library_title": "PACK_V03_R5_TYPED_C23345",
+      "fitted_mpn": "0603WAF220JT5E"
+    },
+    {
+      "ref": "R16",
+      "native_device_library_title": "PACK_V03_R5_TYPED_C23345",
+      "fitted_mpn": "0603WAF220JT5E"
+    },
+    {
+      "ref": "R19",
+      "native_device_library_title": "PACK_V03_R5_TYPED_C25803",
+      "fitted_mpn": "0603WAF1003T5E"
+    },
+    {
+      "ref": "U10",
+      "native_device_library_title": "PACK_V03_R8_TPS3808G01_CT20MS",
+      "fitted_mpn": "TPS3808G01DBVR"
+    },
+    {
+      "ref": "R20",
+      "native_device_library_title": "PACK_V03_R5_TYPED_C705758",
+      "fitted_mpn": "RT0603BRD072K21L"
+    }
+  ],
+  "scope": "Native files are UTF-16 tab-separated. Normalized files are UTF-8 BOM comma-separated, coordinates mm, original native rotation convention unchanged. Factory must review machine pin-1 orientation. No populated-board test claimed."
+}

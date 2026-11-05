@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "a70a109a-f422-4cd1-b5a4-a4e7948e7686",
+  "result": {
+    "id": "8084dfe2c7213b02",
+    "ref": "C13",
+    "part": "CL10A105KA8NNNC",
+    "c": "C5673",
+    "pins": [
+      {
+        "number": "1",
+        "name": "1",
+        "x": 2035,
+        "y": 1100,
+        "type": "IN"
+      },
+      {
+        "number": "2",
+        "name": "2",
+        "x": 2065,
+        "y": 1100,
+        "type": "IN"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197430682
+}

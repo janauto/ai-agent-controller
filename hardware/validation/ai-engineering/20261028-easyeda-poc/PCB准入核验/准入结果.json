@@ -1,0 +1,175 @@
+{
+  "verdict": "NO_GO",
+  "scope": "正式 PCB Layout 输入准入；不是实物/法规/可靠性认证",
+  "live_read_timestamp_utc": "2026-10-28T15:22:37.570Z",
+  "source_sha256": "2fba875a81c55b59b5ecce1aaef1a10eda550b9376f10207da6fb99ee774e21d",
+  "component_count": 35,
+  "unique_designators": true,
+  "footprint_reference_missing": [],
+  "excluded_from_bom_or_pcb": [],
+  "pin_type_counts": {
+    "Undefined": 152,
+    "IN": 26
+  },
+  "explicit_no_connect_count": 0,
+  "strict_drc_passed": false,
+  "drc_counts": {
+    "SHOWDANDLING": 1,
+    "CHECKFLOATPIN": 47
+  },
+  "drc_by_reference": {
+    "SHOWDANDLING/无位号": [
+      "$1N66"
+    ],
+    "CHECKFLOATPIN/U1": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "15",
+      "16",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "CHECKFLOATPIN/U2": [
+      "2",
+      "3",
+      "9",
+      "10",
+      "11"
+    ],
+    "CHECKFLOATPIN/U4": [
+      "5",
+      "6",
+      "12",
+      "13"
+    ],
+    "CHECKFLOATPIN/U7": [
+      "4"
+    ],
+    "CHECKFLOATPIN/J1": [
+      "B8",
+      "A8"
+    ],
+    "CHECKFLOATPIN/J2": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "CHECKFLOATPIN/J3": [
+      "3",
+      "4"
+    ],
+    "CHECKFLOATPIN/J4": [
+      "3",
+      "4"
+    ]
+  },
+  "usb_source_has_outgoing_device": false,
+  "battery_connector_signal_pins_all_connected": false,
+  "critical_nets": {
+    "USB_VBUS_RAW": [
+      "J1.B4-A9",
+      "J1.A4-B9"
+    ],
+    "VBUS_FUSED": [
+      "U5.A2",
+      "C9.1"
+    ],
+    "VBAT": [
+      "U5.C2",
+      "C11.1"
+    ],
+    "BAT_NTC": [
+      "U5.D1"
+    ],
+    "VSYS": [
+      "U5.B2",
+      "U7.1",
+      "U7.3",
+      "C4.1",
+      "C6.1",
+      "C10.1"
+    ],
+    "3V3": [
+      "U1.2",
+      "U2.5",
+      "U2.8",
+      "U2.12",
+      "U3.5",
+      "U4.4",
+      "U4.7",
+      "U4.8",
+      "U6.5",
+      "U6.6",
+      "U6.10",
+      "C1.1",
+      "C2.1",
+      "R1.1",
+      "R2.1",
+      "C3.1",
+      "U7.5",
+      "C5.1",
+      "C7.1",
+      "C8.1",
+      "R4.1",
+      "C13.1",
+      "C14.1",
+      "C15.1",
+      "R5.1",
+      "R6.1"
+    ],
+    "USB_D_PLUS": [
+      "U1.14",
+      "J1.B6",
+      "J1.A6"
+    ],
+    "USB_D_MINUS": [
+      "U1.13",
+      "J1.B7",
+      "J1.A7"
+    ]
+  },
+  "battery_connector_pins": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": ""
+  },
+  "product_pcb_component_count": 0,
+  "unresolved_engineering_requirements": [
+    "电源拓扑与最坏负载、输入电压范围、压差及热裕量尚未验收",
+    "电池/NTC/充电参数与 LRA 负载规格未冻结",
+    "机械按键与恢复下载接口未完成",
+    "USB 输入保护/限流及数据线 ESD 未完成",
+    "所有器件的符号—焊盘—原厂封装尺寸未逐项验收",
+    "板框、接口定位、叠层、天线禁布区与布线约束尚未冻结",
+    "原生工程关闭重开、完整导入PCB后的网表一致性尚未验证"
+  ],
+  "observed_hard_failures": [
+    "原理图严格 DRC 未通过",
+    "USB 电源源网络没有连接到任何其他器件",
+    "电池连接器信号针未全部接入"
+  ]
+}

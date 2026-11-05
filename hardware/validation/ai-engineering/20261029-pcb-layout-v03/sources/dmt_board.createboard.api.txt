@@ -1,0 +1,8 @@
+function createBoard(schematicUuid?: string, pcbUuid?: string): Promise<string | undefined>;
+// 1. 无参调用，由系统自动创建一对原理图/PCB 文档并关联
+const boardName = await eda.dmt_Board.createBoard();
+console.log('create:', boardName);
+
+// 2. 删除新板子（其关联文档是本例新建的，删除不影响其他板子），保持工程整洁
+const deleted = await eda.dmt_Board.deleteBoard(boardName);
+console.log('deleted:', deleted);

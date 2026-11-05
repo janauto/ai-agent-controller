@@ -1,0 +1,105 @@
+{
+  "units": "mm",
+  "status": "ID surface reconstruction / MD starting proposal, not tooling release",
+  "profiles_y_rx_rz": [
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      11,
+      10
+    ],
+    [
+      6,
+      17,
+      14
+    ],
+    [
+      15,
+      19,
+      16
+    ],
+    [
+      30,
+      19.5,
+      17
+    ],
+    [
+      48,
+      18.5,
+      17
+    ],
+    [
+      65,
+      17.7,
+      17
+    ],
+    [
+      82,
+      18.3,
+      17.8
+    ],
+    [
+      96,
+      20.5,
+      19
+    ],
+    [
+      108,
+      23,
+      20
+    ],
+    [
+      122,
+      24.5,
+      21
+    ],
+    [
+      138,
+      24,
+      21
+    ],
+    [
+      150,
+      23,
+      20
+    ]
+  ],
+  "pcb_transform": {
+    "translation": [
+      -12,
+      8,
+      -2.5
+    ],
+    "rotation": "identity; no mirroring or scale"
+  },
+  "construction_inset_mm": 1.6,
+  "source": "approved.png",
+  "keys": {
+    "front_L": [
+      -10,
+      114
+    ],
+    "front_R": [
+      10,
+      114
+    ],
+    "rear_voice": [
+      2,
+      85
+    ],
+    "rear_draw": [
+      -2,
+      68
+    ]
+  },
+  "battery_nominal": [
+    20,
+    40,
+    6
+  ],
+  "source_geometry_limit": "supplier STEP has 215 solids; completeness of component models not proven"
+}

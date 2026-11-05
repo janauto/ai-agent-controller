@@ -1,0 +1,1 @@
+const out={}; for(const part of ['RT0603BRD07221KL','RT0603BRD0724K3L','CL10A475KA8NNNC','CL10A475KA8NQNC','SMF6.0A-T13'])out[part]=await eda.lib_Device.search(part,undefined,undefined,undefined,5,1);return out;

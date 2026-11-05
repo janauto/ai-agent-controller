@@ -1,0 +1,1 @@
+const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.parentProjectUuid!=='375bb4bec66f4b64846bc12e73fca996'||id.uuid!=='fee77b071a08564b')throw Error('wrong doc');const file=await eda.pcb_ManufactureData.getDsnFile('E22-ISOLATED-ROUTING-NOT-FAB');if(!file)throw Error('DSN export unavailable');return{id,fileName:file.name,dsn:await file.text()};

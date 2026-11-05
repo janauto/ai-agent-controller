@@ -1,0 +1,1 @@
+return await eda.lib_Device.searchByProperties({supplierId:'C15849'},undefined,undefined,undefined,5,1);

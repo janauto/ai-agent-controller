@@ -1,0 +1,7 @@
+await eda.dmt_EditorControl.openDocument('502319e8b5256f52');let active=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(active.uuid!=='502319e8b5256f52'||active.parentProjectUuid!=='fcdb968b44ed42aea16e526ed94a0932')throw Error('Wrong R5');
+const netlist=JSON.parse(await(await eda.sch_ManufactureData.getNetlistFile('R5-main-partition-trial','JLCEDA')).text());if(Object.keys(netlist.components).length!==72)throw Error('R5 inventory changed');
+const remote=['SW1','SW2','SW3','SW4','J9','J10','J11','J12'];const excluded=[];for(const [uid,c]of Object.entries(netlist.components)){if(remote.includes(c.props.Designator)){excluded.push({uid,ref:c.props.Designator});delete netlist.components[uid];}}
+if(excluded.length!==8||Object.keys(netlist.components).length!==64)throw Error('Partition mismatch');
+await eda.dmt_EditorControl.openDocument('8d568d130b8828f8');active=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(active.uuid!=='8d568d130b8828f8'||active.parentProjectUuid!=='fcdb968b44ed42aea16e526ed94a0932')throw Error('Wrong trial');
+const beforeSource=await eda.sys_FileManager.getDocumentSource();const beforeComponents=await eda.pcb_PrimitiveComponent.getAll();if(beforeComponents.length!==56)throw Error('Trial not original phase33 clone');
+const updated=await eda.pcb_Net.setNetlist('JLCEDA',JSON.stringify(netlist));return {active,excluded,netlist,beforeSource,beforeComponents,updated,scope:'Trial only: explicit 64-part main partition; four remote PCB assemblies will be validated separately'};

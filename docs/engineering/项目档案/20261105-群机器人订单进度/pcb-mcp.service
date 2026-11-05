@@ -1,0 +1,24 @@
+[Unit]
+Description=AI controller PCB read-only MCP
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pcb-mcp
+Group=pcb-mcp
+WorkingDirectory=/opt/ai-controller-pcb-mcp
+Environment=PCB_MCP_TOKEN_FILE=/opt/ai-controller-pcb-mcp/secrets/mcp-token
+Environment=JLC_PCB_CREDENTIALS_FILE=/opt/ai-controller-pcb-mcp/secrets/jlc.json
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/ai-controller-pcb-mcp/venv/bin/python /opt/ai-controller-pcb-mcp/pcb_mcp_server.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

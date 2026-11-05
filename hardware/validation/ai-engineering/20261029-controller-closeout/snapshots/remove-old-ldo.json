@@ -1,0 +1,23 @@
+{
+  "type": "result",
+  "id": "ee183225-11d0-471c-873e-a9524653a4ad",
+  "result": {
+    "saved": true,
+    "removed": {
+      "ids": [
+        "5e23ee5b6240f8c0",
+        "e0cab1fc7831299e",
+        "04acf5bf5b953a18",
+        "9e60e762ac03a61b",
+        "0a072c274e5f5fa1"
+      ],
+      "wires": [
+        "789cac49dbf82d43",
+        "5328bbb776abdc81",
+        "6546f3d1dfbfa8b2",
+        "4b085f067893385c"
+      ]
+    }
+  },
+  "timestamp": 1793204516475
+}

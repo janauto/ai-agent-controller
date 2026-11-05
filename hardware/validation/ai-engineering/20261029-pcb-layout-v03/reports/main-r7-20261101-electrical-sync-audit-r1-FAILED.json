@@ -1,0 +1,1307 @@
+{
+  "components": 65,
+  "native_pcb_drc": [],
+  "violations": [
+    [
+      "C1",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C2",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C3",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C4",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C5",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C6",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C7",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C8",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C10",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C11",
+      "physical change",
+      "rotation"
+    ],
+    [
+      "C11",
+      "physical pad change"
+    ],
+    [
+      "C11",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C12",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C13",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C14",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C15",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C16",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C17",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "1614a89380853d40",
+        "name": "C0805"
+      },
+      {
+        "uuid": "1614a89380853d40",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0805"
+      }
+    ],
+    [
+      "C18",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "1614a89380853d40",
+        "name": "C0805"
+      },
+      {
+        "uuid": "1614a89380853d40",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0805"
+      }
+    ],
+    [
+      "C19",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "1614a89380853d40",
+        "name": "C0805"
+      },
+      {
+        "uuid": "1614a89380853d40",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0805"
+      }
+    ],
+    [
+      "C20",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "de6f81dcf7b5714b",
+        "name": "C0603"
+      },
+      {
+        "uuid": "de6f81dcf7b5714b",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "C0603"
+      }
+    ],
+    [
+      "D1",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "c00517a46e191477",
+        "name": "SOD-123F_L2.7-W1.7-LS3.6-RD"
+      },
+      {
+        "uuid": "c00517a46e191477",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SOD-123F_L2.7-W1.7-LS3.6-RD"
+      }
+    ],
+    [
+      "F1",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "f608a6318bf9825c",
+        "name": "F1812"
+      },
+      {
+        "uuid": "f608a6318bf9825c",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "F1812"
+      }
+    ],
+    [
+      "J1",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "3f8729a778148053",
+        "name": "USB-C-SMD_MC-311D"
+      },
+      {
+        "uuid": "3f8729a778148053",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "USB-C-SMD_MC-311D"
+      }
+    ],
+    [
+      "J2",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "24d4ae8facf91e57",
+        "name": "CONN-SMD_SM03B-SRSS-TB-LF-SN-P"
+      },
+      {
+        "uuid": "24d4ae8facf91e57",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_SM03B-SRSS-TB-LF-SN-P"
+      }
+    ],
+    [
+      "J3",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "39458653f716ed64",
+        "name": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN"
+      },
+      {
+        "uuid": "39458653f716ed64",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN"
+      }
+    ],
+    [
+      "J4",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "39458653f716ed64",
+        "name": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN"
+      },
+      {
+        "uuid": "39458653f716ed64",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN"
+      }
+    ],
+    [
+      "L1",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "500954ce9d2c7738",
+        "name": "IND-SMD_L4.0-W4.0_XAL4030-332MEC"
+      },
+      {
+        "uuid": "500954ce9d2c7738",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "IND-SMD_L4.0-W4.0_XAL4030-332MEC"
+      }
+    ],
+    [
+      "R1",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R2",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R3",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R4",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R5",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R6",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R7",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R8",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R9",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R10",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R11",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R12",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R13",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R14",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8daf9ebbd141117f",
+        "name": "R0603"
+      },
+      {
+        "uuid": "8daf9ebbd141117f",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "R0603"
+      }
+    ],
+    [
+      "SW5",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "1b8e367c1bf5a038",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      }
+    ],
+    [
+      "SW6",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "1b8e367c1bf5a038",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      }
+    ],
+    [
+      "SW7",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "1b8e367c1bf5a038",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      },
+      {
+        "uuid": "1b8e367c1bf5a038",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_SKQG_RECOMMENDED_R1"
+      }
+    ],
+    [
+      "U1",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "89e54ab0c306cde0",
+        "name": "WIRELM-SMD_ESP32-S3-WROOM-1"
+      },
+      {
+        "uuid": "89e54ab0c306cde0",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "WIRELM-SMD_ESP32-S3-WROOM-1"
+      }
+    ],
+    [
+      "U2",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "11a95e7bf310ca85",
+        "name": "LGA-14_L3.0-W2.5-P0.50-BR"
+      },
+      {
+        "uuid": "11a95e7bf310ca85",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "LGA-14_L3.0-W2.5-P0.50-BR"
+      }
+    ],
+    [
+      "U3",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "e1e99c4bf48ac88e",
+        "name": "MIC-SMD_6P-L3.5-W2.7-P0.90-BL"
+      },
+      {
+        "uuid": "e1e99c4bf48ac88e",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "MIC-SMD_6P-L3.5-W2.7-P0.90-BL"
+      }
+    ],
+    [
+      "U4",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "1ffe26dbb9a179e5",
+        "name": "PACK_V03_MAX98357A_T1633_R1"
+      },
+      {
+        "uuid": "1ffe26dbb9a179e5",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_MAX98357A_T1633_R1"
+      }
+    ],
+    [
+      "U5",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "dcaef99926b915ab",
+        "name": "PACK_V03_BQ25180_YBG_R1"
+      },
+      {
+        "uuid": "dcaef99926b915ab",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_BQ25180_YBG_R1"
+      }
+    ],
+    [
+      "U6",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "8a56f9ba59db6df1",
+        "name": "PACK_V03_DRV2605L_DGS_R2"
+      },
+      {
+        "uuid": "8a56f9ba59db6df1",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_DRV2605L_DGS_R2"
+      }
+    ],
+    [
+      "U8",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "585aaa85e41104e5",
+        "name": "PACK_V03_TPS63001_DRC_R2"
+      },
+      {
+        "uuid": "585aaa85e41104e5",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_TPS63001_DRC_R2"
+      }
+    ],
+    [
+      "U9",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "18b9400c0e71ad83",
+        "name": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+      },
+      {
+        "uuid": "18b9400c0e71ad83",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "name": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+      }
+    ],
+    [
+      "C9",
+      "physical change",
+      "rotation"
+    ],
+    [
+      "C9",
+      "physical pad change"
+    ],
+    [
+      "C9",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "85f9914adad26bc7",
+        "name": "C0805"
+      },
+      {
+        "uuid": "85f9914adad26bc7",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "C0805"
+      }
+    ],
+    [
+      "C21",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "bf623448d19a8750",
+        "name": "C0603"
+      },
+      {
+        "uuid": "bf623448d19a8750",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "C0603"
+      }
+    ],
+    [
+      "C22",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "bf623448d19a8750",
+        "name": "C0603"
+      },
+      {
+        "uuid": "bf623448d19a8750",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "C0603"
+      }
+    ],
+    [
+      "J5",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "652f1b3324a3593a",
+        "name": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2"
+      },
+      {
+        "uuid": "652f1b3324a3593a",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2"
+      }
+    ],
+    [
+      "J6",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "652f1b3324a3593a",
+        "name": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2"
+      },
+      {
+        "uuid": "652f1b3324a3593a",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2"
+      }
+    ],
+    [
+      "J7",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "2fb167db39f5d5b9",
+        "name": "PACK_V03_R5_WIRE_V_P3_PAD1_5x2"
+      },
+      {
+        "uuid": "2fb167db39f5d5b9",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_R5_WIRE_V_P3_PAD1_5x2"
+      }
+    ],
+    [
+      "J8",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "2fb167db39f5d5b9",
+        "name": "PACK_V03_R5_WIRE_V_P3_PAD1_5x2"
+      },
+      {
+        "uuid": "2fb167db39f5d5b9",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_R5_WIRE_V_P3_PAD1_5x2"
+      }
+    ],
+    [
+      "R15",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "cbc2853ae7812d3d",
+        "name": "R0603"
+      },
+      {
+        "uuid": "cbc2853ae7812d3d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R16",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "cbc2853ae7812d3d",
+        "name": "R0603"
+      },
+      {
+        "uuid": "cbc2853ae7812d3d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R17",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "cbc2853ae7812d3d",
+        "name": "R0603"
+      },
+      {
+        "uuid": "cbc2853ae7812d3d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R18",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "cbc2853ae7812d3d",
+        "name": "R0603"
+      },
+      {
+        "uuid": "cbc2853ae7812d3d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "R0603"
+      }
+    ],
+    [
+      "R19",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "cbc2853ae7812d3d",
+        "name": "R0603"
+      },
+      {
+        "uuid": "cbc2853ae7812d3d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "R0603"
+      }
+    ],
+    [
+      "U10",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "f64a6776405cfc8d",
+        "name": "PACK_V03_R5_TPS3808_DBV6"
+      },
+      {
+        "uuid": "f64a6776405cfc8d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "PACK_V03_R5_TPS3808_DBV6"
+      }
+    ],
+    [
+      "R20",
+      "SCH-PCB mismatch",
+      "footprint",
+      {
+        "libraryUuid": "fcdb968b44ed42aea16e526ed94a0932",
+        "uuid": "cbc2853ae7812d3d",
+        "name": "R0603"
+      },
+      {
+        "uuid": "cbc2853ae7812d3d",
+        "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+        "name": "R0603"
+      }
+    ]
+  ],
+  "corrected_parts": {
+    "C11": {
+      "manufacturerId": "CL10A475KA8NQNC",
+      "supplierId": "C69335",
+      "name": "={Value}",
+      "otherProperty": {
+        "Footprint": "C0603",
+        "LCSC Part Name": "4.7uF ±10% 25V",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL10A475KA8NQNC/70449.html",
+        "3D Model": "ac125912035d415993ca9572d50418b1|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "4.7uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "25V",
+        "Temperature Coefficient": "X5R",
+        "Description": "容值:4.7uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I83"
+      }
+    },
+    "D1": {
+      "manufacturerId": "SMF6.0A-T13",
+      "supplierId": "C1977303",
+      "name": "={Manufacturer Part}",
+      "otherProperty": {
+        "Footprint": "SOD-123F_L2.7-W1.7-LS3.6-RD",
+        "LCSC Part Name": "SMF6.0A-T13",
+        "Supplier Footprint": "SOD-123FL",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SMF6.0A-T13/2068841.html",
+        "3D Model": "e0168d97169c4b8cabcd0d078ef33aba|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SOD-123F_L2.7-W1.7-LS3.6-RD",
+        "3D Model Transform": "141.732,64.961,0,0,0,0,0,0,0",
+        "Polarity": "单向",
+        "Reverse Stand-Off Voltage (Vrwm)": "6V",
+        "Clamping Voltage": "10.3V",
+        "Peak Pulse Current (Ipp)": "19.4A",
+        "Peak Pulse Power Dissipation (Ppp)": "200W@10/1000us",
+        "Voltage - Breakdown": "6.67V",
+        "Reverse Leakage Current (Ir)": "400uA",
+        "Number of Channels": "单路",
+        "Operating Temperature": "-55C to +150C",
+        "level of protection": "IEC 61000-4-4；IEC 61000-4-2",
+        "Type": "TVS",
+        "Description": "SMF6.0A-T13; VRWM=6V; VBR=6.67..7.37V; VC=10.3V at 19.4A; same SMF series SOD-123FL land pattern as previous D1",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I170"
+      }
+    },
+    "R17": {
+      "manufacturerId": "RT0603BRD07221KL",
+      "supplierId": "C705748",
+      "name": "={Value}",
+      "otherProperty": {
+        "Footprint": "R0603",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08|97be4eb72ce146b1b2c83b2b56b91851",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "LCSC Part Name": "薄膜电阻 221kΩ ±0.1% 100mW",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/RT0603BRD07221KL/742268.html",
+        "Type": "薄膜电阻",
+        "Value": "221kΩ",
+        "Tolerance": "±0.1%",
+        "Power(Watts)": "100mW",
+        "Voltage-Supply(Max)": "75V",
+        "Temperature Coefficient": "±25ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:薄膜电阻;阻值:221kΩ;精度:±0.1%;功率:100mW;工作电压:75V;温度系数:±25ppm/℃;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I21"
+      }
+    },
+    "R18": {
+      "manufacturerId": "RT0603BRD0724K3L",
+      "supplierId": "C136968",
+      "name": "={Value}",
+      "otherProperty": {
+        "Footprint": "R0603",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08|97be4eb72ce146b1b2c83b2b56b91851",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "LCSC Part Name": "薄膜电阻 24.3kΩ ±0.1% 100mW",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/RT0603BRD0724K3L/148284.html",
+        "Type": "薄膜电阻",
+        "Value": "24.3kΩ",
+        "Tolerance": "±0.1%",
+        "Power(Watts)": "100mW",
+        "Temperature Coefficient": "±25ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Description": "电阻类型:薄膜电阻;阻值:24.3kΩ;精度:±0.1%;功率:100mW;工作电压:75V;温度系数:±25ppm/℃;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I22"
+      }
+    },
+    "C9": {
+      "manufacturerId": "CL21B225KAFNFNE",
+      "supplierId": "C364318",
+      "name": "={Value}",
+      "otherProperty": {
+        "Footprint": "C0805",
+        "3D Model": "1ba041120af144c991958decab20d241|97be4eb72ce146b1b2c83b2b56b91851",
+        "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+        "LCSC Part Name": "2.2uF ±10% 25V",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL21B225KAFNFNE/338655.html",
+        "Value": "2.2uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "25V",
+        "Temperature Coefficient": "X7R",
+        "Description": "2.2uF 25V X7R 0805; input capacitance sized for USB unplug detection; effective capacitance requires verification",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I865",
+        "USB Input Capacitance": "Effective >=1uF; total upper design budget 2.85uF"
+      }
+    }
+  },
+  "schematic_drc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "f58532fa44fc6033",
+          "sheet": "84f6d612d3f054de",
+          "name": "U4($1I5)"
+        },
+        {
+          "primitiveId": "1510ae06cd178a4a",
+          "sheet": "84f6d612d3f054de",
+          "name": "U5($1I6)"
+        },
+        {
+          "primitiveId": "17b831073f1f6e75",
+          "sheet": "84f6d612d3f054de",
+          "name": "U6($1I7)"
+        },
+        {
+          "primitiveId": "90b8f26806f99c74",
+          "sheet": "84f6d612d3f054de",
+          "name": "D1($1I170)"
+        },
+        {
+          "primitiveId": "27e06979d061f6e8",
+          "sheet": "84f6d612d3f054de",
+          "name": "U8($1I172)"
+        },
+        {
+          "primitiveId": "02adfc9594bbbbfb",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW1($1I211)"
+        },
+        {
+          "primitiveId": "42e13f8b4cfba813",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW2($1I212)"
+        },
+        {
+          "primitiveId": "5232633a34cc1d8f",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW3($1I213)"
+        },
+        {
+          "primitiveId": "396f16887ebf81ce",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW4($1I214)"
+        },
+        {
+          "primitiveId": "ab914ca4c4f2c078",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW5($1I215)"
+        },
+        {
+          "primitiveId": "51baa295fd3e7872",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW6($1I216)"
+        },
+        {
+          "primitiveId": "809ede46139f2faa",
+          "sheet": "84f6d612d3f054de",
+          "name": "SW7($1I217)"
+        },
+        {
+          "primitiveId": "cc5e738bb672bb7c",
+          "sheet": "84f6d612d3f054de",
+          "name": "R20($1I871)"
+        },
+        {
+          "primitiveId": "b0c3277913bea9e3",
+          "sheet": "502319e8b5256f52",
+          "name": "R15($2I19)"
+        },
+        {
+          "primitiveId": "7d03575ed17f8aa0",
+          "sheet": "502319e8b5256f52",
+          "name": "R16($2I20)"
+        },
+        {
+          "primitiveId": "ef3cba06e1d61d03",
+          "sheet": "502319e8b5256f52",
+          "name": "R19($2I23)"
+        },
+        {
+          "primitiveId": "8fa3a5e18fc8d8c8",
+          "sheet": "502319e8b5256f52",
+          "name": "U10($2I26)"
+        }
+      ]
+    }
+  ],
+  "physical_layers": [
+    {
+      "id": "[\"LAYER_PHYS\",3]",
+      "material": "",
+      "thickness": 0,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 1
+    },
+    {
+      "id": "[\"LAYER_PHYS\",7]",
+      "material": "",
+      "thickness": 0,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 2
+    },
+    {
+      "id": "[\"LAYER_PHYS\",5]",
+      "material": "",
+      "thickness": 0.598,
+      "permittivity": 3.8,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 3
+    },
+    {
+      "id": "[\"LAYER_PHYS\",1]",
+      "material": "Outer layer thickness 1oz",
+      "thickness": 1.378,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 1000
+    },
+    {
+      "id": "[\"LAYER_PHYS\",361]",
+      "material": "FR4 - 2 layer 1.2mm nominal; impedance pending",
+      "thickness": 43.291,
+      "permittivity": 4.6,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 1001
+    },
+    {
+      "id": "[\"LAYER_PHYS\",2]",
+      "material": "Outer layer thickness 1oz",
+      "thickness": 1.378,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 9000
+    },
+    {
+      "id": "[\"LAYER_PHYS\",6]",
+      "material": "",
+      "thickness": 0.598,
+      "permittivity": 3.8,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 10000
+    },
+    {
+      "id": "[\"LAYER_PHYS\",8]",
+      "material": "",
+      "thickness": 0,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 10001
+    },
+    {
+      "id": "[\"LAYER_PHYS\",4]",
+      "material": "",
+      "thickness": 0,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": true,
+      "zIndex": 10002
+    }
+  ],
+  "stack_total_mm": 1.1999721999999997,
+  "pass": false
+}

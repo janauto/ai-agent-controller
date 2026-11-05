@@ -1,0 +1,15 @@
+{
+  "scope": "65 main board components; 8 schematic remote/other components excluded explicitly",
+  "checked_components": 65,
+  "differences": [],
+  "excluded_schematic": [
+    "SW1",
+    "SW2",
+    "SW3",
+    "SW4",
+    "J9",
+    "J10",
+    "J11",
+    "J12"
+  ]
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "xy": [
+      3.4,
+      58.6
+    ],
+    "passed": false,
+    "conflicts": [
+      {
+        "new": "V0",
+        "net": "GND",
+        "other": "445fe9c2f515cab3",
+        "other_net": "VBAT",
+        "other_kind": "line",
+        "gap_mm": 0.032636,
+        "required_mm": 0.15200122
+      },
+      {
+        "new": "V0",
+        "net": "GND",
+        "other": "917ed1fc5dd6a6b3",
+        "other_net": "VBAT",
+        "other_kind": "line",
+        "gap_mm": 0.008445,
+        "required_mm": 0.15200122
+      },
+      {
+        "new": "V0",
+        "net": "GND",
+        "other": "cd78f76d9c21f376",
+        "other_net": "VSYS",
+        "other_kind": "line",
+        "gap_mm": 0.146585,
+        "required_mm": 0.15200122
+      },
+      {
+        "new": "V0",
+        "net": "GND",
+        "other": "b2c1cdc62976d7f6",
+        "other_net": "VSYS",
+        "other_kind": "line",
+        "gap_mm": 0.0,
+        "required_mm": 0.15200122
+      }
+    ]
+  },
+  {
+    "xy": [
+      4.5,
+      58.7
+    ],
+    "passed": true,
+    "conflicts": []
+  }
+]

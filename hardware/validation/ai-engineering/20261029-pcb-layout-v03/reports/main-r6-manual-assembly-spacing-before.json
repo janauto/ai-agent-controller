@@ -1,0 +1,519 @@
+{
+  "scope": "Same-side body and solder-envelope spacing; a manual-assembly screen, not IPC certification.",
+  "threshold_note": "1 mm is a project screening target, not a universal standard; decoupling and other justified exceptions require individual review.",
+  "component_count": 65,
+  "missing_native_body_outline": [
+    "J5",
+    "J6",
+    "J7",
+    "J8"
+  ],
+  "pairs_below_1mm": 40,
+  "pairs_below_2mm": [
+    {
+      "a": "C11",
+      "b": "U5",
+      "side": "A",
+      "body_gap_mm": 0.27,
+      "body_and_pad_envelope_gap_mm": 0.0
+    },
+    {
+      "a": "C13",
+      "b": "U6",
+      "side": "A",
+      "body_gap_mm": 1.1,
+      "body_and_pad_envelope_gap_mm": 0.0
+    },
+    {
+      "a": "C18",
+      "b": "U8",
+      "side": "A",
+      "body_gap_mm": 0.4,
+      "body_and_pad_envelope_gap_mm": 0.0
+    },
+    {
+      "a": "C20",
+      "b": "R9",
+      "side": "A",
+      "body_gap_mm": 0.7,
+      "body_and_pad_envelope_gap_mm": 0.0434
+    },
+    {
+      "a": "C19",
+      "b": "R9",
+      "side": "A",
+      "body_gap_mm": 0.9,
+      "body_and_pad_envelope_gap_mm": 0.163
+    },
+    {
+      "a": "C19",
+      "b": "U8",
+      "side": "A",
+      "body_gap_mm": 0.475,
+      "body_and_pad_envelope_gap_mm": 0.22
+    },
+    {
+      "a": "C17",
+      "b": "U8",
+      "side": "A",
+      "body_gap_mm": 0.621,
+      "body_and_pad_envelope_gap_mm": 0.2542
+    },
+    {
+      "a": "C18",
+      "b": "J3",
+      "side": "A",
+      "body_gap_mm": 0.975,
+      "body_and_pad_envelope_gap_mm": 0.27
+    },
+    {
+      "a": "R2",
+      "b": "J6",
+      "side": "B",
+      "body_gap_mm": null,
+      "body_and_pad_envelope_gap_mm": 0.318
+    },
+    {
+      "a": "R13",
+      "b": "J5",
+      "side": "B",
+      "body_gap_mm": null,
+      "body_and_pad_envelope_gap_mm": 0.318
+    },
+    {
+      "a": "C22",
+      "b": "R18",
+      "side": "B",
+      "body_gap_mm": 0.4,
+      "body_and_pad_envelope_gap_mm": 0.318
+    },
+    {
+      "a": "R17",
+      "b": "R18",
+      "side": "B",
+      "body_gap_mm": 0.7211,
+      "body_and_pad_envelope_gap_mm": 0.336
+    },
+    {
+      "a": "C2",
+      "b": "U2",
+      "side": "B",
+      "body_gap_mm": 0.65,
+      "body_and_pad_envelope_gap_mm": 0.35
+    },
+    {
+      "a": "SW7",
+      "b": "J7",
+      "side": "B",
+      "body_gap_mm": null,
+      "body_and_pad_envelope_gap_mm": 0.35
+    },
+    {
+      "a": "C1",
+      "b": "U2",
+      "side": "B",
+      "body_gap_mm": 0.7,
+      "body_and_pad_envelope_gap_mm": 0.4
+    },
+    {
+      "a": "C10",
+      "b": "C11",
+      "side": "A",
+      "body_gap_mm": 0.75,
+      "body_and_pad_envelope_gap_mm": 0.4
+    },
+    {
+      "a": "C4",
+      "b": "C6",
+      "side": "B",
+      "body_gap_mm": 0.8,
+      "body_and_pad_envelope_gap_mm": 0.45
+    },
+    {
+      "a": "C11",
+      "b": "C15",
+      "side": "A",
+      "body_gap_mm": 0.9553,
+      "body_and_pad_envelope_gap_mm": 0.4609
+    },
+    {
+      "a": "C18",
+      "b": "C19",
+      "side": "A",
+      "body_gap_mm": 1.275,
+      "body_and_pad_envelope_gap_mm": 0.52
+    },
+    {
+      "a": "C17",
+      "b": "L1",
+      "side": "A",
+      "body_gap_mm": 0.575,
+      "body_and_pad_envelope_gap_mm": 0.525
+    },
+    {
+      "a": "C19",
+      "b": "J3",
+      "side": "A",
+      "body_gap_mm": 1.65,
+      "body_and_pad_envelope_gap_mm": 0.525
+    },
+    {
+      "a": "R15",
+      "b": "R16",
+      "side": "B",
+      "body_gap_mm": 0.6,
+      "body_and_pad_envelope_gap_mm": 0.536
+    },
+    {
+      "a": "C10",
+      "b": "C9",
+      "side": "A",
+      "body_gap_mm": 1.353,
+      "body_and_pad_envelope_gap_mm": 0.5456
+    },
+    {
+      "a": "C21",
+      "b": "U10",
+      "side": "A",
+      "body_gap_mm": 1.9,
+      "body_and_pad_envelope_gap_mm": 0.55
+    },
+    {
+      "a": "C7",
+      "b": "C16",
+      "side": "B",
+      "body_gap_mm": 1.2,
+      "body_and_pad_envelope_gap_mm": 0.6
+    },
+    {
+      "a": "C13",
+      "b": "C17",
+      "side": "A",
+      "body_gap_mm": 0.975,
+      "body_and_pad_envelope_gap_mm": 0.625
+    },
+    {
+      "a": "J4",
+      "b": "U10",
+      "side": "A",
+      "body_gap_mm": 1.875,
+      "body_and_pad_envelope_gap_mm": 0.65
+    },
+    {
+      "a": "C15",
+      "b": "U4",
+      "side": "A",
+      "body_gap_mm": 0.922,
+      "body_and_pad_envelope_gap_mm": 0.6801
+    },
+    {
+      "a": "C3",
+      "b": "U3",
+      "side": "A",
+      "body_gap_mm": 0.775,
+      "body_and_pad_envelope_gap_mm": 0.725
+    },
+    {
+      "a": "C14",
+      "b": "U4",
+      "side": "A",
+      "body_gap_mm": 1.1,
+      "body_and_pad_envelope_gap_mm": 0.725
+    },
+    {
+      "a": "R3",
+      "b": "U3",
+      "side": "A",
+      "body_gap_mm": 0.775,
+      "body_and_pad_envelope_gap_mm": 0.743
+    },
+    {
+      "a": "R5",
+      "b": "U4",
+      "side": "A",
+      "body_gap_mm": 1.1,
+      "body_and_pad_envelope_gap_mm": 0.743
+    },
+    {
+      "a": "R14",
+      "b": "J5",
+      "side": "B",
+      "body_gap_mm": null,
+      "body_and_pad_envelope_gap_mm": 0.7434
+    },
+    {
+      "a": "C11",
+      "b": "C20",
+      "side": "A",
+      "body_gap_mm": 1.1011,
+      "body_and_pad_envelope_gap_mm": 0.7566
+    },
+    {
+      "a": "F1",
+      "b": "U9",
+      "side": "A",
+      "body_gap_mm": 0.917,
+      "body_and_pad_envelope_gap_mm": 0.7874
+    },
+    {
+      "a": "C12",
+      "b": "U6",
+      "side": "A",
+      "body_gap_mm": 2.3,
+      "body_and_pad_envelope_gap_mm": 0.825
+    },
+    {
+      "a": "C10",
+      "b": "R3",
+      "side": "A",
+      "body_gap_mm": 1.0,
+      "body_and_pad_envelope_gap_mm": 0.918
+    },
+    {
+      "a": "C14",
+      "b": "C15",
+      "side": "A",
+      "body_gap_mm": 1.3,
+      "body_and_pad_envelope_gap_mm": 0.95
+    },
+    {
+      "a": "L1",
+      "b": "U10",
+      "side": "A",
+      "body_gap_mm": 0.95,
+      "body_and_pad_envelope_gap_mm": 0.95
+    },
+    {
+      "a": "C17",
+      "b": "U4",
+      "side": "A",
+      "body_gap_mm": 1.669,
+      "body_and_pad_envelope_gap_mm": 0.9908
+    },
+    {
+      "a": "C20",
+      "b": "U8",
+      "side": "A",
+      "body_gap_mm": 1.3,
+      "body_and_pad_envelope_gap_mm": 1.05
+    },
+    {
+      "a": "R9",
+      "b": "U8",
+      "side": "A",
+      "body_gap_mm": 1.3,
+      "body_and_pad_envelope_gap_mm": 1.068
+    },
+    {
+      "a": "C7",
+      "b": "C8",
+      "side": "B",
+      "body_gap_mm": 1.2,
+      "body_and_pad_envelope_gap_mm": 1.1
+    },
+    {
+      "a": "C16",
+      "b": "R6",
+      "side": "B",
+      "body_gap_mm": 1.2,
+      "body_and_pad_envelope_gap_mm": 1.118
+    },
+    {
+      "a": "U5",
+      "b": "C9",
+      "side": "A",
+      "body_gap_mm": 1.17,
+      "body_and_pad_envelope_gap_mm": 1.12
+    },
+    {
+      "a": "C18",
+      "b": "L1",
+      "side": "A",
+      "body_gap_mm": 1.175,
+      "body_and_pad_envelope_gap_mm": 1.125
+    },
+    {
+      "a": "C19",
+      "b": "C20",
+      "side": "A",
+      "body_gap_mm": 1.7279,
+      "body_and_pad_envelope_gap_mm": 1.1343
+    },
+    {
+      "a": "C8",
+      "b": "C16",
+      "side": "B",
+      "body_gap_mm": 1.6279,
+      "body_and_pad_envelope_gap_mm": 1.1662
+    },
+    {
+      "a": "R4",
+      "b": "R16",
+      "side": "B",
+      "body_gap_mm": 1.3,
+      "body_and_pad_envelope_gap_mm": 1.236
+    },
+    {
+      "a": "J1",
+      "b": "R7",
+      "side": "B",
+      "body_gap_mm": 2.325,
+      "body_and_pad_envelope_gap_mm": 1.2908
+    },
+    {
+      "a": "J1",
+      "b": "R8",
+      "side": "B",
+      "body_gap_mm": 2.325,
+      "body_and_pad_envelope_gap_mm": 1.2908
+    },
+    {
+      "a": "U3",
+      "b": "R20",
+      "side": "A",
+      "body_gap_mm": 1.5853,
+      "body_and_pad_envelope_gap_mm": 1.299
+    },
+    {
+      "a": "D1",
+      "b": "R8",
+      "side": "B",
+      "body_gap_mm": 2.05,
+      "body_and_pad_envelope_gap_mm": 1.443
+    },
+    {
+      "a": "D1",
+      "b": "R7",
+      "side": "B",
+      "body_gap_mm": 2.05,
+      "body_and_pad_envelope_gap_mm": 1.4431
+    },
+    {
+      "a": "C22",
+      "b": "R17",
+      "side": "B",
+      "body_gap_mm": 1.7464,
+      "body_and_pad_envelope_gap_mm": 1.5186
+    },
+    {
+      "a": "R1",
+      "b": "R2",
+      "side": "B",
+      "body_gap_mm": 1.6,
+      "body_and_pad_envelope_gap_mm": 1.536
+    },
+    {
+      "a": "C8",
+      "b": "R6",
+      "side": "B",
+      "body_gap_mm": 2.2,
+      "body_and_pad_envelope_gap_mm": 1.5434
+    },
+    {
+      "a": "C20",
+      "b": "U5",
+      "side": "A",
+      "body_gap_mm": 1.595,
+      "body_and_pad_envelope_gap_mm": 1.545
+    },
+    {
+      "a": "J2",
+      "b": "R9",
+      "side": "A",
+      "body_gap_mm": 1.7651,
+      "body_and_pad_envelope_gap_mm": 1.5452
+    },
+    {
+      "a": "C13",
+      "b": "L1",
+      "side": "A",
+      "body_gap_mm": 1.6,
+      "body_and_pad_envelope_gap_mm": 1.55
+    },
+    {
+      "a": "D1",
+      "b": "J1",
+      "side": "B",
+      "body_gap_mm": 2.275,
+      "body_and_pad_envelope_gap_mm": 1.5974
+    },
+    {
+      "a": "C10",
+      "b": "C15",
+      "side": "A",
+      "body_gap_mm": 2.2,
+      "body_and_pad_envelope_gap_mm": 1.6
+    },
+    {
+      "a": "R4",
+      "b": "R10",
+      "side": "B",
+      "body_gap_mm": 2.2204,
+      "body_and_pad_envelope_gap_mm": 1.6801
+    },
+    {
+      "a": "C10",
+      "b": "U5",
+      "side": "A",
+      "body_gap_mm": 1.77,
+      "body_and_pad_envelope_gap_mm": 1.72
+    },
+    {
+      "a": "L1",
+      "b": "C21",
+      "side": "A",
+      "body_gap_mm": 1.8,
+      "body_and_pad_envelope_gap_mm": 1.75
+    },
+    {
+      "a": "J4",
+      "b": "L1",
+      "side": "A",
+      "body_gap_mm": 2.875,
+      "body_and_pad_envelope_gap_mm": 1.8
+    },
+    {
+      "a": "SW5",
+      "b": "SW6",
+      "side": "B",
+      "body_gap_mm": 1.8,
+      "body_and_pad_envelope_gap_mm": 1.8
+    },
+    {
+      "a": "SW6",
+      "b": "SW7",
+      "side": "B",
+      "body_gap_mm": 1.8,
+      "body_and_pad_envelope_gap_mm": 1.8
+    },
+    {
+      "a": "C5",
+      "b": "R6",
+      "side": "B",
+      "body_gap_mm": 2.5,
+      "body_and_pad_envelope_gap_mm": 1.8497
+    },
+    {
+      "a": "J3",
+      "b": "R9",
+      "side": "A",
+      "body_gap_mm": 2.2239,
+      "body_and_pad_envelope_gap_mm": 1.8822
+    },
+    {
+      "a": "C3",
+      "b": "R20",
+      "side": "A",
+      "body_gap_mm": 2.6,
+      "body_and_pad_envelope_gap_mm": 1.9434
+    },
+    {
+      "a": "C7",
+      "b": "R6",
+      "side": "B",
+      "body_gap_mm": 2.5554,
+      "body_and_pad_envelope_gap_mm": 1.9661
+    }
+  ],
+  "snapshot_sha256": "76df8ff3f0f02489fe4c3b1c978ad75592e33a808344e20b7b02159e520852a0"
+}

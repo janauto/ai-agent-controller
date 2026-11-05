@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "revision": "20261028-232237-captured-draft",
+  "project_uuid": "da0f3deddf6b4ffa81a00b0b085918dd",
+  "schematic_uuid": "8c7883d2e7a5118d",
+  "pcb_uuid": "9ad23b749a0c2b40",
+  "input_source_note": "/Users/linxiansheng/Library/Mobile Documents/iCloud~md~obsidian/Documents/OBVault/20-29 领域/26 未归档/10月28日AI键盘硬件选型.md",
+  "inputs": [
+    {
+      "role": "schematic",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/PCB准入核验/嘉立创实时回读.json",
+      "sha256": "2fba875a81c55b59b5ecce1aaef1a10eda550b9376f10207da6fb99ee774e21d"
+    },
+    {
+      "role": "pcb",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/PCB准入核验/产品PCB实时回读.json",
+      "sha256": "f16a90394d757fc200278eb9138c676f9d8ce7b8e212b6d388854a6a6c4bcfff"
+    },
+    {
+      "role": "requirements",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/需求基线.json",
+      "sha256": "12bed9af448f6ca56e981e2bd3834747957535c5133c1154ca54e3b1398c7d8e"
+    },
+    {
+      "role": "bom",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/当前BOM待核对.csv",
+      "sha256": "10a6a7639a9a9d0c78762e6a05315243f64886bbfadd35389d14957b45cfa65b"
+    },
+    {
+      "role": "constraints",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/PCB与工况约束.json",
+      "sha256": "b8018f2f66c7500f221a6fc1838190076cf97192b080784a817458cdfa608dee"
+    },
+    {
+      "role": "sources",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/来源与适用范围.json",
+      "sha256": "37876538aefe89da3e2ad7331ccde7d583ccda215ed982b6a63a5415a57726d0"
+    },
+    {
+      "role": "pin_semantics",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/引脚语义待核对.json",
+      "sha256": "2464565c5da6d7e0ef576bf3f639f7aaacd134e6a822c33013d005c32f5db898"
+    },
+    {
+      "role": "selection_note",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/输入选型快照.md",
+      "sha256": "befd62411c703737438c66535f733bc150a6b1b311f1a64381485cf56cf8e9d4"
+    },
+    {
+      "role": "project_interfaces",
+      "path": "docs/engineering/05-接口与待定项.md",
+      "sha256": "4d2075980c8b358628f01048b493e96313bb1312d79b51183df283391aff8a07"
+    },
+    {
+      "role": "datasheet:ESP32-S3-WROOM",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/ESP32-S3-WROOM.pdf",
+      "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435"
+    },
+    {
+      "role": "datasheet:BMI270",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/BMI270.pdf",
+      "sha256": "f68ce3c74f011a80bbe4b0279c4abe9609a71a5dcda75a951381d77112e005fb"
+    },
+    {
+      "role": "datasheet:MAX98357A",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/MAX98357A.pdf",
+      "sha256": "dea228ad619901d34c2f5f106243bdb9b9e95e38989d4d66fd6c6c489bfa6f1c"
+    },
+    {
+      "role": "datasheet:BQ25180",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/BQ25180.pdf",
+      "sha256": "c2008f613723fec3b7b2d0b61dc3909de0816ecaae8290c7b826613071cc0790"
+    },
+    {
+      "role": "datasheet:DRV2605L",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/DRV2605L.pdf",
+      "sha256": "0597de48de2dd1d08d3d2a801ced819c1c756f152916367608b9146c927bb290"
+    },
+    {
+      "role": "datasheet:USB4105",
+      "path": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/USB4105.pdf",
+      "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5"
+    }
+  ],
+  "reviews": {}
+}

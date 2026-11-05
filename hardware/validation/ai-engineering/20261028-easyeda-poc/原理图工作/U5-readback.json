@@ -1,0 +1,70 @@
+{
+  "type": "result",
+  "id": "be4d5ad4-92cb-46ce-89d4-555b8c16e2d7",
+  "result": {
+    "id": "1510ae06cd178a4a",
+    "ref": "U5",
+    "part": "BQ25180YBGR",
+    "c": "C3682423",
+    "pins": [
+      {
+        "number": "B1",
+        "name": "SCL",
+        "x": 455,
+        "y": 1265,
+        "type": "Undefined"
+      },
+      {
+        "number": "C1",
+        "name": "SDA",
+        "x": 455,
+        "y": 1255,
+        "type": "Undefined"
+      },
+      {
+        "number": "B2",
+        "name": "SYS",
+        "x": 455,
+        "y": 1245,
+        "type": "Undefined"
+      },
+      {
+        "number": "D2",
+        "name": "GND",
+        "x": 455,
+        "y": 1235,
+        "type": "Undefined"
+      },
+      {
+        "number": "D1",
+        "name": "TS/MR",
+        "x": 545,
+        "y": 1235,
+        "type": "Undefined"
+      },
+      {
+        "number": "A2",
+        "name": "IN",
+        "x": 545,
+        "y": 1245,
+        "type": "Undefined"
+      },
+      {
+        "number": "C2",
+        "name": "BAT",
+        "x": 545,
+        "y": 1255,
+        "type": "Undefined"
+      },
+      {
+        "number": "A1",
+        "name": "/INT",
+        "x": 545,
+        "y": 1265,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793196999914
+}

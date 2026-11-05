@@ -1,0 +1,53 @@
+{
+  "uuid": "0a47c79baacd43f7acc3b52d574f6643",
+  "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+  "classification": [],
+  "ordinal": 0,
+  "name": "PACK_V03_R5_TYPED_C364318_R2",
+  "symbolName": "PACK_V03_ERC_C9",
+  "symbolUuid": "c5d7578d7ffb461ca7561b926dadac01",
+  "footprintName": "C0805",
+  "footprintUuid": "133c73bb79b544b99f0756a94010b2d2",
+  "model3DName": "C0805_L2.0-W1.3-H1.3",
+  "model3DUuid": "1ba041120af144c991958decab20d241",
+  "imageUuid": "",
+  "description": "2.2uF 25V X7R 0805; input capacitance sized for USB unplug detection; effective capacitance requires verification",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturerId": "CL21B225KAFNFNE",
+  "supplier": "LCSC",
+  "supplierId": "C364318",
+  "otherProperty": {
+    "3D Model": "1ba041120af144c991958decab20d241",
+    "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+    "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+    "Add into BOM": "yes",
+    "Convert to PCB": "yes",
+    "Designator": "C?",
+    "Footprint": "133c73bb79b544b99f0756a94010b2d2",
+    "Name": "={Value}",
+    "Symbol": "c5d7578d7ffb461ca7561b926dadac01",
+    "Manufacturer": "SAMSUNG(三星)",
+    "Supplier": "LCSC",
+    "Manufacturer Part": "CL21B225KAFNFNE",
+    "Supplier Part": "C364318",
+    "LCSC Part Name": "2.2uF ±10% 25V",
+    "Supplier Footprint": "0805",
+    "JLCPCB Part Class": "Extended Part",
+    "Datasheet": "https://item.szlcsc.com/datasheet/CL21B225KAFNFNE/338655.html",
+    "Value": "2.2uF",
+    "Tolerance": "±10%",
+    "Voltage Rating": "25V",
+    "Temperature Coefficient": "X7R",
+    "Description": "2.2uF 25V X7R 0805; input capacitance sized for USB unplug detection; effective capacitance requires verification",
+    "SymbolName": {
+      "name": "PACK_V03_ERC_C9",
+      "uuid": "c5d7578d7ffb461ca7561b926dadac01",
+      "source": ""
+    },
+    "FootprintName": {
+      "name": "C0805",
+      "uuid": "133c73bb79b544b99f0756a94010b2d2",
+      "source": ""
+    }
+  }
+}

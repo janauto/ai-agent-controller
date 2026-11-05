@@ -1,0 +1,82 @@
+{
+  "status": "BUILD_AND_NATIVE_TESTS_PASS_FEATURES_INCOMPLETE",
+  "sdk": "ESP-IDF 5.2.3 with preserved pre-existing user FreeRTOS changes",
+  "features": [
+    "USB HID + control + UAC2 mono16k",
+    "BLE HOGP mouse + encrypted custom GATT control; persisted single bond",
+    "USB priority and transport-generation held-key quarantine",
+    "IMU SPI relative pointing",
+    "held-trigger PDM audio",
+    "MAX17048 + DRV2605L state machines",
+    "25 ms button filter; fail-closed recording and lease handling"
+  ],
+  "incomplete": [
+    "Wi-Fi audio transport and configuration",
+    "Explicit BLE re-pair/settings flow",
+    "Actual host USB/BLE bridge",
+    "Physical pairing, enumeration, audio, sensors and actuation unavailable without prototype"
+  ],
+  "physical_validation": false,
+  "sources": {
+    "firmware/core/audio_coefficients.h": "dec0ac75a35c5b07139eb34303e8c069708f4e10280ef16ffc8753f10b5df9ee",
+    "firmware/core/audio_filter.c": "2d8790ee9ad1c049f7fc3cdffcb4e0a8f2a89df7886cb337391ac1f2f9b5dc08",
+    "firmware/core/audio_filter.h": "615c24c6643c3504bb2cf26c4310dfaffad23e066781550abe9a4e59a059e2fb",
+    "firmware/core/board_config.h": "57e4c9afed9de3067ce14f622a2592c91ba400d061e77ddb4fb3c161a0d37108",
+    "firmware/core/controller.c": "621ac35a0c70bae4dc80de2d87dd36babb1612c51fdb5684934c90cc4c93754b",
+    "firmware/core/controller.h": "02acc611db3b99b08a40f4ad484f6f27527462a3216525415a89795af494c0e3",
+    "firmware/core/link_policy.c": "9d4201a90e7f8df62d3f7d3fb6902d99744007ba1e5d7935d7943a8bf8fb5bec",
+    "firmware/core/link_policy.h": "4abd862f477df43553c33d12af681cda24af360d53044940108616a2ac6300a4",
+    "firmware/core/motion.c": "35c2984b6f9fa0644e323bf9d8295d3ee95d28acddaf81aa32cdfd2579464d7d",
+    "firmware/core/motion.h": "3ec775fa3786e0c05330f0bbd539c1e8dce4e5a40bfb151f473a5626b634c6bc",
+    "firmware/core/peripherals.c": "4410e1739fa05db955d375a3a8e59f9dcf1919a90cbb0fc59102fe3c63194c0c",
+    "firmware/core/peripherals.h": "0de86f0a07df3ba3fef4abf46fa3aa6c26643223337afc30a54733a1409289b4",
+    "firmware/core/protocol.c": "b66d497a8ee7d56d3329dc234a0ba56b3b3fc93368911343737bff81928415f3",
+    "firmware/core/protocol.h": "7752d3c2529cf07a45ee3d34698389b165642e6f221a7e982bd7c8f375b9c561",
+    "firmware/main/aikey_tusb_config.h": "3397c9596608f35f2330ce6701e24d8c7c9f9ee971f102f02c676aae1ca07c4f",
+    "firmware/main/app_main.c": "d86c9879eab9555b4432827d66580b7dfd7cc4d4e5287313519a1ad8e552900e",
+    "firmware/main/audio_capture.c": "ff6f4513ec223c8adec9a8211e32a570dfa9e92fa50a41b99651ec921bb3c663",
+    "firmware/main/audio_capture.h": "e0685b0f1695cb6bd0f900aaa27859955703321ebe80007114e1ae7ced37deeb",
+    "firmware/main/ble_transport.c": "748115b60721b18d360d9bf064546618229e834a6230362fb02c95d7d31ca340",
+    "firmware/main/ble_transport.h": "e9761d8fa76fc866194c97788c67ca5c118952bfaefc0b0ac4547a7558a23ce8",
+    "firmware/main/imu.c": "f12cac514e837bdfbc281da1612c4049cc644d83e25ca43e73d0943409d5ff83",
+    "firmware/main/imu.h": "48f16527276c52e1fa70d93f42321792cbcf879b9c2a899873d5d6ca4b5a0f0a",
+    "firmware/main/peripheral_bus.c": "fe2584c5b6aae6db6f14bb5741f215f773c8f471b75ba3376e9dcd852b7f0df4",
+    "firmware/main/peripheral_bus.h": "9d7dd6cda910334e49ccb6d54e9fca4c04ccd2a0a873a1326657ee505ee3b23a",
+    "firmware/main/usb_transport.c": "a51fa46ad11592521f106caeccdcf2d764e86cbafe5d81cc563a5b22bdf1bba9",
+    "firmware/main/usb_transport.h": "051c7e3b5baab091badd4fa9b6bf4463909d3e231bb0ef5086de58f56d33b3ee",
+    "spec/board.json": "7fa6e409c289edaa8bd3a650bf57a9863fb0e0cb90fe0d7c2c6a25a593ebea97",
+    "firmware/sdkconfig": "32cd8a8752c7d2356fb93692dbba02cda5f3dc9bd35b6f067e1609ac611057bf",
+    "firmware/sdkconfig.defaults": "ef59ab87653ae20dea45141abd90bf306d7e32a804fbd3476e0e6a047df28696",
+    "firmware/dependencies.lock": "99ba526d5baf55fc6c9ed4e8f9e51015f21a52f30337d0bbd2b8b1fd97716e1e",
+    "firmware/partitions.csv": "6588fb2151d10c7a30ffdddf23b4d6d502b71675b7bb3990d715879a315aa814",
+    "firmware/main/CMakeLists.txt": "cf3ececd058dd8b3be35dc12286ca0991c57124f898a1d5f1033d784c71b584d"
+  },
+  "artifacts": [
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/aikey_rev_a.elf",
+      "bytes": 7994892,
+      "sha256": "5d5a64b02ad23e84c408832ef7f0002e19262fe7d3c302942db865c899bbf09a"
+    },
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/aikey_rev_a.bin",
+      "bytes": 656064,
+      "sha256": "40c591969d26f8ad0cd6db7f4310bb824eb0a5af831a72b881c09dbdb8131475"
+    },
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/bootloader/bootloader.bin",
+      "bytes": 21616,
+      "sha256": "a69da401af804f6338dac72f105252c73695cf2e05ae740b07a246c938039e25"
+    },
+    {
+      "path": "/Users/linxiansheng/.cache/ai-key-rev-a/build/partition_table/partition-table.bin",
+      "bytes": 3072,
+      "sha256": "9bf8bab1ebef6cb0389b156e13a0665d55eadfa7d068581a01d30cc40677c09b"
+    }
+  ],
+  "evidence": [
+    "reports/firmware-ble-integrated-build.log",
+    "reports/firmware-native-tests.json",
+    "reports/usb-descriptor-check.json",
+    "reports/ble-descriptor-check.json"
+  ]
+}

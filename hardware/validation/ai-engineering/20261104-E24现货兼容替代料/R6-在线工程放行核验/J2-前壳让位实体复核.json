@@ -1,0 +1,11 @@
+{
+  "source_step_sha256": "1125d1221767a48644f223c75511614d9dd8143edd8ae473049d788a0689dbf2",
+  "front_original_valid": true,
+  "front_modified_valid": true,
+  "front_original_solids": 1,
+  "front_modified_solids": 1,
+  "volume_cut_mm3": 4.555955252639251,
+  "body_clearance_volume_still_intersecting_front_mm3": 0.0,
+  "distance_to_outer_skin_mm": 4.563105734328027,
+  "scope": "Connector body and 0.25 mm clearance only. Installed plug, wires, shell load and external profile release pending."
+}

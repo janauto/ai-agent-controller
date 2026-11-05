@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "6b9b483b-78e9-4753-a3fc-8045b7b1c25f",
+  "result": {
+    "id": "a5330c9b82e1d59a",
+    "ref": "C1",
+    "part": "CL10B104KB8NNNC",
+    "c": "C1591",
+    "pins": [
+      {
+        "number": "1",
+        "name": "1",
+        "x": 980,
+        "y": 490,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "2",
+        "x": 1020,
+        "y": 490,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197180889
+}

@@ -1,0 +1,21 @@
+{
+  "status": "GEOMETRY_VALID_ASSEMBLY_CHECK_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN04.FCStd",
+  "parts": 48,
+  "single_solid_shells": {
+    "FingerShellSupported": 1,
+    "TopCoverSupported": 1
+  },
+  "antenna_fpc_bbox_mm": [
+    7,
+    47,
+    0.1
+  ],
+  "antenna_allocation": "Mechanical fit only; 100 mm cable and connector not yet routed, RF performance untested",
+  "remaining": [
+    "native full interference and key sweep validation",
+    "top cover retention screws",
+    "all remaining board and battery retention",
+    "wiring and acoustic/optical paths"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "result",
+  "id": "80c4acdc-b251-4a2d-b52b-1ac26edb739e",
+  "result": {
+    "id": "ba868a6d061d92d2",
+    "ref": "C8",
+    "part": "CL10B104KB8NNNC",
+    "c": "C1591",
+    "pins": [
+      {
+        "number": "1",
+        "name": "1",
+        "x": 630,
+        "y": 350,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "2",
+        "x": 670,
+        "y": 350,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197321989
+}

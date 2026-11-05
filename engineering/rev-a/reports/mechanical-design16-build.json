@@ -1,0 +1,161 @@
+{
+  "status": "AUDIO_MOUNTS_LOCAL_PASS_FULL_DELTA_PENDING",
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN16.FCStd",
+  "sha256": "19dc49abc6efd6268d73d0c97c37ff18f52ee76540878df4bcafd485a014db67",
+  "parts": 78,
+  "local_checks": [
+    {
+      "a": "LRAAdhesive",
+      "b": "LRA",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "LRAAdhesive",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicNutL",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicNutL",
+      "b": "MicScrewL",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewL",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewL",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewL",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewL",
+      "b": "MicRetainer",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicNutR",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicNutR",
+      "b": "MicScrewR",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewR",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewR",
+      "b": "FingerShellSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewR",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicScrewR",
+      "b": "MicRetainer",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicRetainer",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicRetainer",
+      "b": "MicPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicRetainer",
+      "b": "LeftKey",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicRetainer",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicAcousticGasket",
+      "b": "PalmShell",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicAcousticGasket",
+      "b": "MicPCBAssembly",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "MicAcousticGasket",
+      "b": "TopCoverSupported",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "FingerShellSupported",
+      "b": "LRA",
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "TopCoverSupported",
+      "b": "MicPCBAssembly",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "invalid": [],
+  "microphone": {
+    "port_mm": [
+      -13,
+      107.5,
+      -6
+    ],
+    "board_nominal_thickness_mm": 0.8,
+    "gasket_od_id_installed_mm": [
+      3,
+      1.4,
+      0.5
+    ],
+    "duct_diameter_mm": 1.4,
+    "retention": "M1.6x5 removable perimeter clamp and captive nuts"
+  },
+  "lra": {
+    "seat_id_mm": 10.4,
+    "body_nominal_mm": [
+      10,
+      3.7
+    ],
+    "datasheet_tolerance_mm": [
+      0.1,
+      0.15
+    ],
+    "adhesive_installed_mm": 0.15,
+    "wire_exit_mm": [
+      2.4,
+      1.2
+    ]
+  },
+  "remaining": [
+    "Full static and key-motion verification",
+    "Acoustic duct continuity and assembly path check",
+    "Foam/adhesive specification and physical acoustic/haptic qualification",
+    "Lead routing/strain relief"
+  ]
+}

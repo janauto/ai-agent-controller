@@ -1,0 +1,579 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "e0c235bc-10ce-52a7-b6ed-28707d3240f9")
+  (paper "A4")
+  (title_block
+    (title "AI KEY top key daughterboard")
+    (rev "A.1")
+    (comment 1 "SKQGABE010; 9 x 9 x 0.8 mm; pull-up on main board")
+  )
+  (lib_symbols
+    (symbol "AIKEY:SW_SPST"
+      (pin_names
+        (offset 0)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "SW"
+        (at 0 3.175 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "SW_SPST"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:SW_SPST_SKQG_WithStem"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Single Pole Single Throw (SPST) switch"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "switch lever"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "SW_SPST_0_0"
+        (circle
+          (center -2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -1.524 0.254)
+            (xy 1.524 1.778)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center 2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "SW_SPST_1_1"
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "B"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:TestPoint"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.762)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "test point"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+  (wire
+    (pts
+      (xy 100.33 76.2)
+      (xy 95.25 76.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "ff135776-f77c-5be0-af49-d0d4d27ff633")
+  )
+  (label "KEY"
+    (at 95.25 76.2 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "197cc603-d263-5ba9-b562-112d12c5274a")
+  )
+  (wire
+    (pts
+      (xy 110.49 76.2)
+      (xy 115.57 76.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "275305f0-4b78-59ff-99c9-78d243df1d82")
+  )
+  (label "GND"
+    (at 115.57 76.2 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "6deb702a-8389-5c07-b6f8-2f6b0061151e")
+  )
+  (symbol
+    (lib_id "AIKEY:SW_SPST")
+    (at 105.41 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a019755f-e75c-5f28-abc5-96d0e005a17a")
+    (property "Reference" "SW1"
+      (at 105.41 69.85000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "SKQGABE010"
+      (at 105.41 72.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:SW_SPST_SKQG_WithStem"
+      (at 105.41 72.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SKQGABE010/"
+      (at 105.41 72.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Single Pole Single Throw (SPST) switch"
+      (at 105.41 72.39 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "b8fa9b35-9f2b-5f2a-a78f-49fc9459d273")
+    )
+    (pin "2"
+      (uuid "51861aa4-746a-5808-b8c4-b5cbf38a43ff")
+    )
+    (instances
+      (project "aikey_top_key"
+        (path "/e0c235bc-10ce-52a7-b6ed-28707d3240f9"
+          (reference "SW1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 76.2 63.5)
+      (xy 76.2 68.58)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "404f0a54-6077-5762-87de-0b410cb72435")
+  )
+  (label "KEY"
+    (at 76.2 68.58 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "5b85a1a1-3bff-57ab-9c07-d59a8a028dd9")
+  )
+  (symbol
+    (lib_id "AIKEY:TestPoint")
+    (at 76.2 63.5 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "7b54db4d-b2f3-55d4-9fe9-cb7c26227caf")
+    (property "Reference" "TP1"
+      (at 76.2 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "KEY_WIRE"
+      (at 76.2 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 76.2 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 76.2 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 76.2 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "c1ab250e-11a9-5243-9658-531d266a41b2")
+    )
+    (instances
+      (project "aikey_top_key"
+        (path "/e0c235bc-10ce-52a7-b6ed-28707d3240f9"
+          (reference "TP1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 134.62 88.9)
+      (xy 134.62 93.98)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "0f31573a-f4b4-5e78-b2b3-4bfc38382ca8")
+  )
+  (label "GND"
+    (at 134.62 93.98 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left bottom)
+    )
+    (uuid "425ec952-3b26-510f-82f8-90b972893da9")
+  )
+  (symbol
+    (lib_id "AIKEY:TestPoint")
+    (at 134.62 88.9 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "5c5d176b-d03b-547e-a98b-ebe69b6fd9a4")
+    (property "Reference" "TP2"
+      (at 134.62 82.55000000000001 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "GND_WIRE"
+      (at 134.62 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 134.62 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 134.62 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 134.62 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "9dac75a7-a0a8-5901-ac3a-fc6d27103e22")
+    )
+    (instances
+      (project "aikey_top_key"
+        (path "/e0c235bc-10ce-52a7-b6ed-28707d3240f9"
+          (reference "TP2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (text "Mainboard: 10k pull-up to 3V3. GPIO active low.\nSW1: ALPS SKQGABE010, 1.57 N, 0.25 mm nominal.\nTP1/TP2: backside solder terminals; no connector fitted.\nProvide wire strain relief in enclosure. No battery voltage on KEY."
+    (at 63.5 114.3 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "b089eb58-3bde-53c9-af7f-9f77efc69bf8")
+  )
+)

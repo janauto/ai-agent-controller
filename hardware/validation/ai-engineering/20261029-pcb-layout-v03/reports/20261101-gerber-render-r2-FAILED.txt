@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/scripts/render_release_gerber.py", line 28, in <module>
+    copper=geometry(GerberFile.open(next(G.glob('*.'+cu))))
+  File "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pcb-layout-v03/scripts/finish_silkscreen_cam.py", line 31, in geometry
+    assert polygon.is_valid
+AssertionError

@@ -1,0 +1,974 @@
+{
+  "header": {
+    "docType": "FOOTPRINT",
+    "client": "b5cfeeb24f8ea679",
+    "uuid": "39458653f716ed64",
+    "updateTime": 1793197510944,
+    "version": "1640937724000",
+    "editVersion": "4.1.78",
+    "user": {
+      "uuid": "39458653f716ed64"
+    }
+  },
+  "records": [
+    [
+      {
+        "type": "DOCHEAD",
+        "ticket": 2481
+      },
+      {
+        "docType": "FOOTPRINT",
+        "client": "b5cfeeb24f8ea679",
+        "uuid": "39458653f716ed64",
+        "updateTime": 1793197510944,
+        "version": "1640937724000",
+        "editVersion": "4.1.78",
+        "user": {
+          "uuid": "39458653f716ed64"
+        }
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 1,
+        "id": "[\"LAYER\",1]"
+      },
+      {
+        "layerType": "TOP",
+        "layerName": "Top Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#FF0000",
+        "activateTransparency": 1,
+        "inactiveColor": "#7F0000",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 2,
+        "id": "[\"LAYER\",2]"
+      },
+      {
+        "layerType": "BOTTOM",
+        "layerName": "Bottom Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#0000FF",
+        "activateTransparency": 1,
+        "inactiveColor": "#00007F",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 3,
+        "id": "[\"LAYER\",3]"
+      },
+      {
+        "layerType": "TOP_SILK",
+        "layerName": "Top Silkscreen Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#FFCC00",
+        "activateTransparency": 1,
+        "inactiveColor": "#7F6600",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 4,
+        "id": "[\"LAYER\",4]"
+      },
+      {
+        "layerType": "BOT_SILK",
+        "layerName": "Bottom Silkscreen Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#66CC33",
+        "activateTransparency": 1,
+        "inactiveColor": "#336619",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 5,
+        "id": "[\"LAYER\",7]"
+      },
+      {
+        "layerType": "TOP_PASTE_MASK",
+        "layerName": "Top Paste Mask Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#808080",
+        "activateTransparency": 1,
+        "inactiveColor": "#404040",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 6,
+        "id": "[\"LAYER\",8]"
+      },
+      {
+        "layerType": "BOT_PASTE_MASK",
+        "layerName": "Bottom Paste Mask Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#800000",
+        "activateTransparency": 1,
+        "inactiveColor": "#400000",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 7,
+        "id": "[\"LAYER\",5]"
+      },
+      {
+        "layerType": "TOP_SOLDER_MASK",
+        "layerName": "Top Solder Mask Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#800080",
+        "activateTransparency": 1,
+        "inactiveColor": "#400040",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 8,
+        "id": "[\"LAYER\",6]"
+      },
+      {
+        "layerType": "BOT_SOLDER_MASK",
+        "layerName": "Bottom Solder Mask Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#AA00FF",
+        "activateTransparency": 1,
+        "inactiveColor": "#55007F",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 9,
+        "id": "[\"LAYER\",13]"
+      },
+      {
+        "layerType": "DOCUMENT",
+        "layerName": "Document Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#FFFFFF",
+        "activateTransparency": 1,
+        "inactiveColor": "#7F7F7F",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 10,
+        "id": "[\"LAYER\",11]"
+      },
+      {
+        "layerType": "OUTLINE",
+        "layerName": "Board Outline Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#FF00FF",
+        "activateTransparency": 1,
+        "inactiveColor": "#7F007F",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 11,
+        "id": "[\"LAYER\",12]"
+      },
+      {
+        "layerType": "MULTI",
+        "layerName": "Multi-Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#C0C0C0",
+        "activateTransparency": 1,
+        "inactiveColor": "#606060",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 12,
+        "id": "[\"LAYER\",48]"
+      },
+      {
+        "layerType": "COMPONENT_SHAPE",
+        "layerName": "Component Shape Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#00CCCC",
+        "activateTransparency": 1,
+        "inactiveColor": "#006666",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 13,
+        "id": "[\"LAYER\",51]"
+      },
+      {
+        "layerType": "PIN_FLOATING",
+        "layerName": "Pin Floating Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#FF99FF",
+        "activateTransparency": 1,
+        "inactiveColor": "#7F4C7F",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 14,
+        "id": "[\"LAYER\",49]"
+      },
+      {
+        "layerType": "COMPONENT_MARKING",
+        "layerName": "Component Marking Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#66FFCC",
+        "activateTransparency": 1,
+        "inactiveColor": "#337F66",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "LAYER",
+        "ticket": 15,
+        "id": "[\"LAYER\",50]"
+      },
+      {
+        "layerType": "PIN_SOLDERING",
+        "layerName": "Pin Soldering Layer",
+        "use": true,
+        "show": true,
+        "locked": false,
+        "activeColor": "#CC9999",
+        "activateTransparency": 1,
+        "inactiveColor": "#664C4C",
+        "inactiveTransparency": 1
+      }
+    ],
+    [
+      {
+        "type": "ACTIVE_LAYER",
+        "ticket": 17,
+        "id": "ACTIVE_LAYER"
+      },
+      {
+        "layerId": 1
+      }
+    ],
+    [
+      {
+        "type": "CANVAS",
+        "ticket": 18,
+        "id": "CANVAS"
+      },
+      {
+        "originX": 0,
+        "originY": 0,
+        "unit": "mm",
+        "gridXSize": 10,
+        "gridYSize": 10,
+        "snapXSize": 0.19685,
+        "snapYSize": 0.19685,
+        "gridType": "NONE",
+        "multiGridType": "NONE",
+        "highlightValue": 0.5,
+        "layerBrightness": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "ELE_PLACEHOLDER",
+        "ticket": 19,
+        "id": "placeholder1"
+      },
+      {
+        "dataType": "FILL",
+        "max": 1
+      }
+    ],
+    [
+      {
+        "type": "FILL",
+        "ticket": 20,
+        "id": "e1"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 49,
+        "width": 0.2,
+        "fillStyle": "SOLID",
+        "path": [
+          [
+            "CIRCLE",
+            -78.74,
+            92.028,
+            2.362
+          ]
+        ],
+        "locked": false,
+        "zIndex": 1,
+        "isBridgingCopper": false,
+        "networkList": [],
+        "refs": []
+      }
+    ],
+    [
+      {
+        "type": "ELE_PLACEHOLDER",
+        "ticket": 21,
+        "id": "placeholder2"
+      },
+      {
+        "dataType": "FILL",
+        "max": 12
+      }
+    ],
+    [
+      {
+        "type": "FILL",
+        "ticket": 22,
+        "id": "e14"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 50,
+        "width": 0.2,
+        "fillStyle": "SOLID",
+        "path": [
+          [
+            59.448,
+            -43.798,
+            "L",
+            67.322,
+            -43.798,
+            67.322,
+            -102.854,
+            59.448,
+            -102.854,
+            59.448,
+            -43.798
+          ]
+        ],
+        "locked": false,
+        "zIndex": 14,
+        "isBridgingCopper": false,
+        "networkList": [],
+        "refs": []
+      }
+    ],
+    [
+      {
+        "type": "FILL",
+        "ticket": 23,
+        "id": "e15"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 50,
+        "width": 0.2,
+        "fillStyle": "SOLID",
+        "path": [
+          [
+            -67.322,
+            -43.798,
+            "L",
+            -59.448,
+            -43.798,
+            -59.448,
+            -102.854,
+            -67.322,
+            -102.854,
+            -67.322,
+            -43.798
+          ]
+        ],
+        "locked": false,
+        "zIndex": 15,
+        "isBridgingCopper": false,
+        "networkList": [],
+        "refs": []
+      }
+    ],
+    [
+      {
+        "type": "FILL",
+        "ticket": 24,
+        "id": "e16"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 50,
+        "width": 0.2,
+        "fillStyle": "SOLID",
+        "path": [
+          [
+            -23.622,
+            92.028,
+            "L",
+            -15.748,
+            92.028,
+            -15.748,
+            60.532,
+            -23.622,
+            60.532,
+            -23.622,
+            92.028
+          ]
+        ],
+        "locked": false,
+        "zIndex": 16,
+        "isBridgingCopper": false,
+        "networkList": [],
+        "refs": []
+      }
+    ],
+    [
+      {
+        "type": "FILL",
+        "ticket": 25,
+        "id": "e17"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 50,
+        "width": 0.2,
+        "fillStyle": "SOLID",
+        "path": [
+          [
+            15.748,
+            92.028,
+            "L",
+            23.622,
+            92.028,
+            23.622,
+            60.532,
+            15.748,
+            60.532,
+            15.748,
+            92.028
+          ]
+        ],
+        "locked": false,
+        "zIndex": 17,
+        "isBridgingCopper": false,
+        "networkList": [],
+        "refs": []
+      }
+    ],
+    [
+      {
+        "type": "ELE_PLACEHOLDER",
+        "ticket": 26,
+        "id": "placeholder3"
+      },
+      {
+        "dataType": "POLY",
+        "max": 2
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 27,
+        "id": "e2"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 13,
+        "width": 15.748,
+        "path": [
+          "CIRCLE",
+          -21.655,
+          94.49,
+          7.87
+        ],
+        "locked": false,
+        "zIndex": 2,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 28,
+        "id": "e3"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 48,
+        "width": 2,
+        "path": [
+          -78.74,
+          -102.854,
+          "L",
+          -78.74,
+          64.469,
+          78.74,
+          64.469,
+          78.74,
+          -102.854,
+          -78.74,
+          -102.854
+        ],
+        "locked": false,
+        "zIndex": 3,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 29,
+        "id": "e4"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 3,
+        "width": 10,
+        "path": [
+          -38.144,
+          -104.331,
+          "L",
+          38.144,
+          -104.331
+        ],
+        "locked": false,
+        "zIndex": 4,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 30,
+        "id": "e5"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 3,
+        "width": 10,
+        "path": [
+          -78.74,
+          -7.874,
+          "L",
+          -78.74,
+          -31.746
+        ],
+        "locked": false,
+        "zIndex": 5,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 31,
+        "id": "e6"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 3,
+        "width": 10,
+        "path": [
+          40.596,
+          64.961,
+          "L",
+          78.74,
+          64.961
+        ],
+        "locked": false,
+        "zIndex": 6,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 32,
+        "id": "e7"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 3,
+        "width": 10,
+        "path": [
+          78.74,
+          64.961,
+          "L",
+          78.74,
+          -31.746
+        ],
+        "locked": false,
+        "zIndex": 7,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 33,
+        "id": "e8"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 3,
+        "width": 10,
+        "path": [
+          -78.74,
+          -7.874,
+          "L",
+          -78.74,
+          64.961
+        ],
+        "locked": false,
+        "zIndex": 8,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "POLY",
+        "ticket": 34,
+        "id": "e9"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 3,
+        "width": 10,
+        "path": [
+          -78.74,
+          64.961,
+          "L",
+          -40.596,
+          64.961
+        ],
+        "locked": false,
+        "zIndex": 9,
+        "polyType": "NORMAL"
+      }
+    ],
+    [
+      {
+        "type": "ELE_PLACEHOLDER",
+        "ticket": 35,
+        "id": "placeholder4"
+      },
+      {
+        "dataType": "PAD",
+        "max": 10
+      }
+    ],
+    [
+      {
+        "type": "PAD",
+        "ticket": 36,
+        "id": "e10"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 1,
+        "num": "4",
+        "centerX": -70.865,
+        "centerY": -76.28,
+        "padAngle": 0,
+        "hole": null,
+        "defaultPad": {
+          "padType": "RECT",
+          "width": 47.244,
+          "height": 70.866,
+          "radius": 0
+        },
+        "specialPad": [],
+        "padOffsetX": 0,
+        "padOffsetY": 0,
+        "relativeAngle": 90,
+        "plated": true,
+        "padType": "NORMAL",
+        "topSolderExpansion": null,
+        "bottomSolderExpansion": null,
+        "topPasteExpansion": null,
+        "bottomPasteExpansion": null,
+        "locked": false,
+        "zIndex": 10,
+        "connectMode": null,
+        "spokeSpace": null,
+        "spokeWidth": null,
+        "spokeAngle": null,
+        "padLen": 0
+      }
+    ],
+    [
+      {
+        "type": "PAD",
+        "ticket": 37,
+        "id": "e11"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 1,
+        "num": "3",
+        "centerX": 70.865,
+        "centerY": -76.28,
+        "padAngle": 0,
+        "hole": null,
+        "defaultPad": {
+          "padType": "RECT",
+          "width": 47.244,
+          "height": 70.866,
+          "radius": 0
+        },
+        "specialPad": [],
+        "padOffsetX": 0,
+        "padOffsetY": 0,
+        "relativeAngle": 90,
+        "plated": true,
+        "padType": "NORMAL",
+        "topSolderExpansion": null,
+        "bottomSolderExpansion": null,
+        "topPasteExpansion": null,
+        "bottomPasteExpansion": null,
+        "locked": false,
+        "zIndex": 11,
+        "connectMode": null,
+        "spokeSpace": null,
+        "spokeWidth": null,
+        "spokeAngle": null,
+        "padLen": 0
+      }
+    ],
+    [
+      {
+        "type": "PAD",
+        "ticket": 38,
+        "id": "e12"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 1,
+        "num": "2",
+        "centerX": 19.685,
+        "centerY": 76.28,
+        "padAngle": 0,
+        "hole": null,
+        "defaultPad": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 61.024,
+          "radius": 0
+        },
+        "specialPad": [],
+        "padOffsetX": 0,
+        "padOffsetY": 0,
+        "relativeAngle": 90,
+        "plated": true,
+        "padType": "NORMAL",
+        "topSolderExpansion": null,
+        "bottomSolderExpansion": null,
+        "topPasteExpansion": null,
+        "bottomPasteExpansion": null,
+        "locked": false,
+        "zIndex": 12,
+        "connectMode": null,
+        "spokeSpace": null,
+        "spokeWidth": null,
+        "spokeAngle": null,
+        "padLen": 0
+      }
+    ],
+    [
+      {
+        "type": "PAD",
+        "ticket": 39,
+        "id": "e13"
+      },
+      {
+        "groupId": 0,
+        "netName": "",
+        "layerId": 1,
+        "num": "1",
+        "centerX": -19.685,
+        "centerY": 76.28,
+        "padAngle": 0,
+        "hole": null,
+        "defaultPad": {
+          "padType": "RECT",
+          "width": 23.622,
+          "height": 61.024,
+          "radius": 0
+        },
+        "specialPad": [],
+        "padOffsetX": 0,
+        "padOffsetY": 0,
+        "relativeAngle": 90,
+        "plated": true,
+        "padType": "NORMAL",
+        "topSolderExpansion": null,
+        "bottomSolderExpansion": null,
+        "topPasteExpansion": null,
+        "bottomPasteExpansion": null,
+        "locked": false,
+        "zIndex": 13,
+        "connectMode": null,
+        "spokeSpace": null,
+        "spokeWidth": null,
+        "spokeAngle": null,
+        "padLen": 0
+      }
+    ],
+    [
+      {
+        "type": "ELE_PLACEHOLDER",
+        "ticket": 40,
+        "id": "placeholder5"
+      },
+      {
+        "dataType": "ATTR",
+        "max": 18
+      }
+    ],
+    [
+      {
+        "type": "ATTR",
+        "ticket": 41,
+        "id": "e18"
+      },
+      {
+        "groupId": 0,
+        "parentId": "",
+        "layerId": 3,
+        "x": null,
+        "y": null,
+        "key": "Footprint",
+        "value": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN",
+        "keyVisible": false,
+        "valueVisible": false,
+        "fontFamily": "default",
+        "fontSize": 67.5,
+        "strokeWidth": 6,
+        "bold": false,
+        "italic": false,
+        "origin": "LEFT_BOTTOM",
+        "angle": 0,
+        "reverse": false,
+        "expansion": 0,
+        "mirror": false,
+        "locked": false,
+        "zIndex": 18
+      }
+    ],
+    [
+      {
+        "type": "ATTR",
+        "ticket": 42,
+        "id": "e19"
+      },
+      {
+        "groupId": 0,
+        "parentId": "",
+        "layerId": 3,
+        "x": null,
+        "y": null,
+        "key": "Designator",
+        "value": "U?",
+        "keyVisible": false,
+        "valueVisible": false,
+        "fontFamily": "default",
+        "fontSize": 67.5,
+        "strokeWidth": 6,
+        "bold": false,
+        "italic": false,
+        "origin": "LEFT_BOTTOM",
+        "angle": 0,
+        "reverse": false,
+        "expansion": 0,
+        "mirror": false,
+        "locked": false,
+        "zIndex": 19
+      }
+    ],
+    [
+      {
+        "type": "META",
+        "ticket": 2480,
+        "id": "META"
+      },
+      {
+        "title": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN",
+        "description": ";-;SMD-2P;SMD-2P,P=1mm",
+        "tags": [
+          "CONN-SMD"
+        ],
+        "source": "efcba7828482492da967487a53ae8f7c|0819f05c4eef4c71ace90d822a990e87"
+      }
+    ]
+  ]
+}

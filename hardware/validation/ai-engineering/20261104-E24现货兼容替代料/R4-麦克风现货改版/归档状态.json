@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-04T11:16:05.816675",
+  "root_is_git_repo": false,
+  "private_archive": "janauto/-",
+  "private_archive_probe": "HTTP404",
+  "preview_completed": true,
+  "archive_worktree_applied": false,
+  "reason": "Preview includes unrelated pending source archives; remote privacy cannot be verified; preserve local project records without mixing commits.",
+  "pushed": false,
+  "native_geometry_after_sidebar_rename_matches_reviewed_snapshot": true,
+  "final_GUI_followup": "browser returned empty snapshot after timeout; sidebar name verified by native API readback; no fake final screenshot"
+}

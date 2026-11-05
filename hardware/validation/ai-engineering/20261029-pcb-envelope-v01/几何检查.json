@@ -1,0 +1,13 @@
+{
+  "component_count": 56,
+  "unique_refs": 56,
+  "board_containment_excluding_intended_U1_overhang": [],
+  "body_overlaps": [],
+  "assembly_overlaps": [],
+  "outside_ID_outer_shell": [],
+  "failed_2p4mm_conservative_margin": [],
+  "margin_note": "以原网页外表面为边界，采样膨胀盒2.4mm=假设壳壁1.6+装配0.8；不是制造内壳/公差验证",
+  "rf": "UNKNOWN / R键小板在天线15mm目标区域内",
+  "routing": "NOT_RUN",
+  "manufacturing": "NOT_RUN"
+}

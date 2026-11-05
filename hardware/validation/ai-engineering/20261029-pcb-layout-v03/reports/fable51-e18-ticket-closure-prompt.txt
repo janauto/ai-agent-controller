@@ -1,0 +1,3 @@
+请用Claude Fable5.1只读定点复核上一轮的证据缺口，不重复整板审查，不修改、不放行。读 reports/fable51-e18-ticket-review.md，closure/20261102-native-zero/E18-Fable处置.md、E18-page-bc-confirm.json，及必须实际用Read查看 sources/BQ25180-package-53.png、BQ25180-package-54.png、BQ25180-package-52.png。这些是已有TI RevC PDF的真实页面图像，不能因txt漏提取而说项目无依据。再查 sources/TI-SNVA009-microSMD-20261102.txt 第4节。
+核对：U2旧目录缓存4869和U5/U7新系统库69c56已区分，U3缓存a1f的API名称为空，不能仅凭显示名推断几何。8案例矩阵只说明此版本实测，内部匹配算法未知。0.23mm是原厂示例推荐，注3允许公差/布线考量调整，不能断言0.184mm绝对不可焊；同时没有本料号0.184mm的工艺确认，故不能只因消警批准其替代。新增V4.1.93 GUI也复现5项匹配警告，正式主板未改仍13项，不能混淆隔离工程的64悬空脚。
+请确认这些处置是否准确，有无实质遗漏；若仍缺依据明确对应内容，不把文档证据补齐写成产品放行。限600-1000中文字符，只Read/Glob/Grep。

@@ -1,0 +1,193 @@
+{
+  "policy": "controller-layout-gate-1.0",
+  "input_digest": "4f2828c505e1f91918f832b48e254b4e822403e85f3a329f38034afa22b493a0",
+  "revision": "20261028-232237-captured-draft",
+  "basis": "保存的版本化快照；不是网页当前状态或实物认证",
+  "final_release": false,
+  "schematic_ready": "BLOCKED",
+  "layout_start": "BLOCKED",
+  "pcb_output": "NOT_EVALUATED",
+  "rules": [
+    {
+      "id": "A01",
+      "title": "工程身份、输入文件与版本完整性",
+      "stage": "schematic",
+      "status": "PASS",
+      "basis": "项目工作台/版本管理",
+      "finding": "输入哈希及工程身份相符；结论仅适用于此离线快照"
+    },
+    {
+      "id": "A02",
+      "title": "非空器件集、唯一位号",
+      "stage": "schematic",
+      "status": "PASS",
+      "basis": "原始网表",
+      "finding": "器件数 35；位号完整且唯一：True"
+    },
+    {
+      "id": "A03",
+      "title": "封装引用与转板属性",
+      "stage": "schematic",
+      "status": "PASS",
+      "basis": "EDA符号/封装映射规则",
+      "finding": "缺失引用/排除器件：[]；完整封装验收见M08"
+    },
+    {
+      "id": "A04",
+      "title": "严格原理图DRC",
+      "stage": "schematic",
+      "status": "FAIL",
+      "basis": "SCH_Drc.check 官方定义",
+      "finding": "严格布尔值=False；对象计数={'SHOWDANDLING': 1, 'CHECKFLOATPIN': 47}"
+    },
+    {
+      "id": "A05",
+      "title": "引脚电气类型覆盖",
+      "stage": "schematic",
+      "status": "FAIL",
+      "basis": "EDA引脚连接矩阵；M07补充语义复核",
+      "finding": "类型统计={'Undefined': 152, 'IN': 26}；补充分类=0；完整引脚覆盖=True；独立分类和准确性仍需M07"
+    },
+    {
+      "id": "A06",
+      "title": "USB源网络至少有外部器件端点",
+      "stage": "schematic",
+      "status": "FAIL",
+      "basis": "当前原理图；M03/M04复核完整电源路径",
+      "finding": "USB_VBUS_RAW端点=[('J1', 'B4-A9'), ('J1', 'A4-B9')]；本项不证明保护链路可导通"
+    },
+    {
+      "id": "A07",
+      "title": "电池连接器信号针连接完整性",
+      "stage": "schematic",
+      "status": "FAIL",
+      "basis": "JST SH图纸；M04复核极性和NTC",
+      "finding": "J2信号针={'1': '', '2': '', '3': ''}；极性和NTC见M04"
+    },
+    {
+      "id": "A08",
+      "title": "指定模组USB引脚网络",
+      "stage": "schematic",
+      "status": "PASS",
+      "basis": "ESP32-S3-WROOM规格书；当前网络命名约定",
+      "finding": "按当前准确模组型号和网络约定核对USB映射；信号品质见M10"
+    },
+    {
+      "id": "A09",
+      "title": "产品PCB非空转入",
+      "stage": "layout",
+      "status": "FAIL",
+      "basis": "实际产品PCB回读；M13复核网络一致性",
+      "finding": "产品PCB器件数=0；完整网络一致性见M13"
+    },
+    {
+      "id": "M01",
+      "title": "需求与冲突关闭",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "当前需求/结构资料",
+      "finding": "需求尚未冻结或冲突没有有依据的决定"
+    },
+    {
+      "id": "M02",
+      "title": "规格书与BOM覆盖",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "每个准确订货型号的原厂资料",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M03",
+      "title": "电源最坏工况计算",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "稳压器、负载、连接器、电池规格书",
+      "finding": "至少6类电源工况的输入、计算、规格书定位或结果未补齐"
+    },
+    {
+      "id": "M04",
+      "title": "充电、保护与上电默认状态",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "BQ25180、电池、NTC、USB及保护器件资料",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M05",
+      "title": "GPIO、启动、按键与固件接口",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "ESP32-S3模组、GPIO及产品按键需求",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M06",
+      "title": "外设接口电气与拓扑",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "BMI270/SPH0645/MAX98357A/DRV2605L原厂资料",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M07",
+      "title": "全引脚语义及未用脚处置",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "各器件引脚表和原始网表",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M08",
+      "title": "符号到焊盘完整映射",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "原厂封装图/推荐焊盘图",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M09",
+      "title": "结构与天线约束冻结",
+      "stage": "layout",
+      "status": "UNKNOWN",
+      "basis": "当前C背键结构、模组天线指南、连接器图纸",
+      "finding": "结构/叠层/天线输入未冻结或含缺值"
+    },
+    {
+      "id": "M10",
+      "title": "可执行PCB约束",
+      "stage": "layout",
+      "status": "UNKNOWN",
+      "basis": "芯片布局指南、板厂能力与真实叠层",
+      "finding": "PCB网络约束仍有缺值，需补充真实叠层计算与规则回读"
+    },
+    {
+      "id": "M11",
+      "title": "原生工程保存重开",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "本次原生工程",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M12",
+      "title": "审阅与变更影响记录",
+      "stage": "schematic",
+      "status": "UNKNOWN",
+      "basis": "本准则与全部规则结果",
+      "finding": "缺少同版工程审阅证据"
+    },
+    {
+      "id": "M13",
+      "title": "转板器件与网表一致",
+      "stage": "layout",
+      "status": "UNKNOWN",
+      "basis": "同版原理图/PCB原始回读",
+      "finding": "缺少同版工程审阅证据"
+    }
+  ],
+  "counts": {
+    "PASS": 4,
+    "FAIL": 5,
+    "UNKNOWN": 13
+  }
+}

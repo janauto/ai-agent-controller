@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "scope": "R5 schematic harness connectivity only; no PCB routing acceptance",
+  "component_count": 64,
+  "checks": [
+    {
+      "ref": "J5",
+      "pins": {
+        "1": "KEY_LEFT",
+        "2": "GND"
+      },
+      "bom": "no"
+    },
+    {
+      "ref": "J9",
+      "pins": {
+        "1": "KEY_LEFT",
+        "2": "GND"
+      },
+      "bom": "no"
+    },
+    {
+      "ref": "J6",
+      "pins": {
+        "1": "KEY_RIGHT",
+        "2": "GND"
+      },
+      "bom": "no"
+    },
+    {
+      "ref": "J10",
+      "pins": {
+        "1": "KEY_RIGHT",
+        "2": "GND"
+      },
+      "bom": "no"
+    },
+    {
+      "ref": "J7",
+      "pins": {
+        "1": "KEY_VOICE",
+        "2": "GND"
+      },
+      "bom": "no"
+    },
+    {
+      "ref": "J11",
+      "pins": {
+        "1": "KEY_VOICE",
+        "2": "GND"
+      },
+      "bom": "no"
+    },
+    {
+      "ref": "J8",
+      "pins": {
+        "1": "KEY_DRAW",
+        "2": "GND"
+      },
+      "bom": "no"
+    },
+    {
+      "ref": "J12",
+      "pins": {
+        "1": "KEY_DRAW",
+        "2": "GND"
+      },
+      "bom": "no"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+import { build } from '../prototype/node_modules/esbuild/lib/main.js';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const dir=path.dirname(fileURLToPath(import.meta.url));
+const root=path.dirname(dir);
+const bundle=await build({entryPoints:[path.join(dir,'src/main.js')],nodePaths:[path.join(root,'prototype/node_modules')],bundle:true,write:false,minify:true,format:'iife',target:['es2020'],legalComments:'inline'});
+const [template,css,ref,license]=await Promise.all([readFile(path.join(dir,'src/template.html'),'utf8'),readFile(path.join(dir,'src/style.css'),'utf8'),readFile(path.join(root,'reference/selected-ID01-six-views.png')),readFile(path.join(root,'prototype/node_modules/three/LICENSE'),'utf8')]);
+const html=template.replace('/*__STYLES__*/',()=>css).replace('/*__SCRIPT__*/',()=>bundle.outputFiles[0].text.replaceAll('</script','<\\/script')).replace('__REFERENCE_IMAGE__',()=>`data:image/png;base64,${ref.toString('base64')}`).replace('</head>',()=>`<!-- Three.js MIT license\n${license}\n-->\n</head>`);
+const output=path.join(root,'AI键盘-ESP32S3-硬件选型方案.html');
+await writeFile(output,html);
+console.log(`Built ${output}\n${(Buffer.byteLength(html)/1024/1024).toFixed(2)} MB · offline self-contained`);

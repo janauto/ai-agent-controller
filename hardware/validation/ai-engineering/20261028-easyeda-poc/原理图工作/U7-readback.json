@@ -1,0 +1,49 @@
+{
+  "type": "result",
+  "id": "1fd7d6a6-753c-4d58-901c-f6d8db4d96ea",
+  "result": {
+    "id": "5e23ee5b6240f8c0",
+    "ref": "U7",
+    "part": "RT9013-33GB",
+    "c": "C47773",
+    "pins": [
+      {
+        "number": "1",
+        "name": "VIN",
+        "x": 1155,
+        "y": 1270,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "GND",
+        "x": 1155,
+        "y": 1250,
+        "type": "Undefined"
+      },
+      {
+        "number": "3",
+        "name": "EN",
+        "x": 1155,
+        "y": 1230,
+        "type": "Undefined"
+      },
+      {
+        "number": "4",
+        "name": "NC",
+        "x": 1245,
+        "y": 1240,
+        "type": "Undefined"
+      },
+      {
+        "number": "5",
+        "name": "VOUT",
+        "x": 1245,
+        "y": 1260,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793197303367
+}

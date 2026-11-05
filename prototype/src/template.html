@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efeee8"><title>AI KEY / 握持交互原型</title>
+  <style>/*__STYLES__*/</style>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="#" aria-label="AI KEY 原型首页"><span class="brand-mark"><i></i><i></i></span>AI KEY<span class="wordmark-sub">DESIGN LAB</span></a>
+    <div class="project-tag">ID—06 <span>/</span> 结构草案 02</div>
+    <button class="text-button" id="reset-all" title="恢复初始视角和参数"><span>↺</span> 重置原型</button>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">HANDHELD AI INPUT · PACKAGING STUDY</p><h1>握得住，也要装得下。</h1></div>
+      <p class="intro-note">C 背键内收 · 标准轻触开关堆叠<br>现有外形内的粗规划，供结构评估。</p>
+    </section>
+    <section class="selected-design" aria-label="已采用的键位方案">
+      <div class="selected-stamp">C<span>已采用</span></div>
+      <div class="selected-copy"><b>背键对比</b><p>语音键向掌侧内收约 9.1 mm，绘图键内收约 1.2 mm；两键采用同款标准轻触开关。</p></div>
+      <div class="selected-actions"><button id="open-reference">查看外观参考 ↗</button><button id="show-six-views">六视图对照 ↓</button></div>
+    </section>
+    <div class="workspace">
+      <section class="viewer" aria-label="产品与手掌三维查看器">
+        <div class="viewer-top"><div class="view-switch" role="group" aria-label="显示模式"><button data-mode="grip">实体握持</button><button data-mode="ghost">透明手掌</button><button data-mode="product" class="active">单独产品</button></div><button class="icon-toggle active" id="labels-toggle" aria-pressed="true" title="显示或隐藏功能标注">标注 <span>⌖</span></button></div>
+        <div id="stage" tabindex="0" aria-label="拖动旋转，滚轮缩放三维模型">
+          <div class="loading" id="loading"><span class="spinner"></span><strong>正在构建握持模型</strong><small>产品与五指接触关系</small></div>
+          <div class="stage-error" id="stage-error" hidden><strong>浏览器未能启动 3D 画面</strong><p>请在支持 WebGL 的浏览器中打开此 HTML 文件。</p><button id="reload">重新加载</button></div>
+          <svg class="label-lines" id="label-lines" aria-hidden="true"></svg>
+          <div class="model-label" data-label="thumb"><span class="label-dot ink"></span><div><b>拇指双键</b><small>近 L 左击 / 远 R 右击</small></div></div>
+          <div class="model-label" data-label="voice"><span class="label-dot teal"></span><div><b>食指 · 语音扳机</b><small>长按语音 / 双击居中</small></div></div>
+          <div class="model-label" data-label="draw"><span class="label-dot amber"></span><div><b>无名指 · 背侧绘图键</b><small>按住圈画 / 松开停止</small></div></div>
+          <div class="model-label" data-label="palm"><span class="label-dot skin"></span><div><b>掌心承托面</b><small>固定曲面，承担握持</small></div></div>
+          <div class="stage-note"><span class="live-dot"></span><span id="view-caption">C · 背键对比 / 单独产品</span></div>
+          <div class="stage-hint">拖动旋转 <span>·</span> 滚轮缩放 <span>·</span> 点击模型按键</div>
+        </div>
+        <div class="viewer-bottom"><div class="view-presets" role="group" aria-label="标准视图"><button data-view="hero" class="active">自由视角</button><button data-view="finger">指腹侧</button><button data-view="palm">掌心侧</button><button data-view="left">左视</button><button data-view="right">右视</button><button data-view="top">俯视</button><button data-view="bottom">仰视</button></div><button id="auto-rotate" class="rotate-button" aria-pressed="false" title="自动旋转">↻</button></div>
+      </section>
+      <aside class="inspector">
+        <div class="inspector-tabs" role="tablist" aria-label="评估工具"><button id="structure-tab" role="tab" aria-selected="false" aria-controls="structure-panel" data-inspector="structure">结构堆叠</button><button id="grip-tab" role="tab" aria-selected="true" class="active" aria-controls="grip-panel" data-inspector="grip">握持检查</button><button id="interaction-tab" role="tab" aria-selected="false" aria-controls="interaction-panel" data-inspector="interaction">交互演示</button></div>
+        <section class="panel structure-panel" id="structure-panel" role="tabpanel" aria-labelledby="structure-tab" hidden>
+          <div class="panel-heading"><span class="section-number">01</span><h2>内部空间粗规划</h2><span class="micro-label">CONCEPT</span></div>
+          <div class="structure-views" aria-label="结构观察方式"><button data-structure-view="assembled">完整外观</button><button data-structure-view="xray" class="active">结构透视</button><button data-structure-view="exploded">分层查看</button><button data-structure-view="trigger">扳机特写</button></div>
+          <div class="slider-control"><label for="stack-explode">分离距离 <output id="stack-explode-value">0%</output></label><input id="stack-explode" type="range" min="0" max="100" value="0"><div class="range-labels"><span>装配位置</span><span>检视分层</span></div></div>
+          <button class="structure-press" id="structure-press" aria-pressed="false">按下语音键 · 看直压行程</button>
+          <button class="stack-export" id="stack-export">导出当前结构 PNG ↗</button><span id="stack-export-status" role="status"></span>
+          <p class="structure-caption" id="structure-caption">青绿为板卡，银灰为电池，浅金线框为预留空间。点击内部零件可查看说明。</p>
+          <div class="module-heading"><b>模块显隐</b><span id="stack-module-count"></span><button id="stack-show-all">显示全部</button></div>
+          <div class="module-grid" id="stack-modules"></div>
+          <div class="stack-inspect" aria-live="polite"><span id="stack-part-status">结构草案 · CONCEPT ONLY</span><h3 id="stack-part-title">短直压，标准件复位。</h3><p id="stack-part-material">导向键帽 → 标准轻触 → 支架 / 内架</p><p id="stack-part-note">两颗背键统一 SKQGAFE010，利用开关自身复位。键帽有防倾导向和挡肩，开关板由内架支撑；键帽、导向和板件需定制。</p></div>
+          <p class="part-sourcing"><a href="https://tech.alpsalpine.com/e/products/detail/SKQGAFE010/" target="_blank" rel="noreferrer">开关官方规格 ↗</a><a href="https://www.digikey.com/en/products/detail/alps-alpine/SKQGAFE010/19529060" target="_blank" rel="noreferrer">样品采购入口 ↗</a></p><p class="small-note">标准采购件是开关；键帽、导向、支架及 PCB 是定制件。结构页按 C 基准布置。分层时隐藏线束，避免把展开位置误读为实际线长；仍需结构 CAD 校核开孔、配合和行程。</p>
+        </section>
+        <section class="panel grip-panel" id="grip-panel" role="tabpanel" aria-labelledby="grip-tab">
+          <div class="panel-heading"><span class="section-number">01</span><h2>C 方案 · 握持检查</h2><span class="micro-label">CONCEPT</span></div>
+          <div class="slider-control"><label for="grip-range">手指开合 <output id="grip-value">自然握持</output></label><input id="grip-range" type="range" min="0" max="100" value="100"><div class="range-labels"><span>张手</span><span>握持</span></div></div>
+          <div class="slider-control"><label for="opacity-range">手掌透明度 <output id="opacity-value">60%</output></label><input id="opacity-range" type="range" min="0" max="90" value="60"></div>
+          <div class="slider-control"><label for="voice-offset">食指扳机高度 <output id="voice-offset-value">C 方案基准</output></label><input id="voice-offset" type="range" min="-6" max="6" step="1" value="0"><div class="range-labels"><span>下移 6 mm</span><span>上移 6 mm</span></div></div>
+          <div class="slider-control"><label for="draw-offset">无名指绘图键高度 <output id="offset-value">C 方案基准</output></label><input id="draw-offset" type="range" min="-6" max="6" step="1" value="0"><div class="range-labels"><span>下移 6 mm</span><span>上移 6 mm</span></div></div>
+          <p class="small-note">以已采用的 C 方案为基准微调。重置回到 C 方案；手指示意跟随键位。</p>
+          <div class="inline-toggles"><label><input id="shell-xray" type="checkbox"><span>透明外壳</span></label><label><input id="explode" type="checkbox"><span>分层查看结构</span></label></div>
+        </section>
+        <section class="panel interaction-panel" id="interaction-panel" role="tabpanel" aria-labelledby="interaction-tab" hidden>
+          <div class="panel-heading"><span class="section-number">02</span><h2>试一试交互</h2><button id="play-demo" class="demo-button" aria-pressed="false">演示一遍 ↗</button></div>
+          <div class="click-pair"><button class="action-key" id="left-key" data-action="left"><span class="key-symbol">L</span><div><b>鼠标左键</b><small>拇指近端</small></div><kbd>1</kbd></button><button class="action-key" id="right-key" data-action="right"><span class="key-symbol">R</span><div><b>鼠标右键</b><small>拇指远端</small></div><kbd>2</kbd></button></div>
+          <button class="hold-key voice-key" id="voice-key" data-action="voice"><span class="control-icon">◉</span><div><b>按住语音</b><small>短按两次，让光标居中</small></div><kbd>空格</kbd><span class="hold-progress"></span></button>
+          <button class="hold-key draw-key" id="draw-key" data-action="draw"><span class="control-icon">◌</span><div><b>按住绘图</b><small>保持 D 键，在下方屏幕圈画</small></div><kbd>D</kbd><span class="hold-progress"></span></button>
+          <p class="small-note">语音为状态演示，不采集麦克风。也可按住绘图按钮后拖入屏幕。</p>
+        </section>
+        <section class="screen-panel">
+          <div class="screen-heading"><span><i class="screen-dot"></i> 大屏交互预览</span><button id="clear-drawing">清除圈画</button></div>
+          <div id="screen" tabindex="0" aria-label="大屏原型预览，按住D键拖动画圈">
+            <div class="editor-bar"><i></i><i></i><i></i><span>app / workspace</span></div>
+            <div class="editor-content"><div class="code-lines"><span><em>01</em><i>const</i> workspace = {</span><span><em>02</em>&nbsp; input: <b>'voice'</b>,</span><span><em>03</em>&nbsp; intent: <b>'create'</b>,</span><span><em>04</em>&nbsp; focus: selection</span><span><em>05</em>};</span></div><div class="target-card" id="target-card"><span>PREVIEW</span><strong>由意图，开始创造。</strong><div></div></div></div>
+            <canvas id="draw-canvas" aria-label="圈画覆盖层"></canvas><div id="screen-cursor" class="screen-cursor"></div><div id="center-flash" class="center-flash"></div>
+            <div id="context-menu" hidden><button data-context="解释此处">解释此处</button><button data-context="修改这个区域">修改这个区域</button><button data-context="生成测试">生成测试</button></div>
+            <div class="screen-state" id="screen-state" hidden><div class="wave"><i></i><i></i><i></i><i></i><i></i></div><span>正在语音输入</span><b id="voice-time">0.0s</b></div>
+            <div class="drawing-badge" id="drawing-badge" hidden>● 正在圈画</div>
+          </div>
+          <div class="event-status" aria-live="polite"><span id="status-indicator"></span><p id="event-text">就绪。点击、说话，或圈定一个区域。</p></div>
+        </section>
+      </aside>
+    </div>
+    <section class="packaging-summary" aria-labelledby="packaging-title">
+      <div><p class="eyebrow">LOAD PATH / SPACE BUDGET</p><h2 id="packaging-title">先把承力、占位、装配讲清楚。</h2><p class="packaging-lead">所有尺寸单位为 mm。绿色板卡与银色电芯是空间占位，浅金框表示额外预留，并非已经完成的电路板或电芯选型。</p></div>
+      <div class="packaging-cards">
+        <article><span>01 / 扳机承力</span><h3>同一标准件，两颗贴壳背键</h3><p>语音键改为 22 × 15 mm 的贴壳曲面键帽，中心仅比壳面突出约 1.2 mm；绘图键中心突出约 0.6 mm。短顶杆直压开关，开关自身复位。</p><b>键帽 / 顶杆 → SKQGAFE010 → 小板承托 → 内架</b><small>SKQGAFE010：5.2 × 5.2 × 1.5 mm，0.98 N，标称 0.25 mm。整键回弹、防卡滞和过压止挡待样件验证。</small></article>
+        <article><span>02 / 电子堆叠</span><h3>主板靠上，电池靠下</h3><dl><div><dt>主板 / 含器件预留</dt><dd>24 × 42 × 1 / 26 × 44 × 8</dd></div><div><dt>电芯 / 含余量预留</dt><dd>20 × 40 × 6 / 22 × 44 × 8</dd></div><div><dt>底部 USB-C 组件</dt><dd>16 × 8 × 10 占位</dd></div></dl><small>按 ESP32-S3-WROOM-1U 的 18 × 19.2 × 3.2 封装占位。小板和分板布线尚未完成；缩窄电芯占位不代表原 700 mAh 目标已满足。</small></article>
+        <article><span>03 / 声路与装配</span><h3>按键、声孔、天线各有位置</h3><p>麦克风放上肩部，以短声道通向外壳；天线在主板上端预留空间。线束沿内架侧边走，避开转轴和电池表面。</p><b>内架 / 接口 → 板卡 / 按键 → 电池 → 接线测试 → 合壳</b><small>USB-C 插拔和手带拉力需由支架承接；维修时先断电池。预留框不等于射频验证通过。</small></article>
+      </div>
+      <details class="input-readiness"><summary>开始前请放入这些文件 <span>本轮可做粗规划；冻结结构前仍需补齐</span></summary><ul><li><b>已找到：</b>指定六视图、C 键位要求、现有可视化网格。</li><li><b>实际装配模型必需 · 缺失：</b>可编辑 STEP/STP；GLB 只能用于可视化。已找到用户变更要求。</li><li><b>冻结前必需 · 缺失：</b>局部剖面、壁厚与配合公差、选定电芯/板卡尺寸、材料牌号、分型与模具信息。</li><li><b>建议补充：</b>BOM、握持白模结果、拆装方向和可靠性目标。文件可放在项目目录中；本页没有上传功能。</li></ul><p>内部零件均为 CONCEPT ONLY；不是 SOURCE CAD 或已验证可制造零件。当前不推断容量、续航、注塑脱模或装配已通过。</p></details>
+    </section>
+    <section class="six-view-section" id="six-view-section" aria-labelledby="six-view-title">
+      <div class="six-view-heading"><div><p class="eyebrow">REFERENCE / MODEL</p><h2 id="six-view-title">外观与六向投影对照</h2></div><button id="download-six-views" disabled>导出模型六视图 PNG ↗</button></div>
+      <p class="six-view-note">左侧为指定外观参考；右侧由上方同一模型生成，键位统一采用 C 背键布局。</p>
+      <div class="six-view-grid">
+        <figure><figcaption><b>01</b> 指定外观参考<span>ID-01</span></figcaption><button id="open-reference-sheet" aria-label="放大指定外观六视图"><img id="reference-sheet" alt="用户指定的外观六视图"></button></figure>
+        <figure><figcaption><b>02</b> 当前模型六视图<span>已采用 C</span></figcaption><canvas id="six-view-canvas" aria-label="当前 C 背键模型的正后左右俯仰六视图"></canvas><p id="six-view-status" role="status">正在生成同一模型的六向投影…</p></figure>
+      </div>
+    </section>
+    <footer class="page-footer"><p><b id="variant-dimensions">概念尺寸</b><span>图示目标尺寸 · 高 × 宽 × 深</span></p><p>依指定六视图重建 · 手模与接触为示意，待白模验证</p><div class="cmf-selector" aria-label="材料颜色"><button data-theme="light" class="swatch light active" title="暖灰" aria-label="暖灰配色"></button><button data-theme="dark" class="swatch dark" title="深灰" aria-label="深灰配色"></button></div></footer>
+  </main>
+  <dialog id="reference-dialog" aria-labelledby="reference-title"><div class="reference-heading"><h2 id="reference-title">指定外观参考 · ID-01 六视图</h2><button id="close-reference" aria-label="关闭参考六视图">×</button></div><img src="__REFERENCE_IMAGE__" alt="用户指定的 ID-01 六视图：斜顶、收腰握柄、掌垫、手带与大小斜排双键"><p>此图是当前外观基准。当前采用 C「背键对比」的按键位置：绘图键移到背侧指腹面，食指与无名指键下移。外观轮廓、分色和细节以此图为准。三维模型为概念重建。</p></dialog>
+  <script>/*__SCRIPT__*/</script>
+</body>
+</html>

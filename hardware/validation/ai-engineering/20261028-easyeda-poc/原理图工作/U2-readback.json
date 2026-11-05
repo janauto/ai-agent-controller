@@ -1,0 +1,112 @@
+{
+  "type": "result",
+  "id": "091c810d-f230-4a4c-98f8-2b14323ef07f",
+  "result": {
+    "id": "a2313a5f644ac34e",
+    "ref": "U2",
+    "part": "BMI270",
+    "c": "C2836813",
+    "pins": [
+      {
+        "number": "1",
+        "name": "SDO",
+        "x": 1155,
+        "y": 580,
+        "type": "Undefined"
+      },
+      {
+        "number": "2",
+        "name": "ASDX",
+        "x": 1155,
+        "y": 570,
+        "type": "Undefined"
+      },
+      {
+        "number": "3",
+        "name": "ASCX",
+        "x": 1155,
+        "y": 560,
+        "type": "Undefined"
+      },
+      {
+        "number": "4",
+        "name": "INT1",
+        "x": 1155,
+        "y": 550,
+        "type": "Undefined"
+      },
+      {
+        "number": "5",
+        "name": "VDDIO",
+        "x": 1155,
+        "y": 540,
+        "type": "Undefined"
+      },
+      {
+        "number": "6",
+        "name": "GNDIO",
+        "x": 1155,
+        "y": 530,
+        "type": "Undefined"
+      },
+      {
+        "number": "7",
+        "name": "GND",
+        "x": 1155,
+        "y": 520,
+        "type": "Undefined"
+      },
+      {
+        "number": "8",
+        "name": "VDD",
+        "x": 1245,
+        "y": 520,
+        "type": "Undefined"
+      },
+      {
+        "number": "9",
+        "name": "INT2",
+        "x": 1245,
+        "y": 530,
+        "type": "Undefined"
+      },
+      {
+        "number": "10",
+        "name": "OCSB",
+        "x": 1245,
+        "y": 540,
+        "type": "Undefined"
+      },
+      {
+        "number": "11",
+        "name": "OSDO",
+        "x": 1245,
+        "y": 550,
+        "type": "Undefined"
+      },
+      {
+        "number": "12",
+        "name": "CSB",
+        "x": 1245,
+        "y": 560,
+        "type": "Undefined"
+      },
+      {
+        "number": "13",
+        "name": "SCX",
+        "x": 1245,
+        "y": 570,
+        "type": "Undefined"
+      },
+      {
+        "number": "14",
+        "name": "SDX",
+        "x": 1245,
+        "y": 580,
+        "type": "Undefined"
+      }
+    ],
+    "saved": true
+  },
+  "timestamp": 1793196994061
+}

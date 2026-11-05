@@ -1,0 +1,42 @@
+{
+  "pass": true,
+  "verified_review_runs": [
+    {
+      "name": "fable51-independent",
+      "actual_model": "claude-fable-5-1",
+      "duration_seconds": 1555.2140111923218,
+      "execution_sha256": "9ba54ca3fd01a3067608c98fdf5a085098734b509b4542a076fe7215f837175b",
+      "report_sha256": "4b400731782679405a43994f94a794e3587091b921ed8c35d33d09402c2c9c9d"
+    },
+    {
+      "name": "fable51-closure",
+      "actual_model": "claude-fable-5-1",
+      "duration_seconds": 250.16913485527039,
+      "execution_sha256": "c0841a5a474f6841b7929c94476f6b363461d3dd69653e72d994d8de65be838c",
+      "report_sha256": "d3657bf2c4db44fa2746f75aea6f8a9c0ddba62f77511d42ab0af5f78e6ec01f"
+    },
+    {
+      "name": "fable51-errata",
+      "actual_model": "claude-fable-5-1",
+      "duration_seconds": 92.9947578907013,
+      "execution_sha256": "3da06260a2c01df8dc79e370429b1116cfb00f5a65b90127a47a3631915a7a86",
+      "report_sha256": "9a1ad81351aaa94fad0d792722da40ee6f299e900537c00a605e97266d26413c"
+    }
+  ],
+  "package_files_hashed": 46,
+  "source_and_copper_unchanged": true,
+  "pcb_drc_count": 0,
+  "schematic_warning_instances": 13,
+  "logical_pin_groups": 258,
+  "physical_pads_checked": 269,
+  "duplicate_pad_negative_test_pass": true,
+  "markdown_links_checked": 260,
+  "broken_links": [],
+  "gif_frames": 93,
+  "gif_duration_ms": 254400,
+  "gif_continuous_recording": false,
+  "zip_crc_pass": true,
+  "release_approved": false,
+  "physical_tests_performed": false,
+  "timestamp_utc": "2026-11-01T15:37:39.250584+00:00"
+}

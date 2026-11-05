@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-10-29T01:23:01.458019+00:00",
+  "project_root": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘",
+  "system": "Darwin",
+  "system_version": "27.0.1",
+  "process_architecture": "arm64",
+  "memory_bytes": 17179869184,
+  "memory_probe": {
+    "ok": true,
+    "exit_code": 0,
+    "stdout": "17179869184",
+    "stderr": ""
+  },
+  "disk_bytes": {
+    "total": 494332366848,
+    "used": 478193537024,
+    "free": 16138829824
+  },
+  "applications": {
+    "KiCad": {
+      "status": "found",
+      "installations": [
+        {
+          "path": "/Applications/KiCad/KiCad.app",
+          "version": "10.0.6",
+          "build": "10.0.6"
+        }
+      ]
+    },
+    "FreeCAD": {
+      "status": "found",
+      "installations": [
+        {
+          "path": "/Applications/FreeCAD.app",
+          "version": null,
+          "build": "1.1.3"
+        }
+      ]
+    },
+    "Rhino": {
+      "status": "found",
+      "installations": [
+        {
+          "path": "/Applications/Rhino 8.app",
+          "version": "8.34",
+          "build": "8.34.26223.11002"
+        }
+      ]
+    }
+  },
+  "executables": {
+    "python3": "/usr/bin/python3",
+    "uvx": "/opt/homebrew/bin/uvx",
+    "codex": "/Users/linxiansheng/.local/bin/codex",
+    "git": "/usr/bin/git"
+  },
+  "kicad_cli": {
+    "path": "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli",
+    "status": "probed",
+    "version": {
+      "ok": true,
+      "exit_code": 0,
+      "stdout": "10.0.6",
+      "stderr": ""
+    },
+    "erc": {
+      "ok": true,
+      "exit_code": 0,
+      "stdout": "Usage: sch erc [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--format VAR] [--units VAR] [--severity-all] [--severity-error] [--severity-warning] [--severity-exclusions] [--exit-code-violations] INPUT_FILE\n\nRuns the Electrical Rules Check (ERC) on the schematic and creates a report\n\nPositional arguments:\n  INPUT_FILE              Input file \n\nOptional arguments:\n  -h, --help              Shows help message and exits \n  -o, --output            Output file [nargs=0..1] [default: \"\"]\n  -D, --define-var        Overrides or adds project variables, can be used multiple times to declare multiple variables.\n                          Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]\n  --format                Output file format, options: json, report [nargs=0..1] [default: \"report\"]\n  --units                 Report units; valid options: in, mm, mils [nargs=0..1] [default: \"mm\"]\n  --severity-all          Report all ERC violations, this is equivalent to including all the other severity arguments \n  --severity-error        Report all ERC error level violations, this can be combined with the other severity arguments \n  --severity-warning      Report all ERC warning level violations, this can be combined with the other severity arguments \n  --severity-exclusions   Report all excluded ERC violations, this can be combined with the other severity arguments \n  --exit-code-violations  Return a nonzero exit code if ERC violations exist",
+      "stderr": "",
+      "flags_present": {
+        "--format": true,
+        "--severity-all": true,
+        "--exit-code-violations": true
+      }
+    },
+    "drc": {
+      "ok": true,
+      "exit_code": 0,
+      "stdout": "Usage: pcb drc [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--format FORMAT] [--all-track-errors] [--schematic-parity] [--units UNITS] [--severity-all] [--severity-error] [--severity-warning] [--severity-exclusions] [--exit-code-violations] [--refill-zones] [--save-board] INPUT_FILE\n\nRuns the Design Rules Check (DRC) on the PCB and creates a report\n\nPositional arguments:\n  INPUT_FILE              Input file \n\nOptional arguments:\n  -h, --help              Shows help message and exits \n  -o, --output            Output file [nargs=0..1] [default: \"\"]\n  -D, --define-var        Overrides or adds project variables, can be used multiple times to declare multiple variables.\n                          Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]\n  --format                Output file format, options: json, report [nargs=0..1] [default: \"report\"]\n  --all-track-errors      Report all errors for each track \n  --schematic-parity      Test for parity between PCB and schematic \n  --units                 Report units; valid options: in, mm, mils [nargs=0..1] [default: \"mm\"]\n  --severity-all          Report all DRC violations, this is equivalent to including all the other severity arguments \n  --severity-error        Report all DRC error level violations, this can be combined with the other severity arguments \n  --severity-warning      Report all DRC warning level violations, this can be combined with the other severity arguments \n  --severity-exclusions   Report all excluded DRC violations, this can be combined with the other severity arguments \n  --exit-code-violations  Return a nonzero exit code if DRC violations exist \n  --refill-zones          Refill zones before running DRC \n  --save-board            Save the board after DRC, must be used with --refill-zones",
+      "stderr": "",
+      "flags_present": {
+        "--format": true,
+        "--severity-all": true,
+        "--schematic-parity": true,
+        "--refill-zones": true,
+        "--exit-code-violations": true,
+        "--save-board": true
+      }
+    }
+  },
+  "git_root_probe": {
+    "ok": false,
+    "exit_code": 128,
+    "stdout": "",
+    "stderr": "fatal: not a git repository (or any of the parent directories): .git"
+  },
+  "mcp_connections": "not_tested",
+  "cad_edit_save_reopen": "not_tested",
+  "product_validation": "not_tested"
+}

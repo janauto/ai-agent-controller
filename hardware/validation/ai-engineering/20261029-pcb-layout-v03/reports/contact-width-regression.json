@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "name": "full_edge",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "corner_touch",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "one_um_gap",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "sub_rule_sliver",
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "normal_track_pad",
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "track_annulus",
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,1767 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "10.0")
+  (uuid "3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd")
+  (paper "A3")
+  (title_block
+    (title "AI KEY switched PDM microphone")
+    (rev "A.2")
+  )
+  (lib_symbols
+    (symbol "AIKEY:MIC"
+      (pin_names
+        (offset 0.254)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (symbol "MIC_0_1"
+        (rectangle
+          (start -7.62 5.08)
+          (end 7.62 -5.08)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type background)
+          )
+        )
+        (polyline
+          (pts
+            (xy -5.08 1.27)
+            (xy -5.08 -1.27)
+          )
+          (stroke
+            (width 0.381)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (circle
+          (center -3.81 0)
+          (radius 1.27)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "MIC_1_1"
+        (pin output line
+          (at 10.16 -2.54 180)
+          (length 2.54)
+          (name "DATA"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 0 7.62 270)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at 10.16 0 180)
+          (length 2.54)
+          (name "CLOCK"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin input line
+          (at 10.16 2.54 180)
+          (length 2.54)
+          (name "SELECT"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin power_in line
+          (at 0 -7.62 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+      (property "Reference" "MK"
+        (at -7.62 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "IM69D130"
+        (at 1.27 6.35 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" "AIKEY:Infineon_PG-LLGA-5-1_AcousticRing03"
+        (at 17.78 -7.62 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+            (italic yes)
+          )
+        )
+      )
+      (property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "mems microphone"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Infineon*PG*LLGA*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+    )
+    (symbol "AIKEY:C"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.254)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+          (justify left)
+        )
+      )
+      (property "Footprint" "AIKEY:C_0402_1005Metric"
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762)
+          )
+          (stroke
+            (width 0.508)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:R"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:R_0402_1005Metric"
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:TP"
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0.762)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "test point"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "TP_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (symbol "TP_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+    (symbol "AIKEY:PWR"
+      (power global)
+      (pin_numbers
+        (hide yes)
+      )
+      (pin_names
+        (offset 0)
+        (hide yes)
+      )
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27)
+          )
+        )
+      )
+      (symbol "PWR_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+        )
+      )
+      (symbol "PWR_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27)
+          )
+          (stroke
+            (width 0)
+            (type default)
+          )
+          (fill
+            (type none)
+          )
+        )
+      )
+      (embedded_fonts no)
+    )
+  )
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+  (wire
+    (pts
+      (xy 111.76 78.74)
+      (xy 116.84 78.74)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c80fb56f-bfe1-5886-89c0-4c5a47ca86fd")
+  )
+  (label "PDM_RAW"
+    (at 116.84 78.74 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "9a58abdc-ac13-54d5-aa14-e8b2104a5466")
+  )
+  (wire
+    (pts
+      (xy 101.6 68.58)
+      (xy 101.6 63.5)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "6d1760b2-73a9-59d2-9ab1-2b2be265ca4f")
+  )
+  (label "MIC_VDD"
+    (at 101.6 63.5 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "73830aeb-7054-56fc-ba64-022f46ee216d")
+  )
+  (wire
+    (pts
+      (xy 111.76 76.2)
+      (xy 116.84 76.2)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "dda2e6a4-a6ba-540e-9d92-5cb8535e420f")
+  )
+  (label "MIC_CLK"
+    (at 116.84 76.2 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "b596376e-f72a-564a-a93c-3453534b0210")
+  )
+  (wire
+    (pts
+      (xy 111.76 73.66)
+      (xy 116.84 73.66)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "3beea384-0512-50dc-86f9-94fe5e11d88a")
+  )
+  (label "GND"
+    (at 116.84 73.66 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "846bfbb1-db32-58ca-bf48-7d98bf844c43")
+  )
+  (wire
+    (pts
+      (xy 101.6 83.82)
+      (xy 101.6 88.9)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "de51dcf8-ef48-5ff5-a617-98c42748d99c")
+  )
+  (label "GND"
+    (at 101.6 88.9 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "4bec7cae-dfcc-58a5-b97a-ad1991a2598e")
+  )
+  (symbol
+    (lib_id "AIKEY:MIC")
+    (at 101.6 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c3f27322-c3b2-53b4-8291-b66bbb5bedbb")
+    (property "Reference" "MK1"
+      (at 93.97999999999999 69.85000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "IM69D130"
+      (at 102.86999999999999 69.85000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:Infineon_PG-LLGA-5-1_AcousticRing03"
+      (at 119.38 83.82000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
+      (at 101.6 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
+      (at 101.6 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "IM69D130V01XTSA1"
+      (at 101.6 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "a20a9e78-97fb-557d-9bd7-c431eb9ebc0e")
+    )
+    (pin "2"
+      (uuid "e77baef5-5fd5-5613-a7a1-29d4c63381b0")
+    )
+    (pin "3"
+      (uuid "17d9a3be-b4e5-5e41-8e39-0df2cd672917")
+    )
+    (pin "4"
+      (uuid "1636d29d-0fa0-5592-a78a-7679a521a7ec")
+    )
+    (pin "5"
+      (uuid "b1e73da1-db6e-523b-9eab-184e2df44f8c")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "MK1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 152.4 72.39)
+      (xy 152.4 67.31)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "f2094eae-3ce6-5247-b227-f4cdc81d2c03")
+  )
+  (label "MIC_VDD"
+    (at 152.4 67.31 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "7a430609-23bd-57ee-9fbb-8348a04e3ac0")
+  )
+  (wire
+    (pts
+      (xy 152.4 80.01)
+      (xy 152.4 85.09)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "7f3d242d-2aa6-5ff8-bb02-c1767b80b050")
+  )
+  (label "GND"
+    (at 152.4 85.09 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "c52da3bf-5295-546c-bf49-9ea3b3bb4db3")
+  )
+  (symbol
+    (lib_id "AIKEY:C")
+    (at 152.4 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8be91f7c-9a29-53d0-81b1-e7a2b950870f")
+    (property "Reference" "C1"
+      (at 153.035 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "100nF 10V"
+      (at 153.035 78.74000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:C_0402_1005Metric"
+      (at 153.36520000000002 80.01 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 152.4 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Unpolarized capacitor"
+      (at 152.4 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "GRM155R71A104KA01D"
+      (at 152.4 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "28e29d81-3a66-552d-8b21-e7cc2d552b51")
+    )
+    (pin "2"
+      (uuid "3ff36e91-acea-57b3-872b-74e3e830f822")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "C1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 203.2 72.39)
+      (xy 203.2 67.31)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "c4067747-5593-52f6-b28f-8d9a5e7a71ed")
+  )
+  (label "PDM_RAW"
+    (at 203.2 67.31 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "6f1b78d3-8ca3-5b55-8346-4294a1a7fc6a")
+  )
+  (wire
+    (pts
+      (xy 203.2 80.01)
+      (xy 203.2 85.09)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "73babec3-2de7-56fd-9061-982f5247d3f7")
+  )
+  (label "PDM_DATA"
+    (at 203.2 85.09 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "77226d8f-6909-5f58-9c10-0424297f1b93")
+  )
+  (symbol
+    (lib_id "AIKEY:R")
+    (at 203.2 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2e2c3e44-d9f0-58fd-9524-06c3ec0e58ff")
+    (property "Reference" "R1"
+      (at 205.232 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "33"
+      (at 203.2 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:R_0402_1005Metric"
+      (at 201.422 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 203.2 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Resistor"
+      (at 203.2 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" "RC0402FR-0733RL"
+      (at 203.2 76.2 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "f893e38f-3e40-5d5d-918e-fbd9081a5c9e")
+    )
+    (pin "2"
+      (uuid "052787d5-46bf-564f-99c8-40daa308363c")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "R1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 63.5 119.38)
+      (xy 63.5 124.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "b027e045-c76c-5992-a9c2-5f84d9f3042c")
+  )
+  (label "MIC_VDD"
+    (at 63.5 124.46 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "b5e0a886-d386-5ba4-a112-d362bc05d92d")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 63.5 119.38 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "bb2bbf14-f757-5aac-862c-030e1617e92e")
+    (property "Reference" "TP1"
+      (at 63.5 112.52199999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "MIC_VDD"
+      (at 63.5 114.3 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 68.58 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 68.58 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 63.5 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 63.5 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "2629c0b9-1c46-54c5-86e5-097f3b29939d")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "TP1")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 104.14 119.38)
+      (xy 104.14 124.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cfd39181-5290-5b4f-8e2d-2b56dac65a1d")
+  )
+  (label "MIC_CLK"
+    (at 104.14 124.46 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "45e41967-6f28-5af4-b8a2-8e0e0cc0ca0f")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 104.14 119.38 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "a9cfa05f-c8a8-54a5-94bc-13301d398d06")
+    (property "Reference" "TP2"
+      (at 104.14 112.52199999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "MIC_CLK"
+      (at 104.14 114.3 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 109.22 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 109.22 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 104.14 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 104.14 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "2f8288da-9bf4-53b0-93e3-53a45fdf7c43")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "TP2")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 144.78 119.38)
+      (xy 144.78 124.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "030d5619-b066-5c27-b6b5-06962b780e8e")
+  )
+  (label "GND"
+    (at 144.78 124.46 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "f35e911b-3220-5c2d-aab4-32b4d1cb938e")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 144.78 119.38 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "e1a83c1d-6009-52f0-8d9c-45725330677a")
+    (property "Reference" "TP3"
+      (at 144.78 112.52199999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "GND"
+      (at 144.78 114.3 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 149.86 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 149.86 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 144.78 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 144.78 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "74a75601-4267-5708-875b-bff551f302c2")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "TP3")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 185.42 119.38)
+      (xy 185.42 124.46)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "d222e567-e117-5e0f-9d28-5e798bdf74f5")
+  )
+  (label "PDM_DATA"
+    (at 185.42 124.46 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "d4f106bd-11ce-5b6a-bcdd-c0722beaa67f")
+  )
+  (symbol
+    (lib_id "AIKEY:TP")
+    (at 185.42000000000002 119.38 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "08524ed9-156b-59c5-a5c9-c8b2acc1f9b4")
+    (property "Reference" "TP4"
+      (at 185.42000000000002 112.52199999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "PDM_DATA"
+      (at 185.42000000000002 114.3 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" "AIKEY:TestPoint_Pad_D1.0mm"
+      (at 190.50000000000003 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 190.50000000000003 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "test point"
+      (at 185.42000000000002 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 185.42000000000002 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "750e37b2-35a7-533d-ba13-5fef8057d56b")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "TP4")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 104.14 157.48)
+      (xy 104.14 162.56)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "2be04756-1ab5-5706-963d-3d0031adb069")
+  )
+  (label "MIC_VDD"
+    (at 104.14 162.56 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "b2de7f8d-a512-51a4-a8cb-166d534e8afc")
+  )
+  (symbol
+    (lib_id "AIKEY:PWR")
+    (at 104.14 157.48 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "e66414f7-2528-5f9e-a75b-dd14cb12ae1c")
+    (property "Reference" "#FLG01"
+      (at 104.14 155.575 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "PWR_FLAG"
+      (at 104.14 153.67 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 104.14 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 104.14 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Special symbol for telling ERC where power comes from"
+      (at 104.14 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 104.14 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "6f7534f8-e8f4-5791-bd53-aff92c0201e8")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "#FLG01")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (wire
+    (pts
+      (xy 144.78 157.48)
+      (xy 144.78 162.56)
+    )
+    (stroke
+      (width 0)
+      (type default)
+    )
+    (uuid "cffe7a5a-3cb4-540e-ad69-4988cc67310b")
+  )
+  (label "GND"
+    (at 144.78 162.56 0)
+    (effects
+      (font
+        (size 1 1)
+      )
+      (justify left bottom)
+    )
+    (uuid "aea5b1e6-0d71-59b1-98b8-e312be70cfe0")
+  )
+  (symbol
+    (lib_id "AIKEY:PWR")
+    (at 144.78 157.48 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "234529e5-2293-5948-bbd2-aa6eeb616a70")
+    (property "Reference" "#FLG02"
+      (at 144.78 155.575 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Value" "PWR_FLAG"
+      (at 144.78 153.67 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 144.78 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Datasheet" ""
+      (at 144.78 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "Description" "Special symbol for telling ERC where power comes from"
+      (at 144.78 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (property "MPN" ""
+      (at 144.78 157.48 0)
+      (effects
+        (font
+          (size 1.0 1.0)
+        )
+        (hide yes)
+      )
+    )
+    (pin "1"
+      (uuid "4180ea39-20e0-517e-8fd5-1e53e8a1d554")
+    )
+    (instances
+      (project "aikey_mic"
+        (path "/3d3f0dbc-4b22-51a8-a36e-13ae2f1bcafd"
+          (reference "#FLG02")
+          (unit 1)
+        )
+      )
+    )
+  )
+  (text "IM69D130 bottom port: 0.8 mm PCB acoustic hole at (54.18,53.5) mm.\nSELECT grounded; use left PDM slot. Mainboard supplies switched 3V3 and buffered clock.\n16k PCM generated on ESP32-S3 from 3.072 MHz PDM. R1 damps the outgoing data edge.\nAcoustic gasket must seal PCB back face to housing duct without covering port.\nNo conformal coat, glue, cleaning fluid or solder paste in the acoustic port."
+    (at 50.8 185.42 0)
+    (effects
+      (font
+        (size 1.27 1.27)
+      )
+      (justify left top)
+    )
+    (uuid "bad9d8a6-9307-50b4-a89e-29c8e7714438")
+  )
+)

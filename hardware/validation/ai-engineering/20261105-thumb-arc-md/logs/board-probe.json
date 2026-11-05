@@ -1,0 +1,2152 @@
+[
+ {
+  "label": "Board~PBaw",
+  "xmin": 0.013,
+  "xmax": 23.987,
+  "ymin": 0.013,
+  "ymax": 94.487,
+  "zmin": 0.0,
+  "zmax": 1.2,
+  "nsol": 1
+ },
+ {
+  "label": "F1812~F1812_L4.5-W3.2-H1.0~PBaw",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.381,
+  "ymax": 0.381,
+  "zmin": 0.0,
+  "zmax": 0.762,
+  "nsol": 1
+ },
+ {
+  "label": "USB-C-SMD_MC-311D~USB-3.1-SMD_16P-L8.9-W7.3-H3.3-P0.5~PBaw",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -2.854,
+  "ymax": -2.092,
+  "zmin": -0.15,
+  "zmax": 0.612,
+  "nsol": 1
+ },
+ {
+  "label": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN~CONN-SMD_SR1.00-WS-2P~PBaw",
+  "xmin": -0.881,
+  "xmax": -0.119,
+  "ymin": -0.957,
+  "ymax": -0.195,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "CONN-SMD_2P-P1.00_SM02B-SRSS-TB-LF-SN~CONN-SMD_SR1.00-WS-2P~PBaw001",
+  "xmin": -0.881,
+  "xmax": -0.119,
+  "ymin": -0.957,
+  "ymax": -0.195,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw001",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw002",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw003",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw004",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw005",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw006",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw007",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw008",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw009",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw010",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw011",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw012",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw013",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw014",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~PBaw015",
+  "xmin": -0.381,
+  "xmax": 0.381,
+  "ymin": -0.376,
+  "ymax": 0.386,
+  "zmin": 0.01,
+  "zmax": 0.772,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb22",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb001",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb002",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb003",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb004",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb005",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb006",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb007",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb008",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb009",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb010",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb011",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb012",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb013",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb014",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb015",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb016",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0603~C0603_L1.6-W0.8-H0.8~vb017",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -0.4,
+  "ymax": 0.4,
+  "zmin": -0.4,
+  "zmax": 0.4,
+  "nsol": 1
+ },
+ {
+  "label": "C0805~C0805_L2.0-W1.3-H1.3~cfcD",
+  "xmin": -1.0,
+  "xmax": 1.0,
+  "ymin": -0.65,
+  "ymax": 0.65,
+  "zmin": -0.65,
+  "zmax": 0.65,
+  "nsol": 1
+ },
+ {
+  "label": "C0805~C0805_L2.0-W1.3-H1.3~cfcD001",
+  "xmin": -1.0,
+  "xmax": 1.0,
+  "ymin": -0.65,
+  "ymax": 0.65,
+  "zmin": -0.65,
+  "zmax": 0.65,
+  "nsol": 1
+ },
+ {
+  "label": "C0805~C0805_L2.0-W1.3-H1.3~cfcD002",
+  "xmin": -1.0,
+  "xmax": 1.0,
+  "ymin": -0.65,
+  "ymax": 0.65,
+  "zmin": -0.65,
+  "zmax": 0.65,
+  "nsol": 1
+ },
+ {
+  "label": "C0805~C0805_L2.0-W1.3-H1.3~cfcD003",
+  "xmin": -1.0,
+  "xmax": 1.0,
+  "ymin": -0.65,
+  "ymax": 0.65,
+  "zmin": -0.65,
+  "zmax": 0.65,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr",
+  "xmin": -1.3,
+  "xmax": 1.3,
+  "ymin": 2.5,
+  "ymax": 2.6,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr001",
+  "xmin": -2.6,
+  "xmax": -2.5,
+  "ymin": -1.3,
+  "ymax": 1.3,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr002",
+  "xmin": -1.3,
+  "xmax": 1.3,
+  "ymin": -2.6,
+  "ymax": -2.5,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr003",
+  "xmin": -2.6,
+  "xmax": 2.6,
+  "ymin": -2.6,
+  "ymax": 2.6,
+  "zmin": 0.7,
+  "zmax": 1.2,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr004",
+  "xmin": -1.082,
+  "xmax": 1.082,
+  "ymin": -1.082,
+  "ymax": 1.082,
+  "zmin": 1.0,
+  "zmax": 1.5,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr005",
+  "xmin": -3.2,
+  "xmax": 3.2,
+  "ymin": -2.5,
+  "ymax": 2.5,
+  "zmin": -0.05,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr007",
+  "xmin": -1.3,
+  "xmax": 1.3,
+  "ymin": 2.5,
+  "ymax": 2.6,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr008",
+  "xmin": -2.6,
+  "xmax": -2.5,
+  "ymin": -1.3,
+  "ymax": 1.3,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr009",
+  "xmin": -1.3,
+  "xmax": 1.3,
+  "ymin": -2.6,
+  "ymax": -2.5,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr010",
+  "xmin": -2.6,
+  "xmax": 2.6,
+  "ymin": -2.6,
+  "ymax": 2.6,
+  "zmin": 0.7,
+  "zmax": 1.2,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr011",
+  "xmin": -1.082,
+  "xmax": 1.082,
+  "ymin": -1.082,
+  "ymax": 1.082,
+  "zmin": 1.0,
+  "zmax": 1.5,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr012",
+  "xmin": -3.2,
+  "xmax": 3.2,
+  "ymin": -2.5,
+  "ymax": 2.5,
+  "zmin": -0.05,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr014",
+  "xmin": -1.3,
+  "xmax": 1.3,
+  "ymin": 2.5,
+  "ymax": 2.6,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr015",
+  "xmin": -2.6,
+  "xmax": -2.5,
+  "ymin": -1.3,
+  "ymax": 1.3,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr016",
+  "xmin": -1.3,
+  "xmax": 1.3,
+  "ymin": -2.6,
+  "ymax": -2.5,
+  "zmin": 0.0,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr017",
+  "xmin": -2.6,
+  "xmax": 2.6,
+  "ymin": -2.6,
+  "ymax": 2.6,
+  "zmin": 0.7,
+  "zmax": 1.2,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr018",
+  "xmin": -1.082,
+  "xmax": 1.082,
+  "ymin": -1.082,
+  "ymax": 1.082,
+  "zmin": 1.0,
+  "zmax": 1.5,
+  "nsol": 1
+ },
+ {
+  "label": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4~KEY-SMD_4P-L5.2-W5.2-H1.5-LS6.4-P3.70~MBnr019",
+  "xmin": -3.2,
+  "xmax": 3.2,
+  "ymin": -2.5,
+  "ymax": 2.5,
+  "zmin": -0.05,
+  "zmax": 0.7,
+  "nsol": 1
+ },
+ {
+  "label": "MIC-SMD_6P-L3.5-W2.7-P0.90-BL~MIC-SMD_6P-L3.5-W2.7-P0.90-BL~ZcGK",
+  "xmin": -1.325,
+  "xmax": 1.325,
+  "ymin": -1.75,
+  "ymax": 1.75,
+  "zmin": -0.02,
+  "zmax": 0.75,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO",
+  "xmin": -0.715,
+  "xmax": -0.485,
+  "ymin": -0.315,
+  "ymax": -0.085,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO001",
+  "xmin": -0.78,
+  "xmax": 0.78,
+  "ymin": -0.433,
+  "ymax": 0.433,
+  "zmin": -0.32,
+  "zmax": 0.0,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO002",
+  "xmin": -0.315,
+  "xmax": -0.085,
+  "ymin": -0.315,
+  "ymax": -0.085,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO003",
+  "xmin": 0.085,
+  "xmax": 0.315,
+  "ymin": -0.315,
+  "ymax": -0.085,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO004",
+  "xmin": 0.485,
+  "xmax": 0.715,
+  "ymin": -0.315,
+  "ymax": -0.085,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO005",
+  "xmin": -0.715,
+  "xmax": -0.485,
+  "ymin": 0.085,
+  "ymax": 0.315,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO006",
+  "xmin": -0.315,
+  "xmax": -0.085,
+  "ymin": 0.085,
+  "ymax": 0.315,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO007",
+  "xmin": 0.085,
+  "xmax": 0.315,
+  "ymin": 0.085,
+  "ymax": 0.315,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO008",
+  "xmin": 0.485,
+  "xmax": 0.715,
+  "ymin": 0.085,
+  "ymax": 0.315,
+  "zmin": -0.48,
+  "zmax": -0.25,
+  "nsol": 1
+ },
+ {
+  "label": "DSBGA-8_L1.6-W0.9-R2-C4-P0.40-BL~DSBGA-8_L1.6-W0.9-H0.5-R2-C4-P0.40-BL~U7sO009",
+  "xmin": -0.78,
+  "xmax": 0.78,
+  "ymin": -0.433,
+  "ymax": 0.433,
+  "zmin": 0.0,
+  "zmax": 0.03,
+  "nsol": 1
+ },
+ {
+  "label": "LGA-14_L3.0-W2.5-P0.50-BR~LGA-14_L3.0-W2.5-P0.50-BR~9reM",
+  "xmin": -1.5,
+  "xmax": 1.5,
+  "ymin": -1.25,
+  "ymax": 1.25,
+  "zmin": -0.21,
+  "zmax": 0.0,
+  "nsol": 1
+ },
+ {
+  "label": "LGA-14_L3.0-W2.5-P0.50-BR~LGA-14_L3.0-W2.5-P0.50-BR~9reM001",
+  "xmin": -1.5,
+  "xmax": 1.5,
+  "ymin": -1.25,
+  "ymax": 1.25,
+  "zmin": 0.0,
+  "zmax": 0.661,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW",
+  "xmin": -1.51,
+  "xmax": 1.51,
+  "ymin": -1.51,
+  "ymax": 1.51,
+  "zmin": -0.01,
+  "zmax": 0.75,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW001",
+  "xmin": 0.964,
+  "xmax": 0.996,
+  "ymin": 1.212,
+  "ymax": 1.273,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW002",
+  "xmin": 0.999,
+  "xmax": 1.045,
+  "ymin": 1.211,
+  "ymax": 1.274,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW003",
+  "xmin": 1.057,
+  "xmax": 1.09,
+  "ymin": 1.212,
+  "ymax": 1.273,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW004",
+  "xmin": 1.101,
+  "xmax": 1.151,
+  "ymin": 1.212,
+  "ymax": 1.273,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW005",
+  "xmin": 1.154,
+  "xmax": 1.209,
+  "ymin": 1.212,
+  "ymax": 1.273,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW006",
+  "xmin": 0.964,
+  "xmax": 0.997,
+  "ymin": 1.116,
+  "ymax": 1.177,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW007",
+  "xmin": 1.004,
+  "xmax": 1.039,
+  "ymin": 1.115,
+  "ymax": 1.16,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW008",
+  "xmin": 1.05,
+  "xmax": 1.079,
+  "ymin": 1.115,
+  "ymax": 1.16,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW009",
+  "xmin": 1.083,
+  "xmax": 1.125,
+  "ymin": 1.095,
+  "ymax": 1.159,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW010",
+  "xmin": 1.133,
+  "xmax": 1.166,
+  "ymin": 1.116,
+  "ymax": 1.177,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW011",
+  "xmin": 1.178,
+  "xmax": 1.227,
+  "ymin": 1.116,
+  "ymax": 1.177,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW012",
+  "xmin": 1.231,
+  "xmax": 1.285,
+  "ymin": 1.116,
+  "ymax": 1.177,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5~RppW013",
+  "xmin": 0.637,
+  "xmax": 0.914,
+  "ymin": 1.087,
+  "ymax": 1.29,
+  "zmin": 0.75,
+  "zmax": 0.751,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": 0.55,
+  "ymax": 0.81,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN001",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.54,
+  "ymax": 0.54,
+  "zmin": 0.43,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN002",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.81,
+  "ymax": -0.55,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN003",
+  "xmin": -0.41,
+  "xmax": 0.4,
+  "ymin": -0.8,
+  "ymax": 0.8,
+  "zmin": 0.0,
+  "zmax": 0.43,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN005",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": 0.55,
+  "ymax": 0.81,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN006",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.54,
+  "ymax": 0.54,
+  "zmin": 0.43,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN007",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.81,
+  "ymax": -0.55,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN008",
+  "xmin": -0.41,
+  "xmax": 0.4,
+  "ymin": -0.8,
+  "ymax": 0.8,
+  "zmin": 0.0,
+  "zmax": 0.43,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN010",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": 0.55,
+  "ymax": 0.81,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN011",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.54,
+  "ymax": 0.54,
+  "zmin": 0.43,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN012",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.81,
+  "ymax": -0.55,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN013",
+  "xmin": -0.41,
+  "xmax": 0.4,
+  "ymin": -0.8,
+  "ymax": 0.8,
+  "zmin": 0.0,
+  "zmax": 0.43,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN015",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": 0.55,
+  "ymax": 0.81,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN016",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.54,
+  "ymax": 0.54,
+  "zmin": 0.43,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN017",
+  "xmin": -0.4,
+  "xmax": 0.4,
+  "ymin": -0.81,
+  "ymax": -0.55,
+  "zmin": -0.01,
+  "zmax": 0.44,
+  "nsol": 1
+ },
+ {
+  "label": "R0603~R0603~KqpN018",
+  "xmin": -0.41,
+  "xmax": 0.4,
+  "ymin": -0.8,
+  "ymax": 0.8,
+  "zmin": 0.0,
+  "zmax": 0.43,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J",
+  "xmin": -9.001,
+  "xmax": 9.001,
+  "ymin": -12.751,
+  "ymax": 12.75,
+  "zmin": -0.01,
+  "zmax": 3.1,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J001",
+  "xmin": -3.766,
+  "xmax": -3.497,
+  "ymin": -7.849,
+  "ymax": -7.341,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J002",
+  "xmin": -3.477,
+  "xmax": -3.096,
+  "ymin": -7.858,
+  "ymax": -7.332,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J003",
+  "xmin": -2.994,
+  "xmax": -2.721,
+  "ymin": -7.849,
+  "ymax": -7.341,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J004",
+  "xmin": -2.625,
+  "xmax": -2.211,
+  "ymin": -7.849,
+  "ymax": -7.341,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J005",
+  "xmin": -2.182,
+  "xmax": -1.725,
+  "ymin": -7.849,
+  "ymax": -7.341,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J006",
+  "xmin": -3.766,
+  "xmax": -3.492,
+  "ymin": -8.656,
+  "ymax": -8.147,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J007",
+  "xmin": -3.431,
+  "xmax": -3.139,
+  "ymin": -8.665,
+  "ymax": -8.284,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J008",
+  "xmin": -3.053,
+  "xmax": -2.808,
+  "ymin": -8.665,
+  "ymax": -8.284,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J009",
+  "xmin": -2.775,
+  "xmax": -2.426,
+  "ymin": -8.827,
+  "ymax": -8.293,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J010",
+  "xmin": -2.357,
+  "xmax": -2.084,
+  "ymin": -8.656,
+  "ymax": -8.147,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J011",
+  "xmin": -1.988,
+  "xmax": -1.574,
+  "ymin": -8.656,
+  "ymax": -8.147,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J012",
+  "xmin": -1.546,
+  "xmax": -1.088,
+  "ymin": -8.656,
+  "ymax": -8.147,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "WIRELM-SMD_ESP32-S3-WROOM-1~WIRELM-SMD_ESP32-S3-WROOM-1~Wc1J013",
+  "xmin": -6.488,
+  "xmax": -4.182,
+  "ymin": -8.896,
+  "ymax": -7.204,
+  "zmin": 3.1,
+  "zmax": 3.101,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj6",
+  "xmin": -1.6,
+  "xmax": 1.6,
+  "ymin": -1.25,
+  "ymax": 1.25,
+  "zmin": 0.0,
+  "zmax": 1.15,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj001",
+  "xmin": 0.03,
+  "xmax": 0.08,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.329,
+  "zmax": 0.423,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj002",
+  "xmin": 0.084,
+  "xmax": 0.154,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.327,
+  "zmax": 0.424,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj003",
+  "xmin": 0.173,
+  "xmax": 0.224,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.329,
+  "zmax": 0.423,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj004",
+  "xmin": 0.242,
+  "xmax": 0.318,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.329,
+  "zmax": 0.423,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj005",
+  "xmin": 0.323,
+  "xmax": 0.408,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.329,
+  "zmax": 0.423,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj006",
+  "xmin": 0.03,
+  "xmax": 0.081,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.179,
+  "zmax": 0.273,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj007",
+  "xmin": 0.092,
+  "xmax": 0.146,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.178,
+  "zmax": 0.248,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj008",
+  "xmin": 0.162,
+  "xmax": 0.208,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.178,
+  "zmax": 0.248,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj009",
+  "xmin": 0.214,
+  "xmax": 0.278,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.148,
+  "zmax": 0.247,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj010",
+  "xmin": 0.291,
+  "xmax": 0.342,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.179,
+  "zmax": 0.273,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj011",
+  "xmin": 0.359,
+  "xmax": 0.436,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.179,
+  "zmax": 0.273,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj012",
+  "xmin": 0.441,
+  "xmax": 0.526,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.179,
+  "zmax": 0.273,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj013",
+  "xmin": -0.474,
+  "xmax": -0.047,
+  "ymin": -1.251,
+  "ymax": -1.25,
+  "zmin": 0.135,
+  "zmax": 0.448,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj014",
+  "xmin": 0.3,
+  "xmax": 1.6,
+  "ymin": -1.25,
+  "ymax": 1.25,
+  "zmin": -0.05,
+  "zmax": 0.0,
+  "nsol": 1
+ },
+ {
+  "label": "IND-SMD_L3.2-W2.5_FTC322512S~IND-SMD_L3.2-W2.5_FTC322512S~mKj015",
+  "xmin": -1.6,
+  "xmax": -0.3,
+  "ymin": -1.25,
+  "ymax": 1.25,
+  "zmin": -0.05,
+  "zmax": 0.0,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv",
+  "xmin": -1.5,
+  "xmax": 1.5,
+  "ymin": -1.5,
+  "ymax": 1.5,
+  "zmin": 0.0,
+  "zmax": 1.1,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv001",
+  "xmin": -2.506,
+  "xmax": -1.5,
+  "ymin": -1.12,
+  "ymax": -0.88,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv002",
+  "xmin": -2.506,
+  "xmax": -1.5,
+  "ymin": -0.62,
+  "ymax": -0.38,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv003",
+  "xmin": -2.506,
+  "xmax": -1.5,
+  "ymin": -0.12,
+  "ymax": 0.12,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv004",
+  "xmin": -2.506,
+  "xmax": -1.5,
+  "ymin": 0.38,
+  "ymax": 0.62,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv005",
+  "xmin": -2.506,
+  "xmax": -1.5,
+  "ymin": 0.88,
+  "ymax": 1.12,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv006",
+  "xmin": 1.5,
+  "xmax": 2.506,
+  "ymin": -1.12,
+  "ymax": -0.88,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv007",
+  "xmin": 1.5,
+  "xmax": 2.506,
+  "ymin": -0.62,
+  "ymax": -0.38,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv008",
+  "xmin": 1.5,
+  "xmax": 2.506,
+  "ymin": -0.12,
+  "ymax": 0.12,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv009",
+  "xmin": 1.5,
+  "xmax": 2.506,
+  "ymin": 0.38,
+  "ymax": 0.62,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv010",
+  "xmin": 1.5,
+  "xmax": 2.506,
+  "ymin": 0.88,
+  "ymax": 1.12,
+  "zmin": -0.16,
+  "zmax": 0.675,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv011",
+  "xmin": 1.112,
+  "xmax": 1.214,
+  "ymin": 0.552,
+  "ymax": 0.606,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv012",
+  "xmin": 1.11,
+  "xmax": 1.216,
+  "ymin": 0.472,
+  "ymax": 0.548,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv013",
+  "xmin": 1.112,
+  "xmax": 1.214,
+  "ymin": 0.397,
+  "ymax": 0.452,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv014",
+  "xmin": 1.112,
+  "xmax": 1.214,
+  "ymin": 0.295,
+  "ymax": 0.378,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv015",
+  "xmin": 1.112,
+  "xmax": 1.214,
+  "ymin": 0.198,
+  "ymax": 0.289,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv016",
+  "xmin": 0.951,
+  "xmax": 1.053,
+  "ymin": 0.551,
+  "ymax": 0.606,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv017",
+  "xmin": 0.949,
+  "xmax": 1.025,
+  "ymin": 0.481,
+  "ymax": 0.539,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv018",
+  "xmin": 0.949,
+  "xmax": 1.025,
+  "ymin": 0.414,
+  "ymax": 0.463,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv019",
+  "xmin": 0.917,
+  "xmax": 1.023,
+  "ymin": 0.338,
+  "ymax": 0.408,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv020",
+  "xmin": 0.951,
+  "xmax": 1.053,
+  "ymin": 0.27,
+  "ymax": 0.324,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv021",
+  "xmin": 0.951,
+  "xmax": 1.053,
+  "ymin": 0.168,
+  "ymax": 0.25,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv022",
+  "xmin": 0.951,
+  "xmax": 1.053,
+  "ymin": 0.071,
+  "ymax": 0.162,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL~VSSOP-10_L3.0-W3.0-H1.1-LS4.9-P0.50~rSQv023",
+  "xmin": 0.903,
+  "xmax": 1.241,
+  "ymin": 0.689,
+  "ymax": 1.151,
+  "zmin": 1.1,
+  "zmax": 1.101,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j",
+  "xmin": -1.51,
+  "xmax": 1.51,
+  "ymin": -1.51,
+  "ymax": 1.51,
+  "zmin": -0.0,
+  "zmax": 0.61,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j001",
+  "xmin": 1.005,
+  "xmax": 1.035,
+  "ymin": 1.29,
+  "ymax": 1.347,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j002",
+  "xmin": 1.037,
+  "xmax": 1.08,
+  "ymin": 1.289,
+  "ymax": 1.348,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j003",
+  "xmin": 1.091,
+  "xmax": 1.122,
+  "ymin": 1.29,
+  "ymax": 1.347,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j004",
+  "xmin": 1.133,
+  "xmax": 1.179,
+  "ymin": 1.29,
+  "ymax": 1.347,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j005",
+  "xmin": 1.182,
+  "xmax": 1.234,
+  "ymin": 1.29,
+  "ymax": 1.347,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j006",
+  "xmin": 1.005,
+  "xmax": 1.036,
+  "ymin": 1.2,
+  "ymax": 1.257,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j007",
+  "xmin": 1.042,
+  "xmax": 1.075,
+  "ymin": 1.199,
+  "ymax": 1.241,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j008",
+  "xmin": 1.085,
+  "xmax": 1.112,
+  "ymin": 1.199,
+  "ymax": 1.241,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j009",
+  "xmin": 1.116,
+  "xmax": 1.155,
+  "ymin": 1.181,
+  "ymax": 1.24,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j010",
+  "xmin": 1.163,
+  "xmax": 1.193,
+  "ymin": 1.2,
+  "ymax": 1.257,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j011",
+  "xmin": 1.204,
+  "xmax": 1.25,
+  "ymin": 1.2,
+  "ymax": 1.257,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j012",
+  "xmin": 1.254,
+  "xmax": 1.305,
+  "ymin": 1.2,
+  "ymax": 1.257,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "VSON-10_L3.0-W3.0-P0.50-TL-EP_TPS62410DRCR~VSON-10_L3.0-W3.0-H0.6-P0.50_TPS~gV3j013",
+  "xmin": 0.7,
+  "xmax": 0.958,
+  "ymin": 1.173,
+  "ymax": 1.362,
+  "zmin": 0.61,
+  "zmax": 0.611,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM",
+  "xmin": -0.795,
+  "xmax": 0.795,
+  "ymin": -1.44,
+  "ymax": 1.44,
+  "zmin": 0.099,
+  "zmax": 1.589,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM001",
+  "xmin": -1.396,
+  "xmax": -0.794,
+  "ymin": 0.745,
+  "ymax": 1.142,
+  "zmin": -0.059,
+  "zmax": 0.962,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM002",
+  "xmin": -1.396,
+  "xmax": -0.794,
+  "ymin": -0.199,
+  "ymax": 0.199,
+  "zmin": -0.059,
+  "zmax": 0.962,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM003",
+  "xmin": -1.396,
+  "xmax": -0.794,
+  "ymin": -1.142,
+  "ymax": -0.745,
+  "zmin": -0.059,
+  "zmax": 0.962,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM004",
+  "xmin": 0.794,
+  "xmax": 1.396,
+  "ymin": 0.745,
+  "ymax": 1.142,
+  "zmin": -0.059,
+  "zmax": 0.962,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM005",
+  "xmin": 0.794,
+  "xmax": 1.396,
+  "ymin": -0.199,
+  "ymax": 0.199,
+  "zmin": -0.059,
+  "zmax": 0.962,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM006",
+  "xmin": 0.794,
+  "xmax": 1.396,
+  "ymin": -1.142,
+  "ymax": -0.745,
+  "zmin": -0.059,
+  "zmax": 0.962,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM007",
+  "xmin": 0.449,
+  "xmax": 0.51,
+  "ymin": -0.901,
+  "ymax": -0.869,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM008",
+  "xmin": 0.448,
+  "xmax": 0.511,
+  "ymin": -0.949,
+  "ymax": -0.904,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM009",
+  "xmin": 0.449,
+  "xmax": 0.51,
+  "ymin": -0.994,
+  "ymax": -0.961,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM010",
+  "xmin": 0.449,
+  "xmax": 0.51,
+  "ymin": -1.055,
+  "ymax": -1.005,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM011",
+  "xmin": 0.449,
+  "xmax": 0.51,
+  "ymin": -1.113,
+  "ymax": -1.058,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM012",
+  "xmin": 0.353,
+  "xmax": 0.414,
+  "ymin": -0.902,
+  "ymax": -0.869,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM013",
+  "xmin": 0.352,
+  "xmax": 0.398,
+  "ymin": -0.944,
+  "ymax": -0.909,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM014",
+  "xmin": 0.352,
+  "xmax": 0.398,
+  "ymin": -0.984,
+  "ymax": -0.954,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM015",
+  "xmin": 0.333,
+  "xmax": 0.397,
+  "ymin": -1.029,
+  "ymax": -0.988,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM016",
+  "xmin": 0.353,
+  "xmax": 0.414,
+  "ymin": -1.07,
+  "ymax": -1.037,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM017",
+  "xmin": 0.353,
+  "xmax": 0.414,
+  "ymin": -1.131,
+  "ymax": -1.081,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM018",
+  "xmin": 0.353,
+  "xmax": 0.414,
+  "ymin": -1.188,
+  "ymax": -1.134,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM019",
+  "xmin": 0.325,
+  "xmax": 0.526,
+  "ymin": -0.82,
+  "ymax": -0.545,
+  "zmin": 1.589,
+  "zmax": 1.59,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM",
+  "xmin": -0.8,
+  "xmax": 0.8,
+  "ymin": -1.45,
+  "ymax": 1.45,
+  "zmin": 0.1,
+  "zmax": 1.6,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM001",
+  "xmin": -1.406,
+  "xmax": -0.8,
+  "ymin": 0.75,
+  "ymax": 1.15,
+  "zmin": -0.059,
+  "zmax": 0.969,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM002",
+  "xmin": -1.406,
+  "xmax": -0.8,
+  "ymin": -0.2,
+  "ymax": 0.2,
+  "zmin": -0.059,
+  "zmax": 0.969,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM003",
+  "xmin": -1.406,
+  "xmax": -0.8,
+  "ymin": -1.15,
+  "ymax": -0.75,
+  "zmin": -0.059,
+  "zmax": 0.969,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM004",
+  "xmin": 0.8,
+  "xmax": 1.406,
+  "ymin": 0.75,
+  "ymax": 1.15,
+  "zmin": -0.059,
+  "zmax": 0.969,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM005",
+  "xmin": 0.8,
+  "xmax": 1.406,
+  "ymin": -0.2,
+  "ymax": 0.2,
+  "zmin": -0.059,
+  "zmax": 0.969,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM006",
+  "xmin": 0.8,
+  "xmax": 1.406,
+  "ymin": -1.15,
+  "ymax": -0.75,
+  "zmin": -0.059,
+  "zmax": 0.969,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM007",
+  "xmin": 0.453,
+  "xmax": 0.514,
+  "ymin": -0.908,
+  "ymax": -0.876,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM008",
+  "xmin": 0.452,
+  "xmax": 0.515,
+  "ymin": -0.956,
+  "ymax": -0.91,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM009",
+  "xmin": 0.453,
+  "xmax": 0.514,
+  "ymin": -1.001,
+  "ymax": -0.968,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM010",
+  "xmin": 0.453,
+  "xmax": 0.514,
+  "ymin": -1.062,
+  "ymax": -1.013,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM011",
+  "xmin": 0.453,
+  "xmax": 0.514,
+  "ymin": -1.121,
+  "ymax": -1.066,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM012",
+  "xmin": 0.356,
+  "xmax": 0.417,
+  "ymin": -0.908,
+  "ymax": -0.876,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM013",
+  "xmin": 0.355,
+  "xmax": 0.4,
+  "ymin": -0.951,
+  "ymax": -0.916,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM014",
+  "xmin": 0.355,
+  "xmax": 0.4,
+  "ymin": -0.991,
+  "ymax": -0.961,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM015",
+  "xmin": 0.335,
+  "xmax": 0.399,
+  "ymin": -1.036,
+  "ymax": -0.995,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM016",
+  "xmin": 0.356,
+  "xmax": 0.417,
+  "ymin": -1.077,
+  "ymax": -1.045,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM017",
+  "xmin": 0.356,
+  "xmax": 0.417,
+  "ymin": -1.139,
+  "ymax": -1.089,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM018",
+  "xmin": 0.356,
+  "xmax": 0.417,
+  "ymin": -1.197,
+  "ymax": -1.142,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR~SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95~BiPM019",
+  "xmin": 0.327,
+  "xmax": 0.53,
+  "ymin": -0.826,
+  "ymax": -0.549,
+  "zmin": 1.6,
+  "zmax": 1.601,
+  "nsol": 1
+ },
+ {
+  "label": "SOD-123FL_L2.8-W1.8-LS3.8-RD~SOD-123FL_L2.8-W1.8-LS3.8-RD~fY5A",
+  "xmin": 1.2,
+  "xmax": 1.8,
+  "ymin": -0.45,
+  "ymax": 0.45,
+  "zmin": -0.11,
+  "zmax": 0.09,
+  "nsol": 1
+ },
+ {
+  "label": "SOD-123FL_L2.8-W1.8-LS3.8-RD~SOD-123FL_L2.8-W1.8-LS3.8-RD~fY5A001",
+  "xmin": -1.8,
+  "xmax": -1.2,
+  "ymin": -0.45,
+  "ymax": 0.45,
+  "zmin": -0.11,
+  "zmax": 0.09,
+  "nsol": 1
+ },
+ {
+  "label": "SOD-123FL_L2.8-W1.8-LS3.8-RD~SOD-123FL_L2.8-W1.8-LS3.8-RD~fY5A002",
+  "xmin": -1.4,
+  "xmax": 1.4,
+  "ymin": -0.9,
+  "ymax": 0.9,
+  "zmin": -0.103,
+  "zmax": 0.9,
+  "nsol": 1
+ }
+]

@@ -1,0 +1,81 @@
+{
+  "input": "hardware/validation/ai-engineering/20261029-pcb-layout-v03/snapshots/placed03-readback.json",
+  "units": "mm",
+  "unsupported": [],
+  "body_overlap": [],
+  "copper_clearance": [],
+  "pad_outside_main": [],
+  "mount_keepout": [
+    {
+      "hole": "H3",
+      "ref": "U1.20",
+      "kind": "copper",
+      "area_mm2": 0.12856
+    },
+    {
+      "hole": "H3",
+      "ref": "U1.21",
+      "kind": "copper",
+      "area_mm2": 0.12856
+    }
+  ],
+  "key_board_fit": [
+    {
+      "ref": "SW1",
+      "board_mm": [
+        7.8,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -4.000068199999999,
+        -2.449957,
+        4.000068199999999,
+        2.449957
+      ],
+      "fits_without_edge_clearance": false
+    },
+    {
+      "ref": "SW2",
+      "board_mm": [
+        7.8,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -4.000068199999999,
+        -2.449957,
+        4.000068199999999,
+        2.449957
+      ],
+      "fits_without_edge_clearance": false
+    },
+    {
+      "ref": "SW3",
+      "board_mm": [
+        7.8,
+        6.8
+      ],
+      "copper_bbox_mm": [
+        -3.7899975,
+        -2.2498812,
+        3.7899975,
+        2.2498812
+      ],
+      "fits_without_edge_clearance": true
+    },
+    {
+      "ref": "SW4",
+      "board_mm": [
+        9,
+        9
+      ],
+      "copper_bbox_mm": [
+        -3.7899975,
+        -2.2498812,
+        3.7899975,
+        2.2498812
+      ],
+      "fits_without_edge_clearance": true
+    }
+  ],
+  "pass": false
+}

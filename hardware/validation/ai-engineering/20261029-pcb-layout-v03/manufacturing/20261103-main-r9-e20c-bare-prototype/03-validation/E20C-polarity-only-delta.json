@@ -1,0 +1,42 @@
+{
+  "pass": true,
+  "native_drc": [],
+  "components_pins_unchanged": true,
+  "editable_source_change": {
+    "type": "POLY",
+    "id": "038bbc99b66f6684",
+    "body": {
+      "partitionId": "",
+      "groupId": 0,
+      "netName": "",
+      "layerId": 4,
+      "width": 5.9055,
+      "path": [
+        370.0787,
+        381.8898,
+        "L",
+        370.0787,
+        444.8819
+      ],
+      "locked": false,
+      "zIndex": -1,
+      "polyType": "NORMAL"
+    }
+  },
+  "regenerated_source_records": [
+    "('POURED', '[\"POURED\",\"55fd0d313825fcb8\"]')",
+    "('DOCHEAD', 'DOCHEAD')",
+    "('POURED', '[\"POURED\",\"cabe4ec0782ae06e\"]')"
+  ],
+  "six_manufacturing_layers_geometrically_identical": true,
+  "drill_comparison": {
+    "Drill_NPTH_Through.DRL": "equal after removing export timestamp comment only",
+    "Drill_PTH_Through_Via.DRL": "equal after removing export timestamp comment only",
+    "Drill_PTH_Through.DRL": "equal after removing export timestamp comment only"
+  },
+  "final_CAM_cathode_marker_missing_mm2": 0.0,
+  "cathode_pin": "D1.1",
+  "net": "VBUS_FUSED",
+  "save_close_reopen": true,
+  "no_cross_export_byte_equality_claim": true
+}

@@ -1,0 +1,89 @@
+{
+  "against_existing": [
+    {
+      "new": "L83",
+      "net": "I2C_SDA",
+      "other": "e25eace82559118b",
+      "other_net": "I2C_SCL",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "L84",
+      "net": "I2C_SDA",
+      "other": "e25eace82559118b",
+      "other_net": "I2C_SCL",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "L85",
+      "net": "I2C_SDA",
+      "other": "e25eace82559118b",
+      "other_net": "I2C_SCL",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "L113",
+      "net": "I2C_SCL",
+      "other": "d28130d4d6eb6209",
+      "other_net": "I2C_SDA",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "L113",
+      "net": "I2C_SCL",
+      "other": "d3714b240c3addfc",
+      "other_net": "I2C_SDA",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "L113",
+      "net": "I2C_SCL",
+      "other": "cb8449ec395b632b",
+      "other_net": "I2C_SDA",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "V12",
+      "net": "I2C_SDA",
+      "other": "U5.D1",
+      "other_net": "BAT_NTC",
+      "other_kind": "pad",
+      "gap_mm": 0.150369
+    }
+  ],
+  "among_new": [
+    {
+      "new": "L83",
+      "net": "I2C_SDA",
+      "other": "L113",
+      "other_net": "I2C_SCL",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "L84",
+      "net": "I2C_SDA",
+      "other": "L113",
+      "other_net": "I2C_SCL",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    },
+    {
+      "new": "L85",
+      "net": "I2C_SDA",
+      "other": "L113",
+      "other_net": "I2C_SCL",
+      "other_kind": "line",
+      "gap_mm": 0.139446
+    }
+  ],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": false
+}

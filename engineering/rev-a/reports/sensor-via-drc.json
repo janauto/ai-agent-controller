@@ -1,0 +1,251 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-05T05:48:17",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "schematic_parity": [],
+    "source": "aikey_main.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/CHG_TMR] (F.Cu), 長度: 0.6964 mm",
+                    "pos": {
+                        "x": 56.1,
+                        "y": 77.45
+                    },
+                    "uuid": "5f96d7f2-7e42-434c-9141-2489b404fb68"
+                },
+                {
+                    "description": "走線 [/CHG_TMR] (F.Cu), 長度: 0.8500 mm",
+                    "pos": {
+                        "x": 57.15,
+                        "y": 76.0
+                    },
+                    "uuid": "c622f076-8c75-47be-9149-edbde8b64758"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "18 上 [/IMU_CS] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 58.825,
+                        "y": 70.35
+                    },
+                    "uuid": "27d37a7e-4da8-4bcc-ab2a-8890b997bdf4"
+                },
+                {
+                    "description": "走線 [/IMU_CS] (F.Cu), 長度: 0.4243 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 72.35
+                    },
+                    "uuid": "0e0ec60f-96ef-4c53-aece-7be3644af544"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 上 [/IMU_CS] 的焊盤 R25 F.Cu",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 74.99
+                    },
+                    "uuid": "8f548c09-48f1-4840-b4ce-79a92ae7e5a7"
+                },
+                {
+                    "description": "走線 [/IMU_CS] (F.Cu), 長度: 0.6875 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 73.5875
+                    },
+                    "uuid": "f2efc578-bc01-49d5-9057-59638fd69906"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走線 [/IMU_INT1] (F.Cu), 長度: 0.7375 mm",
+                    "pos": {
+                        "x": 60.8375,
+                        "y": 75.25
+                    },
+                    "uuid": "f4f8ed21-0bcb-4dd1-8d2f-f447c6740f73"
+                },
+                {
+                    "description": "22 上 [/IMU_INT1] 的焊盤 U1 F.Cu",
+                    "pos": {
+                        "x": 63.905,
+                        "y": 70.35
+                    },
+                    "uuid": "c45c4834-3a9e-4448-b061-68f08f4480b6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/CHG_TMR] (F.Cu), 長度: 0.6964 mm",
+                    "pos": {
+                        "x": 56.1,
+                        "y": 77.45
+                    },
+                    "uuid": "5f96d7f2-7e42-434c-9141-2489b404fb68"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/CHG_TMR] (F.Cu), 長度: 0.8500 mm",
+                    "pos": {
+                        "x": 57.15,
+                        "y": 76.0
+                    },
+                    "uuid": "c622f076-8c75-47be-9149-edbde8b64758"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 3.6719 mm",
+                    "pos": {
+                        "x": 63.1625,
+                        "y": 79.6625
+                    },
+                    "uuid": "7ed45f8d-b5c4-4eee-8e38-980caec351fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/3V3] (F.Cu), 長度: 1.1510 mm",
+                    "pos": {
+                        "x": 64.88,
+                        "y": 75.7122
+                    },
+                    "uuid": "fc44ff7a-0bb2-4939-9bb1-547a9743b1c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_CS] (F.Cu), 長度: 0.0125 mm",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 73.0375
+                    },
+                    "uuid": "86e70bac-b710-4c4a-b412-9fd7a81b9bd2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/IMU_CS] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 63.1,
+                        "y": 71.6
+                    },
+                    "uuid": "862fa139-ecf9-4c88-84bb-b0d5589334e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "走線 [/IMU_SCLK] (F.Cu), 長度: 0.1192 mm",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 73.0375
+                    },
+                    "uuid": "31ad0e5c-b702-45f8-8518-ef52e03c3403"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "貫孔 [/IMU_INT1] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 60.15,
+                        "y": 75.3
+                    },
+                    "uuid": "b654d8f2-1b84-47de-942f-359c1f838fcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        }
+    ]
+}

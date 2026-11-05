@@ -1,0 +1,129 @@
+{
+  "scope": "Six control nets only; no power integrity, EMC, thermal or full manufacturing acceptance",
+  "pose_net_parity": true,
+  "existing_power_geometry_unchanged": true,
+  "edge_or_mount_violations": [],
+  "via_body_intersections": [
+    {
+      "via": "via6",
+      "net": "MCU_EN",
+      "ref": "U1",
+      "xy_mm": [
+        4.315449038737519,
+        90.79664137606964
+      ]
+    },
+    {
+      "via": "via8",
+      "net": "BOOT_N",
+      "ref": "U1",
+      "xy_mm": [
+        19.52061241754529,
+        78.34787899598933
+      ]
+    },
+    {
+      "via": "via9",
+      "net": "I2C_SDA",
+      "ref": "U6",
+      "xy_mm": [
+        18.99991374012258,
+        68.8836090352831
+      ]
+    },
+    {
+      "via": "via14",
+      "net": "I2C_SDA",
+      "ref": "U1",
+      "xy_mm": [
+        4.458958674222315,
+        77.12614209920726
+      ]
+    },
+    {
+      "via": "via15",
+      "net": "IMU_INT",
+      "ref": "U1",
+      "xy_mm": [
+        11.407111025880045,
+        77.74945651598547
+      ]
+    }
+  ],
+  "nets": {
+    "MCU_EN": {
+      "pad_groups": [
+        [
+          "C16.1",
+          "R6.2",
+          "SW7.1",
+          "SW7.2",
+          "U1.3"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 20
+    },
+    "I2C_SDA": {
+      "pad_groups": [
+        [
+          "R1.2",
+          "U1.12",
+          "U2.14",
+          "U5.C1",
+          "U6.3"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 35
+    },
+    "I2C_SCL": {
+      "pad_groups": [
+        [
+          "R2.2",
+          "U1.17",
+          "U2.13",
+          "U5.B1",
+          "U6.2"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 36
+    },
+    "CHG_INT": {
+      "pad_groups": [
+        [
+          "R4.2",
+          "U1.19",
+          "U5.A1"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 16
+    },
+    "BOOT_N": {
+      "pad_groups": [
+        [
+          "R14.2",
+          "SW6.1",
+          "SW6.2",
+          "U1.27"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 20
+    },
+    "IMU_INT": {
+      "pad_groups": [
+        [
+          "U1.18",
+          "U2.4"
+        ]
+      ],
+      "all_pads_connected": true,
+      "route_nodes": 15
+    }
+  },
+  "unsupported": [],
+  "pass": true
+}

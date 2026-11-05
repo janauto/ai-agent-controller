@@ -1,0 +1,188 @@
+www.Sofng.com
+CONNECTORS
+ONNECTORS
+Operation:16PIN-SMT 横插式/ 一体加强结构& 2.0 Type-C 连接器
+LTEM
+TEM NO.:MC-311D-3C
+NO.:MC-311D-3C
+(L7.35mm
+L7.35mm×W8.94mm
+W8.94mm×H3.20mm
+H3.20mm CONNECTORS)
+CONNECTORS)
+╲
+LEVEL
+PROJECT
+╲
+A[better product]
+B[average product]
+Electrical
+Properties
+Contact Rating
+5.0A, 12V DC
+Initial Contact Resistance
+30mΩ max.
+50mΩ max.
+Insulation Resistance
+100MΩ min.500V DC
+Skey/PD：100MΩ min.300V DC
+Withstand Voltage
+500V AC for 1 minute
+350 V AC for 1 minut
+Durable Performance
+There No Load
+10,000 Cycles
+8,000 Cycles
+Rated Load
+8,500 Cycles
+6,500 Cycles
+Sterage temp.
+-35℃～+75℃(Operating Temp:
+)
+表面SMT+DIP
+侧向導入LATERAL
+精密部品NICETY
+可靠STABILIZE
+適合環保RoHS
+Unit:mm
+TDI 认证
+Technical parameter
+Material declaration
+No.
+NAME
+MATERIAL
+DESCRIPTION
+①A
+TERMINAL
+接触端子
+COPPER ALLOY
+【G/F】
+2.0μm Ni PLATED OVERALL;
+0.25μm Au PLATED CONTACT AREA;
+GOLD FLASH ON SOLDER AREA.
+②B
+HOUSING 基座
+THERMOPLASTIC
+UL 94V-0,COLOR:BLACK;
+③C
+SHIELDING PLATE 屏蔽壳
+STAINLESS STEE
+【G/F】0.25μm Ni PLATED OVERALL;
+④D
+SHELL 外壳
+STAINLESS STEE
+【G/F】0.25μm Ni PLATED OVERALL;
+⑤E
+GND RING 接地件
+STAINLESS STEE
+STAINLESS STEEL;
+CPK.
+CPK.
+SPACE
+Connector Center
+BASE LINE
+-0.00
++0.10
+●
+●
+
+SOFNG ELECTRONIC TECHNOLOGY Co., LTD
+CIRCUIT
+IRCUIT BOARD
+BOARD SIZE
+SIZE
+(Vertical
+(Vertical view)
+view)
+Pin Definition
+注記NOTICE
+1.碩方公司擁有最終解釋權；The company reserves the right of final interpretation；
+2.文件禁止外洩、轉載；Leaked and reproduced prohibited；
+3.未經授權修改無效。Modify is invalid.
+Operating Force
+Inward
+5.0～8.0N.(1N.=100gram-force)
+Solder-ability
+(Max.)
+Exiting
+5.0～8.0N.(1N.=100gram-force)
+IR Reflow:255℃,5sec.
+Manual:350℃,3sec.
+PIN
+Signal NAME
+Description
+PIN
+Signal NAME
+Description
+A 1
+GND
+Ground return
+B12
+GND
+Ground return
+A 4
+V BUS
+Bus Power
+B 9
+V BUS
+Bus Power
+A 5
+CC1
+Configuration Channel
+B 8
+SBU2
+Sideband Use(SBU)
+A 6
+Dp1
+Positive half of the USB 2.0
+differential pair-Position 1
+B 7
+Dn2
+Negative half of the USB 2.0
+differential pair-Position 2
+A 7
+Dn1
+Negative half of the USB 2.0
+differential pair-Position 1
+B 6
+Dp2
+Positive half of the USB 2.0
+differential pair-Position 2
+A 8
+SBU1
+Sideband Use(SBU)
+B 5
+CC2
+Configuration Channel
+A 9
+V BUS
+Bus Power
+B 4
+V BUS
+Bus Power
+A12
+GND
+Ground return
+B 1
+GND
+Ground return
+DECIMALS
+ANGLES
+.X
+:±0.25
+X.°
+:±1.5°
+.XX
+:±0.15
+X.X°
+:±1.0°
+.XXX
+:±0.10
+.XXX° :±0.5°
+●
+●
+●
+●
+●
+●
+●

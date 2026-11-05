@@ -1,0 +1,1 @@
+if(identity.uuid!=='502319e8b5256f52')throw Error('Wrong P2');return await eda.sch_SelectControl.doSelectPrimitives(['b0c3277913bea9e3','7d03575ed17f8aa0','25721013d5bb8d28','e558691bcc9ad61c','ef3cba06e1d61d03','54f58be0975c95f3','3998d16e67cb28e6','8fa3a5e18fc8d8c8']);

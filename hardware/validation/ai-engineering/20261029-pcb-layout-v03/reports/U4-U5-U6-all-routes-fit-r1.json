@@ -1,0 +1,33 @@
+{
+  "against_existing": [
+    {
+      "new": "L106",
+      "net": "I2C_SCL",
+      "other": "C11.1",
+      "other_net": "VBAT",
+      "other_kind": "pad",
+      "gap_mm": 0.004384
+    },
+    {
+      "new": "L107",
+      "net": "I2C_SCL",
+      "other": "C11.1",
+      "other_net": "VBAT",
+      "other_kind": "pad",
+      "gap_mm": 0.004384
+    }
+  ],
+  "among_new": [
+    {
+      "new": "L181",
+      "net": "I2C_SCL",
+      "other": "V24",
+      "other_net": "I2C_SDA",
+      "other_kind": "via",
+      "gap_mm": 0.119057
+    }
+  ],
+  "via_in_pad": [],
+  "edge_or_mount": [],
+  "pass": false
+}

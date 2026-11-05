@@ -1,0 +1,31 @@
+{
+  "archive_integrity_pass": true,
+  "fabrication_release_approved": false,
+  "pcb_documents_in_current_native": 1,
+  "active_footprints": 24,
+  "physical_component_instances": 65,
+  "candidate_hashes_checked": 46,
+  "native_pcb_matches_checkpoint57_records": true,
+  "reopened_live_geometry_and_nets_match_frozen": true,
+  "rules_unchanged": true,
+  "pcb_drc": [],
+  "schematic_warning_instances_from_prior_verified_review": 13,
+  "schematic_rerun_this_archival_task": false,
+  "active_library_matches_native_and_checkpoint": true,
+  "extra_dependency_footprints_in_unmodified_native_export": [
+    "6a606625911df720",
+    "65898718f6a8dc27",
+    "afeef54db7f8a699",
+    "3bca0d0f941af0e8",
+    "f18d8e49085f107b",
+    "a3c1169f77241583"
+  ],
+  "independent_import_of_exported_package_tested": false,
+  "native_export_sha256": "4f69ba85733a5391c21fe3894c2c7ec18877ac2ad4db323ca4b7631ed804bcdd",
+  "footprint_library_sha256": "b574938a9ea906fd3c8f600eba6219f33b57c21bacfe96e5c60c5f5ba98a35d8",
+  "candidate_gerber_sha256": "0f6e11ee99f1459f88e9edecb30f9f9dea064cb18d035e5326513071f5ba402b",
+  "historical_migrations": 64,
+  "historical_pcb_sources": 9,
+  "inactive_footprint_sources": 16,
+  "physical_hardware_tests_performed": false
+}

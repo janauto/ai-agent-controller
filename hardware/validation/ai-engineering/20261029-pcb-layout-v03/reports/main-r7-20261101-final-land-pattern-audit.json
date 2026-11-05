@@ -1,0 +1,434 @@
+{
+  "snapshot": "snapshots/main-r7-20261101-usb-guard-final-reopened.json",
+  "snapshot_sha256": "1146d148c17239c7096e43099ffd1629be318d4b8c4437e0cf940606b983d9b1",
+  "checks": [
+    {
+      "name": "J1 B1-A12 width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B1-A12 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B4-A9 width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B4-A9 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A1-B12 width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A1-B12 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A4-B9 width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A4-B9 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B5 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B5 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A8 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A8 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B6 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B6 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A7 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A7 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A6 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A6 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B7 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B7 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A5 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 A5 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B8 width",
+      "actual_mm": 0.29999939999999997,
+      "expected_mm": 0.3,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 B8 length",
+      "actual_mm": 1.1500104,
+      "expected_mm": 1.15,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 3 land width",
+      "actual_mm": 0.9999979999999999,
+      "expected_mm": 1,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 3 land length",
+      "actual_mm": 1.7999964,
+      "expected_mm": 1.8,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 3 slot width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 3 slot length",
+      "actual_mm": 1.3999972,
+      "expected_mm": 1.4,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 2 land width",
+      "actual_mm": 0.9999979999999999,
+      "expected_mm": 1,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 2 land length",
+      "actual_mm": 1.7999964,
+      "expected_mm": 1.8,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 2 slot width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 2 slot length",
+      "actual_mm": 1.3999972,
+      "expected_mm": 1.4,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 4 land width",
+      "actual_mm": 0.9999979999999999,
+      "expected_mm": 1,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 4 land length",
+      "actual_mm": 2.0999958000000003,
+      "expected_mm": 2.1,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 4 slot width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 4 slot length",
+      "actual_mm": 1.6999966,
+      "expected_mm": 1.7,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 1 land width",
+      "actual_mm": 0.9999979999999999,
+      "expected_mm": 1,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 1 land length",
+      "actual_mm": 2.0999958000000003,
+      "expected_mm": 2.1,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 1 slot width",
+      "actual_mm": 0.5999987999999999,
+      "expected_mm": 0.6,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell 1 slot length",
+      "actual_mm": 1.7000220000000001,
+      "expected_mm": 1.7,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell x pitch",
+      "actual_mm": 8.640063999999999,
+      "expected_mm": 8.64,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 shell y pitch",
+      "actual_mm": 4.180078,
+      "expected_mm": 4.18,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 locator pitch",
+      "actual_mm": 5.780024,
+      "expected_mm": 5.78,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 locator diameter 0",
+      "actual_mm": 0.649986,
+      "expected_mm": 0.65,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "J1 locator diameter 1",
+      "actual_mm": 0.649986,
+      "expected_mm": 0.65,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "L1 pad centre pitch",
+      "actual_mm": 2.36982,
+      "expected_mm": 2.37,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "L1 1 land short dimension",
+      "actual_mm": 0.9999979999999999,
+      "expected_mm": 0.98,
+      "tolerance_mm": 0.025,
+      "passed": true
+    },
+    {
+      "name": "L1 1 land long dimension",
+      "actual_mm": 3.4999929999999995,
+      "expected_mm": 3.4,
+      "tolerance_mm": 0.105,
+      "passed": true
+    },
+    {
+      "name": "L1 2 land short dimension",
+      "actual_mm": 0.9999979999999999,
+      "expected_mm": 0.98,
+      "tolerance_mm": 0.025,
+      "passed": true
+    },
+    {
+      "name": "L1 2 land long dimension",
+      "actual_mm": 3.4999929999999995,
+      "expected_mm": 3.4,
+      "tolerance_mm": 0.105,
+      "passed": true
+    },
+    {
+      "name": "U5 D2 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U5 D1 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U5 C1 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U5 C2 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U5 B2 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U5 B1 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U5 A1 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U5 A2 mask diameter",
+      "actual_mm": 0.28999941999999995,
+      "expected_mm": 0.29,
+      "tolerance_mm": 0.005,
+      "passed": true
+    },
+    {
+      "name": "U3 sound port NPTH diameter",
+      "actual_mm": 0.39999919999999994,
+      "expected_mm": 0.4,
+      "tolerance_mm": 0.005,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "u5_minimum_mask_bridge_mm": 0.11000058000000007,
+  "notes": [
+    "L1 library/3D name XAL4030 is not the fitted part; BOM XFL4020-222MEC is authoritative. Use its maximum 2.10 mm height for mechanical checks.",
+    "J1 recommended pads, plated slots and NPTH match GCT drawing; no footprint replacement solely because its library name is MC-311D.",
+    "U3 sound port is also present in exported NPTH drill; acoustic performance still requires assembly testing.",
+    "U5 .03 mm radial mask expansion is within TI drawing 0.05 MAX; green 1 oz mask bridge .10 mm capability is the selected manufacturing constraint.",
+    "Geometry/primary drawing review only. No claim of hardware or assembly qualification."
+  ],
+  "primary_sources": [
+    "https://gct.co/files/drawings/usb4105.pdf",
+    "https://www.coilcraft.com/getmedia/50632d43-da1b-4cdb-8ab4-3029cab51df3/xfl4020.pdf",
+    "https://www.ti.com/lit/ds/symlink/bq25180.pdf",
+    "https://jlcpcb.com/capabilities/pcb-"
+  ]
+}

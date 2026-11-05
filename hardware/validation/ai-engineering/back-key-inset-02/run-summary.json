@@ -1,0 +1,58 @@
+{
+  "startedAt": "2026-09-08T21:08:31+08:00",
+  "scope": "Existing handheld prototype only; no desktop build or source edits",
+  "commands": [
+    {
+      "argv": [
+        "npm",
+        "run",
+        "check"
+      ],
+      "cwd": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/prototype",
+      "startedAt": "2026-09-08T21:08:31+08:00",
+      "finishedAt": "2026-09-08T21:08:34+08:00",
+      "durationSeconds": 2.591,
+      "exitCode": 0,
+      "log": "01-check.log",
+      "logSha256": "af11fdc8769226b1670dccfee81dc4cf7bc5130f5fac2c7563923ea1d5df4b00"
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "cwd": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/prototype",
+      "startedAt": "2026-09-08T21:08:34+08:00",
+      "finishedAt": "2026-09-08T21:08:35+08:00",
+      "durationSeconds": 1.906,
+      "exitCode": 0,
+      "log": "02-build.log",
+      "logSha256": "2d7afe767af5b270dd7918ee871925ac170896c732328b4b2e4faea976a9bcff"
+    },
+    {
+      "argv": [
+        "npm",
+        "run",
+        "test"
+      ],
+      "cwd": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/prototype",
+      "startedAt": "2026-09-08T21:08:36+08:00",
+      "finishedAt": "2026-09-08T21:09:04+08:00",
+      "durationSeconds": 28.571,
+      "exitCode": 0,
+      "log": "03-test.log",
+      "logSha256": "bfe86a68ca367d7a9eecb3e006aefa34c050b5b58714dea6a8489b16141f63ad"
+    }
+  ],
+  "finishedAt": "2026-09-08T21:09:04+08:00",
+  "durationSeconds": 33.097,
+  "allCommandsPassed": true,
+  "changedInputs": [],
+  "inputCount": 20,
+  "artifact": {
+    "path": "prototype/AI键盘-握持交互原型.html",
+    "bytes": 3213453,
+    "sha256": "2dfbcadaa4c019e191406cb22407d809b87bb06cf81de56608410d590db832f2"
+  }
+}

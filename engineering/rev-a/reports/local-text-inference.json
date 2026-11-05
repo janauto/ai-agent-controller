@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "real local Qwen inference and temporary file apply/readback/undo; no physical controller",
+  "proposal": {
+    "id": "3deLARaY_iDbIbf0oFyFEcdJ-wP7K5h6",
+    "context_id": "hDONIIif9WsfdjpjWRa-orOh3Ex_H8wc",
+    "path": "fixture.txt",
+    "before_sha256": "28aa36995b30b862e296e7f1c46dd1a6174c26cbfbb1ac56db207775a52ab513",
+    "after_sha256": "0fa84f221f6af69cefd560b077a89c70c6e6a8436b510bc1b949868061f4e029",
+    "new_text": "按钮颜色：蓝色\n按钮宽度：120 像素\n",
+    "adapter": "Qwen2.5-1.5B-Instruct Q4_K_M / llama.cpp v0.5.0 (local inference)",
+    "summary": "将按钮颜色从灰色改为蓝色，其他内容保持不变。",
+    "created_ns": 1791145890553043000
+  },
+  "receipt": {
+    "id": "--RnvzCdK1amJTAn0JCBLWlN1Akpx1eb",
+    "transaction_id": "NscvVODiwSQwyHxu8k0rYWcgr5uBT-JF",
+    "phase": "verified",
+    "kind": "apply",
+    "path": "fixture.txt",
+    "proposal_id": "3deLARaY_iDbIbf0oFyFEcdJ-wP7K5h6",
+    "before_sha256": "28aa36995b30b862e296e7f1c46dd1a6174c26cbfbb1ac56db207775a52ab513",
+    "after_sha256": "0fa84f221f6af69cefd560b077a89c70c6e6a8436b510bc1b949868061f4e029",
+    "readback_verified": true,
+    "time_ns": 1791145890556003000
+  },
+  "undo": {
+    "id": "GAaav25pBO-BDPL4eptONLWtUciVvLmB",
+    "transaction_id": "ca-Ob1Npqsd9KBx9_o6gCSHXOyyAfnSw",
+    "phase": "verified",
+    "kind": "undo",
+    "path": "fixture.txt",
+    "apply_receipt": "--RnvzCdK1amJTAn0JCBLWlN1Akpx1eb",
+    "after_sha256": "28aa36995b30b862e296e7f1c46dd1a6174c26cbfbb1ac56db207775a52ab513",
+    "readback_verified": true,
+    "time_ns": 1791145890557955000
+  },
+  "elapsed_s": 2.529618583
+}

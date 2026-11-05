@@ -1,0 +1,147 @@
+[
+  {
+    "id": "ESP32-S3-WROOM",
+    "url": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.195419+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "downloaded",
+    "file": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/ESP32-S3-WROOM.pdf",
+    "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435",
+    "bytes": 1280501,
+    "text_extraction_ok": true
+  },
+  {
+    "id": "BMI270",
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi270-ds000.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.196361+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "downloaded",
+    "file": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/BMI270.pdf",
+    "sha256": "f68ce3c74f011a80bbe4b0279c4abe9609a71a5dcda75a951381d77112e005fb",
+    "bytes": 2636042,
+    "text_extraction_ok": true
+  },
+  {
+    "id": "MAX98357A",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.196562+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "downloaded",
+    "file": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/MAX98357A.pdf",
+    "sha256": "dea228ad619901d34c2f5f106243bdb9b9e95e38989d4d66fd6c6c489bfa6f1c",
+    "bytes": 3933655,
+    "text_extraction_ok": true
+  },
+  {
+    "id": "BQ25180",
+    "url": "https://www.ti.com/lit/ds/symlink/bq25180.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.196717+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "downloaded",
+    "file": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/BQ25180.pdf",
+    "sha256": "c2008f613723fec3b7b2d0b61dc3909de0816ecaae8290c7b826613071cc0790",
+    "bytes": 1745354,
+    "text_extraction_ok": true
+  },
+  {
+    "id": "DRV2605L",
+    "url": "https://www.ti.com/lit/ds/symlink/drv2605l.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.196902+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "downloaded",
+    "file": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/DRV2605L.pdf",
+    "sha256": "0597de48de2dd1d08d3d2a801ced819c1c756f152916367608b9146c927bb290",
+    "bytes": 2642481,
+    "text_extraction_ok": true
+  },
+  {
+    "id": "USB4105",
+    "url": "https://gct.co/files/drawings/usb4105.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.197044+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "downloaded",
+    "file": "hardware/validation/ai-engineering/20261028-easyeda-poc/GPT准入准备/资料缓存/USB4105.pdf",
+    "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+    "bytes": 164547,
+    "text_extraction_ok": true
+  },
+  {
+    "id": "JST-SH",
+    "url": "https://www.jst.com/wp-content/uploads/2021/03/eSR_SZ-new.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.197185+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "unavailable",
+    "reason": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "SPH0645",
+    "url": "https://www.knowles.com/docs/default-source/model-downloads/sph0645lm4h-b-datasheet-rev-c.pdf",
+    "authority": "manufacturer",
+    "retrieved_utc": "2026-10-28T15:40:09.197307+00:00",
+    "review_status": "not_reviewed",
+    "retrieval_status": "unavailable",
+    "reason": "返回内容不是 PDF"
+  },
+  {
+    "id": "RT9013",
+    "url": "https://richtek.com/Products/Linear%20Regulator/Single%20Output%20Linear%20Regulator/RT9013?sc_lang=en&specid=RT9013",
+    "authority": "manufacturer",
+    "retrieval_status": "reference_only",
+    "review_status": "EOL/电流及掉压待形成完整工况核算"
+  },
+  {
+    "id": "EDA-DRC",
+    "url": "https://prodocs.lceda.cn/cn/schematic/design-design-rule/",
+    "authority": "EDA_vendor",
+    "retrieval_status": "web_verified_2026-10-28",
+    "review_status": "用于连接矩阵适用范围"
+  },
+  {
+    "id": "EDA-API",
+    "url": "https://github.com/easyeda/easyeda-api-skill/blob/main/references/classes/SCH_Drc.md",
+    "authority": "EDA_vendor",
+    "retrieval_status": "web_verified_2026-10-28",
+    "review_status": "严格布尔与分组信息；API文档版本与网页实测分别记录"
+  },
+  {
+    "id": "ESP-SCH",
+    "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html",
+    "authority": "manufacturer",
+    "retrieval_status": "web_verified_2026-10-28",
+    "review_status": "按准确模组筛选；裸芯片参考电路不能机械复制"
+  },
+  {
+    "id": "ESP-PCB",
+    "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html",
+    "authority": "manufacturer",
+    "retrieval_status": "web_verified_2026-10-28",
+    "review_status": "区分芯片本体与模组天线要求"
+  },
+  {
+    "id": "BATTERY",
+    "retrieval_status": "missing",
+    "review_status": "待具体电芯/保护板/NTC规格"
+  },
+  {
+    "id": "LRA",
+    "retrieval_status": "missing",
+    "review_status": "待ELM040E原厂资料及准确供应商"
+  },
+  {
+    "id": "SPEAKER",
+    "retrieval_status": "missing",
+    "review_status": "待准确型号"
+  },
+  {
+    "id": "PASSIVES-SW-PROTECTION",
+    "retrieval_status": "incomplete",
+    "review_status": "逐个采购料号核对电压/电流/温度/公差/尺寸；开关和保护件尚未完整选定"
+  }
+]

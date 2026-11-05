@@ -1,0 +1,103 @@
+{
+  "models": [
+    {
+      "board": "aikey_mic",
+      "model": "Infineon_PG-LLGA-5-1",
+      "dimensions_mm": [
+        4,
+        3,
+        1.2
+      ],
+      "source": "IM69D130 datasheet package drawing, bottom port x=0.68 mm",
+      "type": "datasheet_package_envelope",
+      "sha256": "cdef2b74fba5fb2bff497847939ce34bec09c605f0c0c8b24a1f3fd54c1a3313",
+      "readback_valid": true,
+      "volume_mm3": 14.329314165294226
+    },
+    {
+      "board": "aikey_main",
+      "model": "ESP32-S3-WROOM-1U",
+      "dimensions_mm": [
+        18,
+        19.2,
+        3.2
+      ],
+      "source": "ESP32-S3-WROOM-1U datasheet package body, antenna connector clearance additional",
+      "type": "datasheet_package_envelope",
+      "sha256": "4bf75a90ce29e2968d5a29f1270647020fbb4391a498ac6e784055e7d4c212fd",
+      "readback_valid": true,
+      "volume_mm3": 1105.9199999999998
+    },
+    {
+      "board": "aikey_main",
+      "model": "BQ24074RGTR",
+      "dimensions_mm": [
+        3,
+        3,
+        1
+      ],
+      "source": "TI RGT0016C nominal package envelope",
+      "type": "datasheet_package_envelope",
+      "sha256": "b56c9bb3f9973c6b6bd5feda8caeda3e140cdce3ada39f2f5a1d77d2a385a468",
+      "readback_valid": true,
+      "volume_mm3": 9.0
+    },
+    {
+      "board": "aikey_main",
+      "model": "MAX17048G",
+      "dimensions_mm": [
+        2,
+        2,
+        0.8
+      ],
+      "source": "ADI TDFN package envelope 2x2x0.8",
+      "type": "datasheet_package_envelope",
+      "sha256": "221df1221851f8a72bbb73f8cd42f71a86805c24d9a2d7b21373e15e7942ebf9",
+      "readback_valid": true,
+      "volume_mm3": 3.2
+    },
+    {
+      "board": "aikey_main",
+      "model": "TPS63802DLAR",
+      "dimensions_mm": [
+        2,
+        3,
+        1
+      ],
+      "source": "TI DLA0010A maximum height envelope",
+      "type": "datasheet_package_envelope",
+      "sha256": "1c1c73915cdfada700647eeefb39c34953c18bb23f82383b4fa6c81c4b0b48c1",
+      "readback_valid": true,
+      "volume_mm3": 5.999999999999999
+    },
+    {
+      "board": "aikey_main",
+      "model": "Coilcraft_XFL4015",
+      "dimensions_mm": [
+        4.3,
+        4.3,
+        1.6
+      ],
+      "source": "Coilcraft Doc769-2 maximum body dimensions",
+      "type": "datasheet_package_envelope",
+      "sha256": "d3221b778577781aa32f35f8fd09b430ae082fbe86133ee262cd241b695e58f4",
+      "readback_valid": true,
+      "volume_mm3": 29.583999999999993
+    },
+    {
+      "board": "aikey_main",
+      "model": "Kingbright_APTF1616LSEEZGKQBKC",
+      "dimensions_mm": [
+        1.6,
+        1.6,
+        0.7
+      ],
+      "source": "Kingbright V9B body maximum height envelope",
+      "type": "datasheet_package_envelope",
+      "sha256": "e4de9d9ac360887651412b6b8a7f6c56034a1bf6bd750f220ec040952c6c848e",
+      "readback_valid": true,
+      "volume_mm3": 1.7919999999999998
+    }
+  ],
+  "status": "NOMINAL_ENVELOPES_ONLY"
+}

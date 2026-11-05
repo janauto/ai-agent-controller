@@ -1,0 +1,366 @@
+{
+  "native_file": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/mechanical/AIKEY_REVA_DESIGN04.FCStd",
+  "sha256": "6c8532550914edd62646d8fab31b40cb47de505a93667c3dd13324801435f117",
+  "records": {
+    "PalmShell": {
+      "valid": true,
+      "bbox_min_mm": [
+        -22.12167601316708,
+        -1e-07,
+        -22.79907697918792
+      ],
+      "bbox_max_mm": [
+        24.035060249044033,
+        108.25981547583758,
+        0.8982711640170706
+      ],
+      "bbox_size_mm": [
+        46.15673626221111,
+        108.25981557583758,
+        23.69734814320499
+      ],
+      "solids": 1
+    },
+    "FingerShellSupported": {
+      "valid": true,
+      "bbox_min_mm": [
+        -24.496939475779474,
+        -1e-07,
+        -4.900000700000012
+      ],
+      "bbox_max_mm": [
+        24.500000107056394,
+        104.68000010000013,
+        22.79992422041412
+      ],
+      "bbox_size_mm": [
+        48.996939582835864,
+        104.68000020000012,
+        27.699924920414134
+      ],
+      "solids": 1
+    },
+    "TopCoverSupported": {
+      "valid": true,
+      "bbox_min_mm": [
+        -25.996748494787205,
+        96.67668430914716,
+        -22.99907674386252
+      ],
+      "bbox_max_mm": [
+        26.00000023249396,
+        114.13982583234267,
+        22.99992354656988
+      ],
+      "bbox_size_mm": [
+        51.996748727281165,
+        17.463141523195503,
+        45.999000290432406
+      ],
+      "solids": 1
+    },
+    "VoiceKey": {
+      "valid": true,
+      "bbox_min_mm": [
+        -10.999999999999785,
+        83.79905325507691,
+        8.897070267181597
+      ],
+      "bbox_max_mm": [
+        11.000000000000211,
+        96.707202546193,
+        18.4182414142307
+      ],
+      "bbox_size_mm": [
+        21.999999999999996,
+        12.90814929111609,
+        9.521171147049103
+      ],
+      "solids": 1,
+      "local_frame": {
+        "key": "Voice",
+        "origin_mm": [
+          2.136930445119576e-13,
+          90.0,
+          14.199443070314771
+        ],
+        "rotation_xyzw": [
+          0.2942848116000226,
+          0.0,
+          -0.0,
+          0.9557177667395009
+        ],
+        "normal": [
+          0.0,
+          -0.5625064458554568,
+          0.8267928993230783
+        ],
+        "outline_mm": [
+          22,
+          15
+        ],
+        "inward_hard_stop_mm": 0.55,
+        "nominal_switch_gap_mm": 0.055,
+        "shim_nominal_mm": 0.3
+      }
+    },
+    "SideKey": {
+      "valid": true,
+      "bbox_min_mm": [
+        -4.249999999999787,
+        29.48281499563522,
+        10.248703637973744
+      ],
+      "bbox_max_mm": [
+        4.250000000000211,
+        50.49748405900172,
+        14.895005652891626
+      ],
+      "bbox_size_mm": [
+        8.499999999999998,
+        21.0146690633665,
+        4.646302014917882
+      ],
+      "solids": 1,
+      "local_frame": {
+        "key": "Side",
+        "origin_mm": [
+          2.1155547987253526e-13,
+          40.0,
+          14.665161290322581
+        ],
+        "rotation_xyzw": [
+          -0.01094562534548882,
+          0.0,
+          0.0,
+          0.9999400948485845
+        ],
+        "normal": [
+          0.0,
+          0.02188993929229032,
+          0.9997603865715924
+        ],
+        "outline_mm": [
+          8.5,
+          21
+        ],
+        "inward_hard_stop_mm": 0.55,
+        "nominal_switch_gap_mm": 0.055,
+        "shim_nominal_mm": 0.3
+      }
+    },
+    "LeftKey": {
+      "valid": true,
+      "bbox_min_mm": [
+        -18.697238297268733,
+        104.81826834910522,
+        -3.226261777709912
+      ],
+      "bbox_max_mm": [
+        1.5242762893948665,
+        113.0866483420462,
+        17.825645342508963
+      ],
+      "bbox_size_mm": [
+        20.2215145866636,
+        8.268379992940979,
+        21.051907120218875
+      ],
+      "solids": 1,
+      "local_frame": {
+        "key": "Left",
+        "origin_mm": [
+          -8.5,
+          109.7,
+          8.0
+        ],
+        "rotation_xyzw": [
+          -0.5898744156810901,
+          -0.2323577116340246,
+          -0.28343084347793635,
+          0.7195311143616221
+        ],
+        "normal": [
+          9.723887180926142e-17,
+          0.9805806756909203,
+          0.19611613513818407
+        ],
+        "outline_mm": [
+          24,
+          19
+        ],
+        "inward_hard_stop_mm": 0.55,
+        "nominal_switch_gap_mm": 0.055,
+        "shim_nominal_mm": 0.3
+      }
+    },
+    "RightKey": {
+      "valid": true,
+      "bbox_min_mm": [
+        -0.9788413742946928,
+        108.41826834910522,
+        -20.399753558613654
+      ],
+      "bbox_max_mm": [
+        15.807182311155305,
+        116.52134669822695,
+        -1.0117419183731589
+      ],
+      "bbox_size_mm": [
+        16.786023685449997,
+        8.10307834912173,
+        19.388011640240496
+      ],
+      "solids": 1,
+      "local_frame": {
+        "key": "Right",
+        "origin_mm": [
+          8.5,
+          113.3,
+          -10.0
+        ],
+        "rotation_xyzw": [
+          -0.5898744156810901,
+          -0.2323577116340246,
+          -0.28343084347793635,
+          0.7195311143616221
+        ],
+        "normal": [
+          9.723887180926142e-17,
+          0.9805806756909203,
+          0.19611613513818407
+        ],
+        "outline_mm": [
+          20,
+          17
+        ],
+        "inward_hard_stop_mm": 0.55,
+        "nominal_switch_gap_mm": 0.055,
+        "shim_nominal_mm": 0.3
+      }
+    },
+    "MainPCBAssembly": {
+      "valid": true,
+      "bbox_min_mm": [
+        -12.0,
+        56.0,
+        -9.7850001
+      ],
+      "bbox_max_mm": [
+        12.0,
+        98.0,
+        -4.305
+      ],
+      "bbox_size_mm": [
+        24.0,
+        42.0,
+        5.4800001
+      ],
+      "solids": 66
+    },
+    "USBPCBAssembly": {
+      "valid": true,
+      "bbox_min_mm": [
+        -8.0,
+        0.9249998999999999,
+        -0.555
+      ],
+      "bbox_max_mm": [
+        8.0,
+        15.0,
+        3.7050001
+      ],
+      "bbox_size_mm": [
+        16.0,
+        14.0750001,
+        4.2600001
+      ],
+      "solids": 40
+    },
+    "MicPCBAssembly": {
+      "valid": true,
+      "bbox_min_mm": [
+        -17.18,
+        105.505,
+        -9.5
+      ],
+      "bbox_max_mm": [
+        -10.18,
+        108.085,
+        -2.5
+      ],
+      "bbox_size_mm": [
+        7.0,
+        2.5799999999999983,
+        7.0
+      ],
+      "solids": 4
+    },
+    "AntennaFPC": {
+      "valid": true,
+      "bbox_min_mm": [
+        -3.5,
+        42.0,
+        4.9
+      ],
+      "bbox_max_mm": [
+        3.5,
+        89.0,
+        5.0
+      ],
+      "bbox_size_mm": [
+        7.0,
+        47.0,
+        0.09999999999999964
+      ],
+      "solids": 1
+    },
+    "BatteryPack": {
+      "valid": true,
+      "bbox_min_mm": [
+        -15.0,
+        10.0,
+        -9.5
+      ],
+      "bbox_max_mm": [
+        15.0,
+        53.0,
+        -2.5
+      ],
+      "bbox_size_mm": [
+        30.0,
+        43.0,
+        7.0
+      ],
+      "solids": 1
+    }
+  },
+  "shell_envelope_xyz_mm": [
+    51.996748727281165,
+    114.13982593234266,
+    45.999000290432406
+  ],
+  "reference_nominal_xyz_mm": [
+    52,
+    116,
+    46
+  ],
+  "measured_minus_reference_mm": [
+    -0.0032512727188347412,
+    -1.86017406765734,
+    -0.0009997095675942091
+  ],
+  "rear_key_centers_y_mm": {
+    "Voice": 90.0,
+    "Side": 40.0
+  },
+  "scope": "Saved native B-rep dimensions; shell-only envelope excludes moving key caps. Printed tolerance and component supplier variation are not proven.",
+  "rear_key_centers_pass": true,
+  "shell_and_key_envelope_xyz_mm": [
+    51.996748727281165,
+    116.52134679822694,
+    45.999000290432406
+  ],
+  "reference_resolution": "116 mm reference nominal is not declared met: shell-only CAD bound 114.140 mm, shell plus caps 116.521 mm. Original source contours retained; dimensional exception remains open.",
+  "bbox_note": "FreeCAD optimalBoundingBox results are conservative native bounds; trimmed B-spline support surfaces can overestimate individual part extents. They are not physical caliper measurements."
+}

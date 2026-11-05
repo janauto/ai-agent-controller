@@ -1,0 +1,29 @@
+{
+  "scope": "native build of actual portable firmware core; not MCU or hardware execution",
+  "compiler_command": [
+    "cc",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-g",
+    "-fsanitize=address,undefined",
+    "-I/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/firmware/core",
+    "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/firmware/core/controller.c",
+    "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/engineering/rev-a/tests/controller_test.c",
+    "-o",
+    "/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/aikey-core-fv6szgra/test"
+  ],
+  "build_exit": 0,
+  "build_log": "",
+  "test_exit": 0,
+  "test_log": "PASS debounce; simultaneous ordinary mouse buttons; release\nPASS boot-held keys require release before activation\nPASS ownership ACK gates HID; no click replay after return\nPASS physical trigger and grant; mic warmup; immediate release cutoff; mutual exclusion\nPASS rejected recording is not queued for later\nPASS haptic limit; lease timeout; stale session; reconnect-held trigger\nPASS duplicate, reordered and invalid commands have no repeated effect\nPASS timer and command sequence wraparound\nPASS driver fault fails closed\nAll controller checks passed; 77 events inspected, 8 resets\n",
+  "source_sha256": {
+    "firmware/core/controller.c": "167a1e7096d4a2c52f9c7d4b941b80e2bb2b2a92c8311520cb143b1624ce1cd7",
+    "firmware/core/controller.h": "a9296f5df1e36de1a6a6b8b367694d63827a9e5b9a575675868dd59d5438ac43",
+    "firmware/core/board_config.h": "7485d1ae83bdf3cf20ede1c07101f06d1514df6c7a91eb889cdebc1065605a08",
+    "tests/controller_test.c": "890599d4557f926754da18cc5443481185db7a67de722731f6f416e3620a6315"
+  },
+  "status": "PASS"
+}

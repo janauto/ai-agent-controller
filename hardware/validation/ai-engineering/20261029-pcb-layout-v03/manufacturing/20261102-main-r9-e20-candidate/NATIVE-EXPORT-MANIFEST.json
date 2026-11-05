@@ -1,0 +1,31 @@
+{
+  "release_approved": false,
+  "physical_tests_performed": false,
+  "files": {
+    "PACK-V03-R9E20-2L-CANDIDATE-NOT-RELEASED": {
+      "sha256": "71856e2fabd84d2a286e139c07928ecc9dac3d66199e711c5e821c30d39799e5",
+      "size": 141530,
+      "source": "E20-export-native-gerber"
+    },
+    "PACK-V03-R9E20-CANDIDATE-BOM.csv": {
+      "sha256": "049a7f34b611fd0e5f0a911d9a7e3c8a66a4ceddb734769bf9f2c0501138c082",
+      "size": 5476,
+      "source": "E20-export-native-assembly"
+    },
+    "PACK-V03-R9E20-CANDIDATE-CPL": {
+      "sha256": "8e26dc4a521e8664514dbaa5a5ba51761d96a3ab5cab0724d9c6da1545493e98",
+      "size": 26440,
+      "source": "E20-export-native-assembly"
+    },
+    "PACK-V03-R9E20-CANDIDATE-NETTEST.356a": {
+      "sha256": "e9cbe71802594f373203f86740336dc084ee365ed40ad3d21c3201565a03979e",
+      "size": 56048,
+      "source": "E20-export-native-assembly"
+    },
+    "ProLib_31pcs_2026-11-02.elibz2": {
+      "sha256": "b471ae77315948cfd06fc7d5f06723f2f207d7ced2e1ca4445deacd4711b5395",
+      "size": 70598,
+      "source": "E20-export-native-footprints"
+    }
+  }
+}

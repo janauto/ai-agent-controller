@@ -1,0 +1,1 @@
+await eda.dmt_EditorControl.openDocument('fee77b071a08564b');const id=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(id.uuid!=='fee77b071a08564b'||id.parentProjectUuid!=='584e735356994bad95ca9e4e224750d0')throw Error('wrong');await eda.pcb_Document.save();return {id,source:await eda.sys_FileManager.getDocumentSource()};

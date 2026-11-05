@@ -1,0 +1,237 @@
+{
+  "source": "E24-R4-现货替换-声孔05-DRC0-HOLD.epro2",
+  "rollback_native_pcb_drc": [],
+  "candidates_examined": 830,
+  "zero_body_overlaps": 0,
+  "zero_body_overlaps_and_hand_margin": 0,
+  "dimensions_mm": {
+    "pitch": 2,
+    "width_max": 10.2,
+    "housing_depth_max": 7.8,
+    "height_max": 5.6,
+    "pins": 3,
+    "terminal_land": [
+      1,
+      3.4
+    ],
+    "anchor_land": [
+      1.5,
+      3.6
+    ]
+  },
+  "screen": {
+    "copper_clearance_screen_mm": 0.16,
+    "hand_access_screen_mm": 0.5,
+    "edge_screen_mm": 0.25
+  },
+  "notes": [
+    "Port-mouth coordinates are board-local. (-90) faces left. (0) faces down.",
+    "Top-layer pin rectangles and native layer-48 bounding boxes with 0.5 mm tool allowance. Excludes drawn pours, actual plugs, harness and shell.",
+    "All intersecting copper counted, including possibly same-net. Native land alignment, mechanical anchor semantics and pin numbering require verification."
+  ],
+  "placement_preference": "left-facing mouth with direct exit across the left board edge, then smallest lower-zone intrusion",
+  "trial_J3_shift": {
+    "intrusion_lower_height_zone_mm": 0.8,
+    "other_than_left_facing": 1,
+    "delta_J3_x_mm": 1.5,
+    "nearby_net_count": 4,
+    "copper_hits": 14,
+    "mouth_x_mm": 5.4,
+    "mouth_y_mm": 57.5,
+    "rotation_deg": 180,
+    "min_to_J3_mm": 0.601
+  },
+  "positions": [
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 0.8,
+      "nearby_net_count": 4,
+      "nearby_copper_object_hits": 13,
+      "mouth_x_mm": 5.6,
+      "mouth_y_mm": 57.5,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "GND",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    },
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 0.8,
+      "nearby_net_count": 4,
+      "nearby_copper_object_hits": 14,
+      "mouth_x_mm": 5.4,
+      "mouth_y_mm": 57.5,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "GND",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    },
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 0.8,
+      "nearby_net_count": 6,
+      "nearby_copper_object_hits": 17,
+      "mouth_x_mm": 6.0,
+      "mouth_y_mm": 57.5,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "CHG_INT",
+        "I2C_SCL",
+        "SPK_OUT_P",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    },
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 0.8,
+      "nearby_net_count": 7,
+      "nearby_copper_object_hits": 16,
+      "mouth_x_mm": 5.8,
+      "mouth_y_mm": 57.5,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "CHG_INT",
+        "GND",
+        "I2C_SCL",
+        "SPK_OUT_P",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    },
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 0.8,
+      "nearby_net_count": 7,
+      "nearby_copper_object_hits": 20,
+      "mouth_x_mm": 6.2,
+      "mouth_y_mm": 57.5,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "CHG_INT",
+        "I2C_SCL",
+        "SPK_OUT_P",
+        "VBAT",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    },
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 0.8,
+      "nearby_net_count": 7,
+      "nearby_copper_object_hits": 21,
+      "mouth_x_mm": 6.4,
+      "mouth_y_mm": 57.5,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "CHG_INT",
+        "I2C_SCL",
+        "SPK_OUT_P",
+        "VBAT",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    },
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 0.8,
+      "nearby_net_count": 8,
+      "nearby_copper_object_hits": 24,
+      "mouth_x_mm": 6.6,
+      "mouth_y_mm": 57.5,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "CHG_INT",
+        "GND",
+        "I2C_SCL",
+        "SPK_OUT_P",
+        "VBAT",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    },
+    {
+      "body_or_pad_overlaps": 1,
+      "below_hand_access_count": 1,
+      "penetration_into_lower_height_zone_mm": 1.05,
+      "nearby_net_count": 4,
+      "nearby_copper_object_hits": 14,
+      "mouth_x_mm": 5.4,
+      "mouth_y_mm": 57.25,
+      "rotation_deg": 180,
+      "overlap_refs": [
+        "J3"
+      ],
+      "hand_access_refs": [
+        "J3"
+      ],
+      "nearby_nets": [
+        "3V3",
+        "GND",
+        "VBUS_FUSED",
+        "VSYS"
+      ]
+    }
+  ]
+}

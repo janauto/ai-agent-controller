@@ -1,0 +1,10 @@
+const identity=await eda.dmt_SelectControl.getCurrentDocumentInfo();if(identity.parentProjectUuid!=='fcdb968b44ed42aea16e526ed94a0932'||identity.uuid!=='fee77b071a08564b')throw Error('wrong doc');
+const before=await eda.sys_FileManager.getDocumentSource();const parse=s=>s.split('\n').filter(Boolean).map(l=>{const i=l.indexOf('||');return [JSON.parse(l.slice(0,i)),JSON.parse(l.slice(i+2).replace(/\|$/,''))];});
+const rows=parse(before),row=rows.find(([h,v])=>h.type==='POUR'&&h.id==='cabe4ec0782ae06e');
+const old=[[68.7402,-525,'L',-10,-150.9843,-10,3195.4724,934.8819,3195.4724,934.8819,-150.9843,856.1417,-525,68.7402,-525]];
+const correct=[[78.7402,0,'L',0,374.0157,0,3720.4724,944.8819,3720.4724,944.8819,374.0157,866.1417,0,78.7402,0]];
+if(!row||JSON.stringify(row[1].path)!==JSON.stringify(old)||row[1].netName!=='GND'||row[1].layerId!==1)throw Error('pour changed since backup');
+const polygon=eda.pcb_MathPolygon.createPolygon(correct[0]);const fixed=await eda.pcb_PrimitivePour.modify('cabe4ec0782ae06e',{complexPolygon:polygon});if(!fixed)throw Error('modify failed');
+const readback=parse(await eda.sys_FileManager.getDocumentSource()).find(([h,v])=>h.type==='POUR'&&h.id==='cabe4ec0782ae06e');if(JSON.stringify(readback[1].path)!==JSON.stringify(correct))throw Error('pour readback failed');
+const pours=await eda.pcb_PrimitivePour.getAll();const rebuilt=[];for(const p of pours){await p.rebuildCopperRegion();rebuilt.push(p.getState_PrimitiveId());}await eda.pcb_Document.save();
+return {identity,before,restored_pour_path:readback[1].path,rebuilt,source:await eda.sys_FileManager.getDocumentSource(),drc:await eda.pcb_Drc.check(true,false,true),nets:await eda.pcb_Net.getAllNetsName()};

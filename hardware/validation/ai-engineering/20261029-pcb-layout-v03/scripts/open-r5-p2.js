@@ -1,0 +1,1 @@
+await eda.dmt_EditorControl.openDocument('502319e8b5256f52');return await eda.dmt_SelectControl.getCurrentDocumentInfo();

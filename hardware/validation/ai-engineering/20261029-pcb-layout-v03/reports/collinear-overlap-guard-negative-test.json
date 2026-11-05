@@ -1,0 +1,8 @@
+{
+  "tested_at": "2026-10-30T07:22:05.573437+08:00",
+  "expected_rejection": true,
+  "native_write_executed": false,
+  "returncode": 1,
+  "stderr": "Traceback (most recent call last):\n  File \"/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/\u952e\u76d8/hardware/validation/ai-engineering/20261029-pcb-layout-v03/scripts/generate_additive_route.py\", line 28, in <module>\n    raise ValueError('Unsafe partial collinear overlap with old line '+h['id']+'; branch directly from the existing intersection, or plan an explicit full replacement. No native write executed.')\nValueError: Unsafe partial collinear overlap with old line 1f8f38e1ace46683; branch directly from the existing intersection, or plan an explicit full replacement. No native write executed.\n",
+  "pass": true
+}
