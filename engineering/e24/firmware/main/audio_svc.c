@@ -55,6 +55,14 @@ void audio_svc_set_mic(bool power, bool permit)
     if (was && !permit) tud_audio_clear_ep_in_ff();   /* 松键当场清掉待发音频 */
 }
 
+bool audio_svc_streaming(void)
+{
+    /* 总线复位不走 tud_audio_set_itf_close_ep_cb，掉配置时要自己清；
+     * 挂起不算关流（恢复时主机不会重发 SET_INTERFACE），只是挂起期间不算在收 */
+    if (!tud_mounted()) atomic_store(&s_streaming, false);
+    return atomic_load(&s_streaming) && !tud_suspended();
+}
+
 bool audio_svc_take_abort(bool *failed)
 {
     bool a = atomic_exchange(&s_abort, false);

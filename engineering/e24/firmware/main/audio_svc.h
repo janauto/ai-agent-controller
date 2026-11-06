@@ -11,6 +11,8 @@
 esp_err_t audio_svc_init(void);
 /* 主循环每轮调用。power = 麦克风需要时钟；permit = 隐私闸门。闸门关闭时当场清空待发音频 */
 void audio_svc_set_mic(bool power, bool permit);
+/* 主机当前是否在收麦克风流。掉配置时清标志，所以由主循环每轮调用 */
+bool audio_svc_streaming(void);
 /* 取走“需要结束录音”的请求（UAC 溢出或 I2S 读失败）。*failed 为 true 表示采集故障 */
 bool audio_svc_take_abort(bool *failed);
 /* 配置通道入口，返回 AK_DCFG_* 结果码并写 16 字节状态（格式见 devcfg.h） */

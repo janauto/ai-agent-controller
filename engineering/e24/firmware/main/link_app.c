@@ -16,6 +16,7 @@
 #include "audio_svc.h"
 #include "bsp_e24.h"
 #include "bsp_i2c.h"
+#include "sdkconfig.h"
 #include "controller.h"
 #include "devcfg.h"
 #include "esp_log.h"
@@ -176,6 +177,10 @@ void app_link(void)
         ESP_LOGE(TAG, "音频初始化失败 %s：录音和提示音不可用", esp_err_to_name(audio));
     }
 
+#if CONFIG_E24_MIC_POC_OPEN
+    ESP_LOGW(TAG, "POC 档：主机开流即放行麦克风，隐私闸门 AUD 02 已放宽，仅限台架");
+#endif
+
     ak_devcfg_io io = {NULL, cfg_save, cfg_calibrate, cfg_telemetry, cfg_download, audio == ESP_OK ? cfg_audio : NULL};
     uint8_t reply[32], pending[AK_WIRE_SIZE];
     bool reply_pending = false, pending_valid = false, download_after = false;
@@ -219,7 +224,12 @@ void app_link(void)
 
         /* 隐私闸门：控制核心已在本轮处理完松键/租约/断连，结果立即生效 */
         if (audio == ESP_OK) {
-            audio_svc_set_mic(s_ctrl.mic_power, ak_mic_permitted(&s_ctrl));
+            bool mic_power = s_ctrl.mic_power, mic_open = ak_mic_permitted(&s_ctrl);
+#if CONFIG_E24_MIC_POC_OPEN
+            /* POC 档放宽 AUD 02：主机开流即放行，关流即关；采集故障后不再放行 */
+            mic_power = mic_open = audio_svc_streaming() && !(s_ctrl.hardware_faults & FAULT_AUDIO);
+#endif
+            audio_svc_set_mic(mic_power, mic_open);
             bool capture_failed = false;
             if (audio_svc_take_abort(&capture_failed)) {
                 ak_mic_abort(&s_ctrl, t);

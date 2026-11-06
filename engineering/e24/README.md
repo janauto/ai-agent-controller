@@ -6,12 +6,13 @@ ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf
 当前阶段：**M0 完成；联调档（USB 复合设备 + BMI270 陀螺仪指向）已写好并通过电脑端测试，未上板。**
 接口约定见 [固件-上位机联调预案](../../docs/engineering/项目档案/20261106-固件框架规划/固件-上位机联调预案.md)，上板流程见 [链路联调文档](../../docs/engineering/项目档案/20261106-链路联调预演/链路联调文档.md)。
 
-## 两个构建档位
+## 构建档位
 
 | 档位 | 命令前缀 | 内容 | 日志 |
 |---|---|---|---|
 | `bringup` 点亮 | `E24_PROFILE=bringup tools/idf.sh …` | 只用 GPIO：容量、复位原因、按键、VBUS、功放保持关 | USB-Serial-JTAG |
 | `link` 联调（默认） | `tools/idf.sh …` | TinyUSB：HID 鼠标/控制(v1)/配置 + CDC；BMI270 指向；控制核心 | CDC 口（新的 usbmodem） |
+| `micpoc` 麦克风 POC | `E24_PROFILE=micpoc tools/idf.sh …` | 联调档 + 主机开流即放行麦克风（设备名 `AI KEY Mic POC`）。**放宽规格 AUD 02，只烧台架板，不用于交付** | CDC 口 |
 
 各档位的 sdkconfig 和构建目录分开：`firmware/sdkconfig.<档位>`、`~/.cache/ai-key-e24/build-<档位>`。
 

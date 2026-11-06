@@ -2,6 +2,7 @@
 #include <stdatomic.h>
 #include <stdio.h>
 #include "bsp_pins.h"
+#include "sdkconfig.h"
 #include "class/hid/hid_device.h"
 #include "esp_log.h"
 #include "esp_mac.h"
@@ -56,7 +57,13 @@ static const uint8_t s_config[] = {
 };
 
 static const char *s_strings[] = {
-    (const char[]){0x09, 0x04}, "AI KEY Development", "AI KEY E24", s_serial, "Mouse + control", "E24 log", "Held-key microphone",
+    (const char[]){0x09, 0x04}, "AI KEY Development", "AI KEY E24", s_serial, "Mouse + control", "E24 log",
+#if CONFIG_E24_MIC_POC_OPEN
+    "AI KEY Mic POC",
+#else
+    "Held-key microphone",
+#endif
+
 };
 
 const uint8_t *tud_hid_descriptor_report_cb(uint8_t instance) { (void)instance; return s_report; }

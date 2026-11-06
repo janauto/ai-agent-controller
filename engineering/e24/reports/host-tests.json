@@ -29,7 +29,7 @@
       "name": "反例：网表改名应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/e24-host-r4n0gvzu/bad.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nFAIL\n  AMP_EN: GPIO16 网表是 AMP_EN_X，board.json 写 AMP_EN\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/e24-host-28oyco0c/bad.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nFAIL\n  AMP_EN: GPIO16 网表是 AMP_EN_X，board.json 写 AMP_EN\n"
     },
     {
       "name": "编译 protocol_test",

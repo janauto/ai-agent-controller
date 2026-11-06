@@ -76,3 +76,7 @@ npm run check:host && npm run test:host && npm run build:host
 - **没有接过实物**：USB 枚举、WebHID 打开设备、报告 3 真实收发、Web Serial 打开 CDC、手感都没验证。
 - 接管时只移动页面里的圆点，不控制系统光标。网页做不到跨应用常驻或移动系统光标，这需要原生 Mac 程序。
 - 本固件档没有触觉，页面显示“暂不可用”。录音走系统麦克风（UAC），不经过这个页面；麦克风自检和提示音用 `e24ctl.py mic`、`e24ctl.py tone`。
+
+## 麦克风 POC 档
+
+板子烧 `E24_PROFILE=micpoc` 时，系统里的麦克风叫 `AI KEY Mic POC`，不按 V 也放行。页面能照常取流；「闸门关闭时无声」和「真实录音」两项显示跳过，因为“必须全零”在这一档按设计不成立。验证隐私闸门要烧回默认联调档。

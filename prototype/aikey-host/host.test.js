@@ -14,6 +14,7 @@ import { runWizard } from './wizard.js';
 import { HidLink } from '../island-poc/devices.js';
 import { CMD, EVT, crc16, decodeReport } from '../island-poc/protocol.js';
 import { SimDevice } from './sim.js';
+import { pickMic } from './miccap.js';
 import { TESTS, judgeMic, judgeResponse, judgeClosed, judgeRecord, judgeTelemetry, SegmentStats, wavBytes, report } from './bench.js';
 
 const E24 = fileURLToPath(new URL('../../engineering/e24/', import.meta.url));
@@ -363,6 +364,19 @@ test('逐项测试：旧固件不响应音频命令时说清楚', async () => {
 test('逐项测试：报告列出每项状态和板号', () => {
   const t = report({ conn: { pass: true, text: 'ok' }, keys: { pass: false, text: '没收到 V' }, mic: { skipped: true } }, 'd3:bc');
   assert.match(t, /板子 d3:bc/); assert.match(t, /通过 {2}连接与固件：ok/); assert.match(t, /不通过 {2}四键：没收到 V/); assert.match(t, /跳过 {2}麦克风电平/); assert.match(t, /未测 {2}真实录音/);
+});
+test('POC 档：两种设备名都能选中，闸门项报不适用而不是隐私故障', async () => {
+  const mic = (label) => ({ kind: 'audioinput', label });
+  assert.equal(pickMic([mic('MacBook'), mic('AI KEY Mic POC')]).label, 'AI KEY Mic POC');
+  assert.equal(pickMic([mic('Held-key microphone')]).label, 'Held-key microphone');
+  assert.equal(pickMic([mic('MacBook'), { kind: 'audiooutput', label: 'AI KEY Mic POC' }]), undefined);
+  let closed = 0;
+  const ctx = { capture: async () => ({ poc: true, close: async () => { closed++; } }) };
+  for (const id of ['gate', 'record']) {
+    const r = await TESTS.find((t) => t.id === id).run(ctx);
+    assert.equal(r.skipped, true); assert.match(r.text, /不适用/);
+  }
+  assert.equal(closed, 2, '取到的流要关掉');
 });
 test('音频状态解码与固件一致', async () => {
   const s = shim(), session = await s.session();

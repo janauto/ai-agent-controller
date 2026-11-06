@@ -25,6 +25,9 @@ export function judgeResponse(quiet, loud) {
   const rise = loud.peakDb - quiet.peakDb;
   return { pass: rise >= 10, text: `安静峰值 ${fmt(quiet.peakDb)}，出声峰值 ${fmt(loud.peakDb)}，升高 ${fmt(rise)} dB${rise >= 10 ? '' : '（要求至少 10 dB）'}` };
 }
+// POC 档主机开流即放行，这两项的“必须全零”按设计不成立，不能判成隐私故障
+export const POC_NA = { skipped: true, text: '这块板烧的是麦克风 POC 档（AI KEY Mic POC），不按 V 也放行，闸门项不适用。烧回联调档再测。' };
+
 export function judgeClosed({ samples, nonzero, peak, streaming, gate }) {
   if (!streaming) return { pass: false, text: '设备没有收到主机取流，这次不算数。确认选中的是 Held-key microphone。' };
   if (samples < 8000) return { pass: false, text: `只收到 ${samples} 个样本，不够判断。` };
@@ -147,6 +150,7 @@ export const TESTS = [
   { id: 'gate', title: '闸门关闭时无声', how: '不要按键。页面打开麦克风流 2 秒，这时收到的必须全是零。第一次会弹麦克风授权。',
     async run(ctx) {
       const cap = await ctx.capture();
+      if (cap.poc) { await cap.close(); return POC_NA; }
       try {
         const st = new SegmentStats();
         cap.onBlock = (b) => st.add(b);
@@ -160,6 +164,7 @@ export const TESTS = [
   { id: 'record', title: '真实录音', how: '开始后按住 V 说几句话，松开就结束。录音只留在这个页面的内存里，可以回放，关页面或重测就清掉。测试期间别切走页面。',
     async run(ctx) {
       const cap = await ctx.capture();
+      if (cap.poc) { await cap.close(); return POC_NA; }
       try {
         return await withHost(ctx, async () => {
           const seg = { before: new SegmentStats(), during: new SegmentStats(), after: new SegmentStats() };
