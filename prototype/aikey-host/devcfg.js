@@ -2,9 +2,9 @@
 // 与 engineering/e24/firmware/components/aikey_core/devcfg.c、pointer.c 逐字节对应，固件是最终裁判。
 import { crc16 } from '../island-poc/protocol.js';
 
-export const OP = { GET: 0x10, SET: 0x11, SAVE: 0x12, CAL: 0x13, TEL: 0x14, DFU: 0x15, DEFAULTS: 0x16 };
-export const OP_NAME = { 0x10: '读参数', 0x11: '写参数', 0x12: '保存', 0x13: '校准', 0x14: '遥测开关', 0x15: '进下载模式', 0x16: '恢复默认' };
-export const RESULT_TEXT = ['成功', '帧格式错误', 'session 不符', '参数超出范围', '保存失败（NVS）'];
+export const OP = { GET: 0x10, SET: 0x11, SAVE: 0x12, CAL: 0x13, TEL: 0x14, DFU: 0x15, DEFAULTS: 0x16, AUDIO: 0x17, MIC_TEST: 0x18, TONE: 0x19 };
+export const OP_NAME = { 0x10: '读参数', 0x11: '写参数', 0x12: '保存', 0x13: '校准', 0x14: '遥测开关', 0x15: '进下载模式', 0x16: '恢复默认', 0x17: '读音频状态', 0x18: '麦克风自检', 0x19: '提示音' };
+export const RESULT_TEXT = ['成功', '帧格式错误', 'session 不符', '参数超出范围', '保存失败（NVS）', '音频忙（录音、自检或播放中）', '音频不可用'];
 export const PTR_STATE = ['未校准', '校准中', '可用'];
 export const DEFAULT_CFG = { sens: 28, accel: 1.8, accelLo: 30, accelHi: 250, deadzone: 0.7, smoothLo: 4, smoothHi: 15, tau: 40, freeze: 70, invertX: false, invertY: false, gravity: true, axisSrc: [0, 1, 2], axisNeg: 0 };
 
@@ -23,8 +23,24 @@ export function parseReply(bytes) {
   if (b.length !== 32 || b[0] !== 1 || !(b[1] & 0x80)) return null;
   const c = crc16(b, 30);
   if (b[30] !== (c & 0xff) || b[31] !== c >> 8) return null;
-  const cfgBytes = b.slice(12, 28);
-  return { op: b[1] & 0x7f, code: b[2], state: b[3], session: get32(b, 4), tx: get32(b, 8), cfgBytes, cfg: decodeCfg(cfgBytes), telemetry: !!(b[28] & 1) };
+  const cfgBytes = b.slice(12, 28), op = b[1] & 0x7f, audio = op >= OP.AUDIO && op <= OP.TONE;
+  return { op, code: b[2], state: b[3], session: get32(b, 4), tx: get32(b, 8), cfgBytes, cfg: audio ? null : decodeCfg(cfgBytes), audio: audio ? decodeAudio(cfgBytes) : null, telemetry: !!(b[28] & 1) };
+}
+
+// 16 字节音频状态，格式见固件 devcfg.h。
+const get16s = (b, o) => { const v = b[o] | (b[o + 1] << 8); return v & 0x8000 ? v - 0x10000 : v; };
+export function decodeAudio(b) {
+  const f = b[0];
+  return {
+    clock: !!(f & 1), gate: !!(f & 2), testing: !!(f & 4), testValid: !!(f & 8), tone: !!(f & 16), amp: !!(f & 32), streaming: !!(f & 64), failed: !!(f & 128),
+    leftPct: b[1], rightPct: b[2], rmsDb: get16s(b, 4) / 100, peakDb: get16s(b, 6) / 100,
+    frames: get32(b, 8), rxErrors: b[12] | (b[13] << 8), uacOverflow: b[14] | (b[15] << 8),
+  };
+}
+export function encodeTone(hz, ms, attenDb) {
+  const p = new Uint8Array(16);
+  p.set([0x53, 0x50, 0x4b, 0x21, hz & 0xff, hz >> 8, ms & 0xff, ms >> 8, attenDb]); // "SPK!"
+  return p;
 }
 
 // 同固件 q8/q16：加 0.5 后截断到范围。
@@ -115,6 +131,9 @@ export class ConfigClient {
   calibrate() { return this.request(OP.CAL); }
   telemetry(on) { const p = new Uint8Array(16); p[0] = on ? 1 : 0; return this.request(OP.TEL, p); }
   download() { const p = new Uint8Array(16); p.set([0x44, 0x46, 0x55, 0x21]); return this.request(OP.DFU, p); } // "DFU!"
+  audio() { return this.request(OP.AUDIO); }
+  micTest() { return this.request(OP.MIC_TEST); }
+  tone(hz, ms, attenDb) { return this.request(OP.TONE, encodeTone(hz, ms, attenDb)); }
   // 滑块拖动：只保留最新一份，发完一帧再发下一帧，不排长队。
   setLive(c, done) {
     this.live = { c, done };

@@ -19,6 +19,43 @@
 <p class="banner" id="banner">插上 AI KEY 后点「连接手柄」。普通鼠标模式下也能调参，系统光标不受影响。</p>
 
 <main class="grid">
+  <section class="card benchcard" aria-labelledby="benchTitle">
+    <div class="head">
+      <h2 id="benchTitle">逐项测试</h2>
+      <span class="readout mono" id="benchScore">0 / 9 通过</span>
+      <label class="board">板子<input id="benchBoard" type="text" placeholder="比如 d3:bc" maxlength="24"></label>
+      <button id="benchCopy" type="button">复制结果</button>
+      <button id="benchReset" type="button">全部清空</button>
+    </div>
+    <div class="bench">
+      <ol class="benchlist" id="benchList"></ol>
+      <div class="benchpane">
+        <h3 id="benchName"></h3>
+        <p id="benchHow"></p>
+        <div class="tonebox" id="toneBox" hidden>
+          <label class="check"><input type="checkbox" id="spkOk">扬声器已接好，确认可以出声</label>
+          <div class="toneset">
+            <label>频率 Hz<input id="toneHz" type="number" min="200" max="4000" step="100" value="1000"></label>
+            <label>时长 ms<input id="toneMs" type="number" min="10" max="1000" step="50" value="200"></label>
+            <label>衰减 dB<input id="toneAtten" type="number" min="30" max="80" step="1" value="50"></label>
+          </div>
+        </div>
+        <p class="benchsay" id="benchSay" role="status"></p>
+        <div class="benchkeys" id="benchKeys" hidden></div>
+        <div class="meter" id="benchMeter" hidden><i id="benchLevel"></i></div>
+        <p class="benchres" id="benchRes"></p>
+        <audio id="benchAudio" controls hidden></audio>
+        <div class="row" id="benchAsk" hidden></div>
+        <div class="row">
+          <button id="benchRun" class="primary" type="button">开始</button>
+          <button id="benchStop" type="button" hidden>中止</button>
+          <button id="benchSkip" type="button">跳过</button>
+          <button id="benchNext" type="button">下一项</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="col">
     <div class="card">
       <h2>设备</h2>
@@ -47,7 +84,7 @@
     </div>
     <div class="card">
       <h2>维护</h2>
-      <p class="hint">重启进 ROM 下载模式，用于再次烧录。这一项还没在实物上测过；不行就按住 BOOT 点一下复位。</p>
+      <p class="hint">重启进 ROM 下载模式，用于再次烧录。不行就按住 BOOT 点一下复位。</p>
       <button id="dfu" type="button" disabled>进下载模式</button>
     </div>
   </section>

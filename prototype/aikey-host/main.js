@@ -5,6 +5,8 @@ import { ConfigClient, DEFAULT_CFG, axesText } from './devcfg.js';
 import { Telemetry } from './telemetry.js';
 import { runWizard, WIZARD_STEPS } from './wizard.js';
 import { SimDevice } from './sim.js';
+import { TESTS, TONE_LIMITS, report } from './bench.js';
+import { openMic } from './miccap.js';
 
 const $ = (s) => document.querySelector(s);
 const FAULTS = [[1, 'IMU 故障'], [2, '音频故障'], [4, '触觉：本固件档暂不可用']];
@@ -131,6 +133,7 @@ function disconnected(reason) {
   banner(reason || '已断开。', reason ? 'warn' : ''); render();
 }
 function status(r) {
+  benchReport(r);
   const first = session === null;
   session = r.session;
   if (!last || last.owner !== r.owner) {
@@ -321,6 +324,106 @@ $('#wizardOpen').onclick = async () => {
 };
 $('#wzCancel').onclick = () => { wz.run++; wz.abort?.(new Error('已关闭')); wz.el.hidden = true; };
 
+// ---------- 逐项测试 ----------
+const STORE = 'aikey-bench-v1';
+const bench = { at: 0, results: {}, running: null, waiters: [], last: null, wavUrl: null };
+try { const s = JSON.parse(localStorage.getItem(STORE) || '{}'); bench.results = s.results || {}; $('#benchBoard').value = s.board || ''; } catch {}
+function benchSave() { try { localStorage.setItem(STORE, JSON.stringify({ results: bench.results, board: $('#benchBoard').value })); } catch {} }
+const stLabel = (r) => (!r ? ['未测', ''] : r.skipped ? ['跳过', ''] : r.pass ? ['通过', 'pass'] : ['不通过', 'fail']);
+function benchPaint() {
+  const running = bench.running !== null, t = TESTS[bench.at], r = bench.results[t.id];
+  $('#benchList').replaceChildren(...TESTS.map((x, i) => {
+    const li = document.createElement('li'), b = document.createElement('button'), st = document.createElement('span'), nm = document.createElement('span');
+    const [label, cls] = bench.running === i ? ['进行中', 'run'] : stLabel(bench.results[x.id]);
+    b.type = 'button'; b.className = i === bench.at ? 'now' : ''; b.disabled = running && i !== bench.at;
+    st.className = 'st ' + cls; st.textContent = label; nm.textContent = `${i + 1}. ${x.title}`;
+    b.append(st, nm); b.onclick = () => { bench.at = i; benchClear(); benchPaint(); };
+    li.append(b); return li;
+  }));
+  $('#benchName').textContent = `${bench.at + 1}. ${t.title}`; $('#benchHow').textContent = t.how;
+  $('#toneBox').hidden = !t.needsSpeaker;
+  const res = $('#benchRes'); res.textContent = r?.text ?? ''; res.className = 'benchres ' + stLabel(r)[1];
+  const blocked = t.needsSpeaker && !$('#spkOk').checked;
+  const run = $('#benchRun'); run.hidden = running; run.disabled = blocked; run.textContent = r ? '重测' : '开始';
+  $('#benchStop').hidden = !running; $('#benchSkip').disabled = running; $('#benchNext').disabled = running || bench.at === TESTS.length - 1;
+  const pass = TESTS.filter((x) => bench.results[x.id]?.pass).length;
+  $('#benchScore').textContent = `${pass} / ${TESTS.length} 通过`;
+  $('#benchReset').disabled = $('#benchCopy').disabled = running;
+}
+function benchClear() {
+  $('#benchSay').textContent = ''; $('#benchKeys').hidden = true; $('#benchMeter').hidden = true; $('#benchAsk').hidden = true;
+  $('#benchAudio').hidden = true; $('#benchAudio').removeAttribute('src');
+  if (bench.wavUrl) { URL.revokeObjectURL(bench.wavUrl); bench.wavUrl = null; }
+}
+function benchReport(r) {
+  bench.last = r;
+  bench.waiters = bench.waiters.filter((w) => { if (!w.test(r)) return true; clearTimeout(w.timer); w.resolve(r); return false; });
+}
+function benchCtx(signal) {
+  const aborted = () => new Error('已中止');
+  const stop = (reject) => { signal.addEventListener('abort', () => reject(aborted()), { once: true }); };
+  return {
+    get hid() { return hid; }, get client() { return client; },
+    now: () => performance.now(), last: () => bench.last,
+    sleep: (ms) => new Promise((res, rej) => { if (signal.aborted) rej(aborted()); stop(rej); setTimeout(res, ms); }),
+    waitReport: (test, ms, msg = '等待超时') => new Promise((resolve, reject) => {
+      if (signal.aborted) { reject(aborted()); return; }
+      const w = { test, resolve, timer: setTimeout(() => { bench.waiters = bench.waiters.filter((x) => x !== w); reject(new Error(msg)); }, ms) };
+      stop((e) => { clearTimeout(w.timer); bench.waiters = bench.waiters.filter((x) => x !== w); reject(e); });
+      bench.waiters.push(w);
+    }),
+    say(text, pendingKeys) {
+      $('#benchSay').textContent = text;
+      if (!pendingKeys) return;
+      $('#benchKeys').hidden = false;
+      $('#benchKeys').replaceChildren(...['L', 'R', 'V', 'S'].map((k) => { const s = document.createElement('span'); s.textContent = k; if (!pendingKeys.includes(k)) s.className = 'done'; return s; }));
+    },
+    level(v) { $('#benchMeter').hidden = false; $('#benchLevel').style.width = `${Math.min(100, Math.max(0, (20 * Math.log10(v + 1e-6) + 70) / 70 * 100))}%`; },
+    async telemetry(ms) {
+      const d0 = tel.dropped, got = await tel.collect(ms);
+      const span = got.length > 1 ? got.at(-1).t - got[0].t : 0;
+      return { count: got.length, hz: span ? (got.length - 1) * 1000 / span : 0, dropped: tel.dropped - d0 };
+    },
+    capture: () => (sim ? sim.capture() : openMic()),
+    expectSound: () => sim?.clap(),
+    toneParams() {
+      const v = (id, lo, hi) => { const n = Math.round(+$(id).value); if (!(n >= lo && n <= hi)) throw new Error(`${id === '#toneHz' ? '频率' : id === '#toneMs' ? '时长' : '衰减'}要在 ${lo}–${hi}`); return n; };
+      const L = TONE_LIMITS;
+      return { hz: v('#toneHz', L.minHz, L.maxHz), ms: v('#toneMs', L.minMs, L.maxMs), atten: v('#toneAtten', L.minAtten, L.maxAtten) };
+    },
+    ask: (q, options) => new Promise((resolve, reject) => {
+      const box = $('#benchAsk'); $('#benchSay').textContent = q; box.hidden = false; stop(reject);
+      box.replaceChildren(...options.map((t, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => { box.hidden = true; resolve(i); }; return b; }));
+    }),
+  };
+}
+async function benchRun() {
+  const i = bench.at, t = TESTS[i], ac = new AbortController();
+  benchClear(); delete bench.results[t.id];
+  bench.running = i; bench.abort = ac; benchPaint();
+  let r;
+  try { r = await t.run(benchCtx(ac.signal)); }
+  catch (err) { r = { pass: false, text: err.message }; }
+  if (r.wav) { bench.wavUrl = URL.createObjectURL(new Blob([r.wav], { type: 'audio/wav' })); const a = $('#benchAudio'); a.src = bench.wavUrl; a.hidden = false; }
+  const aborted = ac.signal.aborted;
+  bench.running = null; bench.abort = null; bench.waiters = [];
+  if (!aborted) { bench.results[t.id] = { pass: !!r.pass, text: r.text }; log(`测试 ${t.title}：${r.pass ? '通过' : '不通过'}  ${r.text}`, r.pass ? 'p' : 'e'); }
+  $('#benchSay').textContent = ''; $('#benchAsk').hidden = true; $('#benchMeter').hidden = true;
+  benchSave(); benchPaint();
+}
+$('#benchRun').onclick = benchRun;
+$('#benchStop').onclick = () => bench.abort?.abort();
+$('#benchSkip').onclick = () => { const t = TESTS[bench.at]; bench.results[t.id] = { skipped: true, text: '' }; benchSave(); if (bench.at < TESTS.length - 1) bench.at++; benchClear(); benchPaint(); };
+$('#benchNext').onclick = () => { bench.at = Math.min(bench.at + 1, TESTS.length - 1); benchClear(); benchPaint(); };
+$('#benchReset').onclick = () => { bench.results = {}; bench.at = 0; benchClear(); benchSave(); benchPaint(); };
+$('#benchBoard').addEventListener('change', benchSave);
+$('#spkOk').addEventListener('change', benchPaint);
+$('#benchCopy').onclick = async () => {
+  const text = report(bench.results, $('#benchBoard').value.trim());
+  try { await navigator.clipboard.writeText(text); log('测试结果已复制', 'p'); } catch { log(text); }
+};
+benchPaint();
+
 // ---------- 启动 ----------
 render();
 if (!HidLink.supported()) banner('这个浏览器不支持 WebHID。请用桌面版 Chrome 或 Edge，从 http://127.0.0.1 打开。可以先点「虚拟手柄」看界面。', 'warn');
@@ -332,4 +435,4 @@ if (Telemetry.supported()) navigator.serial.getPorts().then((ps) => {
   const p = ps.find((x) => { const i = x.getInfo(); return i.usbVendorId === 0xcafe && i.usbProductId === 0x4031; });
   if (p && !tel.port) tel.connect(p).catch((err) => log(err.message, 'e'));
 });
-window.__host = { get hid() { return hid; }, get cfg() { return cfg; }, get sim() { return sim; }, tel };
+window.__host = { get hid() { return hid; }, get cfg() { return cfg; }, get sim() { return sim; }, tel, bench };
