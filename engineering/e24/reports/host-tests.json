@@ -5,13 +5,13 @@
       "name": "board.json 生成文件一致",
       "status": "PASS",
       "exit": 0,
-      "log": "OK 17 个引脚，生成文件与 board.json 一致\n"
+      "log": ""
     },
     {
       "name": "board.json 与 EDA 网表一致",
       "status": "PASS",
       "exit": 0,
-      "log": "网表：/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/docs/engineering/项目档案/20261106-固件框架规划/证据/E24-网表回读-20261106.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nPASS 引脚与网表一致\n"
+      "log": "网表：/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/embedded-firmware-integration-analysis-cf88d4/docs/engineering/项目档案/20261106-固件框架规划/证据/E24-网表回读-20261106.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nPASS 引脚与网表一致\n"
     },
     {
       "name": "分区表",
@@ -23,7 +23,7 @@
       "name": "反例：网表改名应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/e24-host-t0opww96/bad.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nFAIL\n  AMP_EN: GPIO16 网表是 AMP_EN_X，board.json 写 AMP_EN\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/e24-host-tfyoeq26/bad.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nFAIL\n  AMP_EN: GPIO16 网表是 AMP_EN_X，board.json 写 AMP_EN\n"
     },
     {
       "name": "编译 protocol_test",
@@ -47,7 +47,7 @@
       "name": "运行 controller_test",
       "status": "PASS",
       "exit": 0,
-      "log": "PASS rated 20 ms press/release bounce; simultaneous mouse buttons; no duplicate edges\nPASS boot-held keys require release before activation\nPASS held keys are quarantined at transport resume until release\nPASS ownership ACK gates HID; no click replay after return\nPASS trigger and grant; mic warmup; raw release cutoff; mutual exclusion\nPASS rejected recording is not queued for later\nPASS haptic limit; lease timeout; stale session; reconnect-held trigger\nPASS duplicate, reordered and invalid commands have no repeated effect\nPASS timer and command sequence wraparound\nPASS driver fault fails closed\nPASS latched capture fault blocks recording after reconnect\nAll controller checks passed; 93 events inspected, 11 resets\n"
+      "log": "PASS rated 20 ms press/release bounce; simultaneous mouse buttons; no duplicate edges\nPASS boot-held keys require release before activation\nPASS held keys are quarantined at transport resume until release\nPASS ownership ACK gates HID; no click replay after return\nPASS trigger and grant; mic warmup; raw release cutoff; mutual exclusion\nPASS rejected recording is not queued for later\nPASS haptic limit; lease timeout; stale session; reconnect-held trigger\nPASS duplicate, reordered and invalid commands have no repeated effect\nPASS timer and command sequence wraparound\nPASS driver fault fails closed\nPASS latched capture fault blocks recording after reconnect\nAll controller checks passed; 83 events inspected, 6 resets\n"
     },
     {
       "name": "编译 pointer_test",
@@ -59,7 +59,7 @@
       "name": "运行 pointer_test",
       "status": "PASS",
       "exit": 0,
-      "log": "静止 10 s 漂移：dx=0 dy=0 路径=0 计数\n慢移 3°/s × 2 s：dx=164 dy=0（理想 168）首个输出在第 6 帧\n手抖 8 Hz ±0.3°/s × 3 s：净位移 0，路径 0 计数\n甩动 300°/s × 0.15 s：dx=2267（无加速 1260）首个输出在第 0 帧\n点击稳定：按键后 65 ms 位移 0，之后 100 ms 恢复 53 计数\n滚转 45° 补偿开：dx=559 dy=-15\n滚转 45° 补偿关：dx=395 dy=-396（对照：斜着走）\n温漂 +0.3°/s 静止 30 s 后零偏变化 0.306\nPASS 校准/重来/静止漂移/慢移/手抖/甩动/点击稳定/滚转补偿/温漂/非法样本/编码/轴映射\n"
+      "log": "静止 10 s 漂移：dx=0 dy=0 路径=0 计数\n慢移 3°/s × 2 s：dx=164 dy=0（理想 168）首个输出在第 6 帧\n手抖 8 Hz ±0.3°/s × 3 s：净位移 0，路径 0 计数\n甩动 300°/s × 0.15 s：dx=2267（无加速 1260）首个输出在第 0 帧\n点击稳定：按键后 65 ms 位移 0，之后 100 ms 恢复 53 计数\n滚转 45° 补偿开：dx=559 dy=-15\n滚转 45° 补偿关：dx=395 dy=-396（对照：斜着走）\n温漂 +0.3°/s 静止 30 s 后零偏变化 0.286\nPASS 校准/重来/静止漂移/慢移/手抖/甩动/点击稳定/滚转补偿/温漂/非法样本/编码/轴映射\n"
     },
     {
       "name": "编译 devcfg_test",
@@ -90,6 +90,12 @@
       "status": "PASS",
       "exit": 0,
       "log": ""
+    },
+    {
+      "name": "全链路模拟（固件 × 上位机）",
+      "status": "PASS",
+      "exit": 0,
+      "log": "✓ A1 USB 描述符（usb_link.c 真实字节）（5/5）\n✓ A2 上电、枚举、校准（5/5）\n✓ A3 不开上位机，当普通鼠标用（5/5）\n✓ A4 调参通道（不接管）（8/8）\n✓ A5 接管 HOST、0x81 位移、交还（9/9）\n✓ A6 轴向向导全流程（错位安装，真实遥测）（4/4）\n✓ A7 租约超时（页面卡 1 s）（3/3）\n✓ A8 未实现能力降级（3/3）\n✓ A9 进下载模式（2/2）\n✓ A10 放在桌上时跟踪温漂（2/2）\n✓ L01 RELEASE 之后 750 ms：系统鼠标被打断（3/3）\n✓ L02 页面失焦后反复重连（5/5）\n✓ L03 断开再连接：旧监听器还活着（2/2）\n✓ A11 晚几秒才打开串口，还能看到启动日志（4/4）\n✓ L05 IMU 任务先于 imu_init 启动（1/1）\n✓ L06 电脑睡眠时位移累积，唤醒后光标跳（2/2）\n✓ L07 CDC 暂停读取 100 ms（遥测整行性）（1/1）\n✓ L08 session 切换瞬间发配置（重试用了旧 session）（1/1）\n✓ L09 慢速平移被零偏跟踪吃掉（4/4）\n✓ L10 IMU 运行中故障与恢复（2/2）\n✓ L11 BMI270 初始化失败（虚焊）（2/2）\n✓ L12 按住 L 时点接管（2/2）\n✓ L13 HOST 时拔线再插（2/2）\n✓ F1 随机压力 60 s（4/4）\n\n81/81 项检查通过；固件 /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/embedded-firmware-integration-analysis-cf88d4/engineering/e24/firmware；上位机 /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/embedded-firmware-integration-analysis-cf88d4/prototype\n"
     }
   ]
 }

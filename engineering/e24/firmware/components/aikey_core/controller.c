@@ -41,9 +41,13 @@ bool ak_pointer_allowed(const ak_controller *c) {
 void ak_poll(ak_controller *c,uint8_t raw_buttons,uint32_t now_ms) {
     c->now_ms=now_ms;raw_buttons &= AK_ALL;
     if(c->host_connected && elapsed(now_ms,c->lease_ms)>=AK_HOST_LEASE_MS) {
-        c->host_connected=false; release_inputs(c);
-        c->session++; if(!c->session) c->session=1;
-        c->event_sequence=0; c->command_seen=false;
+        const bool active=c->owner==AK_HOST || c->recording || c->drawing || c->haptic;
+        c->host_connected=false;
+        if(active) {
+            release_inputs(c);
+            c->session++; if(!c->session) c->session=1;
+            c->event_sequence=0; c->command_seen=false;
+        }
     }
     /* A physical release cuts microphone power without waiting for debounce. */
     if(!(raw_buttons & AK_VOICE)) stop_mic(c);
@@ -78,12 +82,12 @@ ak_result ak_command(ak_controller *c,uint32_t session,uint32_t sequence,uint8_t
     ak_result result=AK_OK;
     switch(command) {
     case AK_HELLO:
-        if(!c->host_connected) release_inputs(c);
         c->host_connected=true;c->lease_ms=now_ms;
         break;
     case AK_KEEPALIVE: c->lease_ms=now_ms; break;
     case AK_CLAIM:
         if((c->buttons | c->raw) & (AK_L|AK_R)) { result=AK_HELD;break; }
+        c->blocked|=c->buttons|c->raw;
         c->owner=AK_HOST;c->hid_buttons=0;c->lease_ms=now_ms;
         event(c,AK_OWNER,AK_HOST);break;
     case AK_RELEASE: release_inputs(c); c->lease_ms=now_ms; break;

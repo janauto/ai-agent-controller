@@ -37,6 +37,7 @@ typedef struct {
     float cal_sum[3];
     uint32_t cal_count, cal_started_ms;
     uint32_t still_ms;      /* 连续静止时长 */
+    uint32_t track_ms;      /* 连续满足温漂跟踪门限的时长 */
     float up[3];            /* 估计的“上”方向（设备坐标，单位向量） */
     bool up_valid;
     float smooth[2];        /* 平滑后的 (水平, 竖直) 角速度 */

@@ -57,6 +57,9 @@ with tempfile.TemporaryDirectory(prefix="e24-host-") as tmp:
         step("运行 e24ctl_test（调参工具 × 固件 C 代码）", py + [str(ROOT / "tests/host/e24ctl_test.py"), str(shim)])
     step("e24ctl list（hidapi 可加载）", [sys.executable, str(ROOT / "tools/e24ctl.py"), "list"])
 
+# 全链路：真实固件 C 代码接真实上位机 JS（需要 node）
+step("全链路模拟（固件 × 上位机）", ["node", str(ROOT / "tests/link_sim/run.mjs")])
+
 out = ROOT / "reports"
 out.mkdir(exist_ok=True)
 (out / "host-tests.json").write_text(json.dumps(

@@ -4,7 +4,8 @@
 
 #define CAL_WINDOW_MS 1200u      /* 与旧 GRIP 上位机一致：静置 1.2 s 完成零偏 */
 #define TRACK_AFTER_MS 1500u     /* 已校准后，静止超过此时长才慢速跟踪温漂 */
-#define TRACK_ALPHA 0.002f
+#define TRACK_ALPHA 0.0005f     /* 200 Hz 下 τ≈10 s：只跟温漂 */
+#define TRACK_DEV_DPS 0.6f       /* 相对零偏超过它就不是温漂 */
 #define STILL_DEV_DPS 1.5f       /* 相对慢速均值的抖动上限 */
 #define STILL_ACC_TOL 0.08f      /* |a| 偏离 1 g 的上限 */
 #define UP_BLEND 0.02f           /* 重力方向互补滤波：加速度计权重 */
@@ -164,7 +165,8 @@ bool ak_pointer_feed(ak_pointer *p, const float gs[3], const float as[3], float 
         }
         return false;
     }
-    if (still && p->still_ms > TRACK_AFTER_MS)
+    p->track_ms = still && dev < TRACK_DEV_DPS ? p->track_ms + (uint32_t)(dt * 1000.0f + 0.5f) : 0;
+    if (p->track_ms > TRACK_AFTER_MS)
         for (int i = 0; i < 3; i++) p->bias[i] += TRACK_ALPHA * (g[i] - p->bias[i]);
 
     /* 5. 去零偏后分解为 水平(h, 右为正) / 竖直(v, 下为正) 角速度 */

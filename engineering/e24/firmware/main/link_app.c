@@ -42,7 +42,7 @@ static ak_pointer s_ptr;
 static SemaphoreHandle_t s_lock;          /* 保护 s_ptr 与位移累加 */
 static int32_t s_acc_x, s_acc_y;          /* 未发出的位移 */
 static volatile bool s_telemetry;
-static volatile bool s_imu_ok;
+static volatile bool s_imu_ok, s_imu_go;
 static QueueHandle_t s_events;            /* 已编码的 32 字节事件包 */
 static TaskHandle_t s_imu_task;
 
@@ -76,12 +76,17 @@ static void imu_task(void *arg)
 {
     (void)arg;
     uint32_t last_tel = 0, errors = 0;
+    while (!s_imu_go) ulTaskNotifyTake(pdTRUE, portMAX_DELAY);   /* imu_init 成功后才开始读 */
     for (;;) {
         /* 数据就绪中断；超时则按轮询读一次（中断线异常时仍能工作，但会在日志里体现） */
         ulTaskNotifyTake(pdTRUE, pdMS_TO_TICKS(20));
         imu_sample_t s;
         if (imu_read(&s) != ESP_OK) {
-            if (++errors == 10) { s_imu_ok = false; ESP_LOGE(TAG, "IMU 连续读失败，停用指向"); }
+            if (++errors == 10) {
+                s_imu_ok = false;
+                ESP_LOGE(TAG, "IMU 连续读失败，停用指向（重启后恢复）");
+                for (;;) ulTaskNotifyTake(pdTRUE, portMAX_DELAY);
+            }
             continue;
         }
         errors = 0;
@@ -150,6 +155,8 @@ void app_link(void)
     xTaskCreatePinnedToCore(imu_task, "imu", 4096, NULL, 10, &s_imu_task, 1);
     if (imu_init(CONFIG_E24_IMU_ODR_HZ, s_imu_task) == ESP_OK) {
         s_imu_ok = true;
+        s_imu_go = true;
+        xTaskNotifyGive(s_imu_task);
         ESP_LOGI(TAG, "陀螺仪：请静置约 1.2 s 完成上电校准");
     } else {
         s_ctrl.hardware_faults |= FAULT_IMU;
@@ -175,6 +182,7 @@ void app_link(void)
             xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x = s_acc_y = 0; ak_pointer_recenter(&s_ptr); xSemaphoreGive(s_lock);
         }
         was_mounted = mounted;
+        if (!mounted) { xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x = s_acc_y = 0; ak_pointer_recenter(&s_ptr); xSemaphoreGive(s_lock); }
 
         ak_poll(&s_ctrl, bsp_keys_raw(), t);
         if (s_ctrl.buttons != last_buttons) {  /* 点击稳定 */

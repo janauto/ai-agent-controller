@@ -22,11 +22,12 @@ export class HidLink {
     if (!dev.opened) await dev.open();
     this.device = dev;
     this.transport = { sendReport: (id, bytes) => dev.sendReport(id, bytes) };
-    dev.addEventListener('inputreport', (e) => {
+    this.onInput = (e) => {
       const bytes = new Uint8Array(e.data.buffer, e.data.byteOffset, e.data.byteLength);
       if (e.reportId === 2) this.receive(bytes);
       else if (e.reportId === 3) this.onConfig?.(bytes);
-    });
+    };
+    dev.addEventListener('inputreport', this.onInput);
     this.onDisconnect = (e) => { if (e.device === dev) this.lost('设备已断开'); };
     navigator.hid.addEventListener('disconnect', this.onDisconnect);
     this.onState({ phase: 'waiting', text: `已打开 ${dev.productName || 'AI KEY'}，等待设备状态报告…` });
@@ -52,12 +53,13 @@ export class HidLink {
       // 新会话：旧序号、旧按键全部作废，按住的键必须先松开。
       if (this.buttons) this.emitButtons(0);
       this.session = r.session; this.seq = r.commandSequence; this.owner = 'POINTER'; this.pending.clear();
-      this.helloTries = 0; if (this.wantHost) this.hello();
+      this.helloTries = 0; if (this.wantHost && !this.suspended) this.hello();
     }
     // hardware_faults bit1 = 音频、bit2 = 触觉（E24 首版固件未实现）：显示“暂不可用”，不发对应命令、不重试。
     const caps = { audio: !(r.faults & 2), haptic: !(r.faults & 4), calibrated: r.flags.calibrated };
     if (!this.caps || caps.audio !== this.caps.audio || caps.haptic !== this.caps.haptic || caps.calibrated !== this.caps.calibrated) { this.caps = caps; this.onCaps?.(caps); }
     if (r.type === EVT.ACK) this.ack(r);
+    if (this.waitRelease && r.type === EVT.STATUS && !(r.buttons & (KEY.L | KEY.R))) { this.waitRelease = false; if (this.wantHost && !this.suspended) { this.helloTries = 0; this.hello(); } }
     if (r.type === EVT.OWNER || r.owner !== this.owner) {
       this.owner = r.owner;
       if (r.owner !== 'HOST' && this.buttons) this.emitButtons(0); // 租约到期等被动交还：按住的键不能悬着
@@ -80,7 +82,7 @@ export class HidLink {
     if (!p) return;
     this.onLog?.(`ACK ${NAMES[p.command]} → ${r.result}`, r.result === 'OK' ? 'p' : 'e');
     if (p.command === CMD.HELLO && r.result === 'OK' && this.wantHost && !this.suspended) this.send(CMD.CLAIM);
-    if (p.command === CMD.CLAIM && r.result === 'HELD') this.onState({ phase: 'pointer', text: '请先松开 L / R，再连接一次' });
+    if (p.command === CMD.CLAIM && r.result === 'HELD') { clearTimeout(this.helloTimer); this.waitRelease = true; this.onState({ phase: 'pointer', text: '请先松开 L / R，松开后自动接管' }); }
     if (r.result === 'INVALID' && (p.command === CMD.FEEDBACK || p.command === CMD.RECORD)) {
       this.caps = { ...this.caps, [p.command === CMD.FEEDBACK ? 'haptic' : 'audio']: false }; this.onCaps?.(this.caps);
     }
@@ -89,7 +91,7 @@ export class HidLink {
     if (this.helloTries++ >= 3) { this.onState({ phase: 'error', text: '设备未应答 HELLO，请重新插拔后再连接' }); return; }
     this.send(CMD.HELLO);
     clearTimeout(this.helloTimer);
-    this.helloTimer = setTimeout(() => { if (this.owner !== 'HOST' && this.wantHost) this.hello(); }, 600);
+    this.helloTimer = setTimeout(() => { if (this.owner !== 'HOST' && this.wantHost && !this.suspended) this.hello(); }, 600);
   }
   startKeepalive() { this.stopKeepalive(); this.timer = setInterval(() => this.send(CMD.KEEPALIVE), 200); }
   stopKeepalive() { clearInterval(this.timer); this.timer = null; }
@@ -127,11 +129,13 @@ export class HidLink {
     this.stopKeepalive(); clearTimeout(this.helloTimer);
     if (this.owner === 'HOST') await this.send(CMD.RELEASE);
     if (this.onDisconnect) navigator.hid.removeEventListener('disconnect', this.onDisconnect);
+    this.device?.removeEventListener('inputreport', this.onInput);
     try { await this.device?.close(); } catch {}
     this.device = null; this.transport = null; this.session = null; this.owner = 'POINTER';
   }
   lost(text) {
-    this.stopKeepalive(); if (this.buttons) this.emitButtons(0);
+    this.stopKeepalive(); clearTimeout(this.helloTimer); if (this.buttons) this.emitButtons(0);
+    this.device?.removeEventListener('inputreport', this.onInput);
     this.session = null; this.owner = 'POINTER'; this.device = null; this.transport = null;
     this.onState({ phase: 'lost', text });
   }

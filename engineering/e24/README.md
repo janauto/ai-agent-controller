@@ -4,7 +4,7 @@ ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf
 框架规划：[固件框架规划](../../docs/engineering/项目档案/20261106-固件框架规划/固件框架规划.md)。REV A 工程保留在 `../rev-a/` 不动。
 
 当前阶段：**M0 完成；联调档（USB 复合设备 + BMI270 陀螺仪指向）已写好并通过电脑端测试，未上板。**
-联调接口与明天上板流程见 [固件-上位机联调预案](../../docs/engineering/项目档案/20261106-固件框架规划/固件-上位机联调预案.md)。
+接口约定见 [固件-上位机联调预案](../../docs/engineering/项目档案/20261106-固件框架规划/固件-上位机联调预案.md)，上板流程见 [链路联调文档](../../docs/engineering/项目档案/20261106-链路联调预演/链路联调文档.md)。
 
 ## 两个构建档位
 
@@ -23,7 +23,8 @@ ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf
 | `tools/gen_board.py` | 生成 `bsp_pins.h`、`board_config.h`；`--check` 只比对 |
 | `tools/check_board_vs_netlist.py` | board.json 与 EDA 网表比对；可传新导出的网表 |
 | `tools/check_partitions.py` | 分区表检查 |
-| `tools/run_host_tests.py` | 电脑端全部检查 + 协议/控制核心单元测试 |
+| `tools/run_host_tests.py` | 电脑端全部检查 + 协议/控制核心单元测试 + 全链路模拟 |
+| `tests/link_sim/` | [全链路模拟器](tests/link_sim/README.md)：真实固件 C 代码接真实上位机 JS |
 | `tools/e24ctl.py` | 调参小工具：读写指向参数、校准、轴向向导、单键调手感、遥测与静置漂移检查 |
 | `tools/idf.sh` | 构建/烧录包装：锁定 v5.2.3，构建目录放 `~/.cache/ai-key-e24/build`（不进 iCloud） |
 | `firmware/components/bsp_e24/` | L1 BSP：安全初始态、按键/VBUS 读取、容量校验 |
@@ -45,8 +46,10 @@ tools/idf.sh build
 ```
 
 ```bash
-tools/idf.sh -p /dev/cu.usbmodem* flash monitor
+tools/idf.sh -p /dev/cu.usbmodemXXXX flash
 ```
+
+联调档烧完后 JTAG 口会消失，`monitor` 用不了，改用 `screen` 打开新的 CDC 口。在 worktree 里构建要联网拉 `managed_components`，上板前在主工作目录构建。
 
 ## 调参小工具（联调档）
 
@@ -92,7 +95,7 @@ python3 tools/e24ctl.py watch --csv /tmp/e24.csv
    - `Flash 8192 KB，PSRAM 8192 KB -> PASS`
    - `运行分区 ota_0 @0x20000`
    - `VBUS 存在`（只接 USB 时一直为存在；拔插测试要等接上电池）
-5. 逐个按 L / R / V / S：每次按下、松开各出现一条 `EDGE` 事件，键位依次为 0x1 / 0x2 / 0x4 / 0x8。
+5. 逐个按 L / R / V / S：每次按下、松开各出现一条 `EDGE` 事件，键位依次为 0x1 / 0x2 / 0x4 / 0x8。R7 板上没有按键，要先在 J5–J8 接临时开关，或用镊子把第 1 脚短接到第 2 脚 GND。
 6. 按住任意键再复位：出现“启动时有键按住”，松开之前不产生动作。
 7. 万用表量：GPIO16（AMP_EN）、GPIO4/5/7 为 0 V，扬声器无声。
 

@@ -79,8 +79,8 @@ export class ConfigClient {
     const w = this.waiting;
     if (w && r.op === w.op && r.tx === w.tx) { this.waiting = null; clearTimeout(w.timer); w.resolve(r); }
   }
-  once(op, payload) {
-    const session = this.getSession();
+  once(op, payload, sessionOverride) {
+    const session = sessionOverride ?? this.getSession();
     if (session === null || session === undefined) return Promise.reject(new Error('还没收到设备状态，请稍等'));
     this.tx = (this.tx + 1) >>> 0;
     const tx = this.tx;
@@ -95,8 +95,10 @@ export class ConfigClient {
   // USB 重连后 session 会换：用最新状态里的 session 重发一次。
   request(op, payload) {
     const run = async () => {
+      const sent = this.getSession();
       let r = await this.once(op, payload);
-      if (r.code === 2) r = await this.once(op, payload);
+      // 回复里带设备当前 session；状态报告最多晚 100 ms，不能等它
+      if (r.code === 2) r = await this.once(op, payload, r.session !== sent ? r.session : undefined);
       if (r.code) throw new Error(`${OP_NAME[op] ?? op}失败：${RESULT_TEXT[r.code] ?? r.code}`);
       return r;
     };

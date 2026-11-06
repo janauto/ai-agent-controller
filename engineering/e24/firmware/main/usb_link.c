@@ -136,8 +136,9 @@ void usb_link_flush(void) { xQueueReset(s_commands); xQueueReset(s_configs); ato
 void usb_link_telemetry(const char *line, int len)
 {
     if (!atomic_load(&s_cdc_open) || len <= 0) return;
-    if (tinyusb_cdcacm_write_queue(TINYUSB_CDC_ACM_0, (const uint8_t *)line, (size_t)len) == (size_t)len)
-        tinyusb_cdcacm_write_flush(TINYUSB_CDC_ACM_0, 0);
+    if (tud_cdc_n_write_available(0) < (uint32_t)len) return;   /* 放不下整行就丢整行 */
+    tinyusb_cdcacm_write_queue(TINYUSB_CDC_ACM_0, (const uint8_t *)line, (size_t)len);
+    tinyusb_cdcacm_write_flush(TINYUSB_CDC_ACM_0, 0);
 }
 
 void usb_link_reboot_to_download(void)
