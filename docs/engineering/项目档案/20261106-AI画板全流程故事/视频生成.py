@@ -1,11 +1,13 @@
 """生成竖版短视频《AI 画板十日记》（1080×1920，30fps，中文配音 + 烧录字幕）。
 
-用法：python3 视频生成.py <临时目录>
-依赖：macOS `say`（婷婷）、ffmpeg、Pillow、Noto Sans CJK SC（~/Library/Fonts）。
+用法：python3 视频生成.py <临时目录> [音色]   例：python3 视频生成.py /tmp/v zh-CN-YunxiNeural
+依赖：edge-tts（微软神经网络语音，需联网；默认音色晓晓 zh-CN-XiaoxiaoNeural）、ffmpeg、Pillow、Noto Sans CJK SC（~/Library/Fonts）。
+配音仍是 AI 合成，只是更接近真人；要换真人配音，按「视频分镜与字幕.json」的 say 文本逐段录音后替换 tts()。
 本机 ffmpeg 没有 drawtext/subtitles 滤镜，所以字幕和卡片全部用 Pillow 画好再逐帧送进 ffmpeg。
 画面全部取自项目真实阶段截图，片中标注「阶段截图快放 · 非连续录屏」。
 """
-import json, pathlib, subprocess, sys, wave, array
+import asyncio, json, pathlib, subprocess, sys, time, wave, array
+import edge_tts
 
 HERE = pathlib.Path(__file__).resolve().parent
 ASSET = HERE / "素材"
@@ -13,6 +15,8 @@ VASSET = ASSET / "视频"
 TMP = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "_tmp"
 TMP.mkdir(parents=True, exist_ok=True)
 OUT = HERE / "AI画板十日记-竖版.mp4"
+VOICE = sys.argv[2] if len(sys.argv) > 2 else "zh-CN-XiaoxiaoNeural"
+RATE = "+6%"   # 语速微调，让总长保持在两分钟内
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -294,10 +298,20 @@ def zoomed(img, t):
 
 # ---------- 配音 ----------
 def tts(i, text):
-    aiff = TMP / f"s{i:02d}.aiff"
+    mp3 = TMP / f"s{i:02d}-{VOICE}.mp3"
     wav = TMP / f"s{i:02d}.wav"
-    subprocess.run(["say", "-v", "Tingting", "-r", "230", "-o", str(aiff), text], check=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(aiff), "-ac", "1", "-ar", "44100",
+    for attempt in range(3):
+        try:
+            if not mp3.exists() or mp3.stat().st_size == 0:
+                asyncio.run(asyncio.wait_for(edge_tts.Communicate(text, VOICE, rate=RATE).save(str(mp3)), 60))
+            break
+        except Exception as e:
+            mp3.unlink(missing_ok=True)
+            if attempt == 2:
+                raise
+            print(f"第 {i} 段合成失败（{e}），重试"); time.sleep(2)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp3), "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
+                    "-ac", "1", "-ar", "44100",
                     "-sample_fmt", "s16", str(wav)], check=True)
     with wave.open(str(wav)) as w:
         n = w.getnframes()
@@ -365,7 +379,7 @@ def main():
             bg_preview = bg.copy(); bg_preview.paste(pics[0], (BOX[0], BOX[1])); bg_preview.save(TMP / "cover.png")
     ff.stdin.close(); ff.wait()
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(full_wav),
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-shortest",
+                    "-c:v", "copy", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest",
                     "-movflags", "+faststart", str(OUT)], check=True)
     (HERE / "视频分镜与字幕.json").write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
     # SRT 字幕，便于平台单独上传或再剪辑
