@@ -19,12 +19,12 @@ HOLE = (4.71, 68.50)
 STAGES = {
     1: ("风枪·光板", "U5 U8 U4 U2"),
     2: ("供电链", "F1 U9 L1 C9 C10 C11 C14 C15 C17 C18 C19 C20 R9 J1 D1 R7 R8 C4 C6"),
-    3: ("主控", "U1 C3 C21 C5 C7 C8 C16 R1 R2 R4 R6 R10 R11 R12 R13 R14 R15 R16 U10 R17 R18 R19 C22 SW6 SW7"),
+    3: ("主控", "U1 C3 C21 C5 C7 C8 C16 R1 R2 R4 R6 R10 R11 R12 R13 R14 R15 R16 U10 R17 R18 R19 C22 SW6 SW7 J5 J6 J7 J8"),
     4: ("外设", "U6 C12 C13 R3 R5 R20 J3 J4 C1 C2 SW5"),
     5: ("麦克风", "U3"),
 }
 ST = {d: k for k, v in STAGES.items() for d in v[1].split()}
-assert len(ST) == 60
+assert len(ST) == 64   # BOM 60 个位号 + J5–J8 四组临时按键
 
 
 def esc(s):
@@ -322,16 +322,19 @@ S2 = stage_section(
 
 S3 = stage_section(
     3, "模组放在 3V3 验证之后，电源出问题也不会烧掉它。",
-    "U1、U10、C3、C21", "C5、C7、C8、C16、C22、R1、R2、R4、R6、R10–R19、SW6、SW7",
+    "U1、U10、C3、C21", "C5、C7、C8、C16、C22、R1、R2、R4、R6、R10–R19、SW6、SW7、J5–J8 临时按键",
     ["U1 全程只用烙铁，不用风枪。先确认拆袋没超过 168 小时，超过要烘烤。",
      "天线端朝板边放好，四周焊盘都对齐。先焊第 1 脚，再查对齐，然后焊对角的第 26 脚。",
      "逐边焊完。手册写明中间 EPAD 不是必须焊接，这里<b>不焊</b>，也不要往中间加锡。",
      "焊底面阻容和 U10。R15、R16 是 USB 串联电阻，漏焊时 USB 不通。",
-     "最后焊 SW6、SW7：<b>≤350 °C、≤3 秒</b>（ALPS 手册值）。",
+     "焊 SW6、SW7：<b>≤350 °C、≤3 秒</b>（ALPS 手册值）。",
+     "接四个临时按键：R7 板上没有 L、R、V、S 键，下一步烧录要用。每键两根线，分别焊到下表的信号焊盘和 GND 焊盘，另一头接常开轻触开关。开关先用万用表通断档找出真正按下才导通的两脚。没有开关时，可以用镊子短接同一组的两个焊盘代替一次按下。",
      "烧点亮档，按 <code>engineering/e24/README.md</code> 的 M1 清单核对。"],
     F(FIG_U1, "U1 真实焊盘。红色是先焊的定位脚：第 1 脚和对角的第 26 脚。")
+    + '<table class="t"><tr><th>按键</th><th>位号</th><th>信号（第 1 脚）</th><th>GND（第 2 脚）</th></tr><tr><td>L 左键</td><td>J5</td><td>X 18.0 / Y 75.3</td><td>X 21.0 / Y 75.3</td></tr><tr><td>R 右键</td><td>J6</td><td>X 21.1 / Y 66.6</td><td>X 21.1 / Y 69.6</td></tr><tr><td>V 语音</td><td>J7</td><td>X 21.2 / Y 59.7</td><td>X 21.2 / Y 56.7</td></tr><tr><td>S 圈画</td><td>J8</td><td>X 4.5 / Y 41.0</td><td>X 4.5 / Y 38.0</td></tr></table>'
+    + '<p>都在底面，焊盘约 1.5 × 2.0 mm，坐标单位 mm。线要固定住，别让焊盘受力。</p>'
     + '<pre class="cmd">E24_PROFILE=bringup tools/idf.sh -p /dev/cu.usbmodemXXXX flash monitor</pre>',
-    ["U1 四周焊点完整，无连锡", "3V3 仍为 3.3 V", "烧录成功", "日志显示 Flash 8192 KB、PSRAM 8192 KB", "SW6、SW7 按键有响应"])
+    ["U1 四周焊点完整，无连锡", "3V3 仍为 3.3 V", "烧录成功", "日志显示 Flash 8192 KB、PSRAM 8192 KB", "SW6、SW7 按键有响应", "日志显示 VBUS 存在（不通过不要烧联调档，USB 不会枚举）", "L、R、V、S 按下和松开各出现一条 EDGE"])
 
 S4 = stage_section(
     4, "都是有引脚的器件和阻容，用烙铁就够。接插件怕热，放到这里。",
@@ -341,7 +344,7 @@ S4 = stage_section(
      "J3、J4 用烙铁，焊固定脚再焊信号脚，时间要短。SW5 同样 ≤350 °C、≤3 秒。",
      "烧联调档，看日志。"],
     '<pre class="cmd">tools/idf.sh -p /dev/cu.usbmodemXXXX flash</pre>',
-    ["U6 无连锡", "日志里 I²C 三个地址都 ACK", "日志出现 BMI270 就绪", "转动手柄光标能动"])
+    ["U6 无连锡", "日志里 I²C 三个地址都 ACK", "日志出现 BMI270 就绪", "转动手柄光标能动", "按 L、R 能左右键点击"])
 
 S5 = stage_section(
     5, "需要风枪。麦克风耐得住回流焊，怕的是气流和异物进声孔。它的焊盘在器件下方，烙铁够不到，所以用风枪，但只吹顶部金属盖。",
@@ -476,7 +479,7 @@ PAGE = f'''<title>E24 手工焊接手册</title>
 <tr><td>预热台</td><td>120–150 °C，只在光板时直接用，底面有元件后要架空</td></tr>
 <tr><td>焊料</td><td>全程用焊锡丝预上锡，不需要锡膏。有铅丝更好操作</td></tr></table></div>
 <h3>工具</h3><p style="margin:0">放大设备、细尖和刀头烙铁头、风枪、尖头镊子、助焊膏、吸锡线、高温胶带、万用表、异丙醇，最好加限流电源或 USB 电流表。</p>
-</div><figure class="bf" style="position:static;margin:0">{board_fig(None, "全部阶段总览")}<figcaption>全部 60 个位号按阶段着色：红 ① 、橙 ② 、蓝 ③ 、绿 ④ 、紫 ⑤。色块是焊盘范围，不是器件外形。</figcaption></figure></div></section>
+</div><figure class="bf" style="position:static;margin:0">{board_fig(None, "全部阶段总览")}<figcaption>全部 60 个位号和 J5–J8 临时按键按阶段着色：红 ① 、橙 ② 、蓝 ③ 、绿 ④ 、紫 ⑤。色块是焊盘范围，不是器件外形。</figcaption></figure></div></section>
 <section id="iron"><h2>只有烙铁时</h2>
 <p style="margin:0 0 8px;max-width:65ch">60 个位号里有 53 个只用烙铁和焊锡丝就能焊。U5、U2、U3 的焊盘全在器件下方，烙铁够不到。焊锡丝里的松香很快烧完，所以助焊膏和吸锡线要先买。</p>
 <div class="tw"><table class="t"><tr><th>器件</th><th>烙铁 + 焊锡丝</th><th>再加助焊膏</th><th>再加风枪</th></tr>
@@ -522,7 +525,7 @@ PAGE = f'''<title>E24 手工焊接手册</title>
 <li>板面处理（沉金或喷锡）未确认，会影响上锡手感。</li>
 <li>VSYS 无电池时的具体电压未核，表里只写手册最低值。</li>
 <li>麦克风目前没有固件能验证，音频在 M3 才做，焊后只能查短路和供电。</li>
-<li>J2 电池线等电池参数批准后再接，J5–J8 外接按键等装壳试配时再接。</li></ul></section>
+<li>J2 电池线等电池参数批准后再接。J5–J8 的临时按键在装壳试配时换成正式开关。</li></ul></section>
 </div><script>{JS}</script>'''
 OUT.write_text(PAGE)
 print(OUT, len(PAGE))
