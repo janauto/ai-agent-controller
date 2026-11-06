@@ -18,7 +18,10 @@
     "test:mouse": "node --test mouse-voice/interaction.test.js",
     "build:island": "node island-poc/build.mjs",
     "check:island": "node --check island-poc/main.js && node --check island-poc/scenes.js && node --check island-poc/devices.js && node --check island-poc/build.mjs",
-    "test:island": "node --test island-poc/island.test.js"
+    "test:island": "node --test island-poc/island.test.js",
+    "build:host": "node aikey-host/build.mjs",
+    "check:host": "node --check aikey-host/main.js && node --check aikey-host/devcfg.js && node --check aikey-host/axes.js && node --check aikey-host/telemetry.js && node --check aikey-host/wizard.js && node --check aikey-host/sim.js && node --check aikey-host/build.mjs",
+    "test:host": "node --test aikey-host/host.test.js"
   },
   "dependencies": {
     "three": "0.180.0"

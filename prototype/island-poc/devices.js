@@ -6,24 +6,26 @@ const NAMES = Object.fromEntries(Object.entries(CMD).map(([k, v]) => [v, k]));
 
 // 只在主机取得 HOST 归属后接管按键与运动；POINTER 归属时 L/R 仍是系统鼠标，不重复注入。
 export class HidLink {
-  constructor({ onKey, onMotion, onState, onLog, onCaps, transport }) {
-    Object.assign(this, { onKey, onMotion, onState, onLog, onCaps });
+  // autoClaim=false：只读状态、走报告 3 调参，不发 HELLO/CLAIM，系统光标保持可用；需要接管时调 takeHost()。
+  constructor({ onKey, onMotion, onState, onLog, onCaps, onConfig, onStatus, transport, autoClaim = true }) {
+    Object.assign(this, { onKey, onMotion, onState, onLog, onCaps, onConfig, onStatus });
+    this.wantHost = autoClaim;
     this.transport = transport ?? null; // 测试注入：{ sendReport(id, bytes) }
     this.session = null; this.seq = 0; this.owner = 'POINTER'; this.buttons = 0;
     this.pending = new Map(); this.timer = null; this.helloTries = 0;
   }
   static supported() { return typeof navigator !== 'undefined' && 'hid' in navigator; }
-  async connect() {
+  async connect(existing) {
     if (!HidLink.supported()) throw new Error('当前浏览器不支持 WebHID，请用桌面版 Chrome / Edge 打开');
-    const devices = await navigator.hid.requestDevice({ filters: [AIKEY_FILTER] });
-    const dev = devices[0];
+    const dev = existing ?? (await navigator.hid.requestDevice({ filters: [AIKEY_FILTER] }))[0];
     if (!dev) throw new Error('未选择设备');
     if (!dev.opened) await dev.open();
     this.device = dev;
     this.transport = { sendReport: (id, bytes) => dev.sendReport(id, bytes) };
     dev.addEventListener('inputreport', (e) => {
-      if (e.reportId !== 2) return;
-      this.receive(new Uint8Array(e.data.buffer, e.data.byteOffset, e.data.byteLength));
+      const bytes = new Uint8Array(e.data.buffer, e.data.byteOffset, e.data.byteLength);
+      if (e.reportId === 2) this.receive(bytes);
+      else if (e.reportId === 3) this.onConfig?.(bytes);
     });
     this.onDisconnect = (e) => { if (e.device === dev) this.lost('设备已断开'); };
     navigator.hid.addEventListener('disconnect', this.onDisconnect);
@@ -38,6 +40,11 @@ export class HidLink {
     try { await this.transport.sendReport(2, bytes); return true; }
     catch (err) { this.onLog?.(`发送失败：${err.message}`, 'e'); return false; }
   }
+  async sendConfig(bytes) {
+    if (!this.transport) return false;
+    try { await this.transport.sendReport(3, bytes); return true; }
+    catch (err) { this.onLog?.(`发送失败：${err.message}`, 'e'); return false; }
+  }
   receive(bytes) {
     const r = decodeReport(bytes);
     if (!r) { this.onLog?.('丢弃：CRC / 版本不符', 'e'); return; }
@@ -45,7 +52,7 @@ export class HidLink {
       // 新会话：旧序号、旧按键全部作废，按住的键必须先松开。
       if (this.buttons) this.emitButtons(0);
       this.session = r.session; this.seq = r.commandSequence; this.owner = 'POINTER'; this.pending.clear();
-      this.helloTries = 0; this.hello();
+      this.helloTries = 0; if (this.wantHost) this.hello();
     }
     // hardware_faults bit1 = 音频、bit2 = 触觉（E24 首版固件未实现）：显示“暂不可用”，不发对应命令、不重试。
     const caps = { audio: !(r.faults & 2), haptic: !(r.faults & 4), calibrated: r.flags.calibrated };
@@ -53,6 +60,7 @@ export class HidLink {
     if (r.type === EVT.ACK) this.ack(r);
     if (r.type === EVT.OWNER || r.owner !== this.owner) {
       this.owner = r.owner;
+      if (r.owner !== 'HOST' && this.buttons) this.emitButtons(0); // 租约到期等被动交还：按住的键不能悬着
       this.onState({ phase: r.owner === 'HOST' ? 'host' : 'pointer', text: r.owner === 'HOST' ? '已取得输入归属：四键与陀螺仪由灵动岛接管' : '设备为普通鼠标模式' });
       if (r.owner === 'HOST' && !this.suspended) this.startKeepalive(); else this.stopKeepalive();
     }
@@ -61,6 +69,7 @@ export class HidLink {
       if (r.type === EVT.MOTION && (r.dx || r.dy)) this.onMotion(r.dx, r.dy);
     }
     if (r.type === EVT.RESET_INPUT) this.onLog?.('设备复位在途输入', 'e');
+    this.onStatus?.(r);
   }
   emitButtons(mask) {
     const changed = mask ^ this.buttons; this.buttons = mask;
@@ -70,7 +79,7 @@ export class HidLink {
     const p = this.pending.get(r.commandSequence); this.pending.delete(r.commandSequence);
     if (!p) return;
     this.onLog?.(`ACK ${NAMES[p.command]} → ${r.result}`, r.result === 'OK' ? 'p' : 'e');
-    if (p.command === CMD.HELLO && r.result === 'OK' && !this.suspended) this.send(CMD.CLAIM);
+    if (p.command === CMD.HELLO && r.result === 'OK' && this.wantHost && !this.suspended) this.send(CMD.CLAIM);
     if (p.command === CMD.CLAIM && r.result === 'HELD') this.onState({ phase: 'pointer', text: '请先松开 L / R，再连接一次' });
     if (r.result === 'INVALID' && (p.command === CMD.FEEDBACK || p.command === CMD.RECORD)) {
       this.caps = { ...this.caps, [p.command === CMD.FEEDBACK ? 'haptic' : 'audio']: false }; this.onCaps?.(this.caps);
@@ -80,7 +89,7 @@ export class HidLink {
     if (this.helloTries++ >= 3) { this.onState({ phase: 'error', text: '设备未应答 HELLO，请重新插拔后再连接' }); return; }
     this.send(CMD.HELLO);
     clearTimeout(this.helloTimer);
-    this.helloTimer = setTimeout(() => { if (this.owner !== 'HOST') this.hello(); }, 600);
+    this.helloTimer = setTimeout(() => { if (this.owner !== 'HOST' && this.wantHost) this.hello(); }, 600);
   }
   startKeepalive() { this.stopKeepalive(); this.timer = setInterval(() => this.send(CMD.KEEPALIVE), 200); }
   stopKeepalive() { clearInterval(this.timer); this.timer = null; }
@@ -95,8 +104,20 @@ export class HidLink {
   resume() {
     if (!this.suspended) return false;
     this.suspended = false;
+    if (this.session === null || this.owner === 'HOST' || !this.wantHost) return false;
+    this.helloTries = 0; this.hello(); return true;
+  }
+  // 主动接管 / 交还（autoClaim=false 时由界面调用）。
+  takeHost() {
+    this.wantHost = true;
     if (this.session === null || this.owner === 'HOST') return false;
     this.helloTries = 0; this.hello(); return true;
+  }
+  releaseHost() {
+    this.wantHost = false; clearTimeout(this.helloTimer);
+    if (this.owner !== 'HOST') return false;
+    this.stopKeepalive(); if (this.buttons) this.emitButtons(0);
+    this.send(CMD.RELEASE); return true;
   }
   draw(on) { return this.owner === 'HOST' && this.send(CMD.DRAW, on ? 1 : 0); }
   record(on) { return this.owner === 'HOST' && this.caps?.audio !== false && this.send(CMD.RECORD, on ? 1 : 0); }

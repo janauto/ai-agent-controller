@@ -4,7 +4,7 @@
 # 关闭这个终端窗口或按 Ctrl+C 即停止服务。
 
 cd "${0:A:h}" || exit 1
-PAGE="AI键盘-灵动岛POC演示.html"
+PAGE="${ISLAND_POC_PAGE:-AI键盘-灵动岛POC演示.html}"
 PORT="${ISLAND_POC_PORT:-8896}"
 
 if [[ ! -f "$PAGE" ]]; then
@@ -44,9 +44,7 @@ if ! kill -0 $SRV 2>/dev/null; then
 fi
 
 open_page
-echo "智慧呆毛 · 灵动岛 POC 已启动：$URL"
-echo
-echo "· 虚拟演示：点页面顶部「完整演示」，或直接用键鼠体验（按键说明见页面右侧）。"
-echo "· 接实物：插上 AI KEY，在页面右侧点「连接 AI KEY」，选择设备。需要 Chrome / Edge。"
-echo "· 关闭这个窗口或按 Ctrl+C 即停止服务。"
+echo "已启动：$URL"
+echo "接实物：插上 AI KEY，在页面里点连接并选择设备。需要 Chrome / Edge。"
+echo "关闭这个窗口或按 Ctrl+C 即停止服务。"
 wait $SRV
