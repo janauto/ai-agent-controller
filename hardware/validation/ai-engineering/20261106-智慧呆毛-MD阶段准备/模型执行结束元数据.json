@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "tool_calls": 282,
+  "turns": 3,
+  "models": [
+    "claude-opus-5-5",
+    "claude-fable-5"
+  ]
+}
