@@ -27,6 +27,15 @@ static void do_cal(void *c) { (void)c; ak_pointer_calibrate(&s_ptr, s_now); }
 static void do_tel(void *c, bool on) { (void)c; s_tel = on; }
 static void do_dl(void *c) { (void)c; }
 
+/* 固定的音频状态：只验证 e24ctl 与固件的帧编解码 */
+static uint8_t do_audio(void *c, uint8_t op, uint32_t hz, uint32_t ms, uint32_t atten, uint8_t st[16])
+{
+    (void)c; (void)op; (void)hz; (void)ms; (void)atten;
+    static const uint8_t fixed[16] = {0x09, 99, 0, 0, 0x28, 0xEA, 0x10, 0xF2, 0x00, 0x7D, 0, 0, 1, 0, 2, 0};
+    memcpy(st, fixed, 16);
+    return AK_DCFG_OK;
+}
+
 static void hex_out(const char *tag, const uint8_t *b, unsigned n)
 {
     printf("%s ", tag);
@@ -49,7 +58,7 @@ int main(void)
 {
     ak_init(&s_ctrl, 0x12345678u, 0, s_now, emit, NULL);
     ak_pointer_init(&s_ptr, NULL);
-    ak_devcfg_io io = {NULL, do_save, do_cal, do_tel, do_dl};
+    ak_devcfg_io io = {NULL, do_save, do_cal, do_tel, do_dl, do_audio};
     char line[512];
     setvbuf(stdout, NULL, _IOLBF, 0);
     while (fgets(line, sizeof line, stdin)) {

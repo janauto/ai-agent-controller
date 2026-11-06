@@ -14,6 +14,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "app.h"
+#include "audio_svc.h"
 #include "bsp_e24.h"
 #include "bsp_i2c.h"
 #include "class/hid/hid_device.h"
@@ -229,6 +230,22 @@ static task_t *s_imu_task;
 static uint64_t s_last_read_ms;
 static float s_lat_g[3], s_lat_a[3];
 
+/* 音频服务替身：记录隐私闸门的开合时刻，I2S 和 UAC 不在模拟范围内 */
+static int s_mic_power, s_mic_gate;
+static unsigned s_gate_opens;
+static unsigned long long s_gate_closed_ms;
+esp_err_t audio_svc_init(void) { return ESP_OK; }
+void audio_svc_set_mic(bool power, bool permit)
+{
+    int gate = power && permit;
+    if (gate && !s_mic_gate) s_gate_opens++;
+    if (!gate && s_mic_gate) s_gate_closed_ms = s_ms;
+    s_mic_power = power; s_mic_gate = gate;
+}
+bool audio_svc_take_abort(bool *failed) { *failed = false; return false; }
+uint8_t audio_svc_config(uint8_t op, uint32_t hz, uint32_t ms, uint32_t atten, uint8_t st[16])
+{ (void)op; (void)hz; (void)ms; (void)atten; memset(st, 0, 16); return 0; }
+
 esp_err_t bsp_early_init(void) { return ESP_OK; }
 uint8_t bsp_keys_raw(void) { return s_keys; }
 esp_err_t bsp_i2c_init(void) { ESP_LOGI("bsp_i2c", "I2C SDA=8 SCL=9 100000 Hz"); return ESP_OK; }
@@ -351,7 +368,7 @@ int main(void)
         }
         else if (c == 'r') {
             char j[600]; sim_state_json(j, sizeof j);
-            printf("R {\"dev\":%s,\"sim\":{\"ms\":%llu,\"race_reads\":%u,\"reads\":%u,\"failed_reads\":%u,\"cdc_partial\":%u,\"cdc_len\":%u}}\n", j, (unsigned long long)s_ms, s_race_reads, s_reads, s_failed_reads, s_cdc_partial, s_cdc_len);
+            printf("R {\"dev\":%s,\"sim\":{\"ms\":%llu,\"race_reads\":%u,\"reads\":%u,\"failed_reads\":%u,\"cdc_partial\":%u,\"cdc_len\":%u,\"mic_power\":%d,\"mic_gate\":%d,\"gate_opens\":%u,\"gate_closed_ms\":%llu}}\n", j, (unsigned long long)s_ms, s_race_reads, s_reads, s_failed_reads, s_cdc_partial, s_cdc_len, s_mic_power, s_mic_gate, s_gate_opens, s_gate_closed_ms);
             puts("K"); fflush(stdout);
         }
         else if (c == 'p') {   /* 描述符：usb_link.c 里的真实字节 */

@@ -57,4 +57,4 @@ npm run check:host && npm run test:host && npm run build:host
 
 - **没有接过实物**：USB 枚举、WebHID 打开设备、报告 3 真实收发、Web Serial 打开 CDC、手感都没验证。
 - 接管时只移动页面里的圆点，不控制系统光标。网页做不到跨应用常驻或移动系统光标，这需要原生 Mac 程序。
-- 本固件档没有音频和触觉，页面显示“暂不可用”。
+- 本固件档没有触觉，页面显示“暂不可用”。录音走系统麦克风（UAC），不经过这个页面；麦克风自检和提示音用 `e24ctl.py mic`、`e24ctl.py tone`。

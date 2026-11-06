@@ -126,6 +126,7 @@ test('遥测解析：只收完整的 imu 行，日志和断行不混入', () => 
   const ok = '{"v":1,"type":"imu","t":12345,"dt":0.0050,"g":[0.12,-0.40,3.10],"a":[0.010,0.020,0.998],"h":3.05,"vv":-0.10,"dx":1,"dy":0,"bias":[1.20,-0.80,0.50],"cal":2,"still":0}';
   assert.equal(parseLine(ok + '\r').kind, 'imu');
   assert.equal(parseLine('I (123) e24: 陀螺仪已校准').kind, 'log');
+  assert.equal(parseLine('\x1b[0;32mI (77869) e24: 遥测 开\x1b[0m\r').text, 'I (77869) e24: 遥测 开');
   assert.equal(parseLine('{"v":1,"type":"imu","t":1I (123) e24: 日志插进来').kind, 'drop');
   assert.equal(parseLine('{"v":1,"type":"imu","t":1,"g":[1,2],"a":[0,0,1],"h":0,"vv":0}').kind, 'drop');
   assert.equal(parseLine('{"v":2,"type":"imu"}').kind, 'drop');

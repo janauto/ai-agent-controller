@@ -1,4 +1,5 @@
 #include "devcfg.h"
+#include "audio_dsp.h"
 #include "protocol.h"
 #include <string.h>
 
@@ -13,6 +14,8 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
     *apply = false;
     *download_after = false;
     uint8_t code = AK_DCFG_OK;
+    uint8_t audio[16];
+    bool audio_reply = false;
     uint8_t op = in && len > 1 ? in[1] : 0;
     uint32_t tx = in && len == 32 ? get32(in + 8) : 0;
     const uint8_t *pl = in ? in + 12 : NULL;
@@ -54,6 +57,21 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
         if (memcmp(pl, "DFU!", 4) || !zero(pl + 4, 12)) { code = AK_DCFG_VALUE; break; }
         *download_after = io.download != NULL;
         break;
+    case AK_DCFG_AUDIO_STATUS:
+    case AK_DCFG_MIC_TEST:
+    case AK_DCFG_SPK_TONE: {
+        uint32_t hz = 0, ms = 0, atten = 0;
+        if (op == AK_DCFG_SPK_TONE) {
+            hz = (uint32_t)pl[4] | (uint32_t)pl[5] << 8;
+            ms = (uint32_t)pl[6] | (uint32_t)pl[7] << 8;
+            atten = pl[8];
+            if (memcmp(pl, "SPK!", 4) || !zero(pl + 9, 7) || !ak_tone_params_ok(hz, ms, atten)) { code = AK_DCFG_VALUE; break; }
+        } else if (!zero(pl, 16)) { code = AK_DCFG_VALUE; break; }
+        if (!io.audio) { code = AK_DCFG_UNAVAILABLE; break; }
+        code = io.audio(io.ctx, op, hz, ms, atten, audio);
+        audio_reply = true;
+        break;
+    }
     default:
         code = AK_DCFG_FRAME;
         break;
@@ -66,7 +84,8 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
     out[3] = state;
     put32(out + 4, session);
     put32(out + 8, tx);
-    ak_pointer_cfg_encode(cfg, out + 12);
+    if (audio_reply) memcpy(out + 12, audio, 16);
+    else ak_pointer_cfg_encode(cfg, out + 12);
     out[28] = telemetry_on ? 1 : 0;
     uint16_t crc = ak_crc16(out, 30);
     out[30] = (uint8_t)crc;

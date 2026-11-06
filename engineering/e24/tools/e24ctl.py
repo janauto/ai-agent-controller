@@ -32,12 +32,15 @@ from typing import Callable, List, Optional, Tuple
 VID, PID = 0xCAFE, 0x4031
 REPORT_MOUSE, REPORT_STATE, REPORT_CFG = 1, 2, 3
 OP_GET, OP_SET, OP_SAVE, OP_CAL, OP_TEL, OP_DFU, OP_DEFAULTS = 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16
+OP_AUDIO, OP_MIC_TEST, OP_TONE = 0x17, 0x18, 0x19
 OP_NAMES = {OP_GET: "读参数", OP_SET: "写参数", OP_SAVE: "保存", OP_CAL: "校准", OP_TEL: "遥测开关",
-            OP_DFU: "进下载模式", OP_DEFAULTS: "恢复默认"}
-RESULT_TEXT = {0: "成功", 1: "帧格式错误", 2: "session 不符", 3: "参数超出范围", 4: "保存失败（NVS）"}
+            OP_DFU: "进下载模式", OP_DEFAULTS: "恢复默认", OP_AUDIO: "读音频状态", OP_MIC_TEST: "麦克风自检",
+            OP_TONE: "提示音"}
+RESULT_TEXT = {0: "成功", 1: "帧格式错误", 2: "session 不符", 3: "参数超出范围", 4: "保存失败（NVS）",
+               5: "音频忙（录音、自检或播放中）", 6: "音频不可用"}
 PTR_STATE = {0: "未校准", 1: "校准中", 2: "可用"}
 OWNER = {0: "普通鼠标（POINTER）", 1: "上位机接管（HOST）"}
-FAULTS = {1: "IMU", 2: "音频（本档未实现）", 4: "触觉（本档未实现）"}
+FAULTS = {1: "IMU", 2: "音频", 4: "触觉（本档未实现）"}
 # 绝不能用 1200：固件把 1200 bps 的串口设置当作“重启进 ROM 下载模式”（usb_link.c on_line_coding）
 CDC_BAUD = 115200
 assert CDC_BAUD != 1200
@@ -96,9 +99,39 @@ def parse_reply(b: bytes) -> dict:
         raise E24Error("配置回复格式不对")
     if not crc_ok(b):
         raise E24Error("配置回复 CRC 错误")
-    return {"op": b[1] & 0x7F, "code": b[2], "state": b[3], "session": int.from_bytes(b[4:8], "little"),
-            "tx": int.from_bytes(b[8:12], "little"), "cfg": decode_cfg(b[12:28]), "raw_cfg": bytes(b[12:28]),
+    op = b[1] & 0x7F
+    audio = op in (OP_AUDIO, OP_MIC_TEST, OP_TONE)
+    return {"op": op, "code": b[2], "state": b[3], "session": int.from_bytes(b[4:8], "little"),
+            "tx": int.from_bytes(b[8:12], "little"), "cfg": None if audio else decode_cfg(b[12:28]),
+            "audio": decode_audio(b[12:28]) if audio else None, "raw_cfg": bytes(b[12:28]),
             "telemetry": bool(b[28] & 1)}
+
+
+def decode_audio(b: bytes) -> dict:
+    """16 字节音频状态，格式见 devcfg.h。"""
+    f = b[0]
+    return {"clock": bool(f & 1), "gate": bool(f & 2), "testing": bool(f & 4), "test_valid": bool(f & 8),
+            "tone": bool(f & 16), "amp": bool(f & 32), "streaming": bool(f & 64), "failed": bool(f & 128),
+            "left_pct": b[1], "right_pct": b[2],
+            "rms_db": int.from_bytes(b[4:6], "little", signed=True) / 100,
+            "peak_db": int.from_bytes(b[6:8], "little", signed=True) / 100,
+            "frames": int.from_bytes(b[8:12], "little"), "rx_errors": int.from_bytes(b[12:14], "little"),
+            "uac_overflow": int.from_bytes(b[14:16], "little")}
+
+
+def encode_tone(hz: int, ms: int, atten_db: int) -> bytes:
+    return b"SPK!" + hz.to_bytes(2, "little") + ms.to_bytes(2, "little") + bytes([atten_db]) + bytes(7)
+
+
+def fmt_audio(a: dict) -> str:
+    on = [t for k, t in (("clock", "时钟运行"), ("gate", "闸门打开"), ("testing", "自检中"), ("tone", "播放中"),
+                         ("amp", "功放开"), ("streaming", "主机在收流"), ("failed", "故障")) if a[k]]
+    lines = ["状态 " + ("、".join(on) if on else "空闲（时钟停、功放关）")]
+    if a["test_valid"]:
+        lines.append(f"自检 {a['frames']} 帧  RMS {a['rms_db']:.1f} dBFS  峰值 {a['peak_db']:.1f} dBFS  "
+                     f"左槽非零 {a['left_pct']}%  右槽非零 {a['right_pct']}%")
+    lines.append(f"I2S 读错误 {a['rx_errors']}  UAC 溢出 {a['uac_overflow']}")
+    return "\n".join(lines)
 
 
 # 参数：(键, 中文名, 单位)
@@ -731,6 +764,12 @@ def main(argv: Optional[List[str]] = None) -> int:
     p = sub.add_parser("still", help="静置漂移检查")
     p.add_argument("-s", "--seconds", type=float, default=10.0)
     sub.add_parser("dfu", help="重启进 ROM 下载模式（未实测）")
+    sub.add_parser("audio", help="读音频状态")
+    sub.add_parser("mic", help="麦克风电平自检约 1 秒：只回统计值，不传波形")
+    p = sub.add_parser("tone", help="播一次提示音（会出声；扬声器未冻结，音量上限 -30 dB）")
+    p.add_argument("--hz", type=int, default=1000)
+    p.add_argument("--ms", type=int, default=200)
+    p.add_argument("--atten", type=int, default=40, help="比满幅低多少 dB，30 到 80")
     a = ap.parse_args(argv)
 
     if a.cmd == "list":
@@ -783,6 +822,22 @@ def main(argv: Optional[List[str]] = None) -> int:
         elif a.cmd == "tel":
             dev.telemetry(a.state == "on")
             print(f"遥测已{'开' if a.state == 'on' else '关'}")
+        elif a.cmd == "audio":
+            print(fmt_audio(dev.ok(OP_AUDIO)["audio"]))
+        elif a.cmd == "mic":
+            dev.ok(OP_MIC_TEST)
+            for _ in range(40):
+                time.sleep(0.05)
+                st = dev.ok(OP_AUDIO)["audio"]
+                if not st["testing"]:
+                    break
+            print(fmt_audio(st))
+            if st["test_valid"] and st["left_pct"] == 0:
+                print("左槽全零：查 U3 焊接、BCLK/WS、MIC_DOUT")
+            elif st["test_valid"] and st["right_pct"] > 50:
+                print("右槽也有数据：槽位或 SELECT 不对")
+        elif a.cmd == "tone":
+            print(fmt_audio(dev.ok(OP_TONE, encode_tone(a.hz, a.ms, a.atten))["audio"]))
         elif a.cmd == "dfu":
             if not Console().confirm("设备会重启进 ROM 下载模式（这段固件代码还没实测）。继续？"):
                 return 1

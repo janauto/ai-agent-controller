@@ -7,7 +7,7 @@ import { runWizard, WIZARD_STEPS } from './wizard.js';
 import { SimDevice } from './sim.js';
 
 const $ = (s) => document.querySelector(s);
-const FAULTS = [[1, 'IMU 故障'], [2, '音频：本固件档暂不可用'], [4, '触觉：本固件档暂不可用']];
+const FAULTS = [[1, 'IMU 故障'], [2, '音频故障'], [4, '触觉：本固件档暂不可用']];
 const SLIDERS = [
   ['sens', '灵敏度（每度计数）', 1, 120, 0.5, 1], ['accel', '加速倍率', 1, 4, 0.05, 2],
   ['accelLo', '加速起点 °/s', 0, 120, 1, 0], ['accelHi', '加速满点 °/s', 60, 510, 2, 0],

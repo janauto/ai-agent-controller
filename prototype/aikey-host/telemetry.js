@@ -6,7 +6,7 @@ const MAX_LINE = 2048;
 const nums = (v) => Array.isArray(v) && v.length === 3 && v.every(Number.isFinite);
 
 export function parseLine(raw) {
-  const line = raw.replace(/\r$/, '');
+  const line = raw.replace(/\r$/, '').replace(/\x1b\[[0-9;]*m/g, ''); // ESP_LOG 的颜色码
   if (!line) return { kind: 'empty' };
   if (line[0] !== '{') return { kind: 'log', text: line };
   let d;

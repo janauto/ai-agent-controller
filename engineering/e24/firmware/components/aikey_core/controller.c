@@ -38,6 +38,11 @@ void ak_init(ak_controller *c,uint32_t session,uint8_t boot_buttons,uint32_t now
 bool ak_pointer_allowed(const ak_controller *c) {
     return c->owner==AK_POINTER && !c->recording && !c->drawing;
 }
+bool ak_mic_permitted(const ak_controller *c) {
+    return c->recording && c->mic_power && c->mic_ready && c->owner==AK_HOST && c->host_connected &&
+           (c->raw & c->buttons & (uint8_t)~c->blocked & AK_VOICE);
+}
+void ak_mic_abort(ak_controller *c,uint32_t now_ms) { c->now_ms=now_ms; stop_mic(c); }
 void ak_poll(ak_controller *c,uint8_t raw_buttons,uint32_t now_ms) {
     c->now_ms=now_ms;raw_buttons &= AK_ALL;
     if(c->host_connected && elapsed(now_ms,c->lease_ms)>=AK_HOST_LEASE_MS) {

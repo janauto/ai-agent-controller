@@ -7,11 +7,13 @@
  * POINTER 归属：位移走标准鼠标（报告 1，int8，超出部分留到下一帧，不丢）
  * HOST 归属：位移走 0x81 运动报告（报告 2，int16），电脑端自己移光标，不再平滑
  *
- * 本档未实现：音频（录音/播放）、触觉、充电器配置。对应命令按故障位明确拒绝，不假装成功。 */
+ * 音频见 audio_svc.c：主循环只把隐私闸门结果交给它。
+ * 本档未实现：触觉、充电器配置。对应命令按故障位明确拒绝，不假装成功。 */
 #include <inttypes.h>
 #include <stdio.h>
 #include <string.h>
 #include "app.h"
+#include "audio_svc.h"
 #include "bsp_e24.h"
 #include "bsp_i2c.h"
 #include "controller.h"
@@ -69,6 +71,11 @@ static void cfg_calibrate(void *ctx)
     ESP_LOGI(TAG, "开始陀螺仪校准：请静置约 1.2 s");
 }
 static void cfg_telemetry(void *ctx, bool on) { (void)ctx; s_telemetry = on; ESP_LOGI(TAG, "遥测 %s", on ? "开" : "关"); }
+static uint8_t cfg_audio(void *ctx, uint8_t op, uint32_t hz, uint32_t ms, uint32_t atten, uint8_t status[16])
+{
+    (void)ctx;
+    return audio_svc_config(op, hz, ms, atten, status);
+}
 static void cfg_download(void *ctx) { (void)ctx; ESP_LOGW(TAG, "重启进下载模式"); vTaskDelay(pdMS_TO_TICKS(50)); usb_link_reboot_to_download(); }
 
 /* ---------- IMU 任务 ---------- */
@@ -141,7 +148,7 @@ void app_link(void)
     ak_pointer_init(&s_ptr, &pcfg);
 
     ak_init(&s_ctrl, esp_random() | 1u, bsp_keys_raw(), now_ms(), on_event, NULL);
-    s_ctrl.hardware_faults = FAULT_AUDIO | FAULT_HAPTIC;   /* 本档未实现，录音/振动命令将返回 INVALID */
+    s_ctrl.hardware_faults = FAULT_HAPTIC;   /* 本档未实现，振动命令将返回 INVALID */
 
     /* I2C 三件套识别：只探测地址，不写寄存器（BQ25180 保持上电默认，不改充电参数） */
     if (bsp_i2c_init() == ESP_OK) {
@@ -163,7 +170,13 @@ void app_link(void)
         ESP_LOGE(TAG, "IMU 不可用：保留按键与点击，停用指向");
     }
 
-    ak_devcfg_io io = {NULL, cfg_save, cfg_calibrate, cfg_telemetry, cfg_download};
+    esp_err_t audio = audio_svc_init();
+    if (audio != ESP_OK) {
+        s_ctrl.hardware_faults |= FAULT_AUDIO;
+        ESP_LOGE(TAG, "音频初始化失败 %s：录音和提示音不可用", esp_err_to_name(audio));
+    }
+
+    ak_devcfg_io io = {NULL, cfg_save, cfg_calibrate, cfg_telemetry, cfg_download, audio == ESP_OK ? cfg_audio : NULL};
     uint8_t reply[32], pending[AK_WIRE_SIZE];
     bool reply_pending = false, pending_valid = false, download_after = false;
     uint8_t last_hid = 0xff, last_buttons = s_ctrl.buttons;
@@ -201,6 +214,17 @@ void app_link(void)
             ak_result r = ak_command(&s_ctrl, cmd.session, cmd.sequence, cmd.command, cmd.value, t);
             if (cmd.command == AK_RECENTER && r == AK_OK) {
                 xSemaphoreTake(s_lock, portMAX_DELAY); ak_pointer_recenter(&s_ptr); s_acc_x = s_acc_y = 0; xSemaphoreGive(s_lock);
+            }
+        }
+
+        /* 隐私闸门：控制核心已在本轮处理完松键/租约/断连，结果立即生效 */
+        if (audio == ESP_OK) {
+            audio_svc_set_mic(s_ctrl.mic_power, ak_mic_permitted(&s_ctrl));
+            bool capture_failed = false;
+            if (audio_svc_take_abort(&capture_failed)) {
+                ak_mic_abort(&s_ctrl, t);
+                audio_svc_set_mic(false, false);
+                if (capture_failed) { s_ctrl.hardware_faults |= FAULT_AUDIO; ak_fault(&s_ctrl, 3, t); }
             }
         }
 
