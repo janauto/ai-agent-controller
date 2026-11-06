@@ -84,6 +84,34 @@ python3 tools/e24ctl.py watch --csv /tmp/e24.csv
 
 改了原理图后：在 EDA 重新导出网表，运行 `python3 -I tools/check_board_vs_netlist.py <新网表.json>`；不一致先改 `spec/board.json`，再运行 `python3 -I tools/gen_board.py`。
 
+## 音频（联调档）
+
+| 项目 | 实现 |
+|---|---|
+| I²S | 一个控制器全双工，32 kHz，32 bit 立体声，BCLK 2.048 MHz；没有录音、自检、播放时停时钟、关功放 |
+| 麦克风 | ICS-43434 左槽，24 bit，63 阶 FIR 抽取到 16 kHz，+12 dB 起点增益，走 UAC2（`Held-key microphone`） |
+| 隐私闸门 | 按住 V、HOST 归属、主机发 RECORD=1、麦克风稳定 50 ms，四项同时成立才放行；否则主机收到的是零。麦克风 VDD 直连 3V3，这是软件隐私，不是物理断电 |
+| 扬声器 | 只做设备提示音，不是 USB 声卡。规格 AUD 03 要求参数冻结前禁用有声播放，所以默认不响：每次要带 `SPK!` 口令，音量上限 -30 dB，5 ms 渐变，录音时抢占 |
+
+```bash
+python3 tools/e24ctl.py audio
+```
+```bash
+python3 tools/e24ctl.py mic
+```
+```bash
+python3 tools/e24ctl.py record -s 15
+```
+```bash
+python3 tools/e24ctl.py tone --hz 1000 --ms 200 --atten 40
+```
+
+- `mic` 跑约 1 秒，只回电平统计，不传波形。左槽约 99%、右槽 0% 才对。
+- `record` 只是接管指针并在按住 V 时请求录音，音频要用系统录音软件从 `Held-key microphone` 采。
+- `tone` 会真的出声，接扬声器前先确认负载。
+
+联调档更新固件不用按键：`e24ctl.py dfu` 约 1 秒切到 JTAG 口，再用 esptool 写。`--after hard_reset` 这一步实测可能不生效（esptool 之后提示 `Stub is already running`），端口停在 JTAG 时再执行一次复位或拔插 USB。
+
 ## M1 上板点亮清单（R7 首板）
 
 点亮程序只用 GPIO：不访问 I²C（避免触发 BQ25180 看门狗）、不开 I²S、不开 USB 设备栈和无线。

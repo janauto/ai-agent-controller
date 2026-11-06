@@ -438,6 +438,12 @@ def test_audio_status_decode():
     assert "RMS -55.9" in T.fmt_audio(a)
 
 
+def test_command_frame():
+    b = T.build_command(T.CMD_RECORD, 0x11223344, 7, 1)
+    assert len(b) == 32 and b[0] == 1 and b[1] == 5 and b[4:8] == bytes([0x44, 0x33, 0x22, 0x11])
+    assert b[8] == 7 and b[16] == 1 and T.crc_ok(b) and not any(b[12:16]) and not any(b[17:30])
+
+
 def test_tone_payload():
     b = T.encode_tone(1000, 200, 40)
     assert len(b) == 16 and b[:4] == b"SPK!" and b[4:9] == bytes([0xE8, 3, 0xC8, 0, 40]) and not any(b[9:])

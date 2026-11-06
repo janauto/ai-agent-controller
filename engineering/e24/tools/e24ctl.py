@@ -119,6 +119,21 @@ def decode_audio(b: bytes) -> dict:
             "uac_overflow": int.from_bytes(b[14:16], "little")}
 
 
+CMD_HELLO, CMD_CLAIM, CMD_KEEPALIVE, CMD_RELEASE, CMD_RECORD = 1, 2, 3, 4, 5
+KEY_V = 4
+FLAG_MIC_POWER, FLAG_MIC_READY = 2, 4
+
+
+def build_command(command: int, session: int, seq: int, value: int = 0) -> bytes:
+    """报告 2 控制帧（协议 v1），不含报告号。"""
+    b = bytearray(32)
+    b[0], b[1] = 1, command
+    b[4:8] = session.to_bytes(4, "little")
+    b[8:12] = seq.to_bytes(4, "little")
+    b[16] = value
+    return _seal(b)
+
+
 def encode_tone(hz: int, ms: int, atten_db: int) -> bytes:
     return b"SPK!" + hz.to_bytes(2, "little") + ms.to_bytes(2, "little") + bytes([atten_db]) + bytes(7)
 
@@ -649,6 +664,53 @@ def tune_step(dev: E24, cfg: dict, key: str) -> Tuple[dict, str]:
     return cfg, ""
 
 
+def run_record(dev: E24, seconds: float, on_tick: Callable[[str], None] = print) -> dict:
+    """接管指针，按住 V 时请求录音，到时交还。录音文件由调用方另外开 ffmpeg 采。
+    只有实体 V 键按住才可能开闸，这里绕不过去。"""
+    st = dev.wait_state()
+    session, seq = st["session"], 1
+
+    def send(cmd: int, value: int = 0) -> None:
+        nonlocal seq
+        dev.tr.write(bytes([REPORT_STATE]) + build_command(cmd, session, seq, value))
+        seq += 1
+
+    t0 = time.monotonic()
+    log = {"v_down": [], "ready": [], "off": []}
+    try:
+        send(CMD_HELLO)
+        time.sleep(0.05)
+        send(CMD_CLAIM)
+        last_keep, want, ready = time.monotonic(), False, False
+        while time.monotonic() - t0 < seconds:
+            now = time.monotonic()
+            if now - last_keep >= 0.2:
+                send(CMD_KEEPALIVE)
+                last_keep = now
+            data = dev.tr.read(20)
+            r = parse_state(data[1:]) if data and data[0] == REPORT_STATE else None
+            if not r or r["session"] != session:
+                continue
+            v = bool(r["buttons"] & KEY_V)
+            if v and not want:
+                want = True
+                log["v_down"].append(now - t0)
+                on_tick(f"{now - t0:.2f} s  V 按下，请求录音")
+                send(CMD_RECORD, 1)
+            elif not v and want:
+                want = False
+                log["off"].append(now - t0)
+                on_tick(f"{now - t0:.2f} s  V 松开")
+            is_ready = bool(r["flags"] & FLAG_MIC_READY)
+            if is_ready and not ready:
+                log["ready"].append(now - t0)
+                on_tick(f"{now - t0:.2f} s  闸门打开")
+            ready = is_ready
+    finally:
+        send(CMD_RELEASE)
+    return log
+
+
 def run_tune(dev: E24) -> None:
     import termios
     import tty
@@ -766,6 +828,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     sub.add_parser("dfu", help="重启进 ROM 下载模式（未实测）")
     sub.add_parser("audio", help="读音频状态")
     sub.add_parser("mic", help="麦克风电平自检约 1 秒：只回统计值，不传波形")
+    p = sub.add_parser("record", help="接管指针若干秒：按住 V 时才录音（配合系统录音软件）")
+    p.add_argument("-s", "--seconds", type=float, default=15)
     p = sub.add_parser("tone", help="播一次提示音（会出声；扬声器未冻结，音量上限 -30 dB）")
     p.add_argument("--hz", type=int, default=1000)
     p.add_argument("--ms", type=int, default=200)
@@ -836,6 +900,10 @@ def main(argv: Optional[List[str]] = None) -> int:
                 print("左槽全零：查 U3 焊接、BCLK/WS、MIC_DOUT")
             elif st["test_valid"] and st["right_pct"] > 50:
                 print("右槽也有数据：槽位或 SELECT 不对")
+        elif a.cmd == "record":
+            print(f"接管 {a.seconds:.0f} 秒，按住 V 说话，松开就停。这段时间系统光标不动。")
+            r = run_record(dev, a.seconds)
+            print(f"按下 {len(r['v_down'])} 次，闸门打开 {len(r['ready'])} 次")
         elif a.cmd == "tone":
             print(fmt_audio(dev.ok(OP_TONE, encode_tone(a.hz, a.ms, a.atten))["audio"]))
         elif a.cmd == "dfu":
