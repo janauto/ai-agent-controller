@@ -23,7 +23,7 @@
       "name": "反例：网表改名应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/e24-host-46v5zyo1/bad.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nFAIL\n  AMP_EN: GPIO16 网表是 AMP_EN_X，board.json 写 AMP_EN\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/e24-host-t0opww96/bad.json\nU1 ESP32-S3-WROOM-1-N8R8：17 个 IO 有网络，board.json 登记 17 个\nFAIL\n  AMP_EN: GPIO16 网表是 AMP_EN_X，board.json 写 AMP_EN\n"
     },
     {
       "name": "编译 protocol_test",
@@ -83,7 +83,7 @@
       "name": "运行 e24ctl_test（调参工具 × 固件 C 代码）",
       "status": "PASS",
       "exit": 0,
-      "log": "PASS test_assignments\nPASS test_cdc_baud_guard\nPASS test_cdc_parsing\nPASS test_derive_axes_errors\nPASS test_errors_and_ops\nPASS test_frames_and_defaults\nPASS test_roundtrip_boundaries\nPASS test_tune_on_real_tty\nPASS test_tune_steps\nPASS test_validity_matches_firmware\nPASS test_wizard_all_mountings\nPASS test_wizard_shaking_retries\nPASS test_wizard_wrong_motion_reported\n13 项通过\n"
+      "log": "PASS test_assignments\nPASS test_cdc_baud_guard\nPASS test_cdc_parsing\nPASS test_derive_axes_errors\nPASS test_errors_and_ops\nPASS test_frames_and_defaults\nPASS test_restore_defaults_keeps_axes\nPASS test_roundtrip_boundaries\nPASS test_tune_on_real_tty\nPASS test_tune_steps\nPASS test_validity_matches_firmware\nPASS test_wizard_all_mountings\nPASS test_wizard_shaking_retries\nPASS test_wizard_wrong_motion_reported\n14 项通过\n"
     },
     {
       "name": "e24ctl list（hidapi 可加载）",

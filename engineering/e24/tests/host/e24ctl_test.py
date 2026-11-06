@@ -380,6 +380,21 @@ def test_tune_on_real_tty():
     sh.close()
 
 
+def test_restore_defaults_keeps_axes():
+    """向导结果不能被恢复默认清掉，校准也不能丢（经真实 C 代码）。"""
+    sh, d = new_dev()
+    c = d.set_cfg(dict(d.get()["cfg"], sens=60, tau=10, invert_x=True, axis_src=[1, 2, 0], axis_neg=5))["cfg"]
+    assert sh.cmd("feed 0.3 -0.2 0.1 0 1 0 260").split()[3] == "2"
+    c2, msg = T.tune_step(d, c, "r")
+    assert "保留" in msg
+    assert (c2["axis_src"], c2["axis_neg"]) == ([1, 2, 0], 5)
+    assert c2["sens"] == 28.0 and c2["tau"] == 40.0 and c2["invert_x"] is False
+    assert d.get()["state"] == 2, "恢复手感不该触发重新校准"
+    assert d.ok(T.OP_DEFAULTS)["cfg"]["axis_src"] == [0, 1, 2]    # 固件 0x16 的行为，--axes 才用
+    assert T.DEFAULTS["axis_src"] == [0, 1, 2], "不能改到默认表"
+    sh.close()
+
+
 def test_assignments():
     c = dict(T.DEFAULTS)
     n = T.apply_assignments(c, ["sens=32", "gravity=off", "axes=-y,+z,-x", "freeze=80"])

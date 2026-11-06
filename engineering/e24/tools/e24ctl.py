@@ -205,6 +205,11 @@ def apply_assignments(c: dict, items: List[str]) -> dict:
     return c
 
 
+def defaults_keeping_axes(c: dict) -> dict:
+    """默认手感参数 + 当前轴映射。固件 0x16 会连轴映射一起重置，轴向向导的结果就丢了，还要重新校准。"""
+    return dict(DEFAULTS, axis_src=list(c["axis_src"]), axis_neg=c["axis_neg"])
+
+
 def fmt_cfg(c: dict) -> str:
     rows = []
     for k, name, unit in PARAMS:
@@ -581,7 +586,7 @@ TUNE_KEYS = [
     ("{", "}", "freeze", "点击冻结", lambda v, d: v + 10 * d),
 ]
 TUNE_HELP = ("按键：[ ] 灵敏度  - = 加速倍率  , . 死区  ; ' 平滑τ  9 0 平滑截止  { } 点击冻结\n"
-             "      x 左右反转  y 上下反转  g 重力补偿  c 重新校准  r 恢复默认  s 保存  h 帮助  q 退出")
+             "      x 左右反转  y 上下反转  g 重力补偿  c 重新校准  r 恢复默认（保留轴向）  s 保存  h 帮助  q 退出")
 
 
 def tune_step(dev: E24, cfg: dict, key: str) -> Tuple[dict, str]:
@@ -605,7 +610,7 @@ def tune_step(dev: E24, cfg: dict, key: str) -> Tuple[dict, str]:
         dev.ok(OP_CAL)
         return cfg, "开始校准：请静置约 1.2 秒"
     if key == "r":
-        return dev.ok(OP_DEFAULTS)["cfg"], "已恢复默认（未保存）"
+        return dev.set_cfg(defaults_keeping_axes(cfg))["cfg"], "已恢复默认手感，轴向保留（未保存）"
     if key == "s":
         return dev.ok(OP_SAVE)["cfg"], "已保存到设备（断电保留）"
     return cfg, ""
@@ -712,7 +717,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     p = sub.add_parser("set", help="写参数（立即生效，不保存），如 set sens=32 deadzone=0.5 axes=-y,+x,+z")
     p.add_argument("items", nargs="+")
     sub.add_parser("save", help="把当前参数保存到设备（断电保留）")
-    sub.add_parser("defaults", help="恢复默认参数（不保存）")
+    p = sub.add_parser("defaults", help="恢复默认手感参数，保留轴映射（不保存）")
+    p.add_argument("--axes", action="store_true", help="连轴映射一起恢复（要重新跑向导或校准）")
     sub.add_parser("cal", help="重新校准零偏（静置约 1.2 秒）")
     p = sub.add_parser("tel", help="开关 CDC 遥测")
     p.add_argument("state", choices=["on", "off"])
@@ -767,8 +773,9 @@ def main(argv: Optional[List[str]] = None) -> int:
             dev.ok(OP_SAVE)
             print("已保存。")
         elif a.cmd == "defaults":
-            print(fmt_cfg(dev.ok(OP_DEFAULTS)["cfg"]))
-            print("已恢复默认，未保存。")
+            r = dev.ok(OP_DEFAULTS) if a.axes else dev.set_cfg(defaults_keeping_axes(dev.get()["cfg"]))
+            print(fmt_cfg(r["cfg"]))
+            print("已恢复默认，轴映射也已重置，未保存；请静置 1.2 秒。" if a.axes else "已恢复默认手感，轴映射保留，未保存。")
         elif a.cmd == "cal":
             dev.ok(OP_CAL)
             print("校准中，请静置……")

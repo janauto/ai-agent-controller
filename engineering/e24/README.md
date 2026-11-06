@@ -75,6 +75,7 @@ python3 tools/e24ctl.py watch --csv /tmp/e24.csv
 其他命令：`list`、`get`、`set sens=32 deadzone=0.5`、`save`、`defaults`、`cal`、`tel on|off`、`dfu`。
 
 - `set` 和 `tune` 的改动立即生效但不落盘，`save` 才写入设备。
+- `defaults` 和 `tune` 的 `r` 只恢复手感参数，保留轴映射；连轴向一起恢复用 `defaults --axes`。
 - 打不开设备时，到“系统设置 → 隐私与安全性 → 输入监控”给终端打勾，再重开终端。
 - 串口不要手动设成 1200 bps：固件会把它当作重启进下载模式的信号。
 
