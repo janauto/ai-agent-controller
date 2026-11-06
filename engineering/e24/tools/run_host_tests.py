@@ -47,6 +47,16 @@ with tempfile.TemporaryDirectory(prefix="e24-host-") as tmp:
         if exe.exists():
             step(f"运行 {test}", [str(exe)])
 
+    # 调参小工具：对端是固件同一份 C 代码
+    shim = Path(tmp) / "devcfg_shim"
+    step("编译 devcfg_shim", ["cc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-pedantic", "-g",
+                              "-fsanitize=address,undefined", f"-I{CORE / 'include'}",
+                              *[str(CORE / s) for s in ("devcfg.c", "pointer.c", "protocol.c", "controller.c")],
+                              str(ROOT / "tests/host/devcfg_shim.c"), "-lm", "-o", str(shim)])
+    if shim.exists():
+        step("运行 e24ctl_test（调参工具 × 固件 C 代码）", py + [str(ROOT / "tests/host/e24ctl_test.py"), str(shim)])
+    step("e24ctl list（hidapi 可加载）", [sys.executable, str(ROOT / "tools/e24ctl.py"), "list"])
+
 out = ROOT / "reports"
 out.mkdir(exist_ok=True)
 (out / "host-tests.json").write_text(json.dumps(

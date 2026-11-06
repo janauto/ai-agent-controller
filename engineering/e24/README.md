@@ -24,6 +24,7 @@ ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf
 | `tools/check_board_vs_netlist.py` | board.json 与 EDA 网表比对；可传新导出的网表 |
 | `tools/check_partitions.py` | 分区表检查 |
 | `tools/run_host_tests.py` | 电脑端全部检查 + 协议/控制核心单元测试 |
+| `tools/e24ctl.py` | 调参小工具：读写指向参数、校准、轴向向导、单键调手感、遥测与静置漂移检查 |
 | `tools/idf.sh` | 构建/烧录包装：锁定 v5.2.3，构建目录放 `~/.cache/ai-key-e24/build`（不进 iCloud） |
 | `firmware/components/bsp_e24/` | L1 BSP：安全初始态、按键/VBUS 读取、容量校验 |
 | `firmware/components/aikey_core/` | 控制核心与协议（REV A 原样）+ 陀螺仪指向 `pointer.c` + 配置通道 `devcfg.c`（纯 C） |
@@ -46,6 +47,36 @@ tools/idf.sh build
 ```bash
 tools/idf.sh -p /dev/cu.usbmodem* flash monitor
 ```
+
+## 调参小工具（联调档）
+
+不需要上位机网页，也不抢系统鼠标，光标可以边调边动。依赖 Homebrew 的 hidapi 和 pyserial，本机都已具备。不要加 `-I`，否则找不到用户目录里的 pyserial。
+
+```bash
+python3 tools/e24ctl.py info
+```
+
+```bash
+python3 tools/e24ctl.py wizard
+```
+
+```bash
+python3 tools/e24ctl.py tune
+```
+
+```bash
+python3 tools/e24ctl.py still -s 10
+```
+
+```bash
+python3 tools/e24ctl.py watch --csv /tmp/e24.csv
+```
+
+其他命令：`list`、`get`、`set sens=32 deadzone=0.5`、`save`、`defaults`、`cal`、`tel on|off`、`dfu`。
+
+- `set` 和 `tune` 的改动立即生效但不落盘，`save` 才写入设备。
+- 打不开设备时，到“系统设置 → 隐私与安全性 → 输入监控”给终端打勾，再重开终端。
+- 串口不要手动设成 1200 bps：固件会把它当作重启进下载模式的信号。
 
 改了原理图后：在 EDA 重新导出网表，运行 `python3 -I tools/check_board_vs_netlist.py <新网表.json>`；不一致先改 `spec/board.json`，再运行 `python3 -I tools/gen_board.py`。
 
