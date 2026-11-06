@@ -329,6 +329,7 @@ let hid = null;
 const linkStatus = $('#linkStatus'), linkBadge = $('#linkBadge'), ownerBadge = $('#ownerBadge');
 $('#useSim').onclick = async () => { if (hid) { await hid.close(); hid = null; } simOn = true; setLink('sim'); };
 $('#useHid').onclick = async () => {
+  if (window.__ISLAND_HOSTED) { linkStatus.textContent = '在线版运行在受限框架里，浏览器不允许直连 USB 设备。接实物请在本机双击 prototype/启动灵动岛POC.command，用 Chrome 打开。'; return; }
   if (!HidLink.supported()) { linkStatus.textContent = '当前浏览器不支持 WebHID。请用桌面版 Chrome 或 Edge，通过 http://127.0.0.1 打开本页。'; return; }
   try {
     hid = new HidLink({
