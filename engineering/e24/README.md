@@ -90,7 +90,7 @@ python3 tools/e24ctl.py watch --csv /tmp/e24.csv
 
 1. **断电量线**：U1 第 8 脚（GPIO15）→ U10 RESET / R19；第 9 脚（GPIO16）→ R20 → U4 SD_MODE。确认首板和原理图一致。
 2. **只接 USB、不接电池**。电池参数没批准前，BQ25180 保持上电默认值。
-3. 烧录：`tools/idf.sh -p <端口> flash monitor`。空片上电会直接进 ROM 下载；如果端口没出现，按住 SW6（BOOT）点一下 SW7（复位）。
+3. 烧录：`tools/idf.sh -p <端口> flash monitor`。空片上电不会停在 ROM 下载：ROM 找不到程序，串口满屏 `invalid header: 0xffffffff`，约每 2.75 秒看门狗复位（`rst:0x7`）并重新枚举一次，这是正常现象，esptool 能直接连上烧录。如果端口没出现，按住 SW6（BOOT）点一下 SW7（复位）。
 4. 期望日志：
    - `Flash 8192 KB，PSRAM 8192 KB -> PASS`
    - `运行分区 ota_0 @0x20000`
