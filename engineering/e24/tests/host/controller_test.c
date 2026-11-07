@@ -119,6 +119,44 @@ int main(void) {
     assert(cmd(&c,3,AK_RECORD,1)==AK_INVALID);assert(!c.mic_power);
     ak_disconnect(&c,++now);assert(c.hardware_faults==2);
     puts("PASS latched capture fault blocks recording after reconnect");
+    /* 隐私闸门：四项缺一不可，每条关闭路径都在同一次轮询内生效 */
+    init(&c,456,0,0);
+    assert(!ak_mic_permitted(&c));
+    cmd(&c,1,AK_HELLO,0);cmd(&c,2,AK_CLAIM,0);
+    assert(cmd(&c,3,AK_RECORD,1)==AK_HELD && !ak_mic_permitted(&c));      /* 没按 V */
+    key(&c,AK_VOICE);assert(!ak_mic_permitted(&c));                       /* 按了 V，主机没允许 */
+    assert(cmd(&c,4,AK_RECORD,1)==AK_OK);
+    tick(&c,AK_VOICE,AK_MIC_SETTLE_MS-2);assert(c.mic_power && !ak_mic_permitted(&c));   /* 麦克风未稳定 */
+    tick(&c,AK_VOICE,2);assert(ak_mic_permitted(&c));
+    tick(&c,0,1);assert(!ak_mic_permitted(&c) && !c.mic_power);           /* 松键：不等去抖 */
+    tick(&c,0,AK_DEBOUNCE_MS);
+    key(&c,AK_VOICE);assert(cmd(&c,5,AK_RECORD,1)==AK_OK);tick(&c,AK_VOICE,AK_MIC_SETTLE_MS);
+    assert(ak_mic_permitted(&c));
+    assert(cmd(&c,6,AK_RECORD,0)==AK_OK && !ak_mic_permitted(&c));        /* 主机撤销 */
+    assert(cmd(&c,7,AK_RECORD,1)==AK_OK);tick(&c,AK_VOICE,AK_MIC_SETTLE_MS);assert(ak_mic_permitted(&c));
+    assert(cmd(&c,8,AK_RELEASE,0)==AK_OK && !ak_mic_permitted(&c));       /* 交还归属 */
+    tick(&c,0,1);tick(&c,0,AK_DEBOUNCE_MS);
+    cmd(&c,9,AK_CLAIM,0);key(&c,AK_VOICE);assert(cmd(&c,10,AK_RECORD,1)==AK_OK);tick(&c,AK_VOICE,AK_MIC_SETTLE_MS);
+    assert(ak_mic_permitted(&c));
+    tick(&c,AK_VOICE,AK_HOST_LEASE_MS);assert(!ak_mic_permitted(&c));     /* 租约超时 */
+    puts("PASS mic gate: V, permission, settle, release, revoke, owner and lease");
+
+    init(&c,567,0,0);
+    cmd(&c,1,AK_HELLO,0);cmd(&c,2,AK_CLAIM,0);key(&c,AK_VOICE);
+    assert(cmd(&c,3,AK_RECORD,1)==AK_OK);tick(&c,AK_VOICE,AK_MIC_SETTLE_MS);assert(ak_mic_permitted(&c));
+    ak_disconnect(&c,++now);assert(!ak_mic_permitted(&c));                /* 断连 */
+    init(&c,678,0,0);
+    cmd(&c,1,AK_HELLO,0);cmd(&c,2,AK_CLAIM,0);key(&c,AK_VOICE);
+    assert(cmd(&c,3,AK_RECORD,1)==AK_OK);tick(&c,AK_VOICE,AK_MIC_SETTLE_MS);assert(ak_mic_permitted(&c));
+    ak_mic_abort(&c,++now);assert(!ak_mic_permitted(&c) && !c.mic_power); /* 溢出：结束录音，不断开主机 */
+    assert(c.host_connected && c.owner==AK_HOST);
+    tick(&c,AK_VOICE,AK_MIC_SETTLE_MS);assert(!c.mic_power);              /* 不自己恢复，要主机重新请求 */
+    assert(cmd(&c,4,AK_RECORD,1)==AK_OK);
+    /* 开机就按着 V 的键被屏蔽，不能开闸 */
+    init(&c,789,AK_VOICE,0);
+    cmd(&c,1,AK_HELLO,0);cmd(&c,2,AK_CLAIM,0);
+    assert(cmd(&c,3,AK_RECORD,1)==AK_HELD && !ak_mic_permitted(&c));
+    puts("PASS mic gate: disconnect, overflow abort and held-at-boot key");
     printf("All controller checks passed; %u events inspected, %u resets\n",count,resets);
     return 0;
 }

@@ -33,6 +33,10 @@ void ak_poll(ak_controller *, uint8_t raw_buttons, uint32_t now_ms);
 ak_result ak_command(ak_controller *, uint32_t session, uint32_t sequence,
                      uint8_t command, uint8_t value, uint32_t now_ms);
 void ak_disconnect(ak_controller *, uint32_t now_ms);
+/* 隐私闸门（规格 AUD 02）：按住 V + HOST 归属 + 已允许录音 + 麦克风稳定，四项同时成立才放行 PCM */
+bool ak_mic_permitted(const ak_controller *c);
+/* 采集故障或队列溢出：结束录音，等主机重新请求 */
+void ak_mic_abort(ak_controller *c, uint32_t now_ms);
 void ak_fault(ak_controller *, uint8_t code, uint32_t now_ms);
 bool ak_pointer_allowed(const ak_controller *);
 #endif

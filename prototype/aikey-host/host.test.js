@@ -7,13 +7,15 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
-import { OP, DEFAULT_CFG, ConfigClient, buildFrame, parseReply, encodeCfg, decodeCfg, cfgProblems } from './devcfg.js';
+import { OP, DEFAULT_CFG, ConfigClient, buildFrame, parseReply, encodeCfg, decodeCfg, encodeTone, cfgProblems } from './devcfg.js';
 import { deriveAxes, integrate, summarizeStill } from './axes.js';
 import { parseLine, LineSplitter, CDC_BAUD, Telemetry } from './telemetry.js';
 import { runWizard } from './wizard.js';
 import { HidLink } from '../island-poc/devices.js';
 import { CMD, EVT, crc16, decodeReport } from '../island-poc/protocol.js';
 import { SimDevice } from './sim.js';
+import { pickMic } from './miccap.js';
+import { TESTS, judgeMic, judgeResponse, judgeClosed, judgeRecord, judgeTelemetry, SegmentStats, wavBytes, report } from './bench.js';
 
 const E24 = fileURLToPath(new URL('../../engineering/e24/', import.meta.url));
 const CORE = join(E24, 'firmware/components/aikey_core');
@@ -126,6 +128,7 @@ test('遥测解析：只收完整的 imu 行，日志和断行不混入', () => 
   const ok = '{"v":1,"type":"imu","t":12345,"dt":0.0050,"g":[0.12,-0.40,3.10],"a":[0.010,0.020,0.998],"h":3.05,"vv":-0.10,"dx":1,"dy":0,"bias":[1.20,-0.80,0.50],"cal":2,"still":0}';
   assert.equal(parseLine(ok + '\r').kind, 'imu');
   assert.equal(parseLine('I (123) e24: 陀螺仪已校准').kind, 'log');
+  assert.equal(parseLine('\x1b[0;32mI (77869) e24: 遥测 开\x1b[0m\r').text, 'I (77869) e24: 遥测 开');
   assert.equal(parseLine('{"v":1,"type":"imu","t":1I (123) e24: 日志插进来').kind, 'drop');
   assert.equal(parseLine('{"v":1,"type":"imu","t":1,"g":[1,2],"a":[0,0,1],"h":0,"vv":0}').kind, 'drop');
   assert.equal(parseLine('{"v":2,"type":"imu"}').kind, 'drop');
@@ -265,4 +268,122 @@ test('Web Serial 接线：115200、打开 DTR、跨块拼行；打不开时说�
   const busy = new Telemetry({});
   await assert.rejects(busy.connect({ open: async () => { throw new Error('Failed to open'); } }), /被 screen 或 e24ctl 占用/);
   delete navigator.serial;
+});
+
+// ---------- 逐项测试 ----------
+function benchRig({ speed = 20, dead = '' } = {}) {
+  const sim = new SimDevice({ speed }); sim.keysDead = dead;
+  let waiters = [], lastReport = null;
+  const hooks = { autoClaim: false, onKey() {}, onCaps() {}, onMotion() {}, onLog() {}, onState() {},
+    onConfig: (b) => client.onReply(b), onStatus(r) { lastReport = r; waiters = waiters.filter((w) => { if (!w.test(r)) return true; clearTimeout(w.t); w.res(r); return false; }); } };
+  const hid = new HidLink({ ...hooks, transport: sim });
+  const client = new ConfigClient({ send: (b) => hid.sendConfig(b), getSession: () => hid.session });
+  sim.onReport = (id, b) => (id === 2 ? hid.receive(b) : client.onReply(b));
+  const says = [];
+  const ctx = {
+    hid, client, now: () => performance.now(), last: () => lastReport, level() {},
+    sleep: (ms) => new Promise((r) => setTimeout(r, ms / speed)),
+    waitReport: (test, ms, msg = '超时') => new Promise((res, rej) => { const w = { test, res, t: setTimeout(() => { waiters = waiters.filter((x) => x !== w); rej(new Error(msg)); }, ms / speed + 300) }; waiters.push(w); }),
+    say: (t) => says.push(t), capture: () => sim.capture(), expectSound: () => sim.clap(),
+    toneParams: () => ({ hz: 1000, ms: 200, atten: 50 }), ask: async () => 0,
+    telemetry: async () => ({ count: 300, hz: 99, dropped: 0 }),
+  };
+  sim.start();
+  return { sim, ctx, says, stop: () => sim.stop(), test: (id) => TESTS.find((t) => t.id === id) };
+}
+const nap = (ms) => new Promise((r) => setTimeout(r, ms));
+
+test('逐项测试：判定函数', () => {
+  assert.equal(judgeMic({ testValid: true, rxErrors: 0, leftPct: 99, rightPct: 0, rmsDb: -59, peakDb: -44 }).pass, true);
+  assert.match(judgeMic({ testValid: true, rxErrors: 0, leftPct: 0, rightPct: 0, rmsDb: -120, peakDb: -120 }).text, /U3/);
+  assert.match(judgeMic({ testValid: true, rxErrors: 0, leftPct: 99, rightPct: 99, rmsDb: -50, peakDb: -40 }).text, /SELECT/);
+  assert.equal(judgeMic({ testValid: true, rxErrors: 2, leftPct: 99, rightPct: 0, rmsDb: -50, peakDb: -40 }).pass, false);
+  assert.equal(judgeResponse({ peakDb: -44 }, { peakDb: -20 }).pass, true);
+  assert.equal(judgeResponse({ peakDb: -44 }, { peakDb: -40 }).pass, false);
+  assert.equal(judgeClosed({ samples: 32000, nonzero: 0, peak: 0, streaming: true, gate: false }).pass, true);
+  assert.equal(judgeClosed({ samples: 32000, nonzero: 3, peak: 0.1, streaming: true, gate: false }).pass, false);
+  assert.match(judgeClosed({ samples: 32000, nonzero: 0, peak: 0, streaming: false, gate: false }).text, /不算数/); // 假通过防护
+  assert.equal(judgeClosed({ samples: 100, nonzero: 0, peak: 0, streaming: true, gate: false }).pass, false);
+  assert.equal(judgeTelemetry({ hz: 98, dropped: 0, count: 300 }).pass, true);
+  assert.equal(judgeTelemetry({ hz: 50, dropped: 0, count: 150 }).pass, false);
+  assert.equal(judgeTelemetry({ hz: 99, dropped: 2, count: 300 }).pass, false);
+  const seg = (nz) => { const s = new SegmentStats(); s.add(new Float32Array(1000).fill(nz ? 0.1 : 0)); return s; };
+  const rec = (o) => judgeRecord({ opened: true, before: seg(0), during: seg(1), after: seg(0), durationMs: 2000, ...o });
+  assert.equal(rec({}).pass, true);
+  assert.equal(rec({ before: seg(1) }).pass, false);
+  assert.equal(rec({ after: seg(1) }).pass, false);
+  assert.equal(rec({ during: seg(0) }).pass, false);
+  assert.equal(rec({ durationMs: 100 }).pass, false);
+  assert.equal(rec({ opened: false }).pass, false);
+});
+test('逐项测试：WAV 头和样本', () => {
+  const b = wavBytes([new Float32Array([0, 1, -1])]), d = new DataView(b.buffer);
+  assert.equal(String.fromCharCode(...b.slice(0, 4)), 'RIFF'); assert.equal(d.getUint32(24, true), 16000); assert.equal(d.getUint32(40, true), 6);
+  assert.deepEqual([d.getInt16(44, true), d.getInt16(46, true), d.getInt16(48, true)], [0, 32767, -32768]);
+});
+test('逐项测试：虚拟手柄走完连接、麦克风、闸门、提示音', async () => {
+  const g = benchRig(); await nap(150);
+  assert.equal((await g.test('conn').run(g.ctx)).pass, true);
+  assert.equal((await g.test('cal').run(g.ctx)).pass, true);
+  assert.equal((await g.test('mic').run(g.ctx)).pass, true);
+  assert.equal((await g.test('micLoud').run(g.ctx)).pass, true);
+  assert.equal((await g.test('gate').run(g.ctx)).pass, true);
+  assert.equal((await g.test('tone').run(g.ctx)).pass, true);
+  g.stop();
+});
+test('逐项测试：四键全按才通过，缺键点名焊盘，结束后交还控制权', async () => {
+  let g = benchRig(); await nap(150);
+  let p = g.test('keys').run(g.ctx); await nap(120);
+  assert.equal(g.ctx.hid.owner, 'HOST');
+  for (const k of 'LRVS') { g.sim.press(k, true); await nap(30); g.sim.press(k, false); await nap(30); }
+  assert.equal((await p).pass, true); await nap(50);
+  assert.equal(g.ctx.hid.owner, 'POINTER'); g.stop();
+  g = benchRig({ speed: 2000, dead: 'V' }); await nap(150);
+  p = g.test('keys').run(g.ctx); await nap(120);
+  for (const k of 'LRS') { g.sim.press(k, true); await nap(20); g.sim.press(k, false); await nap(20); }
+  g.ctx.now = () => performance.now() + 1e6; // 时间到
+  g.sim.status();
+  const r = await p; assert.equal(r.pass, false); assert.match(r.text, /V → J7/); g.stop();
+});
+test('逐项测试：真实录音路径，只有按住 V 才有声音，松键归零，可回放', async () => {
+  const g = benchRig({ speed: 1 }); await nap(150);
+  const p = g.test('record').run(g.ctx); await nap(400);
+  assert.equal(g.ctx.hid.owner, 'HOST');
+  g.sim.press('V', true); await nap(900);
+  assert.equal(g.sim.micReady, true);
+  g.sim.press('V', false); assert.equal(g.sim.micReady, false);
+  const r = await p; g.stop();
+  assert.equal(r.pass, true, r.text); assert.ok(r.wav.length > 44);
+});
+test('逐项测试：旧固件不响应音频命令时说清楚', async () => {
+  const g = benchRig(); await nap(150);
+  const c = g.ctx.client, orig = c.audio; c.audio = () => Promise.reject(new Error('读音频状态：800 ms 内没有回复'));
+  const r = await g.test('conn').run(g.ctx);
+  assert.equal(r.pass, false); assert.match(r.text, /旧固件/); c.audio = orig; g.stop();
+});
+test('逐项测试：报告列出每项状态和板号', () => {
+  const t = report({ conn: { pass: true, text: 'ok' }, keys: { pass: false, text: '没收到 V' }, mic: { skipped: true } }, 'd3:bc');
+  assert.match(t, /板子 d3:bc/); assert.match(t, /通过 {2}连接与固件：ok/); assert.match(t, /不通过 {2}四键：没收到 V/); assert.match(t, /跳过 {2}麦克风电平/); assert.match(t, /未测 {2}真实录音/);
+});
+test('POC 档：两种设备名都能选中，闸门项报不适用而不是隐私故障', async () => {
+  const mic = (label) => ({ kind: 'audioinput', label });
+  assert.equal(pickMic([mic('MacBook'), mic('AI KEY Mic POC')]).label, 'AI KEY Mic POC');
+  assert.equal(pickMic([mic('Held-key microphone')]).label, 'Held-key microphone');
+  assert.equal(pickMic([mic('MacBook'), { kind: 'audiooutput', label: 'AI KEY Mic POC' }]), undefined);
+  let closed = 0;
+  const ctx = { capture: async () => ({ poc: true, close: async () => { closed++; } }) };
+  for (const id of ['gate', 'record']) {
+    const r = await TESTS.find((t) => t.id === id).run(ctx);
+    assert.equal(r.skipped, true); assert.match(r.text, /不适用/);
+  }
+  assert.equal(closed, 2, '取到的流要关掉');
+});
+test('音频状态解码与固件一致', async () => {
+  const s = shim(), session = await s.session();
+  const r = await s.cfg(buildFrame(OP.AUDIO, session, 9));
+  assert.equal(r.code, 0); assert.equal(r.cfg, null);
+  assert.equal(r.audio.clock, true); assert.equal(r.audio.testValid, true); assert.equal(r.audio.leftPct, 99); assert.equal(r.audio.rmsDb, -55.92); assert.equal(r.audio.peakDb, -35.68); assert.equal(r.audio.frames, 32000); assert.equal(r.audio.rxErrors, 1); assert.equal(r.audio.uacOverflow, 2);
+  const t = await s.cfg(buildFrame(OP.TONE, session, 10, encodeTone(1000, 200, 50))); assert.equal(t.code, 0);
+  const bad = await s.cfg(buildFrame(OP.TONE, session, 11, encodeTone(1000, 200, 10))); assert.equal(bad.code, 3); // 音量超上限，固件拒绝
+  s.close();
 });

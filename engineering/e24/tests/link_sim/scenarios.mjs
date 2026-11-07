@@ -52,14 +52,14 @@ export const scenarios = [
     c('ID2 厂商集合 0xFF00/1，收发各 32 字节', r[2]?.in === 256 && r[2].out === 256 && r[2].top.page === 0xff00 && r[2].top.usage === 1, JSON.stringify(r[2]));
     c('ID3 厂商集合 0xFF00/3，收发各 32 字节', r[3]?.in === 256 && r[3].out === 256 && r[3].top.page === 0xff00 && r[3].top.usage === 3, JSON.stringify(r[3]));
     c('VID/PID/bcdDevice 与预案一致', dev.readUInt16LE(8) === 0xcafe && dev.readUInt16LE(10) === 0x4031 && dev.readUInt16LE(12) === 0x0124);
-    c('配置描述符长度自洽', cfg.readUInt16LE(2) === cfg.length && cfg[4] === 3, `总长 ${cfg.length}，接口 ${cfg[4]}`);
+    c('配置描述符长度自洽', cfg.readUInt16LE(2) === cfg.length && cfg[4] === 5, `总长 ${cfg.length}，接口 ${cfg[4]}`);
   } },
   { id: 'A2', title: '上电、枚举、校准', run: async (b, c) => {
     await b.boot(); await b.tick(2000);
     const s = await b.read(), n = b.status.filter((x) => x.t > b.ms - 2000).length;
     c('状态报告约 10 Hz', n >= 19 && n <= 21, `2 s 内 ${n} 帧`);
     c('静置后完成校准', s.dev.calibrated === 1, `第 ${b.logs.find((l) => l.includes('已校准'))?.match(/\((\d+)\)/)?.[1]} ms`);
-    c('未实现能力的故障位 = 音频+触觉', s.dev.faults === 6);
+    c('未实现能力的故障位 = 触觉', s.dev.faults === 4);
     c('session 全程不变', b.sessions.length === 1, `${b.sessions.length} 个`);
     c('零偏估计接近注入值 0.4/-0.3/0.2', near(s.dev.bias[0], 0.4, 0.02) && near(s.dev.bias[1], -0.3, 0.02) && near(s.dev.bias[2], 0.2, 0.02), s.dev.bias.join(','));
   } },
@@ -154,8 +154,8 @@ export const scenarios = [
     await b.boot();
     const h = await host(b, { autoClaim: true });
     await b.until(hostIs(h), 100);
-    c('caps 标记音频/触觉不可用', h.caps?.audio === false && h.caps?.haptic === false, JSON.stringify(h.caps));
-    c('录音、振动不下发', h.link.record(true) === false && h.link.pulse() === false && !b.counts['out2:5'] && !b.counts['out2:7']);
+    c('caps 标记音频可用、触觉不可用', h.caps?.audio === true && h.caps?.haptic === false, JSON.stringify(h.caps));
+    c('振动不下发', h.link.pulse() === false && !b.counts['out2:7']);
     await h.link.draw(true); await b.tick(10);
     c('DRAW 可用', h.logs.some((l) => l.text.includes('DRAW') && l.text.includes('OK')));
     await h.link.draw(false); await b.tick(10);
@@ -234,6 +234,31 @@ export const scenarios = [
     c('能看到 BMI270 就绪', t.includes('BMI270 就绪'));
     c('能看到 陀螺仪已校准', t.includes('已校准'));
     b.cdc = '';
+  } },
+  { id: 'A12', title: '录音隐私闸门', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b, { autoClaim: true });
+    await b.until(hostIs(h), 100);
+    const gate = async () => (await b.read()).sim;
+    c('空闲时闸门关、不要时钟', (await gate()).mic_gate === 0 && (await gate()).mic_power === 0);
+    h.link.record(true); await b.tick(100);
+    c('没按 V：主机请求也打不开', (await gate()).mic_gate === 0 && (await gate()).gate_opens === 0);
+    b.key(4); await b.tick(40);
+    c('按住 V 但没请求：不开', (await gate()).mic_gate === 0);
+    h.link.record(true); await b.tick(30);
+    let s = await gate();
+    c('请求后先上电，稳定前闸门关', s.mic_power === 1 && s.mic_gate === 0, JSON.stringify(s));
+    await b.tick(40);
+    c('50 ms 稳定后闸门开', (await gate()).mic_gate === 1);
+    const t0 = b.ms; b.key(0); await b.tick(10);
+    s = await gate();
+    c('松键 10 ms 内关闸（规格目标）', s.mic_gate === 0 && s.gate_closed_ms - t0 <= 10, `${s.gate_closed_ms - t0} ms`);
+    await b.tick(40);
+    b.key(4); await b.tick(40); h.link.record(true); await b.tick(80);
+    c('再次录音能打开', (await gate()).mic_gate === 1);
+    h.link.suspend?.(); await b.tick(1000);
+    c('切走页面或租约结束后闸门关', (await gate()).mic_gate === 0);
+    b.key(0);
   } },
   { id: 'L05', title: 'IMU 任务先于 imu_init 启动', run: async (b, c) => {
     await b.boot();

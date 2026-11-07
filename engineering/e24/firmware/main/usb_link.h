@@ -2,6 +2,7 @@
 /* USB 复合设备（联调档）：
  *   接口 0 HID：报告 1 = 标准鼠标；报告 2 = 32 字节 v1 控制/状态；报告 3 = 32 字节配置通道
  *   接口 1-2 CDC ACM：日志 + JSON 行遥测（开发版）
+ *   接口 3-4 UAC2 麦克风：16 kHz 单声道，隐私闸门在 audio_svc.c
  * VID/PID 沿用 REV A 开发标识 0xCAFE/0x4031，便于电脑端直接复用；量产身份待分配。 */
 #include <stdbool.h>
 #include <stdint.h>

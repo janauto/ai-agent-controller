@@ -430,6 +430,25 @@ def test_cdc_parsing():
     assert any("启动" in x for x in logs), logs
 
 
+def test_audio_status_decode():
+    a = T.decode_audio(bytes([0x09, 99, 0, 0, 0x28, 0xEA, 0x10, 0xF2, 0x00, 0x7D, 0, 0, 1, 0, 2, 0]))
+    assert a["clock"] and a["test_valid"] and not a["gate"] and not a["amp"] and not a["failed"]
+    assert a["left_pct"] == 99 and a["right_pct"] == 0 and a["frames"] == 32000
+    assert a["rms_db"] == -55.92 and a["peak_db"] == -35.68 and a["rx_errors"] == 1 and a["uac_overflow"] == 2
+    assert "RMS -55.9" in T.fmt_audio(a)
+
+
+def test_command_frame():
+    b = T.build_command(T.CMD_RECORD, 0x11223344, 7, 1)
+    assert len(b) == 32 and b[0] == 1 and b[1] == 5 and b[4:8] == bytes([0x44, 0x33, 0x22, 0x11])
+    assert b[8] == 7 and b[16] == 1 and T.crc_ok(b) and not any(b[12:16]) and not any(b[17:30])
+
+
+def test_tone_payload():
+    b = T.encode_tone(1000, 200, 40)
+    assert len(b) == 16 and b[:4] == b"SPK!" and b[4:9] == bytes([0xE8, 3, 0xC8, 0, 40]) and not any(b[9:])
+
+
 def test_cdc_baud_guard():
     assert T.CDC_BAUD == 115200
 

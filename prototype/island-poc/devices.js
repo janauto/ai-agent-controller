@@ -55,7 +55,7 @@ export class HidLink {
       this.session = r.session; this.seq = r.commandSequence; this.owner = 'POINTER'; this.pending.clear();
       this.helloTries = 0; if (this.wantHost && !this.suspended) this.hello();
     }
-    // hardware_faults bit1 = 音频、bit2 = 触觉（E24 首版固件未实现）：显示“暂不可用”，不发对应命令、不重试。
+    // hardware_faults bit1 = 音频故障、bit2 = 触觉（联调档未实现）：显示“暂不可用”，不发对应命令、不重试。
     const caps = { audio: !(r.faults & 2), haptic: !(r.faults & 4), calibrated: r.flags.calibrated };
     if (!this.caps || caps.audio !== this.caps.audio || caps.haptic !== this.caps.haptic || caps.calibrated !== this.caps.calibrated) { this.caps = caps; this.onCaps?.(caps); }
     if (r.type === EVT.ACK) this.ack(r);

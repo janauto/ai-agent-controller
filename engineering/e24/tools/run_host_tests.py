@@ -26,6 +26,7 @@ py = [sys.executable, "-I"]
 step("board.json 生成文件一致", py + [str(ROOT / "tools/gen_board.py"), "--check"])
 step("board.json 与 EDA 网表一致", py + [str(ROOT / "tools/check_board_vs_netlist.py")])
 step("分区表", py + [str(ROOT / "tools/check_partitions.py")])
+step("音频 FIR 系数一致", py + [str(ROOT / "tools/gen_audio_fir.py"), "--check"])
 
 # 反例：把网表里 AMP_EN 改名，比对脚本必须报错
 board = json.loads((ROOT / "spec/board.json").read_text())
@@ -38,6 +39,7 @@ with tempfile.TemporaryDirectory(prefix="e24-host-") as tmp:
 
     for test, srcs in (("protocol_test", ["protocol.c", "controller.c"]), ("controller_test", ["controller.c"]),
                        ("pointer_test", ["pointer.c"]),
+                       ("audio_test", ["audio_dsp.c"]),
                        ("devcfg_test", ["devcfg.c", "pointer.c", "protocol.c", "controller.c"])):
         exe = Path(tmp) / test
         cc = ["cc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-pedantic", "-g",

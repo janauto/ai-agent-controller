@@ -2,6 +2,7 @@
 #include <stdatomic.h>
 #include <stdio.h>
 #include "bsp_pins.h"
+#include "sdkconfig.h"
 #include "class/hid/hid_device.h"
 #include "esp_log.h"
 #include "esp_mac.h"
@@ -38,22 +39,31 @@ static const tusb_desc_device_t s_device = {
     .iManufacturer = 1, .iProduct = 2, .iSerialNumber = 3, .bNumConfigurations = 1,
 };
 
-enum { ITF_HID = 0, ITF_CDC, ITF_CDC_DATA, ITF_COUNT };
+enum { ITF_HID = 0, ITF_CDC, ITF_CDC_DATA, ITF_MIC_CTRL, ITF_MIC_STREAM, ITF_COUNT };
 #define EP_HID_IN 0x81
 #define EP_CDC_NOTIF 0x82
 #define EP_CDC_OUT 0x03
 #define EP_CDC_IN 0x83
-#define CONFIG_LEN (TUD_CONFIG_DESC_LEN + TUD_HID_INOUT_DESC_LEN + TUD_CDC_DESC_LEN)
+#define EP_MIC_IN 0x84
+#define CONFIG_LEN (TUD_CONFIG_DESC_LEN + TUD_HID_INOUT_DESC_LEN + TUD_CDC_DESC_LEN + TUD_AUDIO20_MIC_ONE_CH_DESC_LEN)
 
 static const uint8_t s_config[] = {
     TUD_CONFIG_DESCRIPTOR(1, ITF_COUNT, 0, CONFIG_LEN, TUSB_DESC_CONFIG_ATT_SELF_POWERED, 500),
     /* HID IN+OUT，轮询 1 ms：主机下发控制/配置走 OUT 端点，不依赖 SET_REPORT 控制传输 */
     TUD_HID_INOUT_DESCRIPTOR(ITF_HID, 4, HID_ITF_PROTOCOL_NONE, sizeof(s_report), 0x02, EP_HID_IN, 64, 1),
     TUD_CDC_DESCRIPTOR(ITF_CDC, 5, EP_CDC_NOTIF, 8, EP_CDC_OUT, EP_CDC_IN, 64),
+    /* UAC2 麦克风：16 kHz，16 bit，单声道；每 1 ms 32 字节，多留一帧余量 */
+    TUD_AUDIO20_MIC_ONE_CH_DESCRIPTOR(ITF_MIC_CTRL, 6, 2, 16, EP_MIC_IN, 34),
 };
 
 static const char *s_strings[] = {
     (const char[]){0x09, 0x04}, "AI KEY Development", "AI KEY E24", s_serial, "Mouse + control", "E24 log",
+#if CONFIG_E24_MIC_POC_OPEN
+    "AI KEY Mic POC",
+#else
+    "Held-key microphone",
+#endif
+
 };
 
 const uint8_t *tud_hid_descriptor_report_cb(uint8_t instance) { (void)instance; return s_report; }
@@ -119,7 +129,7 @@ esp_err_t usb_link_init(void)
     err = tusb_cdc_acm_init(&acm);
     if (err != ESP_OK) return err;
     err = esp_tusb_init_console(TINYUSB_CDC_ACM_0);   /* 之后 ESP_LOG / printf 都走 CDC */
-    if (err == ESP_OK) ESP_LOGI(TAG, "USB 复合设备就绪：HID(1 鼠标/2 控制/3 配置) + CDC 日志，序列号 %s", s_serial);
+    if (err == ESP_OK) ESP_LOGI(TAG, "USB 复合设备就绪：HID(1 鼠标/2 控制/3 配置) + CDC 日志 + UAC 麦克风，序列号 %s", s_serial);
     return err;
 }
 

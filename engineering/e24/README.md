@@ -6,12 +6,13 @@ ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf
 当前阶段：**M0 完成；联调档（USB 复合设备 + BMI270 陀螺仪指向）已写好并通过电脑端测试，未上板。**
 接口约定见 [固件-上位机联调预案](../../docs/engineering/项目档案/20261106-固件框架规划/固件-上位机联调预案.md)，上板流程见 [链路联调文档](../../docs/engineering/项目档案/20261106-链路联调预演/链路联调文档.md)。
 
-## 两个构建档位
+## 构建档位
 
 | 档位 | 命令前缀 | 内容 | 日志 |
 |---|---|---|---|
 | `bringup` 点亮 | `E24_PROFILE=bringup tools/idf.sh …` | 只用 GPIO：容量、复位原因、按键、VBUS、功放保持关 | USB-Serial-JTAG |
 | `link` 联调（默认） | `tools/idf.sh …` | TinyUSB：HID 鼠标/控制(v1)/配置 + CDC；BMI270 指向；控制核心 | CDC 口（新的 usbmodem） |
+| `micpoc` 麦克风 POC | `E24_PROFILE=micpoc tools/idf.sh …` | 联调档 + 主机开流即放行麦克风（设备名 `AI KEY Mic POC`）。**放宽规格 AUD 02，只烧台架板，不用于交付** | CDC 口 |
 
 各档位的 sdkconfig 和构建目录分开：`firmware/sdkconfig.<档位>`、`~/.cache/ai-key-e24/build-<档位>`。
 
@@ -84,13 +85,41 @@ python3 tools/e24ctl.py watch --csv /tmp/e24.csv
 
 改了原理图后：在 EDA 重新导出网表，运行 `python3 -I tools/check_board_vs_netlist.py <新网表.json>`；不一致先改 `spec/board.json`，再运行 `python3 -I tools/gen_board.py`。
 
+## 音频（联调档）
+
+| 项目 | 实现 |
+|---|---|
+| I²S | 一个控制器全双工，32 kHz，32 bit 立体声，BCLK 2.048 MHz；没有录音、自检、播放时停时钟、关功放 |
+| 麦克风 | ICS-43434 左槽，24 bit，63 阶 FIR 抽取到 16 kHz，+12 dB 起点增益，走 UAC2（`Held-key microphone`） |
+| 隐私闸门 | 按住 V、HOST 归属、主机发 RECORD=1、麦克风稳定 50 ms，四项同时成立才放行；否则主机收到的是零。麦克风 VDD 直连 3V3，这是软件隐私，不是物理断电 |
+| 扬声器 | 只做设备提示音，不是 USB 声卡。规格 AUD 03 要求参数冻结前禁用有声播放，所以默认不响：每次要带 `SPK!` 口令，音量上限 -30 dB，5 ms 渐变，录音时抢占 |
+
+```bash
+python3 tools/e24ctl.py audio
+```
+```bash
+python3 tools/e24ctl.py mic
+```
+```bash
+python3 tools/e24ctl.py record -s 15
+```
+```bash
+python3 tools/e24ctl.py tone --hz 1000 --ms 200 --atten 40
+```
+
+- `mic` 跑约 1 秒，只回电平统计，不传波形。左槽约 99%、右槽 0% 才对。
+- `record` 只是接管指针并在按住 V 时请求录音，音频要用系统录音软件从 `Held-key microphone` 采。
+- `tone` 会真的出声，接扬声器前先确认负载。
+
+联调档更新固件不用按键：`e24ctl.py dfu` 约 1 秒切到 JTAG 口，再用 esptool 写。`--after hard_reset` 这一步实测可能不生效（esptool 之后提示 `Stub is already running`），端口停在 JTAG 时再执行一次复位或拔插 USB。
+
 ## M1 上板点亮清单（R7 首板）
 
 点亮程序只用 GPIO：不访问 I²C（避免触发 BQ25180 看门狗）、不开 I²S、不开 USB 设备栈和无线。
 
 1. **断电量线**：U1 第 8 脚（GPIO15）→ U10 RESET / R19；第 9 脚（GPIO16）→ R20 → U4 SD_MODE。确认首板和原理图一致。
 2. **只接 USB、不接电池**。电池参数没批准前，BQ25180 保持上电默认值。
-3. 烧录：`tools/idf.sh -p <端口> flash monitor`。空片上电会直接进 ROM 下载；如果端口没出现，按住 SW6（BOOT）点一下 SW7（复位）。
+3. 烧录：`tools/idf.sh -p <端口> flash monitor`。空片上电不会停在 ROM 下载：ROM 找不到程序，串口满屏 `invalid header: 0xffffffff`，约每 2.75 秒看门狗复位（`rst:0x7`）并重新枚举一次，这是正常现象，esptool 能直接连上烧录。如果端口没出现，按住 SW6（BOOT）点一下 SW7（复位）。
 4. 期望日志：
    - `Flash 8192 KB，PSRAM 8192 KB -> PASS`
    - `运行分区 ota_0 @0x20000`

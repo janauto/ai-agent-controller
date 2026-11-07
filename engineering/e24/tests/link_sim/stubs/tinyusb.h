@@ -24,6 +24,10 @@ typedef struct __attribute__((packed)) {
   8, 11, itf, 2, 2, 2, 0, 0, 9, 4, itf, 0, 1, 2, 2, 0, str, 5, 0x24, 0, U16LE(0x0120), 5, 0x24, 1, 0, (itf) + 1, \
   4, 0x24, 2, 6, 5, 0x24, 6, itf, (itf) + 1, 7, 5, ntf, 3, U16LE(nsz), 1, 9, 4, (itf) + 1, 0, 2, 10, 0, 0, 0, \
   7, 5, eo, 2, U16LE(sz), 0, 7, 5, ei, 2, U16LE(sz), 0
+/* UAC 只保留 IAD 和两个接口描述符：模拟器不跑音频类，只核对接口数和总长 */
+#define TUD_AUDIO20_MIC_ONE_CH_DESC_LEN (8 + 9 + 9)
+#define TUD_AUDIO20_MIC_ONE_CH_DESCRIPTOR(itf, str, nb, bits, ep, sz) \
+  8, 11, itf, 2, 1, 0, 0x20, 0, 9, 4, itf, 0, 0, 1, 1, 0x20, str, 9, 4, (itf) + 1, 0, 0, 1, 2, 0x20, 0
 typedef struct {
   const tusb_desc_device_t *device_descriptor; const char **string_descriptor; int string_descriptor_count;
   bool external_phy; const uint8_t *configuration_descriptor; bool self_powered; int vbus_monitor_io;
