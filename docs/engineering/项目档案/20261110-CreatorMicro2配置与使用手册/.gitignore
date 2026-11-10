@@ -1,0 +1,11 @@
+*.docx
+*.pdf
+*.html
+*.csv
+*.json
+*.zip
+/assets/
+/evidence/
+/配置备份/
+/qa/
+__pycache__/
