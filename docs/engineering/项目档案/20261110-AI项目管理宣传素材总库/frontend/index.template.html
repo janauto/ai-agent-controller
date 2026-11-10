@@ -1,0 +1,1778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>行业经验如何成为 AI 时代可调用的能力 · AI 项目管理与控制器全景素材文档</title>
+<meta name="description" content="AI 键盘 / AI Agent 控制器项目的全景素材文档与编导选材工作台。整理日期 2026-11-10。">
+<style>
+:root{
+  --paper:#F4F0E8;--paper2:#ECE6DA;--sheet:#FAF8F3;--ink:#1C1A17;--ink2:#3B3731;--muted:#6F685E;
+  --rule:#D9D1C3;--rule2:#C4BAA8;--accent:#B5432A;--accent-soft:#F2E0D8;--teal:#1F5A57;--teal-soft:#DCE7E3;
+  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","Noto Serif SC","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+  --mono:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --top:56px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto;scroll-padding-top:calc(var(--top) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 var(--sans);overflow-x:hidden}
+img{max-width:100%}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:2px}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:8px 14px;z-index:100}
+.skip:focus{top:8px}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:40;height:var(--top);display:flex;align-items:center;gap:12px;padding:0 20px;
+  background:rgba(244,240,232,.94);backdrop-filter:saturate(1.2) blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.brand{font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1;color:var(--ink);text-decoration:none}
+.brand small{font-family:var(--sans);font-weight:400;color:var(--muted);margin-left:10px;font-size:12px}
+.tb-btn{border:1px solid var(--rule2);background:var(--sheet);padding:6px 12px;border-radius:999px;font-size:13px;cursor:pointer;white-space:nowrap;line-height:1.3}
+.tb-btn:hover{border-color:var(--ink)}
+.tb-btn .n{display:inline-block;min-width:1.6em;text-align:center;background:var(--accent);color:#fff;border-radius:999px;padding:0 6px;margin-left:6px;font-variant-numeric:tabular-nums}
+#tocToggle{display:none}
+
+/* ---------- shell ---------- */
+.shell{display:grid;grid-template-columns:232px minmax(0,1fr)}
+#toc{position:sticky;top:var(--top);height:calc(100vh - var(--top));overflow:auto;padding:28px 18px 40px 24px;border-right:1px solid var(--rule)}
+#toc p{font-size:11px;letter-spacing:.18em;color:var(--muted);margin:0 0 10px}
+#toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+#toc li a{display:flex;gap:10px;padding:5px 0;font-size:13.5px;color:var(--ink2);text-decoration:none;line-height:1.45}
+#toc li a span{font-family:var(--mono);font-size:11px;color:var(--muted);padding-top:2px;min-width:1.8em}
+#toc li a:hover,#toc li a.on{color:var(--accent)}
+#toc li a.on span{color:var(--accent)}
+#toc .toc-foot{margin-top:24px;font-size:12px;color:var(--muted);line-height:1.6}
+main{min-width:0}
+
+/* ---------- sections ---------- */
+.sec{padding:96px 56px 40px;max-width:1160px;margin:0 auto;border-top:1px solid var(--rule)}
+.sec-head{display:grid;grid-template-columns:120px minmax(0,1fr);gap:0 24px;margin-bottom:40px}
+.sec-no{font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--accent);padding-top:14px}
+.sec-head h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,42px);line-height:1.25;margin:0;font-weight:700;letter-spacing:.01em}
+.sec-head .lede{grid-column:2;font-size:17px;color:var(--ink2);max-width:42em;margin:14px 0 0}
+.prose{max-width:42em}
+.prose p{margin:0 0 1em}
+h3{font-family:var(--serif);font-size:24px;line-height:1.35;margin:0 0 12px}
+h4{font-family:var(--serif);font-size:18px;margin:0 0 8px}
+.muted{color:var(--muted)}
+.small{font-size:13px;line-height:1.7}
+.tag{display:inline-block;font-size:11.5px;line-height:1;padding:5px 8px 4px;border:1px solid currentColor;border-radius:2px;letter-spacing:.04em;white-space:nowrap;vertical-align:middle}
+.k-real{color:var(--ink)}
+.k-concept{color:var(--accent);background:var(--accent-soft);border-color:var(--accent)}
+.k-cad{color:var(--teal);background:var(--teal-soft);border-color:var(--teal)}
+.k-eng{color:var(--teal);border-style:dashed}
+.k-ref{color:var(--muted)}
+.k-edit{color:var(--ink2);border-style:dashed;background:var(--sheet)}
+.k-rec{color:var(--teal);border-style:dashed;background:var(--sheet)}
+.ok{color:var(--teal)} .gap{color:var(--accent)}
+
+/* ---------- hero ---------- */
+.hero{max-width:1240px;margin:0 auto;padding:56px 56px 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:start}
+.kicker{font-size:12.5px;letter-spacing:.14em;color:var(--muted);margin:0 0 22px}
+.kicker b{color:var(--accent);font-weight:600}
+.hero h1{font-family:var(--serif);font-size:clamp(34px,3.8vw,50px);line-height:1.18;margin:0 0 26px;font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.deck{font-size:18px;line-height:1.9;color:var(--ink2);margin:0 0 18px;max-width:30em}
+.hero-note{font-size:14px;color:var(--muted);border-left:2px solid var(--rule2);padding-left:14px;margin:22px 0 0;max-width:34em}
+.hero-fig{margin:0}
+.hero-fig .label-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.hero-fig .label-row .tag{font-size:13px;padding:6px 10px 5px}
+.hero-fig .frame{position:relative;background:#E6E3DE;aspect-ratio:3/2}
+.hero-fig .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.hero-fig figcaption{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.7}
+.stats{max-width:1240px;margin:0 auto;padding:0 56px 64px}
+.stats-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.stat{padding:18px 14px 16px 0;border-right:1px solid var(--rule)}
+.stat + .stat{padding-left:14px}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--serif);font-size:38px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:12.5px;color:var(--ink2);margin-top:6px;line-height:1.45}
+.stats-note{font-size:13px;color:var(--muted);margin:12px 0 0}
+
+/* ---------- routes ---------- */
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.route{padding:22px 24px 24px 0;border-right:1px solid var(--rule)}
+.route + .route{padding-left:24px}
+.route:last-child{border-right:0}
+.route .who{font-family:var(--serif);font-size:21px;font-weight:700;margin:0 0 6px}
+.route p{margin:0 0 12px;font-size:14.5px;color:var(--ink2)}
+.route ol{margin:0;padding-left:1.3em;font-size:14.5px}
+.chain{display:flex;flex-wrap:wrap;gap:8px 4px;align-items:center;margin:44px 0 0;padding:22px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:17px}
+.chain a{color:var(--ink);text-decoration:none;padding:2px 4px;border-bottom:1px solid var(--rule2)}
+.chain a:hover{color:var(--accent);border-color:var(--accent)}
+.chain i{font-style:normal;color:var(--muted);font-family:var(--sans)}
+.legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px 32px;margin-top:36px}
+.legend div{display:grid;grid-template-columns:86px 1fr;gap:12px;font-size:13.5px;line-height:1.6;color:var(--ink2);align-items:start}
+.legend .tag{justify-self:start}
+
+/* ---------- figures ---------- */
+.fig{margin:0;min-width:0}
+.fig-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.fig-head .step{font-family:var(--serif);font-weight:700;font-size:14px}
+.fig-frame{position:relative;background:var(--paper2);width:100%;max-height:72vh;overflow:hidden}
+.fig-open{all:unset;cursor:zoom-in;position:absolute;inset:0;display:block}
+.fig-open:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.fig-frame img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+.fig.concept .fig-frame{background:#E9E6E1}
+.fig.concept .fig-frame img{inset:3%;width:94%;height:94%}
+.fig figcaption{font-size:13px;line-height:1.7;color:var(--ink2);margin-top:10px}
+.fig figcaption .fid{font-family:var(--mono);font-size:12px;color:var(--ink);margin-right:6px}
+.fig figcaption .ft{font-weight:600}
+.fig figcaption .fm{color:var(--muted)}
+.fig figcaption .fb{color:var(--muted);margin:2px 0 0}
+.fig figcaption .ed{color:var(--ink);margin:4px 0 0}
+.fig .pick{margin-top:6px}
+.fig-sm figcaption{font-size:12px}
+.fig-sm figcaption .fb{display:none}
+
+.pick{border:1px solid var(--rule2);background:transparent;border-radius:999px;font-size:12px;padding:3px 10px;cursor:pointer;line-height:1.5}
+.pick:hover{border-color:var(--ink)}
+.pick[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+.diagram{margin:0;background:var(--sheet);border:1px dashed var(--rule2);padding:24px 26px 22px;min-width:0}
+.diagram > .dh{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.diagram > .dh b{font-family:var(--serif);font-size:17px}
+.diagram figcaption{font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.65}
+
+/* ---------- blueprint ---------- */
+.bp{display:grid;grid-template-columns:1fr;border-top:2px solid var(--ink)}
+.bp-row{display:grid;grid-template-columns:56px 150px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.bp-row .n{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.bp-row .l{font-family:var(--serif);font-size:19px;font-weight:700}
+.bp-row .c{font-size:14.5px;color:var(--ink2)}
+.bp-row:nth-child(odd){background:linear-gradient(90deg,transparent,rgba(31,90,87,.035))}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:40px}
+.two h4{display:flex;gap:10px;align-items:center}
+.two ul{margin:0;padding-left:1.2em;font-size:15px}
+.two li{margin:0 0 6px}
+
+/* ---------- tables ---------- */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.t{width:100%;border-collapse:collapse;font-size:14px;line-height:1.65}
+table.t th{text-align:left;font-weight:600;font-size:12px;letter-spacing:.06em;color:var(--muted);border-bottom:2px solid var(--ink);padding:10px 12px 8px 0;vertical-align:bottom}
+table.t td{border-bottom:1px solid var(--rule);padding:12px 14px 12px 0;vertical-align:top}
+table.t td:first-child{font-weight:600;font-family:var(--serif);font-size:15px}
+table.t .mono,.mono{font-family:var(--mono);font-size:12px;overflow-wrap:anywhere;word-break:break-all}
+.matrix td.ok{color:var(--ink)} .matrix td.ok::before{content:"已有证据";display:block;font-size:11px;letter-spacing:.1em;color:var(--teal);margin-bottom:2px}
+.matrix td.gap::before{content:"尚未证明";display:block;font-size:11px;letter-spacing:.1em;color:var(--accent);margin-bottom:2px}
+.matrix td.gap{color:var(--ink2)}
+
+/* ---------- timeline ---------- */
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:1px;background:var(--rule2)}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 32px;padding:0 0 26px;position:relative}
+.tl li::before{content:"";position:absolute;left:146px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+.tl li.key::before{background:var(--accent);border-color:var(--accent)}
+.tl time{font-family:var(--mono);font-size:12.5px;color:var(--ink2);padding-top:2px;text-align:right;padding-right:22px}
+.tl .ev{font-size:15px}
+.tl .ev b{font-family:var(--serif);font-size:16.5px}
+.tl .ev .small{display:block;color:var(--muted)}
+
+/* ---------- milestone rail + tasks ---------- */
+.rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.g{padding:18px 18px 20px 0;border-bottom:1px solid var(--rule);border-right:1px solid var(--rule);min-width:0}
+.g:nth-child(4n){border-right:0}
+.g:not(:nth-child(4n+1)){padding-left:18px}
+.g .gid{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.g h4{margin:2px 0 4px;font-size:18px}
+.g .sum{font-size:13.5px;color:var(--ink2);margin:0 0 8px}
+.g .st{display:inline-block;font-size:12px;background:var(--paper2);padding:2px 8px;margin-bottom:8px}
+.g details{font-size:13px;color:var(--ink2)}
+.g summary{cursor:pointer;color:var(--teal);font-size:12.5px}
+.g .cnt{font-size:12px;color:var(--muted)}
+.snap-note{display:flex;gap:14px;align-items:flex-start;background:var(--sheet);border-left:3px solid var(--accent);padding:14px 18px;margin:28px 0 24px;font-size:14px;color:var(--ink2)}
+.snap-note b{color:var(--accent);white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:0 0 16px}
+.filters label{font-size:12.5px;color:var(--muted)}
+.filters select,.filters input[type="search"]{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--rule2);background:var(--sheet);border-radius:3px;color:var(--ink);min-width:0}
+.filters input[type="search"]{width:260px;max-width:100%}
+.filters .count{font-size:13px;color:var(--ink2);margin-left:auto}
+.btn{border:1px solid var(--ink);background:transparent;padding:6px 14px;border-radius:3px;font-size:13px;cursor:pointer;line-height:1.5}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--accent);border-color:var(--accent)}
+.btn.ghost{border-color:var(--rule2)}
+.tasks td:nth-child(1){font-family:var(--mono);font-size:12.5px;font-weight:400;white-space:nowrap}
+.tasks td:nth-child(2){font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+.tasks td:nth-child(4){font-weight:600}
+.st-badge{font-size:12px;padding:1px 6px;border:1px solid var(--rule2);white-space:nowrap;display:inline-block}
+.st-badge.done{border-color:var(--teal);color:var(--teal)}
+.empty{padding:28px 0;color:var(--muted);font-size:14px}
+
+/* ---------- cases ---------- */
+.part-intro{max-width:42em;font-size:16.5px;color:var(--ink2);margin:0 0 48px}
+.case{padding:48px 0 56px;border-top:1px solid var(--rule)}
+.case:first-of-type{border-top:2px solid var(--ink)}
+.case-head{display:grid;grid-template-columns:120px minmax(0,1fr);gap:0 24px;align-items:baseline;margin-bottom:28px}
+.case-no{font-family:var(--serif);font-size:44px;line-height:1;color:var(--accent);font-weight:700}
+.case-head h3{font-size:clamp(22px,2.6vw,30px);margin:0}
+.case-head .src{grid-column:2;font-size:12.5px;color:var(--muted);margin-top:6px}
+.case-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:start}
+.case-grid.flip{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.case-grid.flip > :first-child{order:2}
+.beats{margin:0;display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px 18px;font-size:15px}
+.beats dt{font-size:12px;letter-spacing:.12em;color:var(--muted);padding-top:3px}
+.beats dd{margin:0;color:var(--ink)}
+.beats dd ul{margin:0;padding-left:1.15em}
+.beats dd li{margin-bottom:4px}
+.limit{margin:28px 0 0;padding:14px 18px;background:var(--accent-soft);font-size:14px;color:var(--ink2);border-left:3px solid var(--accent)}
+.limit b{color:var(--accent);margin-right:8px}
+.media-stack{display:grid;gap:28px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.row4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.wide{margin-top:36px}
+.seq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 16px;-webkit-overflow-scrolling:touch}
+.strip > .fig{flex:0 0 220px;scroll-snap-align:start}
+.strip .fig-frame{aspect-ratio:4/3}
+.strip-hint{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+.quotes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.quotes li{font-family:var(--serif);font-size:16.5px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.quotes li::before{content:"— ";color:var(--accent)}
+
+/* diagrams inner */
+.fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.fields span{border:1px solid var(--rule2);background:var(--paper);padding:8px 10px;font-size:13px;line-height:1.45}
+.fields span em{display:block;font-style:normal;font-size:11px;color:var(--muted)}
+.prov{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.prov li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;font-size:13.5px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.prov li b{font-family:var(--mono);font-size:12.5px}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.flow li{flex:1 1 150px;background:var(--paper);border:1px solid var(--rule2);padding:10px 12px;font-size:13.5px;line-height:1.5;position:relative}
+.flow li small{display:block;color:var(--muted);font-size:11.5px}
+.neq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.neq li{font-family:var(--serif);font-size:16px;padding:12px 14px;background:var(--paper);border-left:3px solid var(--teal)}
+.neq li i{font-style:normal;color:var(--accent);padding:0 6px}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:132px minmax(0,1fr) 72px;gap:12px;align-items:center;font-size:13.5px}
+.bar .track{height:14px;background:var(--paper2);position:relative}
+.bar .fill{position:absolute;inset:0 auto 0 0;background:var(--teal)}
+.bar .fail{position:absolute;inset:0 0 0 auto;background:repeating-linear-gradient(45deg,var(--accent) 0 3px,transparent 3px 7px)}
+.bar b{font-family:var(--mono);font-size:13px;text-align:right}
+.sep-scope{margin-top:16px;padding-top:14px;border-top:1px dashed var(--rule2)}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.cols2 h5{font-size:12px;letter-spacing:.12em;margin:0 0 8px}
+.cols2 ul{margin:0;padding-left:1.15em;font-size:14px}
+.cols2 li{margin-bottom:6px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);margin:24px 0 0}
+.nums div{padding:12px 12px 12px 0;border-right:1px solid var(--rule)}
+.nums div + div{padding-left:12px}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font-family:var(--serif);font-size:28px;line-height:1.15}
+.nums span{font-size:12.5px;color:var(--ink2);line-height:1.5;display:block}
+.loop{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;counter-reset:l}
+.loop li{counter-increment:l;padding:16px 14px 18px 0;border-top:2px solid var(--ink);font-family:var(--serif);font-size:16px;line-height:1.45;position:relative}
+.loop li + li{padding-left:14px;border-left:1px solid var(--rule)}
+.loop li::before{content:counter(l,decimal-leading-zero);display:block;font-family:var(--mono);font-size:11px;color:var(--accent);margin-bottom:6px}
+.loop li:last-child::after{content:"↺ 回到下一次任务";display:block;font-family:var(--sans);font-size:11.5px;color:var(--muted);margin-top:8px}
+
+/* ---------- topics / storyboards / prompts ---------- */
+.topics{list-style:none;margin:0;padding:0;columns:2;column-gap:48px;counter-reset:tp}
+.topics li{break-inside:avoid;counter-increment:tp;padding:14px 0 16px;border-top:1px solid var(--rule);display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 10px}
+.topics li::before{content:counter(tp,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--accent);padding-top:5px}
+.topics b{font-family:var(--serif);font-size:18px;display:block;line-height:1.45}
+.topics span{font-size:14px;color:var(--ink2)}
+.sb{padding:36px 0;border-top:1px solid var(--rule)}
+.sb:first-of-type{border-top:2px solid var(--ink)}
+.sb-head{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;margin-bottom:16px}
+.sb-head h3{margin:0}
+.sb-head .copy{margin-left:auto}
+.sb ol.cut{margin:0;padding:0;list-style:none}
+.sb ol.cut li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+.sb ol.cut li time{font-family:var(--mono);font-size:12.5px;color:var(--accent);padding-top:2px}
+.prompt{padding:28px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px}
+.prompt:first-of-type{border-top:2px solid var(--ink)}
+.prompt h3{font-size:19px;margin:0}
+.prompt h3 span{display:block;font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:4px}
+.prompt blockquote{margin:0;font-size:15.5px;line-height:1.9;background:var(--sheet);border:1px solid var(--rule);padding:18px 20px;user-select:text;-webkit-user-select:text}
+.prompt .copy{margin-top:10px}
+.copy{border:1px solid var(--ink);background:transparent;padding:5px 12px;border-radius:3px;font-size:12.5px;cursor:pointer}
+.copy:hover{background:var(--ink);color:var(--paper)}
+
+/* ---------- gallery ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--rule2);background:transparent;border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;line-height:1.5}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip small{color:inherit;opacity:.65;margin-left:4px;font-variant-numeric:tabular-nums}
+.gal-ctrl{display:grid;gap:12px;padding:20px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);margin-bottom:28px}
+.gal-ctrl .lbl{font-size:11.5px;letter-spacing:.14em;color:var(--muted);margin-right:8px;min-width:3em;display:inline-block}
+.gal-row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.gal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.g-item{min-width:0;display:flex;flex-direction:column}
+.g-thumb{all:unset;cursor:zoom-in;position:relative;display:block;width:100%;aspect-ratio:4/3;background:var(--paper2);overflow:hidden}
+.g-thumb:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.g-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.g-item.concept .g-thumb{background:#E9E6E1}
+.g-top{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.g-id{font-family:var(--mono);font-size:12px}
+.g-item h4{font-size:16px;line-height:1.45;margin:6px 0 2px}
+.g-meta{font-size:12.5px;color:var(--muted);margin:0}
+.g-cap{font-size:13px;color:var(--ink2);margin:6px 0 8px;line-height:1.65}
+.g-act{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:auto}
+.g-act a{font-size:12px}
+.gal-more{display:flex;gap:12px;justify-content:center;align-items:center;margin:40px 0 0;flex-wrap:wrap}
+.print-catalog{display:none}
+
+/* ---------- sources ---------- */
+.sources tr.flash td{background:var(--accent-soft);transition:background .3s}
+.sources td:first-child{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.sources .path{display:block;color:var(--muted);margin-top:4px}
+.refs{font-size:13.5px;margin:0;padding-left:1.2em}
+.refs li{margin-bottom:8px}
+.refs .mono{color:var(--muted)}
+
+/* ---------- boundary ---------- */
+.neq5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);margin:0 0 40px}
+.neq5 div{padding:20px 14px 20px 0;font-family:var(--serif);font-size:19px;line-height:1.45;border-right:1px solid var(--rule)}
+.neq5 div + div{padding-left:14px}
+.neq5 div:last-child{border-right:0}
+.neq5 i{font-style:normal;color:var(--accent);display:block;font-size:22px;line-height:1}
+.evid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:24px 0 40px}
+.evid > div{border-top:3px solid var(--ink);padding-top:12px;font-size:14px}
+.evid > div:nth-child(1){border-color:var(--accent)}
+.evid > div:nth-child(2){border-color:var(--teal)}
+.evid h4{margin-bottom:6px}
+.evid p{margin:0 0 6px;color:var(--ink2)}
+.closing{font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.5;max-width:22em;margin:64px 0 0}
+footer{padding:40px 56px 64px;max-width:1160px;margin:0 auto;border-top:1px solid var(--rule);font-size:12.5px;color:var(--muted)}
+
+/* ---------- tray (selection) ---------- */
+.tray{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--sheet);border-left:1px solid var(--rule2);z-index:60;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .25s ease;box-shadow:-20px 0 40px rgba(28,26,23,.08)}
+.tray.open{transform:none}
+.tray[hidden]{display:flex!important;visibility:hidden}
+.tray.open[hidden]{visibility:visible}
+.tray-h{display:flex;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid var(--rule)}
+.tray-h h2{font-family:var(--serif);font-size:20px;margin:0;flex:1}
+.x{all:unset;cursor:pointer;width:34px;height:34px;display:grid;place-items:center;font-size:22px;border-radius:50%}
+.x:hover{background:var(--paper2)}
+.x:focus-visible{outline:3px solid var(--accent)}
+.tray-b{flex:1;overflow:auto;padding:12px 20px}
+.tray-b .storage{font-size:12px;color:var(--muted);margin:0 0 10px}
+.sel-list{list-style:none;margin:0;padding:0}
+.sel-list li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+.sel-list img{width:64px;height:48px;object-fit:contain;background:var(--paper2);display:block}
+.sel-list .t1{font-size:13.5px;line-height:1.4}
+.sel-list .t1 b{font-family:var(--mono);font-size:12px;font-weight:400;margin-right:6px}
+.sel-list .t2{font-size:11.5px;color:var(--muted)}
+.sel-list button{border:1px solid var(--rule2);background:transparent;font-size:12px;border-radius:3px;padding:2px 8px;cursor:pointer}
+.tray-f{padding:14px 20px 18px;border-top:1px solid var(--rule);display:grid;gap:8px}
+.tray-f .acts{display:flex;flex-wrap:wrap;gap:8px}
+.tray-f textarea{width:100%;height:140px;font:12px/1.5 var(--mono);border:1px solid var(--rule2);background:#fff;padding:8px;resize:vertical}
+.scrim{position:fixed;inset:0;background:rgba(28,26,23,.25);z-index:55}
+.scrim[hidden]{display:none}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(22,20,18,.96);display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:minmax(0,1fr);color:#EEE9E0}
+.lb[hidden]{display:none}
+.lb-stage{display:flex;align-items:center;justify-content:center;padding:28px;min-width:0;min-height:0;height:100%;overflow:hidden}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;background:#2A2724}
+.lb-stage.concept img{background:#E9E6E1;padding:2%}
+.lb-info{background:#1E1C19;border-left:1px solid #3A3631;overflow:auto;padding:16px 22px 28px;font-size:13.5px;line-height:1.7}
+.lb-bar{display:flex;align-items:center;gap:6px;margin-bottom:16px}
+.lb-bar span{flex:1;font-family:var(--mono);font-size:12px;color:#A9A195}
+.lb-bar button{all:unset;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;border:1px solid #4A453E;border-radius:50%;font-size:16px}
+.lb-bar button:hover{background:#3A3631}
+.lb-bar button:focus-visible{outline:3px solid #E07A5F}
+.lb-info h3{color:#fff;font-size:21px;margin:10px 0 14px}
+.lb-info dl{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px 12px;margin:0}
+.lb-info dt{color:#A9A195;font-size:12px;padding-top:2px}
+.lb-info dd{margin:0;overflow-wrap:anywhere}
+.lb-info dd.mono{font-size:11.5px;color:#D6CFC3}
+.lb-info a{color:#9FD3CD}
+.lb .tag.k-real{color:#EEE9E0}
+.lb .tag.k-concept{background:transparent;color:#F19C84;border-color:#F19C84}
+.lb .tag.k-cad{background:transparent;color:#8FCFC6;border-color:#8FCFC6}
+.lb .tag.k-eng{color:#8FCFC6}
+.lb .tag.k-ref{color:#B9B1A5}
+.lb-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.lb-acts button,.lb-acts a{border:1px solid #6A645B;background:transparent;color:#EEE9E0;padding:6px 12px;border-radius:3px;font-size:12.5px;cursor:pointer;text-decoration:none}
+.lb-acts button[aria-pressed="true"]{background:#EEE9E0;color:#1C1A17}
+
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:3px;font-size:13.5px;z-index:90;max-width:calc(100% - 32px);opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+
+/* ---------- responsive ---------- */
+@media (max-width:1180px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  #tocToggle{display:inline-block}
+  #toc{position:fixed;top:var(--top);left:0;right:0;height:auto;max-height:calc(100vh - var(--top));background:var(--sheet);z-index:45;border-right:0;border-bottom:1px solid var(--rule2);display:none;box-shadow:0 18px 30px rgba(28,26,23,.08)}
+  #toc.open{display:block}
+  #toc ol{columns:2;column-gap:24px}
+  #toc li{break-inside:avoid}
+}
+@media (max-width:980px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:32px;padding:40px 32px 36px}
+  .stats{padding:0 32px 48px}
+  .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .stat:nth-child(4){border-right:0}
+  .stat:nth-child(5){padding-left:0}
+  .stat:nth-child(n+5){border-top:1px solid var(--rule)}
+  .sec{padding:72px 32px 32px}
+  .sec-head,.case-head{grid-template-columns:minmax(0,1fr)}
+  .sec-head .lede,.case-head .src{grid-column:1}
+  .sec-no{padding-top:0;margin-bottom:6px}
+  .case-grid,.case-grid.flip{grid-template-columns:minmax(0,1fr);gap:28px}
+  .case-grid.flip > :first-child{order:0}
+  .routes{grid-template-columns:minmax(0,1fr)}
+  .route,.route + .route{padding:20px 0;border-right:0;border-bottom:1px solid var(--rule)}
+  .rail{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g:nth-child(4n){border-right:1px solid var(--rule)}
+  .g:nth-child(2n){border-right:0}
+  .g:not(:nth-child(4n+1)){padding-left:0}
+  .g:nth-child(2n){padding-left:18px}
+  .gal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .row4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .loop{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .loop li:nth-child(4){padding-left:0;border-left:0}
+  .neq5{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .neq5 div{border-bottom:1px solid var(--rule)}
+  .neq5 div:nth-child(2n){border-right:0}
+  .neq5 div:nth-child(2n+1){padding-left:0}
+  .evid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .prompt{grid-template-columns:minmax(0,1fr);gap:12px}
+  .lb{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1.3fr) minmax(0,1fr)}
+  .lb-info{border-left:0;border-top:1px solid #3A3631}
+  footer{padding:32px}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .topbar{padding:0 12px;gap:8px}
+  .brand small{display:none}
+  #toc ol{columns:1}
+  .hero{padding:28px 18px 28px}
+  .deck{font-size:16.5px}
+  .stats{padding:0 18px 40px}
+  .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat,.stat + .stat{padding:14px 10px 12px 0;border-right:0;border-top:1px solid var(--rule)}
+  .stat:nth-child(odd){border-right:1px solid var(--rule)}
+  .stat:nth-child(even){padding-left:12px}
+  .stat b{font-size:30px}
+  .sec{padding:56px 18px 24px}
+  .sec-head{margin-bottom:28px}
+  .bp-row{grid-template-columns:36px minmax(0,1fr);gap:4px 10px}
+  .bp-row .c{grid-column:2}
+  .two,.cols2,.row2,.row3,.seq{grid-template-columns:minmax(0,1fr)}
+  .row4{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .tl::before{left:6px}
+  .tl li{grid-template-columns:minmax(0,1fr);padding-left:28px}
+  .tl li::before{left:2px}
+  .tl time{text-align:left;padding-right:0}
+  .rail{grid-template-columns:minmax(0,1fr)}
+  .g,.g:nth-child(2n){padding-left:0;border-right:0}
+  .beats{grid-template-columns:minmax(0,1fr);gap:2px}
+  .beats dd{margin-bottom:12px}
+  .quotes,.neq{grid-template-columns:minmax(0,1fr)}
+  .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nums div:nth-child(2){border-right:0}
+  .nums div:nth-child(3){padding-left:0}
+  .nums div:nth-child(n+3){border-top:1px solid var(--rule)}
+  .loop{grid-template-columns:minmax(0,1fr)}
+  .loop li,.loop li + li{padding-left:0;border-left:0}
+  .topics{columns:1}
+  .gal-grid{grid-template-columns:minmax(0,1fr)}
+  .neq5,.evid{grid-template-columns:minmax(0,1fr)}
+  .neq5 div,.neq5 div + div{padding-left:0;border-right:0}
+  .snap-note{flex-direction:column;gap:4px}
+  .lb-stage{padding:12px}
+  .filters .count{margin-left:0;width:100%}
+  .filters input[type="search"]{width:100%}
+  .bar{grid-template-columns:96px minmax(0,1fr) 56px}
+  .sb ol.cut li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .prov li{grid-template-columns:minmax(0,1fr);gap:2px}
+  /* stacked tables */
+  table.stack thead{display:none}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack tr{border-bottom:1px solid var(--rule2);padding:10px 0}
+  table.stack td{border:0;padding:4px 0}
+  table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.08em;color:var(--muted);font-family:var(--sans);font-weight:400}
+  .matrix td.ok::before,.matrix td.gap::before{content:attr(data-label)}
+  .tasks td:nth-child(1),.tasks td:nth-child(2){white-space:normal}
+  footer{padding:28px 18px 48px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tray,.toast{transition:none}}
+
+/* ---------- print ---------- */
+@media print{
+  @page{margin:16mm 14mm}
+  body{background:#fff;font-size:10.5pt;overflow:visible}
+  .topbar,#toc,.tray,.scrim,.lb,.toast,.no-print,.pick,.copy,.filters,.gal-ctrl,.gal-grid,.gal-more,.g-act,.skip,.tb-btn{display:none!important}
+  .shell{display:block}
+  .sec{padding:24px 0 8px;max-width:none;break-before:auto}
+  .hero{padding:0 0 16px;display:block}
+  .hero-fig{max-width:70%;margin-top:12px}
+  .stats{padding:0 0 16px}
+  .case,.sb,.prompt,.g,.fig,.diagram,table.t tr,.tl li{break-inside:avoid}
+  .fig-frame{max-height:90mm;background:#f3f3f3}
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}
+  .strip > .fig{flex:none}
+  .print-catalog{display:block}
+  a{color:inherit;text-decoration:none}
+  .tbl-wrap{overflow:visible}
+  .tray[hidden]{display:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar" role="banner">
+  <button class="tb-btn" id="tocToggle" aria-expanded="false" aria-controls="toc">目录</button>
+  <a class="brand" href="#top">AI 项目管理 × AI 控制器<small>全景素材文档 · 2026-11-10 整理</small></a>
+  <button class="tb-btn" id="trayOpen" aria-haspopup="dialog" aria-controls="tray" aria-label="打开选片清单">选片<span class="n" id="selCount">0</span></button>
+</header>
+
+<div class="shell">
+<nav id="toc" aria-label="文档目录">
+  <p>目录</p>
+  <ol>
+    <li><a href="#top"><span>00</span>开篇与统计</a></li>
+    <li><a href="#route"><span>01</span>阅读路由</a></li>
+    <li><a href="#blueprint"><span>02</span>宏观蓝图</a></li>
+    <li><a href="#maturity"><span>03</span>已落地 / 待完善</a></li>
+    <li><a href="#timeline"><span>04</span>阶段时间线</a></li>
+    <li><a href="#stages"><span>05</span>8 阶段 · 52 任务</a></li>
+    <li><a href="#chat"><span>06</span>群聊自动化</a></li>
+    <li><a href="#design"><span>07</span>ID 与 CMF</a></li>
+    <li><a href="#engineering"><span>08</span>工程与验证</a></li>
+    <li><a href="#tools"><span>09</span>独立工具：合流 / kbsync</a></li>
+    <li><a href="#reuse"><span>10</span>行业经验复用</a></li>
+    <li><a href="#claude"><span>11</span>Claude 已有贡献</a></li>
+    <li><a href="#topics"><span>12</span>18 个编导选题</a></li>
+    <li><a href="#storyboards"><span>13</span>4 条分镜路线</a></li>
+    <li><a href="#prompts"><span>14</span>6 个提示词</a></li>
+    <li><a href="#gallery"><span>15</span>完整图库 · 选片</a></li>
+    <li><a href="#sources"><span>16</span>来源目录</a></li>
+    <li><a href="#boundary"><span>17</span>能力 / 验证边界</a></li>
+  </ol>
+  <div class="toc-foot">本文为编辑整理与方法提炼，不是原始群聊逐字稿或产品验收报告。</div>
+</nav>
+
+<main id="main">
+
+<!-- ======================= 00 HERO ======================= -->
+<section id="top" aria-labelledby="h-top">
+  <div class="hero">
+    <div>
+      <p class="kicker"><b>项目全景素材文档</b> · 编导选材工作台 · 整理日期 2026-11-10（Asia/Taipei）</p>
+      <h1 id="h-top">行业经验，<br>如何成为 AI 时代<br><em>可调用的能力</em></h1>
+      <p class="deck">把目标、约束、选择、验证和复盘记录下来，行业经验就能转化成可反复调用的项目能力。同一份真实记录，可以同时服务研发、项目管理、知识传承和内容传播。</p>
+      <p class="deck">这份文档以「AI 键盘 / AI Agent 控制器」项目为样本，把群聊、设计、工程、多 AI 协作与验证的真实过程，整理成可检索的故事、证据和素材。</p>
+      <p class="hero-note">内部历史代号“AI 键盘”，对外可称“AI Agent 控制器”：希望让人在大屏前，通过指向、圈画、按住说话和确认来表达对 AI 的修改意图。macOS 先行、“站立大屏前圈画并指挥 AI 改代码”是 2026-10-27 规划中确认的主场景（S02）。完整系统尚未在真实用户环境中跑通。</p>
+    </div>
+    <figure class="hero-fig" id="heroFig" data-hero="A073">
+      <div class="label-row"><span class="tag k-concept">概念图</span><span class="small muted">AI 概念图，仅表达设计意图；不是制造 CAD、实拍或人体工学实测。</span></div>
+      <div class="frame"><button class="fig-open" data-open="A073" aria-label="放大查看 A073 白灰拇指弧概念图"><img id="heroImg" alt="A073 白灰拇指弧概念图：米白主体与灰色握面以一条弧线分界，四个视角" data-src-id="A073"></button></div>
+      <figcaption><span class="mono">A073</span> 认可输入 · 白灰拇指弧 · 2026-11-04—05 · S13。当轮用户认可的白灰拇指弧图；图像认可不等于曲面与制造冻结，上肩光效是概念，不是已实测的光学机构。</figcaption>
+    </figure>
+  </div>
+  <div class="stats" aria-labelledby="h-stats">
+    <h2 id="h-stats" class="sr-only">本轮资料整理统计</h2>
+    <div class="stats-grid">
+      <div class="stat"><b data-count="assets">89</b><span>图库素材条目</span></div>
+      <div class="stat"><b data-count="unique">89</b><span>不同原件 SHA-256</span></div>
+      <div class="stat"><b data-count="sources">27</b><span>份原始来源（带哈希）</span></div>
+      <div class="stat"><b>12</b><span>个可讲案例 C01–C12</span></div>
+      <div class="stat"><b>18</b><span>个编导选题</span></div>
+      <div class="stat"><b>4</b><span>条分镜路线</span></div>
+      <div class="stat"><b>6</b><span>个可复制提示词</span></div>
+      <div class="stat"><b data-count="tasks">52</b><span>项任务（2026-10-27 规划快照）</span></div>
+    </div>
+    <p class="stats-note">以上是本轮资料整理的数量（素材与来源以《素材目录.json》的 counts 为准），不是工程进度、良率、销量或商业 ROI。</p>
+  </div>
+</section>
+
+<!-- ======================= 01 ROUTE ======================= -->
+<section class="sec" id="route" aria-labelledby="h-route">
+  <div class="sec-head"><div class="sec-no">01 / 阅读路由</div><h2 id="h-route">三类读者，三条进入方式</h2>
+    <p class="lede">优先服务宣传编导：找到故事和画面；同时保留团队成员找原件、负责人看依据和风险所需的证据。</p></div>
+  <div class="routes">
+    <div class="route"><p class="who">宣传编导</p><p>找故事、找画面、知道每张图能说到哪一步。</p>
+      <ol><li><a href="#topics">18 个选题</a></li><li><a href="#storyboards">4 条分镜路线</a></li><li><a href="#gallery">图库筛选与选片导出</a></li><li><a href="#prompts">T06 投喂 AI 编导</a></li></ol></div>
+    <div class="route"><p class="who">团队成员</p><p>找到当前版本、真实原件与历史规划，不把旧状态当今天。</p>
+      <ol><li><a href="#maturity">已落地 / 待完善矩阵</a></li><li><a href="#stages">52 任务快照（可筛选）</a></li><li><a href="#sources">27 份来源与哈希</a></li></ol></div>
+    <div class="route"><p class="who">产品 / 工程负责人</p><p>看依据、风险和下一步：哪些已有证据，哪些不能宣称。</p>
+      <ol><li><a href="#blueprint">宏观蓝图</a></li><li><a href="#engineering">CAD / PCB / 供应链 / 模拟 / 局部实物</a></li><li><a href="#boundary">能力 / 验证边界</a></li></ol></div>
+  </div>
+  <nav class="chain" aria-label="叙事结构">
+    <a href="#top">人的意图</a><i>→</i><a href="#blueprint">项目蓝图</a><i>→</i><a href="#chat">群聊沉淀</a><i>→</i><a href="#design">设计迭代</a><i>→</i><a href="#c06">工程约束</a><i>→</i><a href="#claude">多 AI 协作</a><i>→</i><a href="#c07">验证和纠错</a><i>→</i><a href="#reuse">经验复用</a><i>→</i><a href="#gallery">内容资产</a>
+  </nav>
+  <h3 style="margin-top:40px">画面标签怎么读</h3>
+  <div class="legend">
+    <div><span class="tag k-real">真实截图</span><span>历史项目操作中的阶段截图，非连续录屏；仅证明当时所见。</span></div>
+    <div><span class="tag k-concept">概念图</span><span>AI 概念图，仅表达设计意图；不是制造 CAD、实拍或人体工学实测。</span></div>
+    <div><span class="tag k-cad">CAD渲染</span><span>由真实 CAD 几何生成，非实体照片；限定几何检查不代表实物通过。</span></div>
+    <div><span class="tag k-eng">工程示意</span><span>依据工程文件制作的 CAM 渲染 / 接线说明图，非操作截图或实物验收。</span></div>
+    <div><span class="tag k-ref">用户参考</span><span>用户手绘或参考输入，保留历史语境，不作为当前冻结设计。</span></div>
+    <div><span class="tag k-edit">本轮整理</span><span>本轮编辑绘制的结构图、流程图、选题与分镜；不是原始操作画面。</span></div>
+    <div><span class="tag k-rec">记录整理</span><span>缺少实景截图时，依据真实源记录整理的文字图表；不伪造聊天或测试界面。</span></div>
+  </div>
+</section>
+
+<!-- ======================= 02 BLUEPRINT ======================= -->
+<section class="sec" id="blueprint" aria-labelledby="h-bp">
+  <div class="sec-head"><div class="sec-no">02 / 宏观蓝图</div><h2 id="h-bp">统一管理信息，而不是宣称所有系统已经打通</h2>
+    <p class="lede">依据现有工作提炼的七层总体蓝图。蓝图本身是本轮编辑整理，用来说明各种零散能力在一个项目里应当落在哪里。</p></div>
+  <figure class="diagram" aria-labelledby="bp-cap">
+    <div class="dh"><span class="tag k-edit">本轮整理</span><b>七层项目信息蓝图</b><span class="small muted">编辑结构图，非系统架构实拍</span></div>
+    <div class="bp">
+      <div class="bp-row"><span class="n">L1</span><span class="l">输入层</span><span class="c">群聊意见、图像、原件、用户手绘、供应商资料、代码、订单。</span></div>
+      <div class="bp-row"><span class="n">L2</span><span class="l">识别层</span><span class="c">判断它属于需求、Bug / 评审、设计决策、采购状态还是资料检索；缺少的信息标“待补充”。</span></div>
+      <div class="bp-row"><span class="n">L3</span><span class="l">项目层</span><span class="c">项目 ID、模块、版本、里程碑、依赖、负责人、状态、证据入口。负责人和日期没有依据就留空。</span></div>
+      <div class="bp-row"><span class="n">L4</span><span class="l">执行层</span><span class="c">人做方向与关键取舍，AI 做检索 / 候选 / 代码 / 自动检查；外部工具返回真实结果。</span></div>
+      <div class="bp-row"><span class="n">L5</span><span class="l">验证层</span><span class="c">原件回读、保存重开、规则检查、模拟、设备测试与用户体验各自留证；没有证据不升级结论。</span></div>
+      <div class="bp-row"><span class="n">L6</span><span class="l">知识层</span><span class="c">用稳定问题 ID 记录失败、原因假设、修法、版本、反例和复测范围，形成下一次任务的输入。</span></div>
+      <div class="bp-row"><span class="n">L7</span><span class="l">传播层</span><span class="c">从同一份真实记录提取“起点—冲突—判断—动作—证据—余项”，形成宣传脚本和素材清单。</span></div>
+    </div>
+    <figcaption id="bp-cap">本轮整理：依据 S03–S06、S13–S19、S23–S26 等工作提炼的结构，不代表已建成一个统一平台。</figcaption>
+  </figure>
+  <div class="two">
+    <div><h4><span class="tag k-cad">已存在</span>已存在的能力片段</h4>
+      <ul><li>群聊新增问题登记及带图入库</li><li>原件查询</li><li>PCB 订单只读查询</li><li>项目本地工程归档</li><li>合流版本台账（独立项目）</li><li>知识库连接器软件（本地）</li><li>ID / CMF / CAD / 固件等工作</li></ul></div>
+    <div><h4><span class="tag k-concept">不能宣称</span>尚不能宣称的统一能力</h4>
+      <ul><li>全群历史自动采集</li><li>未归档二进制附件全自动搬运</li><li>可靠消息级去重</li><li>已有问题自动补图 / 状态同步</li><li>所有订单平台统一接入</li><li>全部项目与云端知识库持续实时同步</li><li>一键从需求到量产</li></ul></div>
+  </div>
+</section>
+
+<!-- ======================= 03 MATURITY ======================= -->
+<section class="sec" id="maturity" aria-labelledby="h-mat">
+  <div class="sec-head"><div class="sec-no">03 / 实际成熟度</div><h2 id="h-mat">已落地与待完善：各层的真实位置</h2>
+    <p class="lede">左列只写有证据的工作，右列写尚未证明的范围。两列一起读，才是这个模块的真实状态。</p></div>
+  <div class="tbl-wrap">
+  <table class="t matrix stack">
+    <thead><tr><th>模块</th><th>有证据的工作</th><th>尚未证明的范围</th><th>来源</th></tr></thead>
+    <tbody>
+      <tr><td>群聊问题库</td><td class="ok">2026-11-02 回读 5 条记录；BUG-0004 人工补原图，BUG-0005 新增自动带图；图片列和统计显示</td><td class="gap">可靠自动去重、原消息 ID、已有问题自动补图和状态更新</td><td>S03</td></tr>
+      <tr><td>原件查询</td><td class="ok">原生钉钉交互文档和 HTML 真实入口；E20C 单 ZIP 归档、下载 CRC / SHA、固定目录查询</td><td class="gap">完整历史遍历、未归档二进制自动转存、多成员真实验收</td><td>S03 / S04</td></tr>
+      <tr><td>PCB 生产查询</td><td class="ok">真实 PCB 订单接口、工具接入发布；1.9 移除 300 秒服务缓存；预览连续两次调用</td><td class="gap">临时通道长期稳定性；新版本群端复测；商城与 SMT 未接通；查询时间 / “勿打板”表达不稳定</td><td>S05</td></tr>
+      <tr><td>本地知识沉淀</td><td class="ok">全程索引、任务模板、稳定 EDA 问题 ID、原生文件和检查记录</td><td class="gap">不代表全量灾备；不同阶段私有归档有成功也有 404，不能统一称已同步</td><td>S06 / S23</td></tr>
+      <tr><td>合流</td><td class="ok">本机中文功能卡、分支 / 工作树 / 会话对账、版本预约、预演与合并单、可视界面</td><td class="gap">是独立项目；截图用磁吸背夹示例，不能冒充控制器任务接入</td><td>S24 / S25</td></tr>
+      <tr><td>kbsync</td><td class="ok">本地源代码、白名单 Markdown 校验、计划、增量状态、菜单栏应用说明</td><td class="gap">历史 Claude 回复停在凭据 / 操作人信息未就绪，不证明真推送</td><td>S26 + Claude 历史</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ======================= 04 TIMELINE ======================= -->
+<section class="sec" id="timeline" aria-labelledby="h-tl">
+  <div class="sec-head"><div class="sec-no">04 / 阶段时间线</div><h2 id="h-tl">从早期构思到本轮整理</h2>
+    <p class="lede">日期取自来源记录或归档日期。同一天出现的多项工作不是同一个冻结版本；后续记录可能修正早期说法。</p></div>
+  <ol class="tl">
+    <li><time>2026-09-08</time><div class="ev"><b>早期 ID 研究与设计构思</b><span class="small">手绘输入、六视图与握持场景概念（A021–A024）。早期 ID 历史，非当前签样。S08</span></div></li>
+    <li><time>2026-09-16</time><div class="ev"><b>软硬交互图与钉钉图文</b><span class="small">交互时序整理与钉钉原生图文尝试 / 交付（Claude 本地会话）。S01</span></div></li>
+    <li class="key"><time>2026-10-27</time><div class="ev"><b>规划快照：G0–G7 八阶段、52 项任务</b><span class="small">确认 macOS 先行与“站立大屏前圈画并指挥 AI 改代码”主场景。历史规划，不能当今天进度。S02</span></div></li>
+    <li><time>2026-10-29—11-01</time><div class="ev"><b>PCB 布局 v03：失败、修复与独立回读</b><span class="small">自动分割失败、地岛失败、零 DRC 与警告并存（A081–A096）；2026-10-30 Claude R4 局部复核与处置。S06 / S16</span></div></li>
+    <li><time>2026-11-01</time><div class="ev"><b>合流（独立项目）界面存图</b><span class="small">今天 / 看板 / 时间线 / 装配页面，示例数据来自磁吸背夹。S24 / S25</span></div></li>
+    <li class="key"><time>2026-11-02</time><div class="ev"><b>群聊问题库与原件索引</b><span class="small">5 条记录回读：人工归档、人工补图、自动新增带图分别发生。S03</span></div></li>
+    <li><time>2026-11-03</time><div class="ev"><b>历史群 E20C 原件归档与查询；ID 快速迭代</b><span class="small">单 ZIP 转存与下载校验（S04）；ID 过程 v1–v15 与 V16 20 份系列概念（S09 / S10）。</span></div></li>
+    <li><time>2026-11-04</time><div class="ev"><b>CMF 支线 V17 石墨 / V18 铝合金；采购时点</b><span class="small">CMF 概念探索（S11 / S12）；采购反转记录为 2026-11-04 历史时点（S17）。</span></div></li>
+    <li><time>2026-11-05</time><div class="ev"><b>PCB 订单查询迭代；拇指弧 ID → MD 交接</b><span class="small">真实 PCB 接口与助手预览（S05）；以 E24-R7 STEP 的 215 个实体为输入（S13）。</span></div></li>
+    <li class="key"><time>2026-11-06</time><div class="ev"><b>MD-R1 试制文件；链路模拟与局部实物</b><span class="small">ID 原生建模 R4 失败、R6 候选（S14）；FDM / PLA 试制交付（S15）；链路模拟与后续上板、音频 POC、固件框架、上位机、灵动岛、手焊方案（S18–S22、S27）；既有传播故事与 114 秒视频（S17）。</span></div></li>
+    <li><time>2026-11-10</time><div class="ev"><b>本轮整理</b><span class="small">事实底稿、89 项素材目录与 27 份来源核对，生成本文档。本轮未重新接设备测量、未重新查价。</span></div></li>
+  </ol>
+</section>
+
+<!-- ======================= 05 STAGES ======================= -->
+<section class="sec" id="stages" aria-labelledby="h-st">
+  <div class="sec-head"><div class="sec-no">05 / 历史底稿</div><h2 id="h-st">8 个阶段与 52 项任务：把愿景变成验收门槛</h2>
+    <p class="lede">AI 可以快速拆任务，但行业经验决定门槛是否完整、哪些问题必须先解决，以及什么证据才足以进入下一阶段。</p></div>
+  <div class="snap-note"><b>2026-10-27 规划快照</b><span>本节数据来自 S02，状态是当日记录，不是 2026-11-10 的实际进度。任务数量不等于进度百分比；建议角色尚未指派到个人。快照中负责人、计划日期、工时与证据链接为空，本页不补填，也不填写 EVT / DVT / PVT 通过状态。<span id="msNotes"></span></span></div>
+  <div class="rail" id="rail" aria-label="G0 至 G7 里程碑"></div>
+  <h3 style="margin:48px 0 16px">52 项任务 · 可检索</h3>
+  <div class="filters no-print" role="search" aria-label="任务筛选">
+    <label for="taskMs">里程碑</label><select id="taskMs"><option value="">全部</option></select>
+    <label for="taskQ">关键词</label><input type="search" id="taskQ" placeholder="任务、专业、交付物、状态…">
+    <button class="btn ghost" id="taskClear">清空条件</button>
+    <span class="count" id="taskCount" aria-live="polite"></span>
+  </div>
+  <div class="tbl-wrap">
+    <table class="t tasks stack no-link"><thead><tr><th>任务</th><th>里程碑</th><th>专业</th><th>任务名称</th><th>依赖</th><th>交付物与验收</th><th>建议角色</th><th>10-27 状态</th><th>优先级</th></tr></thead>
+    <tbody id="taskBody"></tbody></table>
+  </div>
+  <p class="empty" id="taskEmpty" hidden>没有符合条件的任务。<button class="btn ghost" data-clear="task">清空条件</button></p>
+</section>
+
+<!-- ======================= 06 CHAT ======================= -->
+<section class="sec" id="chat" aria-labelledby="h-chat">
+  <div class="sec-head"><div class="sec-no">06 / 群聊自动化</div><h2 id="h-chat">群聊里的项目管理：三个可讲案例</h2>
+    <p class="lede">群聊是项目信息最大的入口，也是最容易流失的地方。这三个案例分别对应“记下来”“找得到”“说得准”。</p></div>
+
+  <article class="case" id="c01" aria-labelledby="h-c01">
+    <header class="case-head"><span class="case-no">C01</span><h3 id="h-c01">一句评审意见如何成为项目资产</h3><p class="src">对应 S03 · 镜头 A004 评审图 → A001 带图记录 → 字段结构图（本轮重绘）</p></header>
+    <div class="case-grid">
+      <div>
+        <dl class="beats">
+          <dt>情境</dt><dd>群里有“双层差分和电不能这么走”“这里可以调整布局，放一整块 3.3 的铜”等评审意见。旧做法是聊天往上翻就找不到。实际做法是保留原话、来源群、提出日期、图片、待补充信息，把它登记成问题记录。</dd>
+          <dt>过程证据</dt><dd>最初 3 条是人工归档；第 4 条由用户在真实群里选中机器人艾特后登记为 BUG-0004；BUG-0004 的图片后来人工补入原记录；BUG-0005 验证新增自动带图入库。</dd>
+          <dt>专业判断</dt><dd>评审意见不是故障事实，建议不是根因；严重程度待评估，责任人不擅自指派。“过孔间距”的原话存在歧义，不擅自推断增大还是缩小。</dd>
+        </dl>
+        <figure class="diagram wide" aria-label="五条记录的来源方式">
+          <div class="dh"><span class="tag k-rec">记录整理</span><b>2026-11-02 回读的 5 条记录：来源方式各不相同</b></div>
+          <ul class="prov">
+            <li><b>BUG-0001～0003</b><span>人工归档：原群 PCB 评审意见</span></li>
+            <li><b>BUG-0004</b><span>用户在真实群里艾特机器人登记；图片后来<strong>人工补入</strong>原记录</span></li>
+            <li><b>BUG-0005</b><span>验证<strong>新增自动带图</strong>入库</span></li>
+          </ul>
+          <figcaption>依据 S03 文字整理。这 5 条是 2026-11-02 的历史读回，不是问题库永久总数；不能把 5 条都说成全自动完成。</figcaption>
+        </figure>
+      </div>
+      <div class="media-stack">
+        <figure class="fig" data-asset="A004" data-step="① 群里的评审原图"></figure>
+        <figure class="fig" data-asset="A001" data-step="② 带图、带来源的问题记录"></figure>
+      </div>
+    </div>
+    <figure class="diagram wide" aria-label="问题记录字段结构">
+      <div class="dh"><span class="tag k-edit">本轮整理</span><b>③ 问题记录字段结构（本轮重绘）</b></div>
+      <div class="fields">
+        <span>原话<em>保留原文，不改写</em></span><span>来源群<em>出处可回溯</em></span><span>提出日期<em>按消息日期</em></span><span>图片<em>现场图 / 评审图</em></span>
+        <span>涉及版本<em>缺失则待补充</em></span><span>复现 / 预期 / 实际<em>缺失则待补充</em></span><span>严重程度<em>待评估</em></span><span>责任人<em>留空，不擅自指派</em></span>
+      </div>
+      <figcaption>编辑结构图，概括 S03 记录与 T02 提示词中的字段原则，不是钉钉界面截图。</figcaption>
+    </figure>
+    <p class="limit"><b>边界</b>可靠自动去重、原消息 ID、已有问题自动补图和状态更新仍未证明。</p>
+  </article>
+
+  <article class="case" id="c02" aria-labelledby="h-c02">
+    <header class="case-head"><span class="case-no">C02</span><h3 id="h-c02">机器人找到了文档，却没找到我要的文件</h3><p class="src">对应 S03 / S04 · 镜头 A005 失败 → A006 归档目录 → A008 返回原件；A002 原生文档 / HTML</p></header>
+    <dl class="beats" style="max-width:52em">
+      <dt>冲突</dt><dd>检索机器人只返回过程 Markdown，用户要的是交互设计原件、HTML 或电路 ZIP。</dd>
+      <dt>修正</dt><dd>明确“先给 1–3 份真实原件”，逐个核对原生钉钉文档与 HTML 节点；历史群里的 E20C 原件通过文件卡“添加副本到”转存，再从知识库实际下载，核对 368264 字节、SHA 和 ZIP CRC；最后发布固定目录的只读查询，并重放原失败提问。</dd>
+      <dt>结果边界</dt><dd>本次验证了一个 ZIP 与已归档目录查询。尚未实现完整群历史自动抓取、未归档附件全自动搬运。ZIP 完整不等于内部电路通过，也不构成允许重复投板。</dd>
+    </dl>
+    <div class="seq wide">
+      <figure class="fig" data-asset="A005" data-step="① 失败：找不到原件"></figure>
+      <figure class="fig" data-asset="A006" data-step="② 归档：ZIP 进入知识库"></figure>
+      <figure class="fig" data-asset="A008" data-step="③ 重放：返回原件入口"></figure>
+    </div>
+    <div class="row2 wide">
+      <figure class="fig" data-asset="A002" data-step="原生文档与 HTML 入口"></figure>
+      <figure class="fig" data-asset="A007" data-step="发布后预览返回原件"></figure>
+    </div>
+    <p class="limit"><b>边界</b>单个 ZIP 完整校验 ≠ 工程验收；完整历史遍历、未归档二进制自动转存、多成员真实验收尚未证明。</p>
+  </article>
+
+  <article class="case" id="c03" aria-labelledby="h-c03">
+    <header class="case-head"><span class="case-no">C03</span><h3 id="h-c03">“现在到哪一步了？”必须回答本次查到什么</h3><p class="src">对应 S05 · 本轮没有找到可确认的订单群回复本地截图，只提供文字证据与源记录，不制作伪聊天图</p></header>
+    <div class="case-grid">
+      <div>
+        <dl class="beats">
+          <dt>实际过程</dt><dd>为 PCB 查询建立只读接口，处理平台连通问题，再接到助手；界面信息过密后简化为工序箭头、突出最近有记录的工序，发货 / 物流放第二行。只改提示词没解决最新订单排序，改为程序按真实下单时间计算，并注明缺日期记录不参与排序。</dd>
+          <dt>后续</dt><dd>用户质疑旧结果，发现服务端有 300 秒缓存；1.9 移除缓存，隔离测试两次均触发底层查询，钉钉预览也两次实际调用。没有证据证明所有旧回答都是缓存导致，也不代表平台无延迟。</dd>
+          <dt>现有限制</dt><dd><ul><li>Cloudflare 临时通道，不保证长期可用</li><li>新版本群端复测不足</li><li>回复仍出现查询时间不显示、文件名漏“勿打板”</li><li>商城与 SMT 订单未接通</li></ul></dd>
+        </dl>
+      </div>
+      <div class="media-stack">
+        <figure class="diagram" aria-label="订单查询迭代过程">
+          <div class="dh"><span class="tag k-rec">记录整理</span><b>订单查询的迭代顺序</b><span class="small muted">无群回复截图</span></div>
+          <ol class="flow">
+            <li>只读接口<small>真实 PCB 订单接口</small></li><li>平台连通<small>临时通道</small></li><li>接入助手<small>工具发布</small></li>
+            <li>界面简化<small>工序箭头 + 第二行物流</small></li><li>程序排序<small>按真实下单时间</small></li><li>1.9 去缓存<small>移除 300 秒缓存，两次调用验证</small></li>
+          </ol>
+          <figcaption>依据 S05 文字整理，非实时查询画面。</figcaption>
+        </figure>
+        <figure class="diagram" aria-label="订单状态的行业判断">
+          <div class="dh"><span class="tag k-edit">本轮整理</span><b>行业判断：这些状态不能互相替代</b></div>
+          <ul class="neq">
+            <li>工序开始<i>≠</i>完成</li><li>预计发货<i>≠</i>承诺时刻</li><li>发货<i>≠</i>签收<i>≠</i>现场入库</li><li>浏览器看得到商城订单<i>≠</i>接口授权成功</li>
+          </ul>
+          <figcaption>接口没给预计到货，就不要编。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ======================= 07 DESIGN ======================= -->
+<section class="sec" id="design" aria-labelledby="h-design">
+  <div class="sec-head"><div class="sec-no">07 / ID 与 CMF 演变</div><h2 id="h-design">最有价值的，是被否定的理由</h2>
+    <p class="lede">从手绘到 C 背键，再到拇指弧——它们不是同一天的同一冻结版本。用户的设计判断，才是这一段最核心的素材。</p></div>
+
+  <article class="case" id="c04" aria-labelledby="h-c04">
+    <header class="case-head"><span class="case-no">C04</span><h3 id="h-c04">从手绘到 C 背键，再到拇指弧</h3><p class="src">对应 S08–S15 · 镜头 A021 / A022 → A031–A045 → A073 → A078 / A079；系列 A051–A070 提供更多备选</p></header>
+    <div class="case-grid">
+      <div>
+        <dl class="beats">
+          <dt>历史线</dt><dd>早期手绘与六视图 → C 背键布局与结构草案 → 低位前键、柔和贴掌、头部连续化 → 同色融合背键 → 白灰拇指弧认可图 → 真 CAD / MD。</dd>
+          <dt>拇指弧</dt><dd>把自然握持关系转成唯一识别线：白灰边界、低位键面、上肩短段光效服务同一个意图。光效是概念，不写成已实测光学机构。</dd>
+        </dl>
+      </div>
+      <div>
+        <h4 style="font-size:14px;letter-spacing:.08em;color:var(--muted);font-family:var(--sans);font-weight:400">用户的设计判断（转述，依据 S09 与后续设计理念核对；不是新引语）</h4>
+        <ul class="quotes">
+          <li>不要直棒</li><li>太圆 / 太简单</li><li>正面像车钥匙</li><li>造型像外星人</li><li>背键突兀</li><li>顶盖像“秃头”</li><li>前键应在拇指自然落点</li><li>右侧掌面不要放会被手遮挡的键</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wide">
+      <div class="strip" role="region" aria-label="ID 演变图带，可横向滚动" tabindex="0">
+        <figure class="fig fig-sm" data-asset="A021" data-step="手绘起点"></figure>
+        <figure class="fig fig-sm" data-asset="A022" data-step="早期六视图"></figure>
+        <figure class="fig fig-sm" data-asset="A023"></figure>
+        <figure class="fig fig-sm" data-asset="A031"></figure>
+        <figure class="fig fig-sm" data-asset="A032"></figure>
+        <figure class="fig fig-sm" data-asset="A033"></figure>
+        <figure class="fig fig-sm" data-asset="A034"></figure>
+        <figure class="fig fig-sm" data-asset="A035"></figure>
+        <figure class="fig fig-sm" data-asset="A036"></figure>
+        <figure class="fig fig-sm" data-asset="A037"></figure>
+        <figure class="fig fig-sm" data-asset="A038"></figure>
+        <figure class="fig fig-sm" data-asset="A039"></figure>
+        <figure class="fig fig-sm" data-asset="A040"></figure>
+        <figure class="fig fig-sm" data-asset="A041"></figure>
+        <figure class="fig fig-sm" data-asset="A042"></figure>
+        <figure class="fig fig-sm" data-asset="A043"></figure>
+        <figure class="fig fig-sm" data-asset="A044" data-step="融合背键"></figure>
+        <figure class="fig fig-sm" data-asset="A045" data-step="连续头部"></figure>
+        <figure class="fig fig-sm" data-asset="A073" data-step="认可图（概念）"></figure>
+        <figure class="fig fig-sm" data-asset="A078" data-step="真实 CAD"></figure>
+        <figure class="fig fig-sm" data-asset="A079"></figure>
+      </div>
+      <p class="strip-hint">图带可横向滚动，点击任一张放大查看完整说明。A031–A045 是用户多轮纠正中的历史候选，采用与否以 S09 原记录为准，不按版本号推断已签样。<button class="btn ghost no-print" data-goto-cat="ID系列">在图库查看 V16 20 份系列 →</button></p>
+    </div>
+  </article>
+
+  <article class="case" id="c05" aria-labelledby="h-c05">
+    <header class="case-head"><span class="case-no">C05</span><h3 id="h-c05">CMF 不是给壳换个颜色</h3><p class="src">对应 S07 / S11 / S12 / S13 · 镜头 A022、A071、A072、A073 对照</p></header>
+    <div class="row4">
+      <figure class="fig concept" data-asset="A022" data-step="早期：暖灰 / 深掌垫 / 金色点缀"></figure>
+      <figure class="fig concept" data-asset="A071" data-step="V17：冷石墨细磨砂"></figure>
+      <figure class="fig concept" data-asset="A072" data-step="V18：银灰金属 + 胶囊键"></figure>
+      <figure class="fig concept" data-asset="A073" data-step="白灰拇指弧：被认可的主线"></figure>
+    </div>
+    <div class="case-grid wide">
+      <dl class="beats">
+        <dt>三组方向</dt><dd>早期暖灰 / 深掌垫 / 金色点缀；V17 冷石墨细磨砂 / 深炭灰握面 / 同色低凸键；V18 银灰金属壳 / 黑握面 / 胶囊键。后续白灰拇指弧是被认可的另一主线，不能用金属支线覆盖。</dd>
+      </dl>
+      <dl class="beats">
+        <dt>写成 AI 约束</dt><dd>握持面和视觉面区分；用颜色、明度、凹凸、表面高光帮助识别；外观图中的金属、包胶和灯效必须再核对 RF、绝缘、重量、耐磨、汗液、装配和工艺成本。</dd>
+      </dl>
+    </div>
+    <p class="limit"><b>边界</b>这是根据本项目约束提炼的方法，不宣称材料样件测试已做完。外部用户参考照片只作来源背景，未纳入主要可选图库。</p>
+  </article>
+</section>
+
+<!-- ======================= 08 ENGINEERING ======================= -->
+<section class="sec" id="engineering" aria-labelledby="h-eng">
+  <div class="sec-head"><div class="sec-no">08 / 工程与验证</div><h2 id="h-eng">好看、装得下、接得通、买得到：要分别验</h2>
+    <p class="lede">CAD、PCB、供应链、固件、模拟与局部实物，各自有不同的证据。本节把每一种“通过”都写清覆盖范围和未测项。</p></div>
+
+  <article class="case" id="c06" aria-labelledby="h-c06">
+    <header class="case-head"><span class="case-no">C06</span><h3 id="h-c06">好看与装得下，要分别验</h3><p class="src">对应 S13 / S14 / S15 · 镜头 A073 概念 → A074–A077 历史偏差 → A078 / A079 最终试制几何</p></header>
+    <div class="row2">
+      <figure class="fig concept" data-asset="A073" data-step="概念图：设计意图"></figure>
+      <figure class="fig" data-asset="A078" data-step="真实 CAD：MD-R1 试制几何"></figure>
+    </div>
+    <div class="case-grid wide">
+      <div>
+        <dl class="beats">
+          <dt>输入</dt><dd>S13 用用户 E24-R7 STEP 的 215 个实体作为输入，板体不缩放。</dd>
+          <dt>偏差</dt><dd>初期 CAD 虽然限定静态交叠检查通过，但肩部、键面、灰面边界仍与认可图不一致。后续原生 ID R4 审形失败、扬声器候选容纳失败，保留恢复点再修 R6。</dd>
+          <dt>最终交付</dt><dd>本地 MD-R1 试制包包含 13 份打印用分面 STEP、13 份装配坐标 STL、13 份建议朝向 STL；文件封闭 / 非流形 / 自相交等限定检查通过；215 实体源配对与刚体关系复验、500 个 PCB 装入离散位置检查有记录。</dd>
+        </dl>
+        <div class="nums">
+          <div><b>215</b><span>E24-R7 STEP 实体输入，板体不缩放</span></div>
+          <div><b>13×3</b><span>分面 STEP / 装配 STL / 朝向 STL</span></div>
+          <div><b>11 HOLD</b><span>件连续曲面 STEP 高级交换仍 HOLD，2 件通过</span></div>
+          <div><b>500</b><span>个离散装入位置检查（非连续路径）</span></div>
+        </div>
+        <p class="small muted" style="margin-top:8px">数字只说明检查的范围，不是质量评分。</p>
+      </div>
+      <div class="media-stack">
+        <div class="row2">
+          <figure class="fig fig-sm" data-asset="A074" data-step="R1 六视图"></figure>
+          <figure class="fig fig-sm" data-asset="A075" data-step="R1 装配参考"></figure>
+          <figure class="fig fig-sm" data-asset="A076" data-step="R2 修形六视图"></figure>
+          <figure class="fig fig-sm" data-asset="A077" data-step="R2 装配参考"></figure>
+        </div>
+        <figure class="fig" data-asset="A079" data-step="最终试制包六视图"></figure>
+      </div>
+    </div>
+    <p class="limit"><b>边界</b>用户授权此轮先忽略电池，做 PLA / FDM 试握试装。没有实物打印、握持、装配、电气、声学、RF、耐久或生产通过结论。11 件连续曲面 STEP 仍 HOLD，不以基本 valid 代替高级 BOP 检查；离散 500 位置不证明连续路径全域无碰撞。</p>
+  </article>
+
+  <article class="case" id="c07" aria-labelledby="h-c07">
+    <header class="case-head"><span class="case-no">C07</span><h3 id="h-c07">DRC 的绿色，与工程师的判断</h3><p class="src">对应 S06 / S16 · 镜头 A084 失败、A088 失败地岛、A092 Claude 修复阶段、A094 / A096 零 DRC、A095 警告并列</p></header>
+    <div class="case-grid flip">
+      <div>
+        <dl class="beats">
+          <dt>检查范围</dt><dd>规则检查、库匹配、真实铜连通、锡膏 / 封装、声学、热、RF、制造和实体功能各有不同范围。不要把零 DRC 写成电路、制造或产品已经安全可靠。</dd>
+          <dt>Claude R4</dt><dd>在局部证据里发现背面 VBAT 旧线无过孔而孤立、U2.12 到 3V3 缺一段连接；修后由主执行者独立回读，并没有伪称 Claude 已经重新验收整板。另一间距判断要考虑圆角焊盘实际几何，不能把外接矩形估算直接当真。</dd>
+          <dt>可讲的失败</dt><dd><ul><li>自动分割导致旧对象 ID 失效</li><li>批量调用超时，可能实际已经执行</li><li>同号焊盘不能在逻辑压缩时漏掉物理连通</li><li>跨 EDA CAM 分析器可能漏开窗或重复计孔</li></ul>具体细节以 S06 稳定 EDA 条目与 S16 为准。</dd>
+        </dl>
+      </div>
+      <div class="media-stack">
+        <div class="row2">
+          <figure class="fig fig-sm" data-asset="A084" data-step="失败：自动分割"></figure>
+          <figure class="fig fig-sm" data-asset="A088" data-step="失败：地岛"></figure>
+        </div>
+        <figure class="fig" data-asset="A092" data-step="Claude R4 修复后重开"></figure>
+      </div>
+    </div>
+    <div class="row3 wide">
+      <figure class="fig fig-sm" data-asset="A094" data-step="零 DRC（R7）"></figure>
+      <figure class="fig fig-sm" data-asset="A095" data-step="同期：13 条警告"></figure>
+      <figure class="fig fig-sm" data-asset="A096" data-step="零 DRC（R8 主板）"></figure>
+    </div>
+    <p class="limit"><b>边界</b>零 DRC、连接性和库匹配警告是不同检查；画面中的历史状态不覆盖后续整改或实测。Claude 的局部审查与修复回归分开，非整板放行。</p>
+  </article>
+
+  <article class="case" id="c08" aria-labelledby="h-c08">
+    <header class="case-head"><span class="case-no">C08</span><h3 id="h-c08">选型到了下单时才发现：性能只是一个维度</h3><p class="src">对应 S17 及原采购资料 · 本轮不重新查价</p></header>
+    <div class="case-grid">
+      <div>
+        <dl class="beats">
+          <dt>历史时点</dt><dd>既有传播稿保存了 2026-11-04 采购时点：麦克风缺货等待与现货替代涨价，USB 插座起订量，精密电阻海外采购等。价格 / 库存不是今天报价，不用它们作当前购物建议。</dd>
+          <dt>稳妥旁白</dt><dd>“到了采购才发现，性能之外还有库存、交期、起订量和可焊性。”</dd>
+          <dt>方法提炼</dt><dd>给 AI 的 BOM 输入增加来源日期、可购渠道、现货数量、最小起订量、替代兼容性、焊接工艺和交期；方案与订单实际版本做配对。量化价格只在画面清楚标 2026-11-04 历史查询时使用。</dd>
+        </dl>
+      </div>
+      <figure class="diagram" aria-label="BOM 输入字段">
+        <div class="dh"><span class="tag k-edit">本轮整理</span><b>给 AI 的 BOM 输入，不止性能参数</b></div>
+        <div class="fields" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+          <span>性能参数<em>原有维度</em></span><span>来源日期<em>价格与库存的时点</em></span>
+          <span>可购渠道<em>实际能下单的地方</em></span><span>现货数量<em>是否需要等待</em></span>
+          <span>最小起订量<em>MOQ</em></span><span>替代兼容性<em>封装 / 引脚 / 参数</em></span>
+          <span>焊接工艺<em>手焊 / 回流可行性</em></span><span>交期<em>影响打样节奏</em></span>
+        </div>
+        <figcaption>方法提炼，不含具体价格。若需展示价格，必须在画面标明“2026-11-04 历史查询”。</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="case" id="c09" aria-labelledby="h-c09">
+    <header class="case-head"><span class="case-no">C09</span><h3 id="h-c09">两边测试都过了，接起来仍有 11 个问题</h3><p class="src">对应 S18 · 没有找到本轮可用链路界面截图，以下为模拟结果整理</p></header>
+    <div class="case-grid">
+      <div>
+        <dl class="beats">
+          <dt>做法</dt><dd>用真实固件 C 和上位机 JS 建立链路模拟，24 个场景 81 项检查。基线 61 / 81，20 项失败归为 11 个问题；修复后 81 / 81。</dd>
+          <dt>例子</dt><dd><ul><li>失焦重连循环</li><li>交还后切断鼠标</li><li>慢移被零偏吃掉</li><li>重连位移翻倍</li><li>还发现焊接方案未含临时按键，与点亮步骤冲突</li></ul></dd>
+          <dt>老练之处</dt><dd>先写“应该成立的行为”；只读真实两端源码；区分测试台自身时钟 bug 与产品 bug；否定不成立的“启动日志一定溢出”假设；不因脚本变绿就代替上板。</dd>
+        </dl>
+      </div>
+      <figure class="diagram" aria-label="链路模拟数字关系">
+        <div class="dh"><span class="tag k-rec">模拟结果整理</span><b>真实代码互连的模拟：数字关系</b></div>
+        <div class="bars">
+          <div class="bar"><span>基线</span><span class="track" role="img" aria-label="81 项中 61 项通过，20 项失败"><span class="fill" style="width:75.3%"></span><span class="fail" style="width:24.7%"></span></span><b>61/81</b></div>
+          <div class="bar"><span>修复后</span><span class="track" role="img" aria-label="81 项全部通过"><span class="fill" style="width:100%"></span></span><b>81/81</b></div>
+        </div>
+        <p class="small" style="margin:14px 0 0">24 个场景 · 81 项检查 · 20 项失败 → 归为 11 个问题</p>
+        <div class="sep-scope">
+          <div class="bar"><span>音频扩展模拟</span><span class="track" role="img" aria-label="另一套范围，89 项全部通过"><span class="fill" style="width:100%;background:var(--ink2)"></span></span><b>89/89</b></div>
+          <p class="small muted" style="margin:8px 0 0">后续音频扩展模拟是另一套范围，不与 81 / 81 混写为同一次结果。</p>
+        </div>
+        <figcaption>依据 S18 文字整理；全部为模拟结果，不是设备测试界面。</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article class="case" id="c10" aria-labelledby="h-c10">
+    <header class="case-head"><span class="case-no">C10</span><h3 id="h-c10">从模拟到局部实物：进步要说清楚边界</h3><p class="src">对应 S18 / S19 · 纠正旧宣传稿“板子始终未上电”的说法</p></header>
+    <div class="prose"><p>这是需要纠正旧宣传稿的关键：S18 已有明确上板记录，S19 有后续实物麦克风 POC。不要沿用旧稿“板子始终未上电”，也不要写成“控制器整体量产验证通过”。本轮只回读已存记录，没有重新接设备测量。</p></div>
+    <figure class="diagram wide" aria-label="局部实测与未测项">
+      <div class="dh"><span class="tag k-rec">记录整理</span><b>有限定实测记录 vs 仍未测</b><span class="small muted">无设备界面截图</span></div>
+      <div class="cols2">
+        <div><h5 class="ok">有实测记录（限定）</h5>
+          <ul>
+            <li>USB 的 4 个 HID 接口 + CDC 枚举（S18）</li>
+            <li>BMI270 约 200Hz、遥测约 99Hz（S18）</li>
+            <li>WebHID / Web Serial 局部连接（S18）</li>
+            <li>实物麦克风 POC：16kHz 单声道；电脑扬声器到硬件麦克风闭环（S19）</li>
+            <li>5 分钟 480 万帧、UAC 溢出 0、I²S 错误 0 的限定记录（S19）</li>
+            <li>反复开关、重新枚举等有证据（S19）</li>
+          </ul></div>
+        <div><h5 class="gap">仍未测 / 有限</h5>
+          <ul>
+            <li>四键、电源测量、全部体验（S18）</li>
+            <li>默认按 V 开闸 / 松键截止——POC 是专用档，不需 V 键（S19）</li>
+            <li>真人音质、增益标定（S19）</li>
+            <li>Mac 睡眠唤醒（S19）</li>
+            <li>完整闭环与整机验证</li>
+          </ul></div>
+      </div>
+      <figcaption>依据 S18 / S19 已存记录整理。剪辑时避免概念图直接接实板日志，造成“整机实测”的错觉。</figcaption>
+    </figure>
+  </article>
+</section>
+
+<!-- ======================= 09 TOOLS ======================= -->
+<section class="sec" id="tools" aria-labelledby="h-tools">
+  <div class="sec-head"><div class="sec-no">09 / 独立工具侧栏</div><h2 id="h-tools">合流与 kbsync：项目管理蓝图里的已有组件</h2>
+    <p class="lede">两者都是独立工具项目，能作为宏观蓝图的组件案例，但不与控制器机器人说成同一个已贯通系统。</p></div>
+
+  <article class="case" id="c11" aria-labelledby="h-c11">
+    <header class="case-head"><span class="case-no">C11</span><h3 id="h-c11">合流：并行 AI 工作之后，谁来对账</h3><p class="src">对应 S24 / S25 · 镜头 A011–A019 · 独立项目，界面示例数据来自磁吸背夹</p></header>
+    <figure class="fig" data-asset="A011" data-step="今天：下一版还欠什么"></figure>
+    <div class="case-grid wide">
+      <div>
+        <dl class="beats">
+          <dt>产品语言</dt><dd>一个功能一个方块；“今天”看下一版还欠什么；看板按版本预约；WBS 时间线把模块和活动时间对上；“合流装配”排顺序、生成合并单。</dd>
+          <dt>关键区分</dt><dd>拖动写的是台账或合并计划，不代表立即执行合并。Git 是真实代码状态，台账记录承诺，需要对账。</dd>
+          <dt>数字背景</dt><dd>README 提及 19 个活跃会话、75 分支、54 工作树，是其历史问题背景，不是本次控制器项目统计，也不能直接说今天还这么多。</dd>
+          <dt>视觉参考</dt><dd>用户曾明确要求现代、易懂、像积木 / WBS / Notion 式方块，不要点云式炫技交互；这也是本次大文档的视觉参考。</dd>
+        </dl>
+      </div>
+      <div class="media-stack">
+        <div class="row2">
+          <figure class="fig fig-sm" data-asset="A013" data-step="版本看板"></figure>
+          <figure class="fig fig-sm" data-asset="A014" data-step="WBS 时间线"></figure>
+          <figure class="fig fig-sm" data-asset="A015" data-step="合流装配"></figure>
+          <figure class="fig fig-sm" data-asset="A019" data-step="移动端总览"></figure>
+        </div>
+      </div>
+    </div>
+    <p class="limit"><b>边界</b>合流截图是独立项目的历史存图，示例数据来自磁吸背夹，不能当作 AI 控制器的任务统计，也不声称它已接入 AI 控制器。</p>
+  </article>
+
+  <article class="case" id="c12" aria-labelledby="h-c12">
+    <header class="case-head"><span class="case-no">C12</span><h3 id="h-c12">知识库连接器：自动化之前先把资料规则化</h3><p class="src">对应 S26 与 Claude 本地历史 · 没有截图，用源文档与结构图，不虚构菜单栏运行画面</p></header>
+    <div class="case-grid">
+      <dl class="beats">
+        <dt>已有材料</dt><dd>Claude 本地历史与 S26 源文件支持其做过 kbsync 规划、Markdown 规范、命令行实现、本地后端和菜单栏 KBSyncBar。</dd>
+        <dt>工作方式</dt><dd>工具按白名单扫描，sha256 判断变化，按项目路径镜像，记录远端 ID 与状态。说明文件明确只同步 Markdown，状态栏刷新不是自动定时推送。</dd>
+        <dt>价值切口</dt><dd>“先定义可同步的资料，再讨论同步按钮。”</dd>
+      </dl>
+      <figure class="diagram" aria-label="kbsync 工作流">
+        <div class="dh"><span class="tag k-rec">记录整理</span><b>kbsync 的规则化流程</b></div>
+        <ol class="flow">
+          <li>白名单扫描<small>只看规定的 Markdown</small></li><li>sha256 判断变化<small>增量状态</small></li><li>按项目路径镜像<small>保持目录结构</small></li><li>记录远端 ID 与状态<small>可对账</small></li>
+        </ol>
+        <figcaption>依据 S26 源文档整理。历史对应会话最终仍在等凭据 / 操作人信息；不能写成企业知识库全量自动同步已经落地。</figcaption>
+      </figure>
+    </div>
+    <p class="limit"><b>边界</b>有本地代码不证明远端同步完成；原生文件、截图、录像不自动上传（S23）。</p>
+  </article>
+</section>
+
+<!-- ======================= 10 REUSE ======================= -->
+<section class="sec" id="reuse" aria-labelledby="h-reuse">
+  <div class="sec-head"><div class="sec-no">10 / 行业经验复用</div><h2 id="h-reuse">行业经验怎样变成 AI 时代的复利</h2>
+    <p class="lede">以下为本轮方法提炼，不是已经测得的商业收益。每一行都把一种经验，翻译成 AI 能执行的输入。</p></div>
+  <div class="tbl-wrap">
+  <table class="t stack">
+    <thead><tr><th>行业经验</th><th>转成 AI 可执行输入</th><th>在本项目的例子</th><th>可拍画面</th></tr></thead>
+    <tbody>
+      <tr><td>识别真正使用场景</td><td>明确人、动作、环境和完成条件</td><td>大屏站立、指向 / 圈画 / 语音 / 确认</td><td>早期场景图 + 交互原型入口</td></tr>
+      <tr><td>审美与人机判断</td><td>把“好看”拆成比例、触达、分色、曲率、键面</td><td>低位前键、连续头部、融合背键、拇指弧</td><td>迭代图对照</td></tr>
+      <tr><td>系统工程</td><td>统一版本、接口、坐标、网表和源板</td><td>E24 引脚回读；215 实体不缩放</td><td>CAD + PCB</td></tr>
+      <tr><td>供应链经验</td><td>库存、交期、MOQ、替代、可焊性字段</td><td>麦克风 / USB / 精密电阻采购反转</td><td>历史采购案例文字</td></tr>
+      <tr><td>验证判断</td><td>每一通过都写覆盖范围和未测项</td><td>DRC 与电气、模拟与实物分开</td><td>失败 / 修复 / 检查并置</td></tr>
+      <tr><td>问题闭环</td><td>原话、图、版本、复现、严重度待评估、复测</td><td>群聊 Bug 库</td><td>A001 / A004</td></tr>
+      <tr><td>知识组织</td><td>过程记录与原件分别索引，保留时间和哈希</td><td>E20C 原件查询、kbsync</td><td>A005–A008</td></tr>
+      <tr><td>风险控制</td><td>可回滚检查点、变更前后对照、独立回读</td><td>EDA 对象 ID 漂移、STEP 重开复验</td><td>PCB 与 CAD 过程</td></tr>
+      <tr><td>多 AI 协作</td><td>分工、输入证据、受限写入、评审与处置分开</td><td>Claude 局部审查、固件 / 上位机接口配合</td><td>S16 / S18 的编辑整理图</td></tr>
+      <tr><td>表达与传播</td><td>每次里程碑同步提炼故事、可用镜头与边界</td><td>既有 114 秒视频、这份素材总库</td><td>存量素材与选片清单</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3 style="margin-top:48px">可复用循环</h3>
+  <ol class="loop" aria-label="经验复用循环">
+    <li>一次动作</li><li>一条事实</li><li>一次失败或决策</li><li>一个明确适用条件</li><li>一条可执行规则</li><li>下一次任务的检查输入</li>
+  </ol>
+  <p class="prose" style="margin-top:24px">积累会提高找资料、判断和重复工作的可复用程度。本轮没有测量节省工时或 ROI，不填“效率提升 X 倍”。</p>
+</section>
+
+<!-- ======================= 11 CLAUDE ======================= -->
+<section class="sec" id="claude" aria-labelledby="h-claude">
+  <div class="sec-head"><div class="sec-no">11 / 多 AI 协作</div><h2 id="h-claude">Claude 已有工作贡献（按本地证据分类）</h2>
+    <p class="lede">Claude 历史由本机对应项目的持久记录筛选，不宣称读取了 Claude 全部云端聊天。这里只列贡献清单，不粘贴私密会话或工具日志。</p></div>
+  <div class="tbl-wrap">
+  <table class="t stack">
+    <thead><tr><th>工作</th><th>核对依据</th><th>可用表述</th><th>边界</th></tr></thead>
+    <tbody>
+      <tr><td>软硬交互图与钉钉图文</td><td>2026-09-16 对应本地会话 d23ea6f8…；S01</td><td>做过交互时序整理与钉钉原生图文尝试 / 交付</td><td>本轮不重新验云端内容</td></tr>
+      <tr><td>EDA 局部独立审查</td><td>S16 及原始 review 文件</td><td>发现 VBAT 孤立铜、3V3 短缺段等具体问题</td><td>局部审查与修复回归分开，非整板放行</td></tr>
+      <tr><td>E24 框架、指向算法与调参工具</td><td>S20、engineering/e24 源；会话 cc35bc25…</td><td>网表校对、分层固件、轴向向导和工具</td><td>按各阶段测试范围描述</td></tr>
+      <tr><td>灵动岛 POC 与网页上位机</td><td>S21 / S22；会话 e3d58d45…</td><td>离线演示、WebHID 配置、遥测与向导</td><td>本地示例结果，系统级 AI 执行仍有限</td></tr>
+      <tr><td>全链路模拟与上板定位</td><td>S18</td><td>两端真实代码互连，暴露 11 问题并修复；后续部分实物</td><td>模拟和设备证据不能混用</td></tr>
+      <tr><td>音频固件、USB 麦克风 POC</td><td>S19；会话 e3d58d45…</td><td>真实 16kHz 麦克风链路及限定长稳记录</td><td>专用 POC 档，V 键默认路径仍待测</td></tr>
+      <tr><td>原生 ID / MD</td><td>S14 / S15</td><td>实际 Opus 5.5 参与原生曲面与试制设计，主 Agent 独立验收</td><td>modelUsage 含辅助 Fable；不能称全程只用单一模型</td></tr>
+      <tr><td>kbsync 与 KBSyncBar</td><td>S26；会话 9660a2d1…</td><td>有本地软件与规划、增量和菜单栏实现材料</td><td>历史远端真同步仍未证明</td></tr>
+      <tr><td>合流 M10 积木工作台</td><td>S24 / S25；会话 68875f8a…</td><td>做过今天 / 看板 / 时间线 / 装配页面与版本工作流</td><td>独立项目，非控制器机器人已贯通</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="prose small muted" style="margin-top:24px">
+    <p>本轮分工：Codex 收集并核对项目资料，Claude Opus 5.5 通过 CLI 制作页面排版与交互，Codex 进行事实、链接与页面验收。实际响应模型已核实为 claude-opus-5-5，制作日期 2026-11-10。</p>
+  </div>
+</section>
+
+<!-- ======================= 12 TOPICS ======================= -->
+<section class="sec" id="topics" aria-labelledby="h-topics">
+  <div class="sec-head"><div class="sec-no">12 / 编导选题</div><h2 id="h-topics">18 个宣传选题与切口</h2>
+    <p class="lede">均为本轮创作建议。每个选题都标出对应案例与必须保留的边界。</p></div>
+  <ol class="topics">
+    <li><div><b>《行业经验，终于有了可调用的接口》</b><span>用 C01 / C05 / C08 / C09 串联；价值是把判断写进 AI 输入。</span></div></li>
+    <li><div><b>《一句群聊意见，别让它只活十分钟》</b><span>C01，真实图像与记录链；结尾保留自动去重缺口。</span></div></li>
+    <li><div><b>《机器人找到了资料，为什么还是没帮上忙》</b><span>C02，过程文档与原件之差。</span></div></li>
+    <li><div><b>《“现在呢？”三个字，逼出了一个缓存问题》</b><span>C03，不把缓存当唯一根因。</span></div></li>
+    <li><div><b>《20 张设计图，最有价值的是被否定的理由》</b><span>C04 / 系列图，用选择标准组织。</span></div></li>
+    <li><div><b>《这条白灰分界线，来自拇指的动作》</b><span>C04 / C05，概念意图不等于实测人机。</span></div></li>
+    <li><div><b>《CMF 从来不止配色》</b><span>C05，视觉、触觉、工艺、RF 的取舍。</span></div></li>
+    <li><div><b>《概念图很像，CAD 为什么不像》</b><span>C06，审形与装配分开验。</span></div></li>
+    <li><div><b>《PCB 不能为了外壳被缩小》</b><span>C06，保留真实输入的工程诚信。</span></div></li>
+    <li><div><b>《零 DRC 之后，为什么还要继续问》</b><span>C07，规则检查与真实功能边界。</span></div></li>
+    <li><div><b>《AI 挑了好零件，采购却接不住》</b><span>C08，明确历史价格日期。</span></div></li>
+    <li><div><b>《两边测试都过了，接起来却出问题》</b><span>C09，61 / 81 到 81 / 81 是模拟范围。</span></div></li>
+    <li><div><b>《测试台也会说错话》</b><span>C09，时钟 bug、无判别力的复位测试等假象。</span></div></li>
+    <li><div><b>《从“还没上电”到听见第一段录音》</b><span>C10，局部实物进展，仍待默认键控闭环。</span></div></li>
+    <li><div><b>《同时开十几个 AI，谁记得下一版还差什么》</b><span>C11，合流独立项目，示例数据明确。</span></div></li>
+    <li><div><b>《把版本管理做成积木》</b><span>C11，拖动是预约 / 排单，执行另有明确边界。</span></div></li>
+    <li><div><b>《知识库不缺文件，缺的是可找到的原件》</b><span>C02 / C12；不同能力未全部打通。</span></div></li>
+    <li><div><b>《做一次项目，留下下一次的起点》</b><span>C01–C12，过程 → 证据 → 规则 → 素材。</span></div></li>
+  </ol>
+</section>
+
+<!-- ======================= 13 STORYBOARDS ======================= -->
+<section class="sec" id="storyboards" aria-labelledby="h-sb">
+  <div class="sec-head"><div class="sec-no">13 / 分镜路线</div><h2 id="h-sb">四条可扩展分镜路线</h2>
+    <p class="lede">时长从 60 秒到 5 分钟。每条路线都可复制为纯文本，交给剪辑或 AI 编导继续扩写。复制只写入本机剪贴板，不会外发。</p></div>
+
+  <div class="sb" id="r1">
+    <div class="sb-head"><h3>R1 · 60 秒：行业经验的接口</h3><button class="copy" data-copy="#r1-body" aria-label="复制 R1 分镜文本">复制分镜</button></div>
+    <div id="r1-body" class="tbl-wrap">
+      <table class="t stack">
+        <thead><tr><th>秒数</th><th>内容</th><th>素材</th><th>旁白方向</th><th>来源</th></tr></thead>
+        <tbody>
+          <tr><td>0–8</td><td>问题起点</td><td>A005 / A021</td><td>“AI 能写、能画，但项目要靠谁把判断接起来？”</td><td>S04 / S08</td></tr>
+          <tr><td>8–20</td><td>群聊成为资产</td><td>A004 → A001</td><td>“一句意见，连同图片、版本和出处，留在问题库。”</td><td>S03</td></tr>
+          <tr><td>20–32</td><td>设计取舍</td><td>A035 / A044 / A073</td><td>“不是图越多越好，重要的是知道为什么留、为什么改。”</td><td>S09 / S13</td></tr>
+          <tr><td>32–44</td><td>工程验证</td><td>A092 / A094</td><td>“每次通过都写明范围；每次失败留作下一次的规则。”</td><td>S06 / S16</td></tr>
+          <tr><td>44–54</td><td>管理与积累</td><td>A011 / A013</td><td>“人定方向，AI 执行，版本和证据能对得上。”</td><td>S24（独立项目示例）</td></tr>
+          <tr><td>54–60</td><td>收束</td><td>A078</td><td>“让经验留下来，下一次从更高的起点开始。”</td><td>S15；试制文件，非实物</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="sb" id="r2">
+    <div class="sb-head"><h3>R2 · 90 秒：群聊里的自动化项目管理</h3><button class="copy" data-copy="#r2-body" aria-label="复制 R2 分镜文本">复制分镜</button></div>
+    <div id="r2-body">
+      <ol class="cut">
+        <li><time>0–15</time><span>找不到原件的真实失败 A005</span></li>
+        <li><time>15–35</time><span>问题登记 A001 / A004</span></li>
+        <li><time>35–55</time><span>原件归档 A006 / A008</span></li>
+        <li><time>55–70</time><span>订单查询逻辑：用文字依据 S05，并标“记录整理，无群回复截图”</span></li>
+        <li><time>70–82</time><span>项目蓝图（本轮整理结构图）</span></li>
+        <li><time>82–90</time><span>已做与待补边界</span></li>
+      </ol>
+      <p class="small muted" style="margin:10px 0 0">不要录成“现在正在查询”的假现场。</p>
+    </div>
+  </div>
+
+  <div class="sb" id="r3">
+    <div class="sb-head"><h3>R3 · 180 秒：从手绘到可检查的试制文件</h3><button class="copy" data-copy="#r3-body" aria-label="复制 R3 分镜文本">复制分镜</button></div>
+    <div id="r3-body">
+      <ol class="cut">
+        <li><time>0–20</time><span>手绘与场景</span></li>
+        <li><time>20–60</time><span>ID 纠正与 CMF</span></li>
+        <li><time>60–90</time><span>真实 PCB 输入与 CAD 偏差</span></li>
+        <li><time>90–120</time><span>EDA 失败与复核</span></li>
+        <li><time>120–145</time><span>采购与验证经验</span></li>
+        <li><time>145–165</time><span>模拟到局部上板（S18 / S19）</span></li>
+        <li><time>165–180</time><span>MD 试制文件与下一阶段</span></li>
+      </ol>
+      <p class="small muted" style="margin:10px 0 0">清楚标出时间分段，避免概念图接实板日志造成“整机实测”的错觉。</p>
+    </div>
+  </div>
+
+  <div class="sb" id="r4">
+    <div class="sb-head"><h3>R4 · 3–5 分钟：一个项目留下的知识体系</h3><button class="copy" data-copy="#r4-body" aria-label="复制 R4 分镜文本">复制分镜</button></div>
+    <div id="r4-body">
+      <ol class="cut">
+        <li><time>第 1 章</time><span>目标</span></li><li><time>第 2 章</time><span>群聊</span></li><li><time>第 3 章</time><span>设计</span></li><li><time>第 4 章</time><span>工程</span></li>
+        <li><time>第 5 章</time><span>多 AI</span></li><li><time>第 6 章</time><span>验证</span></li><li><time>第 7 章</time><span>知识</span></li><li><time>第 8 章</time><span>内容</span></li>
+      </ol>
+      <p class="small" style="margin:10px 0 0">每章只选一个冲突与一个证据。合流与 kbsync 以独立工具侧栏呈现。可对负责人访谈：“哪一个看似不起眼的判断，最能体现经验？”——访谈是未来拍摄建议，本轮没有录过真人采访。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 14 PROMPTS ======================= -->
+<section class="sec" id="prompts" aria-labelledby="h-pr">
+  <div class="sec-head"><div class="sec-no">14 / 提示词模板</div><h2 id="h-pr">六个可直接复用的提示词</h2>
+    <p class="lede">【】处替换为实际内容。如果浏览器阻止自动复制，按钮会选中原文，按 ⌘C / Ctrl+C 即可。</p></div>
+  <div class="prompt"><h3><span>T01</span>让 AI 接手项目</h3><div><blockquote id="p-T01">请先读取当前事实源与最新任务归档。目标是【用户要完成的动作】。输入版本为【路径/版本/日期】。必须保留【已确认决定】。请输出你理解的范围、仍缺的关键输入和能继续的工作；不要把历史候选当最新版本，不要把未测项写成通过。每个独立里程碑保存恢复点和证据。</blockquote><button class="copy" data-copy="#p-T01" aria-label="复制提示词 T01">复制 T01</button></div></div>
+  <div class="prompt"><h3><span>T02</span>把群聊意见变成问题记录</h3><div><blockquote id="p-T02">把以下评审意见逐条登记：原话【】、图片【】、来源群/日期【】、涉及版本【】。标题客观描述现象，区分意见与故障；缺少复现/预期/实际结果就标待补充。严重度待评估，责任人留空。只在工具返回真实记录入口后宣布成功；疑似重复先列候选，不假定已经去重。</blockquote><button class="copy" data-copy="#p-T02" aria-label="复制提示词 T02">复制 T02</button></div></div>
+  <div class="prompt"><h3><span>T03</span>提取行业约束给 AI 做方案</h3><div><blockquote id="p-T03">先列性能、供应、可制造、可维护和验证五类约束。对每个候选提供资料日期、来源、适用条件和未知项。优先对实际现货、最小起订量、交期和工艺做核对。不要靠缩放PCB、更换指定主控或虚构电池尺寸使方案看起来可行。</blockquote><button class="copy" data-copy="#p-T03" aria-label="复制提示词 T03">复制 T03</button></div></div>
+  <div class="prompt"><h3><span>T04</span>交给另一模型独立评审</h3><div><blockquote id="p-T04">只评审【明确版本/对象】。输入是【原生读回/日志/图】。每个问题列证据、位置、影响、最小修正、复测方式。分开确认错误、风险、证据不足。不将没布线当短路，不把局部检查外推到整机，不修改设计以制造通过。</blockquote><button class="copy" data-copy="#p-T04" aria-label="复制提示词 T04">复制 T04</button></div></div>
+  <div class="prompt"><h3><span>T05</span>把一次失败沉淀成知识</h3><div><blockquote id="p-T05">保留原始输入、版本、症状、失败输出、每次尝试、回滚点和复测。将事实、假设和根因分列。已有稳定问题ID就追加。结论写成‘在【条件】下，用【动作】解决【现象】，由【证据】验证；【范围】仍未覆盖’。</blockquote><button class="copy" data-copy="#p-T05" aria-label="复制提示词 T05">复制 T05</button></div></div>
+  <div class="prompt"><h3><span>T06</span>投喂 AI 编导</h3><div><blockquote id="p-T06">用下面素材做【60/90/180秒】故事。每个镜头列素材ID、旁白、屏幕文字、时长、事实来源和表达边界。先讲人遇到的问题，再讲判断和转折。概念图标概念、模拟标模拟、历史截图标日期。禁止合成伪群聊/伪实测，禁止无依据的效率、营收、量产或全自动宣称。</blockquote><button class="copy" data-copy="#p-T06" aria-label="复制提示词 T06">复制 T06</button></div></div>
+</section>
+
+<!-- ======================= 15 GALLERY ======================= -->
+<section class="sec" id="gallery" aria-labelledby="h-gal">
+  <div class="sec-head"><div class="sec-no">15 / 完整图库</div><h2 id="h-gal">89 项素材 · 选材工作台</h2>
+    <p class="lede">按类别、类型和关键词筛选；点击图片全屏查看完整元数据（Esc 关闭，←/→ 切换）。“加入选片”会保存在本浏览器，可导出 Markdown / JSON 并下载预览图。预览图仅缩放 / 压缩；原件路径、尺寸与 SHA 保留在目录中。</p></div>
+  <div class="gal-ctrl no-print" role="search" aria-label="图库筛选">
+    <div class="gal-row"><span class="lbl">类别</span><div class="chips" id="catChips"></div></div>
+    <div class="gal-row"><span class="lbl">类型</span><div class="chips" id="kindChips"></div></div>
+    <div class="gal-row filters" style="margin:0">
+      <label for="galQ" class="lbl">关键词</label><input type="search" id="galQ" placeholder="ID、标题、说明、来源（如 A073、拇指弧、S03）">
+      <button class="btn ghost" id="galClear">清空条件</button>
+      <span class="count" id="galCount" aria-live="polite"></span>
+    </div>
+  </div>
+  <div class="gal-grid no-link" id="galGrid"></div>
+  <div class="empty" id="galEmpty" hidden>没有符合条件的素材。请换一个关键词，或 <button class="btn ghost" data-clear="gal">清空全部条件</button></div>
+  <div class="gal-more no-print"><button class="btn" id="galMore">显示更多</button><button class="btn ghost" id="galAll">显示全部结果</button></div>
+  <div class="print-catalog no-link">
+    <h3>素材目录（打印版）</h3>
+    <table class="t"><thead><tr><th>ID</th><th>标题</th><th>类型</th><th>日期</th><th>来源</th><th>边界</th></tr></thead><tbody id="printCat"></tbody></table>
+  </div>
+</section>
+
+<!-- ======================= 16 SOURCES ======================= -->
+<section class="sec" id="sources" aria-labelledby="h-src">
+  <div class="sec-head"><div class="sec-no">16 / 来源目录</div><h2 id="h-src">27 份原始来源</h2>
+    <p class="lede">原件在资料整理机器的本地路径中；文件挪动后路径不保证可打开，本页不提供网页下载链接。字节数与 SHA-256 用于核对版本。</p></div>
+  <div class="filters no-print" role="search" aria-label="来源检索">
+    <label for="srcQ">检索</label><input type="search" id="srcQ" placeholder="来源编号、标题、范围、路径…">
+    <button class="btn ghost" id="srcClear">清空</button>
+    <span class="count" id="srcCount" aria-live="polite"></span>
+  </div>
+  <div class="tbl-wrap">
+    <table class="t sources stack no-link"><thead><tr><th>编号</th><th>标题与路径</th><th>日期</th><th>范围与边界</th><th>核对信息</th></tr></thead><tbody id="srcBody"></tbody></table>
+  </div>
+  <p class="empty" id="srcEmpty" hidden>没有匹配的来源。<button class="btn ghost" data-clear="src">清空检索</button></p>
+  <div class="two" style="margin-top:56px">
+    <div><h4>52 任务快照的依据文件（S02 内记录）</h4><ul class="refs no-link" id="msFiles"></ul></div>
+    <div><h4>快照引用的官方资料（外部网址，仅作文字参考）</h4><ul class="refs no-link" id="msRefs"></ul></div>
+  </div>
+</section>
+
+<!-- ======================= 17 BOUNDARY ======================= -->
+<section class="sec" id="boundary" aria-labelledby="h-bd">
+  <div class="sec-head"><div class="sec-no">17 / 能力与验证边界</div><h2 id="h-bd">每一种“通过”，都只在它的范围里成立</h2>
+    <p class="lede">这是给所有读者的共同底线：引用本文档的任何素材，都应带上它的边界。</p></div>
+  <div class="neq5">
+    <div>有文件<i>≠</i>已运行</div><div>有 CLI<i>≠</i>已连接</div><div>有预览<i>≠</i>全群使用</div><div>有日志<i>≠</i>完整体验</div><div>有局部实测<i>≠</i>产品放行</div>
+  </div>
+  <h3>四种证据，严格区分</h3>
+  <div class="evid">
+    <div><h4>概念图</h4><p>表达设计意图。</p><p class="small muted">例：A073 白灰拇指弧——用户认可的图像，不等于曲面与制造冻结。</p></div>
+    <div><h4>CAD 几何</h4><p>可编辑几何与限定检查。</p><p class="small muted">例：MD-R1 为 FDM / PLA 试制文件交付，实物打印装配未验；11 件连续曲面 STEP 仍 HOLD。</p></div>
+    <div><h4>模拟结果</h4><p>真实代码互连的模拟。</p><p class="small muted">例：61 / 81 → 81 / 81 是模拟；后续 89 / 89 是另一范围。</p></div>
+    <div><h4>设备测试</h4><p>限定条件下的实物记录。</p><p class="small muted">例：USB / IMU / 遥测与麦克风专用 POC 实测；默认 V 键、真人音质、电源测量、完整闭环仍有限。</p></div>
+  </div>
+  <div class="two">
+    <div><h4>素材使用和来源纪律</h4>
+      <ul>
+        <li>图库中的截图来自历史项目操作，均非连续录屏；预览仅缩放 / 压缩，原件路径、尺寸与 SHA 留在目录。</li>
+        <li>原有 114 秒视频已存在，本轮只做入口与背景说明；配音为 AI 合成，既有阶段画面不等于全程录屏。</li>
+        <li>部分真实截图含企业内部界面、名称、订单 / 工程信息，文档用于内部编导选材；公开输出时按实际渠道处理这些画面。这里不新增公开共享或外发。</li>
+        <li>流程图、分镜、宣传选题与方法框架是本轮编辑整理，不能当成原始操作画面。</li>
+        <li>不存在的画面不用 AI 合成伪造；订单 / 音频 / 链路缺实景截图时，用真实源记录加“记录整理”图表。</li>
+      </ul></div>
+    <div><h4>不写进任何宣传的内容</h4>
+      <ul>
+        <li>编造的用户引语</li><li>工时节省、ROI、销量</li><li>“全部完成”“量产通过”“整机实测通过”</li><li>“板子始终未上电”（已被 S18 / S19 局部实测更新）</li><li>把合流说成已接入 AI 控制器；把 kbsync 本地代码说成远端同步完成</li><li>负责人、日期、预算、EVT / DVT / PVT 通过状态（没有依据就留空）</li>
+      </ul></div>
+  </div>
+  <p class="closing">做一次项目，留下下一次的起点：过程 → 证据 → 规则 → 素材。</p>
+</section>
+
+<footer>
+  <p>AI 项目管理 × AI 控制器 · 全景素材文档。整理日期 2026-11-10（Asia/Taipei）。本文为编辑整理与方法提炼，不是原始群聊逐字稿或产品验收报告。素材元数据来自《素材目录.json》，任务数据来自《里程碑数据-20261027历史快照.json》，未改动其事实字段。</p>
+  <p id="buildInfo">模板预览版：图片引用本目录 assets/，数据来自 data.js。</p>
+</footer>
+</main>
+</div>
+
+<!-- selection tray -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="tray" id="tray" role="dialog" aria-modal="true" aria-labelledby="trayTitle" hidden>
+  <div class="tray-h"><h2 id="trayTitle">选片清单</h2><button class="x" id="trayClose" aria-label="关闭选片清单">×</button></div>
+  <div class="tray-b">
+    <p class="storage" id="storageNote"></p>
+    <ul class="sel-list" id="selList"></ul>
+    <p class="empty" id="selEmpty">还没有选片。在图库或正文配图下点击“加入选片”。</p>
+  </div>
+  <div class="tray-f">
+    <div class="acts">
+      <button class="btn solid" id="expMd">导出 Markdown</button>
+      <button class="btn" id="expJson">导出 JSON</button>
+      <button class="btn" id="dlAll">下载全部预览图</button>
+      <button class="btn ghost" id="selClear">清空</button>
+    </div>
+    <details id="expBox"><summary class="small">导出内容（若下载被浏览器阻止，可在此全选复制）</summary><textarea id="expText" readonly aria-label="导出内容文本"></textarea></details>
+    <p class="small muted" style="margin:0">导出只在本机生成文件，不会上传或外发。</p>
+  </div>
+</aside>
+
+<!-- lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <aside class="lb-info">
+    <div class="lb-bar"><span id="lbPos"></span><button id="lbPrev" aria-label="上一张（←）">←</button><button id="lbNext" aria-label="下一张（→）">→</button><button id="lbClose" aria-label="关闭大图（Esc）">×</button></div>
+    <span id="lbKind" class="tag"></span>
+    <h3 id="lbTitle"></h3>
+    <dl id="lbMeta"></dl>
+    <div class="lb-acts"><button id="lbPick" aria-pressed="false">加入选片</button><a id="lbDl" href="#" download>下载预览图</a></div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!--BUILD:DATA-->
+<script src="data.js"></script>
+<!--/BUILD:DATA-->
+<script>
+(function(){
+'use strict';
+var D = window.PROJECT_DATA || {catalog:{assets:[],sources:[],counts:{}},milestones:{milestones:[],tasks:[]}};
+var SRC = window.ASSET_SRC || {};
+var CAT = D.catalog, MS = D.milestones;
+var assets = CAT.assets || [], sources = CAT.sources || [];
+var byId = {}, srcById = {};
+assets.forEach(function(a){ byId[a.id] = a; });
+sources.forEach(function(s){ srcById[s.id] = s; });
+var KIND_CLASS = {'真实截图':'k-real','概念图':'k-concept','CAD渲染':'k-cad','工程示意':'k-eng','用户参考':'k-ref'};
+var $ = function(s, r){ return (r || document).querySelector(s); };
+var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function kindTag(k){ return '<span class="tag ' + (KIND_CLASS[k] || 'k-real') + '">' + esc(k) + '</span>'; }
+function srcLink(id){ var s = srcById[id]; return '<a class="sref" href="#src-' + esc(id) + '" title="' + esc(s ? s.title : '') + '">' + esc(id) + '</a>'; }
+
+/* ---------- toast ---------- */
+var toastT;
+function toast(msg){ var t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function(){ t.classList.remove('show'); }, 3200); }
+
+/* ---------- storage with in-memory fallback ---------- */
+var store = (function(){
+  var mem = {}, ok = false;
+  try { var k = '__aipm_test'; window.localStorage.setItem(k, '1'); window.localStorage.removeItem(k); ok = true; } catch (e) { ok = false; }
+  return {
+    ok: ok,
+    get: function(k){ if (ok) { try { return window.localStorage.getItem(k); } catch (e) {} } return Object.prototype.hasOwnProperty.call(mem, k) ? mem[k] : null; },
+    set: function(k, v){ if (ok) { try { window.localStorage.setItem(k, v); return; } catch (e) {} } mem[k] = v; }
+  };
+})();
+
+/* ---------- lazy image loading ---------- */
+var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
+  entries.forEach(function(en){ if (en.isIntersecting) { loadImg(en.target); io.unobserve(en.target); } });
+}, {rootMargin: '600px 0px'}) : null;
+function loadImg(img){ var id = img.getAttribute('data-src-id'); if (id && SRC[id] && !img.getAttribute('src')) img.src = SRC[id]; }
+function lazy(img){ if (io) io.observe(img); else loadImg(img); }
+
+/* ---------- selection ---------- */
+var SEL_KEY = 'aipm-controller-selection-v1';
+var selection = [];
+try { selection = JSON.parse(store.get(SEL_KEY) || '[]').filter(function(id){ return byId[id]; }); } catch (e) { selection = []; }
+function saveSel(){ store.set(SEL_KEY, JSON.stringify(selection)); }
+function isSel(id){ return selection.indexOf(id) !== -1; }
+function toggleSel(id){
+  if (!byId[id]) return;
+  if (isSel(id)) { selection.splice(selection.indexOf(id), 1); toast('已从选片移除 ' + id); }
+  else { selection.push(id); toast('已加入选片 ' + id + '（共 ' + selection.length + ' 项）'); }
+  saveSel(); syncSel();
+}
+function pickLabel(id){ return isSel(id) ? '✓ 已选片' : '＋ 加入选片'; }
+function syncSel(){
+  $('#selCount').textContent = selection.length;
+  $('#trayOpen').setAttribute('aria-label', '打开选片清单，已选 ' + selection.length + ' 项');
+  $$('.pick[data-pick]').forEach(function(b){
+    var id = b.getAttribute('data-pick'), on = isSel(id);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.textContent = pickLabel(id);
+    b.setAttribute('aria-label', (on ? '从选片移除 ' : '加入选片 ') + id);
+  });
+  if (curLb) syncLbPick();
+  renderTray();
+}
+function renderTray(){
+  var ul = $('#selList');
+  ul.innerHTML = selection.map(function(id){
+    var a = byId[id];
+    return '<li><img alt="" data-src-id="' + id + '" src="' + esc(SRC[id] || '') + '"><div><div class="t1"><b>' + id + '</b>' + esc(a.title) + '</div><div class="t2">' + esc(a.kind) + ' · ' + esc(a.date) + ' · ' + esc(a.source) + '</div></div>' +
+      '<button data-unsel="' + id + '" aria-label="从选片移除 ' + id + '">移除</button></li>';
+  }).join('');
+  $('#selEmpty').hidden = selection.length > 0;
+  $('#storageNote').textContent = store.ok ? '选片已保存在本浏览器（localStorage），关闭后再打开仍在。' : '当前环境无法使用本地存储，选片仅在本次打开期间保留；请及时导出。';
+}
+function selRecords(){
+  return selection.map(function(id){
+    var a = byId[id], s = srcById[a.source] || {};
+    return {id:a.id, title:a.title, date:a.date, kind:a.kind, category:a.category, source:a.source, source_title:s.title || '', use:a.use, caption:a.caption, boundary:a.boundary, original:a.original, relative_original:a.relative_original, sha256:a.sha256, width:a.width, height:a.height};
+  });
+}
+function stamp(){ var d = new Date(), p = function(n){ return (n < 10 ? '0' : '') + n; }; return d.getFullYear() + p(d.getMonth()+1) + p(d.getDate()) + '-' + p(d.getHours()) + p(d.getMinutes()); }
+function exportMd(){
+  var r = selRecords();
+  var lines = ['# 选片清单 · AI 项目管理与控制器', '', '导出时间：' + new Date().toLocaleString('zh-CN') + '；共 ' + r.length + ' 项。', '素材元数据来自《素材目录.json》（2026-11-10 整理）。原件路径为资料整理机器的本地路径，文件挪动后不保证可打开。', ''];
+  r.forEach(function(x){
+    lines.push('## ' + x.id + ' ' + x.title, '', '- 日期：' + x.date, '- 类型：' + x.kind + '（类别：' + x.category + '）', '- 来源：' + x.source + ' ' + x.source_title, '- 用途：' + x.use, '- 说明：' + x.caption, '- 边界：' + x.boundary, '- 原件路径：' + x.original, '- 尺寸：' + x.width + '×' + x.height, '- SHA-256：' + x.sha256, '');
+  });
+  return lines.join('\n');
+}
+function exportJson(){ return JSON.stringify({exported_at:new Date().toISOString(), note:'素材元数据来自《素材目录.json》；原件路径为资料整理机器的本地路径。', count:selection.length, items:selRecords()}, null, 2); }
+function download(name, text, mime){
+  $('#expText').value = text; $('#expBox').open = true;
+  try {
+    var blob = new Blob([text], {type: mime + ';charset=utf-8'});
+    var url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+    toast('已生成 ' + name);
+  } catch (e) { toast('浏览器阻止了下载，请从下方文本框复制'); }
+}
+function dlPreview(id){
+  var src = SRC[id]; if (!src || !byId[id]) return;
+  var url = src, temporary = false;
+  try {
+    if (src.indexOf('data:') === 0) {
+      var comma = src.indexOf(','), mime = src.slice(5, src.indexOf(';'));
+      var binary = atob(src.slice(comma + 1)), bytes = new Uint8Array(binary.length);
+      for (var i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+      url = URL.createObjectURL(new Blob([bytes], {type:mime})); temporary = true;
+    }
+    var a = document.createElement('a'); a.href = url; a.download = id + '-' + byId[id].title.replace(/[\\\/:*?"<>|\s·]+/g, '_') + '.webp';
+    document.body.appendChild(a); a.click(); a.remove();
+    if (temporary) setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+    toast('已生成 ' + id + ' 预览图');
+  } catch (e) { toast('预览导出失败，请使用配套素材包中的 ' + id + ' 原图'); }
+}
+
+/* ---------- tray open/close ---------- */
+var trayReturn = null;
+function openTray(){ trayReturn = document.activeElement; var t = $('#tray'); t.hidden = false; requestAnimationFrame(function(){ t.classList.add('open'); }); $('#scrim').hidden = false; $('#trayClose').focus(); }
+function closeTray(){ var t = $('#tray'); t.classList.remove('open'); $('#scrim').hidden = true; setTimeout(function(){ t.hidden = true; }, 260); if (trayReturn && trayReturn.focus) trayReturn.focus(); }
+
+/* ---------- narrative figures ---------- */
+var narrativeOrder = [];
+function buildFigures(){
+  $$('figure.fig[data-asset]').forEach(function(f){
+    var id = f.getAttribute('data-asset'), a = byId[id];
+    if (!a) { f.innerHTML = '<p class="small gap">缺少素材 ' + esc(id) + '</p>'; return; }
+    if (narrativeOrder.indexOf(id) === -1) narrativeOrder.push(id);
+    if (a.kind === '概念图' || a.kind === '用户参考') f.classList.add('concept');
+    var step = f.getAttribute('data-step');
+    var ratio = a.width && a.height ? (a.width + ' / ' + a.height) : '4 / 3';
+    f.innerHTML =
+      '<div class="fig-head">' + kindTag(a.kind) + (step ? '<span class="step">' + esc(step) + '</span>' : '') + '</div>' +
+      '<div class="fig-frame"' + (f.classList.contains('fig-sm') && f.closest('.strip') ? '' : ' style="aspect-ratio:' + ratio + '"') + '><button class="fig-open" data-open="' + id + '" data-ctx="narrative" aria-label="放大查看 ' + id + ' ' + esc(a.title) + '"><img alt="' + esc(id + ' ' + a.title + '：' + a.caption) + '" data-src-id="' + id + '" decoding="async"></button></div>' +
+      '<figcaption><span class="fid">' + id + '</span><span class="ft">' + esc(a.title) + '</span> <span class="fm">· ' + esc(a.date) + ' · ' + srcLink(a.source) + '</span>' +
+      '<p class="fb">' + esc(a.caption) + ' ' + esc(a.boundary) + '</p>' +
+      '<button class="pick no-print" data-pick="' + id + '" aria-pressed="false">' + pickLabel(id) + '</button></figcaption>';
+    lazy($('img', f));
+  });
+  var hi = $('#heroImg'); if (hi) loadImg(hi);
+}
+
+/* ---------- linkify Sxx / Axxx in prose ---------- */
+function linkify(){
+  var re = /\b(S(?:0[1-9]|1\d|2[0-7])|A\d{3})\b/g;
+  var walker = document.createTreeWalker($('#main'), NodeFilter.SHOW_TEXT, {acceptNode: function(n){
+    if (!re.test(n.nodeValue)) { re.lastIndex = 0; return NodeFilter.FILTER_REJECT; }
+    re.lastIndex = 0;
+    var p = n.parentNode;
+    while (p && p !== document.body) {
+      if (p.nodeType === 1) {
+        var tg = p.tagName;
+        if (tg === 'A' || tg === 'BUTTON' || tg === 'SCRIPT' || tg === 'STYLE' || tg === 'TEXTAREA' || tg === 'BLOCKQUOTE' || tg === 'FIGCAPTION' && p.closest('.fig') || p.classList.contains('no-link') || p.classList.contains('fig-head')) return NodeFilter.FILTER_REJECT;
+      }
+      p = p.parentNode;
+    }
+    return NodeFilter.FILTER_ACCEPT;
+  }});
+  var nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(function(n){
+    var s = n.nodeValue, frag = document.createDocumentFragment(), last = 0, m;
+    re.lastIndex = 0;
+    while ((m = re.exec(s))) {
+      var id = m[1], valid = id.charAt(0) === 'S' ? !!srcById[id] : !!byId[id];
+      if (!valid) continue;
+      if (m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index)));
+      var a = document.createElement('a');
+      if (id.charAt(0) === 'S') { a.href = '#src-' + id; a.className = 'sref'; a.title = srcById[id].title; }
+      else { a.href = '#asset-' + id; a.className = 'aref'; a.setAttribute('data-open', id); a.title = '放大查看 ' + byId[id].title; }
+      a.textContent = id; frag.appendChild(a); last = m.index + id.length;
+    }
+    if (last === 0) return;
+    if (last < s.length) frag.appendChild(document.createTextNode(s.slice(last)));
+    n.parentNode.replaceChild(frag, n);
+  });
+}
+
+/* ---------- lightbox ---------- */
+var curLb = null, lbList = [], lbReturn = null;
+function openLb(id, list){
+  if (!byId[id]) return;
+  lbList = (list && list.length) ? list : assets.map(function(a){ return a.id; });
+  if (lbList.indexOf(id) === -1) lbList = [id].concat(lbList);
+  lbReturn = document.activeElement;
+  $('#lb').hidden = false; document.body.style.overflow = 'hidden';
+  showLb(id); $('#lbClose').focus();
+}
+function showLb(id){
+  curLb = id; var a = byId[id], s = srcById[a.source] || {};
+  var img = $('#lbImg'); img.src = SRC[id] || ''; img.alt = id + ' ' + a.title + '：' + a.caption;
+  $('#lbStage').classList.toggle('concept', a.kind === '概念图' || a.kind === '用户参考');
+  var k = $('#lbKind'); k.className = 'tag ' + (KIND_CLASS[a.kind] || 'k-real'); k.textContent = a.kind;
+  $('#lbTitle').textContent = id + ' · ' + a.title;
+  var idx = lbList.indexOf(id);
+  $('#lbPos').textContent = (idx + 1) + ' / ' + lbList.length;
+  var row = function(k, v, cls){ return '<dt>' + k + '</dt><dd' + (cls ? ' class="' + cls + '"' : '') + '>' + v + '</dd>'; };
+  $('#lbMeta').innerHTML =
+    row('日期', esc(a.date)) + row('类型', esc(a.kind) + ' · ' + esc(a.category)) +
+    row('来源', '<a href="#src-' + esc(a.source) + '" data-lb-src="1">' + esc(a.source) + '</a> ' + esc(s.title || '')) +
+    row('说明', esc(a.caption)) + row('用途', esc(a.use)) + row('边界', esc(a.boundary)) +
+    row('尺寸', esc(a.width) + ' × ' + esc(a.height) + ' px · 原件 ' + Number(a.bytes || 0).toLocaleString() + ' 字节') +
+    row('原件路径', esc(a.original) + '<br><span style="color:#A9A195">资料整理机器的本地路径，挪动后不保证可打开</span>', 'mono') +
+    row('SHA-256', esc(a.sha256), 'mono');
+  var dl = $('#lbDl'); dl.href = SRC[id] || '#'; dl.setAttribute('data-download-id', id); dl.setAttribute('download', id + '.webp'); dl.setAttribute('aria-label', '下载 ' + id + ' 预览图');
+  syncLbPick();
+}
+function syncLbPick(){ var b = $('#lbPick'), on = isSel(curLb); b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.textContent = pickLabel(curLb); }
+function stepLb(d){ var i = lbList.indexOf(curLb); if (i < 0) return; showLb(lbList[(i + d + lbList.length) % lbList.length]); }
+function closeLb(){ $('#lb').hidden = true; document.body.style.overflow = ''; curLb = null; $('#lbImg').removeAttribute('src'); if (lbReturn && lbReturn.focus) lbReturn.focus(); }
+
+/* ---------- gallery ---------- */
+var CATS = [], KINDS = [];
+assets.forEach(function(a){ if (CATS.indexOf(a.category) === -1) CATS.push(a.category); if (KINDS.indexOf(a.kind) === -1) KINDS.push(a.kind); });
+var gf = {cat:'', kind:'', q:''}, PAGE = 12, shown = PAGE, galResult = [];
+function chipHtml(group, val, label, n){ return '<button class="chip" data-g="' + group + '" data-v="' + esc(val) + '" aria-pressed="false">' + esc(label) + '<small>' + n + '</small></button>'; }
+function buildChips(){
+  $('#catChips').innerHTML = chipHtml('cat', '', '全部', assets.length) + CATS.map(function(c){ return chipHtml('cat', c, c, assets.filter(function(a){ return a.category === c; }).length); }).join('');
+  $('#kindChips').innerHTML = chipHtml('kind', '', '全部', assets.length) + KINDS.map(function(k){ return chipHtml('kind', k, k, assets.filter(function(a){ return a.kind === k; }).length); }).join('');
+}
+function matchQ(a, q){
+  if (!q) return true;
+  var hay = [a.id, a.title, a.caption, a.use, a.boundary, a.source, a.category, a.kind, a.date].join(' ').toLowerCase();
+  return q.toLowerCase().split(/\s+/).filter(Boolean).every(function(t){ return hay.indexOf(t) !== -1; });
+}
+function renderGallery(resetPage){
+  if (resetPage) shown = PAGE;
+  galResult = assets.filter(function(a){ return (!gf.cat || a.category === gf.cat) && (!gf.kind || a.kind === gf.kind) && matchQ(a, gf.q); });
+  $$('.chip').forEach(function(c){ var g = c.getAttribute('data-g'); c.setAttribute('aria-pressed', c.getAttribute('data-v') === gf[g] ? 'true' : 'false'); });
+  var list = galResult.slice(0, shown);
+  $('#galGrid').innerHTML = list.map(function(a){
+    var concept = (a.kind === '概念图' || a.kind === '用户参考') ? ' concept' : '';
+    return '<article class="g-item' + concept + '" id="g-' + a.id + '">' +
+      '<button class="g-thumb" data-open="' + a.id + '" data-ctx="gallery" aria-label="放大查看 ' + a.id + ' ' + esc(a.title) + '"><img alt="' + esc(a.id + ' ' + a.title) + '" data-src-id="' + a.id + '" decoding="async"></button>' +
+      '<div class="g-top"><span class="g-id">' + a.id + '</span>' + kindTag(a.kind) + '</div>' +
+      '<h4>' + esc(a.title) + '</h4>' +
+      '<p class="g-meta">' + esc(a.date) + ' · ' + srcLink(a.source) + ' · ' + esc(a.category) + '</p>' +
+      '<p class="g-cap">' + esc(a.caption) + '</p>' +
+      '<div class="g-act"><button class="pick" data-pick="' + a.id + '" aria-pressed="false">' + pickLabel(a.id) + '</button><a href="' + esc(SRC[a.id] || '') + '" data-download-id="' + a.id + '" download="' + a.id + '.webp" aria-label="下载 ' + a.id + ' 预览图">下载预览</a></div></article>';
+  }).join('');
+  $$('#galGrid img').forEach(lazy);
+  var total = assets.length, n = galResult.length;
+  $('#galCount').textContent = '当前结果 ' + n + ' 项 / 共 ' + total + ' 项' + (n > list.length ? '（已显示 ' + list.length + '）' : '');
+  $('#galEmpty').hidden = n > 0;
+  $('#galMore').hidden = list.length >= n; $('#galAll').hidden = list.length >= n;
+  syncSel();
+}
+function clearGal(){ gf = {cat:'', kind:'', q:''}; $('#galQ').value = ''; renderGallery(true); }
+
+/* ---------- milestones & tasks ---------- */
+var G_SUMMARY = {G0:'确定系统、范围、目标工具、验收指标、资源和预算。',G1:'统一外观 / 键位；白模验证触达、长按、手带和重量。',G2:'CAD / BOM / 电路 / 固件 / App / 接口使用同一版本。',G3:'有编号、可追溯、可上电连接和上报输入。',G4:'真实设备到 Mac 及目标工具完成核心闭环，故障恢复有证据。',G5:'功能、可靠性、人机、公差与设计冻结一致。',G6:'工艺、治具、烧录标定、生产测试与良率。',G7:'交付、升级、恢复、支持与变更责任明确。'};
+function buildRail(){
+  var tasks = MS.tasks || [];
+  $('#rail').innerHTML = (MS.milestones || []).map(function(m){
+    var id = m['里程碑ID'], n = tasks.filter(function(t){ return t['归属里程碑'] === id; }).length;
+    return '<div class="g"><span class="gid">' + esc(id) + (m['前置里程碑'] ? ' ← ' + esc(m['前置里程碑']) : '') + '</span><h4>' + esc(m['里程碑']) + '</h4>' +
+      '<p class="sum">' + esc(G_SUMMARY[id] || '') + '</p><span class="st">10-27：' + esc(m['当前状态']) + '</span>' +
+      '<details><summary>工作范围与放行条件</summary><p><b>工作范围</b> ' + esc(m['工作范围']) + '</p><p><b>放行条件</b> ' + esc(m['放行条件']) + '</p><p><b>建议牵头角色</b> ' + esc(m['建议牵头角色']) + '（未指派到个人）</p></details>' +
+      '<div class="cnt">' + n + ' 项任务 · <button class="btn ghost no-print" style="padding:0 8px;font-size:12px" data-ms="' + esc(id) + '">筛选</button></div></div>';
+  }).join('');
+  var sel = $('#taskMs');
+  (MS.milestones || []).forEach(function(m){ var o = document.createElement('option'); o.value = m['里程碑ID']; o.textContent = m['里程碑ID'] + ' ' + m['里程碑']; sel.appendChild(o); });
+  var interp = MS.interpretation ? Object.keys(MS.interpretation).map(function(k){ return k + ' = ' + MS.interpretation[k]; }).join('；') : '';
+  $('#msNotes').textContent = (MS.notes ? ' 快照备注：' + MS.notes : '') + (interp ? ' 术语：' + interp + '。' : '');
+}
+function renderTasks(){
+  var ms = $('#taskMs').value, q = $('#taskQ').value.trim().toLowerCase();
+  var tasks = MS.tasks || [];
+  var rows = tasks.filter(function(t){
+    if (ms && t['归属里程碑'] !== ms) return false;
+    if (!q) return true;
+    var hay = Object.keys(t).map(function(k){ return t[k]; }).join(' ').toLowerCase();
+    return q.split(/\s+/).every(function(w){ return hay.indexOf(w) !== -1; });
+  });
+  var heads = ['任务','里程碑','专业','任务名称','依赖','交付物与验收','建议角色','10-27 状态','优先级'];
+  $('#taskBody').innerHTML = rows.map(function(t){
+    var st = t['状态'] || '', done = /已确认/.test(st);
+    var cells = [t['任务ID'], t['归属里程碑'], t['专业'], t['任务'], t['依赖'] || '—', t['交付物与验收'], t['建议角色'], '<span class="st-badge' + (done ? ' done' : '') + '">' + esc(st) + '</span>', t['优先级']];
+    return '<tr>' + cells.map(function(c, i){ return '<td data-label="' + heads[i] + '">' + (i === 7 ? c : esc(c)) + '</td>'; }).join('') + '</tr>';
+  }).join('');
+  $('#taskCount').textContent = '当前 ' + rows.length + ' 项 / 共 ' + tasks.length + ' 项';
+  $('#taskEmpty').hidden = rows.length > 0;
+}
+
+/* ---------- sources ---------- */
+function buildSources(){
+  var cnt = {}; assets.forEach(function(a){ cnt[a.source] = (cnt[a.source] || 0) + 1; });
+  var heads = ['编号','标题与路径','日期','范围与边界','核对信息'];
+  $('#srcBody').innerHTML = sources.map(function(s){
+    var cells = [
+      esc(s.id),
+      '<b>' + esc(s.title) + '</b><span class="path mono">' + esc(s.relative_path) + '</span><span class="path mono" title="资料整理机器的本地路径">本地：' + esc(s.path) + '</span>',
+      esc(s.date),
+      esc(s.scope),
+      '<span class="mono">' + Number(s.bytes || 0).toLocaleString() + ' 字节<br>SHA-256 ' + esc(s.sha256) + '</span>' + (cnt[s.id] ? '<br><button class="btn ghost no-print" style="margin-top:6px;padding:1px 8px;font-size:12px" data-src-assets="' + esc(s.id) + '">图库中 ' + cnt[s.id] + ' 项 →</button>' : '')
+    ];
+    return '<tr id="src-' + esc(s.id) + '" data-hay="' + esc([s.id, s.title, s.date, s.scope, s.relative_path, s.path].join(' ').toLowerCase()) + '">' + cells.map(function(c, i){ return '<td data-label="' + heads[i] + '">' + c + '</td>'; }).join('') + '</tr>';
+  }).join('');
+  $('#msFiles').innerHTML = (MS.source_files || []).map(function(f){ return '<li><b>' + esc(f.title) + '</b> — ' + esc(f.scope) + '<br><span class="mono">' + esc(f.path) + ' · SHA-256 ' + esc(f.sha256) + '</span></li>'; }).join('');
+  $('#msRefs').innerHTML = (MS.official_references || []).map(function(r){ return '<li><b>' + esc(r[0]) + '</b> — ' + esc(r[2]) + '<br><span class="mono">' + esc(r[1]) + '</span></li>'; }).join('');
+  $('#printCat').innerHTML = assets.map(function(a){ return '<tr><td>' + a.id + '</td><td>' + esc(a.title) + '</td><td>' + esc(a.kind) + '</td><td>' + esc(a.date) + '</td><td>' + esc(a.source) + '</td><td>' + esc(a.boundary) + '</td></tr>'; }).join('');
+}
+function filterSources(){
+  var q = $('#srcQ').value.trim().toLowerCase(), n = 0;
+  $$('#srcBody tr').forEach(function(tr){
+    var ok = !q || q.split(/\s+/).every(function(w){ return tr.getAttribute('data-hay').indexOf(w) !== -1; });
+    tr.hidden = !ok; if (ok) n++;
+  });
+  $('#srcCount').textContent = '当前 ' + n + ' 份 / 共 ' + sources.length + ' 份';
+  $('#srcEmpty').hidden = n > 0;
+}
+function gotoSource(id){
+  var tr = document.getElementById('src-' + id); if (!tr) return;
+  if (tr.hidden) { $('#srcQ').value = ''; filterSources(); }
+  tr.scrollIntoView({block:'center'});
+  tr.classList.add('flash'); setTimeout(function(){ tr.classList.remove('flash'); }, 1800);
+}
+
+/* ---------- copy with fallbacks ---------- */
+function selectText(el){ try { var r = document.createRange(); r.selectNodeContents(el); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); } catch (e) {} }
+function copyFrom(el){
+  var text = (el.innerText || el.textContent || '').trim();
+  var fallback = function(){
+    try {
+      var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); var ok = document.execCommand('copy'); ta.remove();
+      if (ok) { toast('已复制到剪贴板'); return; }
+    } catch (e) {}
+    selectText(el); toast('浏览器阻止了自动复制：文本已选中，请按 ⌘C / Ctrl+C');
+  };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function(){ toast('已复制到剪贴板'); }, fallback);
+  else fallback();
+}
+
+/* ---------- stacked-table labels ---------- */
+function labelTables(){
+  $$('table.stack').forEach(function(t){
+    var hs = $$('thead th', t).map(function(th){ return th.textContent.trim(); });
+    $$('tbody tr', t).forEach(function(tr){ $$('td', tr).forEach(function(td, i){ if (!td.hasAttribute('data-label') && hs[i]) td.setAttribute('data-label', hs[i]); }); });
+  });
+}
+
+/* ---------- counts ---------- */
+function fillCounts(){
+  var c = CAT.counts || {}, uniq = {};
+  assets.forEach(function(a){ uniq[a.sha256] = 1; });
+  var map = {assets: c.assets != null ? c.assets : assets.length, unique: c.unique_originals != null ? c.unique_originals : Object.keys(uniq).length, sources: c.sources != null ? c.sources : sources.length, tasks: (MS.tasks || []).length};
+  $$('[data-count]').forEach(function(el){ var k = el.getAttribute('data-count'); if (map[k] != null) el.textContent = map[k]; });
+}
+
+/* ---------- scrollspy + mobile toc ---------- */
+function setupToc(){
+  var links = $$('#toc a'), toc = $('#toc'), tg = $('#tocToggle');
+  tg.addEventListener('click', function(){ var o = !toc.classList.contains('open'); toc.classList.toggle('open', o); tg.setAttribute('aria-expanded', o ? 'true' : 'false'); });
+  links.forEach(function(a){ a.addEventListener('click', function(){ toc.classList.remove('open'); tg.setAttribute('aria-expanded', 'false'); }); });
+  if (!('IntersectionObserver' in window)) return;
+  var map = {}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var spy = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { links.forEach(function(l){ l.classList.remove('on'); l.removeAttribute('aria-current'); }); var l = map[e.target.id]; if (l) { l.classList.add('on'); l.setAttribute('aria-current', 'true'); } } });
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  Object.keys(map).forEach(function(id){ var s = document.getElementById(id); if (s) spy.observe(s); });
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', function(e){
+  var t = e.target.closest ? e.target.closest('[data-open],[data-pick],[data-unsel],[data-copy],[data-g],[data-ms],[data-src-assets],[data-goto-cat],[data-clear],[data-download-id],a.sref,a[data-lb-src]') : null;
+  if (!t) return;
+  if (t.hasAttribute('data-download-id')) { e.preventDefault(); dlPreview(t.getAttribute('data-download-id')); return; }
+  if (t.hasAttribute('data-lb-src')) { e.preventDefault(); var sid = t.getAttribute('href').slice(5); closeLb(); gotoSource(sid); return; }
+  if (t.classList.contains('sref')) { e.preventDefault(); gotoSource(t.getAttribute('href').slice(5)); return; }
+  if (t.hasAttribute('data-open')) {
+    e.preventDefault();
+    var id = t.getAttribute('data-open'), ctx = t.getAttribute('data-ctx');
+    openLb(id, ctx === 'gallery' ? galResult.map(function(a){ return a.id; }) : narrativeOrder.slice());
+    return;
+  }
+  if (t.hasAttribute('data-pick')) { toggleSel(t.getAttribute('data-pick')); return; }
+  if (t.hasAttribute('data-unsel')) { toggleSel(t.getAttribute('data-unsel')); return; }
+  if (t.hasAttribute('data-copy')) { var el = $(t.getAttribute('data-copy')); if (el) copyFrom(el); return; }
+  if (t.hasAttribute('data-g')) { var g = t.getAttribute('data-g'); gf[g] = t.getAttribute('data-v'); renderGallery(true); return; }
+  if (t.hasAttribute('data-ms')) { $('#taskMs').value = t.getAttribute('data-ms'); renderTasks(); $('#taskMs').scrollIntoView({block:'center'}); return; }
+  if (t.hasAttribute('data-src-assets')) { gf = {cat:'', kind:'', q:t.getAttribute('data-src-assets')}; $('#galQ').value = gf.q; renderGallery(true); $('#gallery').scrollIntoView(); return; }
+  if (t.hasAttribute('data-goto-cat')) { gf = {cat:t.getAttribute('data-goto-cat'), kind:'', q:''}; $('#galQ').value = ''; renderGallery(true); $('#gallery').scrollIntoView(); return; }
+  if (t.hasAttribute('data-clear')) { var w = t.getAttribute('data-clear'); if (w === 'gal') clearGal(); else if (w === 'task') { $('#taskMs').value = ''; $('#taskQ').value = ''; renderTasks(); } else if (w === 'src') { $('#srcQ').value = ''; filterSources(); } return; }
+});
+document.addEventListener('keydown', function(e){
+  if (!$('#lb').hidden) {
+    if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); stepLb(-1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); stepLb(1); }
+    else if (e.key === 'Tab') { trap(e, $('#lb')); }
+    return;
+  }
+  if ($('#tray').classList.contains('open')) {
+    if (e.key === 'Escape') { e.preventDefault(); closeTray(); }
+    else if (e.key === 'Tab') trap(e, $('#tray'));
+    return;
+  }
+  if (e.key === 'Escape' && $('#toc').classList.contains('open')) { $('#toc').classList.remove('open'); $('#tocToggle').setAttribute('aria-expanded', 'false'); $('#tocToggle').focus(); }
+});
+function trap(e, box){
+  var f = $$('a[href],button:not([disabled]),input,select,textarea,summary,[tabindex]:not([tabindex="-1"])', box).filter(function(x){ return x.offsetParent !== null; });
+  if (!f.length) return;
+  var first = f[0], last = f[f.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+}
+$('#lbPrev').addEventListener('click', function(){ stepLb(-1); });
+$('#lbNext').addEventListener('click', function(){ stepLb(1); });
+$('#lbClose').addEventListener('click', closeLb);
+$('#lbPick').addEventListener('click', function(){ if (curLb) toggleSel(curLb); });
+$('#lbStage').addEventListener('click', function(e){ if (e.target === this) closeLb(); });
+$('#trayOpen').addEventListener('click', openTray);
+$('#trayClose').addEventListener('click', closeTray);
+$('#scrim').addEventListener('click', closeTray);
+$('#expMd').addEventListener('click', function(){ if (!selection.length) return toast('选片清单为空'); download('选片清单-' + stamp() + '.md', exportMd(), 'text/markdown'); });
+$('#expJson').addEventListener('click', function(){ if (!selection.length) return toast('选片清单为空'); download('选片清单-' + stamp() + '.json', exportJson(), 'application/json'); });
+$('#dlAll').addEventListener('click', function(){
+  if (!selection.length) return toast('选片清单为空');
+  selection.forEach(function(id, i){ setTimeout(function(){ dlPreview(id); }, i * 450); });
+  toast('开始逐张下载 ' + selection.length + ' 张预览图；如浏览器询问多文件下载，请允许');
+});
+$('#selClear').addEventListener('click', function(){ if (!selection.length) return; if (window.confirm('清空全部 ' + selection.length + ' 项选片？')) { selection = []; saveSel(); syncSel(); } });
+var qT;
+$('#galQ').addEventListener('input', function(){ clearTimeout(qT); var v = this.value; qT = setTimeout(function(){ gf.q = v.trim(); renderGallery(true); }, 150); });
+$('#galClear').addEventListener('click', clearGal);
+$('#galMore').addEventListener('click', function(){ shown += PAGE; renderGallery(false); });
+$('#galAll').addEventListener('click', function(){ shown = galResult.length; renderGallery(false); });
+$('#taskMs').addEventListener('change', renderTasks);
+$('#taskQ').addEventListener('input', renderTasks);
+$('#taskClear').addEventListener('click', function(){ $('#taskMs').value = ''; $('#taskQ').value = ''; renderTasks(); });
+$('#srcQ').addEventListener('input', filterSources);
+$('#srcClear').addEventListener('click', function(){ $('#srcQ').value = ''; filterSources(); });
+window.addEventListener('beforeprint', function(){ $$('img[data-src-id]').forEach(function(img){ if (!img.closest('#galGrid')) loadImg(img); }); });
+
+/* ---------- init ---------- */
+fillCounts();
+buildFigures();
+buildChips();
+buildRail();
+renderTasks();
+buildSources();
+filterSources();
+labelTables();
+linkify();
+renderGallery(true);
+setupToc();
+var h = location.hash;
+if (/^#src-S\d{2}$/.test(h)) setTimeout(function(){ gotoSource(h.slice(5)); }, 50);
+else if (/^#asset-A\d{3}$/.test(h)) openLb(h.slice(7), narrativeOrder.slice());
+if (!assets.length) toast('未读取到素材数据：请用 build_html.py 生成 data.js 或成品 HTML');
+})();
+</script>
+</body>
+</html>
