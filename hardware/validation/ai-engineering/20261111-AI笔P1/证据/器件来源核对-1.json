@@ -1,0 +1,616 @@
+{
+ "success": true,
+ "result": [
+  {
+   "d": "U1",
+   "id": "C7545129",
+   "lib": "b6d7a3411809434eb2a854fe9c8ce281",
+   "dev": "e4efec838c2d7809",
+   "fp": "QFN-56_L7.0-W7.0-P0.40-TL-EP4.0",
+   "fpLib": "b6d7a3411809434eb2a854fe9c8ce281",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C2",
+   "id": "C19702",
+   "lib": "e30695074788424b947b3f5c6d0007bd",
+   "dev": "b2d7a4636ffca377",
+   "fp": "C0603",
+   "fpLib": "e30695074788424b947b3f5c6d0007bd",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C3",
+   "id": "C19702",
+   "lib": "5e60d8172a434779a86559d09709c8d5",
+   "dev": "0ec2eddc9404d204",
+   "fp": "C0603",
+   "fpLib": "5e60d8172a434779a86559d09709c8d5",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C4",
+   "id": "C1591",
+   "lib": "610fe5292edd4574a92830443c2bdd4b",
+   "dev": "af88a7644527e0b8",
+   "fp": "C0603",
+   "fpLib": "610fe5292edd4574a92830443c2bdd4b",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C5",
+   "id": "C1591",
+   "lib": "a25da5367a7a44039e2aa85ab07e277f",
+   "dev": "fec69d4ce441a883",
+   "fp": "C0603",
+   "fpLib": "a25da5367a7a44039e2aa85ab07e277f",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C6",
+   "id": "C1591",
+   "lib": "610fe5292edd4574a92830443c2bdd4b",
+   "dev": "af88a7644527e0b8",
+   "fp": "C0603",
+   "fpLib": "610fe5292edd4574a92830443c2bdd4b",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R1",
+   "id": "C25804",
+   "lib": "08b2fd2f870a4377bad486863cae84a4",
+   "dev": "61ae3bc88b582ea4",
+   "fp": "R0603_2",
+   "fpLib": "08b2fd2f870a4377bad486863cae84a4",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C1",
+   "id": "C5673",
+   "lib": "3f5346eaddd64e5bbce01ed41cd1db1c",
+   "dev": "3d270cdcc73b9bc8",
+   "fp": "C0603",
+   "fpLib": "3f5346eaddd64e5bbce01ed41cd1db1c",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "SW7",
+   "id": "C720477",
+   "lib": "52fea176397f42db92daa0e857b3434d",
+   "dev": "01ced95614354bbb",
+   "fp": "SW-SMD_L3.9-W3.0-P4.45",
+   "fpLib": "52fea176397f42db92daa0e857b3434d",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "SW6",
+   "id": "C720477",
+   "lib": "2a2b47e5d28941d6955f2108c80cc4fd",
+   "dev": "480cc0f815e92d3a",
+   "fp": "SW-SMD_L3.9-W3.0-P4.45",
+   "fpLib": "2a2b47e5d28941d6955f2108c80cc4fd",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "J5",
+   "id": "",
+   "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "dev": "85dfad3e1cad8b93",
+   "fp": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2",
+   "fpLib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "J6",
+   "id": "",
+   "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "dev": "85dfad3e1cad8b93",
+   "fp": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2",
+   "fpLib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C20",
+   "id": "C1591",
+   "lib": "a25da5367a7a44039e2aa85ab07e277f",
+   "dev": "fec69d4ce441a883",
+   "fp": "C0603",
+   "fpLib": "a25da5367a7a44039e2aa85ab07e277f",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R15",
+   "id": "C21189",
+   "lib": "1813aabe37f14514b8b00c0606b0db4a",
+   "dev": "1e6da835b1eec04e",
+   "fp": "R0603",
+   "fpLib": "1813aabe37f14514b8b00c0606b0db4a",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C21",
+   "id": "C1591",
+   "lib": "a25da5367a7a44039e2aa85ab07e277f",
+   "dev": "fec69d4ce441a883",
+   "fp": "C0603",
+   "fpLib": "a25da5367a7a44039e2aa85ab07e277f",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "ANT1",
+   "id": "C127629",
+   "lib": "016c1d176e0e436cbbf1ba1dcd36d336",
+   "dev": "f9fbcd1d8a59f4ad",
+   "fp": "FILTER-SMD_1206-2P-L3.2-W1.6-L",
+   "fpLib": "016c1d176e0e436cbbf1ba1dcd36d336",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "J1",
+   "id": "C165948",
+   "lib": "b6547127c7324ec88dda21d84d480ee1",
+   "dev": "eb3eb1457352470d",
+   "fp": "USB-C_SMD-TYPE-C-31-M-12",
+   "fpLib": "b6547127c7324ec88dda21d84d480ee1",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R10",
+   "id": "C23186",
+   "lib": "b6547127c7324ec88dda21d84d480ee1",
+   "dev": "fd6a460ca938a828",
+   "fp": "R0603",
+   "fpLib": "b6547127c7324ec88dda21d84d480ee1",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R11",
+   "id": "C23186",
+   "lib": "b6547127c7324ec88dda21d84d480ee1",
+   "dev": "fd6a460ca938a828",
+   "fp": "R0603",
+   "fpLib": "b6547127c7324ec88dda21d84d480ee1",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "U5",
+   "id": "C7519",
+   "lib": "40d96db0e22b4fac8331307f86c059eb",
+   "dev": "8049a23a85435d16",
+   "fp": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "fpLib": "40d96db0e22b4fac8331307f86c059eb",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "U3",
+   "id": "C12044",
+   "lib": "cd7e5b2c00ad45948208390fb6ade304",
+   "dev": "e8ec3348ecbd7540",
+   "fp": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+   "fpLib": "cd7e5b2c00ad45948208390fb6ade304",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R12",
+   "id": "C25804",
+   "lib": "08b2fd2f870a4377bad486863cae84a4",
+   "dev": "61ae3bc88b582ea4",
+   "fp": "R0603_2",
+   "fpLib": "08b2fd2f870a4377bad486863cae84a4",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C12",
+   "id": "C5673",
+   "lib": "91998805ce944dd89a54193c81a41570",
+   "dev": "8ea437e1f483a5aa",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R13",
+   "id": "C23186",
+   "lib": "13448db2242544e49eacf3a94146263a",
+   "dev": "6ee1f614fd234f6a",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "LED1",
+   "id": "C2286",
+   "lib": "49932989f100430f8fa073010c05e36b",
+   "dev": "14c698cd6f63fc47",
+   "fp": "LED0603-RD",
+   "fpLib": "49932989f100430f8fa073010c05e36b",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C13",
+   "id": "C19702",
+   "lib": "e30695074788424b947b3f5c6d0007bd",
+   "dev": "b2d7a4636ffca377",
+   "fp": "C0603",
+   "fpLib": "e30695074788424b947b3f5c6d0007bd",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R17",
+   "id": "C22935",
+   "lib": "436b764346bf4ab89c49d220be2cc1a7",
+   "dev": "4cb09b0283437842",
+   "fp": "R0603",
+   "fpLib": "436b764346bf4ab89c49d220be2cc1a7",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R18",
+   "id": "C22935",
+   "lib": "94756755a5974df88166a582d14a1a81",
+   "dev": "e3efc758b2001fb7",
+   "fp": "R0603",
+   "fpLib": "94756755a5974df88166a582d14a1a81",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C16",
+   "id": "C1591",
+   "lib": "78757fbff56447419bdcfbdb07cfbf65",
+   "dev": "90938f0986eba45f",
+   "fp": "C0603",
+   "fpLib": "78757fbff56447419bdcfbdb07cfbf65",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "Q1",
+   "id": "C15127",
+   "lib": "2768d90e726748b19ca6540cf64b20c1",
+   "dev": "0a067ce044b394a9",
+   "fp": "AO3401A_SOT-23-3",
+   "fpLib": "2768d90e726748b19ca6540cf64b20c1",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "D1",
+   "id": "C8598",
+   "lib": "052488a64cbd462c9a7c9f565f65f39f",
+   "dev": "021ed072b44261ec",
+   "fp": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+   "fpLib": "052488a64cbd462c9a7c9f565f65f39f",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R14",
+   "id": "C23186",
+   "lib": "b6547127c7324ec88dda21d84d480ee1",
+   "dev": "fd6a460ca938a828",
+   "fp": "R0603",
+   "fpLib": "b6547127c7324ec88dda21d84d480ee1",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R16",
+   "id": "C25804",
+   "lib": "68b35344c9f944de952aedbb02737dca",
+   "dev": "d5861560e507a51d",
+   "fp": "R0603",
+   "fpLib": "68b35344c9f944de952aedbb02737dca",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "U4",
+   "id": "C427602",
+   "lib": "4da4a5ae3f644d63a99090ef50c9718a",
+   "dev": "552a1a89689d24a3",
+   "fp": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+   "fpLib": "4da4a5ae3f644d63a99090ef50c9718a",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C14",
+   "id": "C19702",
+   "lib": "5e60d8172a434779a86559d09709c8d5",
+   "dev": "0ec2eddc9404d204",
+   "fp": "C0603",
+   "fpLib": "5e60d8172a434779a86559d09709c8d5",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C15",
+   "id": "C19702",
+   "lib": "5e60d8172a434779a86559d09709c8d5",
+   "dev": "0ec2eddc9404d204",
+   "fp": "C0603",
+   "fpLib": "5e60d8172a434779a86559d09709c8d5",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "SW5",
+   "id": "C431540",
+   "lib": "5e60d8172a434779a86559d09709c8d5",
+   "dev": "4295857433d9c1e9",
+   "fp": "SW-TH_MSK12C02",
+   "fpLib": "5e60d8172a434779a86559d09709c8d5",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "U2",
+   "id": "C2836813",
+   "lib": "a30d004432624ce48e891aff7e1f4091",
+   "dev": "aa926f89059bc49b",
+   "fp": "LGA-14_L3.0-W2.5-P0.50-BR",
+   "fpLib": "a30d004432624ce48e891aff7e1f4091",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C7",
+   "id": "C1591",
+   "lib": "a25da5367a7a44039e2aa85ab07e277f",
+   "dev": "fec69d4ce441a883",
+   "fp": "C0603",
+   "fpLib": "a25da5367a7a44039e2aa85ab07e277f",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C8",
+   "id": "C1591",
+   "lib": "610fe5292edd4574a92830443c2bdd4b",
+   "dev": "af88a7644527e0b8",
+   "fp": "C0603",
+   "fpLib": "610fe5292edd4574a92830443c2bdd4b",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R2",
+   "id": "C23162",
+   "lib": "96719b2361a44e5f91ad23439ec213ce",
+   "dev": "5fa1170a66f1376a",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R3",
+   "id": "C23162",
+   "lib": "96719b2361a44e5f91ad23439ec213ce",
+   "dev": "5fa1170a66f1376a",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "U6",
+   "id": "C5656610",
+   "lib": "5be317d67ec342fcb0ba4e8fd42d670b",
+   "dev": "ca16161827389b96",
+   "fp": "MIC-SMD_6P-L3.5-W2.7-P0.90-BL",
+   "fpLib": "5be317d67ec342fcb0ba4e8fd42d670b",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C9",
+   "id": "C1591",
+   "lib": "a25da5367a7a44039e2aa85ab07e277f",
+   "dev": "fec69d4ce441a883",
+   "fp": "C0603",
+   "fpLib": "a25da5367a7a44039e2aa85ab07e277f",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R4",
+   "id": "C25803",
+   "lib": "5729a8680ade4d9ebd97568178e25c32",
+   "dev": "0cdf1534b7c31901",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "U7",
+   "id": "C910588",
+   "lib": "509573c84ae9404cbfd82963e45206f8",
+   "dev": "5a80266cf2935dc0",
+   "fp": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+   "fpLib": "509573c84ae9404cbfd82963e45206f8",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R5",
+   "id": "C25803",
+   "lib": "08b2fd2f870a4377bad486863cae84a4",
+   "dev": "aa739794e03dec46",
+   "fp": "R0603_2",
+   "fpLib": "08b2fd2f870a4377bad486863cae84a4",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C10",
+   "id": "C77074",
+   "lib": "8c8a650e2ee44698a7d8ba204955946d",
+   "dev": "77340f2f7ea341db",
+   "fp": "C0805",
+   "fpLib": "8c8a650e2ee44698a7d8ba204955946d",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "C11",
+   "id": "C1591",
+   "lib": "78757fbff56447419bdcfbdb07cfbf65",
+   "dev": "90938f0986eba45f",
+   "fp": "C0603",
+   "fpLib": "78757fbff56447419bdcfbdb07cfbf65",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "Q2",
+   "id": "C20917",
+   "lib": "6dc88802aaa7447a9555d5bdd8d16b78",
+   "dev": "45c4466f6d749cfb",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R6",
+   "id": "C25803",
+   "lib": "08b2fd2f870a4377bad486863cae84a4",
+   "dev": "aa739794e03dec46",
+   "fp": "R0603_2",
+   "fpLib": "08b2fd2f870a4377bad486863cae84a4",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "D2",
+   "id": "C8598",
+   "lib": "052488a64cbd462c9a7c9f565f65f39f",
+   "dev": "021ed072b44261ec",
+   "fp": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+   "fpLib": "052488a64cbd462c9a7c9f565f65f39f",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "SW1",
+   "id": "C115351",
+   "lib": "6bbb647539054b299aee0ed70a31fb49",
+   "dev": "75e7dff2eb281e6a",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "SW2",
+   "id": "C115351",
+   "lib": "e3fb33bcd6434ff38c367541421491c8",
+   "dev": "0437af5e5bbbfd83",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "SW3",
+   "id": "C202424",
+   "lib": "4bda42ea21d44ebbb31d171d2b00edfc",
+   "dev": "20af5957a3930d72",
+   "fp": "SW-SMD_4P-L5.2-W5.2-P3.70-LS6.4",
+   "fpLib": "4bda42ea21d44ebbb31d171d2b00edfc",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "SW4",
+   "id": "C202424",
+   "lib": "ceaa9b2d6c124a419a47b09c00d81eb7",
+   "dev": "2fecfd4a76138425",
+   "fp": "SW-SMD_4P-L5.2-W5.2-P3.70-LS6.4",
+   "fpLib": "ceaa9b2d6c124a419a47b09c00d81eb7",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "LED2",
+   "id": "C434430",
+   "lib": "b0c8f10533b8405fa0b665f4e4807ed1",
+   "dev": "7716d8501bef2a29",
+   "fp": "LED-SMD_4P-L1.6-W1.5-CL-0605RW",
+   "fpLib": "b0c8f10533b8405fa0b665f4e4807ed1",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R7",
+   "id": "C22962",
+   "lib": "5e60d8172a434779a86559d09709c8d5",
+   "dev": "50fca7b5823910ae",
+   "fp": "R0603",
+   "fpLib": "5e60d8172a434779a86559d09709c8d5",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R8",
+   "id": "C22962",
+   "lib": "6097692d3b20402e90df6bf89d00a8d5",
+   "dev": "37db572202b5d38a",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "R9",
+   "id": "C22962",
+   "lib": "5729a8680ade4d9ebd97568178e25c32",
+   "dev": "d64ba56560897e5c",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "J4",
+   "id": "",
+   "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "dev": "85dfad3e1cad8b93",
+   "fp": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2",
+   "fpLib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "J2",
+   "id": "",
+   "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "dev": "85dfad3e1cad8b93",
+   "fp": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2",
+   "fpLib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "isSys": false,
+   "sys": null
+  },
+  {
+   "d": "J3",
+   "id": "",
+   "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "dev": "85dfad3e1cad8b93",
+   "fp": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2",
+   "fpLib": "97be4eb72ce146b1b2c83b2b56b91851",
+   "isSys": false,
+   "sys": null
+  }
+ ],
+ "windowId": "ef17933e-07df-4c58-835b-d18ce2929972"
+}

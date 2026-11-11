@@ -1,0 +1,332 @@
+{
+ "success": true,
+ "result": {
+  "C7545129": {
+   "uuid": "f2f17fd9183f43218c887ac94a4b9df3",
+   "lib": "4293dd26d4b74165bcc8d49aafbc4a11",
+   "name": "ESP32-S3-PICO-1-N8R8_C7545129",
+   "sym": "",
+   "sfp": "LGA56_7X7",
+   "cls": "扩展库",
+   "lname": "ESP32-S3-PICO-1-N8R8"
+  },
+  "C7558093": {
+   "uuid": "a349641ef0ca4d2daeb71a8398a1ccf4",
+   "lib": "df425f6c1bcf447d8367417c72c3cba9",
+   "name": "ESP32-S3-PICO-1-N8R2",
+   "sym": "",
+   "sfp": "LGA-56_7X7",
+   "cls": "Extended Part",
+   "lname": "ESP32-S3-PICO-1-N8R2"
+  },
+  "C2836813": {
+   "uuid": "0aa02ef1eafe4a579cfd4761d0f9fae0",
+   "lib": "27122affbd464e84a56d8201015f32d6",
+   "name": "BMI270",
+   "sym": "",
+   "sfp": "LGA-14(2.5x3)",
+   "cls": "Extended Part",
+   "lname": "BMI270"
+  },
+  "C12044": {
+   "uuid": "539a4c1691484245925e57311e70fa95",
+   "lib": "8361450b97894619bd0b476c0243b939",
+   "name": "TP4057",
+   "sym": "",
+   "cls": "Basic"
+  },
+  "C427602": {
+   "uuid": "db2340d164d14617a332b502a111ab1f",
+   "lib": "4da4a5ae3f644d63a99090ef50c9718a",
+   "name": "ME6217C33M5G",
+   "sym": "",
+   "sfp": "SOT-23-5",
+   "cls": "扩展库",
+   "lname": "输入7V 输出3.3V 800mA"
+  },
+  "C7519": {
+   "uuid": "55622c4b0e6a435f9dd6627a1a7af90a",
+   "lib": "40d96db0e22b4fac8331307f86c059eb",
+   "name": "USBLC6-2SC6",
+   "sym": "",
+   "sfp": "SOT-23-6",
+   "cls": "Extended Part",
+   "lname": "单向ESD"
+  },
+  "C5656610": {
+   "uuid": "8bee321a79164ff5ba095b36a24e878a",
+   "lib": "5be317d67ec342fcb0ba4e8fd42d670b",
+   "name": "ICS-43434_C5656610",
+   "sym": "",
+   "sfp": "-",
+   "cls": "扩展库",
+   "lname": "ICS-43434"
+  },
+  "C910588": {
+   "uuid": "4fa9f7aef8644c5bac09a33a6d70139f",
+   "lib": "509573c84ae9404cbfd82963e45206f8",
+   "name": "NS4168_C910588",
+   "sym": "",
+   "sfp": "ESOP-8-EP(3.9x4.9x1.27)",
+   "cls": "扩展库",
+   "lname": "NS4168"
+  },
+  "C15127": {
+   "uuid": "4d5fdbd94d344a438d4e723ae6b4bbb1",
+   "lib": "2768d90e726748b19ca6540cf64b20c1",
+   "name": "AO3401A_P",
+   "sym": "",
+   "sfp": "SOT-23-3L"
+  },
+  "C20917": {
+   "uuid": "f0a98a14112b469fb42ce11ce0145b1e",
+   "lib": "02433b656b39450a8cfc192e99ea265d",
+   "name": "AO3400A_C20917",
+   "sym": "",
+   "sfp": "SOT-23-3L",
+   "cls": "基础库",
+   "lname": "1个N沟道 耐压:30V 电流:5.7A"
+  },
+  "C8598": {
+   "uuid": "56dd843e8b994b82941d61b3dddb4025",
+   "lib": "052488a64cbd462c9a7c9f565f65f39f",
+   "name": "B5819W_C8598",
+   "sym": "",
+   "sfp": "SOD-123",
+   "cls": "Basic Part",
+   "lname": "40V 1A 600mV@1A"
+  },
+  "C2286": {
+   "uuid": "105447eb5b2f4a53b8e4dc40d4a3dc1c",
+   "lib": "49932989f100430f8fa073010c05e36b",
+   "name": "Red",
+   "sym": "",
+   "cls": "BasicPart"
+  },
+  "C434430": {
+   "uuid": "8116b9dffc104215baeabe728933d375",
+   "lib": "b0c8f10533b8405fa0b665f4e4807ed1",
+   "name": "SZYY0603RGB-B",
+   "sym": "",
+   "sfp": "SMD",
+   "cls": "扩展库",
+   "lname": "RGB三色共阳"
+  },
+  "C127629": {
+   "uuid": "78147f804823470c86ce9031fcab662b",
+   "lib": "d64556e7dd27430d86fbf2124f4dd705",
+   "name": "RFANT3216120A5T",
+   "sym": "",
+   "sfp": "1206",
+   "cls": "扩展库",
+   "lname": "2.4GHz ISM频段工作频率的多层陶瓷天线"
+  },
+  "C165948": {
+   "uuid": "0b2e79c36b764a45a6d684d1454d25c1",
+   "lib": "b6547127c7324ec88dda21d84d480ee1",
+   "name": "TYPE-C-31-M-12",
+   "sym": "",
+   "sfp": "SMD",
+   "cls": "Extended Part",
+   "lname": "Type-C 母座"
+  },
+  "C115351": {
+   "uuid": "e566485772c24242a301baa1fe8b6456",
+   "lib": "6bbb647539054b299aee0ed70a31fb49",
+   "name": "SKQGABE010",
+   "sym": "",
+   "cls": "Extended Part"
+  },
+  "C202424": {
+   "uuid": "af74a458f32f4c5993c5a2d016cc6b29",
+   "lib": "4bda42ea21d44ebbb31d171d2b00edfc",
+   "name": "SKQGAFE010",
+   "sym": "",
+   "sfp": "SMD",
+   "cls": "Extended Part",
+   "lname": "5.2*5.2*1.5mm 立贴 轻触开关"
+  },
+  "C431540": {
+   "uuid": "e657c822513c47369d54194901d2dbb8",
+   "lib": "4c04f67bfbb545238a6736c6920d964e",
+   "name": "MSK12C02",
+   "sym": "",
+   "sfp": "SMD",
+   "cls": "扩展库",
+   "lname": "两档侧拨贴片 7脚 滑动开关"
+  },
+  "C23186": {
+   "uuid": "d1b4cfff083141718af4ddde1a140239",
+   "lib": "e51f3fc155fe4e209de9f36b184f8d51",
+   "name": "0603WAF5101T5E",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "Basic Part",
+   "val": "5.1kΩ",
+   "lname": "5.1kΩ ±1% 100mW 厚膜电阻"
+  },
+  "C25804": {
+   "uuid": "9adcbf4c6d9346e3b4946cae85dc5e5b",
+   "lib": "08b2fd2f870a4377bad486863cae84a4",
+   "name": "0603WAF1002T5E",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "基础库",
+   "val": "10kΩ",
+   "lname": "厚膜电阻 10kΩ ±1% 100mW"
+  },
+  "C25803": {
+   "uuid": "9fc653e7a45649aa8c3020749c16ffd3",
+   "lib": "08b2fd2f870a4377bad486863cae84a4",
+   "name": "0603WAF1003T5E",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "基础库",
+   "val": "100kΩ",
+   "lname": "100kΩ ±1% 100mW 厚膜电阻"
+  },
+  "C23162": {
+   "uuid": "b0e97e8d5fc94c488b1282820ce5adda",
+   "lib": "96719b2361a44e5f91ad23439ec213ce",
+   "name": "4.7K",
+   "sym": "",
+   "cls": "Basic Part"
+  },
+  "C22935": {
+   "uuid": "c8993fdda28b43d3afd01c247153ec49",
+   "lib": "436b764346bf4ab89c49d220be2cc1a7",
+   "name": "0603WAF1004T5E",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "Basic Part",
+   "val": "1MΩ",
+   "lname": "1MΩ ±1% 100mW 厚膜电阻"
+  },
+  "C21190": {
+   "uuid": "cbb8ef47ea024b67aefa1a8bc9615555",
+   "lib": "87e662035a6f4630ad07a1f767e166db",
+   "name": "1kΩ",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "基础库",
+   "val": "1kΩ",
+   "lname": "1kΩ ±1% 100mW"
+  },
+  "C22775": {
+   "uuid": "f340a6ff2f764a93820699624c881e0e",
+   "lib": "5e60d8172a434779a86559d09709c8d5",
+   "name": "0603WAF1000T5E",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "Basic Part",
+   "val": "100Ω",
+   "lname": "100Ω ±1% 100mW 厚膜电阻"
+  },
+  "C21189": {
+   "uuid": "c018031eaa57417f8be3950f305e0d53",
+   "lib": "63e636ce32764eec8e022debccf0730c",
+   "name": "0603WAF0000T5E",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "Basic Part",
+   "val": "0Ω",
+   "lname": "0Ω ±1% 100mW 厚膜电阻"
+  },
+  "C1591": {
+   "uuid": "0b5a7f30091b47f2a06c8afe232033da",
+   "lib": "78757fbff56447419bdcfbdb07cfbf65",
+   "name": "CL10B104KB8NNNC",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "扩展库",
+   "val": "100nF",
+   "lname": "100nF ±10% 50V"
+  },
+  "C19702": {
+   "uuid": "bc4e26e4840a4ec28cde5329f4a41209",
+   "lib": "5e60d8172a434779a86559d09709c8d5",
+   "name": "CL10A106KP8NNNC",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "Basic Part",
+   "val": "10uF",
+   "lname": "10uF ±10% 10V"
+  },
+  "C5673": {
+   "uuid": "79d8ebaf291a4a4abf27d48ffd7f4157",
+   "lib": "47d3972177254d62bcf82a2b47ac4ff9",
+   "name": "CL10A105KA8NNNC",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "扩展库",
+   "val": "1uF",
+   "lname": "1uF ±10% 25V"
+  },
+  "C15849": {
+   "uuid": "20834de4f1bf4006afb9f8cb4ab594eb",
+   "lib": "8c033e08cbd04ddca1d0a0841abae497",
+   "name": "CL10A105KB8NNNC",
+   "sym": "",
+   "sfp": "0603",
+   "cls": "基础库",
+   "val": "1uF",
+   "lname": "1uF ±10% 50V"
+  },
+  "C77074": {
+   "uuid": "e13eef4e12d445888a96316285276f78",
+   "lib": "39a9034a984b4e888dab487b510ead58",
+   "name": "GRM21BR61A226ME51L",
+   "sym": "",
+   "sfp": "0805",
+   "cls": "Extended Part",
+   "val": "22uF",
+   "lname": "22uF ±20% 10V"
+  },
+  "C720477": {
+   "uuid": "221edca715bc47aba6cbaec3965508f2",
+   "lib": "2a2b47e5d28941d6955f2108c80cc4fd",
+   "name": "TS-1088-AR02016",
+   "sym": "",
+   "sfp": "SMD,4x3mm",
+   "cls": "基础库",
+   "lname": "4*3*2mm 立贴 轻触开关"
+  },
+  "C318884": {
+   "uuid": "71eaee2a7ace486fbbcac2c8936bc088",
+   "lib": "2a2b47e5d28941d6955f2108c80cc4fd",
+   "name": "TS-1187A-B-A-B",
+   "sym": "",
+   "sfp": "SMD",
+   "cls": "基础库",
+   "lname": "5.1*5.1*1.5mm 立贴 轻触开关"
+  },
+  "WIRE_2_P3": {
+   "component": {
+    "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+    "uuid": "85dfad3e1cad8b93",
+    "name": "PACK_V03_R5_WIRE_DEVICE_R2_H"
+   },
+   "fp": {
+    "uuid": "652f1b3324a3593a",
+    "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+    "name": "PACK_V03_R5_WIRE_H_P3_PAD1_5x2"
+   },
+   "sym": {
+    "uuid": "d4a980774a33ad14",
+    "libraryUuid": "97be4eb72ce146b1b2c83b2b56b91851",
+    "name": "PACK_V03_R5_WIRE_2_R2"
+   },
+   "other": {
+    "PCB Layer": "Default",
+    "Value": "WIRE_2_P3",
+    "Assembly": "Hand-solder wires; no stencil opening",
+    "Description": "Two exposed copper solder pads, pitch 3 mm, each 1.5 x 2 mm. Manual wire soldering; no purchased connector.",
+    "Harness Net": "KEY_LEFT",
+    "Harness End": "MAIN",
+    "Pin 1": "SIGNAL",
+    "Pin 2": "GND"
+   }
+  }
+ },
+ "windowId": "ef17933e-07df-4c58-835b-d18ce2929972"
+}

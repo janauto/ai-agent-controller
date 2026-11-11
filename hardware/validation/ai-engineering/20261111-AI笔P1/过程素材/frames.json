@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "file": "001-v1-schematic.jpg",
+  "stage": "01 读懂第一版",
+  "caption": "打开嘉立创里的第一版：ESP32-S3 模组 + 六轴 + 麦克风 + 功放 + 振动 + 四键",
+  "captured": "2026-11-11 21:31:05"
+ },
+ {
+  "n": 2,
+  "file": "002-first-parts.jpg",
+  "stage": "03 画原理图",
+  "caption": "新建 AI 笔的板子，第一批器件落到空白图纸上",
+  "captured": "2026-11-11 22:00:59"
+ },
+ {
+  "n": 3,
+  "file": "003-dialog-project-lib.jpg",
+  "stage": "03 画原理图",
+  "caption": "踩坑：放置焊线焊盘时弹出“工程库存在其他版本”，脚本卡住超时",
+  "captured": "2026-11-11 22:02:20"
+ },
+ {
+  "n": 4,
+  "file": "004-all-parts.jpg",
+  "stage": "03 画原理图",
+  "caption": "63 个器件按功能分区摆好",
+  "captured": "2026-11-11 22:03:57"
+ },
+ {
+  "n": 5,
+  "file": "005-first-wires.jpg",
+  "stage": "03 画原理图",
+  "caption": "试画主控引线：网络名能显示，但左侧名字压到了符号上",
+  "captured": "2026-11-11 22:04:51"
+ },
+ {
+  "n": 6,
+  "file": "006-relock-devices.jpg",
+  "stage": "03 画原理图",
+  "caption": "踩坑：按立创编号取器件会随机命中别人上传的库，全部换成官方系统库重放",
+  "captured": "2026-11-11 22:08:07"
+ },
+ {
+  "n": 7,
+  "file": "007-wired-frames.jpg",
+  "stage": "03 画原理图",
+  "caption": "全部连线和模块框完成，网表回读零差异",
+  "captured": "2026-11-11 22:11:06"
+ },
+ {
+  "n": 8,
+  "file": "008-usb-before.jpg",
+  "stage": "03 画原理图",
+  "caption": "USB/充电分区：网络名重复、偏挤，需要精简",
+  "captured": "2026-11-11 22:11:17"
+ },
+ {
+  "n": 9,
+  "file": "009-usb-after.jpg",
+  "stage": "03 画原理图",
+  "caption": "去掉重复网络名并重新排版后的 USB/充电分区",
+  "captured": "2026-11-11 22:12:03"
+ },
+ {
+  "n": 10,
+  "file": "010-schematic-full.jpg",
+  "stage": "03 画原理图",
+  "caption": "AI 笔 P1 原理图全景：八个功能分区，中文标题",
+  "captured": "2026-11-11 22:12:13"
+ }
+]

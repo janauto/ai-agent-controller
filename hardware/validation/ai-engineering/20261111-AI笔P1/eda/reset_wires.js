@@ -1,0 +1,10 @@
+const doc = await eda.dmt_SelectControl.getCurrentDocumentInfo();
+if (!doc || doc.uuid !== '05ff7007846e7ce6') throw new Error('wrong doc');
+const ws = await eda.sch_PrimitiveWire.getAll();
+const dw = ws.length ? await eda.sch_PrimitiveWire.delete(ws.map(w => w.getState_PrimitiveId())) : null;
+const all = await eda.sch_PrimitiveComponent.getAll();
+const flags = all.filter(c => ['netflag', 'netport'].includes(c.getState_ComponentType())).map(c => c.getState_PrimitiveId());
+const df = flags.length ? await eda.sch_PrimitiveComponent.delete(flags) : null;
+const rs = await eda.sch_PrimitiveRectangle.getAll();
+const dr = rs.length ? await eda.sch_PrimitiveRectangle.delete(rs.map(x => x.getState_PrimitiveId())) : null;
+return {wires: ws.length, dw, flags: flags.length, df, rects: rs.length, dr, left: (await eda.sch_PrimitiveWire.getAll()).length};

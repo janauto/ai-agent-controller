@@ -1,0 +1,3569 @@
+{
+ "parts": [
+  {
+   "ref": "U1",
+   "x": 430,
+   "y": 1080,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C7545129",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "6b9f2fd1fbdd415a9fe17c35acdeee3b"
+   }
+  },
+  {
+   "ref": "C2",
+   "x": 690,
+   "y": 1190,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C19702",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "80646d555bcf4558bdde69f7f0e5dc8d"
+   }
+  },
+  {
+   "ref": "C3",
+   "x": 740,
+   "y": 1190,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C19702",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "80646d555bcf4558bdde69f7f0e5dc8d"
+   }
+  },
+  {
+   "ref": "C4",
+   "x": 790,
+   "y": 1190,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "C5",
+   "x": 840,
+   "y": 1190,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "C6",
+   "x": 890,
+   "y": 1190,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "R1",
+   "x": 690,
+   "y": 1070,
+   "rot": 270,
+   "bom": true,
+   "lcsc": "C25804",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b948db94476e4027ac8953235755ec96"
+   }
+  },
+  {
+   "ref": "C1",
+   "x": 750,
+   "y": 990,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C5673",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "5789829e8cd54757af5939cfb9b9b920"
+   }
+  },
+  {
+   "ref": "SW7",
+   "x": 810,
+   "y": 990,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C720477",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "cff07d923b95482c818b184e98b80db7"
+   }
+  },
+  {
+   "ref": "SW6",
+   "x": 910,
+   "y": 990,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C720477",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "cff07d923b95482c818b184e98b80db7"
+   }
+  },
+  {
+   "ref": "J5",
+   "x": 710,
+   "y": 870,
+   "rot": 0,
+   "bom": false,
+   "dev": {
+    "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+    "uuid": "30785e1b15954c6caac0ae03d3e2c790"
+   },
+   "pad": true
+  },
+  {
+   "ref": "J6",
+   "x": 890,
+   "y": 870,
+   "rot": 0,
+   "bom": false,
+   "dev": {
+    "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+    "uuid": "30785e1b15954c6caac0ae03d3e2c790"
+   },
+   "pad": true
+  },
+  {
+   "ref": "C20",
+   "x": 1140,
+   "y": 1200,
+   "rot": 90,
+   "bom": false,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   },
+   "note": "DNP"
+  },
+  {
+   "ref": "R15",
+   "x": 1210,
+   "y": 1240,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C21189",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "fc38f436091b49a696be03a7955956ed"
+   }
+  },
+  {
+   "ref": "C21",
+   "x": 1290,
+   "y": 1200,
+   "rot": 90,
+   "bom": false,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   },
+   "note": "DNP"
+  },
+  {
+   "ref": "ANT1",
+   "x": 1400,
+   "y": 1240,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C127629",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "0bc8a6c403c24839b987fc2f808d78c8"
+   }
+  },
+  {
+   "ref": "J1",
+   "x": 1230,
+   "y": 960,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C165948",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "74d31c19993b4b9581f3175a7da4b280"
+   }
+  },
+  {
+   "ref": "R10",
+   "x": 1150,
+   "y": 670,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C23186",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b5d09b57bc354a60b86d6a6308651647"
+   }
+  },
+  {
+   "ref": "R11",
+   "x": 1270,
+   "y": 670,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C23186",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b5d09b57bc354a60b86d6a6308651647"
+   }
+  },
+  {
+   "ref": "U5",
+   "x": 1560,
+   "y": 940,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C7519",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "41567551402d47e3a0236ab3d895b322"
+   }
+  },
+  {
+   "ref": "U3",
+   "x": 1870,
+   "y": 940,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C12044",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ea009d76316441f2845cda6eed527af5"
+   }
+  },
+  {
+   "ref": "R12",
+   "x": 2050,
+   "y": 920,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C25804",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b948db94476e4027ac8953235755ec96"
+   }
+  },
+  {
+   "ref": "C12",
+   "x": 1680,
+   "y": 710,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C5673",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "5789829e8cd54757af5939cfb9b9b920"
+   }
+  },
+  {
+   "ref": "R13",
+   "x": 1740,
+   "y": 710,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C23186",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b5d09b57bc354a60b86d6a6308651647"
+   }
+  },
+  {
+   "ref": "LED1",
+   "x": 1890,
+   "y": 670,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C2286",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "044668f4d8a64015bfbf32f95a0f5c4c"
+   }
+  },
+  {
+   "ref": "C13",
+   "x": 2010,
+   "y": 710,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C19702",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "80646d555bcf4558bdde69f7f0e5dc8d"
+   }
+  },
+  {
+   "ref": "J4",
+   "x": 2140,
+   "y": 710,
+   "rot": 0,
+   "bom": false,
+   "dev": {
+    "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+    "uuid": "30785e1b15954c6caac0ae03d3e2c790"
+   },
+   "pad": true
+  },
+  {
+   "ref": "R17",
+   "x": 1690,
+   "y": 1220,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C22935",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b37ebeb11cd54bebb515f79f1ed51ef5"
+   }
+  },
+  {
+   "ref": "R18",
+   "x": 1880,
+   "y": 1220,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C22935",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b37ebeb11cd54bebb515f79f1ed51ef5"
+   }
+  },
+  {
+   "ref": "C16",
+   "x": 1930,
+   "y": 1220,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "Q1",
+   "x": 250,
+   "y": 580,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C15127",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "be56508f80684877b262e15e4d50e175"
+   }
+  },
+  {
+   "ref": "D1",
+   "x": 250,
+   "y": 400,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C8598",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "a926913d8d4b4b0cae2a53a172310499"
+   }
+  },
+  {
+   "ref": "R14",
+   "x": 460,
+   "y": 580,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C23186",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b5d09b57bc354a60b86d6a6308651647"
+   }
+  },
+  {
+   "ref": "R16",
+   "x": 460,
+   "y": 440,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C25804",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "b948db94476e4027ac8953235755ec96"
+   }
+  },
+  {
+   "ref": "U4",
+   "x": 720,
+   "y": 580,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C427602",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "a44b975ee1e94e45ac125fef726529c7"
+   }
+  },
+  {
+   "ref": "C14",
+   "x": 630,
+   "y": 420,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C19702",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "80646d555bcf4558bdde69f7f0e5dc8d"
+   }
+  },
+  {
+   "ref": "C15",
+   "x": 770,
+   "y": 420,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C19702",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "80646d555bcf4558bdde69f7f0e5dc8d"
+   }
+  },
+  {
+   "ref": "SW5",
+   "x": 900,
+   "y": 360,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C431540",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "1aa6b866f39b446b9eb9c0cdb8aac8ab"
+   }
+  },
+  {
+   "ref": "U2",
+   "x": 1220,
+   "y": 390,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C2836813",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "cfe0716fdc914a4bbcb3d0e4b159b11e"
+   }
+  },
+  {
+   "ref": "C7",
+   "x": 1130,
+   "y": 210,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "C8",
+   "x": 1200,
+   "y": 210,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "R2",
+   "x": 1270,
+   "y": 210,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C23162",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "0f0661658cdd4f45888ea39caf7e9650"
+   }
+  },
+  {
+   "ref": "R3",
+   "x": 1340,
+   "y": 210,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C23162",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "0f0661658cdd4f45888ea39caf7e9650"
+   }
+  },
+  {
+   "ref": "U6",
+   "x": 1820,
+   "y": 390,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C5656610",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "690ced618d6440b481eddb3b2a7dea1e"
+   }
+  },
+  {
+   "ref": "C9",
+   "x": 1730,
+   "y": 210,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "R4",
+   "x": 1920,
+   "y": 210,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C25803",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "40ff282b3d594c33b798d1707d8406cb"
+   }
+  },
+  {
+   "ref": "U7",
+   "x": 2430,
+   "y": 1180,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C910588",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "99449cc6029d4df2a83a0ec13caf5dda"
+   }
+  },
+  {
+   "ref": "J2",
+   "x": 2800,
+   "y": 1180,
+   "rot": 0,
+   "bom": false,
+   "dev": {
+    "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+    "uuid": "30785e1b15954c6caac0ae03d3e2c790"
+   },
+   "pad": true
+  },
+  {
+   "ref": "R5",
+   "x": 2330,
+   "y": 1000,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C25803",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "40ff282b3d594c33b798d1707d8406cb"
+   }
+  },
+  {
+   "ref": "C10",
+   "x": 2520,
+   "y": 1000,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C77074",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "828efac425424eea972a55d1264098a6"
+   }
+  },
+  {
+   "ref": "C11",
+   "x": 2570,
+   "y": 1000,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
+  },
+  {
+   "ref": "Q2",
+   "x": 2390,
+   "y": 880,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C20917",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "2b6cc05daeb34c16b9e00706a375fc9f"
+   }
+  },
+  {
+   "ref": "R6",
+   "x": 2550,
+   "y": 870,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C25803",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "40ff282b3d594c33b798d1707d8406cb"
+   }
+  },
+  {
+   "ref": "D2",
+   "x": 2720,
+   "y": 910,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C8598",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "a926913d8d4b4b0cae2a53a172310499"
+   }
+  },
+  {
+   "ref": "J3",
+   "x": 2840,
+   "y": 870,
+   "rot": 0,
+   "bom": false,
+   "dev": {
+    "lib": "97be4eb72ce146b1b2c83b2b56b91851",
+    "uuid": "30785e1b15954c6caac0ae03d3e2c790"
+   },
+   "pad": true
+  },
+  {
+   "ref": "SW1",
+   "x": 2370,
+   "y": 600,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C115351",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "355c7d57833949649856eeb20ce0c529"
+   }
+  },
+  {
+   "ref": "SW2",
+   "x": 2690,
+   "y": 600,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C115351",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "355c7d57833949649856eeb20ce0c529"
+   }
+  },
+  {
+   "ref": "SW3",
+   "x": 2370,
+   "y": 430,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C202424",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "659bb5e85f8f405cb77b70480791ca20"
+   }
+  },
+  {
+   "ref": "SW4",
+   "x": 2690,
+   "y": 430,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C202424",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "659bb5e85f8f405cb77b70480791ca20"
+   }
+  },
+  {
+   "ref": "LED2",
+   "x": 2420,
+   "y": 210,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C434430",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "330fa8b3932d4b29a1d6df3296f01c46"
+   }
+  },
+  {
+   "ref": "R7",
+   "x": 2710,
+   "y": 260,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C22962",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "5838c5089bf2441c9c491337f593e7a2"
+   }
+  },
+  {
+   "ref": "R8",
+   "x": 2710,
+   "y": 210,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C22962",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "5838c5089bf2441c9c491337f593e7a2"
+   }
+  },
+  {
+   "ref": "R9",
+   "x": 2710,
+   "y": 160,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C22962",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "5838c5089bf2441c9c491337f593e7a2"
+   }
+  }
+ ],
+ "ops": [
+  {
+   "op": "rect",
+   "x": 100,
+   "y": 1320,
+   "w": 900,
+   "h": 560
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "1",
+   "len": 40,
+   "net": "RF_IN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "2",
+   "len": 40,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "3",
+   "len": 40,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "4",
+   "len": 40,
+   "net": "MCU_EN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "5",
+   "len": 40,
+   "net": "BOOT_N",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "12",
+   "len": 40,
+   "net": "VBUS_DET",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "13",
+   "len": 40,
+   "net": "KEY_S",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "14",
+   "len": 40,
+   "net": "VBAT_ADC",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "15",
+   "len": 40,
+   "net": "I2S_BCLK",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "16",
+   "len": 40,
+   "net": "I2S_WS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "17",
+   "len": 40,
+   "net": "MIC_DOUT",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "18",
+   "len": 40,
+   "net": "KEY_L",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "19",
+   "len": 40,
+   "net": "KEY_V",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "20",
+   "len": 40,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "21",
+   "len": 40,
+   "net": "KEY_R",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "22",
+   "len": 40,
+   "net": "IMU_INT",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "23",
+   "len": 40,
+   "net": "I2C_SDA",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "24",
+   "len": 40,
+   "net": "I2C_SCL",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "25",
+   "len": 40,
+   "net": "USB_DM",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "26",
+   "len": 40,
+   "net": "USB_DP",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "27",
+   "len": 40,
+   "net": "SPK_DIN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "36",
+   "len": 40,
+   "net": "MOTOR_EN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "37",
+   "len": 40,
+   "net": "AMP_EN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "43",
+   "len": 40,
+   "net": "LED_R",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "44",
+   "len": 40,
+   "net": "LED_G",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "45",
+   "len": 40,
+   "net": "LED_B",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "46",
+   "len": 40,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "49",
+   "len": 40,
+   "net": "UART_TX",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "50",
+   "len": 40,
+   "net": "UART_RX",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "55",
+   "len": 40,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "56",
+   "len": 40,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "57",
+   "len": 40,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     660,
+     1230
+    ],
+    [
+     910,
+     1230
+    ]
+   ],
+   "net": "3V3",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "3V3",
+   "x": 660,
+   "y": 1230
+  },
+  {
+   "op": "pinwire",
+   "ref": "C2",
+   "pin": "1",
+   "to": [
+    690,
+    1230
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C2",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C3",
+   "pin": "1",
+   "to": [
+    740,
+    1230
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C3",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C4",
+   "pin": "1",
+   "to": [
+    790,
+    1230
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C4",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C5",
+   "pin": "1",
+   "to": [
+    840,
+    1230
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C5",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C6",
+   "pin": "1",
+   "to": [
+    890,
+    1230
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C6",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 660,
+   "y": 1260,
+   "s": "去耦：10uF×2 + 100nF×3，贴近 U1 电源脚",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     660,
+     1030
+    ],
+    [
+     830,
+     1030
+    ]
+   ],
+   "net": "MCU_EN",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R1",
+   "pin": "1",
+   "to": [
+    690,
+    1030
+   ],
+   "net": "MCU_EN"
+  },
+  {
+   "op": "stub",
+   "ref": "R1",
+   "pin": "2",
+   "len": 15,
+   "net": "3V3",
+   "flag": "pwr"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C1",
+   "pin": "1",
+   "to": [
+    750,
+    1030
+   ],
+   "net": "MCU_EN"
+  },
+  {
+   "op": "stub",
+   "ref": "C1",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "SW7",
+   "pin": "1",
+   "to": [
+    810,
+    1030
+   ],
+   "net": "MCU_EN"
+  },
+  {
+   "op": "stub",
+   "ref": "SW7",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 660,
+   "y": 950,
+   "s": "复位 RST：10k / 1uF 上电延时",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     880,
+     1030
+    ],
+    [
+     930,
+     1030
+    ]
+   ],
+   "net": "BOOT_N",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "SW6",
+   "pin": "1",
+   "to": [
+    910,
+    1030
+   ],
+   "net": "BOOT_N"
+  },
+  {
+   "op": "stub",
+   "ref": "SW6",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 880,
+   "y": 950,
+   "s": "下载 BOOT",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "J5",
+   "pin": "1",
+   "len": 25,
+   "net": "UART_TX",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J5",
+   "pin": "2",
+   "len": 25,
+   "net": "UART_RX",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J6",
+   "pin": "1",
+   "len": 25,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J6",
+   "pin": "2",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 660,
+   "y": 820,
+   "s": "J5 串口日志焊盘 TX/RX        J6 台架供电 / 量测焊盘",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "rect",
+   "x": 1040,
+   "y": 1320,
+   "w": 520,
+   "h": 230
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1080,
+     1240
+    ],
+    [
+     1190,
+     1240
+    ]
+   ],
+   "net": "RF_IN"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C20",
+   "pin": "1",
+   "to": [
+    1140,
+    1240
+   ],
+   "net": "RF_IN"
+  },
+  {
+   "op": "stub",
+   "ref": "C20",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1230,
+     1240
+    ],
+    [
+     1375,
+     1240
+    ]
+   ],
+   "net": "ANT_FEED"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C21",
+   "pin": "1",
+   "to": [
+    1290,
+    1240
+   ],
+   "net": "ANT_FEED"
+  },
+  {
+   "op": "stub",
+   "ref": "C21",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "rect",
+   "x": 1040,
+   "y": 1060,
+   "w": 1160,
+   "h": 500
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "A4B9",
+   "len": 90,
+   "net": "VBUS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "B4A9",
+   "len": 90,
+   "net": "VBUS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "A1B12",
+   "len": 90,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "B1A12",
+   "len": 90,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "1",
+   "len": 15,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "3",
+   "len": 15,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "4",
+   "len": 15,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "A5",
+   "len": 90,
+   "net": "CC1",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "B5",
+   "len": 90,
+   "net": "CC2",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "A6",
+   "len": 100,
+   "net": "USB_DP",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "B6",
+   "len": 100,
+   "net": "USB_DP",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "A7",
+   "len": 100,
+   "net": "USB_DM",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J1",
+   "pin": "B7",
+   "len": 100,
+   "net": "USB_DM",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1120,
+     710
+    ],
+    [
+     1170,
+     710
+    ]
+   ],
+   "net": "CC1",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R10",
+   "pin": "1",
+   "to": [
+    1150,
+    710
+   ],
+   "net": "CC1"
+  },
+  {
+   "op": "stub",
+   "ref": "R10",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1240,
+     710
+    ],
+    [
+     1290,
+     710
+    ]
+   ],
+   "net": "CC2",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R11",
+   "pin": "1",
+   "to": [
+    1270,
+    710
+   ],
+   "net": "CC2"
+  },
+  {
+   "op": "stub",
+   "ref": "R11",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 1120,
+   "y": 735,
+   "s": "CC 下拉 5.1k：声明为受电设备",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "U5",
+   "pin": "1",
+   "len": 30,
+   "net": "USB_DP",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U5",
+   "pin": "6",
+   "len": 30,
+   "net": "USB_DP",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U5",
+   "pin": "3",
+   "len": 30,
+   "net": "USB_DM",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U5",
+   "pin": "4",
+   "len": 30,
+   "net": "USB_DM",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U5",
+   "pin": "2",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "U5",
+   "pin": "5",
+   "len": 30,
+   "net": "VBUS",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 1480,
+   "y": 860,
+   "s": "USBLC6-2 静电防护",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "U3",
+   "pin": "4",
+   "len": 30,
+   "net": "VBUS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U3",
+   "pin": "2",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "U3",
+   "pin": "3",
+   "len": 30,
+   "net": "VBAT",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U3",
+   "pin": "6",
+   "len": 30,
+   "net": "CHG_PROG",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U3",
+   "pin": "1",
+   "len": 30,
+   "net": "CHG_LED_K",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     2020,
+     960
+    ],
+    [
+     2070,
+     960
+    ]
+   ],
+   "net": "CHG_PROG",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R12",
+   "pin": "1",
+   "to": [
+    2050,
+    960
+   ],
+   "net": "CHG_PROG"
+  },
+  {
+   "op": "stub",
+   "ref": "R12",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 2015,
+   "y": 985,
+   "s": "10k → 100mA",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1650,
+     750
+    ],
+    [
+     1760,
+     750
+    ]
+   ],
+   "net": "VBUS",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "VBUS",
+   "x": 1650,
+   "y": 750
+  },
+  {
+   "op": "pinwire",
+   "ref": "C12",
+   "pin": "1",
+   "to": [
+    1680,
+    750
+   ],
+   "net": "VBUS"
+  },
+  {
+   "op": "stub",
+   "ref": "C12",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "R13",
+   "pin": "1",
+   "to": [
+    1740,
+    750
+   ],
+   "net": "VBUS"
+  },
+  {
+   "op": "stub",
+   "ref": "R13",
+   "pin": "2",
+   "len": 15,
+   "net": "CHG_LED_A",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "LED1",
+   "pin": "1",
+   "len": 20,
+   "net": "CHG_LED_A",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "LED1",
+   "pin": "2",
+   "len": 20,
+   "net": "CHG_LED_K",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 1650,
+   "y": 775,
+   "s": "充电中红灯亮（关机也能显示）",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1980,
+     750
+    ],
+    [
+     2030,
+     750
+    ]
+   ],
+   "net": "VBAT",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "VBAT",
+   "x": 1980,
+   "y": 750
+  },
+  {
+   "op": "pinwire",
+   "ref": "C13",
+   "pin": "1",
+   "to": [
+    2010,
+    750
+   ],
+   "net": "VBAT"
+  },
+  {
+   "op": "stub",
+   "ref": "C13",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "J4",
+   "pin": "1",
+   "len": 25,
+   "net": "VBAT",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J4",
+   "pin": "2",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2070,
+   "y": 650,
+   "s": "J4 电池焊盘 +/-",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "rect",
+   "x": 1600,
+   "y": 1320,
+   "w": 600,
+   "h": 230
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1660,
+     1260
+    ],
+    [
+     1710,
+     1260
+    ]
+   ],
+   "net": "VBAT",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "VBAT",
+   "x": 1660,
+   "y": 1260
+  },
+  {
+   "op": "pinwire",
+   "ref": "R17",
+   "pin": "1",
+   "to": [
+    1690,
+    1260
+   ],
+   "net": "VBAT"
+  },
+  {
+   "op": "stub",
+   "ref": "R17",
+   "pin": "2",
+   "len": 15,
+   "net": "VBAT_ADC",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1850,
+     1260
+    ],
+    [
+     1950,
+     1260
+    ]
+   ],
+   "net": "VBAT_ADC",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R18",
+   "pin": "1",
+   "to": [
+    1880,
+    1260
+   ],
+   "net": "VBAT_ADC"
+  },
+  {
+   "op": "stub",
+   "ref": "R18",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C16",
+   "pin": "1",
+   "to": [
+    1930,
+    1260
+   ],
+   "net": "VBAT_ADC"
+  },
+  {
+   "op": "stub",
+   "ref": "C16",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "rect",
+   "x": 100,
+   "y": 720,
+   "w": 900,
+   "h": 540
+  },
+  {
+   "op": "stub",
+   "ref": "Q1",
+   "pin": "1",
+   "len": 30,
+   "net": "VBUS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "Q1",
+   "pin": "2",
+   "len": 30,
+   "net": "VSYS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "Q1",
+   "pin": "3",
+   "len": 30,
+   "net": "VBAT",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 160,
+   "y": 480,
+   "s": "Q1 P 沟道：没插 USB 时电池供电",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "D1",
+   "pin": "1",
+   "len": 20,
+   "net": "VSYS",
+   "flag": "pwr"
+  },
+  {
+   "op": "stub",
+   "ref": "D1",
+   "pin": "2",
+   "len": 20,
+   "net": "VBUS",
+   "flag": "pwr"
+  },
+  {
+   "op": "text",
+   "x": 160,
+   "y": 350,
+   "s": "D1：插 USB 时由 USB 供电",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     430,
+     620
+    ],
+    [
+     480,
+     620
+    ]
+   ],
+   "net": "VBUS",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "VBUS",
+   "x": 430,
+   "y": 620
+  },
+  {
+   "op": "pinwire",
+   "ref": "R14",
+   "pin": "1",
+   "to": [
+    460,
+    620
+   ],
+   "net": "VBUS"
+  },
+  {
+   "op": "stub",
+   "ref": "R14",
+   "pin": "2",
+   "len": 15,
+   "net": "VBUS_DET",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     430,
+     480
+    ],
+    [
+     480,
+     480
+    ]
+   ],
+   "net": "VBUS_DET",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R16",
+   "pin": "1",
+   "to": [
+    460,
+    480
+   ],
+   "net": "VBUS_DET"
+  },
+  {
+   "op": "stub",
+   "ref": "R16",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 400,
+   "y": 370,
+   "s": "VBUS 检测分压，兼作 Q1 栅极下拉",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "U4",
+   "pin": "1",
+   "len": 30,
+   "net": "VSYS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U4",
+   "pin": "2",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "U4",
+   "pin": "3",
+   "len": 30,
+   "net": "PWR_EN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U4",
+   "pin": "5",
+   "len": 30,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     600,
+     460
+    ],
+    [
+     650,
+     460
+    ]
+   ],
+   "net": "VSYS",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "VSYS",
+   "x": 600,
+   "y": 460
+  },
+  {
+   "op": "pinwire",
+   "ref": "C14",
+   "pin": "1",
+   "to": [
+    630,
+    460
+   ],
+   "net": "VSYS"
+  },
+  {
+   "op": "stub",
+   "ref": "C14",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     740,
+     460
+    ],
+    [
+     790,
+     460
+    ]
+   ],
+   "net": "3V3",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "3V3",
+   "x": 740,
+   "y": 460
+  },
+  {
+   "op": "pinwire",
+   "ref": "C15",
+   "pin": "1",
+   "to": [
+    770,
+    460
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C15",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "SW5",
+   "pin": "1",
+   "len": 25,
+   "net": "VSYS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW5",
+   "pin": "2",
+   "len": 25,
+   "net": "PWR_EN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW5",
+   "pin": "3",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW5",
+   "pin": "4",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 830,
+   "y": 300,
+   "s": "SW5 拨动开关：控制稳压使能",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "rect",
+   "x": 1040,
+   "y": 520,
+   "w": 560,
+   "h": 460
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "1",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "4",
+   "len": 30,
+   "net": "IMU_INT",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "5",
+   "len": 30,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "6",
+   "len": 30,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "7",
+   "len": 30,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "8",
+   "len": 30,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "12",
+   "len": 30,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "13",
+   "len": 30,
+   "net": "I2C_SCL",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U2",
+   "pin": "14",
+   "len": 30,
+   "net": "I2C_SDA",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1100,
+     250
+    ],
+    [
+     1360,
+     250
+    ]
+   ],
+   "net": "3V3",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "3V3",
+   "x": 1100,
+   "y": 250
+  },
+  {
+   "op": "pinwire",
+   "ref": "C7",
+   "pin": "1",
+   "to": [
+    1130,
+    250
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C7",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C8",
+   "pin": "1",
+   "to": [
+    1200,
+    250
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C8",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "R2",
+   "pin": "1",
+   "to": [
+    1270,
+    250
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "R2",
+   "pin": "2",
+   "len": 15,
+   "net": "I2C_SDA",
+   "flag": null
+  },
+  {
+   "op": "pinwire",
+   "ref": "R3",
+   "pin": "1",
+   "to": [
+    1340,
+    250
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "R3",
+   "pin": "2",
+   "len": 15,
+   "net": "I2C_SCL",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 1370,
+   "y": 270,
+   "s": "I2C 上拉 4.7k",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "rect",
+   "x": 1640,
+   "y": 520,
+   "w": 560,
+   "h": 460
+  },
+  {
+   "op": "stub",
+   "ref": "U6",
+   "pin": "1",
+   "len": 30,
+   "net": "I2S_WS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U6",
+   "pin": "2",
+   "len": 30,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U6",
+   "pin": "3",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "U6",
+   "pin": "4",
+   "len": 30,
+   "net": "I2S_BCLK",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U6",
+   "pin": "5",
+   "len": 30,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U6",
+   "pin": "6",
+   "len": 30,
+   "net": "MIC_DOUT",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1700,
+     250
+    ],
+    [
+     1750,
+     250
+    ]
+   ],
+   "net": "3V3",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "3V3",
+   "x": 1700,
+   "y": 250
+  },
+  {
+   "op": "pinwire",
+   "ref": "C9",
+   "pin": "1",
+   "to": [
+    1730,
+    250
+   ],
+   "net": "3V3"
+  },
+  {
+   "op": "stub",
+   "ref": "C9",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     1890,
+     250
+    ],
+    [
+     1940,
+     250
+    ]
+   ],
+   "net": "MIC_DOUT",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R4",
+   "pin": "1",
+   "to": [
+    1920,
+    250
+   ],
+   "net": "MIC_DOUT"
+  },
+  {
+   "op": "stub",
+   "ref": "R4",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 1890,
+   "y": 275,
+   "s": "100k 下拉：停时钟时数据线不悬空",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "rect",
+   "x": 2240,
+   "y": 1320,
+   "w": 700,
+   "h": 560
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "1",
+   "len": 30,
+   "net": "AMP_EN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "2",
+   "len": 30,
+   "net": "I2S_WS",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "3",
+   "len": 30,
+   "net": "I2S_BCLK",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "4",
+   "len": 30,
+   "net": "SPK_DIN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "5",
+   "len": 30,
+   "net": "SPK_N",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "6",
+   "len": 30,
+   "net": "VBAT",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "7",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "8",
+   "len": 30,
+   "net": "SPK_P",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U7",
+   "pin": "9",
+   "len": 30,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J2",
+   "pin": "1",
+   "len": 25,
+   "net": "SPK_P",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J2",
+   "pin": "2",
+   "len": 25,
+   "net": "SPK_N",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2740,
+   "y": 1100,
+   "s": "J2 扬声器 8Ω",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     2300,
+     1040
+    ],
+    [
+     2350,
+     1040
+    ]
+   ],
+   "net": "AMP_EN",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R5",
+   "pin": "1",
+   "to": [
+    2330,
+    1040
+   ],
+   "net": "AMP_EN"
+  },
+  {
+   "op": "stub",
+   "ref": "R5",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     2490,
+     1040
+    ],
+    [
+     2590,
+     1040
+    ]
+   ],
+   "net": "VBAT",
+   "hide": true
+  },
+  {
+   "op": "flag",
+   "kind": "pwr",
+   "net": "VBAT",
+   "x": 2490,
+   "y": 1040
+  },
+  {
+   "op": "pinwire",
+   "ref": "C10",
+   "pin": "1",
+   "to": [
+    2520,
+    1040
+   ],
+   "net": "VBAT"
+  },
+  {
+   "op": "stub",
+   "ref": "C10",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "pinwire",
+   "ref": "C11",
+   "pin": "1",
+   "to": [
+    2570,
+    1040
+   ],
+   "net": "VBAT"
+  },
+  {
+   "op": "stub",
+   "ref": "C11",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 2300,
+   "y": 1065,
+   "s": "CTRL 高=右声道开，低=关断；功放直接吃电池",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "Q2",
+   "pin": "1",
+   "len": 30,
+   "net": "MOTOR_EN",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "Q2",
+   "pin": "2",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "Q2",
+   "pin": "3",
+   "len": 30,
+   "net": "MOT_N",
+   "flag": null
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     2520,
+     910
+    ],
+    [
+     2570,
+     910
+    ]
+   ],
+   "net": "MOTOR_EN",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "R6",
+   "pin": "1",
+   "to": [
+    2550,
+    910
+   ],
+   "net": "MOTOR_EN"
+  },
+  {
+   "op": "stub",
+   "ref": "R6",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "D2",
+   "pin": "1",
+   "len": 20,
+   "net": "VBAT",
+   "flag": "pwr"
+  },
+  {
+   "op": "stub",
+   "ref": "D2",
+   "pin": "2",
+   "len": 20,
+   "net": "MOT_N",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J3",
+   "pin": "1",
+   "len": 25,
+   "net": "VBAT",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "J3",
+   "pin": "2",
+   "len": 25,
+   "net": "MOT_N",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2660,
+   "y": 820,
+   "s": "D2 续流；J3 马达焊盘",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "rect",
+   "x": 2240,
+   "y": 720,
+   "w": 700,
+   "h": 660
+  },
+  {
+   "op": "stub",
+   "ref": "SW1",
+   "pin": "1",
+   "len": 25,
+   "net": "KEY_L",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW1",
+   "pin": "2",
+   "len": 25,
+   "net": "KEY_L",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW1",
+   "pin": "3",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW1",
+   "pin": "4",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2300,
+   "y": 660,
+   "s": "L 左键 · 顶面前",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "SW2",
+   "pin": "1",
+   "len": 25,
+   "net": "KEY_R",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW2",
+   "pin": "2",
+   "len": 25,
+   "net": "KEY_R",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW2",
+   "pin": "3",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW2",
+   "pin": "4",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2620,
+   "y": 660,
+   "s": "R 右键 · 顶面后",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "SW3",
+   "pin": "1",
+   "len": 25,
+   "net": "KEY_V",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW3",
+   "pin": "2",
+   "len": 25,
+   "net": "KEY_V",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW3",
+   "pin": "3",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW3",
+   "pin": "4",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2300,
+   "y": 490,
+   "s": "V 语音扳机 · 底面前",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "SW4",
+   "pin": "1",
+   "len": 25,
+   "net": "KEY_S",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW4",
+   "pin": "2",
+   "len": 25,
+   "net": "KEY_S",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW4",
+   "pin": "3",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "SW4",
+   "pin": "4",
+   "len": 25,
+   "net": "GND",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2620,
+   "y": 490,
+   "s": "S 圈画键 · 底面后",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "stub",
+   "ref": "LED2",
+   "pin": "4",
+   "len": 30,
+   "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "LED2",
+   "pin": "1",
+   "len": 30,
+   "net": "LED_K1",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "LED2",
+   "pin": "2",
+   "len": 30,
+   "net": "LED_K2",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "LED2",
+   "pin": "3",
+   "len": 30,
+   "net": "LED_K3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "R7",
+   "pin": "1",
+   "len": 25,
+   "net": "LED_K1",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "R7",
+   "pin": "2",
+   "len": 25,
+   "net": "LED_R",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "R8",
+   "pin": "1",
+   "len": 25,
+   "net": "LED_K2",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "R8",
+   "pin": "2",
+   "len": 25,
+   "net": "LED_G",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "R9",
+   "pin": "1",
+   "len": 25,
+   "net": "LED_K3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "R9",
+   "pin": "2",
+   "len": 25,
+   "net": "LED_B",
+   "flag": null
+  },
+  {
+   "op": "text",
+   "x": 2300,
+   "y": 120,
+   "s": "共阳 RGB，GPIO 拉低点亮；颜色顺序以实物为准，固件可重映射",
+   "size": 9,
+   "bold": false
+  },
+  {
+   "op": "text",
+   "x": 550.0,
+   "y": 782,
+   "s": "主控 ESP32-S3-PICO-1（内置晶振 / Flash / PSRAM）· 复位 · 下载",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 1300.0,
+   "y": 1112,
+   "s": "2.4G 陶瓷天线 · π 形匹配（默认 0Ω 直通，C20/C21 不焊）",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 1620.0,
+   "y": 582,
+   "s": "USB-C · ESD · 线性充电 100mA · 充电指示灯",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 1900.0,
+   "y": 1112,
+   "s": "附：电量采样（1M/1M 分压，待机约 2uA）",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 550.0,
+   "y": 202,
+   "s": "电源路径（插 USB 自动切换）· 3.3V 稳压 · 电源开关",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 1320.0,
+   "y": 82,
+   "s": "六轴姿态传感器 BMI270（I2C 0x68）",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 1920.0,
+   "y": 82,
+   "s": "数字麦克风 ICS-43434（I2S，左声道）",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 2590.0,
+   "y": 782,
+   "s": "I2S 功放 NS4168 + 小扬声器 · 振动马达",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 2590.0,
+   "y": 82,
+   "s": "四个按键（内部上拉，可唤醒）· RGB 状态灯",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
+   "x": 100,
+   "y": 1350,
+   "s": "AI 笔 P1 · 智慧呆毛笔形控制器 · 原理图",
+   "size": 22,
+   "bold": true
+  },
+  {
+   "op": "text",
+   "x": 100,
+   "y": 1328,
+   "s": "ESP32-S3-PICO-1 · 细圆笔 Φ14 · 手焊友好：无 BGA，阻容 0603 · 2026-11-11",
+   "size": 10,
+   "bold": false
+  }
+ ],
+ "expect": {
+  "U1.1": "RF_IN",
+  "U1.2": "3V3",
+  "U1.3": "3V3",
+  "U1.4": "MCU_EN",
+  "U1.5": "BOOT_N",
+  "U1.6": "",
+  "U1.7": "",
+  "U1.8": "",
+  "U1.9": "",
+  "U1.10": "",
+  "U1.11": "",
+  "U1.12": "VBUS_DET",
+  "U1.13": "KEY_S",
+  "U1.14": "VBAT_ADC",
+  "U1.15": "I2S_BCLK",
+  "U1.16": "I2S_WS",
+  "U1.17": "MIC_DOUT",
+  "U1.18": "KEY_L",
+  "U1.19": "KEY_V",
+  "U1.20": "3V3",
+  "U1.21": "KEY_R",
+  "U1.22": "IMU_INT",
+  "U1.23": "I2C_SDA",
+  "U1.24": "I2C_SCL",
+  "U1.25": "USB_DM",
+  "U1.26": "USB_DP",
+  "U1.27": "SPK_DIN",
+  "U1.28": "",
+  "U1.29": "",
+  "U1.30": "",
+  "U1.31": "",
+  "U1.32": "",
+  "U1.33": "",
+  "U1.34": "",
+  "U1.35": "",
+  "U1.36": "MOTOR_EN",
+  "U1.37": "AMP_EN",
+  "U1.38": "",
+  "U1.39": "",
+  "U1.40": "",
+  "U1.41": "",
+  "U1.42": "",
+  "U1.43": "LED_R",
+  "U1.44": "LED_G",
+  "U1.45": "LED_B",
+  "U1.46": "3V3",
+  "U1.47": "",
+  "U1.48": "",
+  "U1.49": "UART_TX",
+  "U1.50": "UART_RX",
+  "U1.51": "",
+  "U1.52": "",
+  "U1.53": "",
+  "U1.54": "",
+  "U1.55": "3V3",
+  "U1.56": "3V3",
+  "U1.57": "GND",
+  "C2.1": "3V3",
+  "C2.2": "GND",
+  "C3.1": "3V3",
+  "C3.2": "GND",
+  "C4.1": "3V3",
+  "C4.2": "GND",
+  "C5.1": "3V3",
+  "C5.2": "GND",
+  "C6.1": "3V3",
+  "C6.2": "GND",
+  "R1.1": "MCU_EN",
+  "R1.2": "3V3",
+  "C1.1": "MCU_EN",
+  "C1.2": "GND",
+  "SW7.1": "MCU_EN",
+  "SW7.2": "GND",
+  "SW6.1": "BOOT_N",
+  "SW6.2": "GND",
+  "J5.1": "UART_TX",
+  "J5.2": "UART_RX",
+  "J6.1": "3V3",
+  "J6.2": "GND",
+  "C20.1": "RF_IN",
+  "C20.2": "GND",
+  "R15.1": "RF_IN",
+  "R15.2": "ANT_FEED",
+  "C21.1": "ANT_FEED",
+  "C21.2": "GND",
+  "ANT1.1": "ANT_FEED",
+  "ANT1.2": "",
+  "J1.A4B9": "VBUS",
+  "J1.B4A9": "VBUS",
+  "J1.A1B12": "GND",
+  "J1.B1A12": "GND",
+  "J1.1": "GND",
+  "J1.2": "GND",
+  "J1.3": "GND",
+  "J1.4": "GND",
+  "J1.A5": "CC1",
+  "J1.B5": "CC2",
+  "J1.A6": "USB_DP",
+  "J1.B6": "USB_DP",
+  "J1.A7": "USB_DM",
+  "J1.B7": "USB_DM",
+  "J1.A8": "",
+  "J1.B8": "",
+  "R10.1": "CC1",
+  "R10.2": "GND",
+  "R11.1": "CC2",
+  "R11.2": "GND",
+  "U5.1": "USB_DP",
+  "U5.6": "USB_DP",
+  "U5.3": "USB_DM",
+  "U5.4": "USB_DM",
+  "U5.2": "GND",
+  "U5.5": "VBUS",
+  "U3.4": "VBUS",
+  "U3.2": "GND",
+  "U3.3": "VBAT",
+  "U3.6": "CHG_PROG",
+  "U3.1": "CHG_LED_K",
+  "U3.5": "",
+  "R12.1": "CHG_PROG",
+  "R12.2": "GND",
+  "C12.1": "VBUS",
+  "C12.2": "GND",
+  "R13.1": "VBUS",
+  "R13.2": "CHG_LED_A",
+  "LED1.1": "CHG_LED_A",
+  "LED1.2": "CHG_LED_K",
+  "C13.1": "VBAT",
+  "C13.2": "GND",
+  "J4.1": "VBAT",
+  "J4.2": "GND",
+  "R17.1": "VBAT",
+  "R17.2": "VBAT_ADC",
+  "R18.1": "VBAT_ADC",
+  "R18.2": "GND",
+  "C16.1": "VBAT_ADC",
+  "C16.2": "GND",
+  "Q1.1": "VBUS",
+  "Q1.2": "VSYS",
+  "Q1.3": "VBAT",
+  "D1.1": "VSYS",
+  "D1.2": "VBUS",
+  "R14.1": "VBUS",
+  "R14.2": "VBUS_DET",
+  "R16.1": "VBUS_DET",
+  "R16.2": "GND",
+  "U4.1": "VSYS",
+  "U4.2": "GND",
+  "U4.3": "PWR_EN",
+  "U4.5": "3V3",
+  "U4.4": "",
+  "C14.1": "VSYS",
+  "C14.2": "GND",
+  "C15.1": "3V3",
+  "C15.2": "GND",
+  "SW5.1": "VSYS",
+  "SW5.2": "PWR_EN",
+  "SW5.3": "GND",
+  "SW5.4": "GND",
+  "U2.1": "GND",
+  "U2.4": "IMU_INT",
+  "U2.5": "3V3",
+  "U2.6": "GND",
+  "U2.7": "GND",
+  "U2.8": "3V3",
+  "U2.12": "3V3",
+  "U2.13": "I2C_SCL",
+  "U2.14": "I2C_SDA",
+  "U2.2": "",
+  "U2.3": "",
+  "U2.9": "",
+  "U2.10": "",
+  "U2.11": "",
+  "C7.1": "3V3",
+  "C7.2": "GND",
+  "C8.1": "3V3",
+  "C8.2": "GND",
+  "R2.1": "3V3",
+  "R2.2": "I2C_SDA",
+  "R3.1": "3V3",
+  "R3.2": "I2C_SCL",
+  "U6.1": "I2S_WS",
+  "U6.2": "GND",
+  "U6.3": "GND",
+  "U6.4": "I2S_BCLK",
+  "U6.5": "3V3",
+  "U6.6": "MIC_DOUT",
+  "C9.1": "3V3",
+  "C9.2": "GND",
+  "R4.1": "MIC_DOUT",
+  "R4.2": "GND",
+  "U7.1": "AMP_EN",
+  "U7.2": "I2S_WS",
+  "U7.3": "I2S_BCLK",
+  "U7.4": "SPK_DIN",
+  "U7.5": "SPK_N",
+  "U7.6": "VBAT",
+  "U7.7": "GND",
+  "U7.8": "SPK_P",
+  "U7.9": "GND",
+  "J2.1": "SPK_P",
+  "J2.2": "SPK_N",
+  "R5.1": "AMP_EN",
+  "R5.2": "GND",
+  "C10.1": "VBAT",
+  "C10.2": "GND",
+  "C11.1": "VBAT",
+  "C11.2": "GND",
+  "Q2.1": "MOTOR_EN",
+  "Q2.2": "GND",
+  "Q2.3": "MOT_N",
+  "R6.1": "MOTOR_EN",
+  "R6.2": "GND",
+  "D2.1": "VBAT",
+  "D2.2": "MOT_N",
+  "J3.1": "VBAT",
+  "J3.2": "MOT_N",
+  "SW1.1": "KEY_L",
+  "SW1.2": "KEY_L",
+  "SW1.3": "GND",
+  "SW1.4": "GND",
+  "SW2.1": "KEY_R",
+  "SW2.2": "KEY_R",
+  "SW2.3": "GND",
+  "SW2.4": "GND",
+  "SW3.1": "KEY_V",
+  "SW3.2": "KEY_V",
+  "SW3.3": "GND",
+  "SW3.4": "GND",
+  "SW4.1": "KEY_S",
+  "SW4.2": "KEY_S",
+  "SW4.3": "GND",
+  "SW4.4": "GND",
+  "LED2.4": "3V3",
+  "LED2.1": "LED_K1",
+  "LED2.2": "LED_K2",
+  "LED2.3": "LED_K3",
+  "R7.1": "LED_K1",
+  "R7.2": "LED_R",
+  "R8.1": "LED_K2",
+  "R8.2": "LED_G",
+  "R9.1": "LED_K3",
+  "R9.2": "LED_B"
+ },
+ "pinname": {
+  "LED1": {
+   "1": "A",
+   "2": "K"
+  },
+  "D1": {
+   "1": "-",
+   "2": "+"
+  },
+  "D2": {
+   "1": "-",
+   "2": "+"
+  },
+  "Q1": {
+   "1": "G",
+   "2": "S",
+   "3": "D"
+  },
+  "Q2": {
+   "1": "G",
+   "2": "S",
+   "3": "D"
+  },
+  "U3": {
+   "1": "CHRG",
+   "2": "GND",
+   "3": "BAT",
+   "4": "VCC",
+   "5": "STDBY",
+   "6": "PROG"
+  },
+  "U4": {
+   "1": "VIN",
+   "2": "VSS",
+   "3": "CE",
+   "5": "VOUT"
+  },
+  "U6": {
+   "1": "WS",
+   "2": "LR",
+   "3": "GND",
+   "4": "SCK",
+   "5": "VDD",
+   "6": "SD"
+  },
+  "U7": {
+   "1": "CTRL",
+   "2": "LRCLK",
+   "3": "BCLK",
+   "4": "SDATA",
+   "5": "VON",
+   "6": "VDD",
+   "7": "GND",
+   "8": "VOP",
+   "9": "EP"
+  },
+  "U2": {
+   "1": "SDO",
+   "4": "INT1",
+   "5": "VDDIO",
+   "6": "GNDIO",
+   "7": "GND",
+   "8": "VDD",
+   "12": "CSB",
+   "13": "SCX",
+   "14": "SDX"
+  },
+  "LED2": {
+   "4": "A",
+   "1": "K",
+   "2": "K",
+   "3": "K"
+  },
+  "J1": {
+   "A4B9": "VBUS",
+   "B4A9": "VBUS",
+   "A1B12": "GND",
+   "B1A12": "GND",
+   "A5": "CC1",
+   "B5": "CC2",
+   "A6": "DP1",
+   "B6": "DP2",
+   "A7": "DN1",
+   "B7": "DN2"
+  },
+  "U1": {
+   "1": "LNA_IN",
+   "4": "CHIP_PU",
+   "5": "GPIO0",
+   "12": "GPIO7",
+   "13": "GPIO8",
+   "14": "GPIO9",
+   "15": "GPIO10",
+   "19": "GPIO14",
+   "21": "XTAL_32K_P",
+   "22": "XTAL_32K_N",
+   "23": "GPIO17",
+   "25": "GPIO19",
+   "26": "GPIO20",
+   "27": "GPIO21",
+   "36": "SPICLK_N",
+   "37": "SPICLK_P",
+   "43": "GPIO38",
+   "44": "MTCK",
+   "45": "MTDO",
+   "49": "U0TXD",
+   "50": "U0RXD",
+   "57": "EP"
+  }
+ }
+}

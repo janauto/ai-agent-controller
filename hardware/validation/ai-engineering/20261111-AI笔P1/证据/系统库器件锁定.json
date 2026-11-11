@@ -1,0 +1,460 @@
+{
+ "success": true,
+ "result": {
+  "C115351": [
+   {
+    "uuid": "355c7d57833949649856eeb20ce0c529",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "SKQGABE010",
+    "mpn": "SKQGABE010",
+    "mfr": "ALPSALPINE(阿尔卑斯阿尔派)",
+    "fp": "KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4",
+    "fpUuid": "05853339435d4a61aaef96435764b8cc",
+    "sym": "SKQGABE010",
+    "symUuid": "58b43527dd704b518389fb98df48e93e",
+    "cls": "Extended Part",
+    "sfp": "SMD-4P,5.2x5.2mm",
+    "lname": "5.2*5.2*1.5mm 立贴 轻触开关"
+   }
+  ],
+  "C12044": [
+   {
+    "uuid": "ea009d76316441f2845cda6eed527af5",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "TP4057-42-SOT26-R",
+    "mpn": "TP4057-42-SOT26-R",
+    "mfr": "TOPPOWER(南京拓微)",
+    "fp": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+    "fpUuid": "3c60dc918974420eb4105dc403eb98d3",
+    "sym": "TP4057",
+    "symUuid": "5c4c84625ed1415ca14cdfbedaee4eb9",
+    "cls": "Extended Part",
+    "sfp": "SOT-23-6",
+    "lname": "500mA单节锂离子电池充电器"
+   }
+  ],
+  "C127629": [
+   {
+    "uuid": "0bc8a6c403c24839b987fc2f808d78c8",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "RFANT3216120A5T",
+    "mpn": "RFANT3216120A5T",
+    "mfr": "Walsin(华新科)",
+    "fp": "FILTER-SMD_1206-2P-L3.2-W1.6-L",
+    "fpUuid": "5cc9eefefcb34c6c89910a4b0a65b35d",
+    "sym": "RFANT3216120A5T",
+    "symUuid": "571aa6c3347e4cd595dd882c399b7486",
+    "cls": "Extended Part",
+    "sfp": "1206",
+    "lname": "2.4GHz ISM频段工作频率的多层陶瓷天线"
+   }
+  ],
+  "C15127": [
+   {
+    "uuid": "be56508f80684877b262e15e4d50e175",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "AO3401A_C15127",
+    "mpn": "AO3401A",
+    "mfr": "AOS",
+    "fp": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+    "fpUuid": "ecaa73f2519d4ef2a234dcb0b519ba21",
+    "sym": "AO3401A",
+    "symUuid": "5dd29e81c437482086302824ba98b5a2",
+    "cls": "Basic Part",
+    "sfp": "SOT-23",
+    "lname": "1个P沟道 耐压:30V 电流:4A"
+   },
+   {
+    "uuid": "96dbfcb23d59420482fe6fc2a046d110",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "AO3401A_P",
+    "fp": "AO3401A_SOT-23-3",
+    "fpUuid": "69e5e1972b49471f803fa0849368e119",
+    "sym": "P_MOS",
+    "symUuid": "9efd8e56ba804afe99bfdfdb95cc4bad",
+    "sfp": "SOT-23-3L"
+   }
+  ],
+  "C1591": [],
+  "C165948": [
+   {
+    "uuid": "74d31c19993b4b9581f3175a7da4b280",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "TYPE-C-31-M-12",
+    "mpn": "TYPE-C-31-M-12",
+    "mfr": "韩国韩荣",
+    "fp": "USB-C_SMD-TYPE-C-31-M-12_1",
+    "fpUuid": "6be549a13f5d4c07a7d9efa614d32ed9",
+    "sym": "TYPE-C-31-M-12",
+    "symUuid": "8de51be61d8845edaaae6c1109a76c83",
+    "cls": "Extended Part",
+    "sfp": "SMD",
+    "lname": "Type-C 母 卧贴"
+   }
+  ],
+  "C19702": [
+   {
+    "uuid": "80646d555bcf4558bdde69f7f0e5dc8d",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "CL10A106KP8NNNC",
+    "mpn": "CL10A106KP8NNNC",
+    "mfr": "SAMSUNG(三星)",
+    "fp": "C0603",
+    "fpUuid": "76d6c29a47804db487f8a92b2621751b",
+    "sym": "CL10A106KP8NNNC",
+    "symUuid": "05254382fb9c403fb13b612218a7ea4f",
+    "cls": "Basic Part",
+    "val": "10uF",
+    "sfp": "0603",
+    "lname": "10uF ±10% 10V"
+   }
+  ],
+  "C202424": [
+   {
+    "uuid": "659bb5e85f8f405cb77b70480791ca20",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "SKQGAFE010",
+    "mpn": "SKQGAFE010",
+    "mfr": "ALPSALPINE(阿尔卑斯阿尔派)",
+    "fp": "SW-SMD_4P-L5.2-W5.2-P3.70-LS6.4",
+    "fpUuid": "5899677ac23c478299900c9868d1fb79",
+    "sym": "SKQGAFE010",
+    "symUuid": "28ebe8043aaf46cb812f403d803ab61d",
+    "cls": "Extended Part",
+    "sfp": "SMD",
+    "lname": "5.2*5.2*1.5mm 立贴 轻触开关"
+   }
+  ],
+  "C20917": [
+   {
+    "uuid": "2b6cc05daeb34c16b9e00706a375fc9f",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "AO3400A_C20917",
+    "mpn": "AO3400A",
+    "mfr": "AOS",
+    "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+    "fpUuid": "bdad16194d454cb292a50525f39c3ffd",
+    "sym": "AO3400A",
+    "symUuid": "797c499756fa423ab81653205133cd20",
+    "cls": "Basic Part",
+    "sfp": "SOT-23",
+    "lname": "N沟道 耐压:30V"
+   }
+  ],
+  "C21189": [
+   {
+    "uuid": "fc38f436091b49a696be03a7955956ed",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF0000T5E",
+    "mpn": "0603WAF0000T5E",
+    "mfr": "UNI-ROYAL(厚声)",
+    "fp": "R0603",
+    "fpUuid": "50b4943912284dab97752312e589e9e2",
+    "sym": "0603WAF0000T5E",
+    "symUuid": "43176f66ee384f75aaae3d2a44b56c54",
+    "cls": "Basic Part",
+    "val": "0Ω",
+    "sfp": "0603",
+    "lname": "厚膜电阻 0Ω ±1%"
+   }
+  ],
+  "C2286": [],
+  "C22935": [
+   {
+    "uuid": "b37ebeb11cd54bebb515f79f1ed51ef5",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF1004T5E",
+    "mpn": "0603WAF1004T5E",
+    "mfr": "UNI-ROYAL(厚声)",
+    "fp": "R0603",
+    "fpUuid": "50b4943912284dab97752312e589e9e2",
+    "sym": "0603WAF1004T5E",
+    "symUuid": "2a633214c3b2432bbf04f73feb49addd",
+    "cls": "Basic Part",
+    "val": "1MΩ",
+    "sfp": "0603",
+    "lname": "1MΩ ±1% 100mW 厚膜电阻"
+   }
+  ],
+  "C22962": [
+   {
+    "uuid": "5838c5089bf2441c9c491337f593e7a2",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF2200T5E",
+    "mpn": "0603WAF2200T5E",
+    "mfr": "UNI-ROYAL(厚声)",
+    "fp": "R0603",
+    "fpUuid": "50b4943912284dab97752312e589e9e2",
+    "sym": "0603WAF2200T5E",
+    "symUuid": "aaa6c0757eba43a7ad1266eb75da6572",
+    "cls": "Basic Part",
+    "val": "220Ω",
+    "sfp": "0603",
+    "lname": "220Ω ±1% 100mW 厚膜电阻"
+   }
+  ],
+  "C23162": [
+   {
+    "uuid": "0f0661658cdd4f45888ea39caf7e9650",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF4701T5E",
+    "mpn": "0603WAF4701T5E",
+    "mfr": "UNI-ROYAL(厚声)",
+    "fp": "R0603",
+    "fpUuid": "50b4943912284dab97752312e589e9e2",
+    "sym": "0603WAF4701T5E",
+    "symUuid": "f0d0fbaf53fd47efac1bc2b7375ab3ea",
+    "cls": "Basic Part",
+    "val": "4.7kΩ",
+    "sfp": "0603",
+    "lname": "厚膜电阻 4.7kΩ ±1%"
+   }
+  ],
+  "C23186": [
+   {
+    "uuid": "b5d09b57bc354a60b86d6a6308651647",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF5101T5E",
+    "mpn": "0603WAF5101T5E",
+    "mfr": "UNI-ROYAL(厚声)",
+    "fp": "R0603",
+    "fpUuid": "50b4943912284dab97752312e589e9e2",
+    "sym": "0603WAF5101T5E",
+    "symUuid": "ab4a1b05c63347fc877e30d15b95594f",
+    "cls": "Basic Part",
+    "val": "5.1kΩ",
+    "sfp": "0603",
+    "lname": "厚膜电阻 5.1kΩ ±1%"
+   }
+  ],
+  "C25803": [
+   {
+    "uuid": "40ff282b3d594c33b798d1707d8406cb",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF1003T5E",
+    "mpn": "0603WAF1003T5E",
+    "mfr": "UNI-ROYAL(厚声)",
+    "fp": "R0603",
+    "fpUuid": "50b4943912284dab97752312e589e9e2",
+    "sym": "0603WAF1003T5E",
+    "symUuid": "6d3562bdc96243ae97feaf073d2c8f4e",
+    "cls": "Basic Part",
+    "val": "100kΩ",
+    "sfp": "0603",
+    "lname": "厚膜电阻 100kΩ ±1% 100mW"
+   }
+  ],
+  "C25804": [
+   {
+    "uuid": "b948db94476e4027ac8953235755ec96",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "0603WAF1002T5E",
+    "mpn": "0603WAF1002T5E",
+    "mfr": "UNI-ROYAL(厚声)",
+    "fp": "R0603",
+    "fpUuid": "50b4943912284dab97752312e589e9e2",
+    "sym": "0603WAF1002T5E",
+    "symUuid": "e23085a8f904493eb2ce369cbc1b267c",
+    "cls": "Basic Part",
+    "val": "10kΩ",
+    "sfp": "0603",
+    "lname": "厚膜电阻 10kΩ ±1% 100mW"
+   }
+  ],
+  "C2836813": [
+   {
+    "uuid": "cfe0716fdc914a4bbcb3d0e4b159b11e",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "BMI270",
+    "mpn": "BMI270",
+    "mfr": "Bosch(博世)",
+    "fp": "LGA-14_L3.0-W2.5-P0.50-BR",
+    "fpUuid": "8c460b0f0d5f4008a73fbd6cd2ad99e2",
+    "sym": "BMI270",
+    "symUuid": "0525f090985c452ca53a8ab4fedcb56e",
+    "cls": "Extended Part",
+    "sfp": "LGA-14(2.5x3)",
+    "lname": "6轴、智能、低功耗惯性测量单元，适用于高性能应用"
+   }
+  ],
+  "C427602": [
+   {
+    "uuid": "a44b975ee1e94e45ac125fef726529c7",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "ME6217C33M5G",
+    "mpn": "ME6217C33M5G",
+    "mfr": "MICRONE(南京微盟)",
+    "fp": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+    "fpUuid": "124f07aad233471aaaadd3ad027839dc",
+    "sym": "ME6217C33M5G",
+    "symUuid": "ff48c75c6cc74bacb60fa59ee7308dd9",
+    "cls": "Extended Part",
+    "sfp": "SOT-23-5",
+    "lname": "3.3V 800mA 6.5V"
+   }
+  ],
+  "C431540": [
+   {
+    "uuid": "1aa6b866f39b446b9eb9c0cdb8aac8ab",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "MSK12C02",
+    "mpn": "MSK12C02",
+    "mfr": "SHOU HAN(首韩)",
+    "fp": "SW-TH_MSK12C02",
+    "fpUuid": "1486ea0d6f544d22a7390b2b8f6cbdac",
+    "sym": "MSK12C02",
+    "symUuid": "7021d40bff294f4facbc075d435bfaca",
+    "cls": "Extended Part",
+    "sfp": "SMD,8x2.8mm",
+    "lname": "MSK12C02 白柄1.5编带"
+   }
+  ],
+  "C434430": [
+   {
+    "uuid": "330fa8b3932d4b29a1d6df3296f01c46",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "SZYY0603RGB-B",
+    "mpn": "SZYY0603RGB-B",
+    "mfr": "yongyu(永裕光电)",
+    "fp": "LED-SMD_4P-L1.6-W1.5-SZYY0603RGB-B",
+    "fpUuid": "4adc6ce5c9974d7e8c5df4bc1dcf2ed7",
+    "sym": "SZYY0603RGB-B",
+    "symUuid": "d70e912e343a4554b7d08d4651e7b23f",
+    "cls": "Extended Part",
+    "sfp": "SMD",
+    "lname": "RGB三色共阳"
+   }
+  ],
+  "C5656610": [
+   {
+    "uuid": "690ced618d6440b481eddb3b2a7dea1e",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "ICS-43434_C5656610",
+    "mpn": "ICS-43434",
+    "mfr": "TDK InvenSense(应美盛)",
+    "fp": "MIC-SMD_6P-L3.5-W2.7-P0.90-BL",
+    "fpUuid": "50b2e2d0d071403ab05b3135decebb1d",
+    "sym": "ICS-43434_C5656610",
+    "symUuid": "0d43066c40af4345bc24571a822344dd",
+    "cls": "Extended Part",
+    "sfp": "LGA-6(3.5x2.7)",
+    "lname": "1.65V~3.63V 停产"
+   }
+  ],
+  "C5673": [
+   {
+    "uuid": "5789829e8cd54757af5939cfb9b9b920",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "CL10A105KA8NNNC",
+    "mpn": "CL10A105KA8NNNC",
+    "mfr": "SAMSUNG(三星)",
+    "fp": "C0603",
+    "fpUuid": "76d6c29a47804db487f8a92b2621751b",
+    "sym": "CL10A105KA8NNNC",
+    "symUuid": "3c33c0edca96483abf65efa14b0ea45d",
+    "cls": "Extended Part",
+    "val": "1uF",
+    "sfp": "0603",
+    "lname": "1uF ±10% 25V"
+   }
+  ],
+  "C720477": [
+   {
+    "uuid": "cff07d923b95482c818b184e98b80db7",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "TS-1088-AR02016",
+    "mpn": "TS-1088-AR02016",
+    "mfr": "XUNPU(讯普)",
+    "fp": "SW-SMD_L3.9-W3.0-P4.45",
+    "fpUuid": "9c6368306ce24298bf2ce130f6c4bcc6",
+    "sym": "TS-1088-AR02016",
+    "symUuid": "723b3d91764742c3ad562eb3efe239b7",
+    "cls": "Basic Part",
+    "sfp": "SMD,4x3mm",
+    "lname": "3.9*3*2mm 立贴 轻触开关"
+   }
+  ],
+  "C7519": [
+   {
+    "uuid": "41567551402d47e3a0236ab3d895b322",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "USBLC6-2SC6_C7519",
+    "mpn": "USBLC6-2SC6",
+    "mfr": "ST(意法半导体)",
+    "fp": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+    "fpUuid": "3c60dc918974420eb4105dc403eb98d3",
+    "sym": "USBLC6-2SC6",
+    "symUuid": "0f94f580b82e472f955382ed98bcde1a",
+    "cls": "Extended Part",
+    "sfp": "SOT-23-6L",
+    "lname": "单向ESD 5.25V截止 峰值脉冲电流：5A"
+   }
+  ],
+  "C7545129": [
+   {
+    "uuid": "6b9f2fd1fbdd415a9fe17c35acdeee3b",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "ESP32-S3-PICO-1-N8R8_C7545129",
+    "mpn": "ESP32-S3-PICO-1-N8R8",
+    "mfr": "ESPRESSIF(乐鑫)",
+    "fp": "QFN-56_L7.0-W7.0-P0.40-TL-EP4.0",
+    "fpUuid": "5dabfa297a6544a8b3917f761c2e0956",
+    "sym": "ESP32-S3-PICO-1-N8R8_C7545129",
+    "symUuid": "38e04d92110845909ef6ba62b18cd6d8",
+    "cls": "Extended Part",
+    "sfp": "LGA-56(7x7)",
+    "lname": "不带固件 ESP32-S3-PICO-1-N8R8"
+   }
+  ],
+  "C77074": [
+   {
+    "uuid": "828efac425424eea972a55d1264098a6",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "GRM21BR61A226ME51L",
+    "mpn": "GRM21BR61A226ME51L",
+    "mfr": "muRata(村田)",
+    "fp": "C0805",
+    "fpUuid": "ccb32feceadc4298b406326a506ce8e7",
+    "sym": "GRM21BR61A226ME51L",
+    "symUuid": "e79f4f463f03415ea5e244a70d1d9182",
+    "cls": "Extended Part",
+    "val": "22uF",
+    "sfp": "0805",
+    "lname": "22uF ±20% 10V"
+   }
+  ],
+  "C8598": [
+   {
+    "uuid": "a926913d8d4b4b0cae2a53a172310499",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "B5819W SL",
+    "mpn": "B5819W SL",
+    "mfr": "CJ(江苏长电/长晶)",
+    "fp": "SOD-123_L2.7-W1.6-LS3.7-RD-1",
+    "fpUuid": "1b8b3d7324614d54bbe2e659eb37cdec",
+    "sym": "B5819W_C8598",
+    "symUuid": "6ee0a1ed6a61463bbe2892c94c82e975",
+    "cls": "Basic Part",
+    "sfp": "SOD-123",
+    "lname": "电压:40V 电流:1A"
+   }
+  ],
+  "C910588": [
+   {
+    "uuid": "99449cc6029d4df2a83a0ec13caf5dda",
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "name": "NS4168_C910588",
+    "mpn": "NS4168",
+    "mfr": "Nsiway(纳芯威)",
+    "fp": "ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+    "fpUuid": "236714646ca442a4843d26e3285daa73",
+    "sym": "NS4168_C910588",
+    "symUuid": "153c4aa97bb34036a7014530129e3ff2",
+    "cls": "Extended Part",
+    "sfp": "ESOP-8-EP(3.9x4.9x1.27)",
+    "lname": "2.5W-I2S数字输入单声道D类音频功率放大器"
+   }
+  ]
+ },
+ "windowId": "ef17933e-07df-4c58-835b-d18ce2929972"
+}
