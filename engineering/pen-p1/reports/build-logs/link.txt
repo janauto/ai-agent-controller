@@ -1,0 +1,17 @@
+# tools/idf.sh build
+# 完整日志 /Users/linxiansheng/.cache/ai-pen-p1/build-link.log（1288 行）；下面是全部警告/错误行、固件大小行和最后 12 行
+Bootloader binary size 0x53c0 bytes. 0x2c40 bytes (35%) free.
+aipen_p1.bin binary size 0x680b0 bytes. Smallest app partition is 0x300000 bytes. 0x297f50 bytes (86%) free.
+…
+[1036/1036] cd /Users/linxiansheng/.cache/ai-pen-p1/build-link/esp-idf/esptool_py && /Users/linxiansheng/.cache/ai-key-rev-a/esp-idf-5.2.3/python_env/idf5.2_py3.9_env/bin/python /Users/linxiansheng/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/linxiansheng/.cache/ai-pen-p1/build-link/partition_table/partition-table.bin /Users/linxiansheng/.cache/ai-pen-p1/build-link/aipen_p1.bin
+aipen_p1.bin binary size 0x680b0 bytes. Smallest app partition is 0x300000 bytes. 0x297f50 bytes (86%) free.
+
+Project build complete. To flash, run:
+ idf.py flash
+or
+ idf.py -p PORT flash
+or
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size 8MB --flash_freq 80m 0x0 ../../../../../../../../../.cache/ai-pen-p1/build-link/bootloader/bootloader.bin 0x8000 ../../../../../../../../../.cache/ai-pen-p1/build-link/partition_table/partition-table.bin 0xf000 ../../../../../../../../../.cache/ai-pen-p1/build-link/ota_data_initial.bin 0x20000 ../../../../../../../../../.cache/ai-pen-p1/build-link/aipen_p1.bin
+or from the "/Users/linxiansheng/.cache/ai-pen-p1/build-link" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"
+exit=0

@@ -1,0 +1,71 @@
+{
+  "scope": "只证明能编译链接出固件；没有烧录，没有在实物上运行",
+  "idf": "v5.2.3",
+  "target": "esp32s3",
+  "builds": [
+    {
+      "profile": "bringup",
+      "note": "点亮档",
+      "command": "PEN_PROFILE=bringup tools/idf.sh build",
+      "status": "成功",
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "log_mtime": "2026-11-11T22:46:57",
+      "app_bytes": 273568,
+      "app_partition_bytes": 3145728,
+      "app_free_percent": 91,
+      "bootloader_bytes": 21408,
+      "app_sha256": "3a66cc6df498fc0ac14151129a3a2e9c86680a63cd9cc7e388fc9987375a74ac",
+      "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-bringup/aipen_p1.bin"
+    },
+    {
+      "profile": "link",
+      "note": "联调档（默认）",
+      "command": "tools/idf.sh build",
+      "status": "成功",
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "log_mtime": "2026-11-11T22:44:48",
+      "app_bytes": 426160,
+      "app_partition_bytes": 3145728,
+      "app_free_percent": 86,
+      "bootloader_bytes": 21440,
+      "app_sha256": "9fcfe5065d78c2057e805b09856cd553f5ea4e46823af64c20d53cb50505bcb4",
+      "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-link/aipen_p1.bin"
+    },
+    {
+      "profile": "micpoc",
+      "note": "联调档 + 麦克风常开 POC，只烧台架板",
+      "command": "PEN_PROFILE=micpoc tools/idf.sh build",
+      "status": "成功",
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "log_mtime": "2026-11-11T22:47:45",
+      "app_bytes": 426400,
+      "app_partition_bytes": 3145728,
+      "app_free_percent": 86,
+      "bootloader_bytes": 21440,
+      "app_sha256": "30d9a69c2ea4dde773bf6994a10e69cbb622bb04643cdd2fe599c7caf720b9f5",
+      "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-micpoc/aipen_p1.bin"
+    },
+    {
+      "profile": "ble",
+      "note": "无线档：仅编译通过，未在实物上验证",
+      "command": "PEN_PROFILE=ble tools/idf.sh build",
+      "status": "成功",
+      "exit": 0,
+      "warnings": 0,
+      "errors": 0,
+      "log_mtime": "2026-11-11T22:51:06",
+      "app_bytes": 665856,
+      "app_partition_bytes": 3145728,
+      "app_free_percent": 79,
+      "bootloader_bytes": 21408,
+      "app_sha256": "85d8cb79613592fffc00f903ab97b4ea9a50ee88d728e856d3ad07d11ec76782",
+      "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-ble/aipen_p1.bin"
+    }
+  ]
+}

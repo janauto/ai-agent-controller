@@ -4,8 +4,20 @@
     {
       "name": "island-poc",
       "runtimeExecutable": "/bin/zsh",
-      "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-linxiansheng--claude-spares-spare-7GYQ7d/e3d58d45-afb3-4448-ba7f-8631bd8799ce/scratchpad/serve && exec /usr/bin/python3 -m http.server 8896 --bind 127.0.0.1"],
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-linxiansheng--claude-spares-spare-7GYQ7d/e3d58d45-afb3-4448-ba7f-8631bd8799ce/scratchpad/serve && exec /usr/bin/python3 -m http.server 8896 --bind 127.0.0.1"
+      ],
       "port": 8896
+    },
+    {
+      "name": "aipen-viewer",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-linxiansheng-Library-Mobile-Documents-com-apple-CloudDocs-----claude-worktrees-ai-pen-hardware-design-e4810e/2d53386b-a1da-4b32-ab11-34b1c64a4ce2/scratchpad/aipen-viewer/viewer && exec /usr/bin/python3 server.py ${PORT:-8899}"
+      ],
+      "port": 8899
     }
   ]
 }

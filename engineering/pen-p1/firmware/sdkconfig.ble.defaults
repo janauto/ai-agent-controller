@@ -1,0 +1,12 @@
+# 无线档：NimBLE HID over GATT 鼠标 + 电池服务。仅编译通过，未实测。日志走 USB-Serial-JTAG。
+CONFIG_PEN_PROFILE_BLE=y
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+# esp_hid 的 NimBLE 后端依赖 NimBLE 自带的 HID 服务
+CONFIG_BT_NIMBLE_HID_SERVICE=y
+# 绑定信息存 NVS，重启后不用重新配对
+CONFIG_BT_NIMBLE_NVS_PERSIST=y
+# HOGP 要求链路加密（安全模式 1 级别 2）。设成 2 后 HID 特征值必须加密才能读写，主机会自动发起配对；
+# 笔上没有屏幕和键盘，用 Just Works（不带中间人保护）
+CONFIG_BT_NIMBLE_SM_SC_LVL=2

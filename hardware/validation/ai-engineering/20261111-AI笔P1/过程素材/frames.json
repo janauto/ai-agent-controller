@@ -68,5 +68,26 @@
   "stage": "03 画原理图",
   "caption": "AI 笔 P1 原理图全景：八个功能分区，中文标题",
   "captured": "2026-11-11 22:12:13"
+ },
+ {
+  "n": 11,
+  "file": "011-pcb-import-dialog.jpg",
+  "stage": "04 画 PCB",
+  "caption": "原理图转 PCB：确认导入 63 个元件",
+  "captured": "2026-11-11 22:17:26"
+ },
+ {
+  "n": 12,
+  "file": "012-pcb-ratsnest.jpg",
+  "stage": "04 画 PCB",
+  "caption": "元件落到 PCB 上，一团飞线等待布局",
+  "captured": "2026-11-11 22:17:46"
+ },
+ {
+  "n": 13,
+  "file": "013-pcb-placed.jpg",
+  "stage": "04 画 PCB",
+  "caption": "63 个器件摆进 10 mm 宽的笔形板框：左边笔尖天线，右边笔尾 USB",
+  "captured": "2026-11-11 22:26:59"
  }
 ]

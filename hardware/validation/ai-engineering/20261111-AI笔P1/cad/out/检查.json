@@ -1,0 +1,65 @@
+{
+ "params": {
+  "R": 7.0,
+  "WALL": 1.1,
+  "RB": 5.9,
+  "L": 158.4,
+  "X_NOSE": 22.0,
+  "X_CAP": 154.0,
+  "SC_X": 47.0,
+  "SC_R": 150.0,
+  "SC_TOP": 1.6,
+  "SC_BOT": 1.0,
+  "KEYS_TOP": {
+   "L": 41.0,
+   "R": 53.0
+  },
+  "KEYS_BOT": {
+   "V": 39.0,
+   "S": 55.0
+  },
+  "MIC_X": 31.5
+ },
+ "clip_ok": true,
+ "valid": {
+  "nose": true,
+  "tube": true,
+  "tailcap": true,
+  "keycap_L": true,
+  "keycap_R": true,
+  "keycap_V": true,
+  "keycap_S": true,
+  "pcb": true,
+  "chips": true,
+  "passives": true,
+  "switches": true,
+  "connectors": true,
+  "battery": true,
+  "motor": true,
+  "speaker": true
+ },
+ "volume_mm3": {
+  "nose": 743.24,
+  "tube": 5864.76,
+  "tailcap": 443.49,
+  "keycap_L": 99.04,
+  "keycap_R": 99.04,
+  "keycap_V": 69.91,
+  "keycap_S": 69.91,
+  "pcb": 1479.38,
+  "chips": 190.75,
+  "passives": 95.63,
+  "switches": 363.31,
+  "connectors": 306.88,
+  "battery": 2047.0,
+  "motor": 163.36,
+  "speaker": 525.0
+ },
+ "interference_mm3": {},
+ "overall_mm": [
+  158.4,
+  14.0,
+  18.0
+ ],
+ "printed_volume_cm3": 7.39
+}

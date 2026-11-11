@@ -1,0 +1,201 @@
+{
+ "length": 158.4,
+ "radius": 7.0,
+ "parts": [
+  {
+   "name": "nose",
+   "file": "nose.stl",
+   "color": "#f2efe9",
+   "printable": true,
+   "explode": [
+    -26,
+    0,
+    0
+   ],
+   "note": "笔尖 · 透光，状态灯从里面透出来",
+   "triangles": 10396
+  },
+  {
+   "name": "tube",
+   "file": "tube.stl",
+   "color": "#e9e7e2",
+   "printable": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "note": "笔管 · 整根圆管，内壁有托板导轨",
+   "triangles": 5504
+  },
+  {
+   "name": "tailcap",
+   "file": "tailcap.stl",
+   "color": "#2b2d31",
+   "printable": true,
+   "explode": [
+    30,
+    0,
+    0
+   ],
+   "note": "尾盖 + 笔夹（呆毛）",
+   "triangles": 5156
+  },
+  {
+   "name": "keycap_L",
+   "file": "keycap_L.stl",
+   "color": "#2b2d31",
+   "printable": true,
+   "explode": [
+    0,
+    0,
+    16
+   ],
+   "note": "键帽 L",
+   "triangles": 632
+  },
+  {
+   "name": "keycap_R",
+   "file": "keycap_R.stl",
+   "color": "#2b2d31",
+   "printable": true,
+   "explode": [
+    0,
+    0,
+    16
+   ],
+   "note": "键帽 R",
+   "triangles": 632
+  },
+  {
+   "name": "keycap_V",
+   "file": "keycap_V.stl",
+   "color": "#2b2d31",
+   "printable": true,
+   "explode": [
+    0,
+    -15,
+    -9
+   ],
+   "note": "键帽 V",
+   "triangles": 428
+  },
+  {
+   "name": "keycap_S",
+   "file": "keycap_S.stl",
+   "color": "#2b2d31",
+   "printable": true,
+   "explode": [
+    0,
+    -15,
+    -9
+   ],
+   "note": "键帽 S",
+   "triangles": 428
+  },
+  {
+   "name": "pcb",
+   "file": "pcb.stl",
+   "color": "#1f6f4a",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "主板 145.4×10×1.0",
+   "triangles": 36
+  },
+  {
+   "name": "chips",
+   "file": "chips.stl",
+   "color": "#1b1b1d",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "芯片",
+   "triangles": 96
+  },
+  {
+   "name": "passives",
+   "file": "passives.stl",
+   "color": "#8a7a5c",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "阻容",
+   "triangles": 504
+  },
+  {
+   "name": "switches",
+   "file": "switches.stl",
+   "color": "#c9c9c9",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "按键/开关",
+   "triangles": 84
+  },
+  {
+   "name": "connectors",
+   "file": "connectors.stl",
+   "color": "#b8b8b8",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "USB-C / 焊盘",
+   "triangles": 292
+  },
+  {
+   "name": "battery",
+   "file": "battery.stl",
+   "color": "#9aa3ad",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "电池 401050",
+   "triangles": 24
+  },
+  {
+   "name": "motor",
+   "file": "motor.stl",
+   "color": "#c0a060",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "振动马达 Φ8",
+   "triangles": 200
+  },
+  {
+   "name": "speaker",
+   "file": "speaker.stl",
+   "color": "#3a3a3d",
+   "printable": false,
+   "explode": [
+    0,
+    0,
+    -34
+   ],
+   "note": "扬声器 1510",
+   "triangles": 12
+  }
+ ]
+}

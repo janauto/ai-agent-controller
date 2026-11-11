@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 笔 P1 三维查看</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #efeee9; font: 14px/1.5 -apple-system, "PingFang SC", sans-serif; color: #24262a; }
+  #stage { display: block; width: 100vw; height: 100vh; }
+  #bar { position: fixed; left: 12px; top: 12px; display: flex; gap: 6px; flex-wrap: wrap; max-width: 70vw; }
+  #bar button { border: 1px solid #c9c6bd; background: #fbfaf7; border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+  #bar button:hover { background: #fff; }
+  #msg { position: fixed; left: 12px; bottom: 10px; color: #6b6a65; }
+</style>
+<script type="importmap">{"imports": {"three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="bar">
+  <button data-shot="hero">整体</button><button data-shot="top">拇指面</button><button data-shot="side">侧面</button>
+  <button data-shot="xray">透视</button><button data-shot="explode">爆炸</button><button data-shot="tail">笔尾</button><button data-shot="nose">笔尖</button>
+</div>
+<div id="msg">加载中…</div>
+<script type="module">
+import * as THREE from 'three';
+import { STLLoader } from 'three/addons/loaders/STLLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { mergeVertices, toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
+
+const q = new URLSearchParams(location.search);
+const W = +(q.get('w') || 1600), H = +(q.get('h') || 900);
+const capture = q.has('capture'); const stillsOnly = q.get('capture') === 'stills';
+const canvas = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, alpha: false });
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+const BG = { light: 0xefeee9, dark: 0x16171a };
+scene.background = new THREE.Color(BG.light);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.85;
+
+const camera = new THREE.PerspectiveCamera(24, W / H, 1, 3000);
+const controls = new OrbitControls(camera, canvas);
+function resize() {
+  if (capture) { renderer.setPixelRatio(1); renderer.setSize(W, H, false); canvas.style.width = '100vw'; canvas.style.height = 'auto'; camera.aspect = W / H; }
+  else { renderer.setPixelRatio(Math.min(2, devicePixelRatio)); renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; }
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+
+const key = new THREE.DirectionalLight(0xffffff, 2.6);
+key.position.set(-60, 160, 120); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+Object.assign(key.shadow.camera, { left: -140, right: 140, top: 90, bottom: -90, near: 10, far: 500 });
+key.shadow.radius = 6; key.shadow.bias = -0.0004;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xdfe8ff, 0.7); fill.position.set(120, 40, -90); scene.add(fill);
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(2000, 2000), new THREE.ShadowMaterial({ opacity: 0.16 }));
+ground.rotation.x = -Math.PI / 2; ground.position.y = -8.2; ground.receiveShadow = true; scene.add(ground);
+
+// 模型坐标：X 沿笔身，Z 向上。three 里 Y 向上，所以整体绕 X 转 -90°，并把笔中点移到原点。
+const pen = new THREE.Group(); const spin = new THREE.Group(); spin.add(pen); scene.add(spin);
+pen.rotation.x = -Math.PI / 2;
+const meta = await (await fetch('/out/parts.json')).json();
+pen.position.x = -meta.length / 2;
+const SHELL = new Set(['nose', 'tube', 'tailcap']);
+const mats = {
+  tube: new THREE.MeshPhysicalMaterial({ color: 0xe6e3dc, roughness: 0.62, metalness: 0.0, clearcoat: 0.15, clearcoatRoughness: 0.6, transparent: true }),
+  nose: new THREE.MeshPhysicalMaterial({ color: 0xf6f3ec, roughness: 0.38, transmission: 0.55, thickness: 2.2, ior: 1.45, transparent: true, emissive: 0xff7a1a, emissiveIntensity: 0.0 }),
+  dark: new THREE.MeshPhysicalMaterial({ color: 0x2a2c30, roughness: 0.48, metalness: 0.05, clearcoat: 0.2, transparent: true }),
+  pcb: new THREE.MeshStandardMaterial({ color: 0x1d6b47, roughness: 0.55 }),
+  chips: new THREE.MeshStandardMaterial({ color: 0x1b1b1e, roughness: 0.4 }),
+  passives: new THREE.MeshStandardMaterial({ color: 0x9a8762, roughness: 0.5 }),
+  switches: new THREE.MeshStandardMaterial({ color: 0xc8c9cc, roughness: 0.3, metalness: 0.7 }),
+  connectors: new THREE.MeshStandardMaterial({ color: 0xbfc1c4, roughness: 0.28, metalness: 0.85 }),
+  battery: new THREE.MeshStandardMaterial({ color: 0xaab2bb, roughness: 0.35, metalness: 0.6 }),
+  motor: new THREE.MeshStandardMaterial({ color: 0xc2a25c, roughness: 0.35, metalness: 0.8 }),
+  speaker: new THREE.MeshStandardMaterial({ color: 0x35363a, roughness: 0.5, metalness: 0.3 }),
+};
+const matOf = n => n === 'tube' ? mats.tube : n === 'nose' ? mats.nose : (n === 'tailcap' || n.startsWith('keycap')) ? mats.dark : mats[n];
+const parts = {};
+const loader = new STLLoader();
+for (const p of meta.parts) {
+  let g = await loader.loadAsync('/out/' + p.file);
+  g.deleteAttribute('normal');
+  g = toCreasedNormals(mergeVertices(g, 1e-4), THREE.MathUtils.degToRad(32));
+  const m = new THREE.Mesh(g, matOf(p.name));
+  m.castShadow = true; m.receiveShadow = !SHELL.has(p.name);
+  m.userData = p; parts[p.name] = m; pen.add(m);
+}
+// 笔尖里的状态灯
+const led = new THREE.PointLight(0xff7a1a, 0, 60, 1.6); led.position.set(14, 0, 1); pen.add(led);
+
+const state = { explode: 0, shell: 1, roll: 0, glow: 0, glowColor: 0xff7a1a };
+function apply() {
+  for (const m of Object.values(parts)) { const e = m.userData.explode; m.position.set(e[0] * state.explode, e[1] * state.explode, e[2] * state.explode); }
+  mats.tube.opacity = state.shell; mats.dark.opacity = Math.min(1, state.shell + 0.25);
+  mats.tube.depthWrite = state.shell > 0.9; mats.dark.depthWrite = state.shell > 0.6;
+  mats.nose.opacity = 0.55 + 0.45 * state.shell;
+  spin.rotation.x = state.roll;
+  mats.nose.emissive.setHex(state.glowColor); mats.nose.emissiveIntensity = 1.6 * state.glow;
+  led.color.setHex(state.glowColor); led.intensity = 420 * state.glow;
+}
+const SHOTS = {
+  hero: { pos: [-112, 58, 158], at: [-2, -1, 0], fov: 24 },
+  top: { pos: [0, 262, 14], at: [0, 0, 0], fov: 22, noGround: true },
+  side: { pos: [0, 8, 262], at: [0, 1, 0], fov: 22 },
+  xray: { pos: [-92, 72, 176], at: [-3, -2, 0], fov: 24, shell: 0.16 },
+  explode: { pos: [-128, 104, 252], at: [0, -8, 0], fov: 26, explode: 1 },
+  tail: { pos: [150, 40, 70], at: [58, 2, 0], fov: 22 },
+  nose: { pos: [-150, 30, 62], at: [-58, 0, 0], fov: 20 },
+};
+function setShot(name) {
+  const s = SHOTS[name];
+  camera.position.set(...s.pos); controls.target.set(...s.at); camera.fov = s.fov; camera.updateProjectionMatrix(); controls.update();
+  state.explode = s.explode || 0; state.shell = s.shell ?? 1; state.roll = s.roll || 0; ground.visible = !s.noGround;
+}
+function draw() { apply(); renderer.render(scene, camera); }
+window.pen = { state, setShot, draw, SHOTS, scene, BG };
+for (const b of document.querySelectorAll('#bar button')) b.onclick = () => { setShot(b.dataset.shot); };
+setShot(q.get('shot') || 'hero');
+document.getElementById('msg').textContent = '拖动旋转 · 滚轮缩放';
+
+const ease = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+async function post(name) {
+  draw();
+  const blob = await new Promise(r => canvas.toBlob(r, 'image/png'));
+  const res = await fetch('/frame?name=' + encodeURIComponent(name), { method: 'POST', body: blob });
+  if (!res.ok) throw new Error('save failed ' + name);
+}
+const pad = n => String(n).padStart(3, '0');
+async function runCapture() {
+  document.getElementById('bar').style.display = 'none'; document.getElementById('msg').style.display = 'none';
+  const done = [];
+  // 静帧
+  for (const name of Object.keys(SHOTS)) { setShot(name); await post(`still/${name}.png`); done.push(name); }
+  setShot('nose'); state.glow = 1; state.glowColor = 0xff7a1a; await post('still/nose-glow.png'); state.glow = 0;
+  scene.background = new THREE.Color(BG.dark); ground.material.opacity = 0.5;
+  setShot('hero'); state.glow = 1; state.glowColor = 0x38c4ff; await post('still/hero-dark.png'); state.glow = 0;
+  scene.background = new THREE.Color(BG.light); ground.material.opacity = 0.16;
+  if (stillsOnly) { document.title = 'capture done'; return; }
+  // 动画 1：整支笔绕轴滚一圈
+  setShot('hero');
+  for (let i = 0; i < 48; i++) { state.roll = i / 48 * Math.PI * 2; await post(`anim/roll/${pad(i)}.png`); }
+  state.roll = 0;
+  // 动画 2：外壳渐隐，露出里面
+  setShot('hero');
+  for (let i = 0; i < 30; i++) { const t = ease(i / 29); state.shell = 1 - 0.84 * t; camera.position.lerpVectors(new THREE.Vector3(...SHOTS.hero.pos), new THREE.Vector3(...SHOTS.xray.pos), t); controls.update(); await post(`anim/xray/${pad(i)}.png`); }
+  // 动画 3：爆炸展开
+  for (let i = 0; i < 40; i++) { const t = ease(i / 39); state.shell = 0.16 + 0.84 * t; state.explode = t; camera.position.lerpVectors(new THREE.Vector3(...SHOTS.xray.pos), new THREE.Vector3(...SHOTS.explode.pos), t); controls.target.lerpVectors(new THREE.Vector3(...SHOTS.xray.at), new THREE.Vector3(...SHOTS.explode.at), t); camera.fov = 24 + 2 * t; camera.updateProjectionMatrix(); controls.update(); await post(`anim/explode/${pad(i)}.png`); }
+  // 动画 4：笔尖状态灯
+  setShot('nose');
+  const cols = [0xff7a1a, 0x38c4ff, 0x4be08a, 0xff4d5e];
+  for (let i = 0; i < 48; i++) { const k = Math.floor(i / 12); state.glowColor = cols[k]; state.glow = Math.sin((i % 12) / 11 * Math.PI); await post(`anim/glow/${pad(i)}.png`); }
+  state.glow = 0;
+  await fetch('/frame?name=capture-done.json', { method: 'POST', body: JSON.stringify({ stills: done, when: new Date().toISOString(), size: [W, H] }) });
+  document.title = 'capture done';
+}
+if (capture) { runCapture().catch(e => { document.title = 'capture error: ' + e.message; }); }
+else { (function loop() { draw(); requestAnimationFrame(loop); })(); }
+</script>
+</body>
+</html>
