@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
-FONT = "/System/Library/Fonts/PingFang.ttc"
+FONT = "/Users/linxiansheng/Library/Fonts/NotoSansCJKsc-Medium.otf"  # 本机没有 PingFang.ttc
 args = sys.argv[1:]
 out, width, ms = args[0], int(args[1]), int(args[2])
 rest = args[3:]

@@ -89,5 +89,75 @@
   "stage": "04 画 PCB",
   "caption": "63 个器件摆进 10 mm 宽的笔形板框：左边笔尖天线，右边笔尾 USB",
   "captured": "2026-11-11 22:26:59"
+ },
+ {
+  "n": 14,
+  "file": "014-autoroute-1-start.jpg",
+  "stage": "04 画 PCB",
+  "caption": "第一次整板自动布线：线一条条长出来",
+  "captured": "2026-11-11 22:30:51"
+ },
+ {
+  "n": 15,
+  "file": "015-autoroute-1-mid.jpg",
+  "stage": "04 画 PCB",
+  "caption": "自动布线反复拆线重布",
+  "captured": "2026-11-11 22:31:59"
+ },
+ {
+  "n": 16,
+  "file": "016-autoroute-1-19.jpg",
+  "stage": "04 画 PCB",
+  "caption": "跑到 19% 时发现三个器件在圆形内腔里放不下，只能叫停",
+  "captured": "2026-11-11 22:34:23"
+ },
+ {
+  "n": 17,
+  "file": "017-autoroute-1-cancel.jpg",
+  "stage": "04 画 PCB",
+  "caption": "取消后留下的半成品走线（后来才知道：取消反而会保留结果）",
+  "captured": "2026-11-11 22:36:37"
+ },
+ {
+  "n": 18,
+  "file": "018-autoroute-2-16.jpg",
+  "stage": "04 画 PCB",
+  "caption": "修正布局后第二次整板自动布线",
+  "captured": "2026-11-11 22:40:25"
+ },
+ {
+  "n": 19,
+  "file": "019-autoroute-2-36.jpg",
+  "stage": "04 画 PCB",
+  "caption": "第二次自动布线进行中",
+  "captured": "2026-11-11 22:44:31"
+ },
+ {
+  "n": 20,
+  "file": "020-autoroute-2-empty.jpg",
+  "stage": "04 画 PCB",
+  "caption": "踩坑：跑了 28 分钟，没全通就把结果全丢了，板上一条线都没留下",
+  "captured": "2026-11-11 23:01:06"
+ },
+ {
+  "n": 21,
+  "file": "021-import-r19.jpg",
+  "stage": "04 画 PCB",
+  "caption": "固件移植时复核出倒灌问题，原理图加一颗 R19 再同步到 PCB",
+  "captured": "2026-11-11 23:03:21"
+ },
+ {
+  "n": 22,
+  "file": "022-autoroute-staged.jpg",
+  "stage": "04 画 PCB",
+  "caption": "改成分批自动布线：33 个网络布通，但最后 11 个被挤死",
+  "captured": "2026-11-11 23:29:34"
+ },
+ {
+  "n": 23,
+  "file": "maze-debug-nose.png",
+  "stage": "04 画 PCB",
+  "caption": "自己写的寻路布线器的障碍图：绿色是串口接收脚唯一的出口，被旁边的线堵死",
+  "captured": "2026-11-11 23:37:20"
  }
 ]

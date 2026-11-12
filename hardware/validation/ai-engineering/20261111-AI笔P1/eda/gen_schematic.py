@@ -236,8 +236,11 @@ stub("Q1", 3, "VBAT", 30, flag=None)
 text(QX + 60, QY + 300, "Q1 P 沟道：没插 USB 时电池供电", 9)
 two("D1", "C8598", QX + 150, QY + 220, "VSYS", "VBUS")
 text(QX + 60, QY + 170, "D1：插 USB 时由 USB 供电", 9)
-trunk("VBUS", QX + 330, QY + 440, [("R14", "C23186", "down", "VBUS_DET")])
-trunk("VBUS_DET", QX + 330, QY + 300, [("R16", "C25804", "down", "GND")])
+trunk("VBUS", QX + 330, QY + 440, [("R14", "C23186", "down", "VBUS_DIV")])
+trunk("VBUS_DIV", QX + 330, QY + 300, [("R16", "C25804", "down", "GND")])
+# R19：分压点到主控之间串 100k。电源开关关着、插 USB 充电时主控没电，
+# 不串的话分压点会经 GPIO 保护二极管向 3V3 轨倒灌约 0.8 mA（固件移植时复核发现）。
+two("R19", "C25803", QX + 430, QY + 150, "VBUS_DIV", "VBUS_DET", length=25)
 text(QX + 300, QY + 190, "VBUS 检测分压，兼作 Q1 栅极下拉", 9)
 part("U4", "C427602", QX + 620, QY + 400)
 stub("U4", 1, "VSYS", 30, flag=None)

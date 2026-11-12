@@ -411,6 +411,18 @@
    }
   },
   {
+   "ref": "R19",
+   "x": 530,
+   "y": 330,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C25803",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "40ff282b3d594c33b798d1707d8406cb"
+   }
+  },
+  {
    "ref": "U4",
    "x": 720,
    "y": 580,
@@ -2046,7 +2058,7 @@
    "ref": "R14",
    "pin": "2",
    "len": 15,
-   "net": "VBUS_DET",
+   "net": "VBUS_DIV",
    "flag": null
   },
   {
@@ -2061,7 +2073,7 @@
      480
     ]
    ],
-   "net": "VBUS_DET",
+   "net": "VBUS_DIV",
    "hide": false
   },
   {
@@ -2072,7 +2084,7 @@
     460,
     480
    ],
-   "net": "VBUS_DET"
+   "net": "VBUS_DIV"
   },
   {
    "op": "stub",
@@ -2081,6 +2093,22 @@
    "len": 15,
    "net": "GND",
    "flag": "gnd"
+  },
+  {
+   "op": "stub",
+   "ref": "R19",
+   "pin": "1",
+   "len": 25,
+   "net": "VBUS_DIV",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "R19",
+   "pin": "2",
+   "len": 25,
+   "net": "VBUS_DET",
+   "flag": null
   },
   {
    "op": "text",
@@ -3355,9 +3383,11 @@
   "D1.1": "VSYS",
   "D1.2": "VBUS",
   "R14.1": "VBUS",
-  "R14.2": "VBUS_DET",
-  "R16.1": "VBUS_DET",
+  "R14.2": "VBUS_DIV",
+  "R16.1": "VBUS_DIV",
   "R16.2": "GND",
+  "R19.1": "VBUS_DIV",
+  "R19.2": "VBUS_DET",
   "U4.1": "VSYS",
   "U4.2": "GND",
   "U4.3": "PWR_EN",
