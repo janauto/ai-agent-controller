@@ -7,7 +7,8 @@ import { runWizard, WIZARD_STEPS } from './wizard.js';
 import { SimDevice } from './sim.js';
 import { TESTS, TONE_LIMITS, report } from './bench.js';
 import { openMic } from './miccap.js';
-import { VIB_PATTERN_TEXT, LED_STATE_TEXT, LED_STATES } from './devcfg.js';
+import { VIB_PATTERN_TEXT, LED_STATE_TEXT, LED_STATES, TIP_MODE_TEXT, TIP_PRESSURE_MAX, tipLevelProblems } from './devcfg.js';
+import { TipPanel, NO_TIP, tipView, Ink } from './tip.js';
 import { PenPanel, NOT_PEN, battView, vibView, ledView, hexToRgb } from './pen.js';
 
 const $ = (s) => document.querySelector(s);
@@ -21,7 +22,7 @@ const SLIDERS = [
 ];
 const BOOLS = ['invertX', 'invertY', 'gravity'];
 
-let hid = null, sim = null, client = null, cfg = null, saved = null, session = null, last = null, dragging = null, penCtl = null;
+let hid = null, sim = null, client = null, cfg = null, saved = null, session = null, last = null, dragging = null, penCtl = null, tipCtl = null;
 const samples = [];
 
 // ---------- 日志与提示 ----------
@@ -121,15 +122,16 @@ function hooks() {
 function attach(link, name) {
   hid = link; session = null; cfg = null; saved = null; last = null;
   client = new ConfigClient({ send: (b) => hid.sendConfig(b), getSession: () => session, onLog: log });
-  penCtl = new PenPanel({ client, onChange: penPaint, isHidden: () => document.hidden });
-  penPaint();
+  penCtl = new PenPanel({ client, onChange: penChanged, isHidden: () => document.hidden });
+  tipCtl = new TipPanel({ client, onChange: tipPaint, isHidden: () => document.hidden });
+  penPaint(); tipPaint();
   setText('#kvLink', name, 'ok');
   $('#connHid').textContent = '断开'; $('#connHid').classList.remove('primary');
   banner('等待设备状态…');
 }
 function disconnected(reason) {
   hid = null; client = null; cfg = null; saved = null; session = null; last = null;
-  const pc = penCtl; penCtl = null; pc?.stop(); penPaint();
+  const pc = penCtl, tc = tipCtl; penCtl = tipCtl = null; pc?.stop(); tc?.stop(); penPaint(); tipPaint();
   setText('#kvLink', '未连接'); setText('#kvSession', '—'); setText('#kvOwner', '—'); setText('#kvCal', '—');
   $('#faults').replaceChildren(); $('#calHint').hidden = true;
   $('#connHid').textContent = '连接手柄'; $('#connHid').classList.add('primary');
@@ -229,7 +231,7 @@ addEventListener('pagehide', () => { if (hid && !sim) hid.close(); });
 
 // ---------- 遥测 ----------
 const tel = new Telemetry({
-  onSample(d) { samples.push(d); if (samples.length > 700) samples.shift(); },
+  onSample(d) { samples.push(d); if (samples.length > 700) samples.shift(); tipCtl?.feed(d); },
   onLog: (t) => log(t, 'd'),
   onState: (on) => { setText('#kvTel', on ? '已连接串口' : '未连接', on ? 'ok' : ''); $('#connTel').textContent = on ? '断开串口' : '连接遥测串口'; if (on) enableTel(); render(); },
 });
@@ -264,7 +266,14 @@ $('#penLedApply').onclick = () => {
 $('#penRetry').onclick = () => penCtl?.start();
 $('#penSimUsb').addEventListener('change', (e) => { sim?.pen?.setVbus(e.target.checked); penCtl?.refresh(); });
 $('#penSimLow').addEventListener('change', (e) => { sim?.pen?.setBattery(e.target.checked ? 3250 : 3870); penCtl?.refresh(); });
-document.addEventListener('visibilitychange', () => { if (!document.hidden) penCtl?.wake(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { penCtl?.wake(); tipCtl?.wake(); } });
+// 笔尖压感跟着 AI 笔走：认出是 AI 笔才探测 0x1D，AI 笔那边停了它也停
+function penChanged(c) {
+  penPaint();
+  if (c !== penCtl || !tipCtl) return;
+  if (c.phase === 'ready' && tipCtl.phase === 'off') tipCtl.start();
+  else if (c.phase !== 'ready' && tipCtl.phase !== 'off') tipCtl.stop();
+}
 function penPaint() {
   const c = penCtl, phase = c?.phase ?? 'off', p = c?.pen, ready = phase === 'ready' && !!p;
   const note = { off: '连接设备后自动检测。', probing: '正在检测是不是 AI 笔…', unsupported: `${NOT_PEN}。其它功能不受影响。`, lost: '读不到笔状态了，已停止轮询。' }[phase] ?? '';
@@ -273,7 +282,7 @@ function penPaint() {
   $('#penRetryRow').hidden = phase !== 'unsupported' && phase !== 'lost';
   $('#penSim').hidden = !(sim && ready); $('#penSimBox').hidden = !(sim?.pen && ready);
   $('#penRead').textContent = '';
-  if (!ready) { $('#penSimUsb').checked = true; $('#penSimLow').checked = false; return; }
+  if (!ready) { $('#penSimUsb').checked = true; $('#penSimLow').checked = $('#tipSimSat').checked = $('#tipSimFail').checked = false; return; }
   const b = battView(p), v = vibView(p), l = ledView(p);
   $('#penRead').textContent = p.valid ? `${b.percent} · ${b.volts}` : '电量无效';
   setText('#penVolt', b.volts); setText('#penPct', b.percent, b.cls); setText('#penUsb', b.usb, p.vbus ? 'ok' : '');
@@ -324,6 +333,7 @@ function moveDot(dx, dy) {
   const s = devicePixelRatio || 1;
   dot.x = Math.min(board.width, Math.max(0, dot.x + dx * s)); dot.y = Math.min(board.height, Math.max(0, dot.y + dy * s)); // 0x81 已平滑，逐帧直接用
   trail.push({ x: dot.x, y: dot.y, t: performance.now() });
+  inkMove(dx, dy);
 }
 let dragLast = null;
 board.addEventListener('pointerdown', (e) => { if (sim) { dragLast = [e.clientX, e.clientY]; board.setPointerCapture(e.pointerId); } });
@@ -350,7 +360,116 @@ function drawBoard() {
   bx.stroke();
   if (hid?.owner === 'HOST') { bx.fillStyle = GOLD; bx.beginPath(); bx.arc(dot.x, dot.y, 6 * s, 0, 7); bx.fill(); }
 }
-(function frame() { drawChart(); drawBoard(); requestAnimationFrame(frame); })();
+// ---------- 书写 / 笔尖压感 ----------
+// 逻辑在 tip.js（TipPanel）。界面以设备回显为准；压力条、落笔状态每帧刷新，其余等读状态的回复。
+const TIP_INPUTS = ['#tipDown', '#tipUp', '#tipScale'], tipForm = { edited: false };
+$('#tipMode').append(...Object.entries(TIP_MODE_TEXT).map(([id, text]) => Object.assign(document.createElement('option'), { value: id, textContent: text })));
+const put = (id, text) => { const e = $(id); if (e.textContent !== text) e.textContent = text; };
+const tipFormValues = () => TIP_INPUTS.map((id) => ($(id).value === '' ? NaN : Number($(id).value)));
+function tipFormCheck() {
+  const bad = tipForm.edited ? tipLevelProblems(...tipFormValues()) : [];
+  $('#tipFormErr').textContent = bad.join('；'); $('#tipFormErr').hidden = !bad.length;
+  for (const id of TIP_INPUTS) $(id).classList.toggle('bad', bad.length > 0);
+  $('#tipApply').disabled = !tipForm.edited || bad.length > 0 || !!tipCtl?.acting;
+  return bad;
+}
+for (const id of TIP_INPUTS) $(id).addEventListener('input', () => { tipForm.edited = true; tipFormCheck(); });
+// 阈值没通过校验就不发；通过了发一帧，成功后表单回到“跟随设备”
+async function tipApply() {
+  if (!tipForm.edited) return true;
+  if (tipFormCheck().length || !(await tipCtl?.setLevels(...tipFormValues()))) return false;
+  tipForm.edited = false; tipPaint();
+  return true;
+}
+const tipSendMode = () => tipCtl?.setMode(+$('#tipMode').value, $('#tipHaptic').checked);
+$('#tipMode').addEventListener('change', tipSendMode);
+$('#tipHaptic').addEventListener('change', tipSendMode);
+$('#tipApply').onclick = tipApply;
+$('#tipZero').onclick = () => tipCtl?.zero();
+$('#tipSave').onclick = async () => { if ((await tipApply()) && (await tipCtl?.save())) log('书写模式、阈值和量程已保存到笔', 'p'); }; // 表单里改了还没应用的，先应用再存
+$('#tipRetry').onclick = () => tipCtl?.start();
+$('#tipSimSat').addEventListener('change', (e) => { if (sim?.pen) sim.pen.tip.forceMv = e.target.checked ? 60 : null; tipCtl?.schedule(0); });
+$('#tipSimFail').addEventListener('change', (e) => { sim?.pen?.tip.setDriver(!e.target.checked); tipCtl?.schedule(0); });
+function tipPaint() {
+  const c = tipCtl, phase = c?.phase ?? 'off', t = c?.tip, ready = phase === 'ready' && !!t;
+  const note = { probing: '正在检测笔尖压感…', unsupported: `${NO_TIP}，或 0x1D 没有回复。电量、振动、状态灯不受影响。`, lost: '读不到笔尖状态了，已停止轮询。' }[phase] ?? '';
+  $('#tipNote').textContent = ready ? '' : note + (c?.reason && phase !== 'probing' ? `（${c.reason}）` : '');
+  $('#tipNote').hidden = ready || !note; $('#tipBody').hidden = !ready;
+  $('#tipRetryRow').hidden = phase !== 'unsupported' && phase !== 'lost';
+  if (!ready) { tipForm.edited = false; return; }
+  const v = tipView(t, c.live);
+  $('#tipFlags').replaceChildren(...v.flags.map((f) => { const s = document.createElement('span'); s.textContent = f.text; s.className = f.cls; return s; }));
+  put('#tipBase', v.baseline); put('#tipNoise', v.noise);
+  $('#tipDownMark').style.left = `${v.downMark}%`; $('#tipUpMark').style.left = `${v.upMark}%`;
+  if (!c.acting) { $('#tipMode').value = String(t.mode); $('#tipHaptic').checked = t.haptic; }
+  if (!tipForm.edited) { $('#tipDown').value = String(t.downThr); $('#tipUp').value = String(t.upThr); $('#tipScale').value = String(t.fullScaleMv); }
+  tipFormCheck();
+  $('#tipMode').disabled = $('#tipHaptic').disabled = $('#tipSave').disabled = c.acting;
+  $('#tipZero').disabled = c.acting || !t.powered;
+  $('#tipZero').title = t.powered ? '' : '霍尔没上电：先把模式切到「落笔即左键」或「只上报」';
+  $('#tipDirty').hidden = !c.unsaved && !tipForm.edited;
+  $('#tipErr').textContent = c.error; $('#tipErr').hidden = !c.error;
+  put('#tipInkHint', !t.powered ? '霍尔没上电，没有压力数据。' : sim?.pen ? '虚拟笔：在上面按住鼠标拖动 = 笔尖压下去，拖得慢线更粗。' : '把光标移到上面，落笔时按压力画线。压力来自' + (c.live.source === 'tel' ? '遥测（100 Hz）。' : '读状态（每秒约 5 次，线会比较糙；连上遥测串口更顺）。'));
+  tipLive();
+}
+// 每帧刷新的部分：压力条、落笔、读数、笔迹
+function tipLive() {
+  const c = tipCtl;
+  if (c?.phase !== 'ready' || !c.tip) return;
+  const v = tipView(c.tip, c.live);
+  put('#tipState', v.state); if ($('#tipState').className !== v.stateCls) $('#tipState').className = v.stateCls;
+  put('#tipPressure', `${v.pressure} / ${TIP_PRESSURE_MAX}`); put('#tipRaw', v.raw); put('#tipOffset', v.offset);
+  $('#tipBar').style.width = `${v.bar}%`;
+  inkStep();
+}
+
+// 笔迹预览（实验性）：位置取光标在画布上的位置（普通鼠标模式下笔在带着系统光标走；接管时用 0x81 位移），落笔和压力取设备上报的。
+const ink = new Ink(), inkEl = $('#tipInk'), ix = inkEl.getContext('2d'), inkPos = { x: 0.5, y: 0.5, has: false };
+const unit = (v) => Math.min(1, Math.max(0, v));
+function inkDraw(g) {
+  const W = inkEl.width, H = inkEl.height;
+  ix.strokeStyle = css('--ink'); ix.lineCap = 'round'; ix.lineWidth = g.w * (devicePixelRatio || 1);
+  ix.beginPath(); ix.moveTo(g.x0 * W, g.y0 * H); ix.lineTo(g.x1 * W, g.y1 * H); ix.stroke();
+}
+function inkRedraw() { ix.clearRect(0, 0, inkEl.width, inkEl.height); ink.segs.forEach(inkDraw); }
+function inkStep() {
+  const c = tipCtl, lv = c?.live;
+  const g = ink.point(inkPos.x, inkPos.y, lv?.pressure ?? 0, !!lv && inkPos.has && lv.down && c.tip.powered && c.tip.zeroed);
+  if (g) inkDraw(g);
+}
+function inkMove(dx, dy) { // 接管（HOST）时系统光标不动，用设备位移带着画
+  if (tipCtl?.phase !== 'ready') return;
+  inkPos.x = unit(inkPos.x + dx / 400); inkPos.y = unit(inkPos.y + dy / 200); inkPos.has = true; inkStep();
+}
+let inkPress = null; // 虚拟笔：按住鼠标 = 把笔尖压下去
+const inkAt = (e) => { const r = inkEl.getBoundingClientRect(); inkPos.x = unit((e.clientX - r.left) / (r.width || 1)); inkPos.y = unit((e.clientY - r.top) / (r.height || 1)); inkPos.has = true; };
+inkEl.addEventListener('pointerdown', (e) => {
+  inkAt(e);
+  if (!sim?.pen) return;
+  inkPress = { x: e.clientX, y: e.clientY, t: performance.now() }; sim.pen.tip.press = 0.5;
+  inkEl.setPointerCapture(e.pointerId);
+});
+inkEl.addEventListener('pointermove', (e) => {
+  inkAt(e);
+  if (sim?.pen && inkPress) { // 没有压感的鼠标：拖得慢 = 压得重
+    const now = performance.now(), speed = Math.hypot(e.clientX - inkPress.x, e.clientY - inkPress.y) / Math.max(now - inkPress.t, 1);
+    sim.pen.tip.press = e.pointerType === 'pen' && e.pressure ? e.pressure : Math.min(0.95, Math.max(0.2, 0.95 - speed * 0.6));
+    inkPress = { x: e.clientX, y: e.clientY, t: now };
+  }
+  inkStep();
+});
+const inkLift = () => { inkPress = null; if (sim?.pen) sim.pen.tip.press = 0; };
+inkEl.addEventListener('pointerup', inkLift); inkEl.addEventListener('pointercancel', inkLift);
+inkEl.addEventListener('pointerleave', () => { if (!inkPress && hid?.owner !== 'HOST') { inkPos.has = false; inkStep(); } });
+$('#tipInkClear').onclick = () => { ink.clear(); inkRedraw(); };
+tipPaint();
+
+(function frame() {
+  drawChart(); drawBoard();
+  const w = inkEl.width, h = inkEl.height; fit(inkEl); if (inkEl.width !== w || inkEl.height !== h) inkRedraw(); // 改尺寸会清空画布
+  tipLive();
+  requestAnimationFrame(frame);
+})();
 
 // ---------- 轴向向导 ----------
 const wz = { el: $('#wizard'), run: 0, resolve: null };
@@ -498,4 +617,4 @@ if (Telemetry.supported()) navigator.serial.getPorts().then((ps) => {
   const p = ps.find((x) => { const i = x.getInfo(); return i.usbVendorId === 0xcafe && i.usbProductId === 0x4031; });
   if (p && !tel.port) tel.connect(p).catch((err) => log(err.message, 'e'));
 });
-window.__host = { get hid() { return hid; }, get cfg() { return cfg; }, get sim() { return sim; }, get pen() { return penCtl; }, tel, bench };
+window.__host = { get hid() { return hid; }, get cfg() { return cfg; }, get sim() { return sim; }, get pen() { return penCtl; }, get tip() { return tipCtl; }, ink, tel, bench };

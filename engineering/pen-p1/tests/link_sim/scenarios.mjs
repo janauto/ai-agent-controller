@@ -4,6 +4,7 @@ import { load } from './harness.mjs';
 const { HidLink } = await load('island-poc/devices.js');
 const { ConfigClient, DEFAULT_CFG, OP, encodeVib, encodeLed } = await load('aikey-host/devcfg.js');
 const { PenPanel } = await load('aikey-host/pen.js');
+const { TipPanel, tipView } = await load('aikey-host/tip.js');
 const { Telemetry } = await load('aikey-host/telemetry.js');
 const { runWizard } = await load('aikey-host/wizard.js');
 const { CMD } = await load('island-poc/protocol.js');
@@ -41,17 +42,14 @@ const vibPayload = encodeVib, ledPayload = encodeLed;
 const rawVib = (pattern, strength, mode = 0) => { const p = new Uint8Array(16); p.set([0x56, 0x49, 0x42, 0x21, pattern, strength, mode]); return p; }; // "VIB!"
 const failText = async (b, promise) => { try { await b.wait(promise); return ''; } catch (e) { return e.message; } };
 
-// 笔尖压感 0x1D（固件 devcfg.h / tip.h）。上位机网页还没有这部分编解码，这里按固件的字节布局自己拼和解；
-// 回复里 16 字节状态在 r.cfgBytes（网页会把它当指向参数解一遍放在 r.cfg 里，那份没意义，不用）。
-const TIP_OP = 0x1d;
+// 笔尖压感 0x1D（固件 devcfg.h / tip.h）。状态解码用上位机网页的 devcfg.js（回复里的 r.tip），所以 T 开头的场景同时在核对网页的解码；
+// 负载在这里按字节自己拼，为的是能发出网页编码器不肯编的非法值，看固件拒不拒。网页自己的编码器和面板逻辑（tip.js）在 T11 里接上。
+const TIP_OP = OP.TIP;
 const TIP = { OFF: 0, CLICK: 1, REPORT: 2 };
 const tipSub = (n) => { const p = new Uint8Array(16); p[0] = n; return p; };
 const tipMode = (mode, haptic = false) => { const p = new Uint8Array(16); p.set([3, mode, haptic ? 1 : 0]); return p; };
 const tipLevels = (down, up, fs) => { const p = new Uint8Array(16); p.set([2, 0, down & 255, down >> 8, up & 255, up >> 8, fs & 255, fs >> 8]); return p; };
-const tipDecode = (r) => { const b = r.cfgBytes; return {
-  raw: b[0] | (b[1] << 8), base: b[2] | (b[3] << 8), pressure: b[4] | (b[5] << 8),
-  powered: !!(b[6] & 1), zeroed: !!(b[6] & 2), down: !!(b[6] & 4), sat: !!(b[6] & 8), haptic: !!(b[6] & 16), driverOk: !!(b[6] & 32), stable: !!(b[6] & 64),
-  mode: b[7], downThr: b[8] | (b[9] << 8), upThr: b[10] | (b[11] << 8), fullScale: b[12] | (b[13] << 8), noise: b[14], rezero: b[15] }; };
+const tipDecode = (r) => { const t = r.tip; return { ...t, raw: t.rawMv, base: t.baselineMv, sat: t.saturated, fullScale: t.fullScaleMv, noise: t.noiseMv, rezero: t.rezeroCount }; };
 const tipReq = async (b, h, payload = tipSub(0)) => tipDecode(await b.wait(h.client.request(TIP_OP, payload)));
 // 开一个书写模式并等自动取零完成（64 个样本 × 5 ms，再加供电稳定时间）
 const tipOn = async (b, h, mode, haptic = false) => { await tipReq(b, h, tipMode(mode, haptic)); await b.tick(400); return tipReq(b, h); };
@@ -836,6 +834,78 @@ export const scenarios = [
     for (let i = 0; i < 10; i++) { press(b, 1750); await b.tick(150); press(b, 1650); await b.tick(150); }
     s = (await b.read()).sim;
     c('连续 10 笔各振一次，没有触发连续通电保护', s.motor_starts === 11 && s.motor_longest_ms <= 26, `${s.motor_starts} 下，最长 ${s.motor_longest_ms} ms`);
+  } },
+  { id: 'T11', title: '上位机「书写 / 笔尖压感」面板（tip.js）：探测、模式、归零、阈值、保存、遥测', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    let hidden = false;
+    const panel = new TipPanel({ client: h.client, isHidden: () => hidden });
+    const reads = () => b.counts[`out3:${OP.TIP}`] ?? 0;
+    const t0 = b.ms; await b.wait(panel.start());
+    let t = panel.tip;
+    c('探测成功：默认模式关、霍尔没上电，阈值 40 / 25、量程 200 mV', panel.phase === 'ready' && t.mode === 0 && !t.powered && !t.zeroed && t.driverOk && t.downThr === 40 && t.upThr === 25 && t.fullScaleMv === 200 && !panel.unsaved, JSON.stringify(t));
+    c('探测往返远小于探测超时（400 ms）', b.ms - t0 <= 20, `${b.ms - t0} ms`);
+    c('显示：未上电醒目标出，压力为 0', tipView(t, panel.live).flags.some((f) => f.text.includes('霍尔未上电') && f.cls === 'warn') && tipView(t, panel.live).state === '未上电');
+    c('没上电时归零被固件拒绝（结果码 6），面板显示原因', (await b.wait(panel.zero())) === false && panel.error.includes('不可用') && panel.error.includes('没上电'), panel.error);
+    const n0 = reads(); await b.tick(10000);
+    c('模式关着时每 2.5 s 才读一次', reads() - n0 >= 4 && reads() - n0 <= 5, `10 s 内 ${reads() - n0} 帧`);
+    const okMode = await b.wait(panel.setMode(2, false)); await b.tick(500); t = panel.tip;
+    c('切到“只上报”：霍尔上电，面板不用再点就读到自动归零完成', okMode && t.mode === 2 && t.powered && t.zeroed && near(t.baselineMv, 1650, 2) && (await b.read()).sim.tip_on === 1 && panel.unsaved, JSON.stringify(t));
+    press(b, 1550); await b.tick(450);
+    c('压下 100 mV：没有遥测时靠读状态看到落笔，压力约 512', panel.live.source === 'poll' && panel.live.down && near(panel.live.pressure, 512, 16), JSON.stringify(panel.live));
+    const n1 = reads(); await b.tick(2000);
+    c('霍尔上电、没有遥测时每 200 ms 读一次', near(reads() - n1, 10, 1), `2 s 内 ${reads() - n1} 帧`);
+    c('读得勤也不挡别的请求', (await b.wait(h.client.get())).cfg.sens === 28 && (await b.wait(h.client.pen())).pen.valid);
+    hidden = true; await b.tick(300); const n2 = reads(); await b.tick(3000);
+    c('页面不可见时不发帧，回来续上', reads() === n2 && panel.paused && (hidden = false, panel.wake(), await b.tick(30), reads() === n2 + 1));
+    // 遥测：p / pd / pmv
+    const tel = new Telemetry({ onSample: (d) => panel.feed(d), onLog: () => {} });
+    await b.wait(tel.connect(b.port)); await b.wait(h.client.telemetry(true)); await b.tick(300);
+    c('接上遥测后实时压力改用 imu 行的 p / pd / pmv', panel.live.source === 'tel' && panel.live.down && near(panel.live.pressure, 512, 16) && near(panel.live.rawMv, 1550, 4) && tel.dropped === 0, JSON.stringify(panel.live));
+    const n3 = reads(); await b.tick(4000);
+    c('有遥测时读状态降到每秒一次', near(reads() - n3, 4, 1), `4 s 内 ${reads() - n3} 帧`);
+    press(b, 1650); const up = await b.until(() => !panel.live.down, 200);
+    c('抬笔经遥测 50 ms 内到面板', up >= 0 && up <= 50, `${up} ms`);
+    // 阈值与量程
+    const bad1 = await b.wait(panel.setLevels(100, 100, 200)), e1 = panel.error, bad2 = await b.wait(panel.setLevels(40, 25, 10)), e2 = panel.error, bad3 = await b.wait(panel.setLevels(1024, 25, 200));
+    c('越界的阈值、量程被面板拦下，报中文原因', !bad1 && !bad2 && !bad3 && e1.includes('1 ≤ 抬笔 < 落笔 ≤ 1023') && e2.includes('20–1500'), `${e1} | ${e2}`);
+    const okLv = await b.wait(panel.setLevels(700, 600, 100)); t = panel.tip;
+    c('阈值 700 / 600、量程 100 mV：固件接受，回显一致', okLv && t.downThr === 700 && t.upThr === 600 && t.fullScaleMv === 100 && panel.error === '' && panel.unsaved);
+    press(b, 1600); await b.tick(100);
+    const mid = panel.live.pressure, midDown = panel.live.down;
+    press(b, 1575); await b.tick(100);
+    // 容差放到 45：量程 100 mV 时 1 mV ≈ 10 个压力单位，而且偏移低于抬笔阈值时固件的基线慢跟随会把基线往读数方向带几毫伏
+    c('新阈值生效：偏移 50 mV（约 512）不落笔，75 mV（约 767）落笔', !midDown && near(mid, 512, 45) && panel.live.down && near(panel.live.pressure, 767, 45), `${mid} → ${panel.live.pressure}`);
+    press(b, 1660); await b.tick(100);
+    // 归零：在 1660 mV 重新取
+    const okZero = await b.wait(panel.zero());
+    c('归零：回复里马上是“未归零”，显示为归零中', okZero && !panel.tip.zeroed && tipView(panel.tip, panel.live).state === '归零中');
+    await b.tick(600); t = panel.tip;
+    c('约 0.3 s 后面板自己读到新基线 1660 mV', t.zeroed && near(t.baselineMv, 1660, 2) && !panel.live.down, JSON.stringify([t.zeroed, t.baselineMv]));
+    // 落笔即左键 + 落笔振动
+    const m0 = (await b.read()).sim.motor_starts;
+    const okClick = await b.wait(panel.setMode(1, true)); await b.tick(50);
+    press(b, 1760); await b.tick(100);
+    let s = (await b.read()).sim;
+    c('“落笔即左键”+ 落笔振动：落笔按下左键，马达轻点一下', okClick && panel.tip.haptic && panel.tip.mode === 1 && b.mouse.b === 1 && s.motor_starts === m0 + 1, `左键 ${b.mouse.b}，马达 ${s.motor_starts - m0} 下`);
+    press(b, 1660); await b.tick(100);
+    c('抬笔松开左键', b.mouse.b === 0 && !panel.live.down);
+    // 保存
+    const okSave = await b.wait(panel.save());
+    c('保存：NVS 写入 8 字节，“未保存”标记消失', okSave && (await b.read()).sim.nvs_tip === 8 && !panel.unsaved);
+    b.cmd('f nvs_fail 1');
+    const okSave2 = await b.wait(panel.save());
+    c('NVS 写失败：面板报中文原因，状态照常更新', okSave2 === false && panel.error.includes('NVS') && panel.tip.mode === 1, panel.error);
+    b.cmd('f nvs_fail 0');
+    press(b, 60); await b.tick(1300);
+    c('读数打到底：饱和标志醒目', panel.tip.saturated && tipView(panel.tip, panel.live).flags.some((f) => f.text.startsWith('饱和') && f.cls === 'bad'));
+    press(b, 1660); await b.tick(200);
+    await b.wait(panel.setMode(0, false)); await b.tick(50);
+    c('切回“关”：霍尔断电，左键松开', !panel.tip.powered && (await b.read()).sim.tip_on === 0 && b.mouse.b === 0);
+    await b.wait(tel.close());
+    panel.stop(); const n4 = reads(); await b.tick(6000);
+    c('面板停止后不再发帧', reads() === n4 && panel.phase === 'off');
+    c('整个过程没有发 HELLO/CLAIM', hellos(b) === 0 && h.link.owner === 'POINTER');
   } },
   { id: 'F1', title: '随机压力 60 s', run: async (b, c) => {
     await b.boot();

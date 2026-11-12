@@ -163,10 +163,46 @@
         <div class="row"><button id="penLedApply" class="primary" type="button">应用</button></div>
         <p class="state" id="penLedNow" role="status"><i class="swatch" id="penSwatch"></i><span id="penLedText">—</span></p>
         <p class="err" id="penErr" role="alert" hidden></p>
+
+        <h3 class="sub">书写 / 笔尖压感</h3>
+        <p class="hint first" id="tipNote" role="status" hidden></p>
+        <div class="row" id="tipRetryRow" hidden><button id="tipRetry" type="button">重新检测笔尖压感</button></div>
+        <div id="tipBody" hidden>
+          <div class="tiphead"><b id="tipState">—</b><span class="mono" id="tipPressure">0 / 1023</span></div>
+          <div class="meter tip" title="压力条。两条竖线是抬笔、落笔阈值"><i id="tipBar"></i><b id="tipUpMark"></b><b id="tipDownMark"></b></div>
+          <dl class="kv">
+            <dt>读数</dt><dd id="tipRaw" class="mono">—</dd>
+            <dt>基线</dt><dd id="tipBase" class="mono">—</dd>
+            <dt>偏移</dt><dd id="tipOffset" class="mono">—</dd>
+            <dt>噪声</dt><dd id="tipNoise" class="mono">—</dd>
+          </dl>
+          <div class="chips" id="tipFlags"></div>
+          <label class="field">模式<select id="tipMode"></select></label>
+          <div class="toggles"><label><input type="checkbox" id="tipHaptic">落笔振动</label></div>
+          <div class="tipnums">
+            <label>落笔阈值<input id="tipDown" type="number" min="2" max="1023" step="1"></label>
+            <label>抬笔阈值<input id="tipUp" type="number" min="1" max="1022" step="1"></label>
+            <label>量程 mV<input id="tipScale" type="number" min="20" max="1500" step="1"></label>
+          </div>
+          <p class="hint">阈值是压力值：1 ≤ 抬笔 &lt; 落笔 ≤ 1023。量程 20–1500 mV，是压力满格对应的电压偏移。</p>
+          <p class="err" id="tipFormErr" role="alert" hidden></p>
+          <div class="row">
+            <button id="tipApply" type="button">应用阈值</button>
+            <button id="tipZero" type="button">归零</button>
+            <button id="tipSave" class="primary" type="button">保存到笔</button>
+            <span class="dirty" id="tipDirty" hidden>未保存</span>
+          </div>
+          <p class="err" id="tipErr" role="alert" hidden></p>
+          <div class="inkhead"><span>笔迹预览 · 实验性，未经实物验证</span><button id="tipInkClear" type="button">清除</button></div>
+          <canvas id="tipInk" width="288" height="140"></canvas>
+          <p class="hint" id="tipInkHint"></p>
+        </div>
         <div class="simbox" id="penSimBox" hidden>
           <span>仅虚拟笔</span>
           <label><input type="checkbox" id="penSimUsb" checked>插着 USB</label>
           <label><input type="checkbox" id="penSimLow">电池低（3.25 V）</label>
+          <label><input type="checkbox" id="tipSimSat">霍尔饱和</label>
+          <label><input type="checkbox" id="tipSimFail">压感驱动异常</label>
         </div>
       </div>
     </div>

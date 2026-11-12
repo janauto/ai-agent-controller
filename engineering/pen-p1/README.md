@@ -8,7 +8,7 @@
 | 项目 | 结果 | 证据 |
 |---|---|---|
 | 四个档位编译 | 全部成功，0 警告 | [reports/builds.json](reports/builds.json)、[reports/build-logs/](reports/build-logs/) |
-| 电脑端测试 | HOSTCOUNT 通过 | [reports/host-tests.json](reports/host-tests.json) |
+| 电脑端测试 | 34/34 通过（其中全链路模拟 256/256 项检查） | [reports/host-tests.json](reports/host-tests.json) |
 | 引脚与原理图网表（加压感后） | 25 个引脚一致，外围接法 14 条一致 | `tools/check_board_vs_netlist.py` |
 | 烧录、上电、任何电气或手感表现 | **没做** | 见[已知未验证项](#已知未验证项) |
 

@@ -1,0 +1,40 @@
+{
+ "pours": [
+  {
+   "layer": 1,
+   "net": "GND",
+   "name": "GND_TOP",
+   "region": true
+  },
+  {
+   "layer": 2,
+   "net": "GND",
+   "name": "GND_BOTTOM",
+   "region": true
+  },
+  {
+   "layer": 15,
+   "net": "GND",
+   "name": "GND_INNER1",
+   "region": true
+  },
+  {
+   "layer": 16,
+   "net": "GND",
+   "name": "GND_INNER2",
+   "region": true
+  }
+ ],
+ "lines": 1411,
+ "byLayer": {
+  "1": 465,
+  "2": 597,
+  "16": 349
+ },
+ "vias": 177,
+ "ratlines": {
+  "items": [],
+  "hasMore": false,
+  "total": 0
+ }
+}

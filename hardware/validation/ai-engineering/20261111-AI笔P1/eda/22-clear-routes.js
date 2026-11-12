@@ -1,0 +1,11 @@
+const doc = await eda.dmt_SelectControl.getCurrentDocumentInfo();
+if (!doc || doc.uuid !== '01508f7752c7066b') throw new Error('wrong doc');
+const J = o => JSON.parse(JSON.stringify(o));
+const keep = new Set(['RF_IN', 'ANT_FEED']);
+const lines = (await eda.pcb_PrimitiveLine.getAll()).map(J).filter(l => !keep.has(l.net));
+for (let i = 0; i < lines.length; i += 300) await eda.pcb_PrimitiveLine.delete(lines.slice(i, i + 300).map(l => l.primitiveId));
+const vias = (await eda.pcb_PrimitiveVia.getAll()).map(J).filter(v => v.diameter < 23);
+if (vias.length) await eda.pcb_PrimitiveVia.delete(vias.map(v => v.primitiveId));
+const pours = await eda.pcb_PrimitivePour.getAll();
+if (pours.length) await eda.pcb_PrimitivePour.delete(pours.map(o => o.getState_PrimitiveId()));
+return {removedLines: lines.length, removedVias: vias.length, removedPours: pours.length, left: {lines: (await eda.pcb_PrimitiveLine.getAll()).length, vias: (await eda.pcb_PrimitiveVia.getAll()).length}, saved: await eda.pcb_Document.save()};

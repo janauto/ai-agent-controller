@@ -1,0 +1,1 @@
+{"ok": true, "before": [[1, "Top Layer", "SIGNAL", 1], [2, "Bottom Layer", "SIGNAL", 1], [15, "Inner1", "SIGNAL", 0], [16, "Inner2", "SIGNAL", 0], [17, "Inner3", "SIGNAL", 0]], "after": [[1, "Top Layer", "SIGNAL", 1], [2, "Bottom Layer", "SIGNAL", 1], [15, "Inner1", "SIGNAL", 1], [16, "Inner2", "SIGNAL", 1], [17, "Inner3", "SIGNAL", 0]], "saved": true}

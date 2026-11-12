@@ -30,25 +30,25 @@
       "name": "反例：网表改名应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-t5ido_ni/bad-rename.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  AMP_EN: GPIO47 网表是 AMP_EN_X，board.json 写 AMP_EN\n  U7.CTRL 应接 AMP_EN，网表是 AMP_EN_X（NS4168 关断/声道选择由 AMP_EN 直驱）\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-0xbs4x2o/bad-rename.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  AMP_EN: GPIO47 网表是 AMP_EN_X，board.json 写 AMP_EN\n  U7.CTRL 应接 AMP_EN，网表是 AMP_EN_X（NS4168 关断/声道选择由 AMP_EN 直驱）\n"
     },
     {
       "name": "反例：网表多接一根线应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-t5ido_ni/bad-extra.json\nU1 ESP32-S3-PICO-1-N8R8：26 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  GPIO4 在网表里接了 NEW_SIGNAL，board.json 没登记\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-0xbs4x2o/bad-extra.json\nU1 ESP32-S3-PICO-1-N8R8：26 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  GPIO4 在网表里接了 NEW_SIGNAL，board.json 没登记\n"
     },
     {
       "name": "反例：GPIO15/16 两根线接反应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-t5ido_ni/bad-swap.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  KEY_R: GPIO15 网表是 IMU_INT，board.json 写 KEY_R\n  IMU_INT: GPIO16 网表是 KEY_R，board.json 写 IMU_INT\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-0xbs4x2o/bad-swap.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  KEY_R: GPIO15 网表是 IMU_INT，board.json 写 KEY_R\n  IMU_INT: GPIO16 网表是 KEY_R，board.json 写 IMU_INT\n"
     },
     {
       "name": "反例：麦克风 LR 脚改接 3V3 应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-t5ido_ni/bad-mic.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  U6.LR 应接 GND，网表是 3V3（ICS-43434 输出左槽）\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-0xbs4x2o/bad-mic.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  U6.LR 应接 GND，网表是 3V3（ICS-43434 输出左槽）\n"
     },
     {
       "name": "待核对引脚不算通过（旧网表 + netlist_pending → 退出码 3）",
@@ -66,7 +66,7 @@
       "name": "反例：PRESS_ADC 与 HALL_PWR 接反应失败",
       "status": "PASS",
       "exit": 1,
-      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-t5ido_ni/bad-hall.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  PRESS_ADC: GPIO1 网表是 HALL_PWR，board.json 写 PRESS_ADC\n  HALL_PWR: GPIO41 网表是 PRESS_ADC，board.json 写 HALL_PWR\n"
+      "log": "网表：/var/folders/bw/xbf2cw9s1bz8_nc3h2wlz6yc0000gn/T/pen-host-0xbs4x2o/bad-hall.json\nU1 ESP32-S3-PICO-1-N8R8：25 个 GPIO 有网络，board.json 登记 25 个；外围接法核对 14 条\nFAIL\n  PRESS_ADC: GPIO1 网表是 HALL_PWR，board.json 写 PRESS_ADC\n  HALL_PWR: GPIO41 网表是 PRESS_ADC，board.json 写 HALL_PWR\n"
     },
     {
       "name": "编译 protocol_test",
@@ -204,7 +204,7 @@
       "name": "全链路模拟（固件 × 上位机）",
       "status": "PASS",
       "exit": 0,
-      "log": "✓ A1 USB 描述符（usb_link.c 真实字节）（5/5）\n✓ A2 上电、枚举、校准（5/5）\n✓ A3 不开上位机，当普通鼠标用（5/5）\n✓ A4 调参通道（不接管）（8/8）\n✓ A5 接管 HOST、0x81 位移、交还（9/9）\n✓ A6 轴向向导全流程（错位安装，真实遥测）（4/4）\n✓ A7 租约超时（页面卡 1 s）（3/3）\n✓ A8 上位机 FEEDBACK → 振一下“确认”（6/6）\n✓ A9 进下载模式（2/2）\n✓ A10 放在桌上时跟踪温漂（2/2）\n✓ L01 RELEASE 之后 750 ms：系统鼠标被打断（3/3）\n✓ L02 页面失焦后反复重连（5/5）\n✓ L03 断开再连接：旧监听器还活着（2/2）\n✓ A11 晚几秒才打开串口，还能看到启动日志（5/5）\n✓ A12 录音隐私闸门（8/8）\n✓ L05 IMU 任务先于 imu_init 启动（1/1）\n✓ L06 电脑睡眠时位移累积，唤醒后光标跳（2/2）\n✓ L07 CDC 暂停读取 100 ms（遥测整行性）（1/1）\n✓ L08 session 切换瞬间发配置（重试用了旧 session）（1/1）\n✓ L09 慢速平移被零偏跟踪吃掉（4/4）\n✓ L10 IMU 运行中故障与恢复（2/2）\n✓ L11 BMI270 初始化失败（虚焊）（2/2）\n✓ L12 按住 L 时点接管（2/2）\n✓ L13 HOST 时拔线再插（2/2）\n✓ P1 电量与 VBUS：状态报告和配置通道（9/9）\n✓ P2 试振与设灯（配置通道 0x1B / 0x1C）（11/11）\n✓ P3 状态灯跟随业务状态；录音时不振动（12/12）\n✓ P4 振动连续通电上限（上位机狂发 FEEDBACK）（7/7）\n✓ P5 低电提醒与关机保护（12/12）\n✓ P6 没接电池 / 电量 ADC 异常（5/5）\n✓ P7 上位机 AI 笔面板（pen.js）：探测、轮询、试振、设灯（18/18）\n✓ T1 书写模式默认关：霍尔不供电，不落笔；遥测行兼容现有上位机（6/6）\n✓ T2 模式 1 落笔即左键：边写边出笔画（13/13）\n✓ T3 落笔 / 抬笔回差：压力在门限之间晃不抖动（8/8）\n✓ T4 模式 2 只上报：不动鼠标键，压力走遥测和配置通道（7/7）\n✓ T5 书写模式与控制核心共处：物理 L 键取或、接管期间不发键、先抬笔才算（14/14）\n✓ T6 饱和、没焊霍尔、驱动失败（5/5）\n✓ T6b 笔尖驱动初始化失败（3/3）\n✓ T7 取零点、门限与量程、保存（15/15）\n✓ T8 上电即书写模式（配置来自 NVS），不需要上位机（4/4）\n✓ T8b 开机时笔尖正压着（5/5）\n✓ T9 基线慢漂移与长时间书写（3/3）\n✓ T10 落笔振动反馈（默认关，可开）（5/5）\n✓ F1 随机压力 60 s（5/5）\n\n256/256 项检查通过；固件 /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/ai-pen-hardware-design-e4810e/engineering/pen-p1/firmware；上位机 /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/ai-pen-hardware-design-e4810e/prototype\n"
+      "log": "✓ A1 USB 描述符（usb_link.c 真实字节）（5/5）\n✓ A2 上电、枚举、校准（5/5）\n✓ A3 不开上位机，当普通鼠标用（5/5）\n✓ A4 调参通道（不接管）（8/8）\n✓ A5 接管 HOST、0x81 位移、交还（9/9）\n✓ A6 轴向向导全流程（错位安装，真实遥测）（4/4）\n✓ A7 租约超时（页面卡 1 s）（3/3）\n✓ A8 上位机 FEEDBACK → 振一下“确认”（6/6）\n✓ A9 进下载模式（2/2）\n✓ A10 放在桌上时跟踪温漂（2/2）\n✓ L01 RELEASE 之后 750 ms：系统鼠标被打断（3/3）\n✓ L02 页面失焦后反复重连（5/5）\n✓ L03 断开再连接：旧监听器还活着（2/2）\n✓ A11 晚几秒才打开串口，还能看到启动日志（5/5）\n✓ A12 录音隐私闸门（8/8）\n✓ L05 IMU 任务先于 imu_init 启动（1/1）\n✓ L06 电脑睡眠时位移累积，唤醒后光标跳（2/2）\n✓ L07 CDC 暂停读取 100 ms（遥测整行性）（1/1）\n✓ L08 session 切换瞬间发配置（重试用了旧 session）（1/1）\n✓ L09 慢速平移被零偏跟踪吃掉（4/4）\n✓ L10 IMU 运行中故障与恢复（2/2）\n✓ L11 BMI270 初始化失败（虚焊）（2/2）\n✓ L12 按住 L 时点接管（2/2）\n✓ L13 HOST 时拔线再插（2/2）\n✓ P1 电量与 VBUS：状态报告和配置通道（9/9）\n✓ P2 试振与设灯（配置通道 0x1B / 0x1C）（11/11）\n✓ P3 状态灯跟随业务状态；录音时不振动（12/12）\n✓ P4 振动连续通电上限（上位机狂发 FEEDBACK）（7/7）\n✓ P5 低电提醒与关机保护（12/12）\n✓ P6 没接电池 / 电量 ADC 异常（5/5）\n✓ P7 上位机 AI 笔面板（pen.js）：探测、轮询、试振、设灯（18/18）\n✓ T1 书写模式默认关：霍尔不供电，不落笔；遥测行兼容现有上位机（6/6）\n✓ T2 模式 1 落笔即左键：边写边出笔画（13/13）\n✓ T3 落笔 / 抬笔回差：压力在门限之间晃不抖动（8/8）\n✓ T4 模式 2 只上报：不动鼠标键，压力走遥测和配置通道（7/7）\n✓ T5 书写模式与控制核心共处：物理 L 键取或、接管期间不发键、先抬笔才算（14/14）\n✓ T6 饱和、没焊霍尔、驱动失败（5/5）\n✓ T6b 笔尖驱动初始化失败（3/3）\n✓ T7 取零点、门限与量程、保存（15/15）\n✓ T8 上电即书写模式（配置来自 NVS），不需要上位机（4/4）\n✓ T8b 开机时笔尖正压着（5/5）\n✓ T9 基线慢漂移与长时间书写（3/3）\n✓ T10 落笔振动反馈（默认关，可开）（5/5）\n✓ T11 上位机「书写 / 笔尖压感」面板（tip.js）：探测、模式、归零、阈值、保存、遥测（26/26）\n✓ F1 随机压力 60 s（5/5）\n\n282/282 项检查通过；固件 /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/ai-pen-hardware-design-e4810e/engineering/pen-p1/firmware；上位机 /Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/ai-pen-hardware-design-e4810e/prototype\n"
     }
   ]
 }

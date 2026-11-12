@@ -1,0 +1,32 @@
+  x     顶层 底层 合计 需求  余量
+  18.0   27    9   36    0    36
+  20.0   11    9   20    2    18
+  22.0    8   12   20    7    13
+  24.0    9   17   26    9    17
+  26.0    9   23   32   10    22
+  28.0   12   27   39   25    14
+  30.0   31   20   51   25    26
+  32.0   31   20   51   25    26
+  34.0   31   23   54   25    29
+  36.0   31   15   46   24    22
+  38.0   21   22   43   24    19
+  40.0   31   31   62   24    38
+  42.0   31   22   53   24    29
+  44.0   21   14   35   22    13
+  46.0   12   15   27   20     7  ←紧
+  48.0   12   25   37   18    19
+  50.0   21   24   45   16    29
+  52.0   31   22   53   16    37
+  54.0   31   31   62   16    46
+  56.0   21   31   52   15    37
+  58.0   17   22   39   14    25
+  60.0   17   24   41   16    25
+  62.0   31   24   55   16    39
+
+最紧的截面：
+x=46.0 容量 12+15 需求 20: 3V3 AMP_EN BOOT_N I2C_SCL I2C_SDA I2S_BCLK I2S_WS IMU_INT KEY_R KEY_S LED_R MCU_EN MOTOR_EN SPK_DIN UART_RX UART_TX USB_DM USB_DP VBAT_ADC VBUS_DET
+x=22.0 容量 8+12 需求 7: 3V3 LED_B LED_G LED_R PRESS_ADC UART_RX UART_TX
+x=44.0 容量 21+14 需求 22: 3V3 AMP_EN BOOT_N I2C_SCL I2C_SDA I2S_BCLK I2S_WS IMU_INT KEY_R KEY_S LED_B LED_G LED_R MCU_EN MOTOR_EN SPK_DIN UART_RX UART_TX USB_DM USB_DP VBAT_ADC VBUS_DET
+x=28.0 容量 12+27 需求 25: 3V3 AMP_EN BOOT_N I2C_SCL I2C_SDA I2S_BCLK I2S_WS IMU_INT KEY_L KEY_R KEY_S KEY_V LED_B LED_G LED_R MCU_EN MIC_DOUT MOTOR_EN SPK_DIN UART_RX UART_TX USB_DM USB_DP VBAT_ADC VBUS_DET
+x=24.0 容量 9+17 需求 9: 3V3 AMP_EN BOOT_N LED_B LED_G LED_R MCU_EN UART_RX UART_TX
+x=20.0 容量 11+9 需求 2: HALL_PWR RF_IN

@@ -9,7 +9,7 @@
   maze_router.py route <状态.json> <输出.json> 网络1 网络2 …
 状态.json 由 12-dump-pcb.js 读回。坐标单位：输入 mil，内部 mm。
 """
-import heapq, json, math, sys
+import heapq, json, math, os, sys
 from pathlib import Path
 import numpy as np
 
@@ -21,13 +21,35 @@ MIL = 0.0254
 RES = 0.05                       # 网格 0.05 mm：0.4 mm 脚距的焊盘之间也能留出通道
 X_MIN, X_MAX, Y_MIN, Y_MAX = 7.5, 158.0, -5.6, 5.6
 NX, NY = int(round((X_MAX - X_MIN) / RES)) + 1, int(round((Y_MAX - Y_MIN) / RES)) + 1
-TW = 0.2                         # 新走线宽度
+TW = 0.1524                      # 信号线宽 6 mil（规则下限 5 mil）。原先用 0.2 mm：在 0.05 mm 网格上线距要取到 0.35，
+                                 # 10 mm 宽的板一层只排得下 27 条；改 6 mil 后线距 0.30，多出约六分之一的通道
 CLR_PAD, CLR_TRK = 0.165, 0.12   # 规则是 0.152 / 0.102，各留一点余量
-VIA_D, VIA_H = 0.61, 0.305
+VIA_D, VIA_H = 0.508, 0.3048     # 20/12 mil：嘉立创规则允许的最小过孔是 0.5/0.3，但编辑器按 0.1 mil 截断存储，
+                                 # 写 0.5 mm 会存成 19.6 mil（0.498），低于下限的过孔在连通性检查里不算数。
+                                 # 原先用 0.61 时，主控靠板边那条 1.5 mm 的通道放一个孔就堵死；换小后孔下面还能再过一条线
 EDGE = 0.32                      # 铜到板边
+# 板层。内部层号：0 顶、1 底、2 内层一、3 内层二。四层板时内层一整层做地，不走线；内层二走线。
+NL = int(os.environ.get("PCB_LAYERS", 4))
+PLANE = (2,) if NL == 4 else ()
+ROUTABLE = tuple(L for L in range(NL) if L not in PLANE)
+EDA_LAYER = {1: 0, 2: 1, 15: 2, 16: 3}          # 嘉立创层号 -> 内部层号（15/16 是内层一、二）
+LAYER_NAME = ["顶", "底", "内一", "内二"]
+K_VIA_EXTRA = 0                  # 过孔离障碍再多留几格。补地孔时设成 1：加宽后的电源线不在网格间距的整数倍上，少这一格会差 0.01 mm
+FANOUT_NOVIA = 0.85              # 主控尾侧扇出短线前方的禁孔带长度
 GX = X_MIN + np.arange(NX) * RES
 GY = Y_MIN + np.arange(NY) * RES
 XX, YY = np.meshgrid(GX, GY)
+
+
+def slots():
+    """封装里不属于任何焊盘的孔（麦克风声孔、拨动开关的两个定位柱孔）。位置和半径来自嘉立创回读的包围盒。
+    状态回读里只有焊盘，没有这些孔，布线器第一次就把线从孔上穿了过去，DRC 报“槽孔到导线”。"""
+    u6, sw5 = LAY.P["U6"], LAY.P["SW5"]
+    assert u6[3] == 180 and sw5[3] == 0, "U6/SW5 转了方向，孔位偏移要重新回读"
+    j1 = LAY.P["J1"]
+    assert j1[3] == 90
+    return [(u6[1] - 0.786, u6[2], 0.213), (sw5[1] - 1.5, sw5[2] - 0.55, 0.463), (sw5[1] + 1.5, sw5[2] - 0.55, 0.463),
+            (j1[1] - 1.206, 2.9, 0.313), (j1[1] - 1.206, -2.9, 0.313)]      # USB 座的两个定位柱孔（Φ0.63）
 
 
 def ix(x): return int(round((x - X_MIN) / RES))
@@ -36,7 +58,7 @@ def iy(y): return int(round((y - Y_MIN) / RES))
 
 class Board:
     def __init__(self, state):
-        self.block = np.zeros((2, NY, NX), dtype=np.int32)   # 0 空；>0 该网络占用；-1 谁都不能走
+        self.block = np.zeros((NL, NY, NX), dtype=np.int32)   # 0 空；>0 该网络占用；-1 谁都不能走
         self.novia = np.zeros((NY, NX), dtype=bool)
         self.netid, self.names = {}, {}
         self.holes = []                                      # (x, y, 半径)
@@ -44,12 +66,17 @@ class Board:
         hw = np.vectorize(LAY.half_width)(GX)
         inside = (np.abs(YY) <= (hw[None, :] - EDGE - TW / 2)) & (XX >= LAY.X0 + EDGE + TW / 2) & (XX <= LAY.X1 - EDGE - TW / 2)
         inside &= XX >= LAY.ANT_KEEPOUT_X + TW / 2            # 天线净空区
-        for L in (0, 1):
+        for L in range(NL):
             self.block[L][~inside] = -1
         for p in state["pads"]:
             self._pad(p)
+        for sx, sy, sr in slots():                           # 封装自带的非金属化孔：线和过孔都要离开 0.3 mm
+            m = np.hypot(XX - sx, YY - sy) <= sr + 0.32 + TW / 2
+            for L in range(NL):
+                self.block[L][m] = -1
+            self.holes.append((sx, sy, sr))
         for l in state["lines"]:
-            self.add_line(l["net"], l["layer"] - 1, l["x1"] * MIL, l["y1"] * MIL, l["x2"] * MIL, l["y2"] * MIL, l["w"] * MIL)
+            self.add_line(l["net"], EDA_LAYER[l["layer"]], l["x1"] * MIL, l["y1"] * MIL, l["x2"] * MIL, l["y2"] * MIL, l["w"] * MIL)
         for v in state["vias"]:
             self.add_via(v["net"], v["x"] * MIL, v["y"] * MIL, v["dia"] * MIL, v["hole"] * MIL)
 
@@ -89,7 +116,7 @@ class Board:
             if int(round(p["rot"] or 0)) % 180 == 90:
                 w, h = h, w
             x0, x1, y0, y1 = cx - w / 2, cx + w / 2, cy - h / 2, cy + h / 2
-        layers = (0, 1) if p["layer"] == 12 else (p["layer"] - 1,)
+        layers = tuple(range(NL)) if p["layer"] == 12 else (EDA_LAYER[p["layer"]],)
         n = self.nid(p["net"])
         m = CLR_PAD + TW / 2
         mask = self._rect_mask(x0 - m, x1 + m, y0 - m, y1 + m)
@@ -98,7 +125,7 @@ class Board:
         self.novia |= self._rect_mask(x0 - 0.45, x1 + 0.45, y0 - 0.45, y1 + 0.45)
         if p["hole"]:
             self.holes.append((cx, cy, 0.9))             # 槽孔/声孔：按 0.9 mm 半径避让
-            for L in (0, 1):
+            for L in range(NL):
                 self.block[L][self._rect_mask(cx - 1.0, cx + 1.0, cy - 1.3, cy + 1.3)] = -1 if n < 0 else self.block[L][self._rect_mask(cx - 1.0, cx + 1.0, cy - 1.3, cy + 1.3)]
         if p["net"]:
             self.pads.setdefault(p["net"], []).append((layers, x0, x1, y0, y1, cx, cy, f'{p["d"]}.{p["n"]}'))
@@ -121,7 +148,7 @@ class Board:
     def add_via(self, net, x, y, dia=VIA_D, hole=VIA_H):
         r = dia / 2 + CLR_PAD + TW / 2
         mask = np.hypot(XX - x, YY - y) <= r
-        for L in (0, 1):
+        for L in range(NL):
             self._mark(L, mask, self.nid(net))
         self.holes.append((x, y, hole / 2))
         self.novia |= np.hypot(XX - x, YY - y) <= dia + 0.2
@@ -133,12 +160,12 @@ class Board:
             return cache[key]
         ok = not self.novia[j, i]
         if ok:
-            k = int(math.ceil((VIA_D / 2 - TW / 2 + 0.02) / RES))
+            k = int(math.ceil((VIA_D / 2 - TW / 2 + 0.02) / RES)) + K_VIA_EXTRA
             a, b_, c, d = i - k, i + k, j - k, j + k
             if a < 0 or c < 0 or b_ >= NX or d >= NY:
                 ok = False
             else:
-                for L in (0, 1):
+                for L in range(NL):
                     sub = self.block[L][c:d + 1, a:b_ + 1]
                     if np.any((sub != 0) & (sub != n)):
                         ok = False; break
@@ -200,14 +227,16 @@ def astar(bd, n, starts, target_cells, bbox):
             if ng < g.get(nxt, 1 << 60):
                 g[nxt] = ng; came[nxt] = cur
                 heapq.heappush(openq, (ng + h(nj, ni), ng, nxt, (dj, di)))
-        o = 1 - L
-        vo = blk[o][j, i]
-        if (vo == 0 or vo == n) and bd.via_ok(n, j, i):
-            nxt = (o, j, i)
-            ng = gc + VIA_COST
-            if ng < g.get(nxt, 1 << 60):
-                g[nxt] = ng; came[nxt] = cur
-                heapq.heappush(openq, (ng + h(j, i), ng, nxt, None))
+        for o in ROUTABLE:
+            if o == L:
+                continue
+            vo = blk[o][j, i]
+            if (vo == 0 or vo == n) and bd.via_ok(n, j, i):
+                nxt = (o, j, i)
+                ng = gc + VIA_COST
+                if ng < g.get(nxt, 1 << 60):
+                    g[nxt] = ng; came[nxt] = cur
+                    heapq.heappush(openq, (ng + h(j, i), ng, nxt, None))
     return None, steps
 
 
@@ -309,10 +338,10 @@ def fanout(bd, state):
         line = {"net": p["net"], "layer": 1, "x1": round(px, 3), "y1": round(py, 3), "x2": x2, "y2": y2, "w": TW}
         bd.add_line(p["net"], 0, line["x1"], line["y1"], x2, y2, TW)
         out.setdefault(p["net"], []).append(line)
-    # 朝笔尾一排（13 个相邻引脚）的扇出短线前方 2.3 mm 不许放过孔：0.4 mm 脚距下，一个过孔会挡住左右各一条线。
-    # 让线先在顶层散开，过孔落到更远、能错开的地方。
+    # 朝笔尾一排（13 个相邻引脚）的扇出短线范围内不许放过孔：0.4 mm 脚距下，一个过孔会挡住左右各一条线。
+    # 早先这条禁孔带留了 2.3 mm，一直伸到麦克风跟前，等于把主控尾侧唯一的换层空地封掉了；现在只封到短线末端。
     tip = 3.41 + 0.335
-    bd.novia |= bd._rect_mask(cx + tip, cx + tip + 2.3, cy - 3.2, cy + 3.2)
+    bd.novia |= bd._rect_mask(cx + tip, cx + tip + FANOUT_NOVIA, cy - 3.2, cy + 3.2)
     # USB 座的 12 个信号/电源焊盘（0.5 mm 脚距）同理：先向板内引一小段，前方留禁孔带
     jx = LAY.P["J1"][1]
     for p in state["pads"]:
