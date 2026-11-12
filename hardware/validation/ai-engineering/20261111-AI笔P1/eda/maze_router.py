@@ -309,6 +309,10 @@ def fanout(bd, state):
         line = {"net": p["net"], "layer": 1, "x1": round(px, 3), "y1": round(py, 3), "x2": x2, "y2": y2, "w": TW}
         bd.add_line(p["net"], 0, line["x1"], line["y1"], x2, y2, TW)
         out.setdefault(p["net"], []).append(line)
+    # 朝笔尾一排（13 个相邻引脚）的扇出短线前方 2.3 mm 不许放过孔：0.4 mm 脚距下，一个过孔会挡住左右各一条线。
+    # 让线先在顶层散开，过孔落到更远、能错开的地方。
+    tip = 3.41 + 0.335
+    bd.novia |= bd._rect_mask(cx + tip, cx + tip + 2.3, cy - 3.2, cy + 3.2)
     return out
 
 
@@ -337,7 +341,7 @@ def route_all(state, order, max_rounds=40, log=print):
         i = order.index(failed)
         fails = [h["failed"] for h in history]
         # 两个网络来回互相卡（A 先布 B 不通、B 先布 A 不通）说明是空间不够，换顺序没用
-        if i == 0 or (len(fails) >= 4 and fails[-1] == fails[-3] and fails[-2] == fails[-4] and done <= 2):
+        if i == 0 or (len(fails) >= 4 and fails[-1] == fails[-3] and fails[-2] == fails[-4] and fails[-1] != fails[-2] and len(fails) >= 6 and fails[-5] == fails[-1]):
             return {"ok": False, "order": order, "results": results, "history": history}
         # 提前到最前面过于激进会连环挤占；往前挪约一半的位置
         order.insert(max(0, i - max(1, (i + 1) // 2)), order.pop(i))

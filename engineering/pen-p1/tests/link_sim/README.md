@@ -22,7 +22,7 @@ SIM_VERBOSE=1 node run.mjs L01 L02
 | `glue_link.c` | 把未改动的 `link_app.c` 编进来，以便读它的静态变量 |
 | `stubs/` | ESP-IDF、FreeRTOS、TinyUSB 头文件替身 |
 | `harness.mjs` | 虚拟时钟、WebHID 与 Web Serial 替身、系统鼠标模型、手部动作 |
-| `scenarios.mjs` | 场景。A 开头是主干，L 开头是问题，P 开头是笔的外设，F 是随机压力 |
+| `scenarios.mjs` | 场景。A 开头是主干，L 开头是问题，P 开头是笔的外设，F 是随机压力。P 场景的笔编解码用上位机网页的 `devcfg.js`，P7 接的是网页 AI 笔面板的逻辑 `pen.js` |
 
 场景里写的是应该成立的行为。当前代码失败表示问题重现，修好后这份脚本就是回归门槛；它已经在 `tools/run_host_tests.py` 里。
 

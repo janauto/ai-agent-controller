@@ -7,6 +7,7 @@ import maze_router as M
 state = json.load(open(sys.argv[1])); state = state.get("result", state)
 x0, x1, out, net = float(sys.argv[2]), float(sys.argv[3]), sys.argv[4], sys.argv[5]
 bd = M.Board(M.base_state(state))
+M.fanout(bd, state)
 routed = []
 for pre in sys.argv[6:]:
     r = M.route_net(bd, pre); routed.append(pre)

@@ -1,10 +1,15 @@
 // 配置通道（USB 报告 3）：帧、16 字节指向参数、请求队列。
 // 与 engineering/e24/firmware/components/aikey_core/devcfg.c、pointer.c 逐字节对应，固件是最终裁判。
+// 0x1A–0x1C 是 AI 笔 P1 新增（engineering/pen-p1/firmware/components/aikey_core/include/devcfg.h），E24 固件不认识。
 import { crc16 } from '../island-poc/protocol.js';
 
-export const OP = { GET: 0x10, SET: 0x11, SAVE: 0x12, CAL: 0x13, TEL: 0x14, DFU: 0x15, DEFAULTS: 0x16, AUDIO: 0x17, MIC_TEST: 0x18, TONE: 0x19 };
-export const OP_NAME = { 0x10: '读参数', 0x11: '写参数', 0x12: '保存', 0x13: '校准', 0x14: '遥测开关', 0x15: '进下载模式', 0x16: '恢复默认', 0x17: '读音频状态', 0x18: '麦克风自检', 0x19: '提示音' };
+export const OP = { GET: 0x10, SET: 0x11, SAVE: 0x12, CAL: 0x13, TEL: 0x14, DFU: 0x15, DEFAULTS: 0x16, AUDIO: 0x17, MIC_TEST: 0x18, TONE: 0x19, PEN: 0x1a, VIB: 0x1b, LED: 0x1c };
+export const OP_NAME = { 0x10: '读参数', 0x11: '写参数', 0x12: '保存', 0x13: '校准', 0x14: '遥测开关', 0x15: '进下载模式', 0x16: '恢复默认', 0x17: '读音频状态', 0x18: '麦克风自检', 0x19: '提示音', 0x1a: '读笔状态', 0x1b: '试振动', 0x1c: '设状态灯' };
 export const RESULT_TEXT = ['成功', '帧格式错误', 'session 不符', '参数超出范围', '保存失败（NVS）', '音频忙（录音、自检或播放中）', '音频不可用'];
+// 笔的操作里 5、6 两个结果码的含义比音频宽，文案同 penctl.py。
+const PEN_RESULT_TEXT = { 5: '忙（录音中，或振动在冷却）', 6: '该功能不可用（初始化失败或本固件不支持）' };
+const isPenOp = (op) => op >= OP.PEN && op <= OP.LED;
+export const resultText = (op, code) => (isPenOp(op) && PEN_RESULT_TEXT[code]) || RESULT_TEXT[code] || String(code);
 export const PTR_STATE = ['未校准', '校准中', '可用'];
 export const DEFAULT_CFG = { sens: 28, accel: 1.8, accelLo: 30, accelHi: 250, deadzone: 0.7, smoothLo: 4, smoothHi: 15, tau: 40, freeze: 70, invertX: false, invertY: false, gravity: true, axisSrc: [0, 1, 2], axisNeg: 0 };
 
@@ -23,8 +28,9 @@ export function parseReply(bytes) {
   if (b.length !== 32 || b[0] !== 1 || !(b[1] & 0x80)) return null;
   const c = crc16(b, 30);
   if (b[30] !== (c & 0xff) || b[31] !== c >> 8) return null;
-  const cfgBytes = b.slice(12, 28), op = b[1] & 0x7f, audio = op >= OP.AUDIO && op <= OP.TONE;
-  return { op, code: b[2], state: b[3], session: get32(b, 4), tx: get32(b, 8), cfgBytes, cfg: audio ? null : decodeCfg(cfgBytes), audio: audio ? decodeAudio(cfgBytes) : null, telemetry: !!(b[28] & 1) };
+  const cfgBytes = b.slice(12, 28), op = b[1] & 0x7f, audio = op >= OP.AUDIO && op <= OP.TONE, pen = isPenOp(op);
+  // 同 penctl.py：笔的操作一律按笔状态解码。结果码是“帧格式错误 / 参数超出范围”时固件这 16 字节放的其实是指向参数，调用方不要用。
+  return { op, code: b[2], state: b[3], session: get32(b, 4), tx: get32(b, 8), cfgBytes, cfg: audio || pen ? null : decodeCfg(cfgBytes), audio: audio ? decodeAudio(cfgBytes) : null, pen: pen ? decodePen(cfgBytes) : null, telemetry: !!(b[28] & 1) };
 }
 
 // 16 字节音频状态，格式见固件 devcfg.h。
@@ -40,6 +46,47 @@ export function decodeAudio(b) {
 export function encodeTone(hz, ms, attenDb) {
   const p = new Uint8Array(16);
   p.set([0x53, 0x50, 0x4b, 0x21, hz & 0xff, hz >> 8, ms & 0xff, ms >> 8, attenDb]); // "SPK!"
+  return p;
+}
+
+// ---------- AI 笔 P1：笔状态、试振动、设状态灯。编号和字节布局与固件 devcfg.h、haptic.h、ledfx.h 及 penctl.py 一致 ----------
+export const VIB_PATTERNS = { click: 1, double: 2, warn: 3, long: 4 };
+export const VIB_PATTERN_TEXT = { 1: '确认（一下）', 2: '连击（两下）', 3: '警告（三下）', 4: '长振' };
+export const VIB_MODES = { default: 0, erm: 1, lra: 2 };
+export const LED_STATES = { off: 0, idle: 1, host: 2, full: 3, charging: 4, calibrating: 5, low: 6, error: 7, micwait: 8, recording: 9 };
+export const LED_STATE_TEXT = { 0: '灭', 1: '待机（蓝色呼吸）', 2: '上位机接管（青色）', 3: '已充满（绿色）', 4: '插着 USB（橙色呼吸）', 5: '校准中（白色闪）', 6: '低电（红色慢闪）', 7: '故障（品红双闪）', 8: '等麦克风（红色快闪）', 9: '录音中（红色常亮）' };
+export const LED_FORCE_TEXT = ['自动', '强制状态', '强制颜色'];
+export const LED_HOLD_MAX_MS = 60000;
+
+// 16 字节笔状态（回复帧 [12..27]）。
+export function decodePen(b) {
+  const f = b[3], h = b[8];
+  return {
+    mv: b[0] | (b[1] << 8), percent: b[2], valid: !!(f & 1), vbus: !!(f & 2), low: !!(f & 4), cutoff: !!(f & 8), adcCalibrated: !!(f & 16), absent: !!(f & 32),
+    pinMv: b[4] | (b[5] << 8), spreadMv: b[6] | (b[7] << 8),
+    vibActive: !!(h & 1), vibCooldown: !!(h & 2), vibLra: !!(h & 4), vibLimitFired: !!(h & 8), vibOk: !!(h & 16),
+    ledState: b[9], ledForce: b[10], vibLevel: b[11], rgb: [b[12], b[13], b[14]],
+  };
+}
+const int = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
+// "VIB!" + 样式 1..4 + 强度 1..100 + 驱动 0 默认 / 1 ERM / 2 LRA，其余为零。越界直接抛错，不发给设备。
+export function encodeVib(pattern, strength, mode = 0) {
+  if (!int(pattern, 1, 4)) throw new Error('样式只能是 确认 / 连击 / 警告 / 长振');
+  if (!int(strength, 1, 100)) throw new Error('强度需在 1–100');
+  if (!int(mode, 0, 2)) throw new Error('驱动方式只能是 默认 / 转子马达 / 线性马达');
+  const p = new Uint8Array(16);
+  p.set([0x56, 0x49, 0x42, 0x21, pattern, strength, mode]); // "VIB!"
+  return p;
+}
+// mode：0 自动（其余字段全零）/ 1 强制状态（只带状态号）/ 2 强制颜色（只带 RGB）。holdMs = 0 表示一直保持。
+export function encodeLed(mode, state = 0, rgb = [0, 0, 0], holdMs = 0) {
+  if (!int(mode, 0, 2)) throw new Error('方式只能是 自动 / 指定状态 / 自选颜色');
+  if (!int(holdMs, 0, LED_HOLD_MAX_MS)) throw new Error(`保持时间需在 0–${LED_HOLD_MAX_MS} ms`);
+  if (mode === 1 && !(state in LED_STATE_TEXT)) throw new Error('没有这个灯效状态');
+  if (rgb.length !== 3 || rgb.some((v) => !int(v, 0, 255))) throw new Error('颜色分量需在 0–255');
+  const p = new Uint8Array(16);
+  if (mode === 0) return p;
+  p.set([mode, mode === 1 ? state : 0, ...(mode === 2 ? rgb : [0, 0, 0]), holdMs & 0xff, holdMs >> 8]);
   return p;
 }
 
@@ -95,13 +142,13 @@ export class ConfigClient {
     const w = this.waiting;
     if (w && r.op === w.op && r.tx === w.tx) { this.waiting = null; clearTimeout(w.timer); w.resolve(r); }
   }
-  once(op, payload, sessionOverride) {
+  once(op, payload, sessionOverride, timeoutMs = this.timeoutMs) {
     const session = sessionOverride ?? this.getSession();
     if (session === null || session === undefined) return Promise.reject(new Error('还没收到设备状态，请稍等'));
     this.tx = (this.tx + 1) >>> 0;
     const tx = this.tx;
     return new Promise((resolve, reject) => {
-      const timer = setTimeout(() => { this.waiting = null; reject(new Error(`${OP_NAME[op] ?? op}：${this.timeoutMs} ms 内没有回复`)); }, this.timeoutMs);
+      const timer = setTimeout(() => { this.waiting = null; reject(Object.assign(new Error(`${OP_NAME[op] ?? op}：${timeoutMs} ms 内没有回复`), { timeout: true })); }, timeoutMs);
       this.waiting = { op, tx, timer, resolve };
       Promise.resolve(this.send(buildFrame(op, session, tx, payload))).then((sent) => {
         if (sent === false && this.waiting?.tx === tx) { clearTimeout(timer); this.waiting = null; reject(new Error('发送失败，请检查连接')); }
@@ -109,13 +156,14 @@ export class ConfigClient {
     });
   }
   // USB 重连后 session 会换：用最新状态里的 session 重发一次。
-  request(op, payload) {
+  // timeoutMs：只给“探测对端认不认识这个操作”用的短超时；不认识的固件不回复，队列最多被占这么久。
+  request(op, payload, { timeoutMs } = {}) {
     const run = async () => {
       const sent = this.getSession();
-      let r = await this.once(op, payload);
+      let r = await this.once(op, payload, undefined, timeoutMs);
       // 回复里带设备当前 session；状态报告最多晚 100 ms，不能等它
-      if (r.code === 2) r = await this.once(op, payload, r.session !== sent ? r.session : undefined);
-      if (r.code) throw new Error(`${OP_NAME[op] ?? op}失败：${RESULT_TEXT[r.code] ?? r.code}`);
+      if (r.code === 2) r = await this.once(op, payload, r.session !== sent ? r.session : undefined, timeoutMs);
+      if (r.code) throw Object.assign(new Error(`${OP_NAME[op] ?? op}失败：${resultText(op, r.code)}`), { code: r.code, reply: r });
       return r;
     };
     const p = this.tail.then(run, run);
@@ -134,6 +182,10 @@ export class ConfigClient {
   audio() { return this.request(OP.AUDIO); }
   micTest() { return this.request(OP.MIC_TEST); }
   tone(hz, ms, attenDb) { return this.request(OP.TONE, encodeTone(hz, ms, attenDb)); }
+  // AI 笔 P1。参数不合法时和 set() 一样返回被拒绝的 Promise，不占队列。
+  pen(opts) { return this.request(OP.PEN, undefined, opts); }
+  vib(pattern, strength, mode = 0) { try { return this.request(OP.VIB, encodeVib(pattern, strength, mode)); } catch (err) { return Promise.reject(err); } }
+  led(mode, state, rgb, holdMs) { try { return this.request(OP.LED, encodeLed(mode, state, rgb, holdMs)); } catch (err) { return Promise.reject(err); } }
   // 滑块拖动：只保留最新一份，发完一帧再发下一帧，不排长队。
   setLive(c, done) {
     this.live = { c, done };

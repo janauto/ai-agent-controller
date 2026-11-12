@@ -8,15 +8,16 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand"><b>AI KEY</b><span>实机上位机 · E24</span></div>
+  <div class="brand"><b>AI KEY</b><span>实机上位机 · E24 / AI 笔 P1</span></div>
   <div class="links">
     <button id="connHid" class="primary" type="button">连接手柄</button>
     <button id="connTel" type="button">连接遥测串口</button>
     <button id="useSim" type="button">虚拟手柄</button>
+    <button id="useSimPen" type="button">虚拟 AI 笔</button>
     <a id="toIsland" class="ghost" href="AI键盘-灵动岛POC演示.html">灵动岛演示 →</a>
   </div>
 </header>
-<p class="banner" id="banner">插上 AI KEY 后点「连接手柄」。普通鼠标模式下也能调参，系统光标不受影响。</p>
+<p class="banner" id="banner">插上 AI KEY 或 AI 笔后点「连接手柄」。普通鼠标模式下也能调参，系统光标不受影响。</p>
 
 <main class="grid">
   <section class="card benchcard" aria-labelledby="benchTitle">
@@ -123,6 +124,50 @@
         <button id="save" class="primary" type="button" disabled>保存到手柄</button>
         <button id="reload" type="button" disabled>重读</button>
         <button id="defaults" type="button" disabled>恢复默认</button>
+      </div>
+    </div>
+    <div class="card" id="penCard">
+      <div class="head"><h2>AI 笔</h2><span class="simtag" id="penSim" hidden>模拟数据</span><span class="readout mono" id="penRead"></span></div>
+      <p class="hint first" id="penNote" role="status">连接设备后自动检测。</p>
+      <div class="row" id="penRetryRow" hidden><button id="penRetry" type="button">重新检测</button></div>
+      <div id="penBody" hidden>
+        <h3 class="sub first">电量</h3>
+        <dl class="kv">
+          <dt>电压</dt><dd id="penVolt" class="mono">—</dd>
+          <dt>电量</dt><dd id="penPct" class="mono">—</dd>
+          <dt>USB</dt><dd id="penUsb">—</dd>
+        </dl>
+        <div class="meter pen"><i id="penBar"></i></div>
+        <p class="err" id="penWarn" role="status" hidden></p>
+        <p class="hint" id="penAdc" hidden></p>
+
+        <h3 class="sub">振动</h3>
+        <div class="pills" id="penVibs"></div>
+        <div class="sl"><label for="penStrength">强度 %</label><output id="penStrengthOut">100</output><input id="penStrength" type="range" min="1" max="100" step="1" value="100"></div>
+        <label class="field">驱动方式<select id="penMode">
+          <option value="0">默认（按板级配置）</option>
+          <option value="1">转子马达（ERM 直流）</option>
+          <option value="2">线性马达（LRA 方波）</option>
+        </select></label>
+        <p class="state" id="penVibState" role="status">—</p>
+
+        <h3 class="sub">状态灯</h3>
+        <label class="field">方式<select id="penLedMode">
+          <option value="0">自动（跟随设备状态）</option>
+          <option value="1">指定状态</option>
+          <option value="2">自选颜色</option>
+        </select></label>
+        <label class="field" id="penLedStateBox" hidden>状态<select id="penLedState"></select></label>
+        <label class="field" id="penLedColorBox" hidden>颜色<input id="penLedColor" type="color" value="#ff8000"></label>
+        <label class="field" id="penLedHoldBox" hidden>保持秒数<input id="penLedHold" type="number" min="0" max="60" step="0.5" value="0"><span class="hint inline">0 = 一直保持</span></label>
+        <div class="row"><button id="penLedApply" class="primary" type="button">应用</button></div>
+        <p class="state" id="penLedNow" role="status"><i class="swatch" id="penSwatch"></i><span id="penLedText">—</span></p>
+        <p class="err" id="penErr" role="alert" hidden></p>
+        <div class="simbox" id="penSimBox" hidden>
+          <span>仅虚拟笔</span>
+          <label><input type="checkbox" id="penSimUsb" checked>插着 USB</label>
+          <label><input type="checkbox" id="penSimLow">电池低（3.25 V）</label>
+        </div>
       </div>
     </div>
   </section>

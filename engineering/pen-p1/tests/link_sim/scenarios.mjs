@@ -2,7 +2,8 @@
 import { load } from './harness.mjs';
 
 const { HidLink } = await load('island-poc/devices.js');
-const { ConfigClient, DEFAULT_CFG } = await load('aikey-host/devcfg.js');
+const { ConfigClient, DEFAULT_CFG, OP, encodeVib, encodeLed } = await load('aikey-host/devcfg.js');
+const { PenPanel } = await load('aikey-host/pen.js');
 const { Telemetry } = await load('aikey-host/telemetry.js');
 const { runWizard } = await load('aikey-host/wizard.js');
 const { CMD } = await load('island-poc/protocol.js');
@@ -30,15 +31,14 @@ const hellos = (b, from = 0) => b.outLog.filter((o) => o.id === 2 && o.cmd === C
 const yawRight = (dps) => [0, 0, -dps];   // 平放时绕设备 Z 负向 = 向右转
 const near = (v, want, tol) => Math.abs(v - want) <= tol;
 
-// AI 笔 P1 新增的配置操作（固件 devcfg.h 的 0x1A–0x1C）。上位机网页还没有对应界面，这里用它通用的 request() 发帧。
-const PEN_OP = { STATUS: 0x1a, VIB: 0x1b, LED: 0x1c };
+// AI 笔 P1 新增的配置操作（固件 devcfg.h 的 0x1A–0x1C）。编解码用上位机网页自己的 devcfg.js（encodeVib / encodeLed / 回复里的 r.pen），
+// 所以下面 P 开头的场景同时在核对网页这部分代码和真实固件对不对得上；P7 再把网页面板的逻辑（pen.js）整个接上来。
+const PEN_OP = { STATUS: OP.PEN, VIB: OP.VIB, LED: OP.LED };
 const LED = { OFF: 0, IDLE: 1, HOST: 2, FULL: 3, CHARGING: 4, CALIBRATING: 5, LOW: 6, ERROR: 7, MIC_WAIT: 8, RECORDING: 9 };
-const penStatus = (r) => { const b = r.cfgBytes; return {
-  mv: b[0] | (b[1] << 8), percent: b[2], valid: !!(b[3] & 1), vbus: !!(b[3] & 2), low: !!(b[3] & 4), cutoff: !!(b[3] & 8), absent: !!(b[3] & 32),
-  pinMv: b[4] | (b[5] << 8), spread: b[6] | (b[7] << 8), vibActive: !!(b[8] & 1), vibCooldown: !!(b[8] & 2), vibLra: !!(b[8] & 4), vibLimit: !!(b[8] & 8), vibOk: !!(b[8] & 16),
-  ledState: b[9], ledForce: b[10], vibLevel: b[11], rgb: [b[12], b[13], b[14]] }; };
-const vibPayload = (pattern, strength, mode = 0) => { const p = new Uint8Array(16); p.set([0x56, 0x49, 0x42, 0x21, pattern, strength, mode]); return p; }; // "VIB!"
-const ledPayload = (mode, state, rgb = [0, 0, 0], ms = 0) => { const p = new Uint8Array(16); p.set([mode, state, ...rgb, ms & 0xff, ms >> 8]); return p; };
+const penStatus = (r) => ({ ...r.pen, spread: r.pen.spreadMv });
+const vibPayload = encodeVib, ledPayload = encodeLed;
+// 上位机编码器不肯编的非法负载：直接拼字节，看固件拒不拒
+const rawVib = (pattern, strength, mode = 0) => { const p = new Uint8Array(16); p.set([0x56, 0x49, 0x42, 0x21, pattern, strength, mode]); return p; }; // "VIB!"
 const failText = async (b, promise) => { try { await b.wait(promise); return ''; } catch (e) { return e.message; } };
 
 function parseReportDesc(d) {
@@ -403,7 +403,7 @@ export const scenarios = [
     await b.tick(25);
     c('助推结束后回到设定强度 35%', (await b.read()).sim.motor === 35);
     await b.tick(700);
-    c('非法参数被固件拒绝，中文报错', (await failText(b, h.client.request(PEN_OP.VIB, vibPayload(9, 100)))).includes('参数超出范围'));
+    c('非法参数被固件拒绝，中文报错', (await failText(b, h.client.request(PEN_OP.VIB, rawVib(9, 100)))).includes('参数超出范围'));
     c('口令不对不振', (await failText(b, h.client.request(PEN_OP.VIB, new Uint8Array(16)))).includes('参数超出范围') && (await b.read()).sim.motor === 0);
 
     p = penStatus(await b.wait(h.client.request(PEN_OP.LED, ledPayload(2, 0, [255, 0, 0], 300)))); await b.tick(20);
@@ -515,6 +515,51 @@ export const scenarios = [
     c('状态报告 battery_valid = 0，电压字段为 0（不显示成空电池）', b.status.at(-1).battValid === false && b.status.at(-1).battMv === 0);
     c('其余功能照常：指向已校准，没有故障位', s.dev.calibrated === 1 && s.dev.faults === 0);
     c('没有误触发低电振动', s.sim.motor_starts === 0);
+  } },
+  { id: 'P7', title: '上位机 AI 笔面板（pen.js）：探测、轮询、试振、设灯', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    let hidden = false;
+    const panel = new PenPanel({ client: h.client, isHidden: () => hidden });
+    const reads = () => b.counts[`out3:${OP.PEN}`] ?? 0;
+    const t0 = b.ms; await b.wait(panel.start());
+    c('探测成功：认出 AI 笔，读到电量和 VBUS', panel.phase === 'ready' && panel.pen.valid && panel.pen.vbus && near(panel.pen.mv, 3900, 8) && panel.pen.percent === 66, JSON.stringify([panel.phase, panel.pen]));
+    c('探测往返远小于面板的探测超时（400 ms）', b.ms - t0 <= 20, `${b.ms - t0} ms`);
+    await b.tick(10000);
+    c('之后每 2.5 s 读一次，不多发', reads() === 5, `10 s 内共 ${reads()} 帧（含探测）`);
+    hidden = true; const n0 = reads(); await b.tick(6000);
+    c('页面不可见时不发帧', reads() === n0 && panel.paused, `${reads() - n0} 帧`);
+    hidden = false; panel.wake(); await b.tick(30);
+    c('回到前台立刻续读', reads() === n0 + 1);
+    c('面板自己不发 HELLO/CLAIM，不抢系统鼠标', hellos(b) === 0 && h.link.owner === 'POINTER');
+    const m0 = (await b.read()).sim.motor_starts;
+    const okVib = await b.wait(panel.vib(2, 100, 0));
+    c('面板试振“连击”：固件接受，回显播放中', okVib && panel.pen.vibActive && panel.pen.vibOk && panel.error === '', panel.error);
+    await b.tick(450);
+    let s = (await b.read()).sim;
+    c('马达真的转了两下，共约 100 ms', s.motor_starts === m0 + 2 && near(s.motor_on_ms, 100, 3) && s.motor === 0, `${s.motor_starts - m0} 下，共 ${s.motor_on_ms} ms`);
+    c('播放期间面板读得更勤，已经读回“空闲”', panel.pen.vibActive === false);
+    const okLed = await b.wait(panel.led(2, 0, [0, 0, 255], 500)); await b.tick(30);
+    s = (await b.read()).sim;
+    c('面板设自选颜色：只有蓝色通道亮（亮度上限 40%）', okLed && s.led.join() === '0,0,102' && panel.pen.ledForce === 2, s.led.join(','));
+    await b.tick(700);
+    c('500 ms 到期后面板自己读回“自动”', panel.pen.ledForce === 0 && panel.pen.ledState === LED.CHARGING, JSON.stringify([panel.pen.ledForce, panel.pen.ledState]));
+    await b.wait(panel.led(1, LED.RECORDING)); await b.tick(2600);
+    c('指定状态（不限时）：下一轮轮询读回红灯', panel.pen.ledForce === 1 && panel.pen.ledState === LED.RECORDING && panel.pen.rgb.join() === '102,0,0', JSON.stringify(panel.pen.rgb));
+    await b.wait(panel.led(0)); await b.tick(400);
+    c('回到自动', panel.pen.ledForce === 0 && panel.pen.ledState === LED.CHARGING);
+    c('面板拦下越界参数，不发给设备', (await b.wait(panel.led(1, 99))) === false && panel.error.includes('灯效状态') && (await b.wait(panel.vib(1, 0))) === false && panel.error.includes('强度'));
+    c('轮询期间指向参数通道照常', (await b.wait(h.client.get())).cfg.sens === 28);
+    // 录音（等麦克风）时试振：固件回“忙”，面板显示原因并采用回复里的状态
+    h.link.takeHost(); await b.until(hostIs(h), 200); await b.tick(20);
+    b.key(4); await b.tick(40); h.link.record(true); await b.tick(20);
+    const m1 = (await b.read()).sim.motor_starts;
+    const okBusy = await b.wait(panel.vib(1, 100));
+    c('录音时试振被拒：面板报“忙”，马达不动', okBusy === false && panel.error.includes('忙') && (await b.read()).sim.motor_starts === m1, panel.error);
+    c('“忙”的回复里带着当下的笔状态（灯效已是录音相关）', panel.pen.ledState === LED.MIC_WAIT || panel.pen.ledState === LED.RECORDING, `灯效 ${panel.pen.ledState}`);
+    b.key(0); await b.tick(100); h.link.releaseHost(); await b.tick(100);
+    panel.stop(); const n1 = reads(); await b.tick(6000);
+    c('面板停止后不再发帧', reads() === n1 && panel.phase === 'off');
   } },
   { id: 'F1', title: '随机压力 60 s', run: async (b, c) => {
     await b.boot();

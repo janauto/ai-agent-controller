@@ -7,6 +7,8 @@ import { runWizard, WIZARD_STEPS } from './wizard.js';
 import { SimDevice } from './sim.js';
 import { TESTS, TONE_LIMITS, report } from './bench.js';
 import { openMic } from './miccap.js';
+import { VIB_PATTERN_TEXT, LED_STATE_TEXT, LED_STATES } from './devcfg.js';
+import { PenPanel, NOT_PEN, battView, vibView, ledView, hexToRgb } from './pen.js';
 
 const $ = (s) => document.querySelector(s);
 const FAULTS = [[1, 'IMU 故障'], [2, '音频故障'], [4, '触觉：本固件档暂不可用']];
@@ -19,7 +21,7 @@ const SLIDERS = [
 ];
 const BOOLS = ['invertX', 'invertY', 'gravity'];
 
-let hid = null, sim = null, client = null, cfg = null, saved = null, session = null, last = null, dragging = null;
+let hid = null, sim = null, client = null, cfg = null, saved = null, session = null, last = null, dragging = null, penCtl = null;
 const samples = [];
 
 // ---------- 日志与提示 ----------
@@ -119,12 +121,15 @@ function hooks() {
 function attach(link, name) {
   hid = link; session = null; cfg = null; saved = null; last = null;
   client = new ConfigClient({ send: (b) => hid.sendConfig(b), getSession: () => session, onLog: log });
+  penCtl = new PenPanel({ client, onChange: penPaint, isHidden: () => document.hidden });
+  penPaint();
   setText('#kvLink', name, 'ok');
   $('#connHid').textContent = '断开'; $('#connHid').classList.remove('primary');
   banner('等待设备状态…');
 }
 function disconnected(reason) {
   hid = null; client = null; cfg = null; saved = null; session = null; last = null;
+  const pc = penCtl; penCtl = null; pc?.stop(); penPaint();
   setText('#kvLink', '未连接'); setText('#kvSession', '—'); setText('#kvOwner', '—'); setText('#kvCal', '—');
   $('#faults').replaceChildren(); $('#calHint').hidden = true;
   $('#connHid').textContent = '连接手柄'; $('#connHid').classList.add('primary');
@@ -157,8 +162,12 @@ function status(r) {
   if (first) {
     setText('#kvSession', r.session.toString(16).padStart(8, '0'));
     $('#host').disabled = false;
-    banner(sim ? '虚拟手柄：数据是模拟的，不代表实物。试手板里拖动等于转动手腕，四键可点按。' : '已连接。调参时系统光标照常可用，改动立即生效，点「保存到手柄」才断电不丢。', sim ? 'warn' : '');
-    act(() => client.get()).then((g) => { if (g) { cfg = g.cfg; saved = g.cfg; render(); if ((sim || tel.port) && !g.telemetry) enableTel(); } });
+    banner(sim ? `${sim.pen ? '虚拟 AI 笔' : '虚拟手柄'}：数据是模拟的，不代表实物。试手板里拖动等于转动手腕，四键可点按。` : '已连接。调参时系统光标照常可用，改动立即生效，点「保存到手柄」才断电不丢。', sim ? 'warn' : '');
+    const pc = penCtl;
+    act(() => client.get()).then((g) => {
+      if (g) { cfg = g.cfg; saved = g.cfg; render(); if ((sim || tel.port) && !g.telemetry) enableTel(); }
+      if (pc && pc === penCtl) pc.start(); // 指向参数读完再探测 AI 笔：E24 固件不回 0x1A，不能让它挡在前面
+    });
   }
 }
 async function connectReal(existing) {
@@ -169,7 +178,8 @@ async function connectReal(existing) {
 }
 function stopSim() {
   if (!sim) return;
-  sim.stop(); sim = null; samples.length = 0; $('#useSim').classList.remove('on'); setText('#kvTel', '未连接');
+  sim.stop(); sim.onReport = sim.onLine = null; sim = null; samples.length = 0; setText('#kvTel', '未连接');
+  $('#useSim').classList.remove('on'); $('#useSimPen').classList.remove('on');
   document.querySelectorAll('#keys button').forEach((b) => { b.disabled = true; });
 }
 $('#connHid').onclick = async () => {
@@ -177,19 +187,24 @@ $('#connHid').onclick = async () => {
   if (!HidLink.supported()) { banner('这个浏览器不支持 WebHID。请用桌面版 Chrome 或 Edge，从 http://127.0.0.1 打开。', 'bad'); return; }
   await connectReal();
 };
-$('#useSim').onclick = async () => {
-  if (sim) { stopSim(); disconnected(); return; }
-  if (hid) { const was = hid; disconnected(); await was.close?.(); }
-  sim = new SimDevice();
-  $('#useSim').classList.add('on');
+// 两种虚拟设备：E24 手柄（不认 0x1A–0x1C）和 AI 笔。再点一次同一个按钮是关掉，点另一个是切换。
+async function useSim(pen) {
+  const same = sim && !!sim.pen === pen, was = hid;
+  if (sim) stopSim();
+  if (was) { disconnected(); await was.close?.(); }
+  if (same) return;
+  sim = new SimDevice({ pen });
+  $(pen ? '#useSimPen' : '#useSim').classList.add('on');
   const link = new HidLink({ ...hooks(), transport: sim });
   sim.onReport = (id, b) => (id === 2 ? link.receive(b) : client?.onReply(b));
   sim.onLine = (l) => tel.line(l);
-  attach(link, '虚拟手柄（模拟数据）');
+  attach(link, pen ? '虚拟 AI 笔（模拟数据）' : '虚拟手柄（模拟数据）');
   setText('#kvTel', '虚拟', 'warn');
   sim.start();
   document.querySelectorAll('#keys button').forEach((b) => { b.disabled = false; });
-};
+}
+$('#useSim').onclick = () => useSim(false);
+$('#useSimPen').onclick = () => useSim(true);
 document.querySelectorAll('#keys button').forEach((b) => {
   b.addEventListener('pointerdown', () => sim?.press(b.dataset.k, true));
   b.addEventListener('pointerup', () => sim?.press(b.dataset.k, false));
@@ -220,10 +235,58 @@ const tel = new Telemetry({
 });
 function enableTel() { if (client && session !== null) act(() => client.telemetry(true)); }
 $('#connTel').onclick = async () => {
-  if (sim) { banner('虚拟手柄不需要串口，点「虚拟手柄」关掉后再连。', 'warn'); return; }
+  if (sim) { banner('虚拟设备不需要串口，先把虚拟设备关掉再连。', 'warn'); return; }
   if (tel.port) { if (client) await act(() => client.telemetry(false)); await tel.close(); return; }
   try { await tel.connect(); } catch (err) { if (err.name !== 'NotFoundError') { banner(err.message, 'bad'); log(err.message, 'e'); } }
 };
+
+// ---------- AI 笔 ----------
+// 逻辑在 pen.js（PenPanel）。这里只画界面：以设备回显为准，按钮发完一帧等结果，不连发。
+const penBtns = Object.entries(VIB_PATTERN_TEXT).map(([id, text]) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.textContent = text;
+  b.onclick = () => penCtl?.vib(+id, +$('#penStrength').value, +$('#penMode').value);
+  return b;
+});
+$('#penVibs').append(...penBtns);
+$('#penLedState').append(...Object.entries(LED_STATE_TEXT).map(([id, text]) => Object.assign(document.createElement('option'), { value: id, textContent: text })));
+$('#penLedState').value = String(LED_STATES.recording);
+$('#penStrength').addEventListener('input', (e) => { $('#penStrengthOut').textContent = e.target.value; });
+function penLedFields() {
+  const m = +$('#penLedMode').value;
+  $('#penLedStateBox').hidden = m !== 1; $('#penLedColorBox').hidden = m !== 2; $('#penLedHoldBox').hidden = m === 0;
+}
+$('#penLedMode').addEventListener('change', penLedFields);
+$('#penLedApply').onclick = () => {
+  const m = +$('#penLedMode').value, hold = Math.round(+$('#penLedHold').value * 1000);
+  penCtl?.led(m, m === 1 ? +$('#penLedState').value : 0, m === 2 ? hexToRgb($('#penLedColor').value) : [0, 0, 0], m === 0 ? 0 : hold);
+};
+$('#penRetry').onclick = () => penCtl?.start();
+$('#penSimUsb').addEventListener('change', (e) => { sim?.pen?.setVbus(e.target.checked); penCtl?.refresh(); });
+$('#penSimLow').addEventListener('change', (e) => { sim?.pen?.setBattery(e.target.checked ? 3250 : 3870); penCtl?.refresh(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) penCtl?.wake(); });
+function penPaint() {
+  const c = penCtl, phase = c?.phase ?? 'off', p = c?.pen, ready = phase === 'ready' && !!p;
+  const note = { off: '连接设备后自动检测。', probing: '正在检测是不是 AI 笔…', unsupported: `${NOT_PEN}。其它功能不受影响。`, lost: '读不到笔状态了，已停止轮询。' }[phase] ?? '';
+  $('#penNote').textContent = ready ? '' : note + (c?.reason && phase !== 'probing' ? `（${c.reason}）` : '');
+  $('#penNote').hidden = ready; $('#penBody').hidden = !ready;
+  $('#penRetryRow').hidden = phase !== 'unsupported' && phase !== 'lost';
+  $('#penSim').hidden = !(sim && ready); $('#penSimBox').hidden = !(sim?.pen && ready);
+  $('#penRead').textContent = '';
+  if (!ready) { $('#penSimUsb').checked = true; $('#penSimLow').checked = false; return; }
+  const b = battView(p), v = vibView(p), l = ledView(p);
+  $('#penRead').textContent = p.valid ? `${b.percent} · ${b.volts}` : '电量无效';
+  setText('#penVolt', b.volts); setText('#penPct', b.percent, b.cls); setText('#penUsb', b.usb, p.vbus ? 'ok' : '');
+  $('#penBar').style.width = `${b.bar}%`; $('#penBar').className = b.cls === 'bad' ? 'bad' : '';
+  $('#penWarn').textContent = b.warn; $('#penWarn').hidden = !b.warn;
+  $('#penAdc').textContent = b.note; $('#penAdc').hidden = !b.note;
+  $('#penVibState').textContent = v.text; $('#penVibState').className = 'state ' + v.cls;
+  for (const x of penBtns) x.disabled = c.acting || !p.vibOk;
+  $('#penLedApply').disabled = c.acting;
+  $('#penSwatch').style.background = l.css; $('#penLedText').textContent = l.text;
+  $('#penErr').textContent = c.error; $('#penErr').hidden = !c.error;
+}
+penLedFields(); penPaint();
 
 // ---------- 曲线 ----------
 const chart = $('#chart'), cx = chart.getContext('2d');
@@ -435,4 +498,4 @@ if (Telemetry.supported()) navigator.serial.getPorts().then((ps) => {
   const p = ps.find((x) => { const i = x.getInfo(); return i.usbVendorId === 0xcafe && i.usbProductId === 0x4031; });
   if (p && !tel.port) tel.connect(p).catch((err) => log(err.message, 'e'));
 });
-window.__host = { get hid() { return hid; }, get cfg() { return cfg; }, get sim() { return sim; }, tel, bench };
+window.__host = { get hid() { return hid; }, get cfg() { return cfg; }, get sim() { return sim; }, get pen() { return penCtl; }, tel, bench };
