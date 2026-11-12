@@ -7,7 +7,7 @@
 <style>
   html, body { margin: 0; height: 100%; background: #efeee9; font: 14px/1.5 -apple-system, "PingFang SC", sans-serif; color: #24262a; }
   #stage { display: block; width: 100vw; height: 100vh; }
-  #bar { position: fixed; left: 12px; top: 12px; display: flex; gap: 6px; flex-wrap: wrap; max-width: 70vw; }
+  #bar { position: fixed; left: 12px; top: 12px; display: flex; gap: 6px; flex-wrap: wrap; max-width: 80vw; }
   #bar button { border: 1px solid #c9c6bd; background: #fbfaf7; border-radius: 6px; padding: 5px 10px; cursor: pointer; }
   #bar button:hover { background: #fff; }
   #msg { position: fixed; left: 12px; bottom: 10px; color: #6b6a65; }
@@ -17,8 +17,9 @@
 <body>
 <canvas id="stage"></canvas>
 <div id="bar">
-  <button data-shot="hero">整体</button><button data-shot="top">拇指面</button><button data-shot="side">侧面</button>
-  <button data-shot="xray">透视</button><button data-shot="explode">爆炸</button><button data-shot="tail">笔尾</button><button data-shot="nose">笔尖</button>
+  <button data-shot="hero">整体</button><button data-shot="top">平面</button><button data-shot="side">侧面</button>
+  <button data-shot="xray">透视</button><button data-shot="explode">爆炸</button><button data-shot="tip">笔尖</button>
+  <button data-shot="tipx">笔尖内部</button><button data-shot="tail">笔尾</button><button data-shot="write">写字</button>
 </div>
 <div id="msg">加载中…</div>
 <script type="module">
@@ -38,7 +39,7 @@ renderer.toneMappingExposure = 1.05;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 const scene = new THREE.Scene();
-const BG = { light: 0xefeee9, dark: 0x16171a };
+const BG = { light: 0xefeee9, dark: 0x16171a, paper: 0xf7f6f1 };
 scene.background = new THREE.Color(BG.light);
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
@@ -56,23 +57,29 @@ addEventListener('resize', resize); resize();
 const key = new THREE.DirectionalLight(0xffffff, 2.6);
 key.position.set(-60, 160, 120); key.castShadow = true;
 key.shadow.mapSize.set(2048, 2048);
-Object.assign(key.shadow.camera, { left: -140, right: 140, top: 90, bottom: -90, near: 10, far: 500 });
+Object.assign(key.shadow.camera, { left: -150, right: 150, top: 110, bottom: -110, near: 10, far: 600 });
 key.shadow.radius = 6; key.shadow.bias = -0.0004;
 scene.add(key);
 const fill = new THREE.DirectionalLight(0xdfe8ff, 0.7); fill.position.set(120, 40, -90); scene.add(fill);
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(2000, 2000), new THREE.ShadowMaterial({ opacity: 0.16 }));
-ground.rotation.x = -Math.PI / 2; ground.position.y = -8.2; ground.receiveShadow = true; scene.add(ground);
+ground.rotation.x = -Math.PI / 2; ground.position.y = -7.2; ground.receiveShadow = true; scene.add(ground);
 
-// 模型坐标：X 沿笔身，Z 向上。three 里 Y 向上，所以整体绕 X 转 -90°，并把笔中点移到原点。
-const pen = new THREE.Group(); const spin = new THREE.Group(); spin.add(pen); scene.add(spin);
+// 模型坐标：X 沿笔身，Z 向上。three 里 Y 向上：pen 绕 X 转 -90°；pose 用来摆“握笔写字”的姿势。
+const pose = new THREE.Group(), spin = new THREE.Group(), pen = new THREE.Group();
+pose.add(spin); spin.add(pen); scene.add(pose);
 pen.rotation.x = -Math.PI / 2;
 const meta = await (await fetch('/out/parts.json')).json();
-pen.position.x = -meta.length / 2;
-const SHELL = new Set(['nose', 'tube', 'tailcap']);
+const HALF = meta.length / 2, TIP = -HALF - meta.tip_out;
+pen.position.x = -HALF;
+const SHELL = new Set(['nose', 'tube', 'tailcap', 'keycap_L', 'keycap_R', 'keycap_V', 'keycap_S']);
 const mats = {
-  tube: new THREE.MeshPhysicalMaterial({ color: 0xe6e3dc, roughness: 0.62, metalness: 0.0, clearcoat: 0.15, clearcoatRoughness: 0.6, transparent: true }),
-  nose: new THREE.MeshPhysicalMaterial({ color: 0xf6f3ec, roughness: 0.38, transmission: 0.55, thickness: 2.2, ior: 1.45, transparent: true, emissive: 0xff7a1a, emissiveIntensity: 0.0 }),
-  dark: new THREE.MeshPhysicalMaterial({ color: 0x2a2c30, roughness: 0.48, metalness: 0.05, clearcoat: 0.2, transparent: true }),
+  tube: new THREE.MeshPhysicalMaterial({ color: 0xf0efea, roughness: 0.5, clearcoat: 0.35, clearcoatRoughness: 0.45, transparent: true }),
+  nose: new THREE.MeshPhysicalMaterial({ color: 0xf7f5ee, roughness: 0.32, transmission: 0.5, thickness: 2.0, ior: 1.45, transparent: true }),
+  key: new THREE.MeshPhysicalMaterial({ color: 0xd9d7d0, roughness: 0.45, clearcoat: 0.3, transparent: true }),
+  plastic: new THREE.MeshStandardMaterial({ color: 0x8c8f95, roughness: 0.55 }),
+  refill: new THREE.MeshStandardMaterial({ color: 0x4a4c52, roughness: 0.3, metalness: 0.75 }),
+  magnet: new THREE.MeshStandardMaterial({ color: 0xc4c7cc, roughness: 0.22, metalness: 0.95 }),
+  pad: new THREE.MeshStandardMaterial({ color: 0xe08a4e, roughness: 0.75 }),
   pcb: new THREE.MeshStandardMaterial({ color: 0x1d6b47, roughness: 0.55 }),
   chips: new THREE.MeshStandardMaterial({ color: 0x1b1b1e, roughness: 0.4 }),
   passives: new THREE.MeshStandardMaterial({ color: 0x9a8762, roughness: 0.5 }),
@@ -82,7 +89,7 @@ const mats = {
   motor: new THREE.MeshStandardMaterial({ color: 0xc2a25c, roughness: 0.35, metalness: 0.8 }),
   speaker: new THREE.MeshStandardMaterial({ color: 0x35363a, roughness: 0.5, metalness: 0.3 }),
 };
-const matOf = n => n === 'tube' ? mats.tube : n === 'nose' ? mats.nose : (n === 'tailcap' || n.startsWith('keycap')) ? mats.dark : mats[n];
+const matOf = n => (n === 'tube' || n === 'tailcap') ? mats.tube : n === 'nose' ? mats.nose : n.startsWith('keycap') ? mats.key : (n === 'plunger' || n === 'stop') ? mats.plastic : mats[n];
 const parts = {};
 const loader = new STLLoader();
 for (const p of meta.parts) {
@@ -93,32 +100,67 @@ for (const p of meta.parts) {
   m.castShadow = true; m.receiveShadow = !SHELL.has(p.name);
   m.userData = p; parts[p.name] = m; pen.add(m);
 }
-// 笔尖里的状态灯
-const led = new THREE.PointLight(0xff7a1a, 0, 60, 1.6); led.position.set(14, 0, 1); pen.add(led);
+// 平面上的状态灯小点
+const dotMat = new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0x38c4ff, emissiveIntensity: 0, roughness: 0.4 });
+const dot = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.12, 24), dotMat);
+dot.rotation.x = Math.PI / 2; dot.position.set(meta.led_x, 0, meta.flat_z + 0.02); pen.add(dot);
+const led = new THREE.PointLight(0x38c4ff, 0, 30, 1.8); led.position.set(meta.led_x, 0, meta.flat_z + 2.5); pen.add(led);
 
-const state = { explode: 0, shell: 1, roll: 0, glow: 0, glowColor: 0xff7a1a };
+// 纸面上的笔迹：一条沿路径逐渐长出来的细带
+const strokeMat = new THREE.MeshBasicMaterial({ color: 0x23324d });
+function strokePath(t) {            // t: 0..1，纸面坐标（x 向右，z 向观众）
+  const x = -46 + 92 * t;
+  const z = 9 * Math.sin(t * Math.PI * 7) * (0.55 + 0.45 * Math.sin(t * Math.PI * 2.3)) + 5 * Math.sin(t * Math.PI * 1.1);
+  return new THREE.Vector3(x + 5 * Math.sin(t * Math.PI * 7 + 1.2), 0.03, z);
+}
+let strokeMesh = null;
+function setStroke(t) {
+  if (strokeMesh) { scene.remove(strokeMesh); strokeMesh.geometry.dispose(); strokeMesh = null; }
+  if (t <= 0.004) return;
+  const pts = []; const n = Math.max(8, Math.round(260 * t));
+  for (let i = 0; i <= n; i++) pts.push(strokePath(t * i / n));
+  strokeMesh = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), n * 2, 0.22, 6, false), strokeMat);
+  scene.add(strokeMesh);
+}
+
+const state = { explode: 0, shell: 1, roll: 0, glow: 0, glowColor: 0x38c4ff, write: -1 };
 function apply() {
   for (const m of Object.values(parts)) { const e = m.userData.explode; m.position.set(e[0] * state.explode, e[1] * state.explode, e[2] * state.explode); }
-  mats.tube.opacity = state.shell; mats.dark.opacity = Math.min(1, state.shell + 0.25);
-  mats.tube.depthWrite = state.shell > 0.9; mats.dark.depthWrite = state.shell > 0.6;
-  mats.nose.opacity = 0.55 + 0.45 * state.shell;
+  dot.position.z = meta.flat_z + 0.02; dot.visible = state.explode < 0.02;
+  mats.tube.opacity = state.shell; mats.key.opacity = Math.min(1, state.shell + 0.3);
+  mats.tube.depthWrite = state.shell > 0.9; mats.key.depthWrite = state.shell > 0.6;
+  mats.nose.opacity = 0.42 + 0.58 * state.shell; mats.nose.depthWrite = state.shell > 0.9;
   spin.rotation.x = state.roll;
-  mats.nose.emissive.setHex(state.glowColor); mats.nose.emissiveIntensity = 1.6 * state.glow;
-  led.color.setHex(state.glowColor); led.intensity = 420 * state.glow;
+  dotMat.emissive.setHex(state.glowColor); dotMat.emissiveIntensity = 2.4 * state.glow;
+  led.color.setHex(state.glowColor); led.intensity = 60 * state.glow;
+  if (state.write >= 0) {           // 握笔姿势：笔尖落在笔迹的当前端点上，笔身向右后方抬起
+    const a = THREE.MathUtils.degToRad(52), yaw = THREE.MathUtils.degToRad(-28);
+    const p = strokePath(state.write);
+    pose.rotation.set(0, yaw, a, 'YZX');
+    const tipLocal = new THREE.Vector3(TIP, 0, 0).applyEuler(pose.rotation);
+    pose.position.set(p.x - tipLocal.x, 0.05 - tipLocal.y, p.z - tipLocal.z);
+    ground.position.y = 0; scene.background.setHex(BG.paper); ground.material.opacity = 0.2;
+    setStroke(state.write);
+  } else {
+    pose.rotation.set(0, 0, 0); pose.position.set(0, 0, 0); ground.position.y = -7.2; setStroke(0);
+  }
 }
 const SHOTS = {
-  hero: { pos: [-112, 58, 158], at: [-2, -1, 0], fov: 24 },
-  top: { pos: [0, 262, 14], at: [0, 0, 0], fov: 22, noGround: true },
-  side: { pos: [0, 8, 262], at: [0, 1, 0], fov: 22 },
-  xray: { pos: [-92, 72, 176], at: [-3, -2, 0], fov: 24, shell: 0.16 },
-  explode: { pos: [-128, 104, 252], at: [0, -8, 0], fov: 26, explode: 1 },
+  hero: { pos: [-128, 68, 182], at: [-3, -1, 0], fov: 24 },
+  top: { pos: [-2, 268, 14], at: [-2, 0, 0], fov: 22, noGround: true },
+  side: { pos: [-2, 8, 268], at: [-2, 1, 0], fov: 22 },
+  xray: { pos: [-106, 82, 198], at: [-3, -2, 0], fov: 24, shell: 0.16 },
+  explode: { pos: [-140, 112, 268], at: [-8, -8, 0], fov: 26, explode: 1 },
+  tip: { pos: [-150, 26, 58], at: [-62, 0, 0], fov: 20 },
+  tipx: { pos: [-118, 30, 70], at: [-66, -1, 0], fov: 20, shell: 0.12 },
   tail: { pos: [150, 40, 70], at: [58, 2, 0], fov: 22 },
-  nose: { pos: [-150, 30, 62], at: [-58, 0, 0], fov: 20 },
+  write: { pos: [-16, 150, 250], at: [16, 36, 0], fov: 26, write: 0.62 },
 };
 function setShot(name) {
   const s = SHOTS[name];
   camera.position.set(...s.pos); controls.target.set(...s.at); camera.fov = s.fov; camera.updateProjectionMatrix(); controls.update();
-  state.explode = s.explode || 0; state.shell = s.shell ?? 1; state.roll = s.roll || 0; ground.visible = !s.noGround;
+  state.explode = s.explode || 0; state.shell = s.shell ?? 1; state.roll = s.roll || 0; state.write = s.write ?? -1; ground.visible = !s.noGround;
+  if (state.write < 0) { scene.background.setHex(BG.light); ground.material.opacity = 0.16; }
 }
 function draw() { apply(); renderer.render(scene, camera); }
 window.pen = { state, setShot, draw, SHOTS, scene, BG };
@@ -133,30 +175,31 @@ async function post(name) {
   const res = await fetch('/frame?name=' + encodeURIComponent(name), { method: 'POST', body: blob });
   if (!res.ok) throw new Error('save failed ' + name);
 }
-const pad = n => String(n).padStart(3, '0');
+const pad3 = n => String(n).padStart(3, '0');
+const V3 = a => new THREE.Vector3(...a);
 async function runCapture() {
   document.getElementById('bar').style.display = 'none'; document.getElementById('msg').style.display = 'none';
   const done = [];
-  // 静帧
   for (const name of Object.keys(SHOTS)) { setShot(name); await post(`still/${name}.png`); done.push(name); }
-  setShot('nose'); state.glow = 1; state.glowColor = 0xff7a1a; await post('still/nose-glow.png'); state.glow = 0;
-  scene.background = new THREE.Color(BG.dark); ground.material.opacity = 0.5;
-  setShot('hero'); state.glow = 1; state.glowColor = 0x38c4ff; await post('still/hero-dark.png'); state.glow = 0;
-  scene.background = new THREE.Color(BG.light); ground.material.opacity = 0.16;
+  scene.background.setHex(BG.dark); ground.material.opacity = 0.5;
+  setShot('hero'); scene.background.setHex(BG.dark); ground.material.opacity = 0.5; state.glow = 1; await post('still/hero-dark.png'); state.glow = 0;
+  setShot('hero');
   if (stillsOnly) { document.title = 'capture done'; return; }
-  // 动画 1：整支笔绕轴滚一圈
-  setShot('hero');
-  for (let i = 0; i < 48; i++) { state.roll = i / 48 * Math.PI * 2; await post(`anim/roll/${pad(i)}.png`); }
+  for (let i = 0; i < 48; i++) { state.roll = i / 48 * Math.PI * 2; await post(`anim/roll/${pad3(i)}.png`); }
   state.roll = 0;
-  // 动画 2：外壳渐隐，露出里面
   setShot('hero');
-  for (let i = 0; i < 30; i++) { const t = ease(i / 29); state.shell = 1 - 0.84 * t; camera.position.lerpVectors(new THREE.Vector3(...SHOTS.hero.pos), new THREE.Vector3(...SHOTS.xray.pos), t); controls.update(); await post(`anim/xray/${pad(i)}.png`); }
-  // 动画 3：爆炸展开
-  for (let i = 0; i < 40; i++) { const t = ease(i / 39); state.shell = 0.16 + 0.84 * t; state.explode = t; camera.position.lerpVectors(new THREE.Vector3(...SHOTS.xray.pos), new THREE.Vector3(...SHOTS.explode.pos), t); controls.target.lerpVectors(new THREE.Vector3(...SHOTS.xray.at), new THREE.Vector3(...SHOTS.explode.at), t); camera.fov = 24 + 2 * t; camera.updateProjectionMatrix(); controls.update(); await post(`anim/explode/${pad(i)}.png`); }
-  // 动画 4：笔尖状态灯
-  setShot('nose');
-  const cols = [0xff7a1a, 0x38c4ff, 0x4be08a, 0xff4d5e];
-  for (let i = 0; i < 48; i++) { const k = Math.floor(i / 12); state.glowColor = cols[k]; state.glow = Math.sin((i % 12) / 11 * Math.PI); await post(`anim/glow/${pad(i)}.png`); }
+  for (let i = 0; i < 30; i++) { const t = ease(i / 29); state.shell = 1 - 0.84 * t; camera.position.lerpVectors(V3(SHOTS.hero.pos), V3(SHOTS.xray.pos), t); controls.update(); await post(`anim/xray/${pad3(i)}.png`); }
+  for (let i = 0; i < 40; i++) { const t = ease(i / 39); state.shell = 0.16 + 0.84 * t; state.explode = t; camera.position.lerpVectors(V3(SHOTS.xray.pos), V3(SHOTS.explode.pos), t); controls.target.lerpVectors(V3(SHOTS.xray.at), V3(SHOTS.explode.at), t); camera.fov = 24 + 2 * t; camera.updateProjectionMatrix(); controls.update(); await post(`anim/explode/${pad3(i)}.png`); }
+  // 笔尖内部：外壳渐隐，露出笔芯、滑块、磁铁
+  setShot('tip');
+  for (let i = 0; i < 30; i++) { const t = ease(i / 29); state.shell = 1 - 0.88 * t; camera.position.lerpVectors(V3(SHOTS.tip.pos), V3(SHOTS.tipx.pos), t); controls.target.lerpVectors(V3(SHOTS.tip.at), V3(SHOTS.tipx.at), t); controls.update(); await post(`anim/tip/${pad3(i)}.png`); }
+  // 在纸上写字
+  setShot('write');
+  for (let i = 0; i < 60; i++) { state.write = 0.04 + 0.92 * (i / 59); await post(`anim/write/${pad3(i)}.png`); }
+  // 状态灯
+  setShot('hero'); camera.position.set(-96, 60, 96); controls.target.set(-38, 2, 0); controls.update();
+  const cols = [0x38c4ff, 0x4be08a, 0xff9a2e, 0xff4d5e];
+  for (let i = 0; i < 48; i++) { state.glowColor = cols[Math.floor(i / 12)]; state.glow = Math.sin((i % 12) / 11 * Math.PI); await post(`anim/glow/${pad3(i)}.png`); }
   state.glow = 0;
   await fetch('/frame?name=capture-done.json', { method: 'POST', body: JSON.stringify({ stills: done, when: new Date().toISOString(), size: [W, H] }) });
   document.title = 'capture done';

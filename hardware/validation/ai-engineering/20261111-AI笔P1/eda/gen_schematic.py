@@ -118,13 +118,13 @@ frame(BX, BY, 900, 560, "主控 ESP32-S3-PICO-1（内置晶振 / Flash / PSRAM�
 U1X, U1Y = BX + 330, BY + 320
 part("U1", "C7545129", U1X, U1Y)
 mcu = {
-    1: "RF_IN", 2: "3V3", 3: "3V3", 4: "MCU_EN", 5: "BOOT_N",
+    1: "RF_IN", 2: "3V3", 3: "3V3", 4: "MCU_EN", 5: "BOOT_N", 6: "PRESS_ADC",
     12: "VBUS_DET", 13: "KEY_S", 14: "VBAT_ADC",
     15: "I2S_BCLK", 16: "I2S_WS", 17: "MIC_DOUT", 18: "KEY_L", 19: "KEY_V",
     20: "3V3", 21: "KEY_R", 22: "IMU_INT", 23: "I2C_SDA", 24: "I2C_SCL",
     25: "USB_DM", 26: "USB_DP", 27: "SPK_DIN",
     36: "MOTOR_EN", 37: "AMP_EN",
-    43: "LED_R", 44: "LED_G", 45: "LED_B", 46: "3V3",
+    43: "LED_R", 44: "LED_G", 45: "LED_B", 46: "3V3", 47: "HALL_PWR",
     49: "UART_TX", 50: "UART_RX", 55: "3V3", 56: "3V3", 57: "GND",
 }
 for pin in range(1, 58):
@@ -155,10 +155,11 @@ text(BX + 560, BY + 60, "J5 串口日志焊盘 TX/RX        J6 台架供电 / �
 
 # ───────────────────────── 2 天线 ─────────────────────────
 AX, AY = 1040, 1090
-frame(AX, AY, 520, 230, "2.4G 陶瓷天线 · π 形匹配（默认 0Ω 直通，C20/C21 不焊）")
+frame(AX, AY, 520, 230, "2.4G 陶瓷天线 · 匹配（默认 0Ω 直通，C20 不焊）")
 ty = AY + 150
 ops.append({"op": "wire", "pts": [[AX + 40, ty], [AX + 150, ty]], "net": "RF_IN"})
-part("C20", "C1591", AX + 100, ty - 40, 90, False, note="DNP")
+# C20 改成 0402：天线挪到板底、给笔芯让出笔尖正中的通道后，匹配位只放得下 0402。原来天线侧的 C21 取消。
+part("C20", "C1525", AX + 100, ty - 40, 90, False, note="DNP")
 net("C20", "1", "RF_IN")
 ops.append({"op": "pinwire", "ref": "C20", "pin": "1", "to": [AX + 100, ty], "net": "RF_IN"})
 stub("C20", "2", "GND", 15)
@@ -166,10 +167,6 @@ part("R15", "C21189", AX + 170, ty, 0)
 net("R15", "1", "RF_IN")
 net("R15", "2", "ANT_FEED")
 ops.append({"op": "wire", "pts": [[AX + 190, ty], [AX + 335, ty]], "net": "ANT_FEED"})
-part("C21", "C1591", AX + 250, ty - 40, 90, False, note="DNP")
-net("C21", "1", "ANT_FEED")
-ops.append({"op": "pinwire", "ref": "C21", "pin": "1", "to": [AX + 250, ty], "net": "ANT_FEED"})
-stub("C21", "2", "GND", 15)
 part("ANT1", "C127629", AX + 360, ty, 0)
 net("ANT1", "1", "ANT_FEED")
 nc("ANT1", "2")
@@ -345,6 +342,16 @@ two("R8", "C22962", KX + 470, KY + 150, "LED_K2", "LED_G", length=25)
 two("R9", "C22962", KX + 470, KY + 100, "LED_K3", "LED_B", length=25)
 text(KX + 60, KY + 60, "共阳 RGB，GPIO 拉低点亮；颜色顺序以实物为准，固件可重映射", 9)
 
+# ───────────────────────── 9 笔尖压感 ─────────────────────────
+HX, HY = 2240, 1360
+frame(HX, HY, 700, 250, "笔尖压感：线性霍尔读笔芯后退量（磁铁装在笔芯后的滑块上）")
+part("U8", "C266128", HX + 300, HY + 150)
+stub("U8", 1, "HALL_PWR")
+stub("U8", 2, "PRESS_ADC")
+stub("U8", 3, "GND")
+trunk("HALL_PWR", HX + 480, HY + 190, [("C22", "C1591", "down", "GND")])
+text(HX + 40, HY + 60, "由 GPIO 供电（约 6 mA），不写字时断电", 9)
+
 ops.extend(titles)
 text(100, 1350, "AI 笔 P1 · 智慧呆毛笔形控制器 · 原理图", 22, True)
 text(100, 1328, "ESP32-S3-PICO-1 · 细圆笔 Φ14 · 手焊友好：无 BGA，阻容 0603 · 2026-11-11", 10)
@@ -359,6 +366,7 @@ PINNAME = {
     "U7": {"1": "CTRL", "2": "LRCLK", "3": "BCLK", "4": "SDATA", "5": "VON", "6": "VDD", "7": "GND", "8": "VOP", "9": "EP"},
     "U2": {"1": "SDO", "4": "INT1", "5": "VDDIO", "6": "GNDIO", "7": "GND", "8": "VDD", "12": "CSB", "13": "SCX", "14": "SDX"},
     "LED2": {"4": "A", "1": "K", "2": "K", "3": "K"},
+    "U8": {"1": "VCC", "2": "OUT", "3": "GND"},
     "J1": {"A4B9": "VBUS", "B4A9": "VBUS", "A1B12": "GND", "B1A12": "GND", "A5": "CC1", "B5": "CC2", "A6": "DP1", "B6": "DP2", "A7": "DN1", "B7": "DN2"},
     "U1": {"1": "LNA_IN", "4": "CHIP_PU", "5": "GPIO0", "12": "GPIO7", "13": "GPIO8", "14": "GPIO9", "15": "GPIO10", "19": "GPIO14",
            "21": "XTAL_32K_P", "22": "XTAL_32K_N", "23": "GPIO17", "25": "GPIO19", "26": "GPIO20", "27": "GPIO21",

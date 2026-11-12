@@ -150,10 +150,10 @@
    "y": 1200,
    "rot": 90,
    "bom": false,
-   "lcsc": "C1591",
+   "lcsc": "C1525",
    "dev": {
     "lib": "0819f05c4eef4c71ace90d822a990e87",
-    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+    "uuid": "87bb635d0b2f489a9f60e7cd225beb3c"
    },
    "note": "DNP"
   },
@@ -168,19 +168,6 @@
     "lib": "0819f05c4eef4c71ace90d822a990e87",
     "uuid": "fc38f436091b49a696be03a7955956ed"
    }
-  },
-  {
-   "ref": "C21",
-   "x": 1290,
-   "y": 1200,
-   "rot": 90,
-   "bom": false,
-   "lcsc": "C1591",
-   "dev": {
-    "lib": "0819f05c4eef4c71ace90d822a990e87",
-    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
-   },
-   "note": "DNP"
   },
   {
    "ref": "ANT1",
@@ -769,6 +756,30 @@
     "lib": "0819f05c4eef4c71ace90d822a990e87",
     "uuid": "5838c5089bf2441c9c491337f593e7a2"
    }
+  },
+  {
+   "ref": "U8",
+   "x": 2540,
+   "y": 1510,
+   "rot": 0,
+   "bom": true,
+   "lcsc": "C266128",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ca145bc8b7764510af02d806bc537334"
+   }
+  },
+  {
+   "ref": "C22",
+   "x": 2750,
+   "y": 1510,
+   "rot": 90,
+   "bom": true,
+   "lcsc": "C1591",
+   "dev": {
+    "lib": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "ac7072e4a0764739a31216c96ed3c9cc"
+   }
   }
  ],
  "ops": [
@@ -817,6 +828,14 @@
    "pin": "5",
    "len": 40,
    "net": "BOOT_N",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "6",
+   "len": 40,
+   "net": "PRESS_ADC",
    "flag": null
   },
   {
@@ -993,6 +1012,14 @@
    "pin": "46",
    "len": 40,
    "net": "3V3",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U1",
+   "pin": "47",
+   "len": 40,
+   "net": "HALL_PWR",
    "flag": null
   },
   {
@@ -1365,24 +1392,6 @@
     ]
    ],
    "net": "ANT_FEED"
-  },
-  {
-   "op": "pinwire",
-   "ref": "C21",
-   "pin": "1",
-   "to": [
-    1290,
-    1240
-   ],
-   "net": "ANT_FEED"
-  },
-  {
-   "op": "stub",
-   "ref": "C21",
-   "pin": "2",
-   "len": 15,
-   "net": "GND",
-   "flag": "gnd"
   },
   {
    "op": "rect",
@@ -3142,6 +3151,78 @@
    "bold": false
   },
   {
+   "op": "rect",
+   "x": 2240,
+   "y": 1610,
+   "w": 700,
+   "h": 250
+  },
+  {
+   "op": "stub",
+   "ref": "U8",
+   "pin": "1",
+   "len": 30,
+   "net": "HALL_PWR",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U8",
+   "pin": "2",
+   "len": 30,
+   "net": "PRESS_ADC",
+   "flag": null
+  },
+  {
+   "op": "stub",
+   "ref": "U8",
+   "pin": "3",
+   "len": 30,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "wire",
+   "pts": [
+    [
+     2720,
+     1550
+    ],
+    [
+     2770,
+     1550
+    ]
+   ],
+   "net": "HALL_PWR",
+   "hide": false
+  },
+  {
+   "op": "pinwire",
+   "ref": "C22",
+   "pin": "1",
+   "to": [
+    2750,
+    1550
+   ],
+   "net": "HALL_PWR"
+  },
+  {
+   "op": "stub",
+   "ref": "C22",
+   "pin": "2",
+   "len": 15,
+   "net": "GND",
+   "flag": "gnd"
+  },
+  {
+   "op": "text",
+   "x": 2280,
+   "y": 1420,
+   "s": "由 GPIO 供电（约 6 mA），不写字时断电",
+   "size": 9,
+   "bold": false
+  },
+  {
    "op": "text",
    "x": 550.0,
    "y": 782,
@@ -3154,7 +3235,7 @@
    "op": "text",
    "x": 1300.0,
    "y": 1112,
-   "s": "2.4G 陶瓷天线 · π 形匹配（默认 0Ω 直通，C20/C21 不焊）",
+   "s": "2.4G 陶瓷天线 · 匹配（默认 0Ω 直通，C20 不焊）",
    "size": 14,
    "bold": true,
    "center": true
@@ -3224,6 +3305,15 @@
   },
   {
    "op": "text",
+   "x": 2590.0,
+   "y": 1382,
+   "s": "笔尖压感：线性霍尔读笔芯后退量（磁铁装在笔芯后的滑块上）",
+   "size": 14,
+   "bold": true,
+   "center": true
+  },
+  {
+   "op": "text",
    "x": 100,
    "y": 1350,
    "s": "AI 笔 P1 · 智慧呆毛笔形控制器 · 原理图",
@@ -3245,7 +3335,7 @@
   "U1.3": "3V3",
   "U1.4": "MCU_EN",
   "U1.5": "BOOT_N",
-  "U1.6": "",
+  "U1.6": "PRESS_ADC",
   "U1.7": "",
   "U1.8": "",
   "U1.9": "",
@@ -3286,7 +3376,7 @@
   "U1.44": "LED_G",
   "U1.45": "LED_B",
   "U1.46": "3V3",
-  "U1.47": "",
+  "U1.47": "HALL_PWR",
   "U1.48": "",
   "U1.49": "UART_TX",
   "U1.50": "UART_RX",
@@ -3323,8 +3413,6 @@
   "C20.2": "GND",
   "R15.1": "RF_IN",
   "R15.2": "ANT_FEED",
-  "C21.1": "ANT_FEED",
-  "C21.2": "GND",
   "ANT1.1": "ANT_FEED",
   "ANT1.2": "",
   "J1.A4B9": "VBUS",
@@ -3484,7 +3572,12 @@
   "R8.1": "LED_K2",
   "R8.2": "LED_G",
   "R9.1": "LED_K3",
-  "R9.2": "LED_B"
+  "R9.2": "LED_B",
+  "U8.1": "HALL_PWR",
+  "U8.2": "PRESS_ADC",
+  "U8.3": "GND",
+  "C22.1": "HALL_PWR",
+  "C22.2": "GND"
  },
  "pinname": {
   "LED1": {
@@ -3558,6 +3651,11 @@
    "1": "K",
    "2": "K",
    "3": "K"
+  },
+  "U8": {
+   "1": "VCC",
+   "2": "OUT",
+   "3": "GND"
   },
   "J1": {
    "A4B9": "VBUS",

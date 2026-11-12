@@ -201,5 +201,19 @@
   "mpn": "KT-0603R",
   "fp": "LED-SMD_L1.6-W0.8-R-RD",
   "sym": "KT-0603R"
+ },
+ "C266128": {
+  "lib": "0819f05c4eef4c71ace90d822a990e87",
+  "uuid": "ca145bc8b7764510af02d806bc537334",
+  "mpn": "DRV5055A3QDBZR",
+  "fp": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+  "sym": "DRV5055A3QDBZR"
+ },
+ "C1525": {
+  "lib": "0819f05c4eef4c71ace90d822a990e87",
+  "uuid": "87bb635d0b2f489a9f60e7cd225beb3c",
+  "mpn": "CL05B104KO5NNNC",
+  "fp": "C0402",
+  "sym": "CL05B104KO5NNNC"
  }
 }

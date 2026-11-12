@@ -43,7 +43,7 @@ class Board:
         self.pads = {}                                       # 网络 -> [(层集合, x0, x1, y0, y1, cx, cy, 位号.脚)]
         hw = np.vectorize(LAY.half_width)(GX)
         inside = (np.abs(YY) <= (hw[None, :] - EDGE - TW / 2)) & (XX >= LAY.X0 + EDGE + TW / 2) & (XX <= LAY.X1 - EDGE - TW / 2)
-        inside &= XX >= 12.0 + TW / 2                         # 天线净空区
+        inside &= XX >= LAY.ANT_KEEPOUT_X + TW / 2            # 天线净空区
         for L in (0, 1):
             self.block[L][~inside] = -1
         for p in state["pads"]:
@@ -278,7 +278,7 @@ def route_net(bd, net):
 
 
 ORDER0 = """UART_RX UART_TX LED_R LED_G LED_B LED_K1 LED_K2 LED_K3 MCU_EN 3V3 BOOT_N VBAT_ADC KEY_S VBUS_DET
-MIC_DOUT I2S_BCLK I2S_WS KEY_L KEY_V KEY_R IMU_INT I2C_SDA I2C_SCL USB_DM USB_DP SPK_DIN AMP_EN MOTOR_EN MOT_N
+HALL_PWR PRESS_ADC MIC_DOUT I2S_BCLK I2S_WS KEY_L KEY_V KEY_R IMU_INT I2C_SDA I2C_SCL USB_DM USB_DP SPK_DIN AMP_EN MOTOR_EN MOT_N
 VBUS_DIV VBUS VSYS VBAT PWR_EN CC1 CC2 CHG_PROG CHG_LED_K CHG_LED_A SPK_P SPK_N GND""".split()
 KEEP_NETS = ("RF_IN", "ANT_FEED")
 
@@ -287,7 +287,7 @@ def base_state(state):
     """整板重布的起点：只留手工预布的射频线和主控封装自带的散热过孔。"""
     st = dict(state)
     st["lines"] = [l for l in state["lines"] if l["net"] in KEEP_NETS]
-    st["vias"] = [v for v in state["vias"] if abs(v["x"] * MIL - LAY.P["U1"][1]) < 2.0 and abs(v["y"] * MIL) < 2.0]
+    st["vias"] = [v for v in state["vias"] if v["net"] in KEEP_NETS or (abs(v["x"] * MIL - LAY.P["U1"][1]) < 2.0 and abs(v["y"] * MIL) < 2.0)]
     return st
 
 

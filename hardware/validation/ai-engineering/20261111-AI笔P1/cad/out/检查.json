@@ -2,14 +2,11 @@
  "params": {
   "R": 7.0,
   "WALL": 1.1,
-  "RB": 5.9,
   "L": 158.4,
   "X_NOSE": 22.0,
   "X_CAP": 154.0,
-  "SC_X": 47.0,
-  "SC_R": 150.0,
-  "SC_TOP": 1.6,
-  "SC_BOT": 1.0,
+  "R_TIP": 2.0,
+  "FLAT_Z": 6.1,
   "KEYS_TOP": {
    "L": 41.0,
    "R": 53.0
@@ -18,9 +15,11 @@
    "V": 39.0,
    "S": 55.0
   },
-  "MIC_X": 31.5
+  "MIC_X": 31.5,
+  "LED_X": 35.0,
+  "refill_len": 19.5,
+  "hall_x": 18.9
  },
- "clip_ok": true,
  "valid": {
   "nose": true,
   "tube": true,
@@ -29,6 +28,11 @@
   "keycap_R": true,
   "keycap_V": true,
   "keycap_S": true,
+  "plunger": true,
+  "stop": true,
+  "refill": true,
+  "magnet": true,
+  "pad": true,
   "pcb": true,
   "chips": true,
   "passives": true,
@@ -39,16 +43,21 @@
   "speaker": true
  },
  "volume_mm3": {
-  "nose": 743.24,
-  "tube": 5864.76,
-  "tailcap": 443.49,
-  "keycap_L": 99.04,
-  "keycap_R": 99.04,
-  "keycap_V": 69.91,
-  "keycap_S": 69.91,
-  "pcb": 1479.38,
-  "chips": 190.75,
-  "passives": 95.63,
+  "nose": 786.0,
+  "tube": 5833.02,
+  "tailcap": 289.22,
+  "keycap_L": 96.52,
+  "keycap_R": 96.52,
+  "keycap_V": 61.75,
+  "keycap_S": 61.75,
+  "plunger": 41.88,
+  "stop": 8.96,
+  "refill": 110.28,
+  "magnet": 9.42,
+  "pad": 7.07,
+  "pcb": 1439.74,
+  "chips": 200.24,
+  "passives": 95.66,
   "switches": 363.31,
   "connectors": 306.88,
   "battery": 2047.0,
@@ -57,9 +66,21 @@
  },
  "interference_mm3": {},
  "overall_mm": [
-  158.4,
+  161.4,
   14.0,
-  18.0
+  13.16
  ],
- "printed_volume_cm3": 7.39
+ "printed_parts": [
+  "nose",
+  "tube",
+  "tailcap",
+  "keycap_L",
+  "keycap_R",
+  "keycap_V",
+  "keycap_S",
+  "plunger",
+  "stop"
+ ],
+ "printed_volume_cm3": 7.28,
+ "flat_width_mm": 6.87
 }

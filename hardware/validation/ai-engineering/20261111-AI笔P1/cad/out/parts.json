@@ -1,76 +1,79 @@
 {
  "length": 158.4,
  "radius": 7.0,
+ "tip_out": 3.0,
+ "led_x": 35.0,
+ "flat_z": 6.1,
  "parts": [
   {
    "name": "nose",
    "file": "nose.stl",
-   "color": "#f2efe9",
+   "color": "#f6f4ee",
    "printable": true,
    "explode": [
-    -26,
+    -30,
     0,
     0
    ],
-   "note": "笔尖 · 透光，状态灯从里面透出来",
-   "triangles": 10396
+   "note": "锥形笔尖（半透明白），笔芯从正中穿出",
+   "triangles": 16024
   },
   {
    "name": "tube",
    "file": "tube.stl",
-   "color": "#e9e7e2",
+   "color": "#f1f0ec",
    "printable": true,
    "explode": [
     0,
     0,
     0
    ],
-   "note": "笔管 · 整根圆管，内壁有托板导轨",
-   "triangles": 5504
+   "note": "笔管 · 整根圆管，顶面一道平面",
+   "triangles": 5538
   },
   {
    "name": "tailcap",
    "file": "tailcap.stl",
-   "color": "#2b2d31",
+   "color": "#f1f0ec",
    "printable": true,
    "explode": [
-    30,
+    26,
     0,
     0
    ],
-   "note": "尾盖 + 笔夹（呆毛）",
-   "triangles": 5156
+   "note": "尾盖 · USB-C 居中",
+   "triangles": 804
   },
   {
    "name": "keycap_L",
    "file": "keycap_L.stl",
-   "color": "#2b2d31",
+   "color": "#dcdad4",
    "printable": true,
    "explode": [
     0,
     0,
-    16
+    15
    ],
    "note": "键帽 L",
-   "triangles": 632
+   "triangles": 776
   },
   {
    "name": "keycap_R",
    "file": "keycap_R.stl",
-   "color": "#2b2d31",
+   "color": "#dcdad4",
    "printable": true,
    "explode": [
     0,
     0,
-    16
+    15
    ],
    "note": "键帽 R",
-   "triangles": 632
+   "triangles": 776
   },
   {
    "name": "keycap_V",
    "file": "keycap_V.stl",
-   "color": "#2b2d31",
+   "color": "#dcdad4",
    "printable": true,
    "explode": [
     0,
@@ -78,12 +81,12 @@
     -9
    ],
    "note": "键帽 V",
-   "triangles": 428
+   "triangles": 816
   },
   {
    "name": "keycap_S",
    "file": "keycap_S.stl",
-   "color": "#2b2d31",
+   "color": "#dcdad4",
    "printable": true,
    "explode": [
     0,
@@ -91,7 +94,72 @@
     -9
    ],
    "note": "键帽 S",
-   "triangles": 428
+   "triangles": 816
+  },
+  {
+   "name": "plunger",
+   "file": "plunger.stl",
+   "color": "#8a8d93",
+   "printable": true,
+   "explode": [
+    -12,
+    0,
+    14
+   ],
+   "note": "滑块：夹住笔芯尾端，里面嵌磁铁",
+   "triangles": 490
+  },
+  {
+   "name": "stop",
+   "file": "stop.stl",
+   "color": "#8a8d93",
+   "printable": true,
+   "explode": [
+    -6,
+    0,
+    20
+   ],
+   "note": "挡板：顶住硅胶垫，把写字的力传给笔尖壳",
+   "triangles": 12
+  },
+  {
+   "name": "refill",
+   "file": "refill.stl",
+   "color": "#3b3d42",
+   "printable": false,
+   "explode": [
+    -48,
+    0,
+    0
+   ],
+   "note": "笔芯：塑料管圆珠笔芯剪到 19.5 mm",
+   "triangles": 754
+  },
+  {
+   "name": "magnet",
+   "file": "magnet.stl",
+   "color": "#b9bcc2",
+   "printable": false,
+   "explode": [
+    -12,
+    0,
+    8
+   ],
+   "note": "磁铁 Φ2×3",
+   "triangles": 248
+  },
+  {
+   "name": "pad",
+   "file": "pad.stl",
+   "color": "#d98e5a",
+   "printable": false,
+   "explode": [
+    -9,
+    0,
+    24
+   ],
+   "note": "硅胶垫 Φ3×1：当弹簧用",
+   "triangles": 248
   },
   {
    "name": "pcb",
@@ -104,7 +172,7 @@
     -34
    ],
    "note": "主板 145.4×10×1.0",
-   "triangles": 36
+   "triangles": 292
   },
   {
    "name": "chips",
@@ -117,7 +185,7 @@
     -34
    ],
    "note": "芯片",
-   "triangles": 96
+   "triangles": 108
   },
   {
    "name": "passives",
@@ -130,7 +198,7 @@
     -34
    ],
    "note": "阻容",
-   "triangles": 504
+   "triangles": 516
   },
   {
    "name": "switches",
@@ -156,7 +224,7 @@
     -34
    ],
    "note": "USB-C / 焊盘",
-   "triangles": 292
+   "triangles": 342
   },
   {
    "name": "battery",
@@ -182,7 +250,7 @@
     -34
    ],
    "note": "振动马达 Φ8",
-   "triangles": 200
+   "triangles": 248
   },
   {
    "name": "speaker",
