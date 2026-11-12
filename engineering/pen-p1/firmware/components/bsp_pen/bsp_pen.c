@@ -12,7 +12,8 @@ typedef struct { gpio_num_t pin; int level; } boot_output_t;
 esp_err_t bsp_early_init(void)
 {
     /* 1. 输出脚：先写电平再切方向，避免切换瞬间出现错误电平。
-     *    AMP_EN 低 = NS4168 关断；MOTOR_EN 低 = N 管截止；LED 高 = 灭（共阳）；I2S 三根线静止为低。
+     *    AMP_EN 低 = NS4168 关断；MOTOR_EN 低 = N 管截止；LED 高 = 灭（共阳）；HALL_PWR 低 = 霍尔断电；
+     *    I2S 三根线静止为低。
      *    复位到这里之前这些脚是高阻：AMP_EN、MOTOR_EN 靠板上 100k 下拉保持关，LED 没有电流通路。 */
     static const boot_output_t outs[] = BSP_BOOT_OUTPUTS;
     uint64_t out_mask = 0;
@@ -65,10 +66,10 @@ esp_err_t bsp_early_init(void)
     };
     ESP_ERROR_CHECK(gpio_config(&imu_cfg));
 
-    /* VBAT_ADC（GPIO9）不在这里配置：保持上电默认的高阻，由 bsp_battery_init 交给 ADC。 */
+    /* VBAT_ADC（GPIO9）、PRESS_ADC（GPIO1）不在这里配置：保持上电默认的高阻，由 bsp_adc_open 交给 ADC。 */
 
     esp_rom_delay_us(500);   /* 等内部上拉把按键线拉到高电平，随后的第一次读键才可信 */
-    ESP_LOGI(TAG, "%s 安全初始态：AMP_EN=0 MOTOR_EN=0 LED 灭，I2S 静止，按键内部上拉", BSP_BOARD_REVISION);
+    ESP_LOGI(TAG, "%s 安全初始态：AMP_EN=0 MOTOR_EN=0 HALL_PWR=0 LED 灭，I2S 静止，按键内部上拉", BSP_BOARD_REVISION);
     return ESP_OK;
 }
 

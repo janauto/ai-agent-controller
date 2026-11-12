@@ -2,7 +2,8 @@
 """AI 笔 P1 固件侧调参小工具（联调档 link）。由 E24 的 e24ctl.py 派生，原有命令和帧格式不变。
 
 经 USB HID 报告 3（配置通道）读写陀螺仪指向参数、重新校准、开关遥测；经 CDC 串口读 100 Hz 遥测，
-做轴向向导、静置漂移检查和实时手感调节。P1 新增：读电量与 VBUS（power）、试振动（vib）、设状态灯（led）。
+做轴向向导、静置漂移检查和实时手感调节。P1 新增：读电量与 VBUS（power）、试振动（vib）、设状态灯（led）、
+笔尖压感与书写模式（tip）。
 
 - 不需要上位机网页，也不需要 HELLO/CLAIM：配置通道只核对 session，普通鼠标模式下照样能调，光标边调边动。
 - 以非独占方式打开 HID，不抢系统鼠标，也不挡上位机网页的 WebHID。
@@ -19,6 +20,9 @@
   python3 tools/penctl.py power         # 电池电压、百分比、VBUS
   python3 tools/penctl.py vib --pattern click
   python3 tools/penctl.py led rgb 255 0 0 --ms 2000
+  python3 tools/penctl.py tip mode click   # 书写模式：落笔即左键
+  python3 tools/penctl.py tip zero         # 笔尖悬空，取零点
+  python3 tools/penctl.py tip watch        # 连续看压力
 （不要加 -I：pyserial 装在用户目录，-I 会把它屏蔽。）
 """
 import argparse
@@ -36,10 +40,11 @@ VID, PID = 0xCAFE, 0x4031      # 与 E24 相同（开发标识）；靠产品名
 REPORT_MOUSE, REPORT_STATE, REPORT_CFG = 1, 2, 3
 OP_GET, OP_SET, OP_SAVE, OP_CAL, OP_TEL, OP_DFU, OP_DEFAULTS = 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16
 OP_AUDIO, OP_MIC_TEST, OP_TONE = 0x17, 0x18, 0x19
-OP_PEN, OP_VIB, OP_LED = 0x1A, 0x1B, 0x1C         # P1 新增
+OP_PEN, OP_VIB, OP_LED, OP_TIP = 0x1A, 0x1B, 0x1C, 0x1D   # P1 新增
 OP_NAMES = {OP_GET: "读参数", OP_SET: "写参数", OP_SAVE: "保存", OP_CAL: "校准", OP_TEL: "遥测开关",
             OP_DFU: "进下载模式", OP_DEFAULTS: "恢复默认", OP_AUDIO: "读音频状态", OP_MIC_TEST: "麦克风自检",
-            OP_TONE: "提示音", OP_PEN: "读笔状态", OP_VIB: "试振动", OP_LED: "设状态灯"}
+            OP_TONE: "提示音", OP_PEN: "读笔状态", OP_VIB: "试振动", OP_LED: "设状态灯",
+            OP_TIP: "笔尖压感"}
 RESULT_TEXT = {0: "成功", 1: "帧格式错误", 2: "session 不符", 3: "参数超出范围", 4: "保存失败（NVS）",
                5: "忙（录音、自检、播放中，或振动在冷却）", 6: "该功能不可用（初始化失败或本固件不支持）"}
 PTR_STATE = {0: "未校准", 1: "校准中", 2: "可用"}
@@ -106,9 +111,11 @@ def parse_reply(b: bytes) -> dict:
     op = b[1] & 0x7F
     audio = op in (OP_AUDIO, OP_MIC_TEST, OP_TONE)
     pen = op in (OP_PEN, OP_VIB, OP_LED)
+    tip = op == OP_TIP
     return {"op": op, "code": b[2], "state": b[3], "session": int.from_bytes(b[4:8], "little"),
-            "tx": int.from_bytes(b[8:12], "little"), "cfg": None if audio or pen else decode_cfg(b[12:28]),
+            "tx": int.from_bytes(b[8:12], "little"), "cfg": None if audio or pen or tip else decode_cfg(b[12:28]),
             "audio": decode_audio(b[12:28]) if audio else None, "pen": decode_pen(b[12:28]) if pen else None,
+            "tip": decode_tip(b[12:28]) if tip else None,
             "raw_cfg": bytes(b[12:28]),
             "telemetry": bool(b[28] & 1)}
 
@@ -125,8 +132,8 @@ def decode_audio(b: bytes) -> dict:
             "uac_overflow": int.from_bytes(b[14:16], "little")}
 
 
-VIB_PATTERNS = {"click": 1, "double": 2, "warn": 3, "long": 4}
-VIB_PATTERN_TEXT = {1: "确认（一下）", 2: "连击（两下）", 3: "警告（三下）", 4: "长振"}
+VIB_PATTERNS = {"click": 1, "double": 2, "warn": 3, "long": 4, "tick": 5}
+VIB_PATTERN_TEXT = {1: "确认（一下）", 2: "连击（两下）", 3: "警告（三下）", 4: "长振", 5: "轻点（落笔反馈）"}
 VIB_MODES = {"default": 0, "erm": 1, "lra": 2}
 LED_STATES = {"off": 0, "idle": 1, "host": 2, "full": 3, "charging": 4, "calibrating": 5, "low": 6, "error": 7,
               "micwait": 8, "recording": 9}
@@ -149,7 +156,7 @@ def decode_pen(b: bytes) -> dict:
 
 def encode_vib(pattern: int, strength: int, mode: int = 0) -> bytes:
     if pattern not in VIB_PATTERN_TEXT:
-        raise ValueError("样式只能是 click / double / warn / long")
+        raise ValueError("样式只能是 click / double / warn / long / tick")
     if not 1 <= strength <= 100:
         raise ValueError("强度需在 1–100")
     if mode not in (0, 1, 2):
@@ -193,6 +200,87 @@ def fmt_pen(p: dict) -> str:
     lines.append(f"状态灯 {LED_STATE_TEXT.get(p['led_state'], p['led_state'])}，{force}，"
                  f"当前 R/G/B = {p['rgb'][0]}/{p['rgb'][1]}/{p['rgb'][2]}")
     return "\n".join(lines)
+
+
+# 笔尖压感（配置通道 0x1D），格式见 devcfg.h / tip.h
+TIP_SUB_STATUS, TIP_SUB_ZERO, TIP_SUB_LEVELS, TIP_SUB_MODE, TIP_SUB_SAVE = 0, 1, 2, 3, 4
+TIP_MODES = {"off": 0, "click": 1, "report": 2}
+TIP_MODE_TEXT = {0: "关（霍尔不供电）", 1: "落笔即左键", 2: "只上报"}
+TIP_PRESSURE_MAX = 1023
+
+
+def decode_tip(b: bytes) -> dict:
+    """16 字节笔尖状态。"""
+    f = b[6]
+    return {"raw_mv": int.from_bytes(b[0:2], "little"), "baseline_mv": int.from_bytes(b[2:4], "little"),
+            "pressure": int.from_bytes(b[4:6], "little"), "powered": bool(f & 1), "zeroed": bool(f & 2),
+            "down": bool(f & 4), "saturated": bool(f & 8), "haptic": bool(f & 16), "driver_ok": bool(f & 32),
+            "stable": bool(f & 64), "mode": b[7], "down_thr": int.from_bytes(b[8:10], "little"),
+            "up_thr": int.from_bytes(b[10:12], "little"), "full_scale_mv": int.from_bytes(b[12:14], "little"),
+            "noise_mv": b[14], "rezero_count": b[15]}
+
+
+def encode_tip_sub(sub: int) -> bytes:
+    if sub not in (TIP_SUB_STATUS, TIP_SUB_ZERO, TIP_SUB_SAVE):
+        raise ValueError("这个子命令要带参数")
+    return bytes([sub]) + bytes(15)
+
+
+def encode_tip_levels(down: int, up: int, full_scale_mv: int) -> bytes:
+    if not 1 <= up < down <= TIP_PRESSURE_MAX:
+        raise ValueError("门限需满足 1 ≤ 抬笔 < 落笔 ≤ 1023")
+    if not 20 <= full_scale_mv <= 1500:
+        raise ValueError("量程需在 20–1500 mV")
+    return (bytes([TIP_SUB_LEVELS, 0]) + down.to_bytes(2, "little") + up.to_bytes(2, "little") +
+            full_scale_mv.to_bytes(2, "little") + bytes(8))
+
+
+def encode_tip_mode(mode: int, haptic: bool = False) -> bytes:
+    if mode not in TIP_MODE_TEXT:
+        raise ValueError("模式只能是 off / click / report")
+    return bytes([TIP_SUB_MODE, mode, 1 if haptic else 0]) + bytes(13)
+
+
+def tip_bar(t: dict, width: int = 32) -> str:
+    """一行压力条：tip watch 用。"""
+    if not t["powered"]:
+        return "霍尔没供电（书写模式关）"
+    if not t["zeroed"]:
+        return f"取零点中…  读数 {t['raw_mv']} mV" + ("  饱和" if t["saturated"] else "")
+    n = t["pressure"] * width // TIP_PRESSURE_MAX
+    return (f"{'落笔' if t['down'] else '抬笔'} {t['pressure']:4d} |{'#' * n}{'.' * (width - n)}| "
+            f"读数 {t['raw_mv']} 基线 {t['baseline_mv']} mV" + ("  饱和" if t["saturated"] else ""))
+
+
+def fmt_tip(t: dict) -> str:
+    lines = [f"书写模式 {TIP_MODE_TEXT.get(t['mode'], t['mode'])}" + ("，落笔振动开" if t["haptic"] else "") +
+             ("" if t["driver_ok"] else "；驱动不可用（ADC 初始化失败）")]
+    if not t["powered"]:
+        lines.append("霍尔没供电：模式关着时不采样，也不会落笔")
+    elif not t["zeroed"]:
+        lines.append(f"还没取到零点（读数 {t['raw_mv']} mV，抖动 {t['noise_mv']} mV）：让笔尖悬空别碰，约 0.3 秒" +
+                     ("；读数在饱和区，查霍尔供电、焊接和磁铁位置" if t["saturated"] else ""))
+    else:
+        lines.append(f"{'落笔' if t['down'] else '抬笔'}  压力 {t['pressure']} / {TIP_PRESSURE_MAX}  "
+                     f"读数 {t['raw_mv']} mV  基线 {t['baseline_mv']} mV  偏移 {t['raw_mv'] - t['baseline_mv']:+d} mV")
+        flags = [x for k, x in (("saturated", "饱和（霍尔输出到头了，磁铁太近或量程用完）"),) if t[k]]
+        lines.append(f"抖动 {t['noise_mv']} mV（最近 32 个样本的最大最小差），{'稳定' if t['stable'] else '不稳定'}" +
+                     ("；" + "；".join(flags) if flags else ""))
+    lines.append(f"门限 落笔 {t['down_thr']} / 抬笔 {t['up_thr']}，量程 {t['full_scale_mv']} mV" +
+                 (f"；卡住保护触发过 {t['rezero_count']} 次（零点多半取在了按压状态）" if t["rezero_count"] else ""))
+    return "\n".join(lines)
+
+
+def run_tip_watch(dev, seconds: Optional[float], out: Callable[[str], None], period: float = 0.04) -> dict:
+    """连续读笔尖状态（经 HID，不需要串口）。返回最后一次状态。"""
+    end = time.monotonic() + seconds if seconds else None
+    t = dev.ok(OP_TIP, encode_tip_sub(TIP_SUB_STATUS))["tip"]
+    while True:
+        out(tip_bar(t))
+        if end is not None and time.monotonic() >= end:
+            return t
+        time.sleep(period)
+        t = dev.ok(OP_TIP, encode_tip_sub(TIP_SUB_STATUS))["tip"]
 
 
 CMD_HELLO, CMD_CLAIM, CMD_KEEPALIVE, CMD_RELEASE, CMD_RECORD = 1, 2, 3, 4, 5
@@ -847,7 +935,8 @@ def run_watch(tel, seconds: Optional[float], csv_path: Optional[str]) -> None:
     f = open(csv_path, "w", newline="") if csv_path else None
     if f:
         w = csv.writer(f)
-        w.writerow(["t", "dt", "gx", "gy", "gz", "ax", "ay", "az", "h", "vv", "dx", "dy", "bx", "by", "bz", "cal", "still"])
+        w.writerow(["t", "dt", "gx", "gy", "gz", "ax", "ay", "az", "h", "vv", "dx", "dy", "bx", "by", "bz", "cal", "still",
+                    "p", "pd", "pmv"])
     end = time.monotonic() + seconds if seconds else None
     last = 0.0
     try:
@@ -857,7 +946,7 @@ def run_watch(tel, seconds: Optional[float], csv_path: Optional[str]) -> None:
                 continue
             if w:
                 w.writerow([d["t"], d["dt"], *d["g"], *d["a"], d["h"], d["vv"], d["dx"], d["dy"], *d["bias"],
-                            d["cal"], d["still"]])
+                            d["cal"], d["still"], d.get("p", ""), d.get("pd", ""), d.get("pmv", "")])
             if time.monotonic() - last > 0.1:
                 last = time.monotonic()
                 g, a = d["g"], d["a"]
@@ -916,6 +1005,15 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--strength", type=int, default=100, help="强度 1 到 100")
     p.add_argument("--mode", choices=sorted(VIB_MODES), default="default",
                    help="驱动方式：default 用 board.json 的设置；erm 直流 PWM；lra 235 Hz 方波")
+    p = sub.add_parser("tip", help="笔尖压感：tip（读状态）| tip zero | tip mode <off|click|report> | "
+                                   "tip set --down N --up N --range MV | tip save | tip watch")
+    p.add_argument("what", nargs="?", default="status", choices=["status", "zero", "mode", "set", "save", "watch"])
+    p.add_argument("value", nargs="?", help="mode 的取值：off 关 / click 落笔即左键 / report 只上报")
+    p.add_argument("--haptic", choices=["on", "off"], help="mode：落笔瞬间振一下（默认保持原设置）")
+    p.add_argument("--down", type=int, help="set：落笔门限（压力单位 1–1023）")
+    p.add_argument("--up", type=int, help="set：抬笔门限，要小于落笔门限")
+    p.add_argument("--range", type=int, dest="range_mv", help="set：压力满量程对应的电压偏移，20–1500 mV")
+    p.add_argument("-s", "--seconds", type=float, help="watch：看多少秒（默认一直看，Ctrl-C 结束）")
     p = sub.add_parser("led", help="状态灯：led auto | led state <名字> | led rgb R G B，可加 --ms 限时")
     p.add_argument("what", choices=["auto", "state", "rgb"])
     p.add_argument("values", nargs="*")
@@ -943,12 +1041,15 @@ def main(argv: Optional[List[str]] = None) -> int:
             st = dev.wait_state()
             r = dev.get()
             pen = dev.request(OP_PEN)
+            tip = dev.request(OP_TIP, encode_tip_sub(TIP_SUB_STATUS))
             faults = [n for b, n in FAULTS.items() if st["faults"] & b] or ["无"]
             print(f"session 0x{st['session']:08X}  控制权 {OWNER.get(st['owner'], st['owner'])}  "
                   f"上位机{'已连接' if st['host_connected'] else '未连接'}")
             print(f"指向 {PTR_STATE.get(r['state'], r['state'])}  遥测{'开' if r['telemetry'] else '关'}  "
                   f"故障 {'、'.join(faults)}")
             print(fmt_pen(pen["pen"]) if pen["code"] == 0 else f"笔状态读不到：{RESULT_TEXT.get(pen['code'], pen['code'])}")
+            if tip["code"] == 0:
+                print(fmt_tip(tip["tip"]))
             print(fmt_cfg(r["cfg"]))
         elif a.cmd == "get":
             print(fmt_cfg(dev.get()["cfg"]))
@@ -1013,6 +1114,52 @@ def main(argv: Optional[List[str]] = None) -> int:
                     raise ValueError("写法：led rgb R G B（各 0–255）")
                 payload = encode_led(2, rgb=tuple(int(v) for v in a.values), hold_ms=a.ms)
             print(fmt_pen(dev.ok(OP_LED, payload)["pen"]))
+        elif a.cmd == "tip":
+            if a.what != "mode" and a.value is not None:
+                raise ValueError(f"tip {a.what} 不带取值")
+            if a.what == "status":
+                print(fmt_tip(dev.ok(OP_TIP, encode_tip_sub(TIP_SUB_STATUS))["tip"]))
+            elif a.what == "zero":
+                r = dev.request(OP_TIP, encode_tip_sub(TIP_SUB_ZERO))
+                if r["code"] == 6:
+                    raise PenError("取不了零点：书写模式关着，霍尔没供电。先运行 tip mode click 或 tip mode report")
+                if r["code"]:
+                    raise PenError(f"取零点失败：{RESULT_TEXT.get(r['code'], r['code'])}")
+                print("取零点中，让笔尖悬空别碰……")
+                t = r["tip"]
+                for _ in range(40):
+                    time.sleep(0.05)
+                    t = dev.ok(OP_TIP, encode_tip_sub(TIP_SUB_STATUS))["tip"]
+                    if t["zeroed"]:
+                        break
+                print(fmt_tip(t))
+                if not t["zeroed"]:
+                    print("2 秒内没取到：读数不稳或在饱和区。拿稳、别碰笔尖再试。")
+            elif a.what == "mode":
+                if a.value not in TIP_MODES:
+                    raise ValueError("写法：tip mode <off|click|report> [--haptic on|off]")
+                cur = dev.ok(OP_TIP, encode_tip_sub(TIP_SUB_STATUS))["tip"]
+                haptic = cur["haptic"] if a.haptic is None else a.haptic == "on"
+                print(fmt_tip(dev.ok(OP_TIP, encode_tip_mode(TIP_MODES[a.value], haptic))["tip"]))
+                print("已生效，未保存；要断电保留就运行 tip save。")
+            elif a.what == "set":
+                cur = dev.ok(OP_TIP, encode_tip_sub(TIP_SUB_STATUS))["tip"]
+                if a.down is None and a.up is None and a.range_mv is None:
+                    raise ValueError("写法：tip set [--down N] [--up N] [--range MV]，至少给一项")
+                payload = encode_tip_levels(cur["down_thr"] if a.down is None else a.down,
+                                            cur["up_thr"] if a.up is None else a.up,
+                                            cur["full_scale_mv"] if a.range_mv is None else a.range_mv)
+                print(fmt_tip(dev.ok(OP_TIP, payload)["tip"]))
+                print("已生效，未保存；要断电保留就运行 tip save。")
+            elif a.what == "save":
+                dev.ok(OP_TIP, encode_tip_sub(TIP_SUB_SAVE))
+                print("书写模式、门限、量程已保存。")
+            else:
+                try:
+                    run_tip_watch(dev, a.seconds, lambda line: print("\r" + line + "   ", end="", flush=True))
+                except KeyboardInterrupt:
+                    pass
+                print()
         elif a.cmd == "dfu":
             if not Console().confirm("设备会重启进 ROM 下载模式（这段固件代码还没实测）。继续？"):
                 return 1

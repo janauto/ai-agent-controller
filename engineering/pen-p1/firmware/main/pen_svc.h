@@ -1,13 +1,14 @@
 #pragma once
-/* 笔的外设服务：电量与 VBUS、振动、RGB 状态灯。
+/* 笔的外设服务：电量与 VBUS、振动、RGB 状态灯、笔尖压感。
  *
- * 逻辑在 aikey_core 的 battery.c / haptic.c / ledfx.c（纯 C，电脑端有单元测试），
- * 硬件在 bsp_pen 的 bsp_battery / bsp_haptic / bsp_led，这里只把两边接起来。
+ * 逻辑在 aikey_core 的 battery.c / haptic.c / ledfx.c / tip.c（纯 C，电脑端有单元测试），
+ * 硬件在 bsp_pen 的 bsp_battery / bsp_haptic / bsp_led / bsp_tip，这里只把两边接起来（笔尖那部分在 tip_svc.c）。
  * 所有函数只在主循环任务里调用，不加锁。主循环每 1–5 ms 调一次 pen_svc_poll。 */
 #include <stdbool.h>
 #include <stdint.h>
 #include "battery.h"
 #include "esp_err.h"
+#include "tip.h"
 
 /* 业务状态里和状态灯有关的部分，由各档位的主循环填 */
 typedef struct { bool error, recording, mic_wait, calibrating, host; } pen_status_t;
@@ -31,5 +32,9 @@ bool pen_vbus(void);
 /* 一行启动日志：电池电压、百分比、VBUS */
 void pen_svc_log_power(const char *tag);
 
-/* 配置通道 0x1A–0x1C 的入口，返回 AK_DCFG_* 结果码并写 16 字节笔状态（格式见 devcfg.h） */
+/* 笔尖压感：当前状态（压力、落笔、基线、配置），以及“书写模式 1 且已落笔 = 鼠标左键应按下” */
+const ak_tip *pen_tip(void);
+bool pen_tip_click(void);
+
+/* 配置通道 0x1A–0x1D 的入口，返回 AK_DCFG_* 结果码并写 16 字节状态（0x1D 是笔尖状态，其余是笔状态，格式见 devcfg.h） */
 uint8_t pen_svc_config(uint8_t op, const uint8_t args[8], uint8_t status[16], uint32_t now_ms);

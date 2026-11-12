@@ -4,6 +4,7 @@
  * 和 NVS 里的指向参数（在联调档用 penctl 调好、save 之后，这里直接生效）。
  * 这里没有：USB 设备栈、上位机 v1 协议、配置通道、麦克风、提示音。日志走 USB-Serial-JTAG。
  * L / R = 鼠标左右键；V、S 在本档没有功能（它们的语义要靠上位机协议）。
+ * 书写模式 1（落笔即左键）在这里同样生效；模式、门限、量程取自 NVS，要先在联调档用 penctl 设好并 tip save。
  * 不做 USB / BLE 自动切换：烧哪个档位就走哪条通道。 */
 #include <inttypes.h>
 #include <stdio.h>
@@ -111,7 +112,7 @@ void app_ble(void)
     if (!ble_ok) ESP_LOGE(TAG, "蓝牙初始化失败：只剩本地功能");
 
     uint8_t last_buttons = s_ctrl.buttons, sent_buttons = 0, sent_percent = 0xff;
-    bool was_ready = false, was_cal = false;
+    bool was_ready = false, was_cal = false, tip_blocked = false;
     uint32_t last_report = 0;
     for (;;) {
         uint32_t t = now_ms();
@@ -133,6 +134,11 @@ void app_ble(void)
             xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x = s_acc_y = 0; ak_pointer_recenter(&s_ptr); xSemaphoreGive(s_lock);
         }
 
+        /* 书写模式 1：没连上时落的笔不算，连上后要先抬笔再落笔才按下左键 */
+        bool tip_click = pen_tip_click();
+        if (!tip_click) tip_blocked = false;
+        else if (!ready) tip_blocked = true;
+
         /* 状态灯：已连接 = 青色常亮（借用“上位机接管”的灯效），广播中 = 待机呼吸 */
         const pen_status_t status = {
             .error = !s_imu_ok || !ble_ok,
@@ -149,7 +155,8 @@ void app_ble(void)
             const ak_batt *batt = pen_battery();
             if (batt->valid && batt->percent != sent_percent) { sent_percent = batt->percent; ble_hid_battery(sent_percent); }
 
-            uint8_t buttons = s_ctrl.hid_buttons;   /* bit0 左键 bit1 右键，与 HID 鼠标按键位一致 */
+            /* bit0 左键 bit1 右键，与 HID 鼠标按键位一致；书写模式 1 落笔时并入左键 */
+            uint8_t buttons = (uint8_t)(s_ctrl.hid_buttons | (tip_click && !tip_blocked ? AK_L : 0));
             xSemaphoreTake(s_lock, portMAX_DELAY);
             bool moved = s_acc_x || s_acc_y;
             xSemaphoreGive(s_lock);

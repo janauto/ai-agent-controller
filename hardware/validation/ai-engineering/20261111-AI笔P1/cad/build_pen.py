@@ -39,9 +39,9 @@ R_TIP = 2.0            # 锥尖端面半径
 NOSE_EXP = 0.7         # 锥面母线指数：1 是直锥，越小越鼓
 FLAT_Z = 6.1           # 顶部平面高度（平面宽 2*sqrt(R²-FLAT_Z²) ≈ 6.9）
 Z_TOP, Z_BOT = LAY.Z_TOP, LAY.Z_BOT
-KEYS_TOP = {"L": 41.0, "R": 53.0}
-KEYS_BOT = {"V": 39.0, "S": 55.0}
-MIC_X = 31.5
+KEYS_TOP = {"L": LAY.P["SW1"][1], "R": LAY.P["SW2"][1]}
+KEYS_BOT = {"V": LAY.P["SW3"][1], "S": LAY.P["SW4"][1]}
+MIC_X = LAY.P["U6"][1] - 0.78     # 麦克风声孔：器件中心往笔尖 0.78 mm（转了 180°）
 LED_X = LAY.P["LED2"][1]
 # 笔芯组件
 REFILL_TIP_OUT = 3.0   # 笔头露出端面的长度

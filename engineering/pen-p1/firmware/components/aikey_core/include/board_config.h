@@ -25,6 +25,18 @@
 #define AK_HAPTIC_HARD_LIMIT_MS 2000u
 #define AK_HAPTIC_COOLDOWN_MS 500u
 #define AK_HAPTIC_ERM_KICK_MS 15u
+/* 笔尖压感（默认值；门限、量程、模式可经配置通道 0x1D 改并存 NVS） */
+#define AK_TIP_SAMPLE_HZ 200u
+#define AK_TIP_ZERO_SAMPLES 64u
+#define AK_TIP_STABLE_MV 12u
+#define AK_TIP_SAT_LOW_MV 150u
+#define AK_TIP_SAT_HIGH_MV 2950u
+#define AK_TIP_FULL_SCALE_MV 200u
+#define AK_TIP_DOWN 40u
+#define AK_TIP_UP 25u
+#define AK_TIP_CONFIRM 2u
+#define AK_TIP_DRIFT_SHIFT 9u
+#define AK_TIP_STUCK_MS 20000u
 /* 状态灯亮度上限（百分比） */
 #define AK_LED_MAX_PERCENT 40u
 #endif

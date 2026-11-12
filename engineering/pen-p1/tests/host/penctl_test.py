@@ -359,7 +359,13 @@ def test_tune_on_real_tty():
     sys.stdin = os.fdopen(slave, "r", closefd=False)
 
     def keys():
-        time.sleep(0.3)                 # setcbreak 会清掉更早的输入
+        # setcbreak 会清掉更早的输入，所以等终端真的进了单键模式再按键。
+        # E24 原版这里是固定等 0.3 秒：机器忙（比如同时在编译固件）时 run_tune 还没走到 setcbreak，按键被清掉，测试就永远等下去
+        for _ in range(1500):
+            if not termios.tcgetattr(slave)[3] & termios.ICANON:
+                break
+            time.sleep(0.02)
+        time.sleep(0.05)
         os.write(master, b"]")
         time.sleep(0.1)
         os.write(master, b"q")
@@ -455,9 +461,9 @@ def test_pen_ops_through_firmware():
     assert p["vib_active"] and p["vib_lra"] and p["vib_level"] == 60 and p["rgb"][0] == 3, p
     p = d.ok(T.OP_VIB, T.encode_vib(T.VIB_PATTERNS["click"], 100))["pen"]
     assert p["vib_active"] and not p["vib_lra"] and p["vib_level"] == 100
-    # 固件拒绝：口令错、样式 0 或 5、强度 0 或 101、驱动方式 3、尾部非零
+    # 固件拒绝：口令错、样式 0 或 6、强度 0 或 101、驱动方式 3、尾部非零
     good = bytearray(T.encode_vib(1, 100))
-    for at, v in ((0, ord("X")), (4, 0), (4, 5), (5, 0), (5, 101), (6, 3), (7, 1)):
+    for at, v in ((0, ord("X")), (4, 0), (4, 6), (5, 0), (5, 101), (6, 3), (7, 1)):
         bad = bytearray(good)
         bad[at] = v
         assert d.request(T.OP_VIB, bytes(bad))["code"] == 3, (at, v)
@@ -483,7 +489,7 @@ def test_pen_payloads_and_text():
     assert T.encode_led(0) == bytes(16)
     assert T.encode_led(1, state=6, hold_ms=1000) == bytes([1, 6, 0, 0, 0, 0xE8, 0x03]) + bytes(9)
     assert T.encode_led(2, rgb=(1, 2, 3)) == bytes([2, 0, 1, 2, 3, 0, 0]) + bytes(9)
-    for bad in (lambda: T.encode_vib(0, 100), lambda: T.encode_vib(5, 100), lambda: T.encode_vib(1, 0),
+    for bad in (lambda: T.encode_vib(0, 100), lambda: T.encode_vib(6, 100), lambda: T.encode_vib(1, 0),
                 lambda: T.encode_vib(1, 101), lambda: T.encode_vib(1, 50, 3), lambda: T.encode_led(3),
                 lambda: T.encode_led(1, state=10), lambda: T.encode_led(2, rgb=(256, 0, 0)),
                 lambda: T.encode_led(2, rgb=(1, 2, 3), hold_ms=T.LED_HOLD_MAX_MS + 1)):
@@ -503,7 +509,143 @@ def test_pen_payloads_and_text():
     assert "低电" in text and "到关机门限" in text and "冷却中" in text and "硬时限" in text and "红色慢闪" in text, text
     # 名字表与固件 ledfx.h / haptic.h 的编号一致（固件侧由 devcfg_test.c 和上一条测试经真实 C 代码核对范围）
     assert sorted(T.LED_STATES.values()) == list(range(10)) and set(T.LED_STATE_TEXT) == set(T.LED_STATES.values())
-    assert sorted(T.VIB_PATTERNS.values()) == [1, 2, 3, 4]
+    assert sorted(T.VIB_PATTERNS.values()) == [1, 2, 3, 4, 5]
+
+
+def tip_feed(sh, mv, n):
+    """让 shim 里真实的 tip.c 吃 n 个样本（200 Hz），返回解码后的笔尖状态。"""
+    r = sh.cmd(f"tip {mv} {n}")
+    assert r.startswith("T "), r
+    return T.decode_tip(bytes.fromhex(r[2:]))
+
+
+def test_tip_through_firmware():
+    """笔尖压感 0x1D：帧经固件 devcfg.c 校验，状态由固件 tip.c 的 ak_tip_status 编码，这里解码核对。"""
+    sh, d = new_dev()
+    status = lambda: d.ok(T.OP_TIP, T.encode_tip_sub(T.TIP_SUB_STATUS))  # noqa: E731
+    r = status()
+    t = r["tip"]
+    assert r["cfg"] is None and r["pen"] is None and r["audio"] is None
+    assert t["mode"] == 0 and not t["powered"] and not t["zeroed"] and not t["down"] and t["pressure"] == 0, t
+    assert (t["down_thr"], t["up_thr"], t["full_scale_mv"]) == (40, 25, 200) and t["driver_ok"] and not t["haptic"]
+    assert "霍尔没供电" in T.fmt_tip(t) and "关" in T.fmt_tip(t) and "没供电" in T.tip_bar(t)
+    # 模式关：喂什么都不落笔；取零点被拒绝（UNAVAILABLE）
+    t = tip_feed(sh, 900, 200)
+    assert not t["down"] and t["pressure"] == 0 and not t["powered"]
+    assert d.request(T.OP_TIP, T.encode_tip_sub(T.TIP_SUB_ZERO))["code"] == 6
+    # 只上报模式：供电 → 自动取零 → 按压（负方向）→ 压力、落笔
+    t = d.ok(T.OP_TIP, T.encode_tip_mode(T.TIP_MODES["report"]))["tip"]
+    assert t["mode"] == 2 and t["powered"] and not t["zeroed"]
+    assert "还没取到零点" in T.fmt_tip(t) and "取零点中" in T.tip_bar(t)
+    t = tip_feed(sh, 1652, 64)
+    assert t["zeroed"] and t["baseline_mv"] == 1652 and t["raw_mv"] == 1652 and t["pressure"] == 0 and t["stable"]
+    t = tip_feed(sh, 1552, 20)
+    assert t["down"] and abs(t["pressure"] - 512) <= 3 and t["raw_mv"] == 1552 and t["baseline_mv"] == 1652, t
+    text = T.fmt_tip(t)
+    assert "落笔" in text and "偏移 -100 mV" in text and "只上报" in text, text
+    bar = T.tip_bar(t)
+    assert bar.startswith("落笔") and bar.count("#") == 16, bar
+    # 设门限与量程：量程减半，压力翻倍封顶
+    t = d.ok(T.OP_TIP, T.encode_tip_levels(600, 300, 100))["tip"]
+    assert (t["down_thr"], t["up_thr"], t["full_scale_mv"]) == (600, 300, 100) and t["baseline_mv"] == 1652
+    assert tip_feed(sh, 1552, 4)["pressure"] == 1023
+    t = tip_feed(sh, 1612, 20)                       # 偏移 40 mV = 409，高于抬笔门限 300，仍落笔
+    assert t["down"] and abs(t["pressure"] - 409) <= 3
+    t = tip_feed(sh, 1632, 20)                       # 偏移 20 mV = 205，抬笔
+    assert not t["down"]
+    # 手动取零点：在新位置取到
+    assert d.ok(T.OP_TIP, T.encode_tip_sub(T.TIP_SUB_ZERO))["tip"]["zeroed"] is False
+    assert tip_feed(sh, 1700, 70)["baseline_mv"] == 1700
+    # 饱和
+    t = tip_feed(sh, 60, 20)
+    assert t["saturated"] and t["down"] and t["pressure"] == 1023 and "饱和" in T.fmt_tip(t) and "饱和" in T.tip_bar(t)
+    # 落笔即左键 + 落笔振动；保存与保存失败
+    t = d.ok(T.OP_TIP, T.encode_tip_mode(T.TIP_MODES["click"], True))["tip"]
+    assert t["mode"] == 1 and t["haptic"] and "落笔振动开" in T.fmt_tip(t)
+    assert d.ok(T.OP_TIP, T.encode_tip_sub(T.TIP_SUB_SAVE))["tip"]["mode"] == 1
+    sh.cmd("savefail 1")
+    assert d.request(T.OP_TIP, T.encode_tip_sub(T.TIP_SUB_SAVE))["code"] == 4
+    sh.cmd("savefail 0")
+    # 关掉：断电、抬笔
+    t = d.ok(T.OP_TIP, T.encode_tip_mode(0))["tip"]
+    assert not t["powered"] and not t["down"] and not t["zeroed"] and t["pressure"] == 0
+    # 固件拒绝的帧
+    for bad in (bytes([5]) + bytes(15), bytes([0, 1]) + bytes(14), bytes([3, 3]) + bytes(14), bytes([3, 1, 2]) + bytes(13),
+                bytes([2, 0, 30, 0, 30, 0, 200, 0]) + bytes(8), bytes([2, 0, 40, 0, 25, 0, 19, 0]) + bytes(8),
+                bytes([2, 0, 0, 4, 25, 0, 200, 0]) + bytes(8), bytes([1]) + bytes(7) + bytes([1]) + bytes(7)):
+        assert d.request(T.OP_TIP, bad)["code"] == 3, bad.hex()
+    # 原有操作不受影响
+    assert d.get()["cfg"]["sens"] == 28.0 and d.ok(T.OP_PEN)["pen"]["mv"] == 3987
+    sh.close()
+
+
+def test_tip_payloads():
+    assert T.encode_tip_sub(T.TIP_SUB_ZERO) == bytes([1]) + bytes(15)
+    assert T.encode_tip_levels(40, 25, 200) == bytes([2, 0, 40, 0, 25, 0, 200, 0]) + bytes(8)
+    assert T.encode_tip_levels(1023, 1, 1500) == bytes([2, 0, 0xFF, 0x03, 1, 0, 0xDC, 0x05]) + bytes(8)
+    assert T.encode_tip_mode(1, True) == bytes([3, 1, 1]) + bytes(13) and T.encode_tip_mode(2) == bytes([3, 2, 0]) + bytes(13)
+    for bad in (lambda: T.encode_tip_levels(25, 25, 200), lambda: T.encode_tip_levels(1024, 25, 200),
+                lambda: T.encode_tip_levels(40, 0, 200), lambda: T.encode_tip_levels(40, 25, 19),
+                lambda: T.encode_tip_levels(40, 25, 1501), lambda: T.encode_tip_mode(3),
+                lambda: T.encode_tip_sub(T.TIP_SUB_MODE)):
+        try:
+            bad()
+            raise AssertionError("越界参数应在电脑端就报错")
+        except ValueError:
+            pass
+    t = T.decode_tip(bytes([0x74, 0x06, 0x74, 0x06, 0, 0, 0x23, 1, 40, 0, 25, 0, 200, 0, 3, 2]))
+    assert t["raw_mv"] == 1652 and t["powered"] and t["zeroed"] and not t["down"] and t["driver_ok"] and t["noise_mv"] == 3
+    assert "卡住保护触发过 2 次" in T.fmt_tip(t) and T.tip_bar(t).startswith("抬笔    0 |")
+    assert set(T.TIP_MODE_TEXT) == set(T.TIP_MODES.values()) == {0, 1, 2}
+
+
+def test_cli_tip_commands():
+    """tip 命令行走一遍：传输层换成 shim，其余是 main() 的真实代码。"""
+    sh = Shim()
+
+    class CliTransport(ShimTransport):
+        def close(self):
+            pass
+
+    def run(argv):
+        out, err = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            rc = T.main(argv)
+        return rc, out.getvalue(), err.getvalue()
+
+    orig = T.HidapiTransport
+    T.HidapiTransport = lambda: CliTransport(sh)
+    try:
+        rc, out, _ = run(["tip"])
+        assert rc == 0 and "书写模式 关" in out and "霍尔没供电" in out, out
+        rc, _, err = run(["tip", "zero"])
+        assert rc == 2 and "霍尔没供电" in err and "tip mode" in err, err
+        rc, out, _ = run(["tip", "mode", "click", "--haptic", "on"])
+        assert rc == 0 and "落笔即左键，落笔振动开" in out and "未保存" in out, out
+        rc, out, _ = run(["tip", "mode", "report"])           # 不带 --haptic：保持原设置
+        assert rc == 0 and "只上报，落笔振动开" in out, out
+        tip_feed(sh, 1650, 64)
+        rc, out, _ = run(["tip", "set", "--range", "100"])     # 只改量程，门限保持
+        assert rc == 0 and "门限 落笔 40 / 抬笔 25，量程 100 mV" in out, out
+        rc, out, _ = run(["tip", "set", "--down", "200", "--up", "150"])
+        assert rc == 0 and "门限 落笔 200 / 抬笔 150，量程 100 mV" in out, out
+        tip_feed(sh, 1700, 10)
+        rc, out, _ = run(["tip", "status"])
+        assert rc == 0 and "落笔  压力 512" in out and "偏移 +50 mV" in out, out
+        rc, out, _ = run(["tip", "watch", "-s", "0.1"])
+        assert rc == 0 and "落笔  512 |################" in out and out.count("读数 1700 基线 1650 mV") >= 2, out
+        rc, out, _ = run(["tip", "save"])
+        assert rc == 0 and "已保存" in out
+        rc, out, _ = run(["vib", "--pattern", "tick"])
+        assert rc == 0 and "当前强度 100%" in out
+        for argv in (["tip", "mode"], ["tip", "mode", "draw"], ["tip", "set"], ["tip", "set", "--up", "200"],   # 此时落笔门限是 200，抬笔门限不能等于它
+                    
+                     ["tip", "set", "--range", "5"], ["tip", "zero", "now"], ["tip", "save", "x"]):
+            rc, _, err = run(argv)
+            assert rc == 2 and "错误" in err, (argv, rc, err)
+    finally:
+        T.HidapiTransport = orig
+    sh.close()
 
 
 def test_cli_pen_commands():
@@ -517,7 +659,7 @@ def test_cli_pen_commands():
     orig = T.HidapiTransport
     T.HidapiTransport = lambda: CliTransport(sh)
     try:
-        for argv, want in ((["power"], "3987 mV"), (["info"], "3987 mV"),
+        for argv, want in ((["power"], "3987 mV"), (["info"], "3987 mV"), (["info"], "书写模式 关"),
                            (["vib", "--pattern", "warn", "--strength", "60", "--mode", "lra"], "LRA 方波，当前强度 60%"),
                            (["vib"], "ERM 直流，当前强度 100%"),
                            (["led", "rgb", "255", "0", "0", "--ms", "500"], "强制颜色，当前 R/G/B = 255/0/0"),

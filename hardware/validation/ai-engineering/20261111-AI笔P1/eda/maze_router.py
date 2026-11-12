@@ -279,7 +279,7 @@ def route_net(bd, net):
 
 ORDER0 = """UART_RX UART_TX LED_R LED_G LED_B LED_K1 LED_K2 LED_K3 MCU_EN 3V3 BOOT_N VBAT_ADC KEY_S VBUS_DET
 HALL_PWR PRESS_ADC MIC_DOUT I2S_BCLK I2S_WS KEY_L KEY_V KEY_R IMU_INT I2C_SDA I2C_SCL USB_DM USB_DP SPK_DIN AMP_EN MOTOR_EN MOT_N
-VBUS_DIV VBUS VSYS VBAT PWR_EN CC1 CC2 CHG_PROG CHG_LED_K CHG_LED_A SPK_P SPK_N GND""".split()
+VBUS_DIV VBUS VSYS VBAT PWR_EN CC1 CC2 CHG_PROG CHG_LED_K CHG_LED_A SPK_P SPK_N""".split()   # 不含 GND：地靠两面铺铜和缝合过孔
 KEEP_NETS = ("RF_IN", "ANT_FEED")
 
 
@@ -313,6 +313,16 @@ def fanout(bd, state):
     # 让线先在顶层散开，过孔落到更远、能错开的地方。
     tip = 3.41 + 0.335
     bd.novia |= bd._rect_mask(cx + tip, cx + tip + 2.3, cy - 3.2, cy + 3.2)
+    # USB 座的 12 个信号/电源焊盘（0.5 mm 脚距）同理：先向板内引一小段，前方留禁孔带
+    jx = LAY.P["J1"][1]
+    for p in state["pads"]:
+        if p["d"] != "J1" or not p["net"] or p["net"] == "GND" or p["hole"] or p["layer"] != 1:
+            continue
+        px, py = p["x"] * MIL, p["y"] * MIL
+        line = {"net": p["net"], "layer": 1, "x1": round(px, 3), "y1": round(py, 3), "x2": round(px - 1.5, 3), "y2": round(py, 3), "w": TW}
+        bd.add_line(p["net"], 0, line["x1"], line["y1"], line["x2"], line["y2"], TW)
+        out.setdefault(p["net"], []).append(line)
+    bd.novia |= bd._rect_mask(jx - 2.474 - 0.65 - 2.4, jx - 2.474 + 0.7, -3.9, 3.9)
     return out
 
 

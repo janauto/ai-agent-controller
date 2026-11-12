@@ -53,11 +53,13 @@ def validate(b):
             errors.append(f"{name}: GPIO{g} 不是 ADC1 通道")
         if p.get("pull") not in (None, "up", "down"):
             errors.append(f"{name}: pull 只能是 up/down")
+        if p.get("netlist_pending") not in (None, True):
+            errors.append(f"{name}: netlist_pending 只能写 true，核对完就删掉这个字段")
     if pins.get("USB_DM", {}).get("gpio") != 19 or pins.get("USB_DP", {}).get("gpio") != 20:
         errors.append("USB D-/D+ 必须是 GPIO19/20")
     if pins.get("UART_TX", {}).get("gpio") != 43 or pins.get("UART_RX", {}).get("gpio") != 44:
         errors.append("调试串口必须是 U0TXD/U0RXD（GPIO43/44）")
-    for must_off in ("AMP_EN", "MOTOR_EN"):
+    for must_off in ("AMP_EN", "MOTOR_EN", "HALL_PWR"):
         if pins.get(must_off, {}).get("boot_level") != 0:
             errors.append(f"{must_off} 上电必须为 0")
     for k in b["keys"]:
@@ -85,6 +87,23 @@ def validate(b):
         errors.append("haptic.logic_margin_ms 需不小于 20，且留给样式的时间不少于 100 ms")
     if not 50 <= h["lra_hz"] <= 500:
         errors.append("haptic.lra_hz 需在 50–500")
+    if pins.get("PRESS_ADC", {}).get("dir") != "adc" or pins["PRESS_ADC"]["gpio"] == pins["VBAT_ADC"]["gpio"]:
+        errors.append("PRESS_ADC 必须是 ADC1 通道，且不能和 VBAT_ADC 同一个脚")
+    tp = b["tip"]
+    if not 50 <= tp["sample_hz"] <= 500 or 1000 % tp["sample_hz"]:
+        errors.append("tip.sample_hz 需在 50–500 且能整除 1000（按毫秒节拍采样）")
+    if not 3 <= tp["oversample"] <= 16:
+        errors.append("tip.oversample 需在 3–16（去掉最高最低后平均）")
+    if not 1 <= tp["power_settle_ms"] <= 50:
+        errors.append("tip.power_settle_ms 需在 1–50（DRV5055 上电时间典型 175 µs）")
+    if not 1 <= tp["up"] < tp["down"] <= 1023:
+        errors.append("tip 门限需满足 1 ≤ up < down ≤ 1023")
+    if not 20 <= tp["full_scale_mv"] <= 1500:
+        errors.append("tip.full_scale_mv 需在 20–1500")
+    if not 0 < tp["sat_low_mv"] < tp["sat_high_mv"] <= 3100:
+        errors.append("tip 饱和门限需满足 0 < sat_low < sat_high ≤ 3100（ADC 12 dB 档量程）")
+    if not 8 <= tp["zero_samples"] <= 255 or not 1 <= tp["confirm"] <= 8 or not 4 <= tp["drift_shift"] <= 14:
+        errors.append("tip.zero_samples 需在 8–255，confirm 1–8，drift_shift 4–14")
     bt = b["battery"]
     if not bt["cutoff_mv"] < bt["low_mv"] < bt["low_clear_mv"] < 4200:
         errors.append("battery 阈值需满足 cutoff < low < low_clear < 4200")
@@ -111,6 +130,7 @@ def render(b):
     ]
     for name, p in pins.items():
         extra = (", active low" if p.get("active_low") else "") + (f", pull {p['pull']}" if p.get("pull") else "")
+        extra += "；待网表核对" if p.get("netlist_pending") else ""
         h.append(f"#define BSP_PIN_{name} {p['gpio']} /* net {p['net']}, {p['dir']}{extra} */")
     h.append("")
     outs = [(n, p) for n, p in pins.items() if p["dir"] == "out"]
@@ -142,6 +162,12 @@ def render(b):
     bt = b["battery"]
     h.append(f"#define BSP_VBAT_ADC_CHANNEL {pins['VBAT_ADC']['gpio'] - 1} /* ADC1_CH{pins['VBAT_ADC']['gpio'] - 1} = GPIO{pins['VBAT_ADC']['gpio']} */")
     h.append(f"#define BSP_VBAT_SAMPLES {bt['samples']}u")
+    tp = b["tip"]
+    h.append("/* 笔尖压感：线性霍尔 DRV5055A3，HALL_PWR 高 = 供电；输出直连 ADC1，与电池电压共用同一个 ADC 单元 */")
+    h.append(f"#define BSP_PRESS_ADC_CHANNEL {pins['PRESS_ADC']['gpio'] - 1} /* ADC1_CH{pins['PRESS_ADC']['gpio'] - 1} = GPIO{pins['PRESS_ADC']['gpio']} */")
+    h.append(f"#define BSP_TIP_PERIOD_MS {1000 // tp['sample_hz']}u /* {tp['sample_hz']} Hz */")
+    h.append(f"#define BSP_TIP_OVERSAMPLE {tp['oversample']}u")
+    h.append(f"#define BSP_TIP_SETTLE_MS {tp['power_settle_ms']}u")
     h.append("")
 
     top, bot = bt["divider_top_ohm"], bt["divider_bottom_ohm"]
@@ -171,6 +197,18 @@ def render(b):
         f"#define AK_HAPTIC_HARD_LIMIT_MS {hp['max_on_ms']}u",
         f"#define AK_HAPTIC_COOLDOWN_MS {hp['cooldown_ms']}u",
         f"#define AK_HAPTIC_ERM_KICK_MS {hp['erm_kick_ms']}u",
+        "/* 笔尖压感（默认值；门限、量程、模式可经配置通道 0x1D 改并存 NVS） */",
+        f"#define AK_TIP_SAMPLE_HZ {tp['sample_hz']}u",
+        f"#define AK_TIP_ZERO_SAMPLES {tp['zero_samples']}u",
+        f"#define AK_TIP_STABLE_MV {tp['stable_mv']}u",
+        f"#define AK_TIP_SAT_LOW_MV {tp['sat_low_mv']}u",
+        f"#define AK_TIP_SAT_HIGH_MV {tp['sat_high_mv']}u",
+        f"#define AK_TIP_FULL_SCALE_MV {tp['full_scale_mv']}u",
+        f"#define AK_TIP_DOWN {tp['down']}u",
+        f"#define AK_TIP_UP {tp['up']}u",
+        f"#define AK_TIP_CONFIRM {tp['confirm']}u",
+        f"#define AK_TIP_DRIFT_SHIFT {tp['drift_shift']}u",
+        f"#define AK_TIP_STUCK_MS {tp['stuck_ms']}u",
         "/* 状态灯亮度上限（百分比） */",
         f"#define AK_LED_MAX_PERCENT {led['max_percent']}u",
         "#endif",
@@ -192,7 +230,8 @@ def main():
         if stale:
             print("生成文件已过期，请运行 tools/gen_board.py：" + ", ".join(str(p.relative_to(ROOT)) for p in stale))
             return 1
-        print(f"OK {len(b['pins'])} 个引脚，生成文件与 board.json 一致")
+        pending = [n for n, p in b["pins"].items() if p.get("netlist_pending")]
+        print(f"OK {len(b['pins'])} 个引脚，生成文件与 board.json 一致" + (f"（{'、'.join(pending)} 待网表核对）" if pending else ""))
         return 0
     OUT_PINS.write_text(pins_h)
     OUT_CORE.write_text(core_h)

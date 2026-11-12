@@ -1,5 +1,7 @@
 #include "devcfg.h"
+#include "haptic.h"
 #include "ledfx.h"
+#include "tip.h"
 #include "protocol.h"
 #include <assert.h>
 #include <stdio.h>
@@ -166,7 +168,7 @@ int main(void)
     ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
     assert(out[2] == AK_DCFG_BUSY && pen_calls == 3);
     pen_code = AK_DCFG_OK;
-    static const struct { unsigned at; uint8_t v; } bad_vib[] = {{0, 'X'}, {4, 0}, {4, 5}, {5, 0}, {5, 101}, {6, 3}, {7, 1}, {15, 1}};
+    static const struct { unsigned at; uint8_t v; } bad_vib[] = {{0, 'X'}, {4, 0}, {4, AK_HAP_COUNT}, {5, 0}, {5, 101}, {6, 3}, {7, 1}, {15, 1}};
     for (unsigned i = 0; i < sizeof bad_vib / sizeof bad_vib[0]; i++) {
         uint8_t t[16]; memcpy(t, vib, 16); t[bad_vib[i].at] = bad_vib[i].v;
         frame(in, AK_DCFG_HAPTIC_TEST, S, t);
@@ -203,9 +205,57 @@ int main(void)
     frame(in, AK_DCFG_AUDIO_STATUS, S, NULL);
     ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
     assert(out[2] == AK_DCFG_UNAVAILABLE && pen_calls == 6);
-    frame(in, 0x1D, S, NULL); assert(!ak_devcfg_owns(in, 32));
+
+    /* 笔尖压感 0x1D：子命令在负载[0]，前 8 个字节原样交给回调；越界和多余字段都不送到回调 */
+    frame(in, AK_DCFG_TIP, S, NULL);                                     /* 子命令 0 读状态 */
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, io, out, &apply, &after);
+    check_reply(out, AK_DCFG_TIP, AK_DCFG_UNAVAILABLE);                  /* 没有回调 */
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
+    check_reply(out, AK_DCFG_TIP, AK_DCFG_OK);
+    assert(pen_calls == 7 && pen_op == AK_DCFG_TIP && pen_args[0] == AK_TIP_SUB_STATUS && out[12] == 0x3C && out[27] == 0xC3 && !apply);
+    uint8_t tip_levels[16] = {AK_TIP_SUB_LEVELS, 0, 60, 0, 30, 0, 0x2C, 0x01};   /* 落笔 60，抬笔 30，量程 300 mV */
+    frame(in, AK_DCFG_TIP, S, tip_levels);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_OK && pen_calls == 8 && !memcmp(pen_args, tip_levels, 8));
+    uint8_t tip_mode[16] = {AK_TIP_SUB_MODE, AK_TIP_CLICK, 1};          /* 落笔即左键 + 落笔振动 */
+    frame(in, AK_DCFG_TIP, S, tip_mode);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_OK && pen_calls == 9 && pen_args[0] == AK_TIP_SUB_MODE && pen_args[1] == AK_TIP_CLICK && pen_args[2] == 1);
+    uint8_t tip_zero[16] = {AK_TIP_SUB_ZERO};
+    frame(in, AK_DCFG_TIP, S, tip_zero);
+    pen_code = AK_DCFG_UNAVAILABLE;                                     /* 霍尔没供电：回调的结果码原样带回 */
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_UNAVAILABLE && pen_calls == 10);
+    uint8_t tip_save[16] = {AK_TIP_SUB_SAVE};
+    frame(in, AK_DCFG_TIP, S, tip_save);
+    pen_code = AK_DCFG_STORAGE;
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_STORAGE && pen_calls == 11 && saved == 1);   /* 不会误触发指向参数的保存 */
+    pen_code = AK_DCFG_OK;
+    static const uint8_t bad_tip[][16] = {
+        {AK_TIP_SUB_COUNT},                                   /* 没有这个子命令 */
+        {AK_TIP_SUB_STATUS, 1},                               /* 读状态带了参数 */
+        {AK_TIP_SUB_ZERO, 0, 0, 0, 0, 0, 0, 1},               /* 取零点带了参数 */
+        {AK_TIP_SUB_SAVE, 0, 1},                              /* 保存带了参数 */
+        {AK_TIP_SUB_LEVELS, 0, 30, 0, 30, 0, 200, 0},         /* 抬笔门限不小于落笔门限 */
+        {AK_TIP_SUB_LEVELS, 0, 40, 0, 0, 0, 200, 0},          /* 抬笔门限 0 */
+        {AK_TIP_SUB_LEVELS, 0, 0x00, 0x04, 25, 0, 200, 0},    /* 落笔门限 1024 */
+        {AK_TIP_SUB_LEVELS, 0, 40, 0, 25, 0, 19, 0},          /* 量程 19 mV */
+        {AK_TIP_SUB_LEVELS, 0, 40, 0, 25, 0, 0xDD, 0x05},     /* 量程 1501 mV */
+        {AK_TIP_SUB_LEVELS, 1, 40, 0, 25, 0, 200, 0},         /* 保留字节非零 */
+        {AK_TIP_SUB_MODE, AK_TIP_MODE_COUNT},                 /* 没有这种模式 */
+        {AK_TIP_SUB_MODE, 1, 2},                              /* 振动标志只有 bit0 */
+        {AK_TIP_SUB_MODE, 1, 0, 1},                           /* 多余字段 */
+        {AK_TIP_SUB_STATUS, 0, 0, 0, 0, 0, 0, 0, 1},          /* 第 8 个字节以后必须为 0 */
+    };
+    for (unsigned i = 0; i < sizeof bad_tip / sizeof bad_tip[0]; i++) {
+        frame(in, AK_DCFG_TIP, S, bad_tip[i]);
+        ak_devcfg_process(&cfg, 2, false, S, in, 32, pio, out, &apply, &after);
+        assert(out[2] == AK_DCFG_VALUE && pen_calls == 11);
+    }
+    frame(in, 0x1E, S, NULL); assert(!ak_devcfg_owns(in, 32));
     frame(in, 0x0F, S, NULL); assert(!ak_devcfg_owns(in, 32));
 
-    puts("PASS 配置通道：读/写/保存/校准/遥测/下载口令/默认值/音频/笔状态/试振/设灯；错 session/CRC/参数/口令/保留字节均拒绝");
+    puts("PASS 配置通道：读/写/保存/校准/遥测/下载口令/默认值/音频/笔状态/试振/设灯/笔尖；错 session/CRC/参数/口令/保留字节均拒绝");
     return 0;
 }

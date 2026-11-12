@@ -5,14 +5,15 @@
   "psram_bytes": 8388608,
   "sdk": "5.2.3",
   "source": {
-    "netlist": "hardware/validation/ai-engineering/20261111-AI笔P1/证据/网表回读-加非连接标识后.json",
-    "netlist_sha256": "4d4d7e1f01f3e71aa125551b2374c84c1bb5cf0b02e297c2ad6a30e325106850",
+    "netlist": "hardware/validation/ai-engineering/20261111-AI笔P1/证据/网表回读-加压感后.json",
+    "netlist_sha256": "12ab5dfbb0255e4ce1e4bcffac8c1902035a5412bffb80158ba424c0dcc050ca",
     "eda_project_uuid": "584e735356994bad95ca9e4e224750d0",
-    "schematic": "AI 笔 P1 原理图（2026-11-11 网表回读零差异、DRC 零条目）",
+    "schematic": "AI 笔 P1 原理图（2026-11-12 加笔尖压感后的网表回读）",
     "mcu_designator": "U1"
   },
   "pins": {
     "BOOT_N":   {"gpio": 0,  "net": "BOOT_N",   "dir": "strap"},
+    "PRESS_ADC": {"gpio": 1, "net": "PRESS_ADC", "dir": "adc"},
     "VBUS_DET": {"gpio": 7,  "net": "VBUS_DET", "dir": "in"},
     "KEY_S":    {"gpio": 8,  "net": "KEY_S",    "dir": "in",  "active_low": true, "pull": "up"},
     "VBAT_ADC": {"gpio": 9,  "net": "VBAT_ADC", "dir": "adc"},
@@ -31,6 +32,7 @@
     "LED_R":    {"gpio": 38, "net": "LED_R",    "dir": "out", "boot_level": 1, "active_low": true},
     "LED_G":    {"gpio": 39, "net": "LED_G",    "dir": "out", "boot_level": 1, "active_low": true},
     "LED_B":    {"gpio": 40, "net": "LED_B",    "dir": "out", "boot_level": 1, "active_low": true},
+    "HALL_PWR": {"gpio": 41, "net": "HALL_PWR", "dir": "out", "boot_level": 0},
     "UART_TX":  {"gpio": 43, "net": "UART_TX",  "dir": "uart"},
     "UART_RX":  {"gpio": 44, "net": "UART_RX",  "dir": "uart"},
     "AMP_EN":   {"gpio": 47, "net": "AMP_EN",   "dir": "out", "boot_level": 0},
@@ -52,7 +54,11 @@
     {"ref": "U7", "pin": "VDD",   "net": "VBAT",     "why": "功放由电池供电，3.3 V 高电平落在右声道窗口"},
     {"ref": "Q2", "pin": "G",     "net": "MOTOR_EN", "why": "N 管低边驱动马达，高 = 通电"},
     {"ref": "R17", "pin": "1",    "net": "VBAT",     "why": "电池分压上臂"},
-    {"ref": "R18", "pin": "2",    "net": "GND",      "why": "电池分压下臂"}
+    {"ref": "R18", "pin": "2",    "net": "GND",      "why": "电池分压下臂"},
+    {"ref": "U8", "pin": "VCC",   "net": "HALL_PWR", "why": "霍尔 DRV5055 由 GPIO 供电，不书写时断电"},
+    {"ref": "U8", "pin": "OUT",   "net": "PRESS_ADC", "why": "霍尔输出直连 ADC，没有分压"},
+    {"ref": "U8", "pin": "GND",   "net": "GND",      "why": "霍尔地"},
+    {"ref": "C22", "pin": "1",    "net": "HALL_PWR", "why": "霍尔电源去耦"}
   ],
   "i2c": {"frequency_hz": 100000, "timeout_ms": 20, "retries": 2,
           "addr7": {"BMI270": 104}},
@@ -64,6 +70,10 @@
   "battery": {"divider_top_ohm": 1000000, "divider_bottom_ohm": 1000000, "samples": 16, "period_ms": 2000,
               "trim_mv": 0, "low_mv": 3300, "low_clear_mv": 3400, "cutoff_mv": 3100, "confirm_count": 3,
               "absent_below_mv": 2500},
+  "tip": {"sample_hz": 200, "oversample": 8, "power_settle_ms": 2,
+          "zero_samples": 64, "stable_mv": 12, "sat_low_mv": 150, "sat_high_mv": 2950,
+          "full_scale_mv": 200, "down": 40, "up": 25, "confirm": 2,
+          "drift_shift": 9, "stuck_ms": 20000},
   "timing_ms": {"debounce": 25, "voice_hold": 280, "voice_double": 300, "side_hold": 180, "host_lease": 750},
-  "status": "引脚来自 2026-11-11 原理图网表；尚未打板，电气、时序、阈值均未实测"
+  "status": "引脚来自 2026-11-12 原理图网表（加笔尖压感后）；尚未打板，电气、时序、阈值均未实测"
 }

@@ -41,6 +41,22 @@ const vibPayload = encodeVib, ledPayload = encodeLed;
 const rawVib = (pattern, strength, mode = 0) => { const p = new Uint8Array(16); p.set([0x56, 0x49, 0x42, 0x21, pattern, strength, mode]); return p; }; // "VIB!"
 const failText = async (b, promise) => { try { await b.wait(promise); return ''; } catch (e) { return e.message; } };
 
+// 笔尖压感 0x1D（固件 devcfg.h / tip.h）。上位机网页还没有这部分编解码，这里按固件的字节布局自己拼和解；
+// 回复里 16 字节状态在 r.cfgBytes（网页会把它当指向参数解一遍放在 r.cfg 里，那份没意义，不用）。
+const TIP_OP = 0x1d;
+const TIP = { OFF: 0, CLICK: 1, REPORT: 2 };
+const tipSub = (n) => { const p = new Uint8Array(16); p[0] = n; return p; };
+const tipMode = (mode, haptic = false) => { const p = new Uint8Array(16); p.set([3, mode, haptic ? 1 : 0]); return p; };
+const tipLevels = (down, up, fs) => { const p = new Uint8Array(16); p.set([2, 0, down & 255, down >> 8, up & 255, up >> 8, fs & 255, fs >> 8]); return p; };
+const tipDecode = (r) => { const b = r.cfgBytes; return {
+  raw: b[0] | (b[1] << 8), base: b[2] | (b[3] << 8), pressure: b[4] | (b[5] << 8),
+  powered: !!(b[6] & 1), zeroed: !!(b[6] & 2), down: !!(b[6] & 4), sat: !!(b[6] & 8), haptic: !!(b[6] & 16), driverOk: !!(b[6] & 32), stable: !!(b[6] & 64),
+  mode: b[7], downThr: b[8] | (b[9] << 8), upThr: b[10] | (b[11] << 8), fullScale: b[12] | (b[13] << 8), noise: b[14], rezero: b[15] }; };
+const tipReq = async (b, h, payload = tipSub(0)) => tipDecode(await b.wait(h.client.request(TIP_OP, payload)));
+// 开一个书写模式并等自动取零完成（64 个样本 × 5 ms，再加供电稳定时间）
+const tipOn = async (b, h, mode, haptic = false) => { await tipReq(b, h, tipMode(mode, haptic)); await b.tick(400); return tipReq(b, h); };
+const press = (b, mv) => b.cmd(`f tip_mv ${mv}`);
+
 function parseReportDesc(d) {
   const out = {}; let page = 0, usage = 0, id = 0, size = 0, count = 0, depth = 0, top = null;
   for (let i = 0; i < d.length;) {
@@ -560,6 +576,266 @@ export const scenarios = [
     b.key(0); await b.tick(100); h.link.releaseHost(); await b.tick(100);
     panel.stop(); const n1 = reads(); await b.tick(6000);
     c('面板停止后不再发帧', reads() === n1 && panel.phase === 'off');
+  } },
+  { id: 'T1', title: '书写模式默认关：霍尔不供电，不落笔；遥测行兼容现有上位机', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    let t = await tipReq(b, h), s = await b.read();
+    c('默认模式关，霍尔没供电', t.mode === TIP.OFF && !t.powered && !t.zeroed && t.driverOk && s.sim.tip_on === 0 && s.sim.tip_power_ons === 0, JSON.stringify(t));
+    c('默认门限 40 / 25、量程 200 mV', t.downThr === 40 && t.upThr === 25 && t.fullScale === 200);
+    press(b, 900); await b.tick(1000);
+    t = await tipReq(b, h); s = await b.read();
+    c('没供电时 ADC 上是什么都不算落笔，也不采样', !t.down && t.pressure === 0 && b.mouse.b === 0 && s.sim.tip_samples === 0, `样本 ${s.sim.tip_samples}`);
+    c('没供电时取零点被明确拒绝', (await failText(b, h.client.request(TIP_OP, tipSub(1)))) !== '');
+    const tel = new Telemetry({ onSample: (d) => { (h.tel ??= []).push(d); }, onLog: () => {} });
+    await b.wait(tel.connect(b.port)); await b.wait(h.client.telemetry(true)); await b.tick(500);
+    c('imu 遥测行多了 p / pd / pmv 三个字段，现有 telemetry.js 照常解析、没有丢弃', tel.dropped === 0 && h.tel.length > 40 && h.tel.every((d) => d.p === 0 && d.pd === 0 && d.pmv === 0), `样本 ${h.tel.length}，丢弃 ${tel.dropped}`);
+    await b.wait(tel.close());
+    c('读笔尖状态不影响指向参数和电量通道', (await b.wait(h.client.get())).cfg.sens === 28 && penStatus(await b.wait(h.client.request(PEN_OP.STATUS))).valid);
+  } },
+  { id: 'T2', title: '模式 1 落笔即左键：边写边出笔画', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    let t = await tipOn(b, h, TIP.CLICK);
+    let s = await b.read();
+    c('开模式后霍尔上电并自动取到零点', t.mode === TIP.CLICK && t.powered && t.zeroed && near(t.base, 1650, 2) && t.pressure < 10 && s.sim.tip_on === 1 && s.sim.tip_power_ons === 1, JSON.stringify(t));
+    c('采样约 200 Hz', near(s.sim.tip_samples, 80, 8), `约 400 ms 内 ${s.sim.tip_samples} 个`);
+    c('取零期间没有误按左键', b.mouse.b === 0 && b.mouse.edges.length === 0);
+    // 对照：先空转 1 s 量位移
+    b.move(yawRight(30)); await b.tick(1000); b.move([0, 0, 0]); await b.tick(300);
+    const x1 = b.mouse.x;
+    // 转动中途落笔 400 ms 再抬笔（负方向偏移 120 mV）
+    b.move(yawRight(30)); await b.tick(300);
+    const t0 = b.ms; press(b, 1530);
+    const lat = await b.until(() => b.mouse.b === 1, 100);
+    c('落笔后 25 ms 内按下鼠标左键', lat >= 0 && lat <= 25, `${lat} ms`);
+    await b.tick(50);                                       // 读数过一阶低通，落笔判定时还没走完
+    t = await tipReq(b, h);
+    c('压力 = 偏移 120 mV / 量程 200 mV ≈ 614', t.down && near(t.pressure, 614, 12) && near(t.raw, 1530, 2), `${t.pressure}`);
+    await b.tick(400 - (b.ms - t0)); const t1 = b.ms; press(b, 1650);
+    const rel = await b.until(() => b.mouse.b === 0, 100);
+    c('抬笔后 30 ms 内松开左键', rel >= 0 && rel <= 30, `${rel} ms`);
+    await b.tick(1000 - (b.ms - (t0 - 300))); b.move([0, 0, 0]); await b.tick(300);
+    const x2 = b.mouse.x - x1;
+    c('落笔、抬笔不冻结光标：这 1 s 的位移和对照组一样（笔画开头不被吃掉）', near(x2, x1, 12), `对照 ${x1}，带落笔 ${x2}`);
+    c('整个过程只有一次按下、一次松开', b.mouse.edges.length === 2 && b.mouse.edges[0].to === 1 && b.mouse.edges[1].to === 0, JSON.stringify(b.mouse.edges));
+    // 对照：物理 L 键的按下沿会触发点击稳定（冻结约 70 ms），位移明显变少
+    const x3a = b.mouse.x; b.move(yawRight(30)); await b.tick(300); b.key(1); await b.tick(400); b.key(0); await b.tick(300); b.move([0, 0, 0]); await b.tick(300);
+    c('对照：物理 L 键仍然有点击稳定（位移比不按键少）', b.mouse.x - x3a < x1 - 40, `${b.mouse.x - x3a} 对 ${x1}`);
+    // 正方向偏移同样算落笔（磁铁装向不定）
+    press(b, 1770); await b.tick(40);
+    c('电压往高处偏同样落笔', b.mouse.b === 1 && (await tipReq(b, h)).down);
+    press(b, 1650); await b.tick(60);
+    c('回到基线抬笔', b.mouse.b === 0);
+    c('没发 HELLO/CLAIM，系统鼠标一直归设备', hellos(b) === 0 && h.link.owner === 'POINTER');
+    // 关掉模式：断电
+    press(b, 1530); await b.tick(40);
+    t = await tipReq(b, h, tipMode(TIP.OFF)); await b.tick(20);
+    c('落笔中关掉书写模式：左键马上松开，霍尔断电', b.mouse.b === 0 && !t.powered && !t.down && (await b.read()).sim.tip_on === 0);
+  } },
+  { id: 'T3', title: '落笔 / 抬笔回差：压力在门限之间晃不抖动', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    b.cmd('f tip_noise 0');                                // 这一条把噪声关掉，偏移量才能卡在门限边上
+    await tipOn(b, h, TIP.CLICK);
+    press(b, 1650 + 7); await b.tick(500);                 // 7 mV ≈ 36，没到落笔门限 40
+    c('没到落笔门限不按键', b.mouse.b === 0 && (await tipReq(b, h)).pressure === 36);
+    press(b, 1650 + 9); await b.tick(40);                  // 9 mV ≈ 46
+    c('越过落笔门限：按下', b.mouse.b === 1);
+    for (let i = 0; i < 100; i++) { press(b, 1650 + (i % 2 ? 7 : 6)); await b.tick(20); }   // 31–36，在 25 和 40 之间
+    c('在两个门限之间晃 2 s：保持按下，没有多余的沿', b.mouse.b === 1 && b.mouse.edges.length === 1, JSON.stringify(b.mouse.edges));
+    press(b, 1650 + 4); await b.tick(40);                  // 4 mV ≈ 20，低于抬笔门限 25
+    c('低于抬笔门限：松开', b.mouse.b === 0 && b.mouse.edges.length === 2);
+    for (let i = 0; i < 100; i++) { press(b, 1650 + (i % 2 ? 7 : 6)); await b.tick(20); }
+    c('再回到两个门限之间：保持松开', b.mouse.b === 0 && b.mouse.edges.length === 2);
+    // 带噪声（±3 mV）压在量程中段：稳稳按住
+    b.cmd('f tip_noise 3'); press(b, 1750); await b.tick(3000);
+    c('有噪声时按住 3 s 不掉键', b.mouse.b === 1 && b.mouse.edges.length === 3, JSON.stringify(b.mouse.edges.slice(2)));
+    press(b, 1650); await b.tick(3000);
+    c('有噪声时抬笔 3 s 不误按', b.mouse.b === 0 && b.mouse.edges.length === 4);
+    // 单拍毛刺（一个样本偏 24 mV，约为落笔门限的 3 倍）
+    b.cmd('f tip_noise 0');
+    for (let i = 0; i < 20; i++) { press(b, 1674); await b.tick(5); press(b, 1650); await b.tick(95); }
+    c('单个样本的毛刺不算落笔', b.mouse.edges.length === 4, `${b.mouse.edges.length - 4} 个多余的沿`);
+  } },
+  { id: 'T4', title: '模式 2 只上报：不动鼠标键，压力走遥测和配置通道', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    const tel = new Telemetry({ onSample: (d) => { h.sample = d; }, onLog: () => {} });
+    await b.wait(tel.connect(b.port)); await b.wait(h.client.telemetry(true));
+    await tipOn(b, h, TIP.REPORT);
+    c('抬笔时遥测 pd=0，pmv 是霍尔读数', h.sample.pd === 0 && h.sample.p < 10 && near(h.sample.pmv, 1650, 2), JSON.stringify([h.sample.p, h.sample.pd, h.sample.pmv]));
+    press(b, 1750); await b.tick(100);
+    const t = await tipReq(b, h);
+    c('落笔：配置通道读到落笔和压力 ≈ 512', t.down && near(t.pressure, 512, 12) && t.mode === TIP.REPORT, `${t.pressure}`);
+    c('落笔：遥测行 pd=1、p ≈ 512、pmv ≈ 1750', h.sample.pd === 1 && near(h.sample.p, 512, 12) && near(h.sample.pmv, 1750, 2), JSON.stringify([h.sample.p, h.sample.pd, h.sample.pmv]));
+    c('鼠标左键没有动', b.mouse.b === 0 && b.mouse.edges.length === 0);
+    b.move(yawRight(30)); await b.tick(500); b.move([0, 0, 0]); await b.tick(200);
+    c('指向照常', b.mouse.x > 300 && b.mouse.b === 0);
+    press(b, 1650); await b.tick(100);
+    c('抬笔：遥测 pd 回 0', h.sample.pd === 0 && h.sample.p < 10);
+    c('遥测全程没有被上位机丢弃的行', tel.dropped === 0);
+    await b.wait(tel.close());
+  } },
+  { id: 'T5', title: '书写模式与控制核心共处：物理 L 键取或、接管期间不发键、先抬笔才算', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    await tipOn(b, h, TIP.CLICK);
+    // 物理 L 与落笔取或
+    b.key(1); await b.tick(40); press(b, 1750); await b.tick(40);
+    c('L 键按着时落笔：左键保持按下，没有多余的沿', b.mouse.b === 1 && b.mouse.edges.length === 1);
+    b.key(0); await b.tick(60);
+    c('松开 L 键但笔还压着：左键仍按下', b.mouse.b === 1 && b.mouse.edges.length === 1);
+    press(b, 1650); await b.tick(60);
+    c('抬笔后才松开', b.mouse.b === 0 && b.mouse.edges.length === 2);
+    b.key(2); await b.tick(40); press(b, 1750); await b.tick(40);
+    c('右键 + 落笔 = 左右键同时按下', b.mouse.b === 3);
+    b.key(0); press(b, 1650); await b.tick(80);
+    // 上位机接管期间
+    const e0 = b.mouse.edges.length, r0 = b.mouse.reports;
+    h.link.takeHost(); await b.until(hostIs(h), 200);
+    press(b, 1750); await b.tick(300);
+    c('上位机接管期间落笔：不发系统鼠标键（沿用控制核心的规则）', b.mouse.b === 0 && b.mouse.edges.length === e0 && b.mouse.reports - r0 <= 1);
+    c('接管期间落笔不产生按键事件（按键事件只属于四个实体键）', h.keys.length === 0, JSON.stringify(h.keys));
+    b.key(8); await b.tick(40); b.key(0); await b.tick(40);
+    c('实体键的事件照常上报', h.keys.length === 2, JSON.stringify(h.keys));
+    c('接管期间仍能读到落笔和压力', (await tipReq(b, h)).down);
+    h.link.releaseHost(); await b.tick(600);
+    c('交还时笔还压着：不会突然按下左键', b.mouse.b === 0 && h.link.owner === 'POINTER');
+    press(b, 1650); await b.tick(60); press(b, 1750); await b.tick(60);
+    c('抬笔再落笔后恢复', b.mouse.b === 1);
+    // 压着笔拔线再插
+    b.unplug(); await b.tick(200); b.cmd('m 1'); await b.tick(400);
+    c('压着笔时 USB 重连：左键不按下', b.mouse.b === 0, JSON.stringify(b.mouse.edges.slice(-2)));
+    press(b, 1650); await b.tick(60); press(b, 1750); await b.tick(60);
+    c('重连后抬笔再落笔恢复', b.mouse.b === 1);
+    press(b, 1650); await b.tick(60);
+    // 录音隐私闸门不受影响
+    const h2 = await host(b, { existing: b.hidDevice, autoClaim: true });
+    await b.until(hostIs(h2), 200);
+    b.key(4); await b.tick(40); h2.link.record(true); await b.tick(100);
+    press(b, 1750); await b.tick(100);
+    let s = await b.read();
+    c('录音中落笔：闸门照常开着，不发鼠标键', s.sim.mic_gate === 1 && b.mouse.b === 0);
+    b.key(0); await b.tick(20);
+    c('松开 V：闸门照常关', (await b.read()).sim.mic_gate === 0);
+    press(b, 1650);
+  } },
+  { id: 'T6', title: '饱和、没焊霍尔、驱动失败', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    press(b, 60);                                           // 霍尔没输出（没焊、供电没上来）
+    let t = await tipOn(b, h, TIP.CLICK); await b.tick(2000); t = await tipReq(b, h);
+    c('读数在饱和区：置饱和标志，取不到零点，不落笔', t.sat && !t.zeroed && !t.down && t.pressure === 0 && b.mouse.b === 0, JSON.stringify(t));
+    press(b, 3200); await b.tick(1000); t = await tipReq(b, h);
+    c('贴着电源轨同样', t.sat && !t.zeroed && b.mouse.b === 0);
+    press(b, 1400); await b.tick(500); t = await tipReq(b, h);
+    c('读数回到线性区后自动取到零点（基线不必是 VCC/2）', !t.sat && t.zeroed && near(t.base, 1400, 2));
+    press(b, 60); await b.tick(60); t = await tipReq(b, h);
+    c('运行中压到饱和：压力封顶 1023、饱和标志置位、仍算落笔', t.sat && t.down && t.pressure === 1023 && b.mouse.b === 1);
+    press(b, 1400); await b.tick(60); t = await tipReq(b, h);
+    c('回到基线：标志清除、抬笔，基线没被饱和读数带跑', !t.sat && !t.down && b.mouse.b === 0 && near(t.base, 1400, 2));
+  } },
+  { id: 'T6b', title: '笔尖驱动初始化失败', run: async (b, c) => {
+    b.cmd('f tip_fail 1');
+    await b.boot();
+    const h = await host(b);
+    const e = await failText(b, h.client.request(TIP_OP, tipMode(TIP.CLICK)));
+    const t = await tipReq(b, h), s = await b.read();
+    c('开书写模式被拒绝，状态里“驱动可用”为 0', e !== '' && !t.driverOk && t.mode === TIP.OFF && !t.powered, e);
+    c('霍尔保持断电，其余功能照常', s.sim.tip_on === 0 && s.dev.calibrated === 1 && s.dev.faults === 0);
+    c('日志里有说明', b.logs.some((l) => l.includes('笔尖压感初始化失败')));
+  } },
+  { id: 'T7', title: '取零点、门限与量程、保存', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    await tipOn(b, h, TIP.REPORT);
+    press(b, 1700); await b.tick(100);
+    let t = await tipReq(b, h);
+    c('偏移 50 mV、量程 200 mV：压力 ≈ 256', near(t.pressure, 256, 10) && t.down, `${t.pressure}`);
+    t = await tipReq(b, h, tipLevels(40, 25, 100)); await b.tick(50); t = await tipReq(b, h);
+    c('量程改成 100 mV：同样的偏移压力 ≈ 512，基线保留', near(t.pressure, 512, 16) && t.fullScale === 100 && near(t.base, 1650, 2), `${t.pressure}`);
+    t = await tipReq(b, h, tipLevels(700, 600, 100)); await b.tick(50); t = await tipReq(b, h);
+    c('门限改成 700 / 600：512 低于抬笔门限，抬笔', !t.down && t.downThr === 700 && t.upThr === 600);
+    c('非法门限（抬笔 ≥ 落笔）被固件拒绝', (await failText(b, h.client.request(TIP_OP, tipLevels(100, 100, 200)))).includes('参数超出范围'));
+    c('非法量程（10 mV）被固件拒绝', (await failText(b, h.client.request(TIP_OP, tipLevels(40, 25, 10)))).includes('参数超出范围'));
+    c('没有这个子命令：拒绝', (await failText(b, h.client.request(TIP_OP, tipSub(5)))).includes('参数超出范围'));
+    t = await tipReq(b, h);
+    c('被拒绝的请求没有改动配置', t.downThr === 700 && t.upThr === 600 && t.fullScale === 100);
+    // 手动取零点：在当前位置（1700）重新取
+    t = await tipReq(b, h, tipSub(1));
+    c('取零点开始：马上回到未取零、压力 0', !t.zeroed && t.pressure === 0 && !t.down);
+    await b.tick(400); t = await tipReq(b, h);
+    c('约 0.3 s 后取到新零点 1700 mV', t.zeroed && near(t.base, 1700, 2) && t.pressure < 30, JSON.stringify([t.base, t.pressure]));
+    c('日志里有零点数值', b.logs.some((l) => l.includes('笔尖零点 17')));
+    // 手在抖的时候取零：取不到，停稳后取到
+    b.cmd('f tip_noise 30'); await tipReq(b, h, tipSub(1)); await b.tick(1500); t = await tipReq(b, h);
+    c('读数不稳时取不到零点（不会拿一个抖动中的值当基线）', !t.zeroed && !t.down, `抖动 ${t.noise} mV`);
+    b.cmd('f tip_noise 1'); await b.tick(600); t = await tipReq(b, h);
+    c('稳下来后自动取到', t.zeroed && near(t.base, 1700, 3));
+    // 保存
+    await tipReq(b, h, tipSub(4));
+    let s = await b.read();
+    c('保存：NVS 里写入 8 字节笔尖配置', s.sim.nvs_tip === 8);
+    b.cmd('f nvs_fail 1');
+    c('NVS 写失败有中文报错', (await failText(b, h.client.request(TIP_OP, tipSub(4)))).includes('NVS'));
+    b.cmd('f nvs_fail 0');
+    c('保存指向参数不受影响', (await b.wait(h.client.save())).code === 0);
+  } },
+  { id: 'T8', title: '上电即书写模式（配置来自 NVS），不需要上位机', run: async (b, c) => {
+    b.cmd('f nvs_tip_mode 1');                              // 相当于上次 tip mode click 后 tip save 过
+    await b.boot();
+    let s = await b.read();
+    c('开机读到 NVS 里的模式，霍尔上电并取好零点', s.dev.tip.mode === TIP.CLICK && s.dev.tip.powered === 1 && s.dev.tip.zeroed === 1 && near(s.dev.tip.base, 1650, 2), JSON.stringify(s.dev.tip));
+    c('日志说明配置来源', b.logs.some((l) => l.includes('书写模式 落笔即左键（NVS）')));
+    press(b, 1750); await b.tick(40);
+    b.move(yawRight(30)); await b.tick(1000); b.move([0, 0, 0]); await b.tick(300);
+    c('不开上位机：落笔按下左键并拖出位移', b.mouse.b === 1 && near(b.mouse.x, 840, 45), `x=${b.mouse.x}`);
+    press(b, 1650); await b.tick(60);
+    c('抬笔松开', b.mouse.b === 0 && b.mouse.edges.length === 2);
+  } },
+  { id: 'T8b', title: '开机时笔尖正压着', run: async (b, c) => {
+    b.cmd('f nvs_tip_mode 1'); press(b, 1750);              // 压着笔开机：零点会取在按压位置
+    await b.boot();
+    c('开机取零期间不按键', b.mouse.edges.length === 0);
+    press(b, 1650); await b.tick(100);                      // 松开：读数偏到另一边，看起来像落笔
+    c('零点取错后松开笔会被当成落笔（已知局限）', b.mouse.b === 1);
+    const ms = await b.until(() => b.mouse.b === 0, 25000);
+    const s = await b.read();
+    c('读数 20 s 不变后卡住保护动作：自动改零并松开左键', near(ms, 20000, 300) && s.dev.tip.rezero === 1 && near(s.dev.tip.base, 1650, 2), `${ms} ms`);
+    press(b, 1750); await b.tick(40); c('之后正常落笔', b.mouse.b === 1);
+    press(b, 1650); await b.tick(60); c('正常抬笔', b.mouse.b === 0);
+  } },
+  { id: 'T9', title: '基线慢漂移与长时间书写', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    await tipOn(b, h, TIP.CLICK);
+    for (let i = 1; i <= 30; i++) { press(b, 1650 + i); await b.tick(1000); }     // 30 s 漂 30 mV（温漂、电源变化）
+    let t = await tipReq(b, h);
+    c('抬笔时基线跟着慢漂移走，不误按左键', b.mouse.edges.length === 0 && near(t.base, 1680, 4), `基线 ${t.base}`);
+    // 连续写 40 s：每 400 ms 一笔，笔画内压力起伏
+    let strokes = 0;
+    for (let i = 0; i < 100; i++) { press(b, 1680 + 60 + (i % 3) * 25); await b.tick(250); press(b, 1680); await b.tick(150); strokes++; }
+    t = await tipReq(b, h);
+    c('100 笔 = 100 次按下 + 100 次松开，不多不少', b.mouse.edges.length === 2 * strokes, `${b.mouse.edges.length} 个沿`);
+    c('落笔期间基线不动，卡住保护没被触发', near(t.base, 1680, 4) && t.rezero === 0, `基线 ${t.base}`);
+  } },
+  { id: 'T10', title: '落笔振动反馈（默认关，可开）', run: async (b, c) => {
+    await b.boot();
+    const h = await host(b);
+    await tipOn(b, h, TIP.CLICK);
+    press(b, 1750); await b.tick(100); press(b, 1650); await b.tick(100);
+    c('默认不振', (await b.read()).sim.motor_starts === 0);
+    let t = await tipReq(b, h, tipMode(TIP.CLICK, true)); await b.tick(50);
+    c('只改振动开关不重新上电、不丢零点', t.haptic && t.zeroed && (await b.read()).sim.tip_power_ons === 1);
+    press(b, 1750); await b.tick(100);
+    let s = (await b.read()).sim;
+    c('开了以后：落笔瞬间振一下“轻点”（25 ms）', s.motor_starts === 1 && near(s.motor_on_ms, 25, 2) && s.motor === 0, `${s.motor_starts} 下 ${s.motor_on_ms} ms`);
+    press(b, 1650); await b.tick(100);
+    c('抬笔不振', (await b.read()).sim.motor_starts === 1);
+    for (let i = 0; i < 10; i++) { press(b, 1750); await b.tick(150); press(b, 1650); await b.tick(150); }
+    s = (await b.read()).sim;
+    c('连续 10 笔各振一次，没有触发连续通电保护', s.motor_starts === 11 && s.motor_longest_ms <= 26, `${s.motor_starts} 下，最长 ${s.motor_longest_ms} ms`);
   } },
   { id: 'F1', title: '随机压力 60 s', run: async (b, c) => {
     await b.boot();

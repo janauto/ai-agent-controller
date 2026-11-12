@@ -11,24 +11,34 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CORE = ROOT / "firmware/components/aikey_core"
 results = []
+STEP_TIMEOUT_S = 900
 
 
-def step(name, cmd, expect_fail=False, expect_text=None):
-    r = subprocess.run(cmd, text=True, capture_output=True)
+def step(name, cmd, expect_fail=False, expect_text=None, pending_exit=None):
+    try:
+        r = subprocess.run(cmd, text=True, capture_output=True, timeout=STEP_TIMEOUT_S)
+    except subprocess.TimeoutExpired as e:     # 卡住算失败，不能让整套测试无限等下去
+        results.append({"name": name, "status": "FAIL", "exit": None, "log": f"超过 {STEP_TIMEOUT_S} 秒没结束\n{e.stdout or ''}"[-2000:]})
+        print(f"FAIL  {name}（超过 {STEP_TIMEOUT_S} 秒没结束）")
+        return
     out = r.stdout + r.stderr
     ok = (r.returncode != 0) if expect_fail else (r.returncode == 0)
     if ok and expect_text and expect_text not in out:
         ok = False                      # 反例必须因为预期的原因失败，不能是脚本自己崩了
-    results.append({"name": name, "status": "PASS" if ok else "FAIL", "exit": r.returncode, "log": out[-2000:]})
-    print(f"{'PASS' if ok else 'FAIL'}  {name}")
-    if not ok:
+    status = "PASS" if ok else "FAIL"
+    if pending_exit is not None and not expect_fail and r.returncode == pending_exit:
+        status = "PENDING"              # 没有比对完，不算通过，也不是不一致
+    results.append({"name": name, "status": status, "exit": r.returncode, "log": out[-2000:]})
+    print(f"{status}  {name}")
+    if status != "PASS":
         print(out)
 
 
 py = [sys.executable, "-I"]
 CHECK = str(ROOT / "tools/check_board_vs_netlist.py")
 step("board.json 生成文件一致", py + [str(ROOT / "tools/gen_board.py"), "--check"])
-step("board.json 与 EDA 网表一致（PICO-1 引脚号表 + 外围接法）", py + [CHECK])
+# 退出码 3 = 有引脚标了 netlist_pending（带它的网表还没归档）：记为 PENDING，不计入通过
+step("board.json 与 EDA 网表一致（PICO-1 引脚号表 + 外围接法）", py + [CHECK], pending_exit=3)
 step("分区表", py + [str(ROOT / "tools/check_partitions.py")])
 step("音频 FIR 系数一致", py + [str(ROOT / "tools/gen_audio_fir.py"), "--check"])
 
@@ -72,13 +82,38 @@ with tempfile.TemporaryDirectory(prefix="pen-host-") as tmp:
     bad.write_text(json.dumps(n))
     step("反例：麦克风 LR 脚改接 3V3 应失败", py + [CHECK, str(bad)], expect_fail=True, expect_text="U6.LR")
 
+    # 待核对标记：原理图定了、带它的网表还没归档时，在 board.json 的引脚上写 "netlist_pending": true。
+    # 用加压感之前的旧网表（GPIO1、GPIO41 还没接线）加一份带标记的 board.json 副本，确认结论是 PENDING（退出码 3）而不是 PASS
+    old_netlist = src.with_name("网表回读-加R19后.json")
+    pend = json.loads((ROOT / "spec/board.json").read_text())
+    pend["pins"]["PRESS_ADC"]["netlist_pending"] = pend["pins"]["HALL_PWR"]["netlist_pending"] = True
+    pend["netlist_expect"] = [e for e in pend["netlist_expect"] if e["ref"] not in ("U8", "C22")]
+    pend_board = Path(tmp) / "board-pending.json"
+    pend_board.write_text(json.dumps(pend, ensure_ascii=False))
+    r = subprocess.run(py + [CHECK, "--board", str(pend_board), str(old_netlist)], text=True, capture_output=True)
+    ok = r.returncode == 3 and "PENDING 2 个引脚待网表核对" in r.stdout and "PASS" not in r.stdout
+    results.append({"name": "待核对引脚不算通过（旧网表 + netlist_pending → 退出码 3）", "status": "PASS" if ok else "FAIL",
+                    "exit": r.returncode, "log": (r.stdout + r.stderr)[-2000:]})
+    print(f"{'PASS' if ok else 'FAIL'}  待核对引脚不算通过（旧网表 + netlist_pending → 退出码 3）")
+    # 同一份带标记的 board.json 对着新网表：网表里已经有了还留着标记，必须报错
+    step("反例：网表已到位却没删 netlist_pending 应失败", py + [CHECK, "--board", str(pend_board), str(src)],
+         expect_fail=True, expect_text="请删掉 board.json 里的 netlist_pending")
+    # 反例 5：霍尔输出和供电两根线接反
+    n = json.loads(raw)
+    a, b = u1_pin(n, 6), u1_pin(n, 47)
+    a["net"], b["net"] = b["net"], a["net"]
+    bad = Path(tmp) / "bad-hall.json"
+    bad.write_text(json.dumps(n))
+    step("反例：PRESS_ADC 与 HALL_PWR 接反应失败", py + [CHECK, str(bad)], expect_fail=True, expect_text="GPIO1 网表是 HALL_PWR")
+
     for test, srcs in (("protocol_test", ["protocol.c", "controller.c"]), ("controller_test", ["controller.c"]),
                        ("pointer_test", ["pointer.c"]),
                        ("audio_test", ["audio_dsp.c"]),
                        ("devcfg_test", ["devcfg.c", "pointer.c", "protocol.c", "controller.c"]),
                        ("battery_test", ["battery.c"]),
                        ("haptic_test", ["haptic.c"]),
-                       ("ledfx_test", ["ledfx.c"])):
+                       ("ledfx_test", ["ledfx.c"]),
+                       ("tip_test", ["tip.c"])):
         exe = Path(tmp) / test
         cc = ["cc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-pedantic", "-g",
               "-fsanitize=address,undefined", f"-I{CORE / 'include'}",
@@ -91,7 +126,7 @@ with tempfile.TemporaryDirectory(prefix="pen-host-") as tmp:
     shim = Path(tmp) / "devcfg_shim"
     step("编译 devcfg_shim", ["cc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-pedantic", "-g",
                               "-fsanitize=address,undefined", f"-I{CORE / 'include'}",
-                              *[str(CORE / s) for s in ("devcfg.c", "pointer.c", "protocol.c", "controller.c")],
+                              *[str(CORE / s) for s in ("devcfg.c", "pointer.c", "protocol.c", "controller.c", "tip.c")],
                               str(ROOT / "tests/host/devcfg_shim.c"), "-lm", "-o", str(shim)])
     if shim.exists():
         step("运行 penctl_test（调参工具 × 固件 C 代码）", py + [str(ROOT / "tests/host/penctl_test.py"), str(shim)])
@@ -109,6 +144,9 @@ out.mkdir(exist_ok=True)
 (out / "host-tests.json").write_text(json.dumps(
     {"scope": "电脑端纯逻辑与配置检查；非 MCU 执行、非实物验证", "board": board["revision"], "results": results},
     ensure_ascii=False, indent=2) + "\n")
-failed = [r for r in results if r["status"] != "PASS"]
-print(f"{len(results) - len(failed)}/{len(results)} 通过")
-sys.exit(1 if failed else 0)
+failed = [r for r in results if r["status"] == "FAIL"]
+pending = [r for r in results if r["status"] == "PENDING"]
+passed = len(results) - len(failed) - len(pending)
+print(f"{passed}/{len(results)} 通过" + (f"，{len(pending)} 项待核对（不算通过）：" + "；".join(r["name"] for r in pending) if pending else "")
+      + (f"，{len(failed)} 项失败" if failed else ""))
+sys.exit(1 if failed else (3 if pending else 0))

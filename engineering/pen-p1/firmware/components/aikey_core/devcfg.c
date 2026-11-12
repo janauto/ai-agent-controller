@@ -3,6 +3,7 @@
 #include "haptic.h"
 #include "ledfx.h"
 #include "protocol.h"
+#include "tip.h"
 #include <string.h>
 
 static uint32_t get32(const uint8_t *p) { return (uint32_t)p[0] | (uint32_t)p[1] << 8 | (uint32_t)p[2] << 16 | (uint32_t)p[3] << 24; }
@@ -16,7 +17,7 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
     *apply = false;
     *download_after = false;
     uint8_t code = AK_DCFG_OK;
-    uint8_t audio[16];   /* 音频状态或笔状态，取代回复里的指向参数 */
+    uint8_t audio[16];   /* 音频状态、笔状态或笔尖状态，取代回复里的指向参数 */
     bool audio_reply = false;
     uint8_t op = in && len > 1 ? in[1] : 0;
     uint32_t tx = in && len == 32 ? get32(in + 8) : 0;
@@ -76,7 +77,8 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
     }
     case AK_DCFG_PEN_STATUS:
     case AK_DCFG_HAPTIC_TEST:
-    case AK_DCFG_LED_SET: {
+    case AK_DCFG_LED_SET:
+    case AK_DCFG_TIP: {
         uint8_t args[8] = {0};
         if (op == AK_DCFG_HAPTIC_TEST) {
             if (memcmp(pl, "VIB!", 4) || !zero(pl + 7, 9) || !ak_haptic_args_ok(pl[4], pl[5]) || pl[6] > 2) { code = AK_DCFG_VALUE; break; }
@@ -89,6 +91,15 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
             if (ok && pl[0] == 2) ok = pl[1] == 0;                             /* 强制颜色：不带状态号 */
             if (!ok) { code = AK_DCFG_VALUE; break; }
             memcpy(args, pl, 7);
+        } else if (op == AK_DCFG_TIP) {
+            bool ok = pl[0] < AK_TIP_SUB_COUNT && zero(pl + 8, 8);
+            if (ok && pl[0] == AK_TIP_SUB_LEVELS)
+                ok = !pl[1] && ak_tip_levels_ok((unsigned)pl[2] | (unsigned)pl[3] << 8, (unsigned)pl[4] | (unsigned)pl[5] << 8,
+                                                (unsigned)pl[6] | (unsigned)pl[7] << 8);
+            else if (ok && pl[0] == AK_TIP_SUB_MODE) ok = pl[1] < AK_TIP_MODE_COUNT && pl[2] <= 1 && zero(pl + 3, 5);
+            else if (ok) ok = zero(pl + 1, 7);                                 /* 读状态、取零点、保存：不带参数 */
+            if (!ok) { code = AK_DCFG_VALUE; break; }
+            memcpy(args, pl, 8);
         } else if (!zero(pl, 16)) { code = AK_DCFG_VALUE; break; }
         if (!io.pen) { code = AK_DCFG_UNAVAILABLE; break; }
         code = io.pen(io.ctx, op, args, audio);

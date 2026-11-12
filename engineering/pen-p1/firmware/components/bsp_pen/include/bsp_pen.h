@@ -11,7 +11,7 @@
 extern "C" {
 #endif
 
-/* app_main 第一行调用：功放关、马达关、三路灯灭、I2S 线拉低；四个按键设为输入并开内部上拉
+/* app_main 第一行调用：功放关、马达关、霍尔断电、三路灯灭、I2S 线拉低；四个按键设为输入并开内部上拉
  * （板上没有外部上拉）；VBUS_DET、MIC_DOUT、IMU_INT 设为输入。可重复调用。 */
 esp_err_t bsp_early_init(void);
 

@@ -1,8 +1,8 @@
 /* 全链路模拟器的设备端运行时。
- * 真实源码：link_app.c、usb_link.c、ptr_store.c、pen_svc.c、controller.c、protocol.c、devcfg.c、pointer.c、
- *           battery.c、haptic.c、ledfx.c（一行不改）。
+ * 真实源码：link_app.c、usb_link.c、ptr_store.c、pen_svc.c、tip_svc.c、controller.c、protocol.c、devcfg.c、pointer.c、
+ *           battery.c、haptic.c、ledfx.c、tip.c（一行不改）。
  * 这里只替换它们下面的东西：FreeRTOS、TinyUSB 端点/CDC FIFO、BMI270 读数、NVS、GPIO、
- *           电池 ADC、马达 PWM、状态灯 PWM、深睡（bsp_battery / bsp_haptic / bsp_led / bsp_power 的替身）。
+ *           电池 ADC、马达 PWM、状态灯 PWM、深睡、笔尖霍尔（bsp_battery / bsp_haptic / bsp_led / bsp_power / bsp_tip 的替身）。
  * 行为依据写在各段注释里；模型不是硬件证据，见 README。
  *
  * 与 run.mjs 的文本协议（一行一条）：
@@ -23,6 +23,7 @@
 #include "bsp_led.h"
 #include "bsp_pen.h"
 #include "bsp_power.h"
+#include "bsp_tip.h"
 #include "class/hid/hid_device.h"
 #include "esp_err.h"
 #include "esp_log.h"
@@ -274,6 +275,28 @@ static int s_motor_level, s_motor_lra, s_motor_blocked, s_motor_limit_fired, s_s
 static unsigned s_motor_on_ms, s_motor_starts, s_motor_peak, s_motor_run_ms, s_motor_longest_ms, s_led_writes;
 static uint8_t s_led[3];
 bool bsp_vbus_present(void) { return s_vbus; }
+
+/* 笔尖霍尔替身：供电 3 ms 后开始，每 5 ms 出一个样本（真机上是 BSP 采样任务的节拍），读数 = tip_mv 加噪声。
+ * 断电时不出样本，和真实驱动一样。不模拟：GPIO 供电的压降、霍尔的比例输出随电源变化、磁铁位移到电压的非线性。 */
+static int s_tip_mv = 1650, s_tip_noise = 1, s_tip_on, s_tip_fail;
+static unsigned s_tip_power_ons, s_tip_samples;
+static uint64_t s_tip_on_ms, s_tip_last_ms;
+esp_err_t bsp_tip_init(void) { return s_tip_fail ? ESP_FAIL : ESP_OK; }
+bool bsp_tip_calibrated(void) { return true; }
+void bsp_tip_power(bool on)
+{
+    if (on && !s_tip_on) { s_tip_power_ons++; s_tip_on_ms = s_tip_last_ms = s_ms; }
+    s_tip_on = on;
+}
+bool bsp_tip_take(uint16_t *mv)
+{
+    if (!s_tip_on || s_ms - s_tip_on_ms < 3 || s_ms - s_tip_last_ms < 5) return false;
+    s_tip_last_ms = s_ms;
+    int v = s_tip_mv + (s_tip_noise ? (int)(rnd() % (2u * (unsigned)s_tip_noise + 1u)) - s_tip_noise : 0);
+    *mv = (uint16_t)(v < 0 ? 0 : v > 3300 ? 3300 : v);
+    s_tip_samples++;
+    return true;
+}
 esp_err_t bsp_battery_init(void) { return s_batt_fail ? ESP_FAIL : ESP_OK; }
 bool bsp_battery_calibrated(void) { return true; }
 esp_err_t bsp_battery_sample(uint16_t *mv, size_t n)
@@ -293,7 +316,7 @@ void bsp_haptic_set(uint8_t level, bool lra)
 bool bsp_haptic_limit_fired(void) { return s_motor_limit_fired; }
 esp_err_t bsp_led_init(void) { return ESP_OK; }
 void bsp_led_set(const uint8_t rgb[3]) { if (memcmp(s_led, rgb, 3)) s_led_writes++; memcpy(s_led, rgb, 3); }
-void bsp_power_safe_off(void) { s_motor_level = 0; memset(s_led, 0, 3); }
+void bsp_power_safe_off(void) { s_motor_level = 0; s_tip_on = 0; memset(s_led, 0, 3); }
 void bsp_power_deep_sleep(bool wake_on_voice_key)
 {
     bsp_power_safe_off();
@@ -340,11 +363,28 @@ static void imu_sample(void)
     if (s_imu_task) { task_t *t = s_imu_task; t->notified = 1; }
 }
 
-static uint8_t s_nvs[16]; static int s_nvs_len, s_nvs_fail;
+/* NVS：两个键，ptr（指向参数 16 字节）和 tip（笔尖配置 8 字节）。和真实 NVS 一样，缓冲区不够大时报错而不是写越界 */
+static struct { const char *key; uint8_t data[16]; size_t len; } s_nvs[2] = {{"ptr", {0}, 0}, {"tip", {0}, 0}};
+static int s_nvs_fail;
+static int nvs_slot(const char *k) { return !strcmp(k, "tip"); }
 esp_err_t nvs_flash_init(void) { return ESP_OK; }
 esp_err_t nvs_open(const char *n, int m, nvs_handle_t *h) { (void)n; (void)m; *h = 1; return ESP_OK; }
-esp_err_t nvs_get_blob(nvs_handle_t h, const char *k, void *o, size_t *n) { (void)h; (void)k; if (!s_nvs_len) return ESP_FAIL; memcpy(o, s_nvs, 16); *n = 16; return ESP_OK; }
-esp_err_t nvs_set_blob(nvs_handle_t h, const char *k, const void *i, size_t n) { (void)h; (void)k; if (s_nvs_fail) return ESP_FAIL; memcpy(s_nvs, i, n); s_nvs_len = (int)n; return ESP_OK; }
+esp_err_t nvs_get_blob(nvs_handle_t h, const char *k, void *o, size_t *n)
+{
+    (void)h;
+    int s = nvs_slot(k);
+    if (!s_nvs[s].len || *n < s_nvs[s].len) return ESP_FAIL;
+    memcpy(o, s_nvs[s].data, s_nvs[s].len); *n = s_nvs[s].len;
+    return ESP_OK;
+}
+esp_err_t nvs_set_blob(nvs_handle_t h, const char *k, const void *i, size_t n)
+{
+    (void)h;
+    int s = nvs_slot(k);
+    if (s_nvs_fail || n > sizeof s_nvs[s].data) return ESP_FAIL;
+    memcpy(s_nvs[s].data, i, n); s_nvs[s].len = n;
+    return ESP_OK;
+}
 esp_err_t nvs_commit(nvs_handle_t h) { (void)h; return ESP_OK; }
 void nvs_close(nvs_handle_t h) { (void)h; }
 
@@ -418,15 +458,22 @@ int main(void)
                 else if (!strcmp(k, "vbus")) s_vbus = v;
                 else if (!strcmp(k, "batt_mv")) s_batt_mv = v;
                 else if (!strcmp(k, "batt_fail")) s_batt_fail = v;
+                else if (!strcmp(k, "tip_mv")) s_tip_mv = v;
+                else if (!strcmp(k, "tip_noise")) s_tip_noise = v;
+                else if (!strcmp(k, "tip_fail")) s_tip_fail = v;
+                else if (!strcmp(k, "nvs_tip_mode")) {   /* 预置 NVS 里的笔尖配置：给定模式，默认门限 40 / 25、量程 200 mV */
+                    const uint8_t blob[8] = {(uint8_t)v, 0, 40, 0, 25, 0, 200, 0};
+                    memcpy(s_nvs[1].data, blob, 8); s_nvs[1].len = 8;
+                }
             }
         }
         else if (c == 'r') {
-            char j[800]; sim_state_json(j, sizeof j);
+            char j[1000]; sim_state_json(j, sizeof j);
             printf("R {\"dev\":%s,\"sim\":{\"ms\":%llu,\"race_reads\":%u,\"reads\":%u,\"failed_reads\":%u,\"cdc_partial\":%u,\"cdc_len\":%u,\"mic_power\":%d,\"mic_gate\":%d,\"gate_opens\":%u,\"gate_closed_ms\":%llu,"
                    "\"motor\":%d,\"motor_lra\":%d,\"motor_on_ms\":%u,\"motor_starts\":%u,\"motor_peak\":%u,\"motor_longest_ms\":%u,\"motor_limit\":%d,"
-                   "\"led\":[%u,%u,%u],\"led_writes\":%u,\"sleeping\":%d}}\n", j, (unsigned long long)s_ms, s_race_reads, s_reads, s_failed_reads, s_cdc_partial, s_cdc_len, s_mic_power, s_mic_gate, s_gate_opens, s_gate_closed_ms,
+                   "\"led\":[%u,%u,%u],\"led_writes\":%u,\"sleeping\":%d,\"tip_on\":%d,\"tip_power_ons\":%u,\"tip_samples\":%u,\"nvs_tip\":%u}}\n", j, (unsigned long long)s_ms, s_race_reads, s_reads, s_failed_reads, s_cdc_partial, s_cdc_len, s_mic_power, s_mic_gate, s_gate_opens, s_gate_closed_ms,
                    s_motor_level, s_motor_lra, s_motor_on_ms, s_motor_starts, s_motor_peak, s_motor_longest_ms, s_motor_limit_fired,
-                   s_led[0], s_led[1], s_led[2], s_led_writes, s_sleeping);
+                   s_led[0], s_led[1], s_led[2], s_led_writes, s_sleeping, s_tip_on, s_tip_power_ons, s_tip_samples, (unsigned)s_nvs[1].len);
             puts("K"); fflush(stdout);
         }
         else if (c == 'p') {   /* 描述符：usb_link.c 里的真实字节 */

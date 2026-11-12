@@ -160,11 +160,17 @@ class PF:
         return True
 
     def conflicts(self):
-        """每个网络：它自己的中心线格子里，有多少落在别的网络的占用范围内。"""
+        """每个网络：它自己的中心线格子里，有多少落在别的网络的占用范围内。顺带统计冲突集中在板子哪一段。"""
         out = {}
+        self.hot = {}
         for net, r in self.routes.items():
             self._apply(net, -1)
-            c = sum(1 for (L, j, i) in r["cells"] if self.occ[L, j, i] > 0)
+            c = 0
+            for (L, j, i) in r["cells"]:
+                if self.occ[L, j, i] > 0:
+                    c += 1
+                    k = (int(M.GX[i] // 2) * 2, L)
+                    self.hot.setdefault(k, {}); self.hot[k][net] = self.hot[k].get(net, 0) + 1
             for v in r["vias"]:
                 j, i = M.iy(v["y"]), M.ix(v["x"])
                 if self.occ[:, max(0, j - K_VIA):j + K_VIA + 1, max(0, i - K_VIA):i + K_VIA + 1].max() > 0:
@@ -180,10 +186,15 @@ def run(state, order, max_iter=60, log=print):
     nets = [n for n in order if n in pf.bd.pads and len(pf.bd.pads[n]) > 1]
     t0 = time.time()
     hist_log = []
+    conf = {}
     for it in range(1, max_iter + 1):
-        for net in nets:
+        # 第一轮全部布；之后只拆掉有冲突的网络重布，没冲突的保持不动（快，而且不会把已经让开的线又搅乱）
+        todo = nets if it == 1 else [n for n in nets if n in conf]
+        for net in todo:
             pf.route(net)
         conf = pf.conflicts()
+        hot = sorted(pf.hot.items(), key=lambda kv: -sum(kv[1].values()))[:3]
+        log("    热点：" + "；".join(f"x{k[0]}–{k[0] + 2}{'顶' if k[1] == 0 else '底'} {sum(v.values())}格 {'/'.join(sorted(v, key=v.get, reverse=True)[:5])}" for k, v in hot), flush=True)
         dead = [n for n, c in conf.items() if c < 0]
         total = sum(c for c in conf.values() if c > 0)
         log(f"第 {it} 轮：冲突网络 {len(conf)} 个，冲突格 {total}，封死 {dead}，罚金系数 {pf.pres:.2f}，用时 {time.time() - t0:.0f}s", flush=True)

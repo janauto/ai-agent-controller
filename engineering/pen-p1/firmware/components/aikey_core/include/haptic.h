@@ -12,7 +12,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-enum { AK_HAP_NONE = 0, AK_HAP_CLICK, AK_HAP_DOUBLE, AK_HAP_WARN, AK_HAP_LONG, AK_HAP_COUNT };
+enum { AK_HAP_NONE = 0, AK_HAP_CLICK, AK_HAP_DOUBLE, AK_HAP_WARN, AK_HAP_LONG, AK_HAP_TICK, AK_HAP_COUNT };
 
 typedef struct { uint16_t ms; uint8_t level; } ak_haptic_seg;   /* level：0 = 停，1–100 = 强度 % */
 

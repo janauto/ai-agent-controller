@@ -13,8 +13,8 @@ export function buildDevice(out) {
   const c = join(FW_ROOT, 'components');
   execFileSync('cc', ['-std=gnu11', '-O1', '-g', '-DCONFIG_PEN_IMU_ODR_HZ=200', `-I${join(HERE, 'stubs')}`, `-I${join(FW_ROOT, 'main')}`,
     `-I${join(c, 'aikey_core/include')}`, `-I${join(c, 'bsp_pen/include')}`, `-I${join(c, 'imu_bmi270/include')}`,
-    join(HERE, 'sim_rt.c'), join(HERE, 'glue_link.c'), join(FW_ROOT, 'main/usb_link.c'), join(FW_ROOT, 'main/ptr_store.c'), join(FW_ROOT, 'main/pen_svc.c'),
-    ...['controller', 'protocol', 'devcfg', 'pointer', 'battery', 'haptic', 'ledfx'].map((n) => join(c, `aikey_core/${n}.c`)), '-lm', '-lpthread', '-o', out], { stdio: 'inherit' });
+    join(HERE, 'sim_rt.c'), join(HERE, 'glue_link.c'), join(FW_ROOT, 'main/usb_link.c'), join(FW_ROOT, 'main/ptr_store.c'), join(FW_ROOT, 'main/pen_svc.c'), join(FW_ROOT, 'main/tip_svc.c'),
+    ...['controller', 'protocol', 'devcfg', 'pointer', 'battery', 'haptic', 'ledfx', 'tip'].map((n) => join(c, `aikey_core/${n}.c`)), '-lm', '-lpthread', '-o', out], { stdio: 'inherit' });
   return out;
 }
 export const load = (rel) => import(pathToFileURL(join(PROTO_ROOT, rel)).href);
@@ -72,7 +72,7 @@ export class Bench {
     this.bin = bin; this.mount = mount; this.seed = seed; this.clock = new Clock(); this.tx = ''; this.buf = ''; this.waitK = null; this.logs = [];
     this.ms = 0; this.counts = {}; this.outLog = []; this.up = [0, 0, 1]; this.rate = [0, 0, 0]; this.dirty = true;
     this.mouse = { x: 0, y: 0, b: 0, edges: [], reports: 0 }; this.status = []; this.sessions = []; this.restart = null; this.serial = null; this.desc = {}; this.cdc = '';
-    this.hidDevice = new FakeHIDDevice(this); this.port = new FakePort(this); this.plugged = true;
+    this.hidDevice = new FakeHIDDevice(this); this.port = new FakePort(this); this.plugged = true; this.cdcDec = new TextDecoder();
   }
   async start() {
     this.clock.install();
@@ -97,7 +97,7 @@ export class Bench {
     const k = l[0];
     if (k === 'K') { const w = this.waitK; this.waitK = null; w?.(); }
     else if (k === 'I') this.onIn(l);
-    else if (k === 'C') { const b = Buffer.from(l.slice(2), 'hex'); this.cdc += b.toString('utf8'); this.counts.cdcBytes = (this.counts.cdcBytes ?? 0) + b.length; try { this.serial?.enqueue(new Uint8Array(b)); } catch {} }
+    else if (k === 'C') { const b = Buffer.from(l.slice(2), 'hex'); this.cdc += this.cdcDec.decode(b, { stream: true }); /* 汉字可能被拆在两批字节之间，按流解码 */ this.counts.cdcBytes = (this.counts.cdcBytes ?? 0) + b.length; try { this.serial?.enqueue(new Uint8Array(b)); } catch {} }
     else if (k === 'L') this.logs.push(l.slice(2));
     else if (k === 'R') this.state = JSON.parse(l.slice(2));
     else if (k === 'P') { const [, n, h] = l.split(' '); this.desc[n] = Buffer.from(h, 'hex'); }

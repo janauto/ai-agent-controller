@@ -20,7 +20,7 @@ static unsigned play(ak_haptic *h, uint32_t *now, uint8_t *out, unsigned cap)
 
 static void patterns(void)
 {
-    static const char *names[AK_HAP_COUNT] = {"", "确认", "连击", "警告", "长振"};
+    static const char *names[AK_HAP_COUNT] = {"", "确认", "连击", "警告", "长振", "轻点"};
     assert(ak_haptic_pattern(AK_HAP_COUNT, NULL) == NULL && ak_haptic_pattern_ms(AK_HAP_COUNT) == 0);
     assert(ak_haptic_pattern_ms(AK_HAP_NONE) == 0);
     for (uint8_t p = AK_HAP_CLICK; p < AK_HAP_COUNT; p++) {
@@ -42,6 +42,7 @@ static void patterns(void)
         assert(total <= 1000);                                   /* 提示性振动不超过 1 秒 */
         printf("  %s：%u 段，总长 %u ms，通电 %u ms，最长连续 %u ms\n", names[p], count, (unsigned)total, (unsigned)on_total, (unsigned)longest);
     }
+    assert(ak_haptic_pattern_ms(AK_HAP_TICK) < ak_haptic_pattern_ms(AK_HAP_CLICK));   /* 落笔反馈比“确认”更短 */
     assert(ak_haptic_pattern_ms(AK_HAP_CLICK) < 80);             /* 控制核心 80 ms 后发 HAPTIC 0，确认振动必须先结束 */
 }
 

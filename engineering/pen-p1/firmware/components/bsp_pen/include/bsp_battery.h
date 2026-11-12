@@ -6,7 +6,7 @@
 #include <stdint.h>
 #include "esp_err.h"
 
-/* oneshot + 曲线拟合校准，12 dB 衰减（量程约 0–3.1 V，满电时引脚约 2.1 V）。 */
+/* oneshot + 曲线拟合校准，12 dB 衰减（量程约 0–3.1 V，满电时引脚约 2.1 V）。ADC1 单元与笔尖霍尔共用，见 bsp_adc.h。 */
 esp_err_t bsp_battery_init(void);
 /* 芯片 eFuse 里有校准数据时为 true；否则按满量程线性估算，误差可到 ±10% */
 bool bsp_battery_calibrated(void);

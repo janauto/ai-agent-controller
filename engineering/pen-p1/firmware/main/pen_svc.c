@@ -9,6 +9,7 @@
 #include "esp_log.h"
 #include "haptic.h"
 #include "ledfx.h"
+#include "tip_svc.h"
 
 static const char *TAG = "pen";
 
@@ -48,6 +49,7 @@ void pen_svc_init(uint32_t now_ms)
     if (!s_led_ok) ESP_LOGE(TAG, "状态灯初始化失败");
     if (!s_batt_ok) ESP_LOGE(TAG, "电量 ADC 初始化失败：不显示电量，也不做低电保护");
     else sample_battery();
+    tip_svc_init();
 }
 
 bool pen_svc_haptic_ok(void) { return s_hap_ok; }
@@ -56,6 +58,8 @@ bool pen_svc_led_ok(void) { return s_led_ok; }
 const ak_batt *pen_battery(void) { return &s_batt; }
 bool pen_vbus(void) { return s_vbus; }
 bool pen_haptic_busy(void) { return ak_haptic_active(&s_hap); }
+const ak_tip *pen_tip(void) { return tip_svc_state(); }
+bool pen_tip_click(void) { return tip_svc_click(); }
 
 void pen_svc_log_power(const char *tag)
 {
@@ -99,6 +103,10 @@ bool pen_svc_poll(uint32_t now_ms, const pen_status_t *st)
     /* 振动 */
     s_mic_busy = st->recording || st->mic_wait;
     if (s_mic_busy && ak_haptic_active(&s_hap)) ak_haptic_stop(&s_hap);
+
+    /* 笔尖压感：落笔瞬间可选一次很短的振动（默认关） */
+    if (tip_svc_poll(now_ms) == AK_TIP_EV_DOWN && tip_svc_state()->cfg.haptic) start(AK_HAP_TICK, 100, AK_HAPTIC_DEFAULT_LRA, now_ms);
+
     if (s_hap_ok) {
         uint8_t level = ak_haptic_poll(&s_hap, now_ms);
         if (level != s_level) { s_level = level; bsp_haptic_set(level, s_lra); }
@@ -154,6 +162,7 @@ static void encode_status(uint8_t st[16])
 uint8_t pen_svc_config(uint8_t op, const uint8_t a[8], uint8_t status[16], uint32_t now_ms)
 {
     uint8_t code = AK_DCFG_OK;
+    if (op == AK_DCFG_TIP) return tip_svc_config(a, status);
     if (op == AK_DCFG_HAPTIC_TEST) {
         bool lra = a[2] == 0 ? AK_HAPTIC_DEFAULT_LRA : a[2] == 2;
         if (!s_hap_ok) code = AK_DCFG_UNAVAILABLE;

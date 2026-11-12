@@ -2,11 +2,12 @@
 #include "board_config.h"
 #include <string.h>
 
-/* 确认：一下短促；连击：两下；警告：三下较长；长振：持续提醒（强度低一些） */
+/* 确认：一下短促；连击：两下；警告：三下较长；长振：持续提醒（强度低一些）；轻点：落笔反馈用，尽量短 */
 static const ak_haptic_seg s_click[] = {{60, 100}};
 static const ak_haptic_seg s_double[] = {{50, 100}, {80, 0}, {50, 100}};
 static const ak_haptic_seg s_warn[] = {{180, 100}, {120, 0}, {180, 100}, {120, 0}, {180, 100}};
 static const ak_haptic_seg s_long[] = {{600, 70}};
+static const ak_haptic_seg s_tick[] = {{25, 100}};
 
 const ak_haptic_seg *ak_haptic_pattern(uint8_t pattern, uint8_t *count)
 {
@@ -15,6 +16,7 @@ const ak_haptic_seg *ak_haptic_pattern(uint8_t pattern, uint8_t *count)
         [AK_HAP_DOUBLE] = {s_double, sizeof s_double / sizeof s_double[0]},
         [AK_HAP_WARN] = {s_warn, sizeof s_warn / sizeof s_warn[0]},
         [AK_HAP_LONG] = {s_long, sizeof s_long / sizeof s_long[0]},
+        [AK_HAP_TICK] = {s_tick, sizeof s_tick / sizeof s_tick[0]},
     };
     if (pattern >= AK_HAP_COUNT) { if (count) *count = 0; return NULL; }
     if (count) *count = t[pattern].count;

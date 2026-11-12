@@ -11,12 +11,12 @@
       "exit": 0,
       "warnings": 0,
       "errors": 0,
-      "log_mtime": "2026-11-11T22:46:57",
-      "app_bytes": 273568,
+      "log_mtime": "2026-11-12T10:31:42",
+      "app_bytes": 287792,
       "app_partition_bytes": 3145728,
       "app_free_percent": 91,
       "bootloader_bytes": 21408,
-      "app_sha256": "3a66cc6df498fc0ac14151129a3a2e9c86680a63cd9cc7e388fc9987375a74ac",
+      "app_sha256": "356b750829c9459b3e872cc23e9070b7a2211368a74d04be66a363b96bdd6e4e",
       "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-bringup/aipen_p1.bin"
     },
     {
@@ -27,12 +27,12 @@
       "exit": 0,
       "warnings": 0,
       "errors": 0,
-      "log_mtime": "2026-11-11T22:44:48",
-      "app_bytes": 426160,
+      "log_mtime": "2026-11-12T10:28:36",
+      "app_bytes": 430992,
       "app_partition_bytes": 3145728,
       "app_free_percent": 86,
       "bootloader_bytes": 21440,
-      "app_sha256": "9fcfe5065d78c2057e805b09856cd553f5ea4e46823af64c20d53cb50505bcb4",
+      "app_sha256": "bea2959e3340ff1c0b34bb6c29c62506bda157c876fb7e566fd924bcbd411cc7",
       "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-link/aipen_p1.bin"
     },
     {
@@ -43,12 +43,12 @@
       "exit": 0,
       "warnings": 0,
       "errors": 0,
-      "log_mtime": "2026-11-11T22:47:45",
-      "app_bytes": 426400,
+      "log_mtime": "2026-11-12T10:33:19",
+      "app_bytes": 431232,
       "app_partition_bytes": 3145728,
       "app_free_percent": 86,
       "bootloader_bytes": 21440,
-      "app_sha256": "30d9a69c2ea4dde773bf6994a10e69cbb622bb04643cdd2fe599c7caf720b9f5",
+      "app_sha256": "da6ccc9e2f9122eeec37b2a509fc95db0d14bfee7410c1b42be273891db92325",
       "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-micpoc/aipen_p1.bin"
     },
     {
@@ -59,12 +59,12 @@
       "exit": 0,
       "warnings": 0,
       "errors": 0,
-      "log_mtime": "2026-11-11T22:51:06",
-      "app_bytes": 665856,
+      "log_mtime": "2026-11-12T10:35:49",
+      "app_bytes": 669488,
       "app_partition_bytes": 3145728,
       "app_free_percent": 79,
       "bootloader_bytes": 21408,
-      "app_sha256": "85d8cb79613592fffc00f903ab97b4ea9a50ee88d728e856d3ad07d11ec76782",
+      "app_sha256": "94e03adac6f023d2e30bf919d30980c73d87c217b106a9fcc3abf077e3171b18",
       "app_path": "/Users/linxiansheng/.cache/ai-pen-p1/build-ble/aipen_p1.bin"
     }
   ]

@@ -2,8 +2,8 @@
 """把 spec/board.json 与嘉立创EDA 导出的网表比对，防止固件引脚和原理图对不上。
 
 用法：
-  python3 -I tools/check_board_vs_netlist.py [网表.json]
-不给参数时使用 board.json 里 source.netlist 指向的归档快照，并核对它的 SHA-256。
+  python3 -I tools/check_board_vs_netlist.py [--board 另一份board.json] [网表.json]
+不给网表时使用 board.json 里 source.netlist 指向的归档快照，并核对它的 SHA-256。--board 只给测试用。
 网表可以是 sch_Netlist.getNetlist() 的 JSON，也可以是 bridge /execute 的返回包装。
 
 ESP32-S3-PICO-1 的符号引脚名不统一（GPIO15 叫 XTAL_32K_P、GPIO39 叫 MTCK、GPIO48 叫 SPICLK_N……），
@@ -16,6 +16,11 @@ ESP32-S3-PICO-1 的符号引脚名不统一（GPIO15 叫 XTAL_32K_P、GPIO39 叫
   4. 内部占用的 GPIO26、33–37 以及保留脚必须悬空；
   5. non_gpio_pins（CHIP_PU、LNA_IN）一致；
   6. netlist_expect：固件依赖的外围接法（麦克风左槽、BMI270 地址脚、功放 CTRL、马达栅极、电池分压）。
+
+待核对引脚：board.json 里标了 "netlist_pending": true 的引脚表示原理图已经定了、但带它的网表还没归档。
+这些引脚不算通过：其余全部一致时结论是 PENDING、退出码 3（不是 0）。网表里一旦出现了对应网络，
+继续留着这个标记会直接报错，逼着把它删掉、让这个脚回到正常比对。
+退出码：0 = 全部一致；1 = 有不一致；3 = 除待核对引脚外一致。
 """
 import hashlib
 import json
@@ -72,9 +77,15 @@ def component(netlist, designator):
 
 
 def main():
-    board = json.loads((ROOT / "spec/board.json").read_text())
+    args = sys.argv[1:]
+    board_path = ROOT / "spec/board.json"
+    if "--board" in args:
+        i = args.index("--board")
+        board_path = Path(args[i + 1])
+        del args[i:i + 2]
+    board = json.loads(board_path.read_text())
     archived = PROJECT / board["source"]["netlist"]
-    src = Path(sys.argv[1]) if len(sys.argv) > 1 else archived
+    src = Path(args[0]) if args else archived
     errors = []
     if src == archived:
         got = hashlib.sha256(src.read_bytes()).hexdigest()
@@ -102,13 +113,20 @@ def main():
     if missing:
         errors.append(f"{ref} 缺少引脚号 {missing}")
 
-    declared = {}
+    declared, pending = {}, []
     for name, p in board["pins"].items():
         g, want = p["gpio"], p["net"]
         declared[g] = name
         got = gpio_net.get(g)
         if got is None:
             errors.append(f"{name}: {ref} 上没有 GPIO{g}")
+        elif p.get("netlist_pending"):
+            if got == "":
+                pending.append(f"{name}（GPIO{g}，应接 {want}；这份网表里还是未连接）")
+            elif got == want:
+                errors.append(f"{name}: 这份网表里 GPIO{g} 已经是 {want}，请删掉 board.json 里的 netlist_pending 并把 source 指到这份网表")
+            else:
+                errors.append(f"{name}: GPIO{g} 网表是 {got}，board.json 写 {want}（待核对引脚也不能接到别的网络）")
         elif got != want:
             errors.append(f"{name}: GPIO{g} 网表是 {got or '未连接'}，board.json 写 {want}")
 
@@ -143,6 +161,9 @@ def main():
     if errors:
         print("FAIL\n  " + "\n  ".join(errors))
         return 1
+    if pending:
+        print(f"PENDING {len(pending)} 个引脚待网表核对（没有比对，不算通过）；其余 {len(board['pins']) - len(pending)} 个引脚与网表一致\n  " + "\n  ".join(pending))
+        return 3
     print("PASS 引脚与网表一致")
     return 0
 

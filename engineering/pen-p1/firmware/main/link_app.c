@@ -12,6 +12,8 @@
  *   振动：上位机的 FEEDBACK 命令（控制核心发 HAPTIC 事件）→ 振一下“确认”；进入低电 → 振“警告”。录音时不振。
  *   状态灯：录音 / 等麦克风 / 故障 / 低电 / 校准中 / 插着 USB / 上位机接管 / 待机。
  *   电量：写进状态报告里原有的 battery_mv、soc_q8、battery_valid 字段；到关机门限且没插 USB 时进深睡。
+ *   笔尖压感与书写模式（tip_svc.c）：模式 1“落笔即左键”时，落笔 = 按下鼠标左键，与物理 L 键取或，位移照常输出；
+ *     模式 2“只上报”不动鼠标键。压力和落笔状态加在 imu 遥测行的 p / pd / pmv 字段里，也能用配置通道 0x1D 读。
  * 充电由 TP4057 硬件完成，固件不参与。 */
 #include <inttypes.h>
 #include <stdio.h>
@@ -52,6 +54,7 @@ static ak_pointer s_ptr;
 static SemaphoreHandle_t s_lock;          /* 保护 s_ptr 与位移累加 */
 static int32_t s_acc_x, s_acc_y;          /* 未发出的位移 */
 static volatile bool s_telemetry;
+static volatile uint32_t s_tip_tel;       /* 给遥测用的笔尖快照：低 10 位压力，bit10 落笔，高 16 位读数 mV */
 static volatile bool s_imu_ok, s_imu_go;
 static QueueHandle_t s_events;            /* 已编码的 32 字节事件包 */
 static TaskHandle_t s_imu_task;
@@ -130,12 +133,15 @@ static void imu_task(void *arg)
 
         if (s_telemetry && t - last_tel >= 10) {   /* 100 Hz JSON 行，供电脑端调参与画图 */
             last_tel = t;
-            char line[256];
+            char line[320];
+            uint32_t tip = s_tip_tel;
             int n = snprintf(line, sizeof line,
                 "{\"v\":1,\"type\":\"imu\",\"t\":%" PRIu32 ",\"dt\":%.4f,\"g\":[%.2f,%.2f,%.2f],\"a\":[%.3f,%.3f,%.3f],"
-                "\"h\":%.2f,\"vv\":%.2f,\"dx\":%d,\"dy\":%d,\"bias\":[%.2f,%.2f,%.2f],\"cal\":%d,\"still\":%d}\n",
+                "\"h\":%.2f,\"vv\":%.2f,\"dx\":%d,\"dy\":%d,\"bias\":[%.2f,%.2f,%.2f],\"cal\":%d,\"still\":%d,"
+                "\"p\":%u,\"pd\":%u,\"pmv\":%u}\n",
                 t, s.dt, s.gyro_dps[0], s.gyro_dps[1], s.gyro_dps[2], s.accel_g[0], s.accel_g[1], s.accel_g[2],
-                h, v, dx, dy, bias[0], bias[1], bias[2], (int)st, still ? 1 : 0);
+                h, v, dx, dy, bias[0], bias[1], bias[2], (int)st, still ? 1 : 0,
+                (unsigned)(tip & 1023u), (unsigned)(tip >> 10 & 1u), (unsigned)(tip >> 16));
             if (n > 0 && n < (int)sizeof line) usb_link_telemetry(line, n);
         }
     }
@@ -202,7 +208,7 @@ void app_link(void)
     uint8_t reply[32], pending[AK_WIRE_SIZE];
     bool reply_pending = false, pending_valid = false, download_after = false;
     uint8_t last_hid = 0xff, last_buttons = s_ctrl.buttons;
-    bool was_mounted = false, was_cal = false;
+    bool was_mounted = false, was_cal = false, tip_blocked = false;
     uint32_t last_status = 0, last_motion = 0;
 
     for (;;) {
@@ -279,6 +285,16 @@ void app_link(void)
         }
 
 
+        /* 书写模式 1：落笔即左键，与物理 L 键取或。只在普通鼠标状态下生效：上位机接管、录音、圈画期间控制核心不发鼠标键，
+         * 这里也不发。这些状态结束时如果笔还压着，要先抬笔再落笔才算数，和物理按键“先松开”的规则一致。
+         * 落笔沿不触发点击稳定（那会冻结光标约 70 ms，把笔画开头吃掉）。 */
+        const ak_tip *tip = pen_tip();
+        s_tip_tel = (uint32_t)tip->raw_mv << 16 | (tip->down ? 1u << 10 : 0) | tip->pressure;
+        bool tip_click = pen_tip_click(), tip_allowed = mounted && ak_pointer_allowed(&s_ctrl);
+        if (!tip_click) tip_blocked = false;
+        else if (!tip_allowed) tip_blocked = true;
+        const uint8_t hid_buttons = (uint8_t)(s_ctrl.hid_buttons | (tip_click && tip_allowed && !tip_blocked ? AK_L : 0));
+
         if (mounted && !reply_pending) {
             uint8_t req[32];
             if (usb_link_pop_config(req)) {
@@ -305,8 +321,8 @@ void app_link(void)
                 }
             } else if (pending_valid || xQueueReceive(s_events, pending, 0) == pdTRUE) {
                 pending_valid = !usb_link_state(pending);
-            } else if (last_hid != s_ctrl.hid_buttons) {
-                if (usb_link_mouse(s_ctrl.hid_buttons, 0, 0)) last_hid = s_ctrl.hid_buttons;
+            } else if (last_hid != hid_buttons) {
+                if (usb_link_mouse(hid_buttons, 0, 0)) last_hid = hid_buttons;
             } else if (t - last_status >= 100) {   /* 周期状态：电脑端靠它拿 session 与标志位 */
                 ak_encode_state(&s_ctrl, NULL, pending);
                 pending_valid = !usb_link_state(pending);
@@ -331,7 +347,7 @@ void app_link(void)
                     xSemaphoreTake(s_lock, portMAX_DELAY);
                     int8_t x = take8(&s_acc_x), y = take8(&s_acc_y);
                     xSemaphoreGive(s_lock);
-                    if (!usb_link_mouse(s_ctrl.hid_buttons, x, y)) {
+                    if (!usb_link_mouse(hid_buttons, x, y)) {
                         xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x += x; s_acc_y += y; xSemaphoreGive(s_lock);
                     }
                 }

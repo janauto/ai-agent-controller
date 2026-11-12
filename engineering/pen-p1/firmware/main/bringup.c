@@ -7,7 +7,8 @@
  *   按 L    状态灯切到下一个测试颜色：红 → 绿 → 蓝 → 白 → 回到自动
  *   按 R    振一下“确认”
  *   按 S    振两下“连击”
- *   按 V    振三下“警告” */
+ *   按 V    振三下“警告”
+ *   笔尖    上电后强制进“只上报”模式（不存盘）：霍尔供电、自动取零点，落笔 / 抬笔各打一条日志，心跳里带读数 */
 #include <inttypes.h>
 #include "app.h"
 #include "bsp_i2c.h"
@@ -25,6 +26,7 @@
 #include "freertos/task.h"
 #include "haptic.h"
 #include "pen_svc.h"
+#include "tip.h"
 
 static const char *TAG = "pen-bringup";
 
@@ -120,6 +122,12 @@ void app_bringup(void)
         for (int k = 0; k < 40; k++) { pen_svc_poll(now_ms(), &idle); vTaskDelay(pdMS_TO_TICKS(10)); }
     }
 
+    /* 笔尖压感：点亮档不读 NVS，直接开“只上报”，方便装好笔芯后看数值 */
+    uint8_t tip_args[8] = {AK_TIP_SUB_MODE, AK_TIP_REPORT}, tip_status[AK_TIP_STATUS_SIZE];
+    uint8_t tip_code = pen_svc_config(AK_DCFG_TIP, tip_args, tip_status, now_ms());
+    ESP_LOGI(TAG, "笔尖压感：%s。取零点约 0.3 s，期间笔尖悬空别碰", tip_code == AK_DCFG_OK ? "霍尔已供电" : "不可用");
+    bool tip_down = false;
+
     static ak_controller ctrl;
     ak_init(&ctrl, esp_random(), raw, now_ms(), on_event, NULL);
 
@@ -141,9 +149,17 @@ void app_bringup(void)
             ESP_LOGE(TAG, "电池到关机门限（%u mV）：点亮档只提示，联调档会进深睡", pen_battery()->mv);
         }
 
+        const ak_tip *tip = pen_tip();
+        if (tip->down != tip_down) {
+            tip_down = tip->down;
+            ESP_LOGI(TAG, "笔尖 %s 压力 %u 读数 %u mV 基线 %u mV", tip_down ? "落笔" : "抬笔", tip->pressure, tip->raw_mv, ak_tip_baseline_mv(tip));
+        }
+
         if (t - last_beat >= 5000) {
             last_beat = t;
             const ak_batt *b = pen_battery();
+            ESP_LOGI(TAG, "笔尖 读数 %u mV 基线 %u mV 压力 %u 抖动 %u mV%s%s", tip->raw_mv, tip->zeroed ? ak_tip_baseline_mv(tip) : 0,
+                     tip->pressure, tip->noise_mv, tip->zeroed ? "" : " 未取零", tip->saturated ? " 饱和" : "");
             ESP_LOGI(TAG, "心跳 键位 0x%X | 电池 %u mV %u%%%s | VBUS %s | 内部堆 %u KB | PSRAM 空闲 %u KB", ctrl.buttons,
                      b->mv, b->percent, b->valid ? "" : "（无效）", pen_vbus() ? "有" : "无",
                      (unsigned)(heap_caps_get_free_size(MALLOC_CAP_INTERNAL) / 1024),
