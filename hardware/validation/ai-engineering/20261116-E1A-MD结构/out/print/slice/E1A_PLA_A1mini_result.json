@@ -1,0 +1,263 @@
+{
+    "error_string": "Success.",
+    "export_time": 747,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 206,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 228.9314727783203,
+                "Bridge": 369.51263427734375,
+                "Custom": 2.0745134353637695,
+                "Inner wall": 5174.01708984375,
+                "Internal solid infill": 1139.086181640625,
+                "Outer wall": 3790.119873046875,
+                "Overhang wall": 142.17095947265625,
+                "Skirt": 17.981229782104492,
+                "Sparse infill": 150.45262145996094,
+                "Support": 2473.6748046875,
+                "Support interface": 79.96025085449219,
+                "Top surface": 360.90948486328125,
+                "Travel": 3421.6142578125,
+                "Undefined": 3420.458740234375
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 1208,
+            "id": 1,
+            "infill_time": 148,
+            "layer_filament_change": 0,
+            "main_predication": 17348.001953125,
+            "make_perimeters_time": 275,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 40.12847137451172,
+                        "height": 118.3582763671875,
+                        "width": 34.75454330444336,
+                        "x": 111.81195068359375,
+                        "y": 116.687255859375,
+                        "z": -2.7755575615628914e-17
+                    },
+                    "id": 239,
+                    "name": "p001.stl",
+                    "triangle_count": 8458
+                },
+                {
+                    "bbox": {
+                        "depth": 30.176904678344727,
+                        "height": 3.00006365776062,
+                        "width": 19.399999618530273,
+                        "x": 68.94123077392578,
+                        "y": 125.8230972290039,
+                        "z": 0.0
+                    },
+                    "id": 360,
+                    "name": "p021.stl",
+                    "triangle_count": 4068
+                },
+                {
+                    "bbox": {
+                        "depth": 30.176898956298828,
+                        "height": 3.00006365776062,
+                        "width": 19.399999618530273,
+                        "x": 68.94123077392578,
+                        "y": 71.64620208740234,
+                        "z": 0.0
+                    },
+                    "id": 371,
+                    "name": "p021.stl",
+                    "triangle_count": 4068
+                },
+                {
+                    "bbox": {
+                        "depth": 41.134281158447266,
+                        "height": 3.0000455379486084,
+                        "width": 35.736141204833984,
+                        "x": 111.83857727050781,
+                        "y": 56.72978973388672,
+                        "z": -1.0339757656912846e-25
+                    },
+                    "id": 338,
+                    "name": "p020.stl",
+                    "triangle_count": 4056
+                },
+                {
+                    "bbox": {
+                        "depth": 24.979089736938477,
+                        "height": 3.0000455379486084,
+                        "width": 40.24751663208008,
+                        "x": 107.6294937133789,
+                        "y": 18.655284881591797,
+                        "z": -1.0339757656912846e-25
+                    },
+                    "id": 349,
+                    "name": "p020.stl",
+                    "triangle_count": 4056
+                },
+                {
+                    "bbox": {
+                        "depth": 14.0,
+                        "height": 7.050033092498779,
+                        "width": 11.000004768371582,
+                        "x": 33.941226959228516,
+                        "y": 142.0,
+                        "z": 0.0
+                    },
+                    "id": 316,
+                    "name": "p013.stl",
+                    "triangle_count": 780
+                },
+                {
+                    "bbox": {
+                        "depth": 14.0,
+                        "height": 7.050033092498779,
+                        "width": 11.000004768371582,
+                        "x": 33.941226959228516,
+                        "y": 104.0,
+                        "z": 0.0
+                    },
+                    "id": 327,
+                    "name": "p013.stl",
+                    "triangle_count": 780
+                },
+                {
+                    "bbox": {
+                        "depth": 14.0,
+                        "height": 7.050033092498779,
+                        "width": 11.0,
+                        "x": 33.94123077392578,
+                        "y": 66.0,
+                        "z": 0.0
+                    },
+                    "id": 294,
+                    "name": "p012.stl",
+                    "triangle_count": 1144
+                },
+                {
+                    "bbox": {
+                        "depth": 14.0,
+                        "height": 7.050033092498779,
+                        "width": 11.0,
+                        "x": 33.94123077392578,
+                        "y": 28.0,
+                        "z": 0.0
+                    },
+                    "id": 305,
+                    "name": "p012.stl",
+                    "triangle_count": 1144
+                },
+                {
+                    "bbox": {
+                        "depth": 18.206388473510742,
+                        "height": 7.0500311851501465,
+                        "width": 18.206390380859375,
+                        "x": 69.02100372314453,
+                        "y": 22.220325469970703,
+                        "z": 0.0
+                    },
+                    "id": 250,
+                    "name": "p010.stl",
+                    "triangle_count": 780
+                }
+            ],
+            "sliced_time": 2775,
+            "sliced_time_with_cache": 1087,
+            "total_predication": 17348.921875,
+            "triangle_count": 29334,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 22.32879638671875,
+                "Bridge": 36.62417221069336,
+                "Custom": 2.316263198852539,
+                "Inner wall": 85.09545135498047,
+                "Internal solid infill": 105.85865020751953,
+                "Outer wall": 118.64824676513672,
+                "Overhang wall": 21.894365310668945,
+                "Skirt": 6.220981121063232,
+                "Sparse infill": 36.60553741455078,
+                "Support": 49.92824172973633,
+                "Support interface": 6.908504486083984,
+                "Top surface": 40.194278717041016,
+                "Travel": 240.2498779296875,
+                "Undefined": 239.3917236328125
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 16,
+            "id": 2,
+            "infill_time": 18,
+            "layer_filament_change": 0,
+            "main_predication": 770.5623168945313,
+            "make_perimeters_time": 14,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 15.448609352111816,
+                        "height": 7.0500311851501465,
+                        "width": 15.448606491088867,
+                        "x": 315.6178283691406,
+                        "y": 100.27569580078125,
+                        "z": 0.0
+                    },
+                    "id": 261,
+                    "name": "p010.stl",
+                    "triangle_count": 780
+                },
+                {
+                    "bbox": {
+                        "depth": 15.449224472045898,
+                        "height": 7.0500311851501465,
+                        "width": 15.449649810791016,
+                        "x": 315.61773681640625,
+                        "y": 64.27569580078125,
+                        "z": 0.0
+                    },
+                    "id": 272,
+                    "name": "p011.stl",
+                    "triangle_count": 776
+                },
+                {
+                    "bbox": {
+                        "depth": 18.207412719726563,
+                        "height": 7.0500311851501465,
+                        "width": 18.20725440979004,
+                        "x": 280.88037109375,
+                        "y": 80.89791107177734,
+                        "z": 0.0
+                    },
+                    "id": 283,
+                    "name": "p011.stl",
+                    "triangle_count": 776
+                }
+            ],
+            "sliced_time": 187,
+            "sliced_time_with_cache": 136,
+            "total_predication": 772.0204467773438,
+            "triangle_count": 2332,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 25.0,
+    "wall_loops": 3
+}

@@ -1,0 +1,309 @@
+{
+ "generated": "2026-11-16 19:19",
+ "printer": "Bambu Lab A1 mini 0.4（本机 Bambu Studio 预设）",
+ "build_volume": [
+  180,
+  180,
+  180
+ ],
+ "same_between_BT": {
+  "ZHDM_E1A_001_前壳": true,
+  "ZHDM_E1A_002_后盖": false,
+  "ZHDM_E1A_010_键帽L": true,
+  "ZHDM_E1A_011_键帽R": true,
+  "ZHDM_E1A_012_键帽V": true,
+  "ZHDM_E1A_013_键帽S": true,
+  "ZHDM_E1A_020_前键座": true,
+  "ZHDM_E1A_021_后键座": true
+ },
+ "parts": [
+  {
+   "name": "001_前壳",
+   "source_part": "ZHDM_E1A_001_前壳",
+   "material": "PLA",
+   "qty": 1,
+   "stl": "out/print/stl/ZHDM_E1A_001_前壳.stl",
+   "size": [
+    39.5,
+    33.6,
+    118.6
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 552.6,
+   "overhang_mm2": 692.4,
+   "overhang_z": [
+    0.3,
+    116.2
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 8458,
+    "mesh_volume": 16522.25,
+    "brep_volume": 16522.53,
+    "deflection": [
+     0.03,
+     0.2
+    ]
+   }
+  },
+  {
+   "name": "002_后盖_板厚1.6",
+   "source_part": "ZHDM_E1A_002_后盖",
+   "material": "PETG",
+   "qty": 1,
+   "stl": "out/print/stl/ZHDM_E1A_002_后盖_板厚1.6.stl",
+   "size": [
+    117.6,
+    33.5,
+    12.6
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 2229.0,
+   "overhang_mm2": 1455.2,
+   "overhang_z": [
+    0.3,
+    11.3
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 11402,
+    "mesh_volume": 7106.86,
+    "brep_volume": 7107.36,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  },
+  {
+   "name": "002_后盖_板厚1.2",
+   "source_part": "ZHDM_E1A_002_后盖",
+   "material": "PETG",
+   "qty": 1,
+   "stl": "out/print/stl/ZHDM_E1A_002_后盖_板厚1.2.stl",
+   "size": [
+    117.6,
+    33.5,
+    13.0
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 2229.0,
+   "overhang_mm2": 1455.2,
+   "overhang_z": [
+    0.3,
+    11.3
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 11402,
+    "mesh_volume": 7124.32,
+    "brep_volume": 7124.89,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  },
+  {
+   "name": "010_键帽L",
+   "source_part": "ZHDM_E1A_010_键帽L",
+   "material": "PLA",
+   "qty": 2,
+   "stl": "out/print/stl/ZHDM_E1A_010_键帽L.stl",
+   "size": [
+    13.1,
+    13.1,
+    7.1
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 95.8,
+   "overhang_mm2": 41.4,
+   "overhang_z": [
+    1.8,
+    1.9
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 780,
+    "mesh_volume": 298.98,
+    "brep_volume": 299.03,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  },
+  {
+   "name": "011_键帽R",
+   "source_part": "ZHDM_E1A_011_键帽R",
+   "material": "PLA",
+   "qty": 2,
+   "stl": "out/print/stl/ZHDM_E1A_011_键帽R.stl",
+   "size": [
+    13.1,
+    13.1,
+    7.1
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 95.8,
+   "overhang_mm2": 41.5,
+   "overhang_z": [
+    1.8,
+    2.6
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 776,
+    "mesh_volume": 294.43,
+    "brep_volume": 294.46,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  },
+  {
+   "name": "012_键帽V",
+   "source_part": "ZHDM_E1A_012_键帽V",
+   "material": "PLA",
+   "qty": 2,
+   "stl": "out/print/stl/ZHDM_E1A_012_键帽V.stl",
+   "size": [
+    14.0,
+    11.0,
+    7.1
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 89.8,
+   "overhang_mm2": 60.7,
+   "overhang_z": [
+    0.3,
+    2.4
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 1144,
+    "mesh_volume": 311.13,
+    "brep_volume": 311.23,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  },
+  {
+   "name": "013_键帽S",
+   "source_part": "ZHDM_E1A_013_键帽S",
+   "material": "PLA",
+   "qty": 2,
+   "stl": "out/print/stl/ZHDM_E1A_013_键帽S.stl",
+   "size": [
+    14.0,
+    11.0,
+    7.1
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 106.1,
+   "overhang_mm2": 44.1,
+   "overhang_z": [
+    1.8,
+    1.9
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 780,
+    "mesh_volume": 327.63,
+    "brep_volume": 327.65,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  },
+  {
+   "name": "020_前键座",
+   "source_part": "ZHDM_E1A_020_前键座",
+   "material": "PLA",
+   "qty": 2,
+   "stl": "out/print/stl/ZHDM_E1A_020_前键座.stl",
+   "size": [
+    37.4,
+    18.0,
+    3.0
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 390.6,
+   "overhang_mm2": 16.8,
+   "overhang_z": [
+    1.5,
+    1.5
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 4056,
+    "mesh_volume": 679.12,
+    "brep_volume": 679.12,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  },
+  {
+   "name": "021_后键座",
+   "source_part": "ZHDM_E1A_021_后键座",
+   "material": "PLA",
+   "qty": 2,
+   "stl": "out/print/stl/ZHDM_E1A_021_后键座.stl",
+   "size": [
+    30.2,
+    19.4,
+    3.0
+   ],
+   "fits_A1mini": true,
+   "bed_contact_mm2": 553.5,
+   "overhang_mm2": 16.8,
+   "overhang_z": [
+    1.5,
+    1.5
+   ],
+   "mesh": {
+    "solid": true,
+    "non_manifold": false,
+    "components": 1,
+    "self_intersect": false,
+    "facets": 4068,
+    "mesh_volume": 939.71,
+    "brep_volume": 939.71,
+    "deflection": [
+     0.02,
+     0.15
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "type": "process",
+ "name": "E1A_MD_0.16_tree_support",
+ "inherits": "0.16mm Optimal @BBL A1M",
+ "from": "User",
+ "instantiation": "true",
+ "enable_support": "1",
+ "support_type": "tree(auto)",
+ "support_on_build_plate_only": "0",
+ "wall_loops": "3",
+ "sparse_infill_density": "25%",
+ "compatible_printers": [
+  "Bambu Lab A1 mini 0.4 nozzle"
+ ],
+ "setting_id": "E1A_MD_support"
+}
