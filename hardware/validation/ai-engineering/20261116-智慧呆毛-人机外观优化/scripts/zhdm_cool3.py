@@ -184,7 +184,7 @@ class Facet(CoolBase):
 class Slim(Facet):
     key = 'E1'
     P = dict(name='E1 纤刃', short='纤刃', axis='比例',
-             note='D1 收窄收薄：宽 −4、深 −3，握持一圈约少 10 mm；刃面再抬高一点，配色同 D1。',
+             note='D1 收窄收薄：宽减 4 mm、深减 3 mm，握持一圈约少 11 mm；刃面再抬高一点，配色同 D1。',
              board=dict(x0=1.0, yB=-1.9, tilt=8.0, z0=2.9), split_x=2.0,
              battery=dict(t=6.0, len=30.0, label='602030 约300mAh'),
              keys_back=dict(V=(-2.0, 66.0), S=(-2.0, 48.0), w=12.0, h=9.0, r=1.5))
