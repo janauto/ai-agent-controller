@@ -11,6 +11,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     var timer: Timer?
     var permTimer: Timer?
     let circleLog = JSONLLog(name: "circles")
+    let appLog = JSONLLog(name: "app")
     private var windows: [String: NSWindow] = [:]
 
     func applicationDidFinishLaunching(_ note: Notification) {
@@ -47,8 +48,19 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         RunLoop.main.add(pt, forMode: .common)
         permTimer = pt
 
+        // 启动记录：权限状态和 Jev 模式（不含 Key）
+        appLog.append(["event": "app_start", "accessibility": state.axTrusted, "screen_recording": state.screenTrusted,
+                       "jev": state.apiKey != nil, "key_source": state.keySource ?? "",
+                       "version": Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "",
+                       "args": Array(CommandLine.arguments.dropFirst())])
+
         if !state.axTrusted {
             AX.requestTrust()
+            showSettings()
+        }
+        // open … --args --request-screen-capture：主动弹“屏幕录制”授权，并打开权限窗口
+        if CommandLine.arguments.contains("--request-screen-capture") {
+            if !state.screenTrusted { ScreenCapture.requestTrust() }
             showSettings()
         }
         // 预热到 TypeSafe 的连接，第一次预判不用等握手
@@ -64,6 +76,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                 }
             }
         }
+    }
+
+    /// 已在运行时再次打开 App：显示权限与设置
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        showSettings()
+        return true
     }
 
     // MARK: 菜单
