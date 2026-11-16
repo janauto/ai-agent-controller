@@ -19,6 +19,16 @@
       ],
       "port": 8897,
       "autoPort": false
+    },
+    {
+      "name": "aikey-host",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd \"$HOME/.cache/ai-key-inspire/host\" && exec /usr/bin/python3 -m http.server 8896 --bind 127.0.0.1"
+      ],
+      "port": 8896,
+      "autoPort": false
     }
   ]
 }

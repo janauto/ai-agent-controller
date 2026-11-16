@@ -20,6 +20,9 @@ const SLIDERS = [
 const BOOLS = ['invertX', 'invertY', 'gravity'];
 
 let hid = null, sim = null, client = null, cfg = null, saved = null, session = null, last = null, dragging = null;
+// 授权过的手柄一出现就自动连：页面打开时没插、或意外掉线（USB 瞬断、手柄重启）后重新出现都算；
+// 用户自己点「断开」后不自动连
+let autoReconnect = true;
 const samples = [];
 
 // ---------- 日志与提示 ----------
@@ -124,6 +127,7 @@ function attach(link, name) {
   banner('等待设备状态…');
 }
 function disconnected(reason) {
+  autoReconnect = !!reason && !sim;
   hid = null; client = null; cfg = null; saved = null; session = null; last = null;
   setText('#kvLink', '未连接'); setText('#kvSession', '—'); setText('#kvOwner', '—'); setText('#kvCal', '—');
   $('#faults').replaceChildren(); $('#calHint').hidden = true;
@@ -427,10 +431,22 @@ benchPaint();
 // ---------- 启动 ----------
 render();
 if (!HidLink.supported()) banner('这个浏览器不支持 WebHID。请用桌面版 Chrome 或 Edge，从 http://127.0.0.1 打开。可以先点「虚拟手柄」看界面。', 'warn');
-else navigator.hid.getDevices().then((ds) => { // 授权过的手柄：打开页面直接连，不再弹选择框
-  const d = ds.find((x) => x.vendorId === AIKEY_FILTER.vendorId && x.productId === AIKEY_FILTER.productId);
-  if (d && !hid) connectReal(d);
-});
+else {
+  navigator.hid.getDevices().then((ds) => { // 授权过的手柄：打开页面直接连，不再弹选择框
+    const d = ds.find((x) => x.vendorId === AIKEY_FILTER.vendorId && x.productId === AIKEY_FILTER.productId);
+    if (d && !hid) connectReal(d);
+  });
+  // USB 瞬断或手柄重启后重新出现：授权过的设备会触发 connect 事件，直接重新打开
+  navigator.hid.addEventListener('connect', (e) => {
+    const d = e.device;
+    if (!autoReconnect || hid || sim) return;
+    if (d.vendorId !== AIKEY_FILTER.vendorId || d.productId !== AIKEY_FILTER.productId) return;
+    if (!d.collections.some((c) => c.usagePage === AIKEY_FILTER.usagePage)) return;
+    autoReconnect = false;
+    log('手柄重新接上，自动恢复连接', 'p');
+    connectReal(d);
+  });
+}
 if (Telemetry.supported()) navigator.serial.getPorts().then((ps) => {
   const p = ps.find((x) => { const i = x.getInfo(); return i.usbVendorId === 0xcafe && i.usbProductId === 0x4031; });
   if (p && !tel.port) tel.connect(p).catch((err) => log(err.message, 'e'));
