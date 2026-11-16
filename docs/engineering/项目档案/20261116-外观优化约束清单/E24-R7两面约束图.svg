@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="986.0" height="996" viewBox="0 0 986.0 996" font-family="PingFang SC, Hiragino Sans GB, sans-serif">
+<rect width="986.0" height="996" fill="#fbfaf7"/>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#c23b22" stroke-width="1.2" opacity="0.45"/></pattern></defs>
+<text x="70" y="36" font-size="20" font-weight="600" fill="#222">E24-R7 实板两面约束图（外观优化用）</text>
+<text x="70" y="62" font-size="12" fill="#555">STEP SHA 977e1b1c230b… · 坐标 mm（Gerber 原点）· 两面都按从 A 面看过去的方向画，不镜像 · 高度从对应板面量起，不含焊料与公差</text>
+<text x="70" y="106" font-size="15" font-weight="600" fill="#222">A 面（顶层，ESP32/麦克风/J3 J4/J2）</text>
+<rect x="91.0" y="134.0" width="126.0" height="80.5" fill="url(#hatch)" stroke="#c23b22" stroke-dasharray="4 3"/>
+<polygon points="84.0,876.0 224.0,876.0 238.0,809.5 238.0,214.5 70.0,214.5 70.0,809.5" fill="#e9e4d8" stroke="#333" stroke-width="1.5"/>
+<line x1="61.6" y1="876.0" x2="70.0" y2="876.0" stroke="#888"/>
+<text x="58.8" y="880.0" font-size="10" fill="#777" text-anchor="end">0</text>
+<line x1="61.6" y1="806.0" x2="70.0" y2="806.0" stroke="#888"/>
+<text x="58.8" y="810.0" font-size="10" fill="#777" text-anchor="end">10</text>
+<line x1="61.6" y1="736.0" x2="70.0" y2="736.0" stroke="#888"/>
+<text x="58.8" y="740.0" font-size="10" fill="#777" text-anchor="end">20</text>
+<line x1="61.6" y1="666.0" x2="70.0" y2="666.0" stroke="#888"/>
+<text x="58.8" y="670.0" font-size="10" fill="#777" text-anchor="end">30</text>
+<line x1="61.6" y1="596.0" x2="70.0" y2="596.0" stroke="#888"/>
+<text x="58.8" y="600.0" font-size="10" fill="#777" text-anchor="end">40</text>
+<line x1="61.6" y1="526.0" x2="70.0" y2="526.0" stroke="#888"/>
+<text x="58.8" y="530.0" font-size="10" fill="#777" text-anchor="end">50</text>
+<line x1="61.6" y1="456.0" x2="70.0" y2="456.0" stroke="#888"/>
+<text x="58.8" y="460.0" font-size="10" fill="#777" text-anchor="end">60</text>
+<line x1="61.6" y1="386.0" x2="70.0" y2="386.0" stroke="#888"/>
+<text x="58.8" y="390.0" font-size="10" fill="#777" text-anchor="end">70</text>
+<line x1="61.6" y1="316.0" x2="70.0" y2="316.0" stroke="#888"/>
+<text x="58.8" y="320.0" font-size="10" fill="#777" text-anchor="end">80</text>
+<line x1="61.6" y1="246.0" x2="70.0" y2="246.0" stroke="#888"/>
+<text x="58.8" y="250.0" font-size="10" fill="#777" text-anchor="end">90</text>
+<line x1="61.6" y1="176.0" x2="70.0" y2="176.0" stroke="#888"/>
+<text x="58.8" y="180.0" font-size="10" fill="#777" text-anchor="end">100</text>
+<rect x="128.8" y="780.4" width="22.4" height="31.5" fill="#66a182" stroke="#333" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.9"/>
+<text x="140.0" y="799.2" font-size="9" text-anchor="middle" fill="#111">F1 1.00</text>
+<rect x="140.0" y="480.8" width="28.0" height="34.7" fill="#d1495b" stroke="#333" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.9"/>
+<text x="154.0" y="501.2" font-size="9" text-anchor="middle" fill="#111">J3 2.91</text>
+<rect x="192.5" y="480.8" width="28.0" height="34.7" fill="#d1495b" stroke="#333" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.9"/>
+<text x="206.5" y="501.2" font-size="9" text-anchor="middle" fill="#111">J4 2.91</text>
+<rect x="124.7" y="386.8" width="5.3" height="5.4" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="126.8" y="547.8" width="5.3" height="5.4" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="130.3" y="462.4" width="5.3" height="5.4" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="89.6" y="372.7" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="101.5" y="423.8" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="126.7" y="435.7" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="210.0" y="609.3" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="197.4" y="673.7" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="102.2" y="576.4" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="99.4" y="600.2" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="144.9" y="418.9" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="217.7" y="366.4" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="184.1" y="397.6" width="14.0" height="9.1" fill="#66a182" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="193.9" y="457.1" width="14.0" height="9.1" fill="#66a182" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="159.6" y="457.1" width="14.0" height="9.1" fill="#66a182" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="89.2" y="443.4" width="9.1" height="14.0" fill="#66a182" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="85.8" y="387.2" width="24.5" height="18.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="98.1" y="399.5" font-size="9" text-anchor="middle" fill="#111">U3 0.77</text>
+<rect x="106.5" y="442.5" width="10.9" height="6.0" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="112.0" y="448.5" font-size="9" text-anchor="middle" fill="#111">U5 0.51</text>
+<rect x="118.9" y="571.4" width="21.1" height="21.1" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="129.5" y="585.0" font-size="9" text-anchor="middle" fill="#111">U4 0.76</text>
+<rect x="94.4" y="553.3" width="11.3" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="91.0" y="167.5" width="126.0" height="178.6" fill="#d1495b" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="154.0" y="259.8" font-size="9" text-anchor="middle" fill="#111">U1 3.11</text>
+<rect x="206.8" y="416.8" width="17.5" height="22.4" fill="#66a182" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="215.6" y="431.0" font-size="9" text-anchor="middle" fill="#111">L1 1.20</text>
+<rect x="192.5" y="627.4" width="21.0" height="35.1" fill="#66a182" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="203.0" y="648.0" font-size="9" text-anchor="middle" fill="#111">U6 1.25</text>
+<rect x="164.4" y="417.4" width="21.1" height="21.1" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="175.0" y="431.0" font-size="9" text-anchor="middle" fill="#111">U8 0.61</text>
+<rect x="159.7" y="796.2" width="20.2" height="19.6" fill="#edae49" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="169.8" y="809.0" font-size="9" text-anchor="middle" fill="#111">U9 1.64</text>
+<rect x="183.8" y="362.1" width="20.3" height="19.7" fill="#edae49" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="193.9" y="375.0" font-size="9" text-anchor="middle" fill="#111">U10 1.65</text>
+<rect x="80.2" y="472.1" width="42.7" height="37.6" fill="#fff" stroke="#6a4c93" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="101.5" y="493.9" font-size="9" text-anchor="middle" fill="#111">J2</text>
+<circle cx="105.0" cy="774.5" r="17.5" fill="none" stroke="#c23b22" stroke-dasharray="3 2"/>
+<circle cx="105.0" cy="774.5" r="7.700000000000001" fill="#fbfaf7" stroke="#333"/>
+<circle cx="203.0" cy="774.5" r="17.5" fill="none" stroke="#c23b22" stroke-dasharray="3 2"/>
+<circle cx="203.0" cy="774.5" r="7.700000000000001" fill="#fbfaf7" stroke="#333"/>
+<circle cx="154.0" cy="368.5" r="17.5" fill="none" stroke="#c23b22" stroke-dasharray="3 2"/>
+<circle cx="154.0" cy="368.5" r="7.700000000000001" fill="#fbfaf7" stroke="#333"/>
+<circle cx="102.97" cy="396.5" r="4.2" fill="#1d3557"/>
+<circle cx="133.76999999999998" cy="831.1999999999999" r="2.4499999999999997" fill="#333"/>
+<circle cx="174.23000000000002" cy="831.1999999999999" r="2.4499999999999997" fill="#333"/>
+<circle cx="123.75999999999999" cy="859.76" r="2.4499999999999997" fill="#333"/>
+<circle cx="184.24" cy="859.76" r="2.4499999999999997" fill="#333"/>
+<circle cx="123.75999999999999" cy="831.5500000000001" r="2.4499999999999997" fill="#333"/>
+<circle cx="184.24" cy="831.5500000000001" r="2.4499999999999997" fill="#333"/>
+<text x="558.0" y="106" font-size="15" font-weight="600" fill="#222">B 面（底层，USB/SW5–7/IMU/J5–J8），透视不镜像</text>
+<rect x="579.0" y="134.0" width="126.0" height="80.5" fill="url(#hatch)" stroke="#c23b22" stroke-dasharray="4 3"/>
+<polygon points="572.0,876.0 712.0,876.0 726.0,809.5 726.0,214.5 558.0,214.5 558.0,809.5" fill="#e9e4d8" stroke="#333" stroke-width="1.5"/>
+<line x1="549.6" y1="876.0" x2="558.0" y2="876.0" stroke="#888"/>
+<text x="546.8" y="880.0" font-size="10" fill="#777" text-anchor="end">0</text>
+<line x1="549.6" y1="806.0" x2="558.0" y2="806.0" stroke="#888"/>
+<text x="546.8" y="810.0" font-size="10" fill="#777" text-anchor="end">10</text>
+<line x1="549.6" y1="736.0" x2="558.0" y2="736.0" stroke="#888"/>
+<text x="546.8" y="740.0" font-size="10" fill="#777" text-anchor="end">20</text>
+<line x1="549.6" y1="666.0" x2="558.0" y2="666.0" stroke="#888"/>
+<text x="546.8" y="670.0" font-size="10" fill="#777" text-anchor="end">30</text>
+<line x1="549.6" y1="596.0" x2="558.0" y2="596.0" stroke="#888"/>
+<text x="546.8" y="600.0" font-size="10" fill="#777" text-anchor="end">40</text>
+<line x1="549.6" y1="526.0" x2="558.0" y2="526.0" stroke="#888"/>
+<text x="546.8" y="530.0" font-size="10" fill="#777" text-anchor="end">50</text>
+<line x1="549.6" y1="456.0" x2="558.0" y2="456.0" stroke="#888"/>
+<text x="546.8" y="460.0" font-size="10" fill="#777" text-anchor="end">60</text>
+<line x1="549.6" y1="386.0" x2="558.0" y2="386.0" stroke="#888"/>
+<text x="546.8" y="390.0" font-size="10" fill="#777" text-anchor="end">70</text>
+<line x1="549.6" y1="316.0" x2="558.0" y2="316.0" stroke="#888"/>
+<text x="546.8" y="320.0" font-size="10" fill="#777" text-anchor="end">80</text>
+<line x1="549.6" y1="246.0" x2="558.0" y2="246.0" stroke="#888"/>
+<text x="546.8" y="250.0" font-size="10" fill="#777" text-anchor="end">90</text>
+<line x1="549.6" y1="176.0" x2="558.0" y2="176.0" stroke="#888"/>
+<text x="546.8" y="180.0" font-size="10" fill="#777" text-anchor="end">100</text>
+<rect x="670.1" y="409.2" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="670.1" y="384.7" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="602.9" y="350.4" width="5.3" height="5.4" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="599.4" y="250.3" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="665.9" y="799.8" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="612.7" y="799.8" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="618.3" y="292.3" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="646.3" y="292.3" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="674.3" y="292.3" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="702.3" y="292.3" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="702.3" y="323.1" width="5.4" height="5.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="611.3" y="414.8" width="5.3" height="5.4" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="611.3" y="396.6" width="5.3" height="5.4" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="658.8" y="587.6" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="691.7" y="607.9" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="612.6" y="450.4" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="583.2" y="275.4" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="594.4" y="474.2" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="579.0" y="219.1" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="597.2" y="220.8" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="579.7" y="242.5" width="5.6" height="11.2" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="608.4" y="381.1" width="11.2" height="5.6" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="574.8" y="500.1" width="36.4" height="44.8" fill="#edae49" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="593.0" y="525.5" font-size="9" text-anchor="middle" fill="#111">SW5 1.55</text>
+<rect x="623.8" y="500.1" width="36.4" height="44.8" fill="#edae49" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="642.0" y="525.5" font-size="9" text-anchor="middle" fill="#111">SW6 1.55</text>
+<rect x="672.8" y="500.1" width="36.4" height="44.8" fill="#edae49" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="691.0" y="525.5" font-size="9" text-anchor="middle" fill="#111">SW7 1.55</text>
+<rect x="680.5" y="576.8" width="21.0" height="17.5" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="691.0" y="588.5" font-size="9" text-anchor="middle" fill="#111">U2 0.87</text>
+<rect x="560.4" y="331.3" width="5.7" height="11.3" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="578.9" y="339.1" width="11.3" height="5.7" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="643.3" y="393.0" width="11.3" height="5.7" fill="#9bc1d9" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<rect x="629.4" y="796.2" width="25.2" height="12.6" fill="#66a182" stroke="#333" stroke-width="0.6" opacity="0.9"/>
+<text x="642.0" y="805.5" font-size="9" text-anchor="middle" fill="#111">D1 1.01</text>
+<rect x="610.7" y="824.6" width="62.6" height="51.4" fill="#d1495b" stroke="#333" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.9"/>
+<text x="642.0" y="853.3" font-size="9" text-anchor="middle" fill="#111">J1 3.20</text>
+<rect x="678.8" y="343.7" width="31.5" height="10.5" fill="#fff" stroke="#6a4c93" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="694.5" y="351.9" font-size="9" text-anchor="middle" fill="#111">J5</text>
+<rect x="700.5" y="383.6" width="10.5" height="31.5" fill="#fff" stroke="#6a4c93" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="705.7" y="402.3" font-size="9" text-anchor="middle" fill="#111">J6</text>
+<rect x="701.1" y="452.8" width="10.5" height="31.5" fill="#fff" stroke="#6a4c93" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="706.4" y="471.6" font-size="9" text-anchor="middle" fill="#111">J7</text>
+<rect x="584.2" y="583.8" width="10.5" height="31.5" fill="#fff" stroke="#6a4c93" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="589.5" y="602.5" font-size="9" text-anchor="middle" fill="#111">J8</text>
+<circle cx="593.0" cy="774.5" r="17.5" fill="none" stroke="#c23b22" stroke-dasharray="3 2"/>
+<circle cx="593.0" cy="774.5" r="7.700000000000001" fill="#fbfaf7" stroke="#333"/>
+<circle cx="691.0" cy="774.5" r="17.5" fill="none" stroke="#c23b22" stroke-dasharray="3 2"/>
+<circle cx="691.0" cy="774.5" r="7.700000000000001" fill="#fbfaf7" stroke="#333"/>
+<circle cx="642.0" cy="368.5" r="17.5" fill="none" stroke="#c23b22" stroke-dasharray="3 2"/>
+<circle cx="642.0" cy="368.5" r="7.700000000000001" fill="#fbfaf7" stroke="#333"/>
+<circle cx="590.97" cy="396.5" r="4.2" fill="#1d3557"/>
+<circle cx="621.77" cy="831.1999999999999" r="2.4499999999999997" fill="#333"/>
+<circle cx="662.23" cy="831.1999999999999" r="2.4499999999999997" fill="#333"/>
+<circle cx="611.76" cy="859.76" r="2.4499999999999997" fill="#333"/>
+<circle cx="672.24" cy="859.76" r="2.4499999999999997" fill="#333"/>
+<circle cx="611.76" cy="831.5500000000001" r="2.4499999999999997" fill="#333"/>
+<circle cx="672.24" cy="831.5500000000001" r="2.4499999999999997" fill="#333"/>
+<text x="252.0" y="176.5" font-size="11" fill="#333">U1 天线超出板边约 6.72（STEP）</text>
+<text x="252.0" y="204.5" font-size="11" fill="#333">斜线区 X3–21 / Y94.5–106：不放金属、线束、开关</text>
+<text x="252.0" y="264.0" font-size="11" fill="#333">U1 模组本体 3.11 高</text>
+<text x="252.0" y="400.5" font-size="11" fill="#333">● U3 底进声，声孔 Ø0.5 贯穿到 B 面</text>
+<text x="252.0" y="491.5" font-size="11" fill="#333">J3 喇叭 / J4 马达 SH1.0 卧式 2.91 高</text>
+<text x="252.0" y="509.0" font-size="11" fill="#333">J2 电池三线直焊（左起 VBAT GND NTC）</text>
+<text x="252.0" y="733.0" font-size="11" fill="#333">Y≈13–28 两面基本空板</text>
+<text x="252.0" y="803.0" font-size="11" fill="#333">U9/F1、USB 插脚焊点</text>
+<text x="740.0" y="299.0" font-size="11" fill="#333">J5 L 键线（18–21, 75.3）</text>
+<text x="740.0" y="403.30000000000007" font-size="11" fill="#333">J6 R 键线 · 声孔出口在此面</text>
+<text x="740.0" y="472.59999999999997" font-size="11" fill="#333">J7 V 键线</text>
+<text x="740.0" y="526.5" font-size="11" fill="#333">SW5 维修 / SW6 BOOT / SW7 复位 1.55</text>
+<text x="740.0" y="589.5" font-size="11" fill="#333">U2 IMU · J8 S 键线</text>
+<text x="740.0" y="712.0" font-size="11" fill="#333">Y≈12–36 整宽无器件（最大平面区）</text>
+<text x="740.0" y="852.0" font-size="11" fill="#333">J1 USB-C 3.20 高，口朝 −Y</text>
+<rect x="70" y="926" width="16" height="12" fill="#d1495b" stroke="#333" stroke-width="0.6"/>
+<text x="92" y="937" font-size="11" fill="#333">≥2.5 mm</text>
+<rect x="170" y="926" width="16" height="12" fill="#edae49" stroke="#333" stroke-width="0.6"/>
+<text x="192" y="937" font-size="11" fill="#333">1.4–2.5</text>
+<rect x="270" y="926" width="16" height="12" fill="#66a182" stroke="#333" stroke-width="0.6"/>
+<text x="292" y="937" font-size="11" fill="#333">0.9–1.4</text>
+<rect x="370" y="926" width="16" height="12" fill="#9bc1d9" stroke="#333" stroke-width="0.6"/>
+<text x="392" y="937" font-size="11" fill="#333">&lt;0.9</text>
+<rect x="470" y="926" width="16" height="12" fill="#fff" stroke="#6a4c93" stroke-dasharray="3 2"/><text x="492" y="937" font-size="11" fill="#333">裸焊线盘</text>
+<circle cx="578" cy="932" r="7" fill="none" stroke="#c23b22" stroke-dasharray="3 2"/><text x="592" y="937" font-size="11" fill="#333">Ø2.2 安装孔 + R2.5 禁区</text>
+<text x="70" y="960" font-size="11" fill="#555">虚线框器件（J1/J3/J4/F1）在 STEP 里只有占位块，按资料补入；板厚按 STEP 1.2，实板订单页为 1.6，待卡尺确认。不是制造图。</text>
+</svg>

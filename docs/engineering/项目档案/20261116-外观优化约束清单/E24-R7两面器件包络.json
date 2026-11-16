@@ -1,0 +1,861 @@
+{
+ "note": "坐标 mm，Gerber/STEP 原点（板包围盒左下角）；X 横向，Y 从 USB 端到天线端；A=顶层(ESP32 面)，B=底层。高度从对应 PCB 表面量起，不含焊料与公差。",
+ "step_sha256": "977e1b1c230ba0a8c6fac940cbd98e6a6f8ed435d92679037e99d384da72c4ff",
+ "board_thickness_step_mm": 1.2,
+ "board_thickness_order_page_mm": 1.6,
+ "outline": [
+  [
+   2,
+   0
+  ],
+  [
+   22,
+   0
+  ],
+  [
+   24,
+   9.5
+  ],
+  [
+   24,
+   94.5
+  ],
+  [
+   0,
+   94.5
+  ],
+  [
+   0,
+   9.5
+  ]
+ ],
+ "holes": {
+  "mount_2p2": [
+   [
+    5.0,
+    14.5
+   ],
+   [
+    19.0,
+    14.5
+   ],
+   [
+    12.0,
+    72.5
+   ]
+  ],
+  "mic_0p5": [
+   [
+    4.71,
+    68.5
+   ]
+  ],
+  "npth_0p65_usb_peg_inferred": [
+   [
+    9.11,
+    6.4
+   ],
+   [
+    14.89,
+    6.4
+   ]
+  ],
+  "pth_0p6_usb_shell_leg_inferred": [
+   [
+    7.68,
+    2.32
+   ],
+   [
+    16.32,
+    2.32
+   ],
+   [
+    7.68,
+    6.35
+   ],
+   [
+    16.32,
+    6.35
+   ]
+  ]
+ },
+ "module_overhang_mm": 6.72,
+ "components": {
+  "C7": {
+   "side": "B",
+   "bbox_xy": [
+    3.0,
+    92.25,
+    3.8,
+    93.85
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C7"
+  },
+  "C8": {
+   "side": "B",
+   "bbox_xy": [
+    5.6,
+    92.0,
+    6.4,
+    93.6
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C8"
+  },
+  "C16": {
+   "side": "B",
+   "bbox_xy": [
+    3.1,
+    88.9,
+    3.9,
+    90.5
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C16"
+  },
+  "R6": {
+   "side": "B",
+   "bbox_xy": [
+    5.92,
+    88.62,
+    6.69,
+    89.38
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:22]"
+  },
+  "C5": {
+   "side": "B",
+   "bbox_xy": [
+    3.6,
+    84.2,
+    4.4,
+    85.8
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C5"
+  },
+  "R10": {
+   "side": "B",
+   "bbox_xy": [
+    8.62,
+    82.62,
+    9.39,
+    83.38
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:26]"
+  },
+  "R11": {
+   "side": "B",
+   "bbox_xy": [
+    12.62,
+    82.62,
+    13.39,
+    83.38
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:27]"
+  },
+  "R12": {
+   "side": "B",
+   "bbox_xy": [
+    16.62,
+    82.62,
+    17.39,
+    83.38
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:28]"
+  },
+  "R13": {
+   "side": "B",
+   "bbox_xy": [
+    20.62,
+    82.62,
+    21.39,
+    83.38
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:29]"
+  },
+  "R14": {
+   "side": "B",
+   "bbox_xy": [
+    20.62,
+    78.22,
+    21.39,
+    78.98
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:30]"
+  },
+  "R15": {
+   "side": "B",
+   "bbox_xy": [
+    0.34,
+    76.19,
+    1.16,
+    77.81
+   ],
+   "height_mm": 0.45,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "R15"
+  },
+  "R16": {
+   "side": "B",
+   "bbox_xy": [
+    2.99,
+    75.89,
+    4.61,
+    76.7
+   ],
+   "height_mm": 0.45,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "R16"
+  },
+  "U1": {
+   "side": "A",
+   "bbox_xy": [
+    3.0,
+    75.7,
+    21.0,
+    101.21
+   ],
+   "height_mm": 3.11,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U1"
+  },
+  "J5": {
+   "side": "B",
+   "bbox_xy": [
+    18.0,
+    75.3,
+    21.0,
+    75.3
+   ],
+   "height_mm": 0.0,
+   "source": "裸焊盘，焊线后需留线头与固定空间",
+   "pad_only": true
+  },
+  "R4": {
+   "side": "B",
+   "bbox_xy": [
+    6.42,
+    74.32,
+    7.18,
+    75.09
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:20]"
+  },
+  "C21": {
+   "side": "A",
+   "bbox_xy": [
+    21.1,
+    71.2,
+    21.9,
+    72.8
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C21"
+  },
+  "C3": {
+   "side": "A",
+   "bbox_xy": [
+    2.8,
+    71.1,
+    4.4,
+    71.9
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C3"
+  },
+  "U10": {
+   "side": "A",
+   "bbox_xy": [
+    16.25,
+    70.59,
+    19.15,
+    73.41
+   ],
+   "height_mm": 1.65,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U10"
+  },
+  "C22": {
+   "side": "B",
+   "bbox_xy": [
+    7.2,
+    69.9,
+    8.8,
+    70.7
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C22"
+  },
+  "R2": {
+   "side": "B",
+   "bbox_xy": [
+    16.02,
+    69.42,
+    16.79,
+    70.18
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:18]"
+  },
+  "R3": {
+   "side": "A",
+   "bbox_xy": [
+    7.82,
+    69.12,
+    8.58,
+    69.89
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:19]"
+  },
+  "R19": {
+   "side": "B",
+   "bbox_xy": [
+    12.19,
+    68.19,
+    13.81,
+    69.0
+   ],
+   "height_mm": 0.45,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "R19"
+  },
+  "R18": {
+   "side": "B",
+   "bbox_xy": [
+    7.62,
+    67.71,
+    8.38,
+    68.48
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:32]"
+  },
+  "U3": {
+   "side": "A",
+   "bbox_xy": [
+    2.26,
+    67.17,
+    5.76,
+    69.83
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U3"
+  },
+  "C17": {
+   "side": "A",
+   "bbox_xy": [
+    16.3,
+    67.05,
+    18.3,
+    68.35
+   ],
+   "height_mm": 1.3,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C17"
+  },
+  "J6": {
+   "side": "B",
+   "bbox_xy": [
+    21.1,
+    66.6,
+    21.1,
+    69.6
+   ],
+   "height_mm": 0.0,
+   "source": "裸焊盘，焊线后需留线头与固定空间",
+   "pad_only": true
+  },
+  "R1": {
+   "side": "B",
+   "bbox_xy": [
+    16.02,
+    65.92,
+    16.79,
+    66.68
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:17]"
+  },
+  "R17": {
+   "side": "B",
+   "bbox_xy": [
+    7.62,
+    65.11,
+    8.38,
+    65.88
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:31]"
+  },
+  "C10": {
+   "side": "A",
+   "bbox_xy": [
+    4.5,
+    63.8,
+    6.1,
+    64.6
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C10"
+  },
+  "C20": {
+   "side": "A",
+   "bbox_xy": [
+    10.7,
+    63.7,
+    11.5,
+    65.3
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C20"
+  },
+  "U8": {
+   "side": "A",
+   "bbox_xy": [
+    13.49,
+    62.49,
+    16.51,
+    65.51
+   ],
+   "height_mm": 0.61,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U8"
+  },
+  "L1": {
+   "side": "A",
+   "bbox_xy": [
+    19.55,
+    62.4,
+    22.05,
+    65.6
+   ],
+   "height_mm": 1.2,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "L1"
+  },
+  "C11": {
+   "side": "A",
+   "bbox_xy": [
+    8.1,
+    61.3,
+    8.9,
+    62.9
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C11"
+  },
+  "U5": {
+   "side": "A",
+   "bbox_xy": [
+    5.22,
+    61.07,
+    6.78,
+    61.93
+   ],
+   "height_mm": 0.51,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U5"
+  },
+  "C9": {
+   "side": "A",
+   "bbox_xy": [
+    2.75,
+    59.8,
+    4.05,
+    61.8
+   ],
+   "height_mm": 1.3,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C9"
+  },
+  "C4": {
+   "side": "B",
+   "bbox_xy": [
+    7.8,
+    59.2,
+    8.6,
+    60.8
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C4"
+  },
+  "C18": {
+   "side": "A",
+   "bbox_xy": [
+    17.7,
+    58.55,
+    19.7,
+    59.85
+   ],
+   "height_mm": 1.3,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C18"
+  },
+  "C19": {
+   "side": "A",
+   "bbox_xy": [
+    12.8,
+    58.55,
+    14.8,
+    59.85
+   ],
+   "height_mm": 1.3,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C19"
+  },
+  "R9": {
+   "side": "A",
+   "bbox_xy": [
+    8.62,
+    58.32,
+    9.38,
+    59.09
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:25]"
+  },
+  "J7": {
+   "side": "B",
+   "bbox_xy": [
+    21.2,
+    56.7,
+    21.2,
+    59.7
+   ],
+   "height_mm": 0.0,
+   "source": "裸焊盘，焊线后需留线头与固定空间",
+   "pad_only": true
+  },
+  "C6": {
+   "side": "B",
+   "bbox_xy": [
+    5.2,
+    56.6,
+    6.8,
+    57.4
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C6"
+  },
+  "J2": {
+   "side": "A",
+   "bbox_xy": [
+    2.2,
+    53.08,
+    6.8,
+    56.95
+   ],
+   "height_mm": 0.0,
+   "source": "裸焊盘，焊线后需留线头与固定空间",
+   "pad_only": true
+  },
+  "J3": {
+   "side": "A",
+   "bbox_xy": [
+    10.0,
+    51.5,
+    14.0,
+    56.45
+   ],
+   "height_mm": 2.91,
+   "source": "JST SM02B-SRSS-TB 公开 STEP 4.0×4.95×2.911；位置按焊盘中心，开口方向待实物确认"
+  },
+  "J4": {
+   "side": "A",
+   "bbox_xy": [
+    17.5,
+    51.5,
+    21.5,
+    56.45
+   ],
+   "height_mm": 2.91,
+   "source": "同 J3"
+  },
+  "SW5": {
+   "side": "B",
+   "bbox_xy": [
+    2.4,
+    47.3,
+    7.6,
+    53.7
+   ],
+   "height_mm": 1.55,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "SW5"
+  },
+  "SW6": {
+   "side": "B",
+   "bbox_xy": [
+    9.4,
+    47.3,
+    14.6,
+    53.7
+   ],
+   "height_mm": 1.55,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "SW6"
+  },
+  "SW7": {
+   "side": "B",
+   "bbox_xy": [
+    16.4,
+    47.3,
+    21.6,
+    53.7
+   ],
+   "height_mm": 1.55,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "SW7"
+  },
+  "R5": {
+   "side": "A",
+   "bbox_xy": [
+    8.12,
+    46.12,
+    8.88,
+    46.89
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:21]"
+  },
+  "R20": {
+   "side": "A",
+   "bbox_xy": [
+    3.49,
+    45.3,
+    5.11,
+    46.1
+   ],
+   "height_mm": 0.45,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "R20"
+  },
+  "C14": {
+   "side": "A",
+   "bbox_xy": [
+    4.6,
+    41.2,
+    5.4,
+    42.8
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C14"
+  },
+  "U4": {
+   "side": "A",
+   "bbox_xy": [
+    6.99,
+    40.49,
+    10.01,
+    43.51
+   ],
+   "height_mm": 0.76,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U4"
+  },
+  "C1": {
+   "side": "B",
+   "bbox_xy": [
+    14.4,
+    40.4,
+    16.0,
+    41.2
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C1"
+  },
+  "U2": {
+   "side": "B",
+   "bbox_xy": [
+    17.5,
+    40.25,
+    20.5,
+    42.75
+   ],
+   "height_mm": 0.87,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U2"
+  },
+  "C15": {
+   "side": "A",
+   "bbox_xy": [
+    4.2,
+    38.6,
+    5.8,
+    39.4
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C15"
+  },
+  "J8": {
+   "side": "B",
+   "bbox_xy": [
+    4.5,
+    38.0,
+    4.5,
+    41.0
+   ],
+   "height_mm": 0.0,
+   "source": "裸焊盘，焊线后需留线头与固定空间",
+   "pad_only": true
+  },
+  "C12": {
+   "side": "A",
+   "bbox_xy": [
+    20.0,
+    37.3,
+    21.6,
+    38.1
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C12"
+  },
+  "C2": {
+   "side": "B",
+   "bbox_xy": [
+    19.1,
+    36.7,
+    19.9,
+    38.3
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C2"
+  },
+  "U6": {
+   "side": "A",
+   "bbox_xy": [
+    17.5,
+    30.49,
+    20.5,
+    35.51
+   ],
+   "height_mm": 1.25,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U6"
+  },
+  "C13": {
+   "side": "A",
+   "bbox_xy": [
+    18.2,
+    28.1,
+    19.8,
+    28.9
+   ],
+   "height_mm": 0.8,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "C13"
+  },
+  "R7": {
+   "side": "B",
+   "bbox_xy": [
+    15.42,
+    10.12,
+    16.19,
+    10.88
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:23]"
+  },
+  "R8": {
+   "side": "B",
+   "bbox_xy": [
+    7.82,
+    10.12,
+    8.59,
+    10.88
+   ],
+   "height_mm": 0.77,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "=>[0:1:1:24]"
+  },
+  "D1": {
+   "side": "B",
+   "bbox_xy": [
+    10.2,
+    9.6,
+    13.8,
+    11.4
+   ],
+   "height_mm": 1.01,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "D1"
+  },
+  "F1": {
+   "side": "A",
+   "bbox_xy": [
+    8.4,
+    9.15,
+    11.6,
+    13.65
+   ],
+   "height_mm": 1.0,
+   "source": "1812 PTC，高度 1.0 为推断上限，待 Bourns 手册核对；STEP 只有占位块"
+  },
+  "U9": {
+   "side": "A",
+   "bbox_xy": [
+    12.81,
+    8.6,
+    15.69,
+    11.4
+   ],
+   "height_mm": 1.64,
+   "source": "STEP 名义模型（本机探测）",
+   "step_key": "U9"
+  },
+  "J1": {
+   "side": "B",
+   "bbox_xy": [
+    7.53,
+    0.0,
+    16.47,
+    7.35
+   ],
+   "height_mm": 3.2,
+   "source": "SOFNG MC-311D 资料 L7.35×W8.94×H3.20；口前沿与板边齐平为推断，STEP 只有占位块"
+  }
+ }
+}

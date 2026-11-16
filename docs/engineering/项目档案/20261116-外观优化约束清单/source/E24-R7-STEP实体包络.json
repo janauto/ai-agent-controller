@@ -1,0 +1,2585 @@
+{
+ "source_sha256": "977e1b1c230ba0a8c6fac940cbd98e6a6f8ed435d92679037e99d384da72c4ff",
+ "solids": [
+  {
+   "name": "=>[0:1:1:2]",
+   "parent": "EasyEDA PCB Model~PBaw",
+   "bbox": [
+    0.013,
+    0.013,
+    -0.0,
+    23.987,
+    94.487,
+    1.2
+   ]
+  },
+  {
+   "name": "=>[0:1:1:9]",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:10]",
+   "bbox": [
+    9.619,
+    11.019,
+    1.2,
+    10.381,
+    11.781,
+    1.962
+   ]
+  },
+  {
+   "name": "=>[0:1:1:11]",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:12]",
+   "bbox": [
+    11.619,
+    2.246,
+    -0.612,
+    12.381,
+    3.008,
+    0.15
+   ]
+  },
+  {
+   "name": "=>[0:1:1:13]",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:14]",
+   "bbox": [
+    11.119,
+    53.031,
+    1.21,
+    11.881,
+    53.793,
+    1.972
+   ]
+  },
+  {
+   "name": "14",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:15]",
+   "bbox": [
+    18.619,
+    53.031,
+    1.21,
+    19.381,
+    53.793,
+    1.972
+   ]
+  },
+  {
+   "name": "=>[0:1:1:16]",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:17]",
+   "bbox": [
+    16.024,
+    65.919,
+    -0.772,
+    16.786,
+    66.681,
+    -0.01
+   ]
+  },
+  {
+   "name": "18",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:18]",
+   "bbox": [
+    16.024,
+    69.419,
+    -0.772,
+    16.786,
+    70.181,
+    -0.01
+   ]
+  },
+  {
+   "name": "20",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:19]",
+   "bbox": [
+    7.819,
+    69.124,
+    1.21,
+    8.581,
+    69.886,
+    1.972
+   ]
+  },
+  {
+   "name": "22",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:20]",
+   "bbox": [
+    6.419,
+    74.324,
+    -0.772,
+    7.181,
+    75.086,
+    -0.01
+   ]
+  },
+  {
+   "name": "24",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:21]",
+   "bbox": [
+    8.119,
+    46.124,
+    1.21,
+    8.881,
+    46.886,
+    1.972
+   ]
+  },
+  {
+   "name": "26",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:22]",
+   "bbox": [
+    5.924,
+    88.619,
+    -0.772,
+    6.686,
+    89.381,
+    -0.01
+   ]
+  },
+  {
+   "name": "28",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:23]",
+   "bbox": [
+    15.424,
+    10.119,
+    -0.772,
+    16.186,
+    10.881,
+    -0.01
+   ]
+  },
+  {
+   "name": "30",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:24]",
+   "bbox": [
+    7.824,
+    10.119,
+    -0.772,
+    8.586,
+    10.881,
+    -0.01
+   ]
+  },
+  {
+   "name": "32",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:25]",
+   "bbox": [
+    8.619,
+    58.324,
+    1.21,
+    9.381,
+    59.086,
+    1.972
+   ]
+  },
+  {
+   "name": "34",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:26]",
+   "bbox": [
+    8.624,
+    82.619,
+    -0.772,
+    9.386,
+    83.381,
+    -0.01
+   ]
+  },
+  {
+   "name": "36",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:27]",
+   "bbox": [
+    12.624,
+    82.619,
+    -0.772,
+    13.386,
+    83.381,
+    -0.01
+   ]
+  },
+  {
+   "name": "38",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:28]",
+   "bbox": [
+    16.624,
+    82.619,
+    -0.772,
+    17.386,
+    83.381,
+    -0.01
+   ]
+  },
+  {
+   "name": "40",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:29]",
+   "bbox": [
+    20.624,
+    82.619,
+    -0.772,
+    21.386,
+    83.381,
+    -0.01
+   ]
+  },
+  {
+   "name": "42",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:30]",
+   "bbox": [
+    20.624,
+    78.219,
+    -0.772,
+    21.386,
+    78.981,
+    -0.01
+   ]
+  },
+  {
+   "name": "44",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:31]",
+   "bbox": [
+    7.619,
+    65.114,
+    -0.772,
+    8.381,
+    65.876,
+    -0.01
+   ]
+  },
+  {
+   "name": "46",
+   "parent": "EasyEDA PCB Model~PBaw/=>[0:1:1:32]",
+   "bbox": [
+    7.619,
+    67.714,
+    -0.772,
+    8.381,
+    68.476,
+    -0.01
+   ]
+  },
+  {
+   "name": "C1->0",
+   "parent": "EasyEDA PCB Model~PBaw/C1",
+   "bbox": [
+    14.4,
+    40.4,
+    -0.8,
+    16.0,
+    41.2,
+    0.0
+   ]
+  },
+  {
+   "name": "C2->0",
+   "parent": "EasyEDA PCB Model~PBaw/C2",
+   "bbox": [
+    19.1,
+    36.7,
+    -0.8,
+    19.9,
+    38.3,
+    0.0
+   ]
+  },
+  {
+   "name": "C3->0",
+   "parent": "EasyEDA PCB Model~PBaw/C3",
+   "bbox": [
+    2.8,
+    71.1,
+    1.2,
+    4.4,
+    71.9,
+    2.0
+   ]
+  },
+  {
+   "name": "C4->0",
+   "parent": "EasyEDA PCB Model~PBaw/C4",
+   "bbox": [
+    7.8,
+    59.2,
+    -0.8,
+    8.6,
+    60.8,
+    0.0
+   ]
+  },
+  {
+   "name": "C5->0",
+   "parent": "EasyEDA PCB Model~PBaw/C5",
+   "bbox": [
+    3.6,
+    84.2,
+    -0.8,
+    4.4,
+    85.8,
+    0.0
+   ]
+  },
+  {
+   "name": "C6->0",
+   "parent": "EasyEDA PCB Model~PBaw/C6",
+   "bbox": [
+    5.2,
+    56.6,
+    -0.8,
+    6.8,
+    57.4,
+    0.0
+   ]
+  },
+  {
+   "name": "C7->0",
+   "parent": "EasyEDA PCB Model~PBaw/C7",
+   "bbox": [
+    3.0,
+    92.25,
+    -0.8,
+    3.8,
+    93.85,
+    0.0
+   ]
+  },
+  {
+   "name": "C8->0",
+   "parent": "EasyEDA PCB Model~PBaw/C8",
+   "bbox": [
+    5.6,
+    92.0,
+    -0.8,
+    6.4,
+    93.6,
+    0.0
+   ]
+  },
+  {
+   "name": "C10->0",
+   "parent": "EasyEDA PCB Model~PBaw/C10",
+   "bbox": [
+    4.5,
+    63.8,
+    1.2,
+    6.1,
+    64.6,
+    2.0
+   ]
+  },
+  {
+   "name": "C11->0",
+   "parent": "EasyEDA PCB Model~PBaw/C11",
+   "bbox": [
+    8.1,
+    61.3,
+    1.2,
+    8.9,
+    62.9,
+    2.0
+   ]
+  },
+  {
+   "name": "C12->0",
+   "parent": "EasyEDA PCB Model~PBaw/C12",
+   "bbox": [
+    20.0,
+    37.3,
+    1.2,
+    21.6,
+    38.1,
+    2.0
+   ]
+  },
+  {
+   "name": "C13->0",
+   "parent": "EasyEDA PCB Model~PBaw/C13",
+   "bbox": [
+    18.2,
+    28.1,
+    1.2,
+    19.8,
+    28.9,
+    2.0
+   ]
+  },
+  {
+   "name": "C14->0",
+   "parent": "EasyEDA PCB Model~PBaw/C14",
+   "bbox": [
+    4.6,
+    41.2,
+    1.2,
+    5.4,
+    42.8,
+    2.0
+   ]
+  },
+  {
+   "name": "C15->0",
+   "parent": "EasyEDA PCB Model~PBaw/C15",
+   "bbox": [
+    4.2,
+    38.6,
+    1.2,
+    5.8,
+    39.4,
+    2.0
+   ]
+  },
+  {
+   "name": "C16->0",
+   "parent": "EasyEDA PCB Model~PBaw/C16",
+   "bbox": [
+    3.1,
+    88.9,
+    -0.8,
+    3.9,
+    90.5,
+    0.0
+   ]
+  },
+  {
+   "name": "C20->0",
+   "parent": "EasyEDA PCB Model~PBaw/C20",
+   "bbox": [
+    10.7,
+    63.7,
+    1.2,
+    11.5,
+    65.3,
+    2.0
+   ]
+  },
+  {
+   "name": "C21->0",
+   "parent": "EasyEDA PCB Model~PBaw/C21",
+   "bbox": [
+    21.1,
+    71.2,
+    1.2,
+    21.9,
+    72.8,
+    2.0
+   ]
+  },
+  {
+   "name": "C22->0",
+   "parent": "EasyEDA PCB Model~PBaw/C22",
+   "bbox": [
+    7.2,
+    69.9,
+    -0.8,
+    8.8,
+    70.7,
+    0.0
+   ]
+  },
+  {
+   "name": "C17->0",
+   "parent": "EasyEDA PCB Model~PBaw/C17",
+   "bbox": [
+    16.3,
+    67.05,
+    1.2,
+    18.3,
+    68.35,
+    2.5
+   ]
+  },
+  {
+   "name": "C18->0",
+   "parent": "EasyEDA PCB Model~PBaw/C18",
+   "bbox": [
+    17.7,
+    58.55,
+    1.2,
+    19.7,
+    59.85,
+    2.5
+   ]
+  },
+  {
+   "name": "C19->0",
+   "parent": "EasyEDA PCB Model~PBaw/C19",
+   "bbox": [
+    12.8,
+    58.55,
+    1.2,
+    14.8,
+    59.85,
+    2.5
+   ]
+  },
+  {
+   "name": "C9->0",
+   "parent": "EasyEDA PCB Model~PBaw/C9",
+   "bbox": [
+    2.75,
+    59.8,
+    1.2,
+    4.05,
+    61.8,
+    2.5
+   ]
+  },
+  {
+   "name": "SW5->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW5",
+   "bbox": [
+    7.5,
+    49.2,
+    -0.75,
+    7.6,
+    51.8,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW5->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW5",
+   "bbox": [
+    3.7,
+    47.9,
+    -0.75,
+    6.3,
+    48.0,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW5->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW5",
+   "bbox": [
+    2.4,
+    49.2,
+    -0.75,
+    2.5,
+    51.8,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW5->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW5",
+   "bbox": [
+    2.4,
+    47.9,
+    -1.25,
+    7.6,
+    53.1,
+    -0.75
+   ]
+  },
+  {
+   "name": "SW5->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW5",
+   "bbox": [
+    3.918,
+    49.418,
+    -1.55,
+    6.083,
+    51.582,
+    -1.05
+   ]
+  },
+  {
+   "name": "SW5->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW5",
+   "bbox": [
+    2.5,
+    47.3,
+    -0.75,
+    7.5,
+    53.7,
+    0.0
+   ]
+  },
+  {
+   "name": "SW6->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW6",
+   "bbox": [
+    14.5,
+    49.2,
+    -0.75,
+    14.6,
+    51.8,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW6->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW6",
+   "bbox": [
+    10.7,
+    47.9,
+    -0.75,
+    13.3,
+    48.0,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW6->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW6",
+   "bbox": [
+    9.4,
+    49.2,
+    -0.75,
+    9.5,
+    51.8,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW6->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW6",
+   "bbox": [
+    9.4,
+    47.9,
+    -1.25,
+    14.6,
+    53.1,
+    -0.75
+   ]
+  },
+  {
+   "name": "SW6->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW6",
+   "bbox": [
+    10.918,
+    49.418,
+    -1.55,
+    13.083,
+    51.582,
+    -1.05
+   ]
+  },
+  {
+   "name": "SW6->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW6",
+   "bbox": [
+    9.5,
+    47.3,
+    -0.75,
+    14.5,
+    53.7,
+    0.0
+   ]
+  },
+  {
+   "name": "SW7->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW7",
+   "bbox": [
+    21.5,
+    49.2,
+    -0.75,
+    21.6,
+    51.8,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW7->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW7",
+   "bbox": [
+    17.7,
+    47.9,
+    -0.75,
+    20.3,
+    48.0,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW7->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW7",
+   "bbox": [
+    16.4,
+    49.2,
+    -0.75,
+    16.5,
+    51.8,
+    -0.05
+   ]
+  },
+  {
+   "name": "SW7->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW7",
+   "bbox": [
+    16.4,
+    47.9,
+    -1.25,
+    21.6,
+    53.1,
+    -0.75
+   ]
+  },
+  {
+   "name": "SW7->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW7",
+   "bbox": [
+    17.918,
+    49.418,
+    -1.55,
+    20.083,
+    51.582,
+    -1.05
+   ]
+  },
+  {
+   "name": "SW7->0",
+   "parent": "EasyEDA PCB Model~PBaw/SW7",
+   "bbox": [
+    16.5,
+    47.3,
+    -0.75,
+    21.5,
+    53.7,
+    0.0
+   ]
+  },
+  {
+   "name": "U3->0",
+   "parent": "EasyEDA PCB Model~PBaw/U3",
+   "bbox": [
+    2.256,
+    67.175,
+    1.2,
+    5.756,
+    69.825,
+    1.97
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    5.285,
+    61.185,
+    1.2,
+    5.515,
+    61.415,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    5.22,
+    61.067,
+    1.36,
+    6.781,
+    61.933,
+    1.68
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    5.685,
+    61.185,
+    1.2,
+    5.915,
+    61.415,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    6.085,
+    61.185,
+    1.2,
+    6.315,
+    61.415,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    6.485,
+    61.185,
+    1.2,
+    6.715,
+    61.415,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    5.285,
+    61.585,
+    1.2,
+    5.515,
+    61.815,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    5.685,
+    61.585,
+    1.2,
+    5.915,
+    61.815,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    6.085,
+    61.585,
+    1.2,
+    6.315,
+    61.815,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    6.485,
+    61.585,
+    1.2,
+    6.715,
+    61.815,
+    1.43
+   ]
+  },
+  {
+   "name": "U5->0",
+   "parent": "EasyEDA PCB Model~PBaw/U5",
+   "bbox": [
+    5.22,
+    61.067,
+    1.68,
+    6.781,
+    61.933,
+    1.71
+   ]
+  },
+  {
+   "name": "U2->0",
+   "parent": "EasyEDA PCB Model~PBaw/U2",
+   "bbox": [
+    17.5,
+    40.25,
+    -0.21,
+    20.5,
+    42.75,
+    0.0
+   ]
+  },
+  {
+   "name": "U2->0",
+   "parent": "EasyEDA PCB Model~PBaw/U2",
+   "bbox": [
+    17.5,
+    40.25,
+    -0.871,
+    20.5,
+    42.75,
+    -0.21
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    6.99,
+    40.49,
+    1.2,
+    10.01,
+    43.51,
+    1.96
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.504,
+    40.727,
+    1.96,
+    7.536,
+    40.788,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.455,
+    40.726,
+    1.96,
+    7.501,
+    40.789,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.41,
+    40.727,
+    1.96,
+    7.443,
+    40.788,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.349,
+    40.727,
+    1.96,
+    7.399,
+    40.788,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.291,
+    40.727,
+    1.96,
+    7.346,
+    40.788,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.503,
+    40.823,
+    1.96,
+    7.536,
+    40.884,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.461,
+    40.84,
+    1.96,
+    7.496,
+    40.886,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.421,
+    40.84,
+    1.96,
+    7.45,
+    40.886,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.375,
+    40.841,
+    1.96,
+    7.417,
+    40.905,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.334,
+    40.823,
+    1.96,
+    7.367,
+    40.884,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.273,
+    40.823,
+    1.96,
+    7.322,
+    40.884,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.215,
+    40.823,
+    1.96,
+    7.269,
+    40.884,
+    1.961
+   ]
+  },
+  {
+   "name": "U4->0",
+   "parent": "EasyEDA PCB Model~PBaw/U4",
+   "bbox": [
+    7.586,
+    40.71,
+    1.96,
+    7.863,
+    40.913,
+    1.961
+   ]
+  },
+  {
+   "name": "R15->0",
+   "parent": "EasyEDA PCB Model~PBaw/R15",
+   "bbox": [
+    0.355,
+    76.19,
+    -0.45,
+    1.155,
+    76.45,
+    0.0
+   ]
+  },
+  {
+   "name": "R15->0",
+   "parent": "EasyEDA PCB Model~PBaw/R15",
+   "bbox": [
+    0.355,
+    76.46,
+    -0.45,
+    1.155,
+    77.54,
+    -0.44
+   ]
+  },
+  {
+   "name": "R15->0",
+   "parent": "EasyEDA PCB Model~PBaw/R15",
+   "bbox": [
+    0.355,
+    77.55,
+    -0.45,
+    1.155,
+    77.81,
+    0.0
+   ]
+  },
+  {
+   "name": "R15->0",
+   "parent": "EasyEDA PCB Model~PBaw/R15",
+   "bbox": [
+    0.345,
+    76.2,
+    -0.44,
+    1.155,
+    77.8,
+    -0.01
+   ]
+  },
+  {
+   "name": "R16->0",
+   "parent": "EasyEDA PCB Model~PBaw/R16",
+   "bbox": [
+    2.99,
+    75.895,
+    -0.45,
+    3.25,
+    76.695,
+    0.0
+   ]
+  },
+  {
+   "name": "R16->0",
+   "parent": "EasyEDA PCB Model~PBaw/R16",
+   "bbox": [
+    3.26,
+    75.895,
+    -0.45,
+    4.34,
+    76.695,
+    -0.44
+   ]
+  },
+  {
+   "name": "R16->0",
+   "parent": "EasyEDA PCB Model~PBaw/R16",
+   "bbox": [
+    4.35,
+    75.895,
+    -0.45,
+    4.61,
+    76.695,
+    0.0
+   ]
+  },
+  {
+   "name": "R16->0",
+   "parent": "EasyEDA PCB Model~PBaw/R16",
+   "bbox": [
+    3.0,
+    75.895,
+    -0.44,
+    4.6,
+    76.705,
+    -0.01
+   ]
+  },
+  {
+   "name": "R19->0",
+   "parent": "EasyEDA PCB Model~PBaw/R19",
+   "bbox": [
+    12.19,
+    68.195,
+    -0.45,
+    12.45,
+    68.995,
+    0.0
+   ]
+  },
+  {
+   "name": "R19->0",
+   "parent": "EasyEDA PCB Model~PBaw/R19",
+   "bbox": [
+    12.46,
+    68.195,
+    -0.45,
+    13.54,
+    68.995,
+    -0.44
+   ]
+  },
+  {
+   "name": "R19->0",
+   "parent": "EasyEDA PCB Model~PBaw/R19",
+   "bbox": [
+    13.55,
+    68.195,
+    -0.45,
+    13.81,
+    68.995,
+    0.0
+   ]
+  },
+  {
+   "name": "R19->0",
+   "parent": "EasyEDA PCB Model~PBaw/R19",
+   "bbox": [
+    12.2,
+    68.195,
+    -0.44,
+    13.8,
+    69.005,
+    -0.01
+   ]
+  },
+  {
+   "name": "R20->0",
+   "parent": "EasyEDA PCB Model~PBaw/R20",
+   "bbox": [
+    3.49,
+    45.305,
+    1.2,
+    3.75,
+    46.105,
+    1.65
+   ]
+  },
+  {
+   "name": "R20->0",
+   "parent": "EasyEDA PCB Model~PBaw/R20",
+   "bbox": [
+    3.76,
+    45.305,
+    1.64,
+    4.84,
+    46.105,
+    1.65
+   ]
+  },
+  {
+   "name": "R20->0",
+   "parent": "EasyEDA PCB Model~PBaw/R20",
+   "bbox": [
+    4.85,
+    45.305,
+    1.2,
+    5.11,
+    46.105,
+    1.65
+   ]
+  },
+  {
+   "name": "R20->0",
+   "parent": "EasyEDA PCB Model~PBaw/R20",
+   "bbox": [
+    3.5,
+    45.295,
+    1.21,
+    5.1,
+    46.105,
+    1.64
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    2.999,
+    75.705,
+    1.2,
+    21.001,
+    101.206,
+    4.31
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    8.234,
+    80.606,
+    4.31,
+    8.503,
+    81.115,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    8.523,
+    80.598,
+    4.31,
+    8.904,
+    81.123,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    9.006,
+    80.606,
+    4.31,
+    9.279,
+    81.115,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    9.375,
+    80.606,
+    4.31,
+    9.789,
+    81.115,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    9.818,
+    80.606,
+    4.31,
+    10.275,
+    81.115,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    8.234,
+    79.8,
+    4.31,
+    8.508,
+    80.308,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    8.569,
+    79.791,
+    4.31,
+    8.861,
+    80.171,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    8.947,
+    79.791,
+    4.31,
+    9.192,
+    80.171,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    9.225,
+    79.629,
+    4.31,
+    9.574,
+    80.163,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    9.643,
+    79.8,
+    4.31,
+    9.916,
+    80.308,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    10.012,
+    79.8,
+    4.31,
+    10.426,
+    80.308,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    10.454,
+    79.8,
+    4.31,
+    10.912,
+    80.308,
+    4.311
+   ]
+  },
+  {
+   "name": "U1->0",
+   "parent": "EasyEDA PCB Model~PBaw/U1",
+   "bbox": [
+    5.512,
+    79.559,
+    4.31,
+    7.818,
+    81.251,
+    4.311
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.551,
+    62.4,
+    1.25,
+    22.051,
+    65.6,
+    2.4
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.92,
+    1.579,
+    19.551,
+    63.97,
+    1.673
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.846,
+    1.577,
+    19.551,
+    63.916,
+    1.674
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.776,
+    1.579,
+    19.551,
+    63.827,
+    1.673
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.682,
+    1.579,
+    19.551,
+    63.759,
+    1.673
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.592,
+    1.579,
+    19.551,
+    63.677,
+    1.673
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.919,
+    1.429,
+    19.551,
+    63.97,
+    1.523
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.854,
+    1.428,
+    19.551,
+    63.908,
+    1.498
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.793,
+    1.428,
+    19.551,
+    63.838,
+    1.498
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.722,
+    1.398,
+    19.551,
+    63.786,
+    1.497
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.658,
+    1.429,
+    19.551,
+    63.709,
+    1.523
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.564,
+    1.429,
+    19.551,
+    63.641,
+    1.523
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    63.474,
+    1.429,
+    19.551,
+    63.559,
+    1.523
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.55,
+    64.047,
+    1.385,
+    19.551,
+    64.474,
+    1.698
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.551,
+    62.4,
+    1.2,
+    22.051,
+    63.7,
+    1.25
+   ]
+  },
+  {
+   "name": "L1->0",
+   "parent": "EasyEDA PCB Model~PBaw/L1",
+   "bbox": [
+    19.551,
+    64.3,
+    1.2,
+    22.051,
+    65.6,
+    1.25
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    17.5,
+    31.5,
+    1.349,
+    20.5,
+    34.501,
+    2.449
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    17.88,
+    34.5,
+    1.189,
+    18.12,
+    35.506,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    18.38,
+    34.5,
+    1.189,
+    18.62,
+    35.506,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    18.88,
+    34.5,
+    1.189,
+    19.12,
+    35.506,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.38,
+    34.5,
+    1.189,
+    19.62,
+    35.506,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.88,
+    34.5,
+    1.189,
+    20.12,
+    35.506,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    17.88,
+    30.494,
+    1.189,
+    18.12,
+    31.5,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    18.38,
+    30.494,
+    1.189,
+    18.62,
+    31.5,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    18.88,
+    30.494,
+    1.189,
+    19.12,
+    31.5,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.38,
+    30.494,
+    1.189,
+    19.62,
+    31.5,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.88,
+    30.494,
+    1.189,
+    20.12,
+    31.5,
+    2.024
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.552,
+    31.786,
+    2.449,
+    19.606,
+    31.888,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.472,
+    31.784,
+    2.449,
+    19.548,
+    31.89,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.397,
+    31.786,
+    2.449,
+    19.452,
+    31.888,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.295,
+    31.786,
+    2.449,
+    19.378,
+    31.888,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.198,
+    31.786,
+    2.449,
+    19.289,
+    31.888,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.551,
+    31.948,
+    2.449,
+    19.606,
+    32.049,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.481,
+    31.975,
+    2.449,
+    19.539,
+    32.051,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.414,
+    31.975,
+    2.449,
+    19.464,
+    32.051,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.338,
+    31.977,
+    2.449,
+    19.408,
+    32.083,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.27,
+    31.948,
+    2.449,
+    19.324,
+    32.049,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.168,
+    31.948,
+    2.449,
+    19.251,
+    32.049,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.071,
+    31.948,
+    2.449,
+    19.162,
+    32.049,
+    2.45
+   ]
+  },
+  {
+   "name": "U6->0",
+   "parent": "EasyEDA PCB Model~PBaw/U6",
+   "bbox": [
+    19.689,
+    31.759,
+    2.449,
+    20.151,
+    32.097,
+    2.45
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.49,
+    62.49,
+    1.2,
+    16.51,
+    65.51,
+    1.81
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.653,
+    65.005,
+    1.81,
+    13.71,
+    65.035,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.652,
+    65.038,
+    1.81,
+    13.711,
+    65.08,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.653,
+    65.092,
+    1.81,
+    13.71,
+    65.122,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.653,
+    65.133,
+    1.81,
+    13.71,
+    65.179,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.653,
+    65.182,
+    1.81,
+    13.71,
+    65.234,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.743,
+    65.005,
+    1.81,
+    13.8,
+    65.036,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.759,
+    65.043,
+    1.81,
+    13.801,
+    65.075,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.759,
+    65.085,
+    1.81,
+    13.801,
+    65.112,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.76,
+    65.116,
+    1.81,
+    13.819,
+    65.155,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.743,
+    65.163,
+    1.81,
+    13.8,
+    65.193,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.743,
+    65.204,
+    1.81,
+    13.8,
+    65.251,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.743,
+    65.254,
+    1.81,
+    13.8,
+    65.305,
+    1.811
+   ]
+  },
+  {
+   "name": "U8->0",
+   "parent": "EasyEDA PCB Model~PBaw/U8",
+   "bbox": [
+    13.638,
+    64.7,
+    1.81,
+    13.827,
+    64.959,
+    1.811
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    12.81,
+    9.205,
+    1.348,
+    15.69,
+    10.795,
+    2.837
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    13.108,
+    8.604,
+    1.19,
+    13.505,
+    9.206,
+    2.211
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    14.051,
+    8.604,
+    1.19,
+    14.449,
+    9.206,
+    2.211
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    14.995,
+    8.604,
+    1.19,
+    15.392,
+    9.206,
+    2.211
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    13.108,
+    10.794,
+    1.19,
+    13.505,
+    11.396,
+    2.211
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    14.051,
+    10.794,
+    1.19,
+    14.449,
+    11.396,
+    2.211
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    14.995,
+    10.794,
+    1.19,
+    15.392,
+    11.396,
+    2.211
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.12,
+    10.449,
+    2.837,
+    15.151,
+    10.51,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.154,
+    10.448,
+    2.837,
+    15.199,
+    10.511,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.211,
+    10.449,
+    2.837,
+    15.244,
+    10.51,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.255,
+    10.449,
+    2.837,
+    15.305,
+    10.51,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.308,
+    10.449,
+    2.837,
+    15.363,
+    10.51,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.12,
+    10.353,
+    2.837,
+    15.152,
+    10.414,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.159,
+    10.352,
+    2.837,
+    15.194,
+    10.398,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.204,
+    10.352,
+    2.837,
+    15.234,
+    10.398,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.238,
+    10.333,
+    2.837,
+    15.279,
+    10.397,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.287,
+    10.353,
+    2.837,
+    15.32,
+    10.414,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.331,
+    10.353,
+    2.837,
+    15.381,
+    10.414,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    15.384,
+    10.353,
+    2.837,
+    15.438,
+    10.414,
+    2.838
+   ]
+  },
+  {
+   "name": "U9->0",
+   "parent": "EasyEDA PCB Model~PBaw/U9",
+   "bbox": [
+    14.795,
+    10.325,
+    2.837,
+    15.07,
+    10.526,
+    2.838
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.25,
+    71.2,
+    1.349,
+    19.151,
+    72.801,
+    2.849
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    18.45,
+    72.8,
+    1.19,
+    18.85,
+    73.407,
+    2.218
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    17.5,
+    72.8,
+    1.19,
+    17.9,
+    73.407,
+    2.218
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.55,
+    72.8,
+    1.19,
+    16.95,
+    73.407,
+    2.218
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    18.45,
+    70.594,
+    1.19,
+    18.85,
+    71.2,
+    2.218
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    17.5,
+    70.594,
+    1.19,
+    17.9,
+    71.2,
+    2.218
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.55,
+    70.594,
+    1.19,
+    16.95,
+    71.2,
+    2.218
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.792,
+    71.486,
+    2.849,
+    16.824,
+    71.548,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.744,
+    71.485,
+    2.849,
+    16.79,
+    71.549,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.699,
+    71.486,
+    2.849,
+    16.732,
+    71.548,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.638,
+    71.486,
+    2.849,
+    16.688,
+    71.548,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.58,
+    71.486,
+    2.849,
+    16.634,
+    71.548,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.792,
+    71.583,
+    2.849,
+    16.824,
+    71.644,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.749,
+    71.6,
+    2.849,
+    16.784,
+    71.645,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.71,
+    71.6,
+    2.849,
+    16.739,
+    71.645,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.664,
+    71.601,
+    2.849,
+    16.706,
+    71.665,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.623,
+    71.583,
+    2.849,
+    16.655,
+    71.644,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.561,
+    71.583,
+    2.849,
+    16.611,
+    71.644,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.503,
+    71.583,
+    2.849,
+    16.558,
+    71.644,
+    2.85
+   ]
+  },
+  {
+   "name": "U10->0",
+   "parent": "EasyEDA PCB Model~PBaw/U10",
+   "bbox": [
+    16.874,
+    71.47,
+    2.849,
+    17.151,
+    71.673,
+    2.85
+   ]
+  },
+  {
+   "name": "D1->0",
+   "parent": "EasyEDA PCB Model~PBaw/D1",
+   "bbox": [
+    13.2,
+    10.05,
+    -0.2,
+    13.8,
+    10.95,
+    0.0
+   ]
+  },
+  {
+   "name": "D1->0",
+   "parent": "EasyEDA PCB Model~PBaw/D1",
+   "bbox": [
+    10.2,
+    10.05,
+    -0.2,
+    10.8,
+    10.95,
+    0.0
+   ]
+  },
+  {
+   "name": "D1->0",
+   "parent": "EasyEDA PCB Model~PBaw/D1",
+   "bbox": [
+    10.6,
+    9.6,
+    -1.01,
+    13.4,
+    11.4,
+    -0.007
+   ]
+  }
+ ]
+}
