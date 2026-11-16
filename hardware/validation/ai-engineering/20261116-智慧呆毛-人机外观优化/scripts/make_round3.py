@@ -3,6 +3,7 @@
       python3 make_round3.py --fit      只跑装入与干涉核对
       python3 make_round3.py --draft [E1 E2 …]   小图草稿（自查轮廓用）
       python3 make_round3.py --compose  只重排版
+      加 --r4：第四轮（E1 前键挪到拇指侧），输出 out/round4/
 """
 import sys, json, time, pathlib, warnings
 import numpy as np
@@ -10,10 +11,17 @@ from PIL import Image, ImageDraw
 
 np.seterr(all='ignore'); warnings.filterwarnings('ignore')
 HERE = pathlib.Path(__file__).resolve().parent
-OUT = HERE.parent / 'out' / 'round3'
+sys.path.insert(0, str(HERE))
+from zhdm_cool3 import COOL3, COOL4
+R4 = '--r4' in sys.argv
+REG = COOL4 if R4 else COOL3
+OUT = HERE.parent / 'out' / ('round4' if R4 else 'round3')
+TITLE = (('智慧呆毛 · 第四轮：E1 的 L/R 键挪到拇指侧', '用户圈出 E1 左前上方：「按键尽量放在侧面，符合人体工学」。形体同 E1，只动前键；左为 E1 原样（键在头顶刃面）对照。实际几何渲染，未实握、未打样。')
+         if R4 else ('智慧呆毛 · 第三轮：D1 棱刃家族 6 版', '都保留 D1 的硬朗棱面、凿刃头部即 L/R 键、整体前倾；每版只改一条（比例 / 头部 / 棱面 / 附加件 / 识别件）。实际几何渲染，未实握、未打样。'))
+SHEET = '00-第四轮E1前键位置总览.png' if R4 else '00-第三轮D1家族总览.png'
 OUT.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(HERE))
-from zhdm_cool3 import COOL3
+from zhdm_cool3 import COOL3, COOL4
 from render import render, orbit_eye
 from layout import Layout, MARGIN, BT
 from make_renders import font, VIEWS
@@ -79,7 +87,7 @@ def overlaps(L, tol=0.05):
 def check(keys):
     rep = {}
     for k in keys:
-        F = COOL3[k](); L = Layout(F); fit = L.fit_report(); ov = overlaps(L)
+        F = REG[k](); L = Layout(F); fit = L.fit_report(); ov = overlaps(L)
         bad = [r for r in fit if not r['pass_margin']]
         rep[k] = dict(fit=fit, overlaps=ov)
         print(k, F.P['name'], f"装入 {len(fit) - len(bad)}/{len(fit)}", '未过:', [(r['part'], r['fail_points']) for r in bad],
@@ -93,7 +101,7 @@ def draft(keys):
     views = [('hero', -28, 13), ('side', 90, 3), ('front', 0, 3), ('back', 152, 14)]
     sheet = Image.new('RGB', (w * len(views), h * len(keys)), BG)
     for r, k in enumerate(keys):
-        F = COOL3[k]()
+        F = REG[k]()
         for c, (vn, yaw, pitch) in enumerate(views):
             im = render(F, orbit_eye(TGT, yaw, pitch, 430), TGT, fov=20, W=w, H=h, ss=1)
             sheet.paste(im, (c * w, r * h))
@@ -108,18 +116,20 @@ def main(keys):
     old = OUT / '尺寸与装入核对.json'
     if old.exists():                       # 只重跑部分版本时保留其他版本的结果
         prev = json.load(open(old))['variants']
-        rep['variants'] = {k: prev[k] for k in COOL3 if k in prev}
+        rep['variants'] = {k: prev[k] for k in REG if k in prev}
     for k in keys:
-        F = COOL3[k](); L = Layout(F); fit = L.fit_report(); ov = overlaps(L)
+        F = REG[k](); L = Layout(F); fit = L.fit_report(); ov = overlaps(L)
         rep['variants'][k] = dict(name=F.P['name'], axis=F.P['axis'], note=F.P['note'], battery=F.P['battery']['label'],
                                   dims=measure(F), key_faces_deg=F.key_faces(), key_face_up_deg=F.key_face_up(),
+                                  key_az_deg=F.key_az() if hasattr(F, 'key_az') else None,
+                                  keys_front=F.P.get('keys_front'), keys_front_sw=F.P.get('keys_front_sw'),
                                   board_tilt_deg=F.P['board']['tilt'], back_keys=F.P['keys_back'],
                                   fit_pass=all(r['pass_margin'] for r in fit), overlaps=ov, fit=fit)
         for vn, v in VIEWS.items():
             render(F, orbit_eye(TGT, v['yaw'], v['pitch'], 430), TGT, fov=20, W=W, H=H, ss=SS).save(OUT / f'{k}_{vn}.png')
         render(F, orbit_eye(TGT, 90, 3, 430), TGT, fov=20, W=W, H=H, ss=SS, xray=L.xray_fn(), xray_alpha=0.16).save(OUT / f'{k}_xray.png')
         print(k, round(time.time() - t0, 1), 's', flush=True)
-        rep['variants'] = {kk: rep['variants'][kk] for kk in COOL3 if kk in rep['variants']}
+        rep['variants'] = {kk: rep['variants'][kk] for kk in REG if kk in rep['variants']}
         (OUT / '尺寸与装入核对.json').write_text(json.dumps(rep, ensure_ascii=False, indent=1))
     compose(rep)
 
@@ -129,20 +139,20 @@ def compose(rep):
     cols = 3; rows = (len(keys) + cols - 1) // cols
     cell_h = H + 170
     sh = Image.new('RGB', (W * cols, 150 + rows * cell_h), BG); d = ImageDraw.Draw(sh)
-    d.text((40, 30), '智慧呆毛 · 第三轮：D1 棱刃家族 6 版', font=font(40, True), fill=(30, 30, 30))
-    d.text((40, 88), '都保留 D1 的硬朗棱面、凿刃头部即 L/R 键、整体前倾；每版只改一条（比例 / 头部 / 棱面 / 附加件 / 识别件）。实际几何渲染，未实握、未打样。',
-           font=font(22), fill=(90, 90, 90))
+    d.text((40, 30), TITLE[0], font=font(40, True), fill=(30, 30, 30))
+    d.text((40, 88), TITLE[1], font=font(22), fill=(90, 90, 90))
     for i, k in enumerate(keys):
         c = rep['variants'][k]; b = c['dims']['bbox']; s = c['dims']['sections']
         x0 = (i % cols) * W; y0 = 140 + (i // cols) * cell_h
         sh.paste(Image.open(OUT / f'{k}_hero.png'), (x0, y0))
         yt = y0 + H + 8
         d.text((x0 + 40, yt), f"{c['name']}　〔改：{c['axis']}〕", font=font(30, True), fill=(30, 30, 30))
-        d.text((x0 + 40, yt + 44), f"{b['W']:.0f} × {b['D']:.0f} × {b['H']:.0f} mm · 腹部周长 {s['z34']['girth']:.0f} · 键面仰角 {c['key_face_up_deg']:.0f}°",
+        kd = (f"前键朝左前 {list(c['key_az_deg'].values())[0]:.0f}°" if c.get('key_az_deg') else f"键面仰角 {c['key_face_up_deg']:.0f}°")
+        d.text((x0 + 40, yt + 44), f"{b['W']:.0f} × {b['D']:.0f} × {b['H']:.0f} mm · 腹部周长 {s['z34']['girth']:.0f} · {kd}",
                font=font(21), fill=(60, 60, 60))
         ok = c['fit_pass'] and not c['overlaps']
         d.text((x0 + 40, yt + 76), f"电池 {c['battery']} · 装入 {'通过' if ok else '未通过'}", font=font(20), fill=(60, 60, 60))
-    sh.save(OUT / '00-第三轮D1家族总览.png')
+    sh.save(OUT / SHEET)
 
     for k in keys:
         c = rep['variants'][k]; b = c['dims']['bbox']; s = c['dims']['sections']
@@ -156,6 +166,8 @@ def compose(rep):
             d.text((i * W + 40, 140 + H + 12), lab, font=font(24), fill=(70, 70, 70))
         npass = sum(r['pass_margin'] for r in c['fit'])
         kf = ' / '.join(f'{v:.0f}°' for v in c['key_faces_deg'].values())
+        if c.get('key_az_deg'):
+            kf += '，朝左前 ' + ' / '.join(f'{v:.0f}°' for v in c['key_az_deg'].values())
         line = (f"外形 {b['W']:.0f}×{b['D']:.0f}×{b['H']:.0f} mm　腹部 z34：{s['z34']['width']:.0f}×{s['z34']['depth']:.0f}，周长 {s['z34']['girth']:.0f}　"
                 f"颈部 z74：{s['z74']['width']:.0f}×{s['z74']['depth']:.0f}，周长 {s['z74']['girth']:.0f}　键面法线仰角 {kf}　"
                 f"电池 {c['battery']}　装入 {npass}/{len(c['fit'])}（余量 {MARGIN:.1f} mm，板厚按 {BT}），零件互相干涉 {len(c['overlaps'])} 处")
@@ -168,7 +180,7 @@ def compose(rep):
 
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    keys = args or list(COOL3)
+    keys = args or list(REG)
     if '--fit' in sys.argv:
         check(keys)
     elif '--draft' in sys.argv:

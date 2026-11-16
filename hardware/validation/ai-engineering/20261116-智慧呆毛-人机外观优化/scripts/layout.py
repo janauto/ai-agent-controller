@@ -24,6 +24,21 @@ COL = {
 }
 
 
+def front_frame(field, x, z):
+    """正面 (x, z) 处的外表面点、外法线（世界坐标）和面内横向 u、向上 w。"""
+    ys = np.linspace(-45, 30, 3001).astype(f32)
+    d = field(np.full_like(ys, x), ys, np.full_like(ys, z))
+    i = np.where(d < 0)[0][0]
+    y0, y1, d0, d1 = ys[i - 1], ys[i], d[i - 1], d[i]
+    pc = np.array([x, float(y0 + (y1 - y0) * d0 / (d0 - d1)), z])
+    e = 0.05
+    g = np.array([float(field(*(f32(pc + e * a))) - field(*(f32(pc - e * a)))) for a in np.eye(3)])
+    nw = g / np.linalg.norm(g)
+    u = np.cross([0.0, 0.0, 1.0], nw); u /= np.linalg.norm(u)
+    w = np.cross(nw, u)
+    return pc, nw, u, w
+
+
 class Layout:
     def __init__(self, form):
         self.form = form
@@ -91,11 +106,21 @@ class Layout:
         self.add_board_box('马达 LD0832AA', 'motor', 8.0, 19.8, 56.0, 64.0, -5.4, -1.3)
         # L/R 开关（SKHLAJA010，本体 6×3.5×4.3 + 剪短脚 1.5），头部正面、板 Y≤92（天线区以下）
         P = self.form.P
-        for nm, kx in (('L 开关', P['split_x'] - 8.0), ('R 开关', P['split_x'] + 8.0)):
-            byc = 89.0
-            yf = self.b2w(12.0, byc, -0.8)[1] - 0.5
-            zc = self.b2w(12.0, byc, 0)[2]
-            self.add_world_box(nm, 'switch', (kx, yf - 2.9, zc), (6.0, 5.8, 3.5))
+        if P.get('keys_front'):
+            # 前键挪到拇指侧棱面：开关按压轴沿键面法线，外端面离外表面 MARGIN + 0.8（键帽 + 间隙）
+            # keys_front_sw：开关装点与键帽不同（键帽在斜面上、开关仍朝前装，经斜向导杆传力）
+            sw = P.get('keys_front_sw') or P['keys_front']
+            for nm in ('L', 'R'):
+                x, z = sw[nm]
+                pc, nw, u, w = front_frame(self.form.field, x, z)
+                R = np.stack([u, -nw, w], 1)
+                self.add_world_box(f'{nm} 开关', 'switch', pc - nw * (MARGIN + 0.8 + 2.9), (6.0, 5.8, 3.5), R=R)
+        else:
+            for nm, kx in (('L 开关', P['split_x'] - 8.0), ('R 开关', P['split_x'] + 8.0)):
+                byc = 89.0
+                yf = self.b2w(12.0, byc, -0.8)[1] - 0.5
+                zc = self.b2w(12.0, byc, 0)[2]
+                self.add_world_box(nm, 'switch', (kx, yf - 2.9, zc), (6.0, 5.8, 3.5))
         # 背键开关：在背键中心正下方，贴近后壳（键帽 + 间隙 2.2 mm 由余量覆盖）
         kb = P['keys_back']
         for nm, (kx, kz) in (('V 背键开关', kb['V']), ('S 背键开关', kb['S'])):

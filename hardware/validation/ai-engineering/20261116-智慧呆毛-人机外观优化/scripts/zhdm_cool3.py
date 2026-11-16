@@ -335,3 +335,71 @@ class Ahoge(Facet):
 
 
 COOL3 = {c.key: c for c in (Slim, Twin, Origami, Hook, ArmorBlade, Ahoge)}
+
+
+# ============================================================ 第四轮：E1 前键挪到拇指侧（用户圈出 E1 左前上方：「按键尽量放在侧面，符合人体工学」）
+from zhdm_cool import rrect          # noqa: E402
+from layout import front_frame       # noqa: E402
+
+
+class SlimThumbKeys(Slim):
+    """E1 形体不变；L/R 从头顶刃面挪到右手拇指自然落点（正面左前、靠左边），上下排列顺着拇指弧线。
+    头顶刃面保留钛色造型，不再是键。"""
+    KEYS = {}
+    MAT = dict(Facet.MAT, VIS='key')
+    FK = dict(w=10.0, h=10.0, r=2.2)
+
+    def __init__(self):
+        super().__init__()
+        self.fk = {nm: front_frame(self.field, *self.P['keys_front'][nm]) for nm in ('L', 'R')}
+
+    def key_faces(self):
+        """前键法线仰角（°）。"""
+        return {nm: round(float(np.degrees(np.arcsin(nw[2]))), 1) for nm, (pc, nw, u, w) in self.fk.items()}
+
+    def key_az(self):
+        """前键法线从正前方（−Y）转向左侧（−X）的角度（°）。"""
+        return {nm: round(float(np.degrees(np.arctan2(-nw[0], -nw[1]))), 1) for nm, (pc, nw, u, w) in self.fk.items()}
+
+    def extra_regions(self, x, y, z, v, n, d, prts, pact, alb, spec, gloss, seam, holes):
+        hw, hh, r = self.FK['w'] / 2, self.FK['h'] / 2, self.FK['r']
+        KEY, ACC = lin(self.PAL['key']), lin(self.PAL['accent'])
+        sk = self.SPEC['key']
+        for nm, (pc, nw, u, w) in self.fk.items():
+            qx, qy, qz = x - pc[0], y - pc[1], z - pc[2]
+            uu = qx * u[0] + qy * u[1] + qz * u[2]
+            ww = qx * w[0] + qy * w[1] + qz * w[2]
+            nn = qx * nw[0] + qy * nw[1] + qz * nw[2]
+            near = np.abs(nn) < 1.5
+            rr = rrect(uu, ww, 0.0, 0.0, hw, hh, r)
+            ins = near & (rr < 0)
+            alb[ins] = KEY; spec[ins] = sk[0]; gloss[ins] = sk[1]
+            seam *= np.where(near, groove(rr, 0.28, 0.6), 1.0)
+            for dw in ((0.0,) if nm == 'L' else (-0.9, 0.9)):
+                m = ins & (np.abs(uu) < 1.9) & (np.abs(ww - dw) < 0.30)
+                alb[m] = ACC
+
+
+class SlimFrontKeys(SlimThumbKeys):
+    key = 'E1A'
+    P = dict(Slim.P, name='E1-A 前棱键', short='前棱键', axis='前键位置',
+             note='E1 形体不变；L/R 挪到正面左棱面、紧贴左边，上下排列顺着拇指弧线（L 上 R 下，中心距 14）；头顶刃面只作造型。',
+             keys_front=dict(L=(-8.0, 82.0), R=(-8.0, 68.0)))
+
+
+class SlimSideKeys(SlimThumbKeys):
+    key = 'E1B'
+    P = dict(Slim.P, name='E1-B 侧棱键', short='侧棱键', axis='前键位置',
+             note='左前棱角加切一条斜面（朝左前 45°），L/R 竖排在斜面上，拇指指腹正对；开关仍朝前装，键帽经斜向导杆传力。',
+             keys_front=dict(L=(-11.6, 82.0), R=(-11.0, 68.0)),
+             keys_front_sw=dict(L=(-6.8, 82.0), R=(-5.0, 68.0)))   # 余量窗口很窄：L −7.2/R −5.5 就不过
+    MAT = dict(SlimThumbKeys.MAT, KS='metal')
+    FK = dict(w=7.0, h=10.5, r=2.6)
+
+    def define(self):
+        d = Slim.define(self)
+        d['KS'] = lambda x, v, z: ((-x - v) * 0.70 + 0.10 * (z - 75.0)) / 0.995 - 14.2
+        return d
+
+
+COOL4 = {c.key: c for c in (Slim, SlimFrontKeys, SlimSideKeys)}
