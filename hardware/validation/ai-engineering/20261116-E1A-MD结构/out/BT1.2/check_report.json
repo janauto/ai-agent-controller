@@ -1,0 +1,589 @@
+{
+ "generated": "2026-11-16 18:42",
+ "BT": 1.2,
+ "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/.claude/worktrees/dreamy-einstein-4e48eb/hardware/validation/ai-engineering/20261116-E1A-MD结构/out/BT1.2/ZHDM_E1A_MD_R1_BT1.2.FCStd",
+ "inventory": {
+  "ZHDM_E1A_001_前壳": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 16522.53
+  },
+  "ZHDM_E1A_002_后盖": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 7124.89
+  },
+  "ZHDM_E1A_010_键帽L": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 299.03
+  },
+  "ZHDM_E1A_011_键帽R": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 294.46
+  },
+  "ZHDM_E1A_012_键帽V": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 311.23
+  },
+  "ZHDM_E1A_013_键帽S": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 327.65
+  },
+  "ZHDM_E1A_020_前键座": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 679.12
+  },
+  "ZHDM_E1A_021_后键座": {
+   "role": "print",
+   "valid": true,
+   "solids": 1,
+   "volume": 939.71
+  },
+  "SW_L_SKHLAJA010": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 79.76
+  },
+  "SW_R_SKHLAJA010": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 79.76
+  },
+  "SW_V_SKHLAJA010": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 79.76
+  },
+  "SW_S_SKHLAJA010": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 79.76
+  },
+  "扬声器1510": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 518.22
+  },
+  "扬声器泡棉": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 44.99
+  },
+  "马达LD0832AA": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 177.21
+  },
+  "马达胶垫": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 22.62
+  },
+  "电池602030占位": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 3600.0
+  },
+  "电池泡棉": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 384.0
+  },
+  "麦克风硅胶套": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 82.75
+  },
+  "M2x5_键座前_1": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 28.22
+  },
+  "M2x5_键座前_2": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 28.22
+  },
+  "M2x5_键座后_1": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 28.22
+  },
+  "M2x5_键座后_2": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 28.22
+  },
+  "M2x6_PCB_1": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 31.36
+  },
+  "M2x6_PCB_2": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 31.36
+  },
+  "M2x6_PCB_3": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 31.36
+  },
+  "M2x6_底锁": {
+   "role": "buy",
+   "valid": true,
+   "solids": 1,
+   "volume": 31.36
+  },
+  "PCB_E24R7": {
+   "role": "pcb",
+   "valid": true,
+   "solids": 215,
+   "volume": 3858.32
+  },
+  "外形_ID": {
+   "role": "ref",
+   "valid": true,
+   "solids": 1,
+   "volume": 90172.7
+  }
+ },
+ "static_interference": {
+  "pairs": [
+   {
+    "a": "ZHDM_E1A_001_前壳",
+    "b": "扬声器泡棉",
+    "vol": 0.5301,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_001_前壳",
+    "b": "M2x5_键座前_1",
+    "vol": 3.9584,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_001_前壳",
+    "b": "M2x5_键座前_2",
+    "vol": 3.9584,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_002_后盖",
+    "b": "M2x5_键座后_1",
+    "vol": 3.9584,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_002_后盖",
+    "b": "M2x5_键座后_2",
+    "vol": 3.9584,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_002_后盖",
+    "b": "M2x6_PCB_1",
+    "vol": 5.4287,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_002_后盖",
+    "b": "M2x6_PCB_2",
+    "vol": 5.4287,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_002_后盖",
+    "b": "M2x6_PCB_3",
+    "vol": 5.4287,
+    "expected": true
+   },
+   {
+    "a": "ZHDM_E1A_002_后盖",
+    "b": "M2x6_底锁",
+    "vol": 4.7501,
+    "expected": true
+   }
+  ],
+  "pcb": []
+ },
+ "key_travel": {
+  "L": {
+   "contact_switch": 0.05,
+   "stop_on_seat": 0.3,
+   "first_shell_contact": null,
+   "switch_travel_at_stop": 0.25,
+   "clash_at_stop": []
+  },
+  "R": {
+   "contact_switch": 0.05,
+   "stop_on_seat": 0.3,
+   "first_shell_contact": null,
+   "switch_travel_at_stop": 0.25,
+   "clash_at_stop": []
+  },
+  "V": {
+   "contact_switch": 0.05,
+   "stop_on_seat": 0.3,
+   "first_shell_contact": null,
+   "switch_travel_at_stop": 0.25,
+   "clash_at_stop": []
+  },
+  "S": {
+   "contact_switch": 0.05,
+   "stop_on_seat": 0.3,
+   "first_shell_contact": null,
+   "switch_travel_at_stop": 0.25,
+   "clash_at_stop": []
+  }
+ },
+ "lid_insertion": {
+  "direction": [
+   -0.0,
+   -0.9902680687415704,
+   -0.13917310096006544
+  ],
+  "steps": [
+   0.02,
+   0.1,
+   0.25,
+   0.5,
+   1,
+   1.5,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   16,
+   18,
+   20
+  ],
+  "hits": [
+   {
+    "t": 0.5,
+    "moving": "ZHDM_E1A_002_后盖",
+    "fixed": "ZHDM_E1A_001_前壳",
+    "vol": 0.0601
+   },
+   {
+    "t": 1,
+    "moving": "ZHDM_E1A_002_后盖",
+    "fixed": "ZHDM_E1A_001_前壳",
+    "vol": 1.1477
+   },
+   {
+    "t": 1.5,
+    "moving": "ZHDM_E1A_002_后盖",
+    "fixed": "ZHDM_E1A_001_前壳",
+    "vol": 2.3152
+   },
+   {
+    "t": 2,
+    "moving": "ZHDM_E1A_002_后盖",
+    "fixed": "ZHDM_E1A_001_前壳",
+    "vol": 2.5067
+   },
+   {
+    "t": 3,
+    "moving": "ZHDM_E1A_002_后盖",
+    "fixed": "ZHDM_E1A_001_前壳",
+    "vol": 2.4803
+   },
+   {
+    "t": 4,
+    "moving": "ZHDM_E1A_002_后盖",
+    "fixed": "ZHDM_E1A_001_前壳",
+    "vol": 2.4539
+   },
+   {
+    "t": 5,
+    "moving": "ZHDM_E1A_002_后盖",
+    "fixed": "ZHDM_E1A_001_前壳",
+    "vol": 1.4301
+   }
+  ]
+ },
+ "lid_tub_contact_locations": [
+  {
+   "t": 0.5,
+   "vol": 0.03,
+   "center": [
+    15.67,
+    -9.95,
+    91.24
+   ],
+   "dist_to_snap": 5.97
+  },
+  {
+   "t": 0.5,
+   "vol": 0.0301,
+   "center": [
+    -13.7,
+    -8.93,
+    91.23
+   ],
+   "dist_to_snap": 5.97
+  },
+  {
+   "t": 1,
+   "vol": 0.5731,
+   "center": [
+    15.76,
+    -9.75,
+    91.27
+   ],
+   "dist_to_snap": 5.75
+  },
+  {
+   "t": 1,
+   "vol": 0.5745,
+   "center": [
+    -13.8,
+    -8.73,
+    91.26
+   ],
+   "dist_to_snap": 5.75
+  },
+  {
+   "t": 1.5,
+   "vol": 1.1558,
+   "center": [
+    15.77,
+    -9.5,
+    91.3
+   ],
+   "dist_to_snap": 5.51
+  },
+  {
+   "t": 1.5,
+   "vol": 1.1595,
+   "center": [
+    -13.8,
+    -8.48,
+    91.3
+   ],
+   "dist_to_snap": 5.51
+  },
+  {
+   "t": 2,
+   "vol": 1.2504,
+   "center": [
+    15.76,
+    -9.05,
+    91.37
+   ],
+   "dist_to_snap": 5.08
+  },
+  {
+   "t": 2,
+   "vol": 1.2563,
+   "center": [
+    -13.8,
+    -8.03,
+    91.36
+   ],
+   "dist_to_snap": 5.08
+  },
+  {
+   "t": 3,
+   "vol": 1.2357,
+   "center": [
+    15.76,
+    -8.06,
+    91.5
+   ],
+   "dist_to_snap": 4.15
+  },
+  {
+   "t": 3,
+   "vol": 1.2445,
+   "center": [
+    -13.8,
+    -7.04,
+    91.5
+   ],
+   "dist_to_snap": 4.15
+  },
+  {
+   "t": 4,
+   "vol": 1.2211,
+   "center": [
+    15.77,
+    -7.07,
+    91.64
+   ],
+   "dist_to_snap": 3.26
+  },
+  {
+   "t": 4,
+   "vol": 1.2328,
+   "center": [
+    -13.8,
+    -6.05,
+    91.64
+   ],
+   "dist_to_snap": 3.26
+  },
+  {
+   "t": 5,
+   "vol": 0.7688,
+   "center": [
+    15.77,
+    -6.27,
+    91.72
+   ],
+   "dist_to_snap": 2.6
+  },
+  {
+   "t": 5,
+   "vol": 0.6614,
+   "center": [
+    -13.8,
+    -5.3,
+    91.7
+   ],
+   "dist_to_snap": 2.64
+  }
+ ],
+ "front_seat_insertion": [],
+ "clearances": {
+  "ZHDM_E1A_020_前键座 ↔ PCB": {
+   "gap": 0.602,
+   "pcb_solid": 0
+  },
+  "ZHDM_E1A_021_后键座 ↔ PCB": {
+   "gap": 2.703,
+   "pcb_solid": 39
+  },
+  "SW_L_SKHLAJA010 ↔ PCB": {
+   "gap": 1.221,
+   "pcb_solid": 18
+  },
+  "SW_R_SKHLAJA010 ↔ PCB": {
+   "gap": 2.647,
+   "pcb_solid": 0
+  },
+  "SW_V_SKHLAJA010 ↔ PCB": {
+   "gap": 1.903,
+   "pcb_solid": 41
+  },
+  "SW_S_SKHLAJA010 ↔ PCB": {
+   "gap": 3.203,
+   "pcb_solid": 0
+  },
+  "电池602030占位 ↔ PCB": {
+   "gap": 0.45,
+   "pcb_solid": 47
+  },
+  "扬声器1510 ↔ PCB": {
+   "gap": 2.89,
+   "pcb_solid": 214
+  },
+  "马达LD0832AA ↔ PCB": {
+   "gap": null,
+   "pcb_solid": null
+  },
+  "ZHDM_E1A_001_前壳 ↔ PCB": {
+   "gap": 0.313,
+   "pcb_solid": 0
+  },
+  "M2x5_键座前_1 ↔ PCB": {
+   "gap": 4.824,
+   "pcb_solid": 0
+  },
+  "M2x5_键座前_2 ↔ PCB": {
+   "gap": 1.688,
+   "pcb_solid": 0
+  },
+  "M2x5_键座后_1 ↔ PCB": {
+   "gap": 4.203,
+   "pcb_solid": 0
+  },
+  "M2x5_键座后_2 ↔ PCB": {
+   "gap": 4.203,
+   "pcb_solid": 0
+  },
+  "电池 ↔ 前键座": {
+   "gap": 3.43
+  },
+  "马达 ↔ 前键座": {
+   "gap": 28.568
+  },
+  "硅胶套 ↔ 前键座": {
+   "gap": 5.415
+  }
+ },
+ "id_fidelity": {
+  "samples": 4000,
+  "p50": 0.0,
+  "p95": 0.2017,
+  "max": 0.806,
+  "flat_faces": {
+   "n": 413,
+   "p95": 0.0022,
+   "max": 0.4487
+  },
+  "near_edges": {
+   "n": 187,
+   "p95": 0.2676,
+   "max": 0.7094
+  },
+  "note": "按面积均匀取点；|ID 隐式场|≈到 ID 表面的距离。离棱 >1.5 mm 的平面区应接近 0；棱边差异来自 B-rep 圆角 0.6 对 ID smax k=1.1，凹鞍处来自 ID 的 k=5 融合"
+ },
+ "base_wall": {
+  "samples": 500,
+  "min": 1.743,
+  "p05": 1.8,
+  "median": 1.8,
+  "frac_lt_1_7": 0.0,
+  "note": "基础壳（未计止口、卡扣槽、键开口等局部特征）；按面积均匀取点"
+ },
+ "outer_skin": {
+  "samples": 3000,
+  "uncovered": 28,
+  "by_class": {
+   "底面开孔（USB/出声缝/底锁）": 25,
+   "键缝": 3
+  },
+  "unexpected": []
+ }
+}
