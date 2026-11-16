@@ -217,7 +217,7 @@ if want('02'):
     df = ImageDraw.Draw(imf)
     label(df, camf, np.asarray(fr['L']['o']) + nF * 14, '010 键帽 L（10×10）', (-40, -120))
     label(df, camf, np.asarray(fr['R']['o']) + nF * 14, '011 键帽 R', (-60, 110))
-    label(df, camf, np.asarray(fr['R']['o']) + np.asarray(fr['R']['w']) * 7, '开口 10.3×10.3（单边 0.15）', (160, -60))
+    label(df, camf, np.asarray(fr['R']['o']) + np.asarray(fr['R']['w']) * 7, '开口 10.3×10.3（单边 0.15）', (-120, -230))
     sheet('E1-A MD R1 · 爆炸图', '沿板法线展开：前壳 ← 壳内件 ← PCB ← 后盖组件（马达贴在后盖内壁，被 PCB 挡住）；前键帽沿键面法线向外，从壳内装入。',
           [(im, '后右上方看'), (imf, '前左方看：L/R 键帽与开口')], 2, DR / '02-爆炸图.png', FOOT)
     print('02', round(time.time() - t0, 1), flush=True)
