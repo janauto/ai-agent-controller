@@ -9,6 +9,7 @@ final class HotKeys {
     enum ID: UInt32 {
         case predict = 1, circle, library, clickPredicted, debug, escape
         case search, flipNext, flipPrev, like, collect, coin, follow, undo
+        case targetMode, nextCard, closePopup, pack
     }
 
     private var handlers: [UInt32: () -> Void] = [:]

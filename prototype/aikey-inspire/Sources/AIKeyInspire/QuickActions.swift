@@ -45,13 +45,23 @@ extension AppDelegate {
             }
             state.lastQuickAction = "搜索 · \(plan.destination.name)：\(plan.query)"
             overlay.toast("在\(plan.destination.name)搜索：\(plan.query)")
+            // 功能定义 F1 第 5 步：搜索词成为目标，结果页直接进入目标模式（等页面加载 2.5 s）
+            if state.autoTargetAfterSearch {
+                DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { [weak self] in
+                    guard let self else { return }
+                    if self.targetMode.on { self.targetMode.goalChanged() } else { self.targetMode.enable(ask: false) }
+                }
+            } else {
+                targetMode.goalChanged()
+            }
         case .inPage:
             previous?.activate()
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { [weak self] in self?.findInPage(plan.query) }
             o["opened_with"] = previous?.localizedName ?? ""
             state.lastQuickAction = "页内查找：\(plan.query)"
         case .library:
-            state.libraryFilter = plan.query
+            state.query = LibraryQuery()
+            state.query.text = plan.query
             showLibrary()
             state.lastQuickAction = "灵感库筛选：\(plan.query)"
         }

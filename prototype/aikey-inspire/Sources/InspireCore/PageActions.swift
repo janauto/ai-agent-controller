@@ -19,8 +19,15 @@ public struct AXNode {
     public var children: [AXUIElement] = []
     public var selected: Bool?
 
-    /// 给人看的文字
-    public var text: String { [title, desc, value, help].compactMap { $0 }.joined(separator: " ") }
+    /// 给人看的文字。浏览器里标题和描述常常是同一句：重复的、被包含的只留一份
+    public var text: String {
+        var out: [String] = []
+        for s in [title, desc, value, help].compactMap({ $0 }) where !out.contains(where: { $0.contains(s) }) {
+            out.removeAll { s.contains($0) }
+            out.append(s)
+        }
+        return out.joined(separator: " ")
+    }
     /// 网页的 id 和 class（Chrome 系浏览器会通过辅助功能暴露）
     public var classText: String { ([domId].compactMap { $0 } + classes).joined(separator: " ") }
 
