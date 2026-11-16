@@ -132,8 +132,14 @@ def render(form, eye, target, fov=24.0, W=700, H=950, ss=2, key_dir=(-0.55, -0.6
         hi = np.where(hit)[0]
         p = o[hi] + d[hi] * t[hi, None]
         n = grad(sdf, p)
-        gray, seam, holes = form.regions(p, n)
-        alb = np.where(gray[:, None], GRAY[None], WHITE[None])
+        reg = form.regions(p, n)
+        if len(reg) == 3:
+            gray, seam, holes = reg
+            alb = np.where(gray[:, None], GRAY[None], WHITE[None])
+            ks = np.full(len(p), 0.10, f32); gl = np.full(len(p), 38.0, f32); env_k = 0.0
+        else:  # 多材质：逐点反照率、高光强度与光泽
+            alb, seam, holes, ks, gl = reg
+            env_k = 1.0
         a = ao(sdf, p, n)
         sh = soft_shadow(sdf, p + n * 0.15, L)
         V = -d[hi]
@@ -142,11 +148,19 @@ def render(form, eye, target, fov=24.0, W=700, H=950, ss=2, key_dir=(-0.55, -0.6
         rim = np.clip((n * L3).sum(1), 0, 1)
         sky = 0.5 + 0.5 * n[:, 2]
         Hh = normalize(L[None] + V)
-        spec = np.clip((n * Hh).sum(1), 0, 1) ** 38
+        spec = np.clip((n * Hh).sum(1), 0, 1) ** gl
         fres = (1 - np.clip((n * V).sum(1), 0, 1)) ** 4
         diff = (0.30 * a * (0.65 + 0.35 * sky) + 0.95 * ndl * sh + 0.22 * ndl2 * a + 0.12 * rim)[:, None]
         col = alb * diff * seam[:, None] * holes[:, None]
-        col += (0.10 * spec * sh)[:, None] + (0.05 * fres * a)[:, None]
+        col += ((ks * 1.0) * spec * sh)[:, None] + (0.05 * fres * a)[:, None]
+        if env_k:
+            # 影棚反射：顶部大柔光箱 + 侧面条灯，让深色金属的棱面读得出来
+            Rv = -V + 2 * (n * V).sum(1, keepdims=True) * n
+            top = np.clip((Rv[:, 2] - 0.35) / 0.5, 0, 1) ** 2
+            strip = np.exp(-((Rv[:, 0] + 0.75) / 0.18) ** 2) * np.clip(Rv[:, 2] + 0.6, 0, 1)
+            strip2 = np.exp(-((Rv[:, 0] - 0.8) / 0.12) ** 2) * np.clip(Rv[:, 2] + 0.4, 0, 1)
+            envv = (0.55 * top + 0.35 * strip + 0.25 * strip2) * (0.25 + 0.75 * fres + 0.25)
+            col += (ks * envv * a * seam * holes)[:, None]
         rgb[hi] = col
 
     if xray is not None:
