@@ -127,6 +127,7 @@ export const TESTS = [
           }
         }
         const miss = Object.keys(KEY).filter((k) => seen[k] !== 'done');
+        ctx.say('', miss); // 循环在最后一个键松开时就退出了，补画一次，否则最后那个键的方块不变绿
         return miss.length
           ? { pass: false, text: `没收到 ${miss.join('、')}。查 ${miss.map((k) => `${k} → ${PADS[k]}`).join('、')} 的焊点和对地通断。` }
           : { pass: true, text: 'L、R、V、S 按下和松开都收到了' };
