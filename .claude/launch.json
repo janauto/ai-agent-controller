@@ -17,7 +17,8 @@
         "-c",
         "cd \"$HOME/.cache/ai-key-inspire/fixtures\" && exec /usr/bin/python3 -m http.server 8897 --bind 127.0.0.1"
       ],
-      "port": 8897
+      "port": 8897,
+      "autoPort": false
     }
   ]
 }
