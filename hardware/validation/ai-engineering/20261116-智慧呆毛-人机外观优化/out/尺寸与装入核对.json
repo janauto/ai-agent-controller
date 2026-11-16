@@ -1,0 +1,2457 @@
+{
+ "generated": "2026-11-16 12:02",
+ "margin_mm": 2.2,
+ "wall_mm": 1.8,
+ "clear_mm": 0.4,
+ "board_thickness_mm": 1.6,
+ "candidates": {
+  "A": {
+   "name": "A 贴掌标准",
+   "note": "按认可图比例；腹部给掌心填充，颈部给食指挂点，头帽前倾 30°、向虎口悬出，键面迎向拇指。",
+   "battery": "602030 约300mAh",
+   "dims": {
+    "bbox": {
+     "W": 50.0,
+     "D": 39.6,
+     "H": 116.4
+    },
+    "sections": {
+     "z20": {
+      "width": 34.8,
+      "depth": 31.6,
+      "girth": 107.9
+     },
+     "z34": {
+      "width": 34.4,
+      "depth": 31.2,
+      "girth": 107.4
+     },
+     "z56": {
+      "width": 33.6,
+      "depth": 30.0,
+      "girth": 102.7
+     },
+     "z74": {
+      "width": 34.0,
+      "depth": 27.2,
+      "girth": 100.2
+     },
+     "z100": {
+      "width": 49.2,
+      "depth": 38.8,
+      "girth": 140.8
+     }
+    }
+   },
+   "key_face_up_deg": 53.7,
+   "back_keys": {
+    "V": [
+     -2.5,
+     66.0
+    ],
+    "S": [
+     -2.5,
+     48.0
+    ],
+    "w": 13.5,
+    "h": 10.0,
+    "r": 4.0
+   },
+   "fit_pass": true,
+   "fit": [
+    {
+     "part": "PCB",
+     "kind": "pcb",
+     "samples": 3582,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.84
+    },
+    {
+     "part": "PCB 底段",
+     "kind": "pcb",
+     "samples": 486,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.35
+    },
+    {
+     "part": "C7",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.46
+    },
+    {
+     "part": "C8",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.06
+    },
+    {
+     "part": "C16",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.32
+    },
+    {
+     "part": "R6",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.3
+    },
+    {
+     "part": "C5",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.06
+    },
+    {
+     "part": "R10",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.62
+    },
+    {
+     "part": "R11",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.02
+    },
+    {
+     "part": "R12",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.78
+    },
+    {
+     "part": "R13",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.95
+    },
+    {
+     "part": "R14",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.57
+    },
+    {
+     "part": "R15",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.96
+    },
+    {
+     "part": "R16",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.15
+    },
+    {
+     "part": "U1",
+     "kind": "module",
+     "samples": 1048,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.05
+    },
+    {
+     "part": "J5",
+     "kind": "chip",
+     "samples": 48,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.0
+    },
+    {
+     "part": "R4",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.0
+    },
+    {
+     "part": "C21",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.08
+    },
+    {
+     "part": "C3",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.65
+    },
+    {
+     "part": "U10",
+     "kind": "chip",
+     "samples": 80,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.84
+    },
+    {
+     "part": "C22",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.39
+    },
+    {
+     "part": "R2",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.3
+    },
+    {
+     "part": "R3",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 14.08
+    },
+    {
+     "part": "R19",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.35
+    },
+    {
+     "part": "R18",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.58
+    },
+    {
+     "part": "U3",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.36
+    },
+    {
+     "part": "C17",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.79
+    },
+    {
+     "part": "J6",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.83
+    },
+    {
+     "part": "R1",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.5
+    },
+    {
+     "part": "R17",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.76
+    },
+    {
+     "part": "C10",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.08
+    },
+    {
+     "part": "C20",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.78
+    },
+    {
+     "part": "U8",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.81
+    },
+    {
+     "part": "L1",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.23
+    },
+    {
+     "part": "C11",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.36
+    },
+    {
+     "part": "U5",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.47
+    },
+    {
+     "part": "C9",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.86
+    },
+    {
+     "part": "C4",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.14
+    },
+    {
+     "part": "C18",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.25
+    },
+    {
+     "part": "C19",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.15
+    },
+    {
+     "part": "R9",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.62
+    },
+    {
+     "part": "J7",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.67
+    },
+    {
+     "part": "C6",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.47
+    },
+    {
+     "part": "J2",
+     "kind": "chip",
+     "samples": 120,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.11
+    },
+    {
+     "part": "J3",
+     "kind": "conn",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.24
+    },
+    {
+     "part": "J4",
+     "kind": "conn",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.84
+    },
+    {
+     "part": "SW5",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.23
+    },
+    {
+     "part": "SW6",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.31
+    },
+    {
+     "part": "SW7",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.7
+    },
+    {
+     "part": "R5",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.33
+    },
+    {
+     "part": "R20",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.66
+    },
+    {
+     "part": "C14",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.66
+    },
+    {
+     "part": "U4",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.04
+    },
+    {
+     "part": "C1",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.06
+    },
+    {
+     "part": "U2",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.19
+    },
+    {
+     "part": "C15",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.21
+    },
+    {
+     "part": "J8",
+     "kind": "chip",
+     "samples": 48,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.61
+    },
+    {
+     "part": "C12",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.71
+    },
+    {
+     "part": "C2",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.11
+    },
+    {
+     "part": "U6",
+     "kind": "chip",
+     "samples": 108,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.95
+    },
+    {
+     "part": "C13",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.85
+    },
+    {
+     "part": "R7",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.85
+    },
+    {
+     "part": "R8",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.0
+    },
+    {
+     "part": "D1",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.36
+    },
+    {
+     "part": "F1",
+     "kind": "chip",
+     "samples": 76,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.06
+    },
+    {
+     "part": "U9",
+     "kind": "chip",
+     "samples": 80,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.06
+    },
+    {
+     "part": "J1",
+     "kind": "usb",
+     "samples": 280,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.26
+    },
+    {
+     "part": "J3 插头",
+     "kind": "plug",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.53
+    },
+    {
+     "part": "J4 插头",
+     "kind": "plug",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.49
+    },
+    {
+     "part": "扬声器 1510",
+     "kind": "speaker",
+     "samples": 640,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.49
+    },
+    {
+     "part": "电池 602030 约300mAh",
+     "kind": "battery",
+     "samples": 1464,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.29
+    },
+    {
+     "part": "马达 LD0832AA",
+     "kind": "motor",
+     "samples": 366,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.21
+    },
+    {
+     "part": "L 开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.62
+    },
+    {
+     "part": "R 开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.16
+    },
+    {
+     "part": "V 背键开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.25
+    },
+    {
+     "part": "S 背键开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.45
+    }
+   ]
+  },
+  "B": {
+   "name": "B 纤握前倾",
+   "note": "握持段收细约 2 mm（适合中小手）；头帽前倾 36°，键面更正对拇指，颈部略长。电池只能换薄款。",
+   "battery": "452030 约220mAh",
+   "dims": {
+    "bbox": {
+     "W": 48.0,
+     "D": 38.4,
+     "H": 118.0
+    },
+    "sections": {
+     "z20": {
+      "width": 32.8,
+      "depth": 30.4,
+      "girth": 102.6
+     },
+     "z34": {
+      "width": 33.2,
+      "depth": 29.6,
+      "girth": 102.2
+     },
+     "z56": {
+      "width": 31.6,
+      "depth": 28.0,
+      "girth": 97.5
+     },
+     "z74": {
+      "width": 32.8,
+      "depth": 25.6,
+      "girth": 95.0
+     },
+     "z100": {
+      "width": 47.2,
+      "depth": 37.2,
+      "girth": 134.7
+     }
+    }
+   },
+   "key_face_up_deg": 46.4,
+   "back_keys": {
+    "V": [
+     -2.5,
+     67.0
+    ],
+    "S": [
+     -2.5,
+     49.0
+    ],
+    "w": 12.5,
+    "h": 9.5,
+    "r": 3.8
+   },
+   "fit_pass": true,
+   "fit": [
+    {
+     "part": "PCB",
+     "kind": "pcb",
+     "samples": 3582,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.2
+    },
+    {
+     "part": "PCB 底段",
+     "kind": "pcb",
+     "samples": 486,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.14
+    },
+    {
+     "part": "C7",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.94
+    },
+    {
+     "part": "C8",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.76
+    },
+    {
+     "part": "C16",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.99
+    },
+    {
+     "part": "R6",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.36
+    },
+    {
+     "part": "C5",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.52
+    },
+    {
+     "part": "R10",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.08
+    },
+    {
+     "part": "R11",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.41
+    },
+    {
+     "part": "R12",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.89
+    },
+    {
+     "part": "R13",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.04
+    },
+    {
+     "part": "R14",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.75
+    },
+    {
+     "part": "R15",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.79
+    },
+    {
+     "part": "R16",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.87
+    },
+    {
+     "part": "U1",
+     "kind": "module",
+     "samples": 1048,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.43
+    },
+    {
+     "part": "J5",
+     "kind": "chip",
+     "samples": 48,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.2
+    },
+    {
+     "part": "R4",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.48
+    },
+    {
+     "part": "C21",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.51
+    },
+    {
+     "part": "C3",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.55
+    },
+    {
+     "part": "U10",
+     "kind": "chip",
+     "samples": 80,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.26
+    },
+    {
+     "part": "C22",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.77
+    },
+    {
+     "part": "R2",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.09
+    },
+    {
+     "part": "R3",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.34
+    },
+    {
+     "part": "R19",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.92
+    },
+    {
+     "part": "R18",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.85
+    },
+    {
+     "part": "U3",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.26
+    },
+    {
+     "part": "C17",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.26
+    },
+    {
+     "part": "J6",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.05
+    },
+    {
+     "part": "R1",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.25
+    },
+    {
+     "part": "R17",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.99
+    },
+    {
+     "part": "C10",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.97
+    },
+    {
+     "part": "C20",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.25
+    },
+    {
+     "part": "U8",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.24
+    },
+    {
+     "part": "L1",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.76
+    },
+    {
+     "part": "C11",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.08
+    },
+    {
+     "part": "U5",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.38
+    },
+    {
+     "part": "C9",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.81
+    },
+    {
+     "part": "C4",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.56
+    },
+    {
+     "part": "C18",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.75
+    },
+    {
+     "part": "C19",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.29
+    },
+    {
+     "part": "R9",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.43
+    },
+    {
+     "part": "J7",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.95
+    },
+    {
+     "part": "C6",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.23
+    },
+    {
+     "part": "J2",
+     "kind": "chip",
+     "samples": 120,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.09
+    },
+    {
+     "part": "J3",
+     "kind": "conn",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.79
+    },
+    {
+     "part": "J4",
+     "kind": "conn",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.39
+    },
+    {
+     "part": "SW5",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.13
+    },
+    {
+     "part": "SW6",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.15
+    },
+    {
+     "part": "SW7",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.99
+    },
+    {
+     "part": "R5",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.35
+    },
+    {
+     "part": "R20",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.64
+    },
+    {
+     "part": "C14",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.65
+    },
+    {
+     "part": "U4",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.04
+    },
+    {
+     "part": "C1",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.06
+    },
+    {
+     "part": "U2",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.52
+    },
+    {
+     "part": "C15",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.2
+    },
+    {
+     "part": "J8",
+     "kind": "chip",
+     "samples": 48,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.54
+    },
+    {
+     "part": "C12",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.18
+    },
+    {
+     "part": "C2",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.44
+    },
+    {
+     "part": "U6",
+     "kind": "chip",
+     "samples": 108,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.44
+    },
+    {
+     "part": "C13",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.36
+    },
+    {
+     "part": "R7",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.47
+    },
+    {
+     "part": "R8",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.24
+    },
+    {
+     "part": "D1",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.97
+    },
+    {
+     "part": "F1",
+     "kind": "chip",
+     "samples": 76,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.58
+    },
+    {
+     "part": "U9",
+     "kind": "chip",
+     "samples": 80,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.04
+    },
+    {
+     "part": "J1",
+     "kind": "usb",
+     "samples": 280,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.23
+    },
+    {
+     "part": "J3 插头",
+     "kind": "plug",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.06
+    },
+    {
+     "part": "J4 插头",
+     "kind": "plug",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.0
+    },
+    {
+     "part": "扬声器 1510",
+     "kind": "speaker",
+     "samples": 640,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.08
+    },
+    {
+     "part": "电池 452030 约220mAh",
+     "kind": "battery",
+     "samples": 1376,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.21
+    },
+    {
+     "part": "马达 LD0832AA",
+     "kind": "motor",
+     "samples": 366,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.94
+    },
+    {
+     "part": "L 开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 3.69
+    },
+    {
+     "part": "R 开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.2
+    },
+    {
+     "part": "V 背键开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.22
+    },
+    {
+     "part": "S 背键开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.46
+    }
+   ]
+  },
+  "C": {
+   "name": "C 稳立宽底",
+   "note": "底面与掌心段加宽，立放更稳、握感更实；头帽前倾收到 24°、过渡更圆，整体更像一颗卵石。",
+   "battery": "602030 约300mAh",
+   "dims": {
+    "bbox": {
+     "W": 51.6,
+     "D": 41.6,
+     "H": 115.2
+    },
+    "sections": {
+     "z20": {
+      "width": 37.6,
+      "depth": 34.8,
+      "girth": 116.6
+     },
+     "z34": {
+      "width": 37.2,
+      "depth": 34.0,
+      "girth": 115.7
+     },
+     "z56": {
+      "width": 34.0,
+      "depth": 30.0,
+      "girth": 104.0
+     },
+     "z74": {
+      "width": 34.8,
+      "depth": 27.6,
+      "girth": 101.5
+     },
+     "z100": {
+      "width": 51.6,
+      "depth": 40.8,
+      "girth": 147.6
+     }
+    }
+   },
+   "key_face_up_deg": 57.5,
+   "back_keys": {
+    "V": [
+     -2.5,
+     65.0
+    ],
+    "S": [
+     -2.5,
+     47.0
+    ],
+    "w": 14.0,
+    "h": 10.5,
+    "r": 4.2
+   },
+   "fit_pass": true,
+   "fit": [
+    {
+     "part": "PCB",
+     "kind": "pcb",
+     "samples": 3582,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 3.21
+    },
+    {
+     "part": "PCB 底段",
+     "kind": "pcb",
+     "samples": 486,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.4
+    },
+    {
+     "part": "C7",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.18
+    },
+    {
+     "part": "C8",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.65
+    },
+    {
+     "part": "C16",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.75
+    },
+    {
+     "part": "R6",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.75
+    },
+    {
+     "part": "C5",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.43
+    },
+    {
+     "part": "R10",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.48
+    },
+    {
+     "part": "R11",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.97
+    },
+    {
+     "part": "R12",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.29
+    },
+    {
+     "part": "R13",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.45
+    },
+    {
+     "part": "R14",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.0
+    },
+    {
+     "part": "R15",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.48
+    },
+    {
+     "part": "R16",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.83
+    },
+    {
+     "part": "U1",
+     "kind": "module",
+     "samples": 1048,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.26
+    },
+    {
+     "part": "J5",
+     "kind": "chip",
+     "samples": 48,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.45
+    },
+    {
+     "part": "R4",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.18
+    },
+    {
+     "part": "C21",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.4
+    },
+    {
+     "part": "C3",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.98
+    },
+    {
+     "part": "U10",
+     "kind": "chip",
+     "samples": 80,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.14
+    },
+    {
+     "part": "C22",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.45
+    },
+    {
+     "part": "R2",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.91
+    },
+    {
+     "part": "R3",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 14.57
+    },
+    {
+     "part": "R19",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.16
+    },
+    {
+     "part": "R18",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.62
+    },
+    {
+     "part": "U3",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.64
+    },
+    {
+     "part": "C17",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.07
+    },
+    {
+     "part": "J6",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.26
+    },
+    {
+     "part": "R1",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.05
+    },
+    {
+     "part": "R17",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.64
+    },
+    {
+     "part": "C10",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.32
+    },
+    {
+     "part": "C20",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.87
+    },
+    {
+     "part": "U8",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.05
+    },
+    {
+     "part": "L1",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.5
+    },
+    {
+     "part": "C11",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.6
+    },
+    {
+     "part": "U5",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 10.69
+    },
+    {
+     "part": "C9",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.07
+    },
+    {
+     "part": "C4",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.79
+    },
+    {
+     "part": "C18",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.48
+    },
+    {
+     "part": "C19",
+     "kind": "chip",
+     "samples": 54,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.38
+    },
+    {
+     "part": "R9",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.81
+    },
+    {
+     "part": "J7",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 5.99
+    },
+    {
+     "part": "C6",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.82
+    },
+    {
+     "part": "J2",
+     "kind": "chip",
+     "samples": 120,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.46
+    },
+    {
+     "part": "J3",
+     "kind": "conn",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.86
+    },
+    {
+     "part": "J4",
+     "kind": "conn",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.01
+    },
+    {
+     "part": "SW5",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.84
+    },
+    {
+     "part": "SW6",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.98
+    },
+    {
+     "part": "SW7",
+     "kind": "chip",
+     "samples": 162,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.08
+    },
+    {
+     "part": "R5",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 13.0
+    },
+    {
+     "part": "R20",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.39
+    },
+    {
+     "part": "C14",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.62
+    },
+    {
+     "part": "U4",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.98
+    },
+    {
+     "part": "C1",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 14.12
+    },
+    {
+     "part": "U2",
+     "kind": "chip",
+     "samples": 64,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.98
+    },
+    {
+     "part": "C15",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.39
+    },
+    {
+     "part": "J8",
+     "kind": "chip",
+     "samples": 48,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 8.71
+    },
+    {
+     "part": "C12",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 9.67
+    },
+    {
+     "part": "C2",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.13
+    },
+    {
+     "part": "U6",
+     "kind": "chip",
+     "samples": 108,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.02
+    },
+    {
+     "part": "C13",
+     "kind": "chip",
+     "samples": 32,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.1
+    },
+    {
+     "part": "R7",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.42
+    },
+    {
+     "part": "R8",
+     "kind": "chip",
+     "samples": 24,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.05
+    },
+    {
+     "part": "D1",
+     "kind": "chip",
+     "samples": 62,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.91
+    },
+    {
+     "part": "F1",
+     "kind": "chip",
+     "samples": 76,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.59
+    },
+    {
+     "part": "U9",
+     "kind": "chip",
+     "samples": 80,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 11.05
+    },
+    {
+     "part": "J1",
+     "kind": "usb",
+     "samples": 280,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.29
+    },
+    {
+     "part": "J3 插头",
+     "kind": "plug",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 12.3
+    },
+    {
+     "part": "J4 插头",
+     "kind": "plug",
+     "samples": 148,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.76
+    },
+    {
+     "part": "扬声器 1510",
+     "kind": "speaker",
+     "samples": 640,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 3.07
+    },
+    {
+     "part": "电池 602030 约300mAh",
+     "kind": "battery",
+     "samples": 1464,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.86
+    },
+    {
+     "part": "马达 LD0832AA",
+     "kind": "motor",
+     "samples": 366,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 4.76
+    },
+    {
+     "part": "L 开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 6.01
+    },
+    {
+     "part": "R 开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 7.53
+    },
+    {
+     "part": "V 背键开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.23
+    },
+    {
+     "part": "S 背键开关",
+     "kind": "switch",
+     "samples": 168,
+     "inside": true,
+     "margin_mm": 2.2,
+     "pass_margin": true,
+     "fail_points": 0,
+     "min_depth_mm": 2.32
+    }
+   ]
+  }
+ }
+}
