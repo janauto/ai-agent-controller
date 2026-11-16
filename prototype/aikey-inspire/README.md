@@ -15,7 +15,18 @@
 | 灵感库 | `⌃⌥L` | 卡片可以直接拖进 agent 对话框（图片 + 说明文字），或点“复制”后粘贴 |
 | 调试面板 | `⌃⌥D` | 每次预判的候选、概率、置信度、耗时、请求 JSON；可写“当前目标”、标记猜对或猜错 |
 
-还没做：控制器 S 键圈选、按住 V 用语音说意图（板上按键还没接好，见 E24 部署调试归档）；截图 + Box 兜底（读不到辅助功能信息的软件）；吸附点击。
+### 快捷功能（键盘版，先摸链路）
+
+| 快捷键 | 功能 |
+|---|---|
+| `⌃⌥S` | 快速搜索：弹搜索框，选中的文字自动填入；可先点名 小红书 / b站 / 推特 / 知乎 / 抖音 / YouTube / 百度 / 谷歌 / 页内 / 灵感库；没点名就搜当前网站，否则用 Google |
+| `⌃⌥←` / `⌃⌥→` | 图片上一张 / 下一张；按住不放连续翻 |
+| `⌃⌥1` / `⌃⌥2` | 点赞 / 收藏指针所在内容（排除评论区，已做过不重复点，5 秒内 `⌃⌥Z` 撤销） |
+| `⌃⌥3` / `⌃⌥4` | 投币 / 关注（先弹确认框） |
+
+完整清单（含未做的建议键位）见 [浏览场景功能定义 · 第 9 节](../../docs/engineering/项目档案/20261116-浏览场景功能定义/浏览场景功能定义.md)。
+
+还没做：控制器 S 键圈选、按住 V 用语音（板上按键还没接好）；目标模式、关闭弹窗、多条打包；截图 + Box 兜底；吸附点击。
 
 ## 编译和安装
 
@@ -50,7 +61,7 @@
 
 ## 调试
 
-- 日志：`~/Library/Logs/AIKeyInspire/predictions.jsonl`（每次预判一行：候选、概率、耗时、来源、是否过期）、`circles.jsonl`（圈选、保存、分类）。
+- 日志：`~/Library/Logs/AIKeyInspire/predictions.jsonl`（每次预判一行：候选、概率、耗时、来源、是否过期）、`circles.jsonl`（圈选、保存、分类）、`actions.jsonl`（快速搜索、翻页、互动：去向、候选按钮、Jev 选择、按下方式、前后状态）、`app.jsonl`（每次启动的权限状态）。
 - 灵感库：`~/Library/Application Support/AIKeyInspire/Library/<id>/`（`item.json` + `shot.png`）。删除会移到废纸篓。
 - 命令行探针（不用装 App；运行它的终端要有辅助功能权限）：
 
@@ -65,6 +76,8 @@
 ```bash
 TYPESAFE_API_KEY="$(security find-generic-password -s com.aikey.inspire.typesafe -a default -w)" ~/.cache/ai-key-inspire/build/release/inspire-probe demo
 ```
+
+`search "文字" [网址]` 打印快速搜索的去向和网址（不打开）；`actions like|collect|coin|follow` 找指针所在页面的互动按钮（不点）；`flipfind [next|prev]` 找图集翻页按钮（不点）；`fixture <网址片段>` 在测试页 `Tests/fixtures/note.html` 上跑全部查找（`PRESS=1` 时只在测试页上真按）。测试页用 `.claude/launch.json` 里的 `inspire-fixture` 服务打开。
 
 `scan` 枚举光标附近的候选并打印请求体；`watch` 跟随光标，每次停留扫描一次；`demo` 把 4 个人造场景发给 Jev（不含真实屏幕内容）；`capture x y w h out.png` 截图；`texts x y w h` 读区域内文字。
 

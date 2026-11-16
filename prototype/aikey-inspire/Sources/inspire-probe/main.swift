@@ -6,6 +6,9 @@
 //   inspire-probe texts x y w h       区域内看得到的文字
 //   inspire-probe jev [x y]           真发一次 Jev 请求（需要钥匙串或环境变量里有 Key）
 //   inspire-probe demo                四个人造场景发给 Jev，看格式、延迟和大致行为
+//   inspire-probe search "文字" [当前网址]   快速搜索的去向和网址（不打开）
+//   inspire-probe actions like|collect|coin|follow   找指针所在页面的互动按钮（不点）
+//   inspire-probe flipfind [next|prev]  找指针下图集的翻页按钮（不点）
 import AppKit
 import InspireCore
 
@@ -185,6 +188,71 @@ case "demo":
         sem.wait()
     }
     print("命中 \(hits)/\(cases.count)（人造场景，只说明请求格式和大致行为，不是命中率）")
+
+case "search":
+    // 只打印去向和网址，不打开
+    let text = args.count >= 2 ? args[1] : ""
+    let url = args.count >= 3 ? args[2] : nil
+    let plan = QuickSearch.plan(input: text, currentURL: url)
+    print("去向：\(plan.destination.name)（\(plan.reason)）")
+    print("搜索词：\(plan.query)")
+    print("网址：\(plan.url?.absoluteString ?? "—")")
+
+case "actions":
+    // 只找按钮、不点：inspire-probe actions like|collect|coin|follow
+    let a = QuickAction(rawValue: args.count >= 2 ? args[1] : "like") ?? .like
+    let p = point(args.dropFirst(2))
+    let r = PageScanner.findActionButtons(a, near: p)
+    print("“\(a.zh)”：从\(r.root)开始看了 \(r.nodes) 个元素，\(String(format: "%.0f", r.elapsedMs)) ms\(r.truncated ? "（到上限截断）" : "")")
+    print("上下文：\(r.context.summary)")
+    for c in r.candidates {
+        print(String(format: "  %@ %-12@ %6.0f px %@%@ “%@” [%@]", c.id, c.role as NSString, c.distance,
+                     c.inComment ? "评论区 " : "", c.alreadyDone == true ? "已做 " : "", c.label, c.classes))
+    }
+    print("没有 Key 时会选：\(ActionQuestions.mock(r.candidates))")
+
+case "flipfind":
+    let d: FlipDirection = (args.count >= 2 && args[1] == "prev") ? .prev : .next
+    let r = ImageNav.findButton(d, near: point(args.dropFirst(2)))
+    print("容器：\(r.container)，看了 \(r.nodes) 个元素")
+    if let b = r.button { print("找到按钮：“\(b.label)” \(b.frame)") } else { print("没找到按钮 → 会发方向键") }
+
+case "fixture":
+    // 在测试页上验证查找逻辑：inspire-probe fixture <网址片段>。直接从网页节点开始，不做命中测试
+    let needle = args.count >= 2 ? args[1] : "127.0.0.1:8897"
+    guard let (web, appName, f) = WebAreaLocator.find(urlContains: needle) else { print("没找到网址含“\(needle)”的网页"); exit(4) }
+    let origin = f?.origin ?? .zero
+    print("网页在 \(appName)，位置 \(f.map { "\($0)" } ?? "未知")")
+    let pointer = CGPoint(x: origin.x + 650, y: origin.y + 190)   // 测试页互动栏附近
+    let ctx = ScreenContext(appName: appName, windowTitle: AX.string(web, "AXTitle"), url: AX.url(web))
+    for a in QuickAction.allCases {
+        let r = PageScanner.findActionButtons(a, root: web, rootName: "测试页", near: pointer, context: ctx)
+        print("“\(a.zh)”：\(r.nodes) 个元素 \(String(format: "%.0f", r.elapsedMs)) ms，候选 \(r.candidates.count)，无 Key 时选 \(ActionQuestions.mock(r.candidates))")
+        for c in r.candidates {
+            print(String(format: "    %@ %-12@ %5.0f px %@%@“%@” [%@]", c.id, c.role as NSString, c.distance,
+                         c.inComment ? "评论区 " : "", c.alreadyDone == true ? "已做 " : "", c.label, c.classes))
+        }
+    }
+    for d in [FlipDirection.next, .prev] {
+        let r = ImageNav.findButton(d, in: web, near: CGPoint(x: origin.x + 280, y: origin.y + 280))
+        print("翻页 \(d.rawValue)：\(r.button.map { "按钮“\($0.label)” \($0.frame)" } ?? "没找到")，看了 \(r.nodes) 个元素")
+    }
+    // PRESS=1：只在测试页上真的按一下（下一张 ×2、主内容点赞），验证 AXPress 能触发网页点击
+    if ProcessInfo.processInfo.environment["PRESS"] == "1", needle.contains("8897") || needle.contains("fixture") {
+        let pt = CGPoint(x: origin.x + 280, y: origin.y + 280)
+        for _ in 0..<2 {
+            if let b = ImageNav.findButton(.next, in: web, near: pt).button { print("按下一张：\(InputPoster.press(b.element, frame: nil))") }
+            Thread.sleep(forTimeInterval: 0.2)
+        }
+        let r = PageScanner.findActionButtons(.like, root: web, rootName: "测试页", near: pointer, context: ctx)
+        if let c = r.candidates.first(where: { !$0.inComment }), let el = r.elements[c.id] {
+            let before = PageScanner.state(of: el, .like)
+            print("按点赞：\(InputPoster.press(el, frame: nil))")
+            Thread.sleep(forTimeInterval: 0.5)
+            let after = PageScanner.state(of: el, .like)
+            print("点赞前：\(before.label) 已做=\(before.done.map { "\($0)" } ?? "看不出")；点赞后：\(after.label) 已做=\(after.done.map { "\($0)" } ?? "看不出")")
+        }
+    }
 
 default:
     print("未知命令：\(cmd)")

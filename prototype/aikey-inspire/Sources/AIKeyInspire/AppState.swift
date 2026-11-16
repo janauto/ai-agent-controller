@@ -47,8 +47,12 @@ final class AppState: ObservableObject {
     @Published var predictionCount = 0
     @Published var jevStatus = "未测试"
 
+    // 快捷功能（F1–F3）最近一次的结果，调试面板显示
+    @Published var lastQuickAction = ""
+
     // 灵感库
     @Published var library: [InspirationItem] = []
+    @Published var libraryFilter = ""
     let store = LibraryStore()
 
     var jevMode: String { apiKey == nil ? "模拟模式（没有 API Key）" : "Jev（Key 来自\(keySource ?? "?")）" }

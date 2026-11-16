@@ -12,7 +12,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     var permTimer: Timer?
     let circleLog = JSONLLog(name: "circles")
     let appLog = JSONLLog(name: "app")
-    private var windows: [String: NSWindow] = [:]
+    var flipper: ImageFlipper!
+    var interactor: QuickInteractor!
+    var windows: [String: NSWindow] = [:]
 
     func applicationDidFinishLaunching(_ note: Notification) {
         state.reloadKey()
@@ -34,12 +36,32 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         menu.delegate = self
         statusItem.menu = menu
 
+        flipper = ImageFlipper(overlay: overlay, state: state)
+        interactor = QuickInteractor(overlay: overlay, state: state)
+        interactor.confirm = { [weak self] text, go in self?.showConfirm(text, go) }
+
         let hk = HotKeys.shared
         hk.register(.predict, keyCode: 0x23, modifiers: HotKeys.ctrlOpt) { [weak self] in self?.predictor.triggerNow() }       // P
         hk.register(.clickPredicted, keyCode: 0x24, modifiers: HotKeys.ctrlOpt) { [weak self] in self?.predictor.clickPredicted() } // Return
         hk.register(.circle, keyCode: 0x08, modifiers: HotKeys.ctrlOpt) { [weak self] in self?.circle.toggle() }              // C
         hk.register(.library, keyCode: 0x25, modifiers: HotKeys.ctrlOpt) { [weak self] in self?.showLibrary() }               // L
         hk.register(.debug, keyCode: 0x02, modifiers: HotKeys.ctrlOpt) { [weak self] in self?.showDebug() }                   // D
+        // F1–F3 快捷功能（键盘版，先摸清链路；手柄按键接好后再映射到 V / S）
+        var failed: [String] = []
+        let reg: (HotKeys.ID, Int, String, @escaping () -> Void) -> Void = { id, code, name, h in
+            if !hk.register(id, keyCode: code, modifiers: HotKeys.ctrlOpt, h) { failed.append(name) }
+        }
+        reg(.search, 0x01, "⌃⌥S") { [weak self] in self?.openQuickSearch() }
+        reg(.flipNext, 0x7C, "⌃⌥→") { [weak self] in self?.flipper.begin(.next) }
+        reg(.flipPrev, 0x7B, "⌃⌥←") { [weak self] in self?.flipper.begin(.prev) }
+        hk.onRelease(.flipNext) { [weak self] in self?.flipper.end() }
+        hk.onRelease(.flipPrev) { [weak self] in self?.flipper.end() }
+        reg(.like, 0x12, "⌃⌥1") { [weak self] in self?.interactor.run(.like) }
+        reg(.collect, 0x13, "⌃⌥2") { [weak self] in self?.interactor.run(.collect) }
+        reg(.coin, 0x14, "⌃⌥3") { [weak self] in self?.interactor.run(.coin) }
+        reg(.follow, 0x15, "⌃⌥4") { [weak self] in self?.interactor.run(.follow) }
+        reg(.undo, 0x06, "⌃⌥Z") { [weak self] in self?.interactor.undo() }
+        if !failed.isEmpty { appLog.append(["event": "hotkey_register_failed", "keys": failed]) }
 
         // 20 Hz 读指针：停留检测 + 圈选轨迹。用 common 模式，菜单展开时也在跑。
         let t = Timer(timeInterval: 0.05, repeats: true) { [weak self] _ in
@@ -106,6 +128,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         menu.addItem(item(circle.active ? "完成圈选    ⌃⌥C" : "开始圈选    ⌃⌥C", #selector(toggleCircle)))
         menu.addItem(item("灵感库（\(state.library.count)）    ⌃⌥L", #selector(openLibrary)))
         menu.addItem(.separator())
+        menu.addItem(item("快速搜索    ⌃⌥S", #selector(quickSearch)))
+        let hint = NSMenuItem(title: "图片翻页 ⌃⌥← →（按住连续）· 点赞 ⌃⌥1 · 收藏 ⌃⌥2 · 投币 ⌃⌥3 · 关注 ⌃⌥4 · 撤销 ⌃⌥Z", action: nil, keyEquivalent: "")
+        hint.isEnabled = false
+        menu.addItem(hint)
+        menu.addItem(.separator())
         menu.addItem(item("调试面板    ⌃⌥D", #selector(openDebug)))
         menu.addItem(item("权限与设置…", #selector(openSettings)))
         menu.addItem(item("打开日志文件夹", #selector(openLogs)))
@@ -124,6 +151,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     @objc func clickPredicted() { predictor.clickPredicted() }
     @objc func toggleCircle() { circle.toggle() }
     @objc func openLibrary() { showLibrary() }
+    @objc func quickSearch() { openQuickSearch() }
     @objc func openDebug() { showDebug() }
     @objc func openSettings() { showSettings() }
     @objc func openLogs() { NSWorkspace.shared.open(JSONLLog.directory) }
@@ -131,7 +159,29 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
     // MARK: 窗口
 
-    private func show<V: View>(_ key: String, title: String, _ view: V, floating: Bool = false) {
+    func closeWindow(_ key: String) {
+        windows[key]?.close()
+        windows[key] = nil
+    }
+
+    /// 投币、关注前的确认框；确认后回到原来的应用再执行
+    func showConfirm(_ text: String, _ go: @escaping () -> Void) {
+        let prev = NSWorkspace.shared.frontmostApplication
+        closeWindow("confirm")
+        let view = ConfirmView(text: text, onConfirm: { [weak self] in
+            self?.closeWindow("confirm")
+            prev?.activate()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.2, execute: go)
+        }, onCancel: { [weak self] in
+            self?.closeWindow("confirm")
+            prev?.activate()
+            actionLog.append(["event": "action_cancelled"])
+            self?.overlay.toast("已取消", seconds: 1.0)
+        })
+        show("confirm", title: "确认", view, floating: true)
+    }
+
+    func show<V: View>(_ key: String, title: String, _ view: V, floating: Bool = false) {
         if let w = windows[key] {
             NSApp.activate(ignoringOtherApps: true)
             w.makeKeyAndOrderFront(nil)

@@ -45,6 +45,31 @@ final class OverlayController {
 
     func refresh() { windows.forEach { $0.contentView?.needsDisplay = true } }
 
+    private var toastToken = 0
+    /// 屏幕上方短暂显示一句结果
+    func toast(_ text: String, seconds: Double = 1.8) {
+        toastToken += 1
+        let token = toastToken
+        hint = text
+        refresh()
+        DispatchQueue.main.asyncAfter(deadline: .now() + seconds) { [weak self] in
+            guard let self, self.toastToken == token else { return }
+            self.hint = nil
+            self.refresh()
+        }
+    }
+
+    /// 短暂框出一个元素（看清楚 App 找到的是哪个按钮）
+    func flash(_ rect: CGRect, text: String, seconds: Double = 1.5) {
+        highlight = .init(rect: rect, text: text, strong: true)
+        refresh()
+        DispatchQueue.main.asyncAfter(deadline: .now() + seconds) { [weak self] in
+            guard let self, self.highlight?.rect == rect else { return }
+            self.highlight = nil
+            self.refresh()
+        }
+    }
+
     func clearPrediction() {
         guard highlight != nil || !others.isEmpty else { return }
         highlight = nil

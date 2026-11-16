@@ -4,8 +4,20 @@
     {
       "name": "island-poc",
       "runtimeExecutable": "/bin/zsh",
-      "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-linxiansheng--claude-spares-spare-7GYQ7d/e3d58d45-afb3-4448-ba7f-8631bd8799ce/scratchpad/serve && exec /usr/bin/python3 -m http.server 8896 --bind 127.0.0.1"],
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-linxiansheng--claude-spares-spare-7GYQ7d/e3d58d45-afb3-4448-ba7f-8631bd8799ce/scratchpad/serve && exec /usr/bin/python3 -m http.server 8896 --bind 127.0.0.1"
+      ],
       "port": 8896
+    },
+    {
+      "name": "inspire-fixture",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "cd \"$HOME/.cache/ai-key-inspire/fixtures\" && exec /usr/bin/python3 -m http.server 8897 --bind 127.0.0.1"
+      ],
+      "port": 8897
     }
   ]
 }

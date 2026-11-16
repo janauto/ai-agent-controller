@@ -59,6 +59,14 @@ struct SettingsView: View {
                     hk("⌃⌥C", "开始 / 完成圈选（圈选中 Esc 取消）")
                     hk("⌃⌥L", "打开灵感库")
                     hk("⌃⌥D", "调试面板")
+                    Divider()
+                    hk("⌃⌥S", "快速搜索：可先点名 小红书 / b站 / 推特 / 知乎 / 谷歌 / 页内 / 灵感库")
+                    hk("⌃⌥← →", "图片上一张 / 下一张；按住不放连续翻")
+                    hk("⌃⌥1", "点赞（指针所在内容）")
+                    hk("⌃⌥2", "收藏")
+                    hk("⌃⌥3", "投币（先确认）")
+                    hk("⌃⌥4", "关注（先确认）")
+                    hk("⌃⌥Z", "撤销 5 秒内的点赞 / 收藏")
                 }.padding(6)
             }
         }
@@ -67,7 +75,7 @@ struct SettingsView: View {
     }
 
     private func hk(_ k: String, _ d: String) -> some View {
-        HStack { Text(k).font(.system(.body, design: .monospaced)).frame(width: 60, alignment: .leading); Text(d) }
+        HStack { Text(k).font(.system(.body, design: .monospaced)).frame(width: 76, alignment: .leading); Text(d) }
     }
 
     private func permRow(_ name: String, ok: Bool, why: String, request: @escaping () -> Void, pane: String) -> some View {
@@ -139,6 +147,9 @@ struct DebugView: View {
                     }
                     Text(state.contextText).font(.caption).lineLimit(2)
                     Text("指针：\(state.motionText)").font(.caption).foregroundStyle(.secondary)
+                    if !state.lastQuickAction.isEmpty {
+                        Text("快捷功能：\(state.lastQuickAction)").font(.caption).foregroundStyle(.blue).lineLimit(2)
+                    }
                     if let e = state.lastError { Text(e).font(.caption).foregroundStyle(.red).lineLimit(3) }
                     HStack {
                         Text("预判：\(predictedText)")
@@ -236,7 +247,9 @@ struct LibraryView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
-                Text("灵感库（\(state.library.count)）").font(.title3.bold())
+                Text("灵感库（\(items.count)/\(state.library.count)）").font(.title3.bold())
+                TextField("筛选：意图、来源、类别、圈内文字", text: $state.libraryFilter)
+                    .textFieldStyle(.roundedBorder).frame(maxWidth: 260)
                 Spacer()
                 Text("把卡片拖进 agent 的对话框；或点“复制”后粘贴").font(.caption).foregroundStyle(.secondary)
                 Button("打开文件夹") { NSWorkspace.shared.open(state.store.root) }
@@ -249,13 +262,22 @@ struct LibraryView: View {
             } else {
                 ScrollView {
                     LazyVGrid(columns: cols, spacing: 12) {
-                        ForEach(state.library) { item in card(item) }
+                        ForEach(items) { item in card(item) }
                     }.padding(2)
                 }
             }
         }
         .padding(14)
         .frame(minWidth: 760, minHeight: 520)
+    }
+
+    private var items: [InspirationItem] {
+        let f = state.libraryFilter.trimmingCharacters(in: .whitespaces).lowercased()
+        guard !f.isEmpty else { return state.library }
+        return state.library.filter { it in
+            ([it.intent, it.appName ?? "", it.windowTitle ?? "", it.url ?? "", CategoryQuestion.displayName(it.category ?? "")] + it.texts)
+                .joined(separator: " ").lowercased().contains(f)
+        }
     }
 
     private func card(_ item: InspirationItem) -> some View {
@@ -319,5 +341,82 @@ struct LibraryView: View {
     private func delete(_ item: InspirationItem) {
         try? state.store.delete(id: item.id)
         state.reloadLibrary()
+    }
+}
+
+
+// MARK: - F1 快速搜索框
+
+struct SearchView: View {
+    let currentURL: String?
+    var onSubmit: (SearchPlan) -> Void
+    var onCancel: () -> Void
+    @State private var input: String
+    @State private var submitted = false
+    @FocusState private var focused: Bool
+
+    init(initial: String, currentURL: String?, onSubmit: @escaping (SearchPlan) -> Void, onCancel: @escaping () -> Void) {
+        _input = State(initialValue: initial)
+        self.currentURL = currentURL
+        self.onSubmit = onSubmit
+        self.onCancel = onCancel
+    }
+
+    private var plan: SearchPlan { QuickSearch.plan(input: input, currentURL: currentURL) }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            TextField("搜什么？可以先点名：小红书 / b站 / 推特 / 知乎 / 谷歌 / 页内 / 灵感库", text: $input)
+                .textFieldStyle(.roundedBorder)
+                .font(.title3)
+                .focused($focused)
+                .onSubmit { submit() }
+            HStack(spacing: 4) {
+                Text("去向：\(plan.destination.name)").bold()
+                Text("（\(plan.reason)）").foregroundStyle(.secondary)
+            }
+            if !plan.query.isEmpty { Text("搜索词：\(plan.query)") }
+            if let u = plan.url { Text(u.absoluteString).font(.caption).foregroundStyle(.secondary).lineLimit(1) }
+            HStack {
+                Text("↩ 搜索 · esc 取消 · 选中的文字会自动填进来").font(.caption).foregroundStyle(.secondary)
+                Spacer()
+                Button("取消", action: onCancel).keyboardShortcut(.cancelAction)
+                Button("搜索") { submit() }.disabled(plan.query.trimmingCharacters(in: .whitespaces).isEmpty)
+            }
+        }
+        .padding(14)
+        .frame(width: 600)
+        .onAppear { focused = true }
+    }
+
+    private func submit() {
+        guard !submitted else { return }
+        guard !plan.query.trimmingCharacters(in: .whitespaces).isEmpty else { NSSound.beep(); return }
+        submitted = true
+        onSubmit(plan)
+    }
+}
+
+// MARK: - 投币 / 关注前的确认
+
+struct ConfirmView: View {
+    let text: String
+    var onConfirm: () -> Void
+    var onCancel: () -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text("确认一下").font(.headline)
+            Text(text).fixedSize(horizontal: false, vertical: true)
+            Text("这类操作撤不回或会公开，按 ↩ 确认，esc 取消。投币时网站自己还会再弹一次选币数。")
+                .font(.caption).foregroundStyle(.secondary)
+            HStack {
+                Spacer()
+                Button("取消", action: onCancel).keyboardShortcut(.cancelAction)
+                Button("确认", action: onConfirm).keyboardShortcut(.defaultAction)
+            }
+        }
+        .padding(16)
+        .frame(width: 420)
     }
 }
