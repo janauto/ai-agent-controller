@@ -10,8 +10,16 @@ public enum AX {
 
     public static func string(_ el: AXUIElement, _ attr: String) -> String? {
         guard let s = copy(el, attr) as? String else { return nil }
-        let t = s.trimmingCharacters(in: .whitespacesAndNewlines)
+        let t = clean(s)
         return t.isEmpty ? nil : t
+    }
+
+    /// 去掉不可见的格式字符（Unicode Cf：零宽空格、零宽连接符、BOM 等）再去首尾空白。
+    /// 飞书等网页的标题里会夹带这类字符，原样存下来或发给 Jev 都是噪声。
+    public static func clean(_ s: String) -> String {
+        var u = String.UnicodeScalarView()
+        u.append(contentsOf: s.unicodeScalars.filter { $0.properties.generalCategory != .format })
+        return String(u).trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     public static func element(_ el: AXUIElement, _ attr: String) -> AXUIElement? {

@@ -72,6 +72,14 @@ final class CoreTests: XCTestCase {
         XCTAssertEqual(a.model, "mock")
     }
 
+    /// 飞书标题里的零宽字符要去掉，中文和普通空格保留
+    func testCleanStripsInvisibleFormatChars() {
+        let raw = "\u{200C}\u{2062}\u{200B}光标交互\u{FEFF} 脚本\u{2064}\u{200D}"
+        XCTAssertEqual(AX.clean(raw), "光标交互 脚本")
+        XCTAssertEqual(AX.clean("\u{200B}\u{2060}"), "")
+        XCTAssertEqual(AX.clean("Google 搜索"), "Google 搜索")
+    }
+
     func testDirection() {
         XCTAssertEqual(Geometry.direction(dx: 10, dy: 0), "right")
         XCTAssertEqual(Geometry.direction(dx: 0, dy: 10), "down")      // AX 坐标 y 向下

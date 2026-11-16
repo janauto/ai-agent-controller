@@ -18,6 +18,8 @@ final class CircleController {
     private(set) var active = false
     private var path: [CGPoint] = []
     var onDraft: ((Draft) -> Void)?
+    /// 截图前调用：隐藏本 App 的窗口，返回恢复它们的闭包
+    var hideOwnWindows: (() -> (() -> Void))?
     var onActiveChange: ((Bool) -> Void)?
 
     init(overlay: OverlayController) { self.overlay = overlay }
@@ -78,6 +80,7 @@ final class CircleController {
         let prev = NSWorkspace.shared.frontmostApplication
         let canCapture = ScreenCapture.trusted
         if !canCapture { ScreenCapture.requestTrust() }   // 系统只会弹一次；之后要到系统设置里手动打开
+        let restore = hideOwnWindows?() ?? {}
         // 等浮层从屏幕上消失再截，避免把黄线截进去
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { [weak self] in
             guard let self else { return }
@@ -87,6 +90,7 @@ final class CircleController {
                 let texts = AX.trusted ? self.probe.texts(in: rect) : []
                 let deliver: (Data?, String?) -> Void = { png, note in
                     DispatchQueue.main.async {
+                        restore()
                         self.onDraft?(Draft(context: ctx, texts: texts, rect: rect, png: png, captureNote: note, previousApp: prev))
                     }
                 }

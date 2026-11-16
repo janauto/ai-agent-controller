@@ -22,6 +22,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         circle = CircleController(overlay: overlay)
         circle.onActiveChange = { [weak self] on in self?.predictor.paused = on }
         circle.onDraft = { [weak self] d in self?.showIntent(d) }
+        circle.hideOwnWindows = { [weak self] in
+            let shown = self?.windows.values.filter { $0.isVisible } ?? []
+            shown.forEach { $0.orderOut(nil) }
+            return { shown.forEach { $0.orderFront(nil) } }
+        }
 
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         statusItem.button?.image = NSImage(systemSymbolName: "scope", accessibilityDescription: "AI KEY 灵感圈")

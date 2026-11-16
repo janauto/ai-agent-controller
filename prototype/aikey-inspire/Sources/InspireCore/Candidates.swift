@@ -255,6 +255,7 @@ public final class AXProbe {
                 let q = CGPoint(x: rect.minX + rect.width * (CGFloat(i) + 0.5) / CGFloat(n),
                                 y: rect.minY + rect.height * (CGFloat(j) + 0.5) / CGFloat(n))
                 guard var el = AX.hit(system, q) else { continue }
+                if AX.pid(el) == getpid() { continue }   // 本 App 自己的窗口不算圈内内容
                 for _ in 0..<3 {
                     let key = AXKey(el: el)
                     if !seen.contains(key) {
