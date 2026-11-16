@@ -250,6 +250,17 @@ esp_err_t bsp_early_init(void) { return ESP_OK; }
 uint8_t bsp_keys_raw(void) { return s_keys; }
 esp_err_t bsp_i2c_init(void) { ESP_LOGI("bsp_i2c", "I2C SDA=8 SCL=9 100000 Hz"); return ESP_OK; }
 bool bsp_i2c_probe(uint8_t a) { (void)a; return true; }
+/* 2026-11-16 起 link_app.c 用到的诊断与自愈接口：模拟器给固定的“正常”答案 */
+static bsp_i2c_recovery_t s_i2c_rec = {false, false, 0, true, true};
+const bsp_i2c_recovery_t *bsp_i2c_recovery(void) { return &s_i2c_rec; }
+esp_err_t bsp_i2c_reset_bus(void) { return ESP_OK; }
+bool bsp_vbus_present(void) { return true; }
+const char *bsp_reset_reason_str(esp_reset_reason_t r) { (void)r; return "上电"; }
+esp_reset_reason_t esp_reset_reason(void) { return 1; }
+uint8_t imu_chip_id(void) { return 0x24; }
+static unsigned s_reattach;
+bool tud_disconnect(void) { s_reattach++; return true; }
+bool tud_connect(void) { return true; }
 /* 与 bringup.c 的 app_report_identity 同样的四行，长度决定 512 B FIFO 里还留得住多少 */
 void app_report_identity(void)
 {

@@ -9,6 +9,7 @@
 #include "esp_system.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/queue.h"
+#include "freertos/task.h"
 #include "soc/rtc_cntl_reg.h"
 #include "tinyusb.h"
 #include "tusb_cdc_acm.h"
@@ -115,8 +116,13 @@ esp_err_t usb_link_init(void)
         .string_descriptor_count = sizeof s_strings / sizeof s_strings[0],
         .external_phy = false,
         .configuration_descriptor = s_config,
+#if CONFIG_E24_USB_VBUS_SENSE
         .self_powered = true,
         .vbus_monitor_io = BSP_PIN_USB_VBUS_PRESENT,   /* E24 新增的 VBUS 检测（TPS3808 → GPIO15） */
+#else
+        .self_powered = false,   /* 台架板靠 USB 供电：检测脚不参与 USB 连接，只做诊断（见 Kconfig E24_USB_VBUS_SENSE） */
+        .vbus_monitor_io = -1,
+#endif
     };
     esp_err_t err = tinyusb_driver_install(&cfg);
     if (err != ESP_OK) return err;
@@ -134,6 +140,14 @@ esp_err_t usb_link_init(void)
 }
 
 bool usb_link_mounted(void) { return tud_mounted() && !tud_suspended(); }
+bool usb_link_enumerated(void) { return tud_mounted(); }
+bool usb_link_cdc_open(void) { return tud_mounted() && atomic_load(&s_cdc_open); }
+void usb_link_reattach(void)
+{
+    tud_disconnect();
+    vTaskDelay(pdMS_TO_TICKS(300));
+    tud_connect();
+}
 bool usb_link_ready(void) { return tud_hid_ready(); }
 bool usb_link_mouse(uint8_t b, int8_t x, int8_t y) { return tud_hid_mouse_report(1, b, x, y, 0, 0); }
 bool usb_link_state(const uint8_t p[AK_WIRE_SIZE]) { return tud_hid_report(2, p, AK_WIRE_SIZE); }

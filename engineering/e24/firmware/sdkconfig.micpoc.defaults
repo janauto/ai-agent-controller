@@ -2,3 +2,5 @@
 CONFIG_E24_PROFILE_LINK=y
 CONFIG_ESP_CONSOLE_NONE=y
 CONFIG_E24_MIC_POC_OPEN=y
+# 任务看门狗超时即崩溃重启（留 coredump），主循环已订阅：卡死不再表现为设备从 USB 上消失
+CONFIG_ESP_TASK_WDT_PANIC=y

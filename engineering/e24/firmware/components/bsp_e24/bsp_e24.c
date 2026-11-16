@@ -30,11 +30,22 @@ esp_err_t bsp_early_init(void)
         ESP_ERROR_CHECK(gpio_set_level(outs[i].pin, outs[i].level));
     }
 
-    /* 2. 有外部上拉/下拉的输入：按键 R10–R13、CHG_INT R4、VBUS R19、MIC_DOUT R3 下拉。 */
-    const gpio_config_t in_cfg = {
+    /* 2a. 按键：外部上拉 R10–R13，另开内部上拉（约 45k）并联兜底。
+     *     2026-11-16 手焊板上 L/V 一直没有边沿：外部上拉缺焊或虚焊时输入悬空、常读成低，
+     *     开机被当成“按住”屏蔽。内部上拉不改变有外部电阻时的行为。 */
+    const gpio_config_t key_cfg = {
         .pin_bit_mask = (1ULL << BSP_PIN_KEY_LEFT) | (1ULL << BSP_PIN_KEY_RIGHT) |
-                        (1ULL << BSP_PIN_KEY_VOICE) | (1ULL << BSP_PIN_KEY_DRAW) |
-                        (1ULL << BSP_PIN_CHG_INT_N) | (1ULL << BSP_PIN_USB_VBUS_PRESENT) |
+                        (1ULL << BSP_PIN_KEY_VOICE) | (1ULL << BSP_PIN_KEY_DRAW),
+        .mode = GPIO_MODE_INPUT,
+        .pull_up_en = GPIO_PULLUP_ENABLE,
+        .pull_down_en = GPIO_PULLDOWN_DISABLE,
+        .intr_type = GPIO_INTR_DISABLE,
+    };
+    ESP_ERROR_CHECK(gpio_config(&key_cfg));
+
+    /* 2b. 其余有外部上拉/下拉的输入：CHG_INT R4、VBUS R19、MIC_DOUT R3 下拉。 */
+    const gpio_config_t in_cfg = {
+        .pin_bit_mask = (1ULL << BSP_PIN_CHG_INT_N) | (1ULL << BSP_PIN_USB_VBUS_PRESENT) |
                         (1ULL << BSP_PIN_MIC_DOUT),
         .mode = GPIO_MODE_INPUT,
         .pull_up_en = GPIO_PULLUP_DISABLE,

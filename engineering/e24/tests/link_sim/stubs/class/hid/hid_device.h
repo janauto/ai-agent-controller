@@ -16,6 +16,8 @@ bool tud_hid_report(uint8_t id, const void *p, uint16_t n);
 bool tud_hid_mouse_report(uint8_t id, uint8_t b, int8_t x, int8_t y, int8_t v, int8_t h);
 bool tud_mounted(void);
 bool tud_suspended(void);
+bool tud_disconnect(void);
+bool tud_connect(void);
 const uint8_t *tud_hid_descriptor_report_cb(uint8_t instance);
 uint16_t tud_hid_get_report_cb(uint8_t instance, uint8_t id, hid_report_type_t type, uint8_t *buf, uint16_t len);
 void tud_hid_set_report_cb(uint8_t instance, uint8_t id, hid_report_type_t type, const uint8_t *buf, uint16_t len);

@@ -64,8 +64,10 @@ uint8_t imu_chip_id(void) { return s_bmi.chip_id; }
 
 esp_err_t imu_init(uint16_t odr_hz, TaskHandle_t notify_task)
 {
-    esp_err_t err = bsp_i2c_add(BSP_I2C_ADDR_BMI270, &s_dev);
-    if (err != ESP_OK) return err;
+    if (!s_dev) {   /* 初始化失败重试时复用同一个设备句柄 */
+        esp_err_t err = bsp_i2c_add(BSP_I2C_ADDR_BMI270, &s_dev);
+        if (err != ESP_OK) return err;
+    }
     memset(&s_bmi, 0, sizeof s_bmi);
     s_bmi.intf = BMI2_I2C_INTF;
     s_bmi.read = rd;

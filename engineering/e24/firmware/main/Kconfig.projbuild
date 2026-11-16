@@ -14,6 +14,16 @@ config E24_MIC_POC_OPEN
     help
         把板子当普通 USB 麦克风用，便于闭环测试录音效果。主机关流时闸门立刻关，
         设备名改成 AI KEY Mic POC 以便识别。不得用于量产或交付给用户的固件。
+config E24_USB_VBUS_SENSE
+    bool "用 VBUS 检测脚（GPIO15，TPS3808）控制 USB 连接（自供电模式）"
+    depends on E24_PROFILE_LINK
+    default n
+    help
+        打开时按自供电设备处理：GPIO15 一变低，USB 控制器在硬件上立即断开。
+        台架板没有电池、完全靠 USB 供电，真没电时芯片也停了，这个监视没有用处；
+        2026-11-16 实测 USB 在芯片没重启的情况下断开（session 只加 1），最后整机从 USB 上消失，
+        和检测脚被拉低的表现一致，所以联调档默认关。接电池后再打开。
+        关闭时固件仍读这个脚，记录掉低次数和时长，连串口时打印。
 config E24_IMU_ODR_HZ
     int "BMI270 输出频率 (Hz)"
     default 200

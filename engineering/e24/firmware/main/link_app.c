@@ -21,6 +21,8 @@
 #include "devcfg.h"
 #include "esp_log.h"
 #include "esp_random.h"
+#include "esp_system.h"
+#include "esp_task_wdt.h"
 #include "esp_timer.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/queue.h"
@@ -50,6 +52,42 @@ static QueueHandle_t s_events;            /* 已编码的 32 字节事件包 */
 static TaskHandle_t s_imu_task;
 
 static uint32_t now_ms(void) { return (uint32_t)(esp_timer_get_time() / 1000); }
+
+#if CONFIG_E24_USB_VBUS_SENSE
+#define VBUS_SENSE_ON 1
+#else
+#define VBUS_SENSE_ON 0
+#endif
+
+/* 现场诊断：开机结果和运行中的异常计数。串口（CDC）一打开就整段打印，不用赶在开机 300 ms 里连上 */
+static struct {
+    esp_reset_reason_t reset;
+    bool i2c_ok, ack_bmi, ack_bq, ack_drv;
+    int imu_attempts;
+    bool imu_ok;
+    uint8_t chip_id;
+    uint8_t keys_boot;
+    uint32_t vbus_low_count, vbus_low_max_ms, vbus_low_since;
+    bool vbus_low;
+    uint32_t usb_lost, usb_reattach;
+} s_diag;
+
+static void print_diag(const char *why)
+{
+    const bsp_i2c_recovery_t *rc = bsp_i2c_recovery();
+    ESP_LOGI(TAG, "诊断（%s）：复位原因 %s，已运行 %" PRIu32 " s", why, bsp_reset_reason_str(s_diag.reset), now_ms() / 1000);
+    ESP_LOGI(TAG, "诊断：I2C %s；BMI270 %s，BQ25180 %s，DRV2605L %s；清总线前 SDA %s、SCL %s，打了 %d 个时钟",
+             s_diag.i2c_ok ? "正常" : "初始化失败", s_diag.ack_bmi ? "ACK" : "无应答", s_diag.ack_bq ? "ACK" : "无应答",
+             s_diag.ack_drv ? "ACK" : "无应答", rc->sda_low_before ? "低（被拉住）" : "高", rc->scl_low_before ? "低（被拉住）" : "高",
+             rc->clocks);
+    ESP_LOGI(TAG, "诊断：IMU %s（初始化 %d 次，chip_id=0x%02X，期望 0x24）", s_diag.imu_ok ? "正常" : "不可用",
+             s_diag.imu_attempts, s_diag.chip_id);
+    ESP_LOGI(TAG, "诊断：按键原始电平 开机 0x%X、现在 0x%X；屏蔽 0x%X；消抖后 0x%X（位 1=L 2=R 4=V 8=S，置 1 表示读到低电平即按下）",
+             s_diag.keys_boot, bsp_keys_raw(), s_ctrl.blocked, s_ctrl.buttons);
+    ESP_LOGI(TAG, "诊断：VBUS 检测脚现在%s，掉低 %" PRIu32 " 次，最长 %" PRIu32 " ms；USB 掉线 %" PRIu32 " 次，主动重连 %" PRIu32 " 次；检测脚%s控制 USB",
+             bsp_vbus_present() ? "高" : "低", s_diag.vbus_low_count, s_diag.vbus_low_max_ms, s_diag.usb_lost,
+             s_diag.usb_reattach, VBUS_SENSE_ON ? "" : "不");
+}
 
 static void on_event(void *ctx, const ak_event *e)
 {
@@ -148,20 +186,36 @@ void app_link(void)
     else ESP_LOGI(TAG, "指向参数：已从 NVS 读取");
     ak_pointer_init(&s_ptr, &pcfg);
 
-    ak_init(&s_ctrl, esp_random() | 1u, bsp_keys_raw(), now_ms(), on_event, NULL);
+    s_diag.reset = esp_reset_reason();
+    s_diag.keys_boot = bsp_keys_raw();
+    ak_init(&s_ctrl, esp_random() | 1u, s_diag.keys_boot, now_ms(), on_event, NULL);
     s_ctrl.hardware_faults = FAULT_HAPTIC;   /* 本档未实现，振动命令将返回 INVALID */
 
     /* I2C 三件套识别：只探测地址，不写寄存器（BQ25180 保持上电默认，不改充电参数） */
     if (bsp_i2c_init() == ESP_OK) {
+        s_diag.i2c_ok = true;
+        s_diag.ack_bmi = bsp_i2c_probe(BSP_I2C_ADDR_BMI270);
+        s_diag.ack_bq = bsp_i2c_probe(BSP_I2C_ADDR_BQ25180);
+        s_diag.ack_drv = bsp_i2c_probe(BSP_I2C_ADDR_DRV2605L);
         ESP_LOGI(TAG, "I2C 探测：BMI270 0x68 %s | BQ25180 0x6A %s | DRV2605L 0x5A %s",
-                 bsp_i2c_probe(BSP_I2C_ADDR_BMI270) ? "ACK" : "无应答",
-                 bsp_i2c_probe(BSP_I2C_ADDR_BQ25180) ? "ACK" : "无应答",
-                 bsp_i2c_probe(BSP_I2C_ADDR_DRV2605L) ? "ACK" : "无应答");
+                 s_diag.ack_bmi ? "ACK" : "无应答", s_diag.ack_bq ? "ACK" : "无应答", s_diag.ack_drv ? "ACK" : "无应答");
     } else {
         ESP_LOGE(TAG, "I2C 初始化失败");
     }
     xTaskCreatePinnedToCore(imu_task, "imu", 4096, NULL, 10, &s_imu_task, 1);
-    if (imu_init(CONFIG_E24_IMU_ODR_HZ, s_imu_task) == ESP_OK) {
+    /* 初始化失败重试两次，中间清一次总线：复位打断读取、上电时序偏慢都可能让第一次失败 */
+    esp_err_t imu_err = ESP_FAIL;
+    for (int i = 1; i <= 3; i++) {
+        s_diag.imu_attempts = i;
+        imu_err = imu_init(CONFIG_E24_IMU_ODR_HZ, s_imu_task);
+        if (imu_err == ESP_OK) break;
+        ESP_LOGW(TAG, "IMU 第 %d 次初始化失败，清总线后重试", i);
+        bsp_i2c_reset_bus();
+        vTaskDelay(pdMS_TO_TICKS(100));
+    }
+    s_diag.chip_id = imu_chip_id();
+    s_diag.imu_ok = imu_err == ESP_OK;
+    if (imu_err == ESP_OK) {
         s_imu_ok = true;
         s_imu_go = true;
         xTaskNotifyGive(s_imu_task);
@@ -187,11 +241,52 @@ void app_link(void)
     uint8_t last_hid = 0xff, last_buttons = s_ctrl.buttons;
     bool was_mounted = false, was_cal = false;
     uint32_t last_status = 0, last_motion = 0;
+    bool was_cdc = false, ever_enum = false;
+    uint8_t last_raw = s_diag.keys_boot;
+    uint32_t unenum_since = 0;
+    int reattach_tries = 0;
+    /* 开机时不打印诊断：CDC 缓冲只有 512 B，要留给上面的复位原因和 I2C 探测；串口打开时再整段打印 */
+
+    /* 主循环挂任务看门狗：卡在锁或 USB 调用上超过 5 s 就崩溃重启并在 Flash 留 coredump，不再“消失” */
+    esp_task_wdt_add(NULL);
 
     for (;;) {
+        esp_task_wdt_reset();
         uint32_t t = now_ms();
         bool mounted = usb_link_mounted();
+        bool enumerated = usb_link_enumerated();
+
+        /* USB 掉线自愈：曾经被电脑识别过、现在掉了，8 s 后主动断开重连，再 8 s 再试一次，30 s 还没回来就重启。
+         * 从来没被识别过（比如只接充电器）不处理。 */
+        if (enumerated) { ever_enum = true; unenum_since = 0; reattach_tries = 0; }
+        else if (ever_enum) {
+            if (!unenum_since) unenum_since = t ? t : 1;
+            uint32_t gone = t - unenum_since;
+            if (reattach_tries < 2 && gone > 8000u * (uint32_t)(reattach_tries + 1)) {
+                reattach_tries++;
+                s_diag.usb_reattach++;
+                usb_link_reattach();
+            } else if (gone > 30000u) {
+                esp_restart();
+            }
+        }
+
+        /* VBUS 检测脚：只记录，不控制 USB（见 Kconfig E24_USB_VBUS_SENSE） */
+        bool vbus = bsp_vbus_present();
+        if (!vbus && !s_diag.vbus_low) { s_diag.vbus_low = true; s_diag.vbus_low_since = t; s_diag.vbus_low_count++; }
+        else if (vbus && s_diag.vbus_low) {
+            uint32_t d = t - s_diag.vbus_low_since;
+            if (d > s_diag.vbus_low_max_ms) s_diag.vbus_low_max_ms = d;
+            s_diag.vbus_low = false;
+            if (usb_link_cdc_open()) ESP_LOGW(TAG, "VBUS 检测脚掉低 %" PRIu32 " ms（第 %" PRIu32 " 次）", d, s_diag.vbus_low_count);
+        }
+
+        bool cdc = usb_link_cdc_open();
+        if (cdc && !was_cdc) print_diag("串口打开");
+        was_cdc = cdc;
+
         if (was_mounted && !mounted) {        /* 断连：释放输入、新 session，不重放 */
+            if (!enumerated) s_diag.usb_lost++;
             ak_disconnect(&s_ctrl, t);
             usb_link_flush();
             xQueueReset(s_events);
@@ -202,7 +297,12 @@ void app_link(void)
         was_mounted = mounted;
         if (!mounted) { xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x = s_acc_y = 0; ak_pointer_recenter(&s_ptr); xSemaphoreGive(s_lock); }
 
-        ak_poll(&s_ctrl, bsp_keys_raw(), t);
+        uint8_t raw = bsp_keys_raw();
+        if (raw != last_raw) {
+            if (cdc) ESP_LOGI(TAG, "按键原始电平 0x%X → 0x%X（屏蔽 0x%X）", last_raw, raw, s_ctrl.blocked);
+            last_raw = raw;
+        }
+        ak_poll(&s_ctrl, raw, t);
         if (s_ctrl.buttons != last_buttons) {  /* 点击稳定 */
             last_buttons = s_ctrl.buttons;
             xSemaphoreTake(s_lock, portMAX_DELAY); ak_pointer_button_edge(&s_ptr, t); xSemaphoreGive(s_lock);

@@ -10,7 +10,11 @@
 #include "protocol.h"
 
 esp_err_t usb_link_init(void);
-bool usb_link_mounted(void);
+bool usb_link_mounted(void);             /* 已枚举且没挂起 */
+bool usb_link_enumerated(void);          /* 已枚举（挂起也算） */
+bool usb_link_cdc_open(void);            /* 电脑端打开了 CDC 口（置了 DTR） */
+/* 主动断开再接上，让电脑重新枚举（掉线自愈用，阻塞约 300 ms） */
+void usb_link_reattach(void);
 bool usb_link_ready(void);                 /* HID 端点空闲，可发一个报告 */
 bool usb_link_mouse(uint8_t buttons, int8_t x, int8_t y);
 bool usb_link_state(const uint8_t packet[AK_WIRE_SIZE]);
