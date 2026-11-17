@@ -1,0 +1,1581 @@
+<title>智慧呆毛软件 PRD</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* 布局：仪表台。顶部论点与状态图例 → 可操作的四键模拟器 → 流程分步 → 四块切片 → 模块详情 → Jev → 边界 → 拍板台账 → 推进顺序 */
+:root{
+  --bg:#eceff1; --surface:#ffffff; --surface-2:#e3e7ea; --ink:#14181b; --muted:#56606a; --line:#cfd5da;
+  --gold:#946409; --gold-fill:#eaa92a; --gold-soft:#f4e5c1; --gold-ink:#4f3604;
+  --stage:#1a1e22; --stage-2:#242a30; --stage-ink:#e8ebee; --stage-muted:#97a0a8; --stage-line:#343b42;
+  --win:#fbfbfa; --win-2:#eff1f3; --win-ink:#1f2326; --win-muted:#6e767d; --win-line:#dde1e5;
+  --real:#1b7746; --real-bg:#d9eee1; --partial:#0d7272; --partial-bg:#d5ecec;
+  --sample:#2357a6; --sample-bg:#dbe6f6; --proposal:#6847c0; --proposal-bg:#e8e2f9;
+  --todo:#646b72; --todo-bg:#e4e7ea; --pending:#a35e08; --pending-bg:#fae8cd;
+  --cyan:#0ea5b9; --amber:#e6930e; --green:#22a85b; --btn-blue:#2563d6; --danger:#bf3d2a;
+  --lane-1:#2f6fc4; --lane-2:#c4573b; --lane-3:#2f8f6b; --lane-4:#9a7426;
+  --f-display:"Space Grotesk","Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --f-body:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono","SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#111416; --surface:#1a1e21; --surface-2:#22272b; --ink:#e8ebed; --muted:#9aa3aa; --line:#30363b;
+    --gold:#f0b23c; --gold-fill:#f0b23c; --gold-soft:#3a2e15; --gold-ink:#f7d58c;
+    --stage:#0b0d0f; --stage-2:#171b1f; --stage-ink:#e8ebee; --stage-muted:#929ba3; --stage-line:#2b3137;
+    --win:#1e2226; --win-2:#262b30; --win-ink:#e3e6e9; --win-muted:#98a0a7; --win-line:#343a40;
+    --real:#5bcf8c; --real-bg:#183424; --partial:#5fcfcf; --partial-bg:#153333;
+    --sample:#7fadf2; --sample-bg:#1a2a44; --proposal:#b7a0ff; --proposal-bg:#2a2344;
+    --todo:#a2a9b0; --todo-bg:#2a2f34; --pending:#f2b25c; --pending-bg:#3a2b16;
+    --cyan:#3cc8da; --amber:#f2a934; --green:#45c97a; --btn-blue:#4a84ee; --danger:#ef7a64;
+    --lane-1:#78a6ee; --lane-2:#ee8f78; --lane-3:#6fd3ad; --lane-4:#dcb466;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111416; --surface:#1a1e21; --surface-2:#22272b; --ink:#e8ebed; --muted:#9aa3aa; --line:#30363b;
+  --gold:#f0b23c; --gold-fill:#f0b23c; --gold-soft:#3a2e15; --gold-ink:#f7d58c;
+  --stage:#0b0d0f; --stage-2:#171b1f; --stage-ink:#e8ebee; --stage-muted:#929ba3; --stage-line:#2b3137;
+  --win:#1e2226; --win-2:#262b30; --win-ink:#e3e6e9; --win-muted:#98a0a7; --win-line:#343a40;
+  --real:#5bcf8c; --real-bg:#183424; --partial:#5fcfcf; --partial-bg:#153333;
+  --sample:#7fadf2; --sample-bg:#1a2a44; --proposal:#b7a0ff; --proposal-bg:#2a2344;
+  --todo:#a2a9b0; --todo-bg:#2a2f34; --pending:#f2b25c; --pending-bg:#3a2b16;
+  --cyan:#3cc8da; --amber:#f2a934; --green:#45c97a; --btn-blue:#4a84ee; --danger:#ef7a64;
+  --lane-1:#78a6ee; --lane-2:#ee8f78; --lane-3:#6fd3ad; --lane-4:#dcb466;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.25}
+h2{font-size:clamp(22px,2.6vw,28px);font-weight:700}
+h3{font-size:17px;font-weight:700}
+p{margin:0}
+a{color:var(--gold)}
+code,.mono{font-family:var(--f-mono);font-size:.88em}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.muted{color:var(--muted)}
+.eyebrow{font-family:var(--f-display);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+
+/* 顶栏 */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:48px}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-weight:700;white-space:nowrap}
+.brand svg{width:22px;height:22px}
+.nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;min-width:0}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--muted);text-decoration:none;font-size:13.5px;padding:6px 10px;border-radius:6px;white-space:nowrap}
+.nav a:hover{color:var(--ink);background:var(--surface-2)}
+
+/* 状态标签 */
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;line-height:1;padding:5px 8px;border-radius:999px;font-weight:500;white-space:nowrap;vertical-align:middle}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.s-real{color:var(--real);background:var(--real-bg)}
+.s-partial{color:var(--partial);background:var(--partial-bg)}
+.s-sample{color:var(--sample);background:var(--sample-bg)}
+.s-proposal{color:var(--proposal);background:var(--proposal-bg)}
+.s-todo{color:var(--todo);background:var(--todo-bg)}
+.s-done{color:var(--ink);background:var(--surface-2)}
+.s-pending{color:var(--pending);background:var(--pending-bg)}
+.tag{font-family:var(--f-mono);font-size:11.5px;color:var(--muted);background:var(--surface-2);padding:2px 6px;border-radius:4px;white-space:nowrap}
+
+/* 开篇 */
+.hero{padding-block:44px 28px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero h1{font-size:clamp(30px,4.4vw,48px);font-weight:700;letter-spacing:-.01em;margin-top:10px}
+.hero h1 span{color:var(--gold)}
+.thesis{font-size:clamp(17px,1.8vw,20px);margin-top:14px;max-width:34em}
+.hero .meta{margin-top:12px;font-size:13.5px;color:var(--muted);max-width:44em}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.principles{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:p}
+.principles li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:14px;counter-increment:p}
+.principles li::before{content:counter(p);font-family:var(--f-display);font-weight:700;color:var(--gold);border:1.5px solid var(--gold);border-radius:50%;width:24px;height:24px;display:grid;place-items:center;font-size:12.5px;margin-top:1px}
+.principles b{font-weight:700}
+
+section.block{padding-block:40px;border-top:1px solid var(--line);scroll-margin-top:56px}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:22px}
+.head p{max-width:46em;color:var(--muted);margin-top:6px;font-size:14.5px}
+
+/* 全景 */
+.roadmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-bottom:28px;position:relative}
+.step{padding:16px 18px 16px 0;position:relative}
+.step + .step{padding-left:18px;border-left:1px dashed var(--line)}
+.step .no{font-family:var(--f-display);font-size:12px;letter-spacing:.1em;color:var(--muted)}
+.step h3{margin:4px 0 6px}
+.step p{font-size:13.5px;color:var(--muted)}
+.step .bar{display:flex;height:6px;border-radius:3px;overflow:hidden;background:var(--surface-2);margin:10px 0 8px}
+.step .bar i{display:block;height:100%}
+.step.here h3{color:var(--gold)}
+.here-tag{position:absolute;top:12px;right:12px;font-size:11.5px;font-weight:700;color:var(--gold-ink);background:var(--gold-soft);padding:3px 8px;border-radius:4px}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.mod{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.mod .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mod .id{font-family:var(--f-display);font-weight:700;color:var(--muted);font-size:13px}
+.mod h3{font-size:16px}
+.mod p{font-size:13.5px;color:var(--muted)}
+.mod .foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px}
+.mod a{font-size:13px;text-decoration:none;font-weight:500}
+.layers{margin-top:28px;display:grid;gap:8px}
+.layer{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:center}
+.layer .lname{font-size:13px;font-weight:700;color:var(--muted);text-align:right}
+.layer .boxes{display:flex;flex-wrap:wrap;gap:6px}
+.lb{font-size:13px;padding:6px 10px;border-radius:6px;border:1.5px solid var(--line);background:var(--surface)}
+.lb.real{border-color:var(--real)} .lb.partial{border-color:var(--partial)} .lb.sample{border-color:var(--sample)} .lb.proposal{border-color:var(--proposal);border-style:dashed} .lb.todo{border-color:var(--todo);border-style:dotted}
+.layer-note{font-size:12.5px;color:var(--muted);margin-top:6px;padding-left:132px}
+
+/* 模拟器 */
+#sim{background:var(--stage);color:var(--stage-ink);border-radius:14px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;outline:none;position:relative}
+#sim:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.simbar{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:13px;color:var(--stage-muted)}
+.simbar .kbd{font-family:var(--f-mono);font-size:11.5px;background:var(--stage-2);border:1px solid var(--stage-line);border-radius:4px;padding:1px 6px;color:var(--stage-ink)}
+.focusflag{font-size:12px;padding:3px 8px;border-radius:4px;background:var(--stage-2);color:var(--stage-muted)}
+#sim.kb .focusflag{background:var(--gold-fill);color:#1a1300}
+.sbtn{background:var(--stage-2);border:1px solid var(--stage-line);color:var(--stage-ink);border-radius:7px;padding:6px 12px;font-size:13px;cursor:pointer}
+.sbtn:hover{border-color:var(--stage-muted)}
+.sbtn.primary{background:var(--gold-fill);border-color:var(--gold-fill);color:#1a1300;font-weight:700}
+.screen{position:relative;aspect-ratio:16/10;max-width:100%;background:var(--win);color:var(--win-ink);border-radius:8px;overflow:hidden;touch-action:none;cursor:none;user-select:none;-webkit-user-select:none;border:1px solid var(--stage-line)}
+.wbar{height:28px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--win-2);border-bottom:1px solid var(--win-line);font-size:12px;color:var(--win-muted)}
+.wbar i{width:9px;height:9px;border-radius:50%;background:var(--win-line);display:block}
+.wbar span{margin-left:8px}
+.view{position:absolute;inset:28px 0 0 0;overflow:hidden}
+.doc{padding:16px 22px 40px;transform-origin:0 0;will-change:transform;min-height:300%}
+.doc.smooth{transition:transform .32s cubic-bezier(.3,.7,.2,1)}
+.doc h4{font-size:17px;margin-bottom:10px}
+.fld{display:flex;align-items:center;gap:10px;font-size:13px;margin-bottom:10px}
+.inp{border:1px solid var(--win-line);border-radius:6px;padding:4px 10px;background:var(--win);font-family:var(--f-mono);font-size:12px;color:var(--win-muted);min-width:180px}
+.btns{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:6px 0 12px}
+.b{display:inline-block;border-radius:6px;padding:6px 14px;font-size:13px;font-weight:500;transition:background .25s,width .25s,color .25s}
+.b.save{width:58%;background:var(--win-ink);color:var(--win);text-align:center}
+.b.sub{background:var(--win-2);color:var(--win-ink);border:1px solid var(--win-line);text-align:center}
+.b.sub.applied{background:var(--btn-blue);color:#fff;border-color:var(--btn-blue)}
+.b.flash{box-shadow:0 0 0 3px var(--gold-soft)}
+.code{font-family:var(--f-mono);font-size:11.5px;background:var(--win-2);border:1px solid var(--win-line);border-left:3px solid var(--danger);padding:8px 10px;border-radius:4px;margin:0 0 12px;white-space:pre-wrap;color:var(--win-ink)}
+.doc p{font-size:13px;color:var(--win-muted);margin-bottom:10px;max-width:40em}
+#ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.cursor{position:absolute;left:0;top:0;width:20px;height:20px;pointer-events:none;z-index:30;transform:translate(-2px,-2px)}
+.cursor svg{width:20px;height:20px;display:block;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+.pin{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:2px solid var(--cyan);pointer-events:none;z-index:25}
+.pin::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--cyan)}
+.pin.rec{animation:pulse 1s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px transparent,0 0 0 4px var(--cyan)}}
+.banner{position:absolute;left:8px;top:36px;z-index:26;font-size:12px;background:var(--stage);color:var(--stage-ink);padding:4px 9px;border-radius:5px;max-width:calc(100% - 16px);pointer-events:none;opacity:.94}
+.toast{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:28;background:var(--stage);color:var(--stage-ink);font-size:12.5px;padding:7px 12px;border-radius:7px;max-width:calc(100% - 24px);display:flex;gap:10px;align-items:center}
+.card{position:absolute;z-index:27;background:var(--win);color:var(--win-ink);border:1px solid var(--win-line);border-radius:9px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:10px 12px;width:min(270px,calc(100% - 16px));font-size:12.5px}
+.card h5{font-size:12px;margin:0 0 6px;color:var(--win-muted);font-weight:500}
+.card .txt{font-size:13px;line-height:1.55;margin-bottom:8px}
+.card .acts{display:flex;flex-wrap:wrap;gap:6px}
+.sb{border:1px solid var(--win-line);background:var(--win-2);color:var(--win-ink);border-radius:6px;padding:4px 10px;font-size:12px;cursor:none}
+.sb.go{background:var(--win-ink);color:var(--win);border-color:var(--win-ink)}
+.sb.on{outline:2px solid var(--gold)}
+.sb.hot{box-shadow:0 0 0 2px var(--gold)}
+.mini{display:flex;flex-direction:column;gap:6px;padding:8px;background:var(--win-2);border-radius:6px;margin-bottom:8px}
+.mini .b{font-size:11.5px;padding:4px 10px}
+.mini .b.save{width:70%}
+.tb{position:absolute;z-index:27;display:flex;gap:4px;background:var(--win);border:1px solid var(--win-line);border-radius:7px;padding:4px;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.ring{position:absolute;width:150px;height:150px;margin:-75px 0 0 -75px;z-index:27;pointer-events:none}
+.ring .disc{position:absolute;inset:0;border-radius:50%;background:var(--stage);opacity:.9}
+.ring .it{position:absolute;width:46px;height:40px;margin:-20px 0 0 -23px;display:grid;place-items:center;text-align:center;font-size:10.5px;line-height:1.2;color:var(--stage-muted);border-radius:8px}
+.ring .it b{display:block;font-size:15px;color:var(--stage-ink);font-weight:500}
+.ring .it.sel{background:var(--gold-fill);color:#1a1300}
+.ring .it.sel b{color:#1a1300}
+.ring .ctr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:12px;font-weight:700;color:var(--gold);white-space:nowrap}
+.island{position:absolute;left:50%;top:32px;transform:translateX(-50%);z-index:27;background:#050505;color:#f1eee8;border-radius:16px;padding:4px 14px;font-size:11.5px;transition:all .25s cubic-bezier(.2,1.2,.3,1);pointer-events:none;display:flex;gap:6px;align-items:center}
+.island .ahoge{width:14px;height:14px}
+.island.open{padding:10px;border-radius:18px;gap:8px}
+.island .opt{display:none;padding:8px 10px;border-radius:10px;background:#1b1b1b;min-width:74px;text-align:center}
+.island.open .opt{display:block}
+.island.open .lbl{display:none}
+.island .opt.sel{background:var(--gold-fill);color:#1a1300;font-weight:700}
+.gauge{position:absolute;right:10px;top:44px;bottom:16px;width:30px;z-index:26;pointer-events:none}
+.gauge .trk{position:absolute;left:12px;top:0;bottom:0;width:6px;border-radius:3px;background:var(--stage);opacity:.25}
+.gauge .dz{position:absolute;left:6px;width:18px;height:8%;top:46%;background:var(--green);opacity:.35;border-radius:3px}
+.gauge .mk{position:absolute;left:4px;width:22px;height:4px;border-radius:2px;background:var(--gold);top:50%}
+.gtext{position:absolute;right:46px;top:44px;z-index:26;font-family:var(--f-mono);font-size:11px;background:var(--stage);color:var(--stage-ink);padding:3px 7px;border-radius:4px;pointer-events:none}
+.flipprev{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:26;font-size:13px;background:var(--stage);color:var(--stage-ink);padding:8px 14px;border-radius:8px;pointer-events:none}
+.pager{position:absolute;right:10px;bottom:10px;z-index:24;font-family:var(--f-mono);font-size:11px;color:var(--win-muted);background:var(--win-2);padding:2px 7px;border-radius:4px;pointer-events:none}
+
+/* 模拟器右侧 */
+.side{display:flex;flex-direction:column;gap:12px;min-width:0}
+.pad{background:var(--stage-2);border:1px solid var(--stage-line);border-radius:10px;padding:12px}
+.pad h4{font-size:12px;letter-spacing:.08em;color:var(--stage-muted);font-weight:500;margin-bottom:8px;font-family:var(--f-display)}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.key{border:1px solid var(--stage-line);background:var(--stage);color:var(--stage-ink);border-radius:9px;padding:8px 8px 7px;text-align:left;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;transition:transform .06s}
+.key b{font-family:var(--f-display);font-size:18px;display:block;line-height:1.1}
+.key small{font-size:11px;color:var(--stage-muted);display:block;line-height:1.35}
+.key.down{background:var(--gold-fill);color:#1a1300;transform:translateY(1px)}
+.key.down small{color:#3b2b06}
+.fb{display:flex;align-items:center;gap:12px;font-size:12px;color:var(--stage-muted)}
+.led{width:16px;height:16px;border-radius:50%;background:var(--stage);border:1px solid var(--stage-line);flex:none;transition:background .15s,box-shadow .15s}
+.led.cyan{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.led.amber{background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.led.green{background:var(--green);box-shadow:0 0 12px var(--green)}
+.hap{display:flex;gap:2px;align-items:center;height:16px}
+.hap i{width:3px;height:4px;background:var(--stage-muted);border-radius:1px;transition:height .05s}
+.hap.on i{background:var(--gold)}
+.hap.on i:nth-child(odd){height:14px}.hap.on i:nth-child(even){height:9px}
+.hap.mute i{background:var(--danger);height:2px}
+.states{display:flex;flex-wrap:wrap;gap:4px}
+.st{font-size:11.5px;padding:3px 7px;border-radius:5px;background:var(--stage);color:var(--stage-muted);border:1px solid var(--stage-line)}
+.st.on{background:var(--gold-fill);color:#1a1300;border-color:var(--gold-fill);font-weight:700}
+.reqs{display:flex;gap:4px;font-size:11.5px}
+.reqs span{flex:1;text-align:center;padding:4px 2px;border-radius:5px;background:var(--stage);color:var(--stage-muted);border:1px solid var(--stage-line)}
+.reqs span.on{background:var(--green);color:#03150a;border-color:var(--green);font-weight:700}
+.log{list-style:none;margin:0;padding:0;font-family:var(--f-mono);font-size:11px;line-height:1.5;color:var(--stage-muted);max-height:150px;overflow:auto}
+.log li{padding:2px 0;border-bottom:1px dashed var(--stage-line)}
+.log li b{color:var(--stage-ink);font-weight:500}
+.opt-row{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;align-items:center}
+.opt-row label{display:flex;gap:5px;align-items:center;cursor:pointer}
+.small-acts{display:flex;flex-wrap:wrap;gap:6px}
+.simnote{grid-column:1/-1;font-size:12px;color:var(--stage-muted)}
+
+/* 流程 */
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabbtn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.tabbtn[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.flowbox{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flowtop{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:12px}
+.flowctl{display:flex;gap:6px;flex-wrap:wrap}
+.cbtn{border:1px solid var(--line);background:var(--surface-2);border-radius:7px;padding:5px 12px;font-size:13px;cursor:pointer}
+.cbtn.primary{background:var(--gold-fill);border-color:var(--gold-fill);color:#1a1300;font-weight:700}
+.flowscroll{overflow-x:auto}
+.fgrid{position:relative;display:grid;min-width:620px;row-gap:4px;padding-bottom:4px}
+.lifeline{position:absolute;top:34px;bottom:0;width:0;border-left:1.5px dashed var(--line)}
+.lanehead{font-size:12.5px;font-weight:700;text-align:center;padding:6px 4px;border-radius:6px;background:var(--surface-2);margin:0 6px 6px;position:relative;z-index:1}
+.fnum{font-family:var(--f-display);font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:center}
+.fs{position:relative;min-height:36px;display:flex;align-items:center;justify-content:center;transition:opacity .2s;cursor:pointer;z-index:1}
+.fs.todo{opacity:.4}
+.fs .lbl{position:relative;z-index:2;font-size:12.5px;background:var(--surface);padding:2px 8px;border-radius:5px;text-align:center;line-height:1.4;max-width:92%}
+.fs.self .lbl{border:1.5px solid var(--line);padding:4px 10px}
+.fs.msg .ln{position:absolute;top:50%;height:2px;background:var(--muted);left:var(--a);right:var(--a)}
+.fs.msg.r .ln::after,.fs.msg.l .ln::after{content:"";position:absolute;top:-4px;border:5px solid transparent}
+.fs.msg.r .ln::after{right:-2px;border-left:7px solid var(--muted);border-right:0}
+.fs.msg.l .ln::after{left:-2px;border-right:7px solid var(--muted);border-left:0}
+.fs.cur .lbl{background:var(--gold-fill);color:#1a1300;font-weight:700}
+.fs.cur.self .lbl{border-color:var(--gold)}
+.fs.cur .ln{background:var(--gold)}
+.fs.cur.r .ln::after{border-left-color:var(--gold)}
+.fs.cur.l .ln::after{border-right-color:var(--gold)}
+.fs.gate .lbl{box-shadow:0 0 0 2px var(--green)}
+.fnum.cur{color:var(--gold);font-weight:700}
+.fcap{margin-top:12px;padding:12px 14px;background:var(--surface-2);border-radius:8px;font-size:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
+.fcap b{font-family:var(--f-display)}
+
+/* 四块切片 */
+.zones{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:start}
+.mac{position:relative;aspect-ratio:16/10;max-width:100%;border-radius:10px;overflow:hidden;background:var(--surface-2);border:1px solid var(--line)}
+.zb{position:absolute;border:2px solid transparent;border-radius:6px;background:transparent;cursor:pointer;padding:0;display:flex;align-items:flex-start;justify-content:flex-start}
+.zb span{font-size:11.5px;font-weight:700;margin:4px;padding:2px 6px;border-radius:4px;color:var(--surface)}
+.zb[data-z="1"] span{background:var(--lane-1)} .zb[data-z="2"] span{background:var(--lane-2)} .zb[data-z="3"] span{background:var(--lane-3)} .zb[data-z="4"] span{background:var(--lane-4)}
+.zb:hover,.zb.on{border-color:currentColor}
+.zb[data-z="1"]{color:var(--lane-1)} .zb[data-z="2"]{color:var(--lane-2)} .zb[data-z="3"]{color:var(--lane-3)} .zb[data-z="4"]{color:var(--lane-4)}
+.zb.on{background:color-mix(in srgb,currentColor 12%,transparent)}
+.mfill{position:absolute;pointer-events:none}
+.mbar{left:0;right:0;top:0;height:6%;background:var(--surface);border-bottom:1px solid var(--line);font-size:10.5px;display:flex;align-items:center;gap:12px;padding:0 10px;color:var(--muted)}
+.mwin{left:6%;right:6%;top:11%;bottom:19%;background:var(--surface);border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.mwin .tabsb{height:14%;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.mwin .lines{padding:5% 6%}
+.mwin .lines i{display:block;height:7px;border-radius:3px;background:var(--surface-2);margin-bottom:9px}
+.mdlg{right:12%;top:30%;width:28%;height:30%;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.mdock{left:22%;right:22%;bottom:3%;height:11%;background:var(--surface);border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:space-evenly}
+.mdock i{width:9%;aspect-ratio:1;border-radius:22%;background:var(--surface-2);display:block}
+.zdet{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px;min-width:0}
+.zdet dl{margin:0;display:grid;grid-template-columns:72px minmax(0,1fr);gap:6px 10px;font-size:13.5px}
+.zdet dt{color:var(--muted)}
+.zdet dd{margin:0}
+.says{display:flex;flex-wrap:wrap;gap:6px}
+.says span{font-size:12.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line)}
+.closeit{font-size:13.5px;padding:10px 12px;border-radius:8px;background:var(--surface-2)}
+
+/* 模块 */
+.mpanel{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;min-width:0}
+.mpanel .tag,.mod .tag{white-space:normal;overflow-wrap:anywhere}
+.mpanel .lead{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.mpanel .lead p{flex-basis:100%;color:var(--muted);font-size:14px}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:500;white-space:nowrap}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.kb{font-family:var(--f-mono);font-size:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;white-space:nowrap}
+ul.tight{margin:0;padding-left:18px;font-size:14px;display:grid;gap:4px}
+.callout{font-size:13.5px;padding:10px 14px;border-radius:8px;background:var(--pending-bg);color:var(--ink);border-left:3px solid var(--pending)}
+
+/* Jev */
+.bars{display:grid;gap:8px;margin-top:6px}
+.barrow{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;font-size:12.5px}
+.barrow .track{height:16px;background:var(--surface-2);border-radius:3px;position:relative}
+.barrow .track i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.barrow .track span{position:absolute;left:6px;top:50%;transform:translateY(-50%);font-family:var(--f-mono);font-size:11px;font-variant-numeric:tabular-nums}
+.bars .hd{font-size:11.5px;color:var(--muted)}
+
+/* 台账 */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.tcard{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tcard .tid{font-family:var(--f-display);font-weight:700;color:var(--pending)}
+.tcard h3{font-size:15px;line-height:1.45}
+.tcard p{font-size:13px;color:var(--muted)}
+.tcard .rec{font-size:13px}
+.tcard .src{margin-top:auto;font-size:12px;color:var(--muted)}
+.decided{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.decided li{display:flex;gap:10px;font-size:13.5px;padding:8px 12px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.decided li .d{font-family:var(--f-mono);font-size:12px;color:var(--muted);white-space:nowrap;padding-top:1px}
+
+/* 推进 */
+.lanes3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ph{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
+.ph h3{font-size:15px;margin-bottom:6px}
+.ph .pre{font-size:12.5px;color:var(--muted);margin-top:8px}
+.risks{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:8px}
+.risk{font-size:13.5px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px}
+.risk b{font-family:var(--f-display);color:var(--danger)}
+footer{padding-block:32px 48px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer ul{margin:8px 0 0;padding-left:18px;display:grid;gap:3px}
+
+@media (max-width:920px){
+  .hero{grid-template-columns:1fr;gap:24px}
+  #sim{grid-template-columns:1fr}
+  .zones{grid-template-columns:1fr}
+  .cols2{grid-template-columns:1fr}
+  .lanes3{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .roadmap{grid-template-columns:1fr 1fr}
+  .step:nth-child(3){border-left:0;padding-left:0}
+  .layer{grid-template-columns:1fr;gap:4px}
+  .layer .lname{text-align:left}
+  .layer-note{padding-left:0}
+  .barrow{grid-template-columns:80px minmax(0,1fr)}
+  .barrow .lat{grid-column:2}
+  .brand .full{display:none}
+  .screen{aspect-ratio:4/5}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20c0-6 3-10 8-12 3-1.2 5-.4 5 1.6 0 1.8-2 2.6-3.4 1.6" fill="none" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>智慧呆毛<span class="full"> · 软件 PRD</span></span>
+    </div>
+    <nav class="nav" aria-label="页面目录">
+      <a href="#map">全景</a><a href="#simsec">交互模拟器</a><a href="#flows">流程演示</a><a href="#zones">四块切片</a><a href="#modules">模块需求</a><a href="#jev">Jev 判定</a><a href="#safety">安全边界</a><a href="#ledger">拍板台账</a><a href="#next">推进与风险</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">AI Agent 控制器 · 软件 PRD 现状版 v0.1 · 2026-11-17</div>
+      <h1>智慧呆毛的<span>软件</span>与交互</h1>
+      <p class="thesis">站在大屏前，圈出来、说一句，你点头它才改。它不替代电脑，替代的是「必须坐在键盘前」。</p>
+      <p class="meta">本页是 <code>智慧呆毛-软件PRD.md</code> 的可视化版本，覆盖手柄以外的全部软件。依据 main <code>12279ff</code> 和 11-16 的四条开发分支。各项按真实状态标注，提案不写成已定，样例不写成实物结论。模拟器和流程里的时长、角度、速度都是试验值。</p>
+      <div class="legend" aria-label="状态图例">
+        <span class="chip s-real">实物已通</span><span class="chip s-partial">部分实物</span><span class="chip s-sample">样例跑通</span><span class="chip s-proposal">提案 · 未拍板</span><span class="chip s-todo">未开始</span><span class="chip s-pending">待拍板</span>
+      </div>
+    </div>
+    <ol class="principles" aria-label="五条产品原则">
+      <li><span><b>默认就是普通鼠标。</b>L 左键、R 右键，不藏指令。</span></li>
+      <li><span><b>扩展功能主动进入、看得见、R 能取消。</b></span></li>
+      <li><span><b>你点头它才改。</b>发送确认一次，应用再确认一次，应用后可撤销。</span></li>
+      <li><span><b>没收到回执，就不报完成。</b>灯光和振动只跟在回执后面。</span></li>
+      <li><span><b>「不自己做 AI」</b>是现行边界；灵感圈调用 Jev、接管方案直接操作电脑，都在挑战它（待拍板 T2）。</span></li>
+    </ol>
+  </section>
+
+  <!-- 全景 -->
+  <section class="block" id="map">
+    <div class="head">
+      <div><div class="eyebrow">软件全景</div><h2>四步路线，目前在第 ② 步</h2>
+      <p>进度条按每一步的功能点状态比例画。灵感圈不属于任何一步的正式交付，它是第 ③ 步的先行 MVP：先用键盘快捷键摸通「读界面 → Jev 判断 → 代码执行」，按键接好后再换成手柄。</p></div>
+    </div>
+    <div class="roadmap" id="roadmap"></div>
+    <div class="mods" id="mods"></div>
+    <div class="layers" aria-label="分层架构">
+      <div class="layer"><div class="lname">手柄 · E24 固件</div><div class="boxes"><span class="lb real">陀螺仪指向 · 96 Hz</span><span class="lb real">麦克风 · 按住 V 才放行</span><span class="lb partial">四键：R、V 通过，L、S 待确认</span><span class="lb todo">触觉（首版固件没有）</span></div></div>
+      <div class="layer"><div class="lname">连接通道</div><div class="boxes"><span class="lb real">USB：HID ×4 + CDC + UAC</span><span class="lb sample">报告 2 · v1 协议</span><span class="lb sample">报告 3 · 配置通道</span><span class="lb proposal">BLE + 自定义通道 + Wi-Fi 语音</span></div></div>
+      <div class="layer"><div class="lname">电脑端软件</div><div class="boxes"><span class="lb sample">V0.3 原型</span><span class="lb sample">灵动岛 POC</span><span class="lb sample">实机上位机网页</span><span class="lb partial">e24ctl 命令行</span><span class="lb sample">灵感圈（原生 Mac）</span><span class="lb proposal">电脑接管层</span></div></div>
+      <div class="layer"><div class="lname">判断与执行</div><div class="boxes"><span class="lb sample">Jev：只做判断（J1、J2、J6–J9 已接）</span><span class="lb sample">本机代码：辅助功能执行</span><span class="lb proposal">Claude computer use：多步兜底</span></div></div>
+      <div class="layer"><div class="lname">Agent 与插件</div><div class="boxes"><span class="lb todo">编辑器插件：上下文与回执</span><span class="lb todo">Claude Code 等 AI 编程工具</span></div></div>
+      <p class="layer-note">边框：实线绿 = 实物已通，青 = 部分实物，蓝 = 样例，虚线紫 = 提案，点线灰 = 未开始。</p>
+    </div>
+  </section>
+
+  <!-- 模拟器 -->
+  <section class="block" id="simsec">
+    <div class="head">
+      <div><div class="eyebrow">交互模拟器 · 按 V0.3 状态机实现</div><h2>用四个键走一遍主流程</h2>
+      <p>屏幕里的光标代表手柄指向。圈住「提交」按钮，按住 V 说一句，经过两道确认后，按钮会真的变蓝、和上面的按钮对齐。不想自己按，就点「演示一遍」。</p></div>
+    </div>
+    <div id="sim" tabindex="0" aria-label="四键交互模拟器，点一下屏幕后可用键盘操作">
+      <div class="simbar">
+        <span class="focusflag" id="kbflag">点一下屏幕，启用键盘</span>
+        <span>键位：<span class="kbd">1</span> L · <span class="kbd">2</span> R · 按住 <span class="kbd">D</span> S · 按住 <span class="kbd">空格</span> V · <span class="kbd">方向键</span> 移动光标 · 屏幕里鼠标左键 = L、右键 = R</span>
+        <span class="small-acts"><button class="sbtn primary" id="demoBtn" type="button">演示一遍</button><button class="sbtn" id="resetBtn" type="button">重置</button></span>
+      </div>
+      <div class="screen" id="scr">
+        <div class="wbar"><i></i><i></i><i></i><span>设置页 · Coding 工作区</span></div>
+        <div class="view" id="view">
+          <div class="doc" id="doc">
+            <h4>账户设置</h4>
+            <div class="fld" data-target="input" data-name="邮箱输入框">邮箱 <span class="inp">name@example.com</span></div>
+            <div class="btns"><span class="b save" id="tSave" data-target="save" data-name="「保存设置」按钮">保存设置</span><span class="b sub" id="tSubmit" data-target="button" data-name="「提交」按钮">提交</span></div>
+            <pre class="code" data-target="error" data-name="报错行">form.js:42  TypeError: Cannot read properties of undefined (reading 'email')</pre>
+            <p data-target="para" data-name="说明段落">通知：项目有新的评论、合并请求或构建失败时提醒你。你可以只接收与自己相关的通知，也可以按项目单独设置。</p>
+            <p data-target="para" data-name="说明段落">隐私：默认只有项目成员能看到你的邮箱。公开主页上显示的名字可以和账户名不同。</p>
+            <p data-target="para" data-name="说明段落">数据导出：可以一次导出全部项目的设置、评论和附件。导出文件准备好后会发到你的邮箱，链接保留 7 天。</p>
+            <p data-target="para" data-name="说明段落">快捷键：在任何页面按问号可以查看当前页面支持的快捷键。自定义快捷键会同步到你登录的所有设备。</p>
+            <p data-target="para" data-name="说明段落">外观：跟随系统，或固定使用浅色、深色。代码区的字号可以单独调整，范围 11 到 18。</p>
+            <p data-target="para" data-name="说明段落">会话：这里列出最近登录过的设备。不认识的设备可以直接退出登录，退出后需要重新输入密码。</p>
+            <p data-target="para" data-name="说明段落">删除账户：删除前请先转移你拥有的项目。账户删除后 30 天内可以恢复，之后数据会被永久清除。</p>
+            <p data-target="para" data-name="说明段落">帮助：遇到问题时，可以在页面右下角打开帮助面板，搜索文档或查看最近的更新说明。</p>
+          </div>
+        </div>
+        <svg id="ov" aria-hidden="true"></svg>
+        <div class="island" id="island" hidden><svg class="ahoge" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20c0-6 3-10 8-12 3-1.2 5-.4 5 1.6 0 1.8-2 2.6-3.4 1.6" fill="none" stroke="#f0b23c" stroke-width="2.6" stroke-linecap="round"/></svg><span class="lbl">智慧呆毛</span><span class="opt" data-i="0">创作</span><span class="opt" data-i="1">AI 协助</span><span class="opt" data-i="2">办公</span></div>
+        <div class="banner" id="banner">普通鼠标</div>
+        <div class="pager" id="pager">第 1 / 3 屏</div>
+        <div id="layer"></div>
+        <div class="cursor" id="cur"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 1.5 2 16l4-3.6 2.6 5.8 2.6-1.2-2.6-5.6 5.6-.3z" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="side">
+        <div class="pad">
+          <h4>手柄四键（可按住）</h4>
+          <div class="keys">
+            <button class="key" type="button" data-k="L"><b>L</b><small>左击 · 确认</small></button>
+            <button class="key" type="button" data-k="R"><b>R</b><small>右击 · 取消退出</small></button>
+            <button class="key" type="button" data-k="S"><b>S</b><small>短按圆盘 · 长按圈画</small></button>
+            <button class="key" type="button" data-k="V"><b>V</b><small>按住说话 · 双击回中</small></button>
+          </div>
+        </div>
+        <div class="pad">
+          <h4>反馈（示意）</h4>
+          <div class="fb"><span class="led" id="led" aria-label="指示灯"></span><span id="ledt">灯灭</span><span class="hap" id="hap" aria-label="触觉"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="hapt">马达静止</span></div>
+          <p class="muted" style="font-size:11.5px;margin-top:6px;color:var(--stage-muted)">E24 首版固件没有触觉，灯光尚未做实物。录音青灯、圈画琥珀灯，这两种状态禁振。</p>
+        </div>
+        <div class="pad">
+          <h4>当前状态</h4>
+          <div class="states" id="states"></div>
+          <h4 style="margin-top:10px">请求进度</h4>
+          <div class="reqs" id="reqs"><span>已发送请求</span><span>已收到结果</span><span>已确认应用</span></div>
+        </div>
+        <div class="pad">
+          <h4>S 短按做什么（待拍板 T1）</h4>
+          <div class="opt-row">
+            <label><input type="radio" name="sopt" id="sopt-ring" value="ring" checked> 六格圆盘（V0.3 现行）</label>
+            <label><input type="radio" name="sopt" id="sopt-island" value="island"> 展开灵动岛（POC 提案）</label>
+          </div>
+          <div class="small-acts" style="margin-top:8px"><button class="sbtn" type="button" id="dcBtn">模拟断连</button><button class="sbtn" type="button" id="clrBtn">清空标注</button></div>
+        </div>
+        <div class="pad">
+          <h4>事件</h4>
+          <ul class="log" id="log" aria-live="polite"></ul>
+        </div>
+      </div>
+      <p class="simnote">这里模拟 V0.3 网页原型的状态机，不连接手柄、麦克风或 AI。转写文字和修改结果都是本地示例，只有「按钮改蓝、宽度对齐」会真的改动画面。圆盘里滚动、翻页、缩放、平移可以操作，标注和 AI 操作只给出提示。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="block" id="flows">
+    <div class="head">
+      <div><div class="eyebrow">流程分步演示</div><h2>六条关键流程，一步一步看</h2>
+      <p>每一行是一步，箭头表示谁把什么交给谁。点某一行可以直接跳到那一步，绿色描边的是确认关卡。</p></div>
+    </div>
+    <div class="tabs" id="flowTabs" role="tablist" aria-label="选择流程"></div>
+    <div class="flowbox">
+      <div class="flowtop"><div id="flowMeta"></div><div class="flowctl"><button class="cbtn" type="button" id="fPrev">上一步</button><button class="cbtn primary" type="button" id="fNext">下一步</button><button class="cbtn" type="button" id="fPlay">自动播放</button><button class="cbtn" type="button" id="fRestart">从头</button></div></div>
+      <div class="flowscroll"><div class="fgrid" id="fgrid"></div></div>
+      <div class="fcap" id="fcap"></div>
+    </div>
+  </section>
+
+  <!-- 四块切片 -->
+  <section class="block" id="zones">
+    <div class="head">
+      <div><div class="eyebrow">电脑接管层 · <span class="chip s-proposal">提案 · 未拍板 · 未实现</span></div><h2>把屏幕切成四块，按块识别意图</h2>
+      <p>按住 V 指着屏幕说一句，上位机先看指的是哪一块、前台是什么软件，再让 Jev 在这一块的十来个意图里挑。点屏幕上的色块，看同一句「关掉这个」在每块里分别是什么意思。四块按层级切还是按屏幕象限切，待拍板（T4）。</p></div>
+    </div>
+    <div class="zones">
+      <div class="mac" id="mac">
+        <div class="mfill mbar"><b style="color:var(--ink)">Chrome</b><span>文件</span><span>编辑</span><span>显示</span><span>标签页</span></div>
+        <div class="mfill mwin"><div class="tabsb"></div><div class="lines"><i style="width:70%"></i><i style="width:92%"></i><i style="width:84%"></i><i style="width:60%"></i><i style="width:88%"></i></div></div>
+        <div class="mfill mdlg"></div>
+        <div class="mfill mdock"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <button class="zb" type="button" data-z="2" style="left:0;right:0;top:0;height:6%"><span>② 应用框架</span></button>
+        <button class="zb" type="button" data-z="2" style="left:6%;right:6%;top:11%;height:9%" aria-label="② 应用框架：标签栏"><span>②</span></button>
+        <button class="zb" type="button" data-z="3" style="left:6%;width:50%;top:20%;bottom:19%"><span>③ 页面主体</span></button>
+        <button class="zb" type="button" data-z="4" style="right:12%;top:30%;width:28%;height:30%"><span>④ 浮层</span></button>
+        <button class="zb" type="button" data-z="1" style="left:22%;right:22%;bottom:3%;height:11%"><span>① Dock</span></button>
+      </div>
+      <div class="zdet" id="zdet" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 模块 -->
+  <section class="block" id="modules">
+    <div class="head">
+      <div><div class="eyebrow">分模块需求</div><h2>每个模块做什么、怎么交互、验证到哪</h2>
+      <p>带分支名的模块还没合入 main。点上面的模块卡片也会跳到这里。</p></div>
+    </div>
+    <div class="tabs" id="modTabs" role="tablist" aria-label="选择模块">
+      <button class="tabbtn" role="tab" type="button" data-m="m1" aria-selected="true">M1 V0.3 鼠标 + 语音</button>
+      <button class="tabbtn" role="tab" type="button" data-m="m2" aria-selected="false">M2 灵动岛 POC</button>
+      <button class="tabbtn" role="tab" type="button" data-m="m3" aria-selected="false">M3 设备联调</button>
+      <button class="tabbtn" role="tab" type="button" data-m="m4" aria-selected="false">M4 灵感圈</button>
+      <button class="tabbtn" role="tab" type="button" data-m="m5" aria-selected="false">M5 电脑接管</button>
+      <button class="tabbtn" role="tab" type="button" data-m="m6" aria-selected="false">M6 接入 Agent</button>
+      <button class="tabbtn" role="tab" type="button" data-m="fw" aria-selected="false">固件接口</button>
+    </div>
+
+    <div class="mpanel" data-panel="m1" role="tabpanel">
+      <div class="lead"><h3>V0.3 蓝牙鼠标 + 语音</h3><span class="chip s-sample">样例跑通 · 交互基线</span><span class="tag">prototype/mouse-voice · main</span>
+        <p>默认是一只普通蓝牙鼠标，侧键和语音是用户主动调用的扩展。V0.2 的键盘层（L 变回车、R 变退格）已撤回。</p></div>
+      <div class="tw"><table>
+        <thead><tr><th>功能</th><th>交互</th><th>要点</th></tr></thead>
+        <tbody>
+          <tr><td>圈选 + 语音</td><td>S 长按画圈 → 松开成编号矩形 → V 按下锁定 → 按住说话 → 松开核对 → 确认发送 → 前后对比 → 确认应用</td><td>要求为空发不出去；区分已发送、已收到结果、已确认应用；调整标注后截图和路径一起更新</td></tr>
+          <tr><td>快捷圆盘</td><td>S 短按，光标旁出现滚动、翻页、缩放、平移、标注、AI 操作；指向扇区，L 进入，R 取消</td><td>靠近边缘整体避让；出现后不跟着光标漂移；单击 V 不开菜单</td></tr>
+          <tr><td>倾斜滚动</td><td>向下倾斜内容上移；±2° 停止区；最高 850 px/s；按住 L 降到 18%</td><td>回中即停；R 或 S 短按退出；画圈滚轮本期不做</td></tr>
+          <tr><td>拨动翻页</td><td>按住 S、左右拨、松开只翻一次；没过触发距离就取消</td><td>PDF 与设计稿按页、Coding 与浏览器按屏；不复用浏览器后退</td></tr>
+          <tr><td>缩放 / 平移</td><td>左右转腕 70%–220%；按住 L 拖动画布</td><td>回中即停；R 返回普通鼠标</td></tr>
+          <tr><td>标注 / 临时指示</td><td>关系箭头和多选区一起加入请求；临时轨迹 850 ms 后消失</td><td>临时指示不建选区、不发请求</td></tr>
+          <tr><td>指着说话</td><td>没有圈选时，用按下 V 那一刻命中的对象做目标</td><td>按钮、输入框、代码、报错、设计稿</td></tr>
+        </tbody></table></div>
+      <p class="muted" style="font-size:13.5px">验证：15 项状态与场景测试通过，浏览器实测过主要流程。未连接蓝牙、麦克风、系统输入或外部 AI；截图只截网页沙盒。</p>
+    </div>
+
+    <div class="mpanel" data-panel="m2" role="tabpanel" hidden>
+      <div class="lead"><h3>智慧呆毛灵动岛 POC</h3><span class="chip s-sample">样例跑通</span><span class="chip s-proposal">S 短按改法是提案</span><span class="tag">prototype/island-poc · main</span>
+        <p>呆毛住在 Mac 刘海里的灵动岛，平时只露出一点点；用四个键、陀螺仪和马达，在三种模式、五个场景之间切换。</p></div>
+      <div class="cols2">
+        <div class="tw"><table><thead><tr><th>模式</th><th>场景</th><th>演示内容</th></tr></thead><tbody>
+          <tr><td>创作</td><td>CAD 改模</td><td>圈出两个孔说「改成 M4 沉头孔，外沿倒 C2」，确认后写入特征树</td></tr>
+          <tr><td>创作</td><td>网页微调</td><td>在按钮上涂一笔，确认前后对比和代码补丁后应用</td></tr>
+          <tr><td>AI 协助</td><td>整理桌面</td><td>圈住桌面说「清理一下」，呆毛跳出岛观摩，三个子 Agent 各给方案</td></tr>
+          <tr><td>AI 协助</td><td>空间诊断</td><td>圈住「磁盘已满」问为什么，只清可以重建的文件</td></tr>
+          <tr><td>办公</td><td>语音办公</td><td>倾斜扫过邮件，每封轻震一下；L 打开，说出回复，确认后发送</td></tr>
+        </tbody></table></div>
+        <div class="tw"><table><thead><tr><th>输入</th><th>和 V0.3 的差异</th></tr></thead><tbody>
+          <tr><td><span class="kb">S 短按</span></td><td>展开灵动岛，倾斜挑选，L 进入，R 收起（V0.3 是开圆盘）</td></tr>
+          <tr><td><span class="kb">S 长按</span></td><td>圈选或涂抹（网页场景），闭合时「嗒嗒」</td></tr>
+          <tr><td><span class="kb">V</span></td><td>与 V0.3 相同；双击发 RECENTER</td></tr>
+          <tr><td><span class="kb">R</span></td><td>返回上一步：先取消预览，再清除选区</td></tr>
+          <tr><td>实物通道</td><td>WebHID：HELLO → CLAIM → 每 200 ms KEEPALIVE；失焦 RELEASE</td></tr>
+        </tbody></table></div>
+      </div>
+      <p class="muted" style="font-size:13.5px">验证：12 项测试通过；协议与固件 C 代码交叉验证过，没接过样机。AI 修改、子 Agent、文件整理和邮件收发都是本地脚本演示。</p>
+    </div>
+
+    <div class="mpanel" data-panel="m3" role="tabpanel" hidden>
+      <div class="lead"><h3>设备联调：实机上位机 + e24ctl</h3><span class="chip s-sample">网页：样例</span><span class="chip s-partial">命令行：部分实物</span><span class="tag">prototype/aikey-host · engineering/e24/tools · main</span>
+        <p>内测与工程工具。默认不接管光标，调参时系统光标照常可用；点「接管指针」才进入 HOST，切走页面自动交还。界面以设备回显为准。</p></div>
+      <div class="cols2">
+        <div class="tw"><table><thead><tr><th>#</th><th>逐项测试</th><th>判定</th></tr></thead><tbody>
+          <tr><td class="n">1</td><td>连接与固件</td><td>收到状态，音频命令有回应</td></tr>
+          <tr><td class="n">2</td><td>陀螺仪校准</td><td>放稳等校准完成</td></tr>
+          <tr><td class="n">3</td><td>遥测</td><td>3 秒内 ≥ 90 Hz，丢弃 0 行</td></tr>
+          <tr><td class="n">4</td><td>四键</td><td>按下松开都收到，缺哪个点名焊盘</td></tr>
+          <tr><td class="n">5</td><td>麦克风电平</td><td>左声道非零过半，右声道几乎为零</td></tr>
+          <tr><td class="n">6</td><td>麦克风响应</td><td>拍手比安静高 ≥ 10 dB</td></tr>
+          <tr><td class="n">7</td><td>闸门关闭无声</td><td>2 秒全零，且设备确认主机在收流</td></tr>
+          <tr><td class="n">8</td><td>真实录音</td><td>只有按住 V 时有声</td></tr>
+          <tr><td class="n">9</td><td>提示音</td><td>音量上限 -30 dB，人耳判断</td></tr>
+        </tbody></table></div>
+        <div class="tw"><table><thead><tr><th>e24ctl 命令</th><th>状态</th></tr></thead><tbody>
+          <tr><td>info / get / set / save / cal / wizard …</td><td><span class="chip s-sample">代码对测</span></td></tr>
+          <tr><td>tel / watch</td><td><span class="chip s-real">96–97 Hz，坏行 0</span></td></tr>
+          <tr><td>mic / record / tone</td><td><span class="chip s-partial">闸门全零通过；录音、提示音未测</span></td></tr>
+          <tr><td>dfu</td><td><span class="chip s-real">约 1 秒进下载口</span></td></tr>
+        </tbody></table>
+        <p class="callout" style="margin-top:12px">E24 实物现状（部署调试分支）：对照板上 I2C、陀螺仪、指向、麦克风、R、V 通过；L、S 键没见到按键沿，待确认。网页上位机本身还没接过实物。</p></div>
+      </div>
+    </div>
+
+    <div class="mpanel" data-panel="m4" role="tabpanel" hidden>
+      <div class="lead"><h3>灵感圈 · 原生 macOS 菜单栏 App</h3><span class="chip s-sample">键盘版已做</span><span class="chip s-todo">手柄版待按键</span><span class="tag">prototype/aikey-inspire · claude/host-app-dev-refine-9d6a02</span>
+        <p>拿控制器当鼠标，躺着刷小红书、用 Google 搜资料；看到喜欢的圈起来、说明意图、存进灵感库，再交给 Agent。Jev 点击预判弥补陀螺仪指向不准。</p></div>
+      <div class="tw"><table>
+        <thead><tr><th>快捷键</th><th>功能</th><th>交互要点</th><th>以后用手柄（建议）</th></tr></thead>
+        <tbody>
+          <tr><td><span class="kb">停住 0.55 s</span> <span class="kb">⌃⌥P</span></td><td>点击预判</td><td>读光标 150 px 内可点元素，Jev 选一个；≥0.5 绿框，拿不准橙框</td><td>光标停住即可</td></tr>
+          <tr><td><span class="kb">⌃⌥↩</span></td><td>点预判目标</td><td>对目标执行「按下」</td><td>L</td></tr>
+          <tr><td><span class="kb">⌃⌥C</span></td><td>圈选入库</td><td>截图、记来源和圈内文字，弹意图框，Jev 整理类别、项目、标签、重复</td><td>S 长按 + 按住 V 说意图</td></tr>
+          <tr><td><span class="kb">⌃⌥L</span></td><td>灵感库</td><td>筛选、按任务召回、勾选打包、合并重复、归档、回到原处</td><td>—</td></tr>
+          <tr><td><span class="kb">⌃⌥S</span></td><td>快速搜索</td><td>可点名网站；没点名搜当前网站；搜完自动开目标模式</td><td>按住 V 说「搜…」</td></tr>
+          <tr><td><span class="kb">⌃⌥←</span> <span class="kb">⌃⌥→</span></td><td>图片翻页</td><td>先找翻页按钮，找不到发方向键；按住 0.45 s 后连续翻</td><td>按住 S 拨动（连续翻待拍板 T7）</td></tr>
+          <tr><td><span class="kb">⌃⌥1</span> <span class="kb">⌃⌥2</span></td><td>点赞、收藏</td><td>只对指针所在内容，排除评论区；做过的不重复；5 秒内可撤销</td><td>V 说「点赞」或圆盘</td></tr>
+          <tr><td><span class="kb">⌃⌥3</span> <span class="kb">⌃⌥4</span></td><td>投币、关注</td><td>先弹确认框，确认才按</td><td>V 说 + L 确认</td></tr>
+          <tr><td><span class="kb">⌃⌥G</span></td><td>目标模式</td><td>每张卡片打相关度，相关绿框，无关和推广压暗；停下 0.5 s 重扫</td><td>圆盘里开关</td></tr>
+          <tr><td><span class="kb">⌃⌥N</span></td><td>下一条相关的</td><td>指针移到下一张相关卡片中间，按 L 就能打开</td><td>圆盘「翻页」或 S 拨动</td></tr>
+          <tr><td><span class="kb">⌃⌥X</span></td><td>关闭弹窗</td><td>只按关闭、×、暂不登录这类；含登录、购买、删除的不按；按完回读</td><td>提示后 L 确认</td></tr>
+          <tr><td><span class="kb">⌃⌥K</span></td><td>打包所选</td><td>按类别分组复制文字和截图，或导出文件夹</td><td>在 Agent 里 V 说「用我的参考」</td></tr>
+        </tbody></table></div>
+      <div class="cols2">
+        <div><h3 style="font-size:15px;margin-bottom:6px">固定标签暂存板（HTML 原型）</h3>
+          <ul class="tight"><li>4 个标签贴在屏幕右边缘，可按方案切换（做 PPT、选产品、写文章）</li><li>指着卡片或选中文字按 1–4 放进标签；按 C 框一块再选标签</li><li>把标签拖进 Agent 输入框，或在输入框里 Ctrl + 1–4</li><li>「结束本次」清空，5 秒内可撤销；每晚 24:00 自动清空</li></ul></div>
+        <div><h3 style="font-size:15px;margin-bottom:6px">数据与权限</h3>
+          <ul class="tight"><li>辅助功能：读元素、执行「按下」；屏幕录制：圈选截图</li><li>发给 Jev 的只有文字和元素位置，不发截图</li><li>Key 存本机钥匙串；没有 Key 时进入模拟模式</li><li>灵感库和六类日志都只存在本机</li></ul></div>
+      </div>
+      <p class="muted" style="font-size:13.5px">验证：单元测试 30/30；测试页上卡片查找和弹窗关闭跑通；四种新 Jev 请求用真实 API 和人造数据验证过格式。小红书、推特、B 站真实网站没测，判断质量没有命中率数据。</p>
+    </div>
+
+    <div class="mpanel" data-panel="m5" role="tabpanel" hidden>
+      <div class="lead"><h3>电脑接管层</h3><span class="chip s-proposal">提案 · 未拍板 · 未实现</span><span class="tag">方案文档 · claude/keyboard-host-control-scheme-248735</span>
+        <p>分工：Jev 判断，代码执行，Claude 兜底。屏幕四块切片见上面的「四块切片」，一次请求的流程见「流程演示」第 4 条。</p></div>
+      <div class="tw"><table><thead><tr><th>阶段</th><th>做什么</th><th>过关标准</th></tr></thead><tbody>
+        <tr><td>P0 判断实验</td><td>采 50–100 条真实说法，配界面快照，离线跑 Jev</td><td>命中率、置信度分布、端到端延迟有实测数字</td></tr>
+        <tr><td>P1 单步执行</td><td>Dock 和应用框架两块 + 通用菜单命令；热键模拟 V</td><td>每个动作都能回读；不可逆动作全部弹确认</td></tr>
+        <tr><td>P2 接手柄</td><td>原生 HID + v1 协议；加入页面主体和浮层</td><td>实物从按 V 到执行完成走通；R、失焦、断连安全退出</td></tr>
+        <tr><td>P3 Claude 兜底</td><td>多步任务：先给计划预览，L 确认后执行，R 中止</td><td>中止后不残留按键或做到一半的操作</td></tr>
+      </tbody></table></div>
+      <p class="muted" style="font-size:13.5px">执行优先级：辅助功能动作 &gt; 软件快捷键或 AppleScript &gt; 浏览器扩展操作 DOM &gt; 按 Box 坐标点击 &gt; Claude computer use。越靠前越快、越可靠。</p>
+    </div>
+
+    <div class="mpanel" data-panel="m6" role="tabpanel" hidden>
+      <div class="lead"><h3>接入 Agent</h3><span class="chip s-todo">未开始</span>
+        <p>目前没有接通任何真实 Agent，不能对外说「已支持某某工具」。</p></div>
+      <div class="tw"><table><thead><tr><th>需求</th><th>说明</th><th>状态</th></tr></thead><tbody>
+        <tr><td>编辑器插件</td><td>补充真实上下文（文件、页面元素），返回执行回执</td><td><span class="chip s-todo">未开始</span></td></tr>
+        <tr><td>接 AI 编程工具</td><td>首发 macOS、先接 Claude Code</td><td><span class="chip s-pending">待拍板 T6</span></td></tr>
+        <tr><td>回执与完成反馈</td><td>区分已发送、已收到结果、已确认应用；应用成功亮绿灯并振动</td><td><span class="chip s-pending">待拍板 T9</span></td></tr>
+        <tr><td>灵感交给 Agent</td><td>打包复制或导出文件夹已做；在 Agent 里按住 V 说「根据我的参考…」自动召回未做</td><td><span class="chip s-sample">打包已做</span></td></tr>
+      </tbody></table></div>
+    </div>
+
+    <div class="mpanel" data-panel="fw" role="tabpanel" hidden>
+      <div class="lead"><h3>固件对软件的接口</h3><span class="chip s-partial">USB 枚举实物已通，协议样例对测</span>
+        <p>软件侧需要知道的通道与命令。归属分 POINTER（普通鼠标）和 HOST（主机接管），HOST 期间固件不发系统鼠标报告。</p></div>
+      <div class="tw"><table><thead><tr><th>通道</th><th>内容</th></tr></thead><tbody>
+        <tr><td>连接</td><td>USB：HID ×4 + CDC + UAC，VID:PID <code>CAFE:4031</code>。无线方案为 BLE 鼠标 + 自定义蓝牙通道 + Wi-Fi 语音（未做）</td></tr>
+        <tr><td>报告 1</td><td>系统鼠标。浏览器把它当受保护集合，WebHID 读不到</td></tr>
+        <tr><td>报告 2 · v1 协议</td><td>厂商页 <code>0xFF00</code>，32 字节，CRC16。命令：HELLO、CLAIM、KEEPALIVE、RELEASE、RECORD、DRAW、FEEDBACK、RECENTER。事件：按键沿、归属、麦克风、圈画状态、触觉、重置输入、回中、确认、故障、0x80 状态、0x81 运动</td></tr>
+        <tr><td>报告 3 · 配置</td><td>0x10 读参数、0x11 写、0x12 保存、0x13 校准、0x14 遥测开关、0x15 下载模式、0x16 恢复默认（会清轴向）、0x17 音频状态、0x18 麦克风自检、0x19 提示音</td></tr>
+        <tr><td>CDC</td><td>115200 bps，置 DTR 才写遥测；1200 bps 表示重启进下载模式</td></tr>
+        <tr><td>麦克风</td><td>UAC 16 kHz 单声道。联调档要按住 V 且主机请求录音才放行；micpoc 档常开，仅供台架板</td></tr>
+      </tbody></table></div>
+    </div>
+  </section>
+
+  <!-- Jev -->
+  <section class="block" id="jev">
+    <div class="head">
+      <div><div class="eyebrow">Jev 判定清单</div><h2>Jev 只做选择、是非和打分</h2>
+      <p>Jev 是 TypeSafe 的判断模型，不写文字、不写代码、不做规划，执行全部由代码完成。同一屏的问题合并成一次请求；滚动中不问，停下才问；只在白名单网站启用。</p></div>
+    </div>
+    <div class="cols2">
+      <div class="tw"><table><thead><tr><th>编号</th><th>用在哪</th><th>题型</th><th>状态</th></tr></thead><tbody>
+        <tr><td class="n">J1</td><td>点击预判</td><td>Choice + Noul</td><td><span class="chip s-sample">已做</span></td></tr>
+        <tr><td class="n">J2</td><td>卡片相关度 + 是否推广</td><td>Score + Noul</td><td><span class="chip s-sample">已做</span></td></tr>
+        <tr><td class="n">J3</td><td>页面筛查</td><td>Noul</td><td><span class="chip s-todo">未做</span></td></tr>
+        <tr><td class="n">J4</td><td>段落定位</td><td>Choice</td><td><span class="chip s-todo">未做</span></td></tr>
+        <tr><td class="n">J5</td><td>语音意图：动作 + 参数</td><td>Choice × 2</td><td><span class="chip s-todo">要 V 键</span></td></tr>
+        <tr><td class="n">J6</td><td>灵感分类、标签、项目</td><td>Choice + Noul</td><td><span class="chip s-sample">已做</span></td></tr>
+        <tr><td class="n">J7</td><td>去重</td><td>Noul</td><td><span class="chip s-sample">已做</span></td></tr>
+        <tr><td class="n">J8</td><td>按任务召回</td><td>Score</td><td><span class="chip s-sample">已做</span></td></tr>
+        <tr><td class="n">J9</td><td>关闭弹窗选按钮</td><td>Choice</td><td><span class="chip s-sample">已做</span></td></tr>
+        <tr><td class="n">J10</td><td>搜索去向</td><td>Choice</td><td><span class="chip s-todo">未做</span></td></tr>
+        <tr><td class="n">J11</td><td>互动动作与目标按钮</td><td>Choice + Noul</td><td><span class="chip s-todo">未做</span></td></tr>
+        <tr><td class="n">J12</td><td>认翻页按钮</td><td>Choice</td><td><span class="chip s-todo">未做</span></td></tr>
+        <tr><td class="n">—</td><td>接管层：意图、参数、多步、不可逆、Box</td><td>Choice + Noul + Box</td><td><span class="chip s-proposal">提案</span></td></tr>
+      </tbody></table></div>
+      <div>
+        <h3 style="font-size:15px">已测请求的成本（人造数据，不是命中率）</h3>
+        <div class="bars" id="bars">
+          <div class="barrow hd"><span>请求</span><span>输入 token</span><span class="lat">延迟</span></div>
+        </div>
+        <p class="muted" style="font-size:12.5px;margin-top:10px">J6 + J7 的 2.4 s 含首次握手。J2 一屏 16 张卡片的真实延迟和 token 还没测。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全 -->
+  <section class="block" id="safety">
+    <div class="head"><div><div class="eyebrow">安全、隐私与权限</div><h2>接管电脑比改沙盒风险高，边界只能更紧</h2></div></div>
+    <div class="tw"><table><thead><tr><th>边界</th><th>要求</th><th>状态</th></tr></thead><tbody>
+      <tr><td>两道确认</td><td>发送一次、应用一次；所有不可逆系统动作（发送、删除、提交、付款、关机、退出有未保存内容的软件）一律 L 确认，不看置信度</td><td><span class="chip s-done">已拍板</span> <span class="chip s-proposal">接管扩展</span></td></tr>
+      <tr><td>不代输密码、不代付款</td><td>密码管理器、网银、系统设置、钥匙串列入黑名单：不截图、不执行</td><td><span class="chip s-proposal">提案</span></td></tr>
+      <tr><td>截图上云</td><td>默认先用辅助功能读文字；必须截图时只发相关的一块，黑名单窗口不发</td><td><span class="chip s-pending">待拍板 T3</span></td></tr>
+      <tr><td>不批量、不自动写</td><td>点赞、收藏、关注、评论、转发由用户触发；不做批量，也不按相关度自动操作</td><td><span class="chip s-sample">已按此实现</span></td></tr>
+      <tr><td>没把握就不动</td><td>置信度低于阈值只显示橙框，不吸附、不自动执行</td><td><span class="chip s-sample">已按此实现</span></td></tr>
+      <tr><td>按住才收音</td><td>麦克风只在按住 V 时放行；「音频不落盘、不上云」尚未实现，不作为卖点</td><td><span class="chip s-real">闸门全零已测</span></td></tr>
+      <tr><td>退出与断连</td><td>R、失焦、断连：停止动作、释放按键、回普通鼠标；不补发右击，重连不重放</td><td><span class="chip s-done">已拍板</span></td></tr>
+      <tr><td>宣传标注</td><td>图片和视频标「概念演示 / 交互原型演示」，灯光和振动标「示意」</td><td><span class="chip s-done">已拍板</span></td></tr>
+    </tbody></table></div>
+  </section>
+
+  <!-- 台账 -->
+  <section class="block" id="ledger">
+    <div class="head"><div><div class="eyebrow">拍板台账</div><h2>7 项已拍板，12 项等你决定</h2>
+      <p>推荐只是现有文档里的建议，不代表已经决定。</p></div></div>
+    <ul class="decided">
+      <li><span class="d">09-08</span><span>对外品类名「AI Agent 控制器」，「AI 键盘」只作内部代号</span></li>
+      <li><span class="d">09-16</span><span>特殊模式下 L/R 暂由电脑解释，同步超时立即交还固件</span></li>
+      <li><span class="d">09-16</span><span>圈画与说话首版互斥</span></li>
+      <li><span class="d">09-16</span><span>发送、应用两道确认都保留</span></li>
+      <li><span class="d">V0.3</span><span>默认是普通鼠标；V0.2 键盘层撤回；L/R 不藏指令</span></li>
+      <li><span class="d">11-06</span><span>产品名「智慧呆毛」</span></li>
+      <li><span class="d">11-16</span><span>外观 E1：L/R 放右手拇指侧（只影响实体位置）</span></li>
+    </ul>
+    <div class="tgrid" id="tgrid"></div>
+  </section>
+
+  <!-- 推进 -->
+  <section class="block" id="next">
+    <div class="head"><div><div class="eyebrow">推进顺序与风险</div><h2>按键接好之前，先把不依赖按键的做实</h2>
+      <p>汇总自浏览场景定义和接管方案里已有的规划，不是新增决定。</p></div></div>
+    <div class="lanes3">
+      <div class="ph"><h3>近期 · 不依赖按键</h3><ul class="tight"><li>灵感圈在真实网站上实测目标模式、下一条、关闭弹窗、快速搜索、翻页、互动</li><li>补 B5 页面筛查与段落定位</li><li>「采纳了哪条」回流到召回排序</li><li>接管层 P0 判断实验</li></ul><p class="pre">前提：无</p></div>
+      <div class="ph"><h3>按键接好后</h3><ul class="tight"><li>灵感圈接入 S 圈选、V 语音，快捷键映射到圆盘和语音</li><li>网页上位机按上板流程实测</li><li>接管层 P1–P2</li></ul><p class="pre">前提：L、S 键问题解决；选定语音转文字方案</p></div>
+      <div class="ph"><h3>之后</h3><ul class="tight"><li>接管层 P3：Claude 兜底</li><li>编辑器插件与 Claude Code 接入</li><li>BLE 无线</li></ul><p class="pre">前提：T2、T6 拍板</p></div>
+    </div>
+    <div class="risks">
+      <div class="risk"><b>D1</b><span>实物 L、S 键没见到按键沿，依赖圈选和圆盘的手柄功能无法实测</span></div>
+      <div class="risk"><b>D2</b><span>E24 首版固件没有触觉，触觉语法只能在屏幕上示意</span></div>
+      <div class="risk"><b>D3</b><span>电脑端语音转文字方案未定，语音搜索、语音意图、语音入库都被卡住</span></div>
+      <div class="risk"><b>D4</b><span>小红书、推特、B 站网页版的辅助功能可读性没测，读不到就只能截图交给 Jev</span></div>
+      <div class="risk"><b>D5</b><span>Jev 图片输入还不是正式功能；Box 永远返回一个框，要配 Noul 判断目标在不在</span></div>
+      <div class="risk"><b>D6</b><span>Electron、自绘界面、CAD 画布的辅助功能信息很少，接管层读不到按钮</span></div>
+      <div class="risk"><b>D7</b><span>实物偶发 USB 断开，11-16 有一次 11 s 断电待查</span></div>
+      <div class="risk"><b>D8</b><span>灵感圈在两条分支上都改过，合并时以 host-app-dev-refine 分支为准</span></div>
+      <div class="risk"><b>D9</b><span>网页上位机和灵动岛 POC 都没接过实物，联调结论只到样例</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>来源（带分支名的还没合入 main，要切到对应分支查看）：</div>
+    <ul>
+      <li><code>docs/engineering/项目档案/20261117-软件PRD/智慧呆毛-软件PRD.md</code>：本页的文字版</li>
+      <li><code>prototype/mouse-voice</code>、<code>prototype/island-poc</code>、<code>prototype/aikey-host</code>、<code>docs/软硬件交互图-2026-09-16</code>：main</li>
+      <li><code>prototype/aikey-inspire</code>、浏览场景功能定义、固定标签暂存板原型：<code>claude/host-app-dev-refine-9d6a02</code></li>
+      <li>E24 部署调试归档：<code>claude/ai-controller-deploy-debug-ed25c5</code></li>
+      <li>上位机接管电脑方案：<code>claude/keyboard-host-control-scheme-248735</code></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const now = () => performance.now();
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const S_LABEL = {real:'实物已通', partial:'部分实物', sample:'样例跑通', proposal:'提案', todo:'未开始'};
+const chip = (s, t) => `<span class="chip s-${s}">${esc(t || S_LABEL[s])}</span>`;
+
+/* ---------- 全景 ---------- */
+const STEPS = [
+  {name:'交互原型', goal:'在网页沙盒里定下按键语法和操作流程', c:{sample:14}},
+  {name:'设备联调', goal:'手柄和电脑互通：状态、手感、遥测、麦克风', c:{real:2, partial:1, sample:10}, here:true},
+  {name:'电脑接管', goal:'原生 Mac 助手：四块切片、Jev 判意图、computer use 兜底', c:{proposal:7}},
+  {name:'接入 Agent', goal:'把请求交给编辑器插件和 AI 编程工具，取回执', c:{todo:3}},
+];
+const SCOL = {real:'var(--real)', partial:'var(--partial)', sample:'var(--sample)', proposal:'var(--proposal)', todo:'var(--todo)'};
+$('#roadmap').innerHTML = STEPS.map((s, i) => {
+  const tot = Object.values(s.c).reduce((a, b) => a + b, 0);
+  const bar = Object.entries(s.c).map(([k, v]) => `<i style="width:${v / tot * 100}%;background:${SCOL[k]}"></i>`).join('');
+  return `<div class="step${s.here ? ' here' : ''}">${s.here ? '<span class="here-tag">目前在这里</span>' : ''}<div class="no">STEP ${i + 1}</div><h3>${'①②③④'[i]} ${s.name}</h3><p>${s.goal}</p><div class="bar" aria-hidden="true">${bar}</div><p>${tot} 个功能点</p></div>`;
+}).join('');
+
+const MODS = [
+  {id:'M1', name:'V0.3 鼠标 + 语音', st:'sample', t:'交互基线', d:'定下按键语法和「圈选 → 说话 → 两道确认」主流程。', br:'main', go:'#simsec', gt:'在模拟器里试', m:'m1'},
+  {id:'M2', name:'灵动岛 POC', st:'sample', t:'样例 · 含提案', d:'呆毛住在刘海里，在三种模式、五个场景之间切换；可经 WebHID 接实物。', br:'main', m:'m2'},
+  {id:'M3', name:'实机上位机 + e24ctl', st:'partial', t:'网页样例 · 命令行部分实物', d:'设备状态、手感调参、轴向向导、遥测、9 项逐项测试。', br:'main', go:'#flows', gt:'看上板流程', flow:5, m:'m3'},
+  {id:'M4', name:'灵感圈', st:'sample', t:'键盘版已做', d:'原生 Mac 菜单栏 App：点击预判、圈选入库、灵感库、浏览快捷功能。', br:'host-app-dev-refine', go:'#flows', gt:'看点击预判流程', flow:1, m:'m4'},
+  {id:'M4b', name:'固定标签暂存板', st:'sample', t:'HTML 原型', d:'找资料时把 4 个标签当短期粘贴板，晚上自动清空。', br:'host-app-dev-refine', m:'m4'},
+  {id:'M5', name:'电脑接管层', st:'proposal', t:'提案', d:'屏幕四块切片 + Jev 判意图 + 本机执行 + computer use 兜底。', br:'keyboard-host-control-scheme', go:'#zones', gt:'看四块切片', m:'m5'},
+  {id:'M6', name:'接入 Agent', st:'todo', t:'未开始', d:'编辑器插件补真实上下文，取回执；先接哪个工具待拍板。', br:'—', m:'m6'},
+  {id:'旧', name:'GRIP Capture 恢复版', st:'sample', t:'历史件', d:'旧版 Python 上位机，只有字节码，仅供恢复参考。', br:'main'},
+];
+$('#mods').innerHTML = MODS.map(m => `<article class="mod"><div class="row"><span class="id">${m.id}</span>${chip(m.st, m.t)}</div><h3>${m.name}</h3><p>${m.d}</p><div class="foot"><span class="tag">${m.br}</span>${m.go ? `<a href="${m.go}" data-flow="${m.flow ?? ''}">${m.gt} →</a>` : ''}${m.m ? `<a href="#modules" data-mod="${m.m}">需求详情 →</a>` : ''}</div></article>`).join('');
+
+/* ---------- 模块页签 ---------- */
+function showMod(id) {
+  $$('#modTabs .tabbtn').forEach(b => b.setAttribute('aria-selected', String(b.dataset.m === id)));
+  $$('.mpanel').forEach(p => { p.hidden = p.dataset.panel !== id; });
+}
+$('#modTabs').addEventListener('click', e => { const b = e.target.closest('.tabbtn'); if (b) showMod(b.dataset.m); });
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-mod]'); if (a) showMod(a.dataset.mod);
+  const f = e.target.closest('a[data-flow]'); if (f && f.dataset.flow !== '') { FLOW.select(+f.dataset.flow); }
+});
+
+/* ---------- Jev 成本条 ---------- */
+const COST = [['J1 点击预判', 1000, 0.4], ['J2 卡片 6 张', 1595, 0.4], ['J6+J7 入库整理', 1164, 2.4], ['J8 召回 8 条', 2072, 0.4], ['J9 关闭弹窗', 671, 0.4]];
+$('#bars').insertAdjacentHTML('beforeend', COST.map(([n, t, l]) => `<div class="barrow"><span>${n}</span><span class="track"><i style="width:${t / 2072 * 100}%;background:var(--sample-bg);border:1px solid var(--sample)"></i><span>${t.toLocaleString('en-US')} tok</span></span><span class="track lat"><i style="width:${l / 2.4 * 100}%;background:var(--gold-soft);border:1px solid var(--gold)"></i><span>${l} s</span></span></div>`).join(''));
+
+/* ---------- 待拍板 ---------- */
+const TS = [
+  ['T1', 'S 短按：六格圆盘、展开灵动岛，还是暂存板圆盘', '拍板前以 V0.3 圆盘为准。', '灵动岛 POC、暂存板', true],
+  ['T2', '是否把「上位机判断意图、直接操作电脑」列为新能力层', '会改变「不自己做 AI」的边界；灵感圈调用 Jev 也在此列。', '接管方案 §8'],
+  ['T3', '截图上云的边界', '推荐：默认不截图，必须时只发相关的一块，加黑名单。', '接管方案'],
+  ['T4', '「四块」按层级切还是按屏幕象限切', '推荐：按层级（Dock / 应用框架 / 页面主体 / 浮层）。', '接管方案'],
+  ['T5', '吸附点击默认开不开，算不算改变了 L「普通鼠标」的定位', '没有推荐。', '浏览场景定义'],
+  ['T6', '首发 macOS、先接 Claude Code；首批意图包接哪几个软件', '推荐：macOS + Claude Code；Chrome、访达、钉钉或飞书、代码编辑器。', '09-16 #6、接管方案'],
+  ['T7', '图片模式里「按住 S 保持偏转 = 连续翻」作为 V0.3 例外', '和 V0.3「按住多久也只翻一次」冲突。', '浏览场景定义'],
+  ['T8', '快速搜索当前页跳转还是新开；平台收藏是否同时入灵感库；互动是否放进圆盘', '没有推荐。', '浏览场景定义'],
+  ['T9', 'AI 修改应用成功后，是否亮绿灯并振一下', '推荐：加上。', '09-16 #9'],
+  ['T10', '接管层 POC 先用 Python 还是直接写 Swift', '推荐：先用 Python 测命中率和延迟。', '接管方案'],
+  ['T11', '内容浏览找灵感是否列为首发主场景', '和「大屏前的开发者」并列与否，影响首发功能取舍。', 'PRD §1.2'],
+  ['T12', '器件口径、扳机时长、宣传素材来源', '推荐：以 REV 02 为准；时长以网页原型为准；只用原型录屏和概念图。', '09-16 #5、#7、#8'],
+];
+$('#tgrid').innerHTML = TS.map(([id, q, r, src, sim]) => `<article class="tcard"><span class="tid">${id}</span><h3>${q}</h3><p class="rec">${r}</p>${sim ? '<button class="cbtn" type="button" id="t1sim" style="align-self:flex-start">在模拟器里对比两种 S 短按</button>' : ''}<p class="src">来源：${src}</p></article>`).join('');
+
+/* ---------- 四块切片 ---------- */
+const ZONES = {
+  1:{name:'① Dock 栏', job:'开哪个软件', say:['打开钉钉', '切到 Chrome', '把微信退了'], jev:'Choice：哪个应用；Choice：打开 / 切换 / 退出', run:'本机直接做（打开应用、切换前台），不需要 computer use', risk:'退出应用：中，先确认未保存内容', close:'退出这个应用（中风险，先确认）'},
+  2:{name:'② 应用框架', job:'在这个软件里去哪', say:['新开一个标签', '切到刚才那个钉钉文档', '关掉这个窗口'], jev:'Choice：动作；Choice：哪个标签（候选来自辅助功能读到的标签标题）', run:'快捷键、菜单项或 AppleScript；没有意图包的软件用通用菜单命令', risk:'关标签：低；菜单里的删除：高', close:'关闭这个标签'},
+  3:{name:'③ 页面主体', job:'对内容做什么', say:['总结这页', '把这段改成蓝色', '这里报错啥意思'], jev:'Choice：读 / 改 / 问；读不到目标时用 Box 在截图上框出来', run:'读和问：取文字交给模型；改：两道确认后交给 Agent 或 computer use', risk:'改动先看对比再应用；提交表单：高', close:'点页面浮动广告的关闭按钮（通常要截图 + Box 定位）'},
+  4:{name:'④ 子页面与浮层', job:'点哪里、填什么', say:['点确定', '把邮箱填上', '关掉这个弹窗'], jev:'Box：目标控件位置；Noul：这个动作能否撤回', run:'先用辅助功能直接点控件，找不到再按坐标点', risk:'发送、删除、支付不可撤回，必须 L 确认', close:'点弹窗的「取消」或关闭按钮'},
+};
+function showZone(z) {
+  const Z = ZONES[z];
+  $$('#mac .zb').forEach(b => b.classList.toggle('on', b.dataset.z === String(z)));
+  $('#zdet').innerHTML = `<h3>${Z.name} · ${Z.job}</h3><div class="says">${Z.say.map(s => `<span>「${s}」</span>`).join('')}</div><dl><dt>Jev 问</dt><dd>${Z.jev}</dd><dt>谁执行</dt><dd>${Z.run}</dd><dt>风险</dt><dd>${Z.risk}</dd></dl><div class="closeit">指着这里说「关掉这个」→ <b>${Z.close}</b></div>`;
+}
+$('#mac').addEventListener('click', e => { const b = e.target.closest('.zb'); if (b) showZone(+b.dataset.z); });
+showZone(3);
+
+/* ---------- 流程分步 ---------- */
+const FLOWS = [
+  {name:'圈选 + 语音 + 两道确认', st:'sample', src:'M1 V0.3', lanes:['用户', '手柄', '电脑端', 'Agent 适配器'], steps:[
+    [0,1,'按住 S','S 是无名指背键。'],
+    [1,2,'S 长按 ≥180 ms','电脑端进入画笔，指示灯变琥珀色，圈画期间禁振。'],
+    [0,2,'画圈，松开 S','整理成半透明矩形 ①，四角可调；旁边出现「说出要求 / 继续标注 / 发送给 Coding」。'],
+    [0,2,'继续标注（可选）','再圈一个 ②，编号递增，或者画一条关系箭头。'],
+    [0,1,'按下 V','V 是食指语音扳机。'],
+    [2,2,'锁定目标','按下的瞬间复制目标、选区、坐标和页面上下文，之后移动光标也不改变「这里」。'],
+    [0,1,'按住说话，松开','按住 ≥280 ms 开始说话，青灯，录音期间禁振。'],
+    [2,0,'显示转写，可编辑','松开后先核对文字，说错了可以改。'],
+    [0,2,'确认发送','第一道确认。要求为空时发不出去。', true],
+    [2,2,'打包请求','把锁定的画面截成 PNG，和选区路径、文档矩形、viewport、对象信息、箭头、原话打成一个请求。'],
+    [2,3,'发送请求','状态：已发送请求。'],
+    [3,2,'返回结果','状态：已收到结果。原型里是本地示例，没有接真实 Agent。'],
+    [2,0,'前后对比','左右轻拨切换修改前后。看对比不等于应用。'],
+    [0,2,'确认应用','第二道确认。点了才真正改动页面。', true],
+    [2,0,'生效，可撤销','清空本轮标注，可以撤销应用。应用后是否亮绿灯并振动待拍板（T9）。'],
+  ]},
+  {name:'点击预判（灵感圈）', st:'sample', src:'M4 灵感圈 · J1', lanes:['用户', '灵感圈', '辅助功能', 'Jev'], steps:[
+    [0,1,'光标停住约 0.55 s','也可以按 ⌃⌥P 立刻预判。两次自动请求至少间隔 0.8 秒。'],
+    [1,2,'读光标附近可点元素','光标周围 150 px 内，最多 20 个。'],
+    [2,1,'候选列表','每个候选带类型、文字、距离、方向、尺寸。'],
+    [1,3,'一次请求两个问题','target：c1…cN 或 none；about_to_click：是否正在瞄准。附软件、窗口、网址、停下前 0.5 秒的移动。不发截图。'],
+    [3,1,'概率与置信度','实测中位约 0.4 s，每次约 1000 个输入 token。'],
+    [1,0,'绿框或橙框','置信度 ≥ 0.5 画绿框，拿不准画橙框。'],
+    [0,1,'⌃⌥↩（以后是 L）','用户确认点这个目标。'],
+    [1,2,'执行「按下」','对目标执行辅助功能的按下；不支持时在中心模拟一次点击。'],
+    [1,1,'写预判日志','predictions.jsonl 记录候选、概率、耗时。吸附点击还没做（T5）。'],
+  ]},
+  {name:'圈选入库与整理（灵感圈）', st:'sample', src:'M4 灵感圈 · K1–K4', lanes:['用户', '灵感圈', 'Jev', '灵感库'], steps:[
+    [0,1,'⌃⌥C 开始圈','以后换成 S 长按。'],
+    [0,1,'画圈，⌃⌥C 完成','Esc 取消。'],
+    [1,1,'截图并记来源','记软件、窗口标题、网址和圈内文字。'],
+    [1,0,'弹出意图框','以后换成按住 V 说一句。'],
+    [0,1,'写意图，回车','意图里的 #标签 自动成为标签；有项目列表时可以直接选项目。'],
+    [1,1,'本地挑最像的 3 条','先按网址、标题、圈内文字算相似度，减少要问 Jev 的条数。'],
+    [1,2,'一次请求整理','类别 Choice、项目 Choice、每个标签一个 Noul、每条疑似重复一个 Noul。只发文字。'],
+    [2,1,'类别、项目、标签、重复','人造数据实测 2.4 s、1164 tok（含首次握手）。'],
+    [1,3,'存入灵感库','item.json + shot.png；重复概率 ≥ 0.7 标「可能重复」，用户自己选的项目不被覆盖。'],
+    [0,3,'按任务召回，打包给 Agent','写一句任务，前 5 条绿框；打包复制或导出文件夹，拖进 Agent。'],
+  ]},
+  {name:'电脑接管一次请求（提案）', st:'proposal', src:'M5 电脑接管层', lanes:['用户', '手柄', '上位机', 'Jev', '执行器'], steps:[
+    [0,1,'指着屏幕按下 V','V 按下即锁定，是 V0.3 规则的延伸。'],
+    [2,2,'锁定上下文','前台应用、指针下的元素及父级、所在块、焦点、选中文字，内存里截一帧屏幕。'],
+    [0,2,'说一句，或打字','开会不方便说话时，在灵动岛输入框打字，后续流程相同。'],
+    [2,0,'显示转写，可改','中文识别会错，松开后先核对。'],
+    [2,3,'一次请求多个问题','意图、参数（从屏幕上枚举出的候选里选）、是否多步、是否不可逆；读不到目标时加 Box。'],
+    [3,2,'带概率的判断','TypeSafe 文档没有给延迟数据，P0 必须实测。'],
+    [2,2,'代码按规则路由','路由规则写在代码里。不可逆动作不管置信度多高都要确认。'],
+    [2,4,'单步低风险：直接执行','辅助功能 > 快捷键或 AppleScript > 浏览器扩展 > Box 坐标点击。'],
+    [0,2,'高风险：看预览，按 L','发送、删除、提交、付款、退出有未保存内容的软件，一律确认。', true],
+    [2,4,'多步：交给 computer use','先给计划预览，L 确认后执行；每个高风险步骤再确认，R 随时中止。', true],
+    [4,2,'回读确认状态变了','例如标签少了一个、窗口到了前台。'],
+    [2,0,'绿灯 + 振动','没收到回执就不报完成。'],
+  ]},
+  {name:'安全退出与断连', st:'sample', src:'已拍板 · 全模块', lanes:['用户', '手柄固件', '电脑端'], steps:[
+    [0,2,'按 R、切走窗口或拔线','任何特殊模式里都适用。'],
+    [2,2,'停止所有在途动作','停滚动、长按和临时轨迹。'],
+    [2,2,'取消未确认的发送','已经保存的选区保留。'],
+    [2,1,'RELEASE：交还光标','固件恢复发系统鼠标报告，回到普通鼠标。'],
+    [1,1,'按着的键先松开','取消时仍按着的键，必须松开后才能重新激活。'],
+    [1,2,'重连：会话序号 +1','电脑端作废旧按键，重新 HELLO → CLAIM。'],
+    [2,2,'不重放、不补发','重连后不重放之前的动作；退出时不补发右击。'],
+  ]},
+  {name:'上板联调（实机上位机）', st:'partial', src:'M3 设备联调', lanes:['用户', '上位机', '手柄'], steps:[
+    [0,2,'烧录联调档，只接 USB','不接电池。'],
+    [0,1,'双击启动，连接手柄','需要桌面版 Chrome 或 Edge。默认不接管光标。'],
+    [2,1,'状态：Session、归属、校准','放稳 1 秒，等「已校准」。'],
+    [0,1,'连接遥测串口','115200 bps，置 DTR 才写遥测。'],
+    [1,2,'轴向向导','平放定 +Z，竖起定 +Y，X = Y × Z，写入后转动核对。'],
+    [0,1,'调灵敏度、死区、平滑','滑块实时生效，保存到手柄。界面以设备回显为准，因为固件会量化。'],
+    [0,1,'按四键，点「接管指针」','0x81 位移驱动页面圆点；切走页面自动交还。L/R 按住时拒绝接管。'],
+    [1,1,'9 项逐项测试','遥测 ≥ 90 Hz、闸门关闭全零、只有按住 V 才有声等。网页上位机本身还没接过实物。'],
+  ]},
+];
+const FLOW = (() => {
+  let f = 0, i = 0, timer = null;
+  const grid = $('#fgrid'), cap = $('#fcap'), meta = $('#flowMeta'), tabs = $('#flowTabs');
+  tabs.innerHTML = FLOWS.map((F, k) => `<button class="tabbtn" role="tab" type="button" data-f="${k}" aria-selected="${k === 0}">${k + 1}. ${F.name} ${chip(F.st)}</button>`).join('');
+  function build() {
+    const F = FLOWS[f], n = F.lanes.length;
+    grid.style.gridTemplateColumns = `32px repeat(${n}, minmax(0,1fr))`;
+    let h = '<div></div>' + F.lanes.map(l => `<div class="lanehead">${l}</div>`).join('');
+    F.lanes.forEach((_, k) => { h += `<span class="lifeline" style="left:calc(32px + (100% - 32px) * ${(k + .5) / n})"></span>`; });
+    F.steps.forEach(([a, b, t, , gate], k) => {
+      h += `<div class="fnum" data-i="${k}" style="grid-column:1">${k + 1}</div>`;
+      if (a === b) h += `<div class="fs self${gate ? ' gate' : ''}" data-i="${k}" style="grid-column:${a + 2}"><span class="lbl">${t}</span></div>`;
+      else {
+        const lo = Math.min(a, b), hi = Math.max(a, b), span = hi - lo + 1;
+        h += `<div class="fs msg ${a < b ? 'r' : 'l'}${gate ? ' gate' : ''}" data-i="${k}" style="grid-column:${lo + 2}/${hi + 3};--a:${50 / span}%"><i class="ln"></i><span class="lbl">${t}</span></div>`;
+      }
+    });
+    grid.innerHTML = h;
+    meta.innerHTML = `${chip(F.st)} <span class="tag">${F.src}</span>`;
+    $$('.tabbtn', tabs).forEach(b => b.setAttribute('aria-selected', String(+b.dataset.f === f)));
+    paint();
+  }
+  function paint() {
+    const F = FLOWS[f];
+    $$('[data-i]', grid).forEach(el => {
+      const k = +el.dataset.i;
+      el.classList.toggle('cur', k === i);
+      el.classList.toggle('todo', k > i);
+    });
+    const [a, b, t, d, gate] = F.steps[i];
+    cap.innerHTML = `<b>第 ${i + 1} / ${F.steps.length} 步</b><span>${F.lanes[a]}${a === b ? '' : ' → ' + F.lanes[b]}：${t}</span>${gate ? '<span class="chip s-real">确认关卡</span>' : ''}<span class="muted">${d}</span>`;
+    $('#fPrev').disabled = i === 0;
+    $('#fNext').disabled = i === F.steps.length - 1;
+  }
+  function go(k) { i = clamp(k, 0, FLOWS[f].steps.length - 1); paint(); }
+  function stop() { clearInterval(timer); timer = null; $('#fPlay').textContent = '自动播放'; }
+  function select(k) { stop(); f = k; i = 0; build(); }
+  tabs.addEventListener('click', e => { const b = e.target.closest('.tabbtn'); if (b) select(+b.dataset.f); });
+  grid.addEventListener('click', e => { const el = e.target.closest('[data-i]'); if (el) { stop(); go(+el.dataset.i); } });
+  $('#fPrev').addEventListener('click', () => { stop(); go(i - 1); });
+  $('#fNext').addEventListener('click', () => { stop(); go(i + 1); });
+  $('#fRestart').addEventListener('click', () => { stop(); go(0); });
+  $('#fPlay').addEventListener('click', () => {
+    if (timer) { stop(); return; }
+    if (i >= FLOWS[f].steps.length - 1) go(0);
+    $('#fPlay').textContent = '暂停';
+    timer = setInterval(() => { if (i >= FLOWS[f].steps.length - 1) stop(); else go(i + 1); }, 1700);
+  });
+  build();
+  return {select};
+})();
+
+/* ---------- 交互模拟器 ---------- */
+const SIM = (() => {
+  const T = {side:180, voice:280, dbl:300, page:54, dead:2, maxA:14, vmax:850, slow:.18};
+  const root = $('#sim'), scr = $('#scr'), cur = $('#cur'), ov = $('#ov'), view = $('#view'), doc = $('#doc'), layer = $('#layer');
+  const banner = $('#banner'), pager = $('#pager'), island = $('#island');
+  const RING = [['滚动', '⇵'], ['翻页', '⇆'], ['缩放', '⊕'], ['平移', '✥'], ['标注', '✎'], ['AI 操作', '◆']];
+  const ISL = [['创作', 'CAD 改模、网页微调'], ['AI 协助', '整理桌面、空间诊断'], ['办公', '只用语音处理邮件']];
+  const STATES = ['普通鼠标', '圆盘', '灵动岛', '滚动', '翻页', '缩放', '平移', '圈画', '选区就绪', '锁定目标', '说话', '核对文字', '等待结果', '前后对比', '已应用'];
+  const SAY = {
+    button:'把这个按钮改成蓝色，宽度和上面的「保存设置」对齐',
+    error:'这里报错是什么意思',
+    input:'邮箱这里加一个格式校验',
+    para:'这一段写短一点，保留要点',
+    save:'这个按钮的文字改成「保存」',
+    none:'帮我看看这块怎么改更好',
+  };
+  const st = {mode:'normal', keys:{L:false, R:false, S:false, V:false}, sDown:0, sTimer:0, sIgn:false, drawing:false, path:[], sels:[],
+    vDown:0, vTimer:0, vIgn:false, vDouble:false, recording:false, typeT:0, lock:null, lastTapUp:-1e9, lastShort:false, lockClear:0,
+    req:null, reqId:0, ring:null, ringSel:-1, islSel:1, scroll:0, zoom:1, panX:0, panY:0, flipX0:null, sOpt:'ring', auto:false,
+    appliedAt:-1e9, pending:null, lastT:0};
+  let cx = 0, cy = 0, W = 0, H = 0, t0 = now();
+
+  /* 工具 */
+  function dims() { W = scr.clientWidth; H = scr.clientHeight; }
+  function rel(el) { const r = scr.getBoundingClientRect(), b = el.getBoundingClientRect(); return {x:b.left - r.left + b.width / 2, y:b.top - r.top + b.height / 2, l:b.left - r.left, t:b.top - r.top, w:b.width, h:b.height}; }
+  function log(msg) {
+    const li = document.createElement('li');
+    li.innerHTML = `<b>${((now() - t0) / 1000).toFixed(2)}s</b> ${esc(msg)}`;
+    const ul = $('#log'); ul.prepend(li); while (ul.children.length > 14) ul.lastChild.remove();
+  }
+  let toastT = 0;
+  function toast(msg, act) {
+    $$('.toast', layer).forEach(t => t.remove());
+    const d = document.createElement('div'); d.className = 'toast';
+    d.innerHTML = `<span>${esc(msg)}</span>${act ? `<button class="sb go" type="button" tabindex="-1" data-act="${act[0]}">${act[1]}</button>` : ''}`;
+    layer.append(d); clearTimeout(toastT);
+    toastT = setTimeout(() => d.remove(), act ? 6000 : 2600);
+  }
+  function led(c, txt) { const l = $('#led'); l.className = 'led' + (c ? ' ' + c : ''); $('#ledt').textContent = txt || '灯灭'; }
+  function ledIdle() { if (st.drawing) led('amber', '琥珀灯 · 圈画'); else if (st.recording) led('cyan', '青灯 · 录音'); else led('', '灯灭'); }
+  function buzz(label, pulses = 1) {
+    const hap = $('#hap');
+    if (st.drawing || st.recording) {
+      hap.classList.add('mute'); $('#hapt').textContent = st.recording ? '录音中禁振，结束后补发' : '圈画中禁振';
+      if (st.recording) st.pending = label;
+      return;
+    }
+    hap.classList.remove('mute');
+    let k = 0;
+    const pulse = () => {
+      hap.classList.add('on'); $('#hapt').textContent = label;
+      setTimeout(() => { hap.classList.remove('on'); if (++k < pulses) setTimeout(pulse, 70); else setTimeout(() => { if (!hap.classList.contains('on')) $('#hapt').textContent = '马达静止'; }, 700); }, 80);
+    };
+    pulse();
+  }
+  function setCursor(x, y) {
+    dims(); cx = clamp(x, 0, W - 1); cy = clamp(y, 0, H - 1);
+    cur.style.transform = `translate(${cx - 2}px, ${cy - 2}px)`;
+    onMove();
+  }
+
+  /* 文档变换 */
+  function viewH() { return view.clientHeight; }
+  function maxScroll() { return Math.max(0, doc.scrollHeight * st.zoom - viewH()); }
+  function pages() { return clamp(Math.ceil((doc.scrollHeight * st.zoom) / viewH() - .15), 1, 3); }
+  function applyDoc() {
+    st.scroll = clamp(st.scroll, 0, maxScroll());
+    doc.style.transform = `translate(${st.panX}px, ${st.panY - st.scroll}px) scale(${st.zoom})`;
+    const p = clamp(Math.round(st.scroll / viewH()) + 1, 1, pages());
+    pager.textContent = `第 ${p} / ${pages()} 屏 · ${Math.round(st.zoom * 100)}%`;
+  }
+
+  /* 覆盖层 */
+  function drawOv() {
+    let s = '';
+    st.sels.forEach(r => {
+      s += `<rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" rx="5" fill="var(--gold)" fill-opacity=".14" stroke="var(--gold)" stroke-width="2"/>`;
+      s += `<circle cx="${r.x}" cy="${r.y}" r="10" fill="var(--gold-fill)"/><text x="${r.x}" y="${r.y + 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1300">${r.n}</text>`;
+    });
+    if (st.drawing && st.path.length > 1) s += `<polyline points="${st.path.map(p => p.join(',')).join(' ')}" fill="none" stroke="var(--amber)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+    ov.innerHTML = s;
+  }
+  function clearLayer(sel) { $$(sel, layer).forEach(e => e.remove()); }
+  function place(el, x, y) {
+    layer.append(el);
+    const w = el.offsetWidth, h = el.offsetHeight;
+    el.style.left = clamp(x, 8, W - w - 8) + 'px';
+    el.style.top = clamp(y, 34, H - h - 8) + 'px';
+  }
+  function pinAt(x, y) { clearLayer('.pin'); const p = document.createElement('div'); p.className = 'pin'; p.style.left = x + 'px'; p.style.top = y + 'px'; layer.append(p); return p; }
+
+  /* 状态显示 */
+  function stateName() {
+    if (st.drawing) return '圈画';
+    if (st.recording) return '说话';
+    if (st.lock && st.keys.V) return '锁定目标';
+    if (st.req) { const m = {review:'核对文字', sent:'等待结果', result:'前后对比'}; if (m[st.req.stage]) return m[st.req.stage]; }
+    const mm = {ring:'圆盘', island:'灵动岛', scroll:'滚动', flip:'翻页', zoom:'缩放', pan:'平移'};
+    if (mm[st.mode]) return mm[st.mode];
+    if (now() - st.appliedAt < 2500) return '已应用';
+    if (st.sels.length) return '选区就绪';
+    return '普通鼠标';
+  }
+  const BAN = {
+    '普通鼠标':'普通鼠标 · L 左击、R 右击，没有隐藏指令',
+    '圆盘':'圆盘 · 指向扇区，L 进入，R 取消',
+    '灵动岛':'灵动岛（提案）· 左右移动挑选，L 进入，R 收起',
+    '滚动':'滚动 · 上下倾斜，按住 L 精调，R 或 S 短按退出',
+    '翻页':'翻页 · 按住 S，左右拨，松开只翻一次',
+    '缩放':'缩放 · 左右转腕，回中停止，R 退出',
+    '平移':'平移 · 按住 L 拖动画布，R 退出',
+    '圈画':'圈画 · 移动画圈，松开 S 完成',
+    '选区就绪':'选区就绪 · 按住 V 说出要求，或再圈一个',
+    '锁定目标':'已锁定目标 · 继续按住开始说话',
+    '说话':'说话中 · 松开 V 结束',
+    '核对文字':'核对文字 · 用 L 点「确认发送」，R 取消',
+    '等待结果':'已发送请求 · 等待结果',
+    '前后对比':'前后对比 · 看对比不会应用',
+    '已应用':'已应用 · 可撤销',
+  };
+  function render() {
+    const s = stateName();
+    banner.textContent = BAN[s];
+    $('#states').innerHTML = STATES.filter(x => x !== '灵动岛' || st.sOpt === 'island').map(x => `<span class="st${x === s ? ' on' : ''}">${x}</span>`).join('');
+    const stage = st.req ? st.req.stage : (now() - st.appliedAt < 2500 ? 'applied' : '');
+    const lv = {sent:1, result:2, applied:3}[stage] || 0;
+    $$('#reqs span').forEach((sp, k) => sp.classList.toggle('on', k < lv));
+    $$('.key').forEach(k => k.classList.toggle('down', !!st.keys[k.dataset.k]));
+    island.hidden = st.sOpt !== 'island';
+    island.classList.toggle('open', st.mode === 'island');
+    $$('.opt', island).forEach((o, k) => o.classList.toggle('sel', st.mode === 'island' && k === st.islSel));
+  }
+
+  /* 指针移动 */
+  function onMove() {
+    if (st.drawing) {
+      const last = st.path[st.path.length - 1];
+      if (!last || Math.hypot(cx - last[0], cy - last[1]) > 3) { st.path.push([Math.round(cx), Math.round(cy)]); drawOv(); }
+    }
+    if (st.mode === 'ring' && st.ring) {
+      const dx = cx - st.ring.x, dy = cy - st.ring.y;
+      let sel = -1;
+      if (Math.hypot(dx, dy) > 16) { const a = (Math.atan2(dy, dx) * 180 / Math.PI + 90 + 360) % 360; sel = Math.round(a / 60) % 6; }
+      if (sel !== st.ringSel) { st.ringSel = sel; paintRing(); if (sel >= 0) buzz('轻点 · 换格'); }
+    }
+    if (st.mode === 'island') {
+      const k = clamp(Math.floor(cx / (W / 3)), 0, 2);
+      if (k !== st.islSel) { st.islSel = k; buzz('轻点 · 换卡片'); render(); }
+    }
+    if (st.mode === 'pan' && st.keys.L && st.panLast) {
+      st.panX += cx - st.panLast[0]; st.panY += cy - st.panLast[1]; applyDoc();
+    }
+    st.panLast = [cx, cy];
+    if (st.mode === 'flip' && st.keys.S && st.flipX0 !== null) flipPreview();
+    $$('.sb', layer).forEach(b => b.classList.remove('hot'));
+    const h = hit('[data-act]'); if (h) h.classList.add('hot');
+  }
+  function hit(sel) {
+    const r = scr.getBoundingClientRect(), px = r.left + cx, py = r.top + cy;
+    const list = $$(sel, scr).filter(e => e.getClientRects().length);
+    const vr = view.getBoundingClientRect();
+    for (let k = list.length - 1; k >= 0; k--) {
+      const b = list[k].getBoundingClientRect();
+      if (px >= b.left && px <= b.right && py >= b.top && py <= b.bottom) {
+        if (list[k].closest('#doc') && (py < vr.top || py > vr.bottom)) continue;
+        return list[k];
+      }
+    }
+    return null;
+  }
+
+  /* 圆盘与灵动岛 */
+  function openRing() {
+    st.mode = 'ring'; st.ringSel = -1;
+    st.ring = {x:clamp(cx, 80, W - 80), y:clamp(cy, 110, H - 80)};
+    const d = document.createElement('div'); d.className = 'ring'; d.style.left = st.ring.x + 'px'; d.style.top = st.ring.y + 'px';
+    d.innerHTML = '<div class="disc"></div>' + RING.map(([n, g], k) => {
+      const a = (k * 60 - 90) * Math.PI / 180;
+      return `<div class="it" data-k="${k}" style="left:${75 + Math.cos(a) * 52}px;top:${75 + Math.sin(a) * 52}px"><span><b>${g}</b>${n}</span></div>`;
+    }).join('') + '<div class="ctr">指向扇区</div>';
+    layer.append(d);
+    log('S 短按 → 光标旁出现六格圆盘（不跟随光标漂移）');
+    buzz('轻点 · 圆盘出现');
+  }
+  function paintRing() {
+    const d = $('.ring', layer); if (!d) return;
+    $$('.it', d).forEach(it => it.classList.toggle('sel', +it.dataset.k === st.ringSel));
+    $('.ctr', d).textContent = st.ringSel >= 0 ? RING[st.ringSel][0] : '指向扇区';
+  }
+  function closeRing(why) { clearLayer('.ring'); st.ring = null; st.mode = 'normal'; if (why) log(why); }
+  function enterRing() {
+    if (st.ringSel < 0) { log('L：没有指向任何扇区'); return; }
+    const name = RING[st.ringSel][0];
+    closeRing(`L 进入「${name}」`);
+    if (name === '滚动') { st.mode = 'scroll'; showGauge(true); }
+    else if (name === '翻页') { st.mode = 'flip'; }
+    else if (name === '缩放') { st.mode = 'zoom'; showGauge(true, true); }
+    else if (name === '平移') { st.mode = 'pan'; }
+    else if (name === '标注') toast('标注：可以继续圈选、画关系箭头（本演示只做圈选）');
+    else toast('AI 操作：展开当前网站的互动动作（放不放进圆盘待拍板 T8）');
+    buzz('落地');
+  }
+  function openIsland() { st.mode = 'island'; st.islSel = clamp(Math.floor(cx / (W / 3)), 0, 2); log('S 短按 → 展开灵动岛（POC 提案）'); buzz('展开'); }
+  function closeIsland(why) { st.mode = 'normal'; if (why) log(why); }
+  function enterIsland() { const [n, d] = ISL[st.islSel]; closeIsland(`L 进入「${n}」`); toast(`进入「${n}」：${d}（POC 场景，本演示不展开）`); buzz('落地'); }
+
+  /* 滚动 / 缩放 */
+  let gEl = null, gtEl = null;
+  function showGauge(on, horiz) {
+    gEl?.remove(); gtEl?.remove(); gEl = gtEl = null;
+    if (!on) return;
+    gtEl = document.createElement('div'); gtEl.className = 'gtext'; layer.append(gtEl);
+    if (!horiz) { gEl = document.createElement('div'); gEl.className = 'gauge'; gEl.innerHTML = '<span class="trk"></span><span class="dz"></span><span class="mk"></span>'; layer.append(gEl); }
+  }
+  function velocity(a, slow) {
+    const m = Math.abs(a);
+    return m <= T.dead ? 0 : Math.sign(a) * Math.pow(clamp((m - T.dead) / (T.maxA - T.dead), 0, 1), 1.65) * T.vmax * (slow ? T.slow : 1);
+  }
+  function tick(t) {
+    const dt = Math.min(.05, (t - (st.lastT || t)) / 1000); st.lastT = t;
+    if (st.mode === 'scroll') {
+      const ang = clamp((cy - H / 2) / (H / 2) * 18, -18, 18);
+      const v = velocity(ang, st.keys.L);
+      st.scroll += v * dt * (H / 800); applyDoc();
+      if (gEl) $('.mk', gEl).style.top = `calc(${(ang + 18) / 36 * 100}% - 2px)`;
+      if (gtEl) gtEl.textContent = `${ang >= 0 ? '+' : ''}${ang.toFixed(1)}° · ${Math.round(Math.abs(v))} px/s${st.keys.L ? ' · 精调 18%' : ''}${v === 0 ? ' · 停止区' : ''}`;
+    } else if (st.mode === 'zoom') {
+      const ang = clamp((cx - W / 2) / (W / 2) * 18, -18, 18);
+      const v = velocity(ang, false) / T.vmax;
+      st.zoom = clamp(st.zoom + v * dt * 1.1, .7, 2.2); applyDoc();
+      if (gtEl) gtEl.textContent = `${ang >= 0 ? '+' : ''}${ang.toFixed(1)}° · ${Math.round(st.zoom * 100)}%${v === 0 ? ' · 回中停止' : ''}`;
+    }
+    if (st.lastState !== stateName()) { st.lastState = stateName(); render(); }
+    requestAnimationFrame(tick);
+  }
+
+  /* 翻页 */
+  function flipThreshold() { return Math.max(30, T.page * W / 900); }
+  function flipPreview() {
+    clearLayer('.flipprev');
+    const dx = cx - st.flipX0, p = clamp(Math.round(st.scroll / viewH()) + 1, 1, pages()), n = pages();
+    const d = document.createElement('div'); d.className = 'flipprev';
+    if (Math.abs(dx) < flipThreshold()) d.textContent = '没到触发距离，松开会取消';
+    else { const to = p + (dx > 0 ? 1 : -1); d.textContent = to < 1 || to > n ? `已经是${dx > 0 ? '最后' : '第'}一屏，不翻` : `${dx > 0 ? '→ 下一屏' : '← 上一屏'}：第 ${to} / ${n} 屏`; }
+    layer.append(d);
+  }
+  function flipRelease() {
+    clearLayer('.flipprev');
+    const dx = cx - st.flipX0; st.flipX0 = null;
+    if (Math.abs(dx) < flipThreshold()) { log('拨动距离不够，取消翻页'); return; }
+    const p = clamp(Math.round(st.scroll / viewH()) + 1, 1, pages()), to = p + (dx > 0 ? 1 : -1);
+    if (to < 1 || to > pages()) { log('越界，不翻'); return; }
+    doc.classList.add('smooth'); st.scroll = (to - 1) * viewH(); applyDoc();
+    setTimeout(() => doc.classList.remove('smooth'), 360);
+    log(`松开 S → 只翻一次：第 ${to} 屏（不改网址和历史）`); buzz('轻点');
+  }
+
+  /* 圈画 */
+  function startDraw() {
+    st.drawing = true; st.path = [[Math.round(cx), Math.round(cy)]];
+    clearLayer('.tb'); ledIdle(); log('S 按住 ≥180 ms → 进入圈画（琥珀灯、禁振）'); render();
+  }
+  function finishDraw() {
+    st.drawing = false;
+    const xs = st.path.map(p => p[0]), ys = st.path.map(p => p[1]);
+    const x = Math.min(...xs), y = Math.min(...ys), w = Math.max(...xs) - x, h = Math.max(...ys) - y;
+    st.path = [];
+    if (w < 14 || h < 10) { drawOv(); ledIdle(); log('圈得太小，没有建选区'); return; }
+    const n = st.sels.length + 1;
+    st.sels.push({x, y, w, h, n}); drawOv(); ledIdle();
+    log(`松开 S → 整理成矩形 ${'①②③④⑤⑥⑦⑧⑨'[n - 1] || n}`);
+    buzz('嗒嗒 · 圈画闭合', 2);
+    showToolbar();
+  }
+  function showToolbar() {
+    clearLayer('.tb');
+    const r = st.sels[st.sels.length - 1]; if (!r) return;
+    const tb = document.createElement('div'); tb.className = 'tb';
+    tb.innerHTML = '<button class="sb" type="button" tabindex="-1" data-act="say">说出要求</button><button class="sb" type="button" tabindex="-1" data-act="more">继续标注</button><button class="sb" type="button" tabindex="-1" data-act="tosend">发送给 Coding</button>';
+    place(tb, r.x, r.y + r.h + 8);
+  }
+
+  /* 语音 */
+  function targetKind() {
+    const sub = $('#tSubmit').getBoundingClientRect(), r0 = scr.getBoundingClientRect();
+    const sb = {l:sub.left - r0.left, t:sub.top - r0.top, r:sub.right - r0.left, b:sub.bottom - r0.top};
+    if (st.sels.length) {
+      return st.sels.some(s => s.x < sb.r && s.x + s.w > sb.l && s.y < sb.b && s.y + s.h > sb.t) ? 'button' : 'para';
+    }
+    const t = hit('[data-target]');
+    return t ? t.dataset.target : 'none';
+  }
+  function lockTarget() {
+    const kind = targetKind(), t = hit('[data-target]');
+    st.lock = {x:cx, y:cy, kind};
+    pinAt(cx, cy);
+    log(`V 按下 → 锁定${st.sels.length ? ` ${st.sels.length} 个选区` : (t ? t.dataset.name : '光标位置')}，之后移动不改变「这里」`);
+  }
+  function clearLock() { st.lock = null; clearLayer('.pin'); clearLayer('.bubble'); }
+  function startRecording() {
+    st.recording = true; ledIdle();
+    const p = $('.pin', layer); p?.classList.add('rec');
+    const text = SAY[st.lock.kind] || SAY.none;
+    const b = document.createElement('div'); b.className = 'card bubble'; b.innerHTML = '<h5>正在听…</h5><div class="txt"></div>';
+    place(b, st.lock.x + 16, st.lock.y + 14);
+    let k = 0; const tx = $('.txt', b);
+    clearInterval(st.typeT);
+    st.typeT = setInterval(() => { k++; tx.textContent = text.slice(0, k); if (k >= text.length) clearInterval(st.typeT); }, 60);
+    log('按住 ≥280 ms → 开始说话（青灯、禁振）'); render();
+  }
+  function stopRecording() {
+    st.recording = false; clearInterval(st.typeT); clearLayer('.bubble'); $('.pin', layer)?.classList.remove('rec');
+    ledIdle();
+    const kind = st.lock.kind, text = SAY[kind] || SAY.none;
+    st.req = {id:++st.reqId, stage:'review', kind, text};
+    clearLayer('.tb');
+    const c = document.createElement('div'); c.className = 'card rv';
+    c.innerHTML = `<h5>松开 V · 核对文字（原型里可编辑）</h5><div class="txt">「${esc(text)}」</div><div class="acts"><button class="sb go" type="button" tabindex="-1" data-act="send">确认发送</button><button class="sb" type="button" tabindex="-1" data-act="cancel">取消</button></div>`;
+    place(c, st.lock.x + 16, st.lock.y + 14);
+    log('松开 V → 显示转写，等待发送确认');
+    if (st.pending) { const p = st.pending; st.pending = null; buzz(p + '（补发）'); }
+    else buzz('轻点 · 录音结束（补发）');
+  }
+
+  /* 请求与确认 */
+  function doAct(a) {
+    const R = st.req;
+    if (a === 'say') { toast('按住 V 说出要求'); return; }
+    if (a === 'more') { toast('再按住 S 圈一个，编号会递增'); return; }
+    if (a === 'tosend') { toast('要求为空，发不出去：先按住 V 说一句'); log('发送被拦下：要求为空'); return; }
+    if (a === 'undo') { const b = $('#tSubmit'); b.classList.remove('applied'); b.style.width = ''; toast('已撤销应用'); log('撤销应用，按钮恢复原样'); return; }
+    if (!R) return;
+    if (a === 'cancel') { cancelReq('取消请求；已保存的选区保留'); return; }
+    if (a === 'send' && R.stage === 'review') {
+      R.stage = 'sent'; clearLayer('.rv'); toast('已发送请求（本地示例适配器）'); log('第一道确认 → 已发送请求');
+      const id = R.id;
+      setTimeout(() => { if (st.req && st.req.id === id && st.req.stage === 'sent') showResult(); }, 1000);
+      render(); return;
+    }
+    if ((a === 'before' || a === 'after') && R.stage === 'result') {
+      R.view = a; const c = $('.cmp', layer);
+      $$('[data-act=before],[data-act=after]', c).forEach(b => b.classList.toggle('on', b.dataset.act === a));
+      const m = $('.mini .sub', c); m.classList.toggle('applied', a === 'after'); m.style.width = a === 'after' ? '70%' : '';
+      log(`轻拨 → 看「${a === 'after' ? '修改后' : '修改前'}」（不会应用）`); buzz('轻点'); return;
+    }
+    if (a === 'apply' && R.stage === 'result') {
+      const b = $('#tSubmit'); b.classList.add('applied'); b.style.width = $('#tSave').offsetWidth + 'px';
+      st.req = null; st.sels = []; drawOv(); clearLayer('.cmp'); clearLayer('.tb'); clearLock();
+      st.appliedAt = now();
+      led('green', '绿灯 · 应用成功（待拍板 T9）'); setTimeout(ledIdle, 1200);
+      buzz('嗒—嗒啦 · 成功', 2);
+      toast('已应用到沙盒，本轮标注已清空', ['undo', '撤销']);
+      log('第二道确认 → 已确认应用：按钮变蓝、与上方对齐');
+      render(); return;
+    }
+    if (a === 'done') { st.req = null; clearLayer('.cmp'); clearLock(); log('完成：示例结果不改动页面'); render(); }
+  }
+  function showResult() {
+    const R = st.req; R.stage = 'result'; R.view = 'before';
+    const c = document.createElement('div'); c.className = 'card cmp';
+    if (R.kind === 'button') {
+      c.innerHTML = '<h5>已收到结果 · 修改预览</h5><div class="mini"><span class="b save">保存设置</span><span class="b sub">提交</span></div><div class="acts" style="margin-bottom:6px"><button class="sb on" type="button" tabindex="-1" data-act="before">修改前</button><button class="sb" type="button" tabindex="-1" data-act="after">修改后</button></div><div class="txt" style="font-size:11.5px;color:var(--win-muted)">看对比不会应用。</div><div class="acts"><button class="sb go" type="button" tabindex="-1" data-act="apply">确认应用到沙盒</button><button class="sb" type="button" tabindex="-1" data-act="cancel">取消</button></div>';
+    } else if (R.kind === 'error') {
+      c.innerHTML = '<h5>已收到结果 · 解释报错（只读示例）</h5><div class="txt">提交表单时 user 还没加载完，读取 user.email 就报错了。先判断 user 是否存在再读取。</div><div class="acts"><button class="sb go" type="button" tabindex="-1" data-act="done">知道了</button></div>';
+    } else {
+      c.innerHTML = '<h5>已收到结果 · 示例</h5><div class="txt">请求已保留。原型不假装已经改好，真实修改要等 Agent 接入（M6）。</div><div class="acts"><button class="sb go" type="button" tabindex="-1" data-act="done">完成</button></div>';
+    }
+    place(c, (st.lock ? st.lock.x : W / 2) + 16, (st.lock ? st.lock.y : H / 3) - 20);
+    log('已收到结果 → 前后对比'); render();
+  }
+  function cancelReq(why) { st.req = null; clearLayer('.rv'); clearLayer('.cmp'); clearLock(); log(why); if (st.sels.length) showToolbar(); render(); }
+
+  /* 键 */
+  function onL() {
+    if (st.mode === 'ring') { enterRing(); return; }
+    if (st.mode === 'island') { enterIsland(); return; }
+    if (st.mode === 'pan') { st.panLast = [cx, cy]; log('按住 L 抓住画布'); return; }
+    if (st.mode === 'scroll') { log('按住 L → 精调到 18%'); return; }
+    if (st.mode === 'zoom' || st.mode === 'flip') return;
+    const a = hit('[data-act]');
+    if (a) { doAct(a.dataset.act); return; }
+    const t = hit('[data-target]');
+    if (t) { t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 220); log(`普通左击：${t.dataset.name}（没有隐藏指令）`); }
+    else log('普通左击');
+  }
+  function onR() {
+    if (st.drawing) { st.drawing = false; st.path = []; drawOv(); ledIdle(); log('R：取消这次圈画'); return; }
+    if (st.mode === 'ring') { closeRing('R 取消圆盘'); return; }
+    if (st.mode === 'island') { closeIsland('R 收起灵动岛'); return; }
+    if (['scroll', 'flip', 'zoom', 'pan'].includes(st.mode)) { exitMode('R 退出，回到普通鼠标（不补发右击）'); return; }
+    if (st.req) { cancelReq('R 取消：未确认的请求作废，选区保留'); return; }
+    if (st.lock) { clearLock(); log('R 取消锁定'); return; }
+    log('普通右键（原型只记日志，不弹菜单）');
+  }
+  function exitMode(why) { st.mode = 'normal'; st.flipX0 = null; showGauge(false); clearLayer('.flipprev'); log(why); }
+  function onSDown() {
+    st.sDown = now();
+    if (st.recording) { st.sIgn = true; log('说话中，S 被忽略（首版圈画与说话互斥）'); return; }
+    st.sIgn = false;
+    if (st.mode === 'flip') { st.flipX0 = cx; flipPreview(); return; }
+    if (st.mode === 'normal' && !st.req) st.sTimer = setTimeout(() => { if (st.keys.S && st.mode === 'normal') startDraw(); }, T.side);
+  }
+  function onSUp() {
+    clearTimeout(st.sTimer);
+    if (st.sIgn) return;
+    if (st.drawing) { finishDraw(); return; }
+    if (st.mode === 'flip') { if (st.flipX0 !== null) flipRelease(); return; }
+    if (now() - st.sDown >= T.side) return;
+    if (st.mode === 'normal') {
+      if (st.req) { log('请求确认中：先确认或按 R 取消'); return; }
+      clearLayer('.tb');
+      if (st.sOpt === 'ring') openRing(); else openIsland();
+    } else if (st.mode === 'scroll') exitMode('S 短按退出滚动');
+    else if (st.mode === 'ring') closeRing('S 短按收起圆盘');
+    else if (st.mode === 'island') closeIsland('S 短按收起灵动岛');
+  }
+  function recenter() {
+    clearLock(); clearTimeout(st.lockClear);
+    log('V 双击（300 ms 内）→ 光标回中，重设中立姿态，不发请求');
+    animTo(W / 2, H / 2, 260); buzz('轻点 · 回中');
+  }
+  function onVDown() {
+    const t = now();
+    if (st.drawing) { st.vIgn = true; log('圈画中，V 被忽略（首版圈画与说话互斥）'); return; }
+    st.vIgn = false;
+    if (t - st.lastTapUp < T.dbl && st.lastShort) { st.vDouble = true; st.lastShort = false; recenter(); return; }
+    st.vDouble = false;
+    if (st.req) { st.vIgn = true; log('已有请求在确认中：先确认或按 R 取消'); return; }
+    if (st.mode === 'ring') closeRing(); if (st.mode === 'island') closeIsland();
+    clearTimeout(st.lockClear); st.vDown = t;
+    lockTarget();
+    st.vTimer = setTimeout(() => { if (st.keys.V && st.lock) startRecording(); }, T.voice);
+  }
+  function onVUp() {
+    clearTimeout(st.vTimer);
+    if (st.vIgn || st.vDouble) { st.vDouble = false; return; }
+    if (st.recording) { st.lastShort = false; stopRecording(); return; }
+    st.lastTapUp = now(); st.lastShort = true;
+    st.lockClear = setTimeout(() => { if (!st.keys.V && !st.req) { clearLock(); log('单击扳机：只锁定，不开菜单、不发请求'); render(); } }, T.dbl + 30);
+  }
+  function keyDown(k) {
+    if (st.keys[k]) return;
+    st.keys[k] = true;
+    if (k === 'L') onL(); else if (k === 'R') onR(); else if (k === 'S') onSDown(); else if (k === 'V') onVDown();
+    render();
+  }
+  function keyUp(k) {
+    if (!st.keys[k]) return;
+    st.keys[k] = false;
+    if (k === 'S') onSUp(); else if (k === 'V') onVUp(); else if (k === 'L') st.panLast = null;
+    render();
+  }
+
+  /* 退出与重置 */
+  function exitAll(why) {
+    clearTimeout(st.sTimer); clearTimeout(st.vTimer); clearInterval(st.typeT); clearTimeout(st.lockClear);
+    if (st.drawing) { st.drawing = false; st.path = []; drawOv(); }
+    st.recording = false; st.pending = null;
+    if (st.req) { st.req = null; clearLayer('.rv'); clearLayer('.cmp'); }
+    clearLock(); clearLayer('.ring'); clearLayer('.flipprev'); st.ring = null; showGauge(false);
+    st.mode = 'normal'; st.flipX0 = null;
+    Object.keys(st.keys).forEach(k => { st.keys[k] = false; });
+    ledIdle(); $('#hap').classList.remove('mute'); $('#hapt').textContent = '马达静止';
+    log(why); if (st.sels.length) showToolbar(); render();
+  }
+  function reset() {
+    stopAuto(true);
+    exitAll('重置');
+    st.sels = []; drawOv(); clearLayer('.tb'); clearLayer('.toast');
+    const b = $('#tSubmit'); b.classList.remove('applied'); b.style.width = '';
+    st.scroll = 0; st.zoom = 1; st.panX = 0; st.panY = 0; applyDoc();
+    st.appliedAt = -1e9; dims(); setCursor(W * .42, H * .55); render();
+  }
+
+  /* 光标动画与自动演示 */
+  class Stop extends Error {}
+  function animTo(x, y, dur) {
+    return new Promise(res => {
+      const x0 = cx, y0 = cy, s = now();
+      const step = () => {
+        const p = dur ? clamp((now() - s) / dur, 0, 1) : 1, e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+        setCursor(x0 + (x - x0) * e, y0 + (y - y0) * e);
+        if (p < 1) requestAnimationFrame(step); else res();
+      };
+      step();
+    });
+  }
+  const chk = () => { if (!st.auto) throw new Stop(); };
+  const wait = ms => new Promise(r => setTimeout(r, ms)).then(chk);
+  const moveTo = (x, y, d) => animTo(x, y, d).then(chk);
+  async function tap(k, ms = 90) { keyDown(k); await wait(ms); keyUp(k); }
+  async function clickAct(sel) { const b = $(sel, layer); if (!b) throw new Stop(); const r = rel(b); await moveTo(r.x, r.y, 550); await wait(160); await tap('L', 90); }
+  async function demo() {
+    if (st.auto) { stopAuto(); return; }
+    reset(); st.sOpt = 'ring'; $('#sopt-ring').checked = true;
+    st.auto = true; $('#demoBtn').textContent = '停止演示';
+    root.scrollIntoView({block:'center', behavior:reduce ? 'auto' : 'smooth'});
+    try {
+      await wait(500);
+      toast('演示：圈住「提交」，说一句，经过两道确认');
+      const s = rel($('#tSubmit'));
+      const rx = s.w / 2 + 22, ry = s.h / 2 + 14;
+      await moveTo(s.x - rx, s.y, 700);
+      keyDown('S'); await wait(240);
+      const t1 = now(), dur = 1200;
+      while (now() - t1 < dur) {
+        const p = (now() - t1) / dur, a = Math.PI + p * Math.PI * 2.08;
+        setCursor(s.x + Math.cos(a) * rx, s.y + Math.sin(a) * ry);
+        await wait(16);
+      }
+      keyUp('S'); await wait(700);
+      await moveTo(s.x + 4, s.y + 2, 400);
+      keyDown('V'); await wait(3100); keyUp('V'); await wait(900);
+      await clickAct('[data-act=send]'); await wait(1500);
+      await clickAct('[data-act=after]'); await wait(900);
+      await clickAct('[data-act=apply]'); await wait(1800);
+      toast('演示：S 短按打开圆盘，进入倾斜滚动');
+      await moveTo(W * .42, H * .5, 500); await tap('S', 90); await wait(600);
+      const it = $('.ring .it[data-k="0"]', layer); const ir = rel(it);
+      await moveTo(ir.x, ir.y, 500); await wait(250); await tap('L', 80); await wait(300);
+      await moveTo(W * .42, H * .82, 700); await wait(1500);
+      await moveTo(W * .42, H * .5, 500); await wait(600);
+      await tap('R', 80); await wait(500);
+      toast('演示：V 双击，光标回中');
+      await moveTo(W * .15, H * .3, 500); await wait(300);
+      await tap('V', 70); await wait(120); await tap('V', 70); await wait(900);
+      toast('演示结束，换你试试：点一下屏幕后用键盘或右侧按键');
+    } catch (e) { if (!(e instanceof Stop)) throw e; }
+    st.auto = false; $('#demoBtn').textContent = '演示一遍';
+  }
+  function stopAuto(silent) {
+    if (!st.auto) return;
+    st.auto = false; $('#demoBtn').textContent = '演示一遍';
+    Object.keys(st.keys).forEach(k => { if (st.keys[k]) keyUp(k); });
+    if (!silent) log('已停止演示');
+  }
+
+  /* 事件绑定 */
+  scr.addEventListener('pointermove', e => { if (st.auto) return; const r = scr.getBoundingClientRect(); setCursor(e.clientX - r.left, e.clientY - r.top); });
+  scr.addEventListener('pointerdown', e => {
+    root.focus({preventScroll:true});
+    if (st.auto) stopAuto();
+    const r = scr.getBoundingClientRect(); setCursor(e.clientX - r.left, e.clientY - r.top);
+    if (e.button === 0) keyDown('L'); else if (e.button === 2) keyDown('R');
+    try { scr.setPointerCapture(e.pointerId); } catch (_) {}
+    e.preventDefault();
+  });
+  scr.addEventListener('pointerup', e => { if (e.button === 0) keyUp('L'); else if (e.button === 2) keyUp('R'); });
+  scr.addEventListener('pointercancel', () => { keyUp('L'); keyUp('R'); });
+  scr.addEventListener('contextmenu', e => e.preventDefault());
+  $$('.key').forEach(btn => {
+    const k = btn.dataset.k;
+    btn.addEventListener('pointerdown', e => { if (st.auto) stopAuto(); e.preventDefault(); try { btn.setPointerCapture(e.pointerId); } catch (_) {} keyDown(k); });
+    const up = () => keyUp(k);
+    btn.addEventListener('pointerup', up); btn.addEventListener('pointercancel', up);
+    btn.addEventListener('click', e => { if (e.detail === 0) { keyDown(k); setTimeout(() => keyUp(k), 90); } });
+    btn.addEventListener('contextmenu', e => e.preventDefault());
+  });
+  const KMAP = {'1':'L', 'F1':'L', '2':'R', 'F2':'R', 'Escape':'R', 'd':'S', 'D':'S', 'F4':'S', ' ':'V', 'F3':'V'};
+  root.addEventListener('keydown', e => {
+    if (e.target.closest('input,button:not(.key)') && e.key !== ' ' && !KMAP[e.key]) return;
+    if (e.target.matches('input')) return;
+    const k = KMAP[e.key];
+    if (k) { e.preventDefault(); if (e.repeat) return; if (st.auto) stopAuto(); keyDown(k); return; }
+    const step = e.shiftKey ? 36 : 12;
+    const mv = {ArrowLeft:[-step, 0], ArrowRight:[step, 0], ArrowUp:[0, -step], ArrowDown:[0, step]}[e.key];
+    if (mv) { e.preventDefault(); if (st.auto) stopAuto(); setCursor(cx + mv[0], cy + mv[1]); }
+  });
+  root.addEventListener('keyup', e => { const k = KMAP[e.key]; if (k) { e.preventDefault(); keyUp(k); } });
+  root.addEventListener('focusin', () => { root.classList.add('kb'); $('#kbflag').textContent = '键盘已接管'; });
+  root.addEventListener('focusout', e => { if (!root.contains(e.relatedTarget)) { root.classList.remove('kb'); $('#kbflag').textContent = '点一下屏幕，启用键盘'; } });
+  const busy = () => st.mode !== 'normal' || st.req || st.drawing || st.recording || Object.values(st.keys).some(Boolean);
+  window.addEventListener('blur', () => { if (!st.auto && busy()) exitAll('页面失焦：停止动作、释放按键、回到普通鼠标'); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden && busy()) { stopAuto(true); exitAll('切到后台：停止动作、释放按键'); } });
+  $('#demoBtn').addEventListener('click', demo);
+  $('#resetBtn').addEventListener('click', reset);
+  $('#dcBtn').addEventListener('click', () => {
+    stopAuto(true); exitAll('手柄断连：释放所有按键，回到普通鼠标');
+    toast('重连中…'); setTimeout(() => { log('已重连：会话序号 +1，之前的动作不重放'); toast('已重连，之前的动作不重放'); }, 900);
+  });
+  $('#clrBtn').addEventListener('click', () => { st.sels = []; drawOv(); clearLayer('.tb'); log('清空标注（页面辅助按钮，不是手柄动作）'); render(); });
+  $$('input[name=sopt]').forEach(r => r.addEventListener('change', () => {
+    if (!r.checked) return;
+    if (st.mode === 'ring') closeRing(); if (st.mode === 'island') closeIsland();
+    st.sOpt = r.value; log(`S 短按改为：${r.value === 'ring' ? '六格圆盘（V0.3 现行）' : '展开灵动岛（POC 提案）'}`); render();
+  }));
+  window.addEventListener('resize', () => { dims(); setCursor(cx, cy); applyDoc(); });
+  document.addEventListener('click', e => {
+    if (e.target.id === 't1sim') {
+      const isl = st.sOpt !== 'island';
+      $(isl ? '#sopt-island' : '#sopt-ring').checked = true;
+      $(isl ? '#sopt-island' : '#sopt-ring').dispatchEvent(new Event('change'));
+      $('#simsec').scrollIntoView({behavior:reduce ? 'auto' : 'smooth'});
+      toast(isl ? '已切到「展开灵动岛」：短按 S 试试' : '已切回「六格圆盘」');
+    }
+  });
+
+  dims(); setCursor(W * .42, H * .55); applyDoc(); render();
+  log('就绪：普通鼠标状态。点一下屏幕后可用键盘');
+  requestAnimationFrame(tick);
+  return {reset};
+})();
+})();
+</script>
