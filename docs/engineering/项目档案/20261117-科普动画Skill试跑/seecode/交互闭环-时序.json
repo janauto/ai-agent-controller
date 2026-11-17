@@ -1,0 +1,41 @@
+{
+  "type": "sequence",
+  "lang": "zh-CN",
+  "eyebrow": "交互设计 V0.3",
+  "title": "按住说话，松开核对，确认才改",
+  "subtitle": "AI Agent 控制器 · 圈选 + 语音闭环",
+  "caption": "原型与局部实测，非整机验收。依据：V0.3 交互定义、E24 音频固件记录（2026-11-06）",
+  "numbered": true,
+  "motion": "trace",
+  "participants": [
+    {"id": "u", "label": "用户", "kind": "external", "icon": "person"},
+    {"id": "dev", "label": "AI 控制器", "sub": "ESP32-S3 · E24", "focal": true},
+    {"id": "mac", "label": "Mac 主机", "sub": "HID · UAC · 圈选界面"},
+    {"id": "ai", "label": "编程助手", "sub": "编辑器适配器", "kind": "external"}
+  ],
+  "messages": [
+    ["u", "dev", "长按 S 圈选"],
+    ["dev", "mac", "S 键事件"],
+    ["mac", "mac", "生成选区"],
+    ["u", "dev", "按住 V"],
+    ["dev", "mac", "V 按下", "primary"],
+    ["mac", "mac", "锁定目标"],
+    ["dev", "mac", "麦克风音频", "async"],
+    ["u", "dev", "松开 V"],
+    ["dev", "mac", "关闸停录"],
+    ["mac", "u", "转写待核对", "reply"],
+    ["u", "mac", "确认发送"],
+    ["mac", "ai", "截图+选区+语音", "primary"],
+    ["ai", "mac", "修改预览", "reply"],
+    ["u", "mac", "确认应用"],
+    ["mac", "u", "结果，可撤销", "reply"]
+  ],
+  "fragments": [
+    {"kind": "loop", "label": "按住 V 期间", "from": 6, "to": 6}
+  ],
+  "notes": [
+    {"at": 6, "over": ["dev", "mac"], "text": "实测：UAC 麦克风枚举、I²S 收音。按 V 开闸录音未实测"},
+    {"at": 11, "over": ["mac", "ai"], "text": "原型：本地示例适配器，未接真实 AI"}
+  ],
+  "legend": {"entries": {"primary": {"label": "主路径"}, "reply": {"label": "返回"}, "async": {"label": "音频流"}}}
+}

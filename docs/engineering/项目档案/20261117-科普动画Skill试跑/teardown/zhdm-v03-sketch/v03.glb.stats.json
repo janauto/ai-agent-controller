@@ -1,0 +1,114 @@
+{
+ "source": "/Users/linxiansheng/Library/Mobile Documents/com~apple~CloudDocs/键盘/hardware/validation/ai-engineering/20261029-pack-v03-printable/print",
+ "bytes": 687324,
+ "parts": {
+  "front": {
+   "file": "FRONT_SHELL.stl",
+   "sha256": "6f68c399d0e95d2a5c2b9aaa41138b27d313fabf355b46cc718f9f9c82c1dd8d",
+   "verts": 7684,
+   "tris": 15460
+  },
+  "rear": {
+   "file": "REAR_SHELL.stl",
+   "sha256": "875ab35a8e5072a12d84f0aa3c58291c6f3d6e6e8a478f0fd15165e1a8a93f66",
+   "verts": 8017,
+   "tris": 16142
+  },
+  "capL": {
+   "file": "KEY_LEFT_LINK.stl",
+   "sha256": "11ef70b9fe73e349cd6548c6a5961d55683c84f24b1955bfe4ac0f3c9c491573",
+   "verts": 500,
+   "tris": 996
+  },
+  "capR": {
+   "file": "KEY_RIGHT_LINK.stl",
+   "sha256": "f7e733998f7d6cd0bbbc87dd9ebdf8cfbe9c22cffb66de298b3c60924f08c90a",
+   "verts": 484,
+   "tris": 964
+  },
+  "capV": {
+   "file": "KEY_V_CAP.stl",
+   "sha256": "f9a8416491086672af4cdf722a86d2a610099a4f7f3ce07e6b04c13ff1ece9ba",
+   "verts": 1033,
+   "tris": 2066
+  },
+  "capS": {
+   "file": "KEY_S_CAP.stl",
+   "sha256": "8d2ab8764d078240670d19c963db3182bd13cc82412895f41089897bfc4d126b",
+   "verts": 16,
+   "tris": 28
+  },
+  "pcb": {
+   "file": "MAIN_PCB.stl",
+   "sha256": "7c3da2e76c19382fca5561bb0dab04f5a17f78cd9c4cecf377834a26e94a10ee",
+   "verts": 420,
+   "tris": 852
+  },
+  "keyL": {
+   "file": "KEY_L.stl",
+   "sha256": "34d78ceceafc4fdef74b725d18bfd3a156fb14fa971ea604bf9ec764912af3b8",
+   "verts": 8,
+   "tris": 12
+  },
+  "keyR": {
+   "file": "KEY_R.stl",
+   "sha256": "be3859dc73d3522b259ed586085495ae2df2b5e317fe1e74bbffca8d9c00fe1d",
+   "verts": 8,
+   "tris": 12
+  },
+  "keyV": {
+   "file": "KEY_V.stl",
+   "sha256": "081f54e5fbc642352627fcd7f09c3ee4ed24e1c6edf674b795172c1acc451a64",
+   "verts": 8,
+   "tris": 12
+  },
+  "keyS": {
+   "file": "KEY_S.stl",
+   "sha256": "1fe2e474565ccc0e80c994d6d99d75b91ad3feab70b52ffec7373b58e93b2b1a",
+   "verts": 8,
+   "tris": 12
+  },
+  "batTray": {
+   "file": "BAT_TRAY.stl",
+   "sha256": "df54653cbeeb37646d4d4cdb46d08ffc52f989d8b3795b38e5e1c3d7a6f2b364",
+   "verts": 56,
+   "tris": 112
+  },
+  "bat": {
+   "file": "DUMMY_BAT.stl",
+   "sha256": "2a65ab18093601bd07fa28165d5374e36948aeec21c9d511a93fcc50d3f82242",
+   "verts": 8,
+   "tris": 12
+  },
+  "spk": {
+   "file": "DUMMY_SPK.stl",
+   "sha256": "1e15b11da7f28a9d7a84ad02993b55f6ab8941a096207f2f71347b0549a96cbc",
+   "verts": 8,
+   "tris": 12
+  },
+  "motor": {
+   "file": "DUMMY_MOTOR.stl",
+   "sha256": "a52cce5ee9f02962f8c2860790972a6c8f26264366fe8010b2fb93fddff20154",
+   "verts": 8,
+   "tris": 12
+  },
+  "micLow": {
+   "file": "MIC_DUCT_LOWER.stl",
+   "sha256": "44ed6d161451863fd050d31b0ca8b3ecbe4c3387f043e3729e5da14e2adf7f40",
+   "verts": 112,
+   "tris": 220
+  },
+  "micUp": {
+   "file": "MIC_DUCT_UPPER.stl",
+   "sha256": "d6f6d093514bb76a3caeb1aea6f45721976447a06baf2707e2ce6d9eb9d67687",
+   "verts": 183,
+   "tris": 366
+  },
+  "pivot": {
+   "file": "VOICE_PIVOT_PIN.stl",
+   "sha256": "8fa02887e1aa426e51e603484f87c607ee61af3e7649934ec8520beaedc4fbd9",
+   "verts": 204,
+   "tris": 404
+  }
+ }
+}

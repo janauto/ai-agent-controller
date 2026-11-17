@@ -1,0 +1,21 @@
+{
+  "type": "flowchart",
+  "lang": "zh-CN",
+  "eyebrow": "",
+  "title": "圈一下，说一句，AI 就改",
+  "subtitle": "你点确认之前，什么都不会改",
+  "caption": "交互设想 · 网页原型演示",
+  "motion": "trace",
+  "legend": false,
+  "nodes": [
+    {"id": "a", "label": "圈出要改的地方", "sub": "像用笔圈重点", "shape": "terminal", "row": 0, "col": 0},
+    {"id": "b", "label": "按住说一句", "sub": "比如：改成蓝色", "row": 1, "col": 0},
+    {"id": "c", "label": "AI 先给你看效果", "sub": "不满意就重来", "row": 2, "col": 0},
+    {"id": "d", "label": "点确认，才真的改", "sub": "改错了还能撤销", "shape": "terminal", "focal": true, "row": 3, "col": 0}
+  ],
+  "edges": [
+    ["a", "b", "", "primary"],
+    ["b", "c", "", "primary"],
+    ["c", "d", "", "primary"]
+  ]
+}
