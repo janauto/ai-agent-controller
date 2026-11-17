@@ -233,7 +233,7 @@ if want('03'):
     p5, _ = render([(k, (0, 0, 0)) for k in ['ZHDM_E1A_001_前壳'] + FRONTSEAT + INNERS] + [(k, bz * 26) for k in LIDG + PCBG], orbit(tgb + bz * 13, 100, 8, 420), tgb + bz * 13, 4.4, W3, H3)
     p6, _ = render([(k, (0, 0, 0)) for k in ALL_MADE], orbit(TGT + [0, 0, -40], 200, -38, 400), TGT + [0, 0, -40], sc, W3, H3)
     sheet('E1-A MD R1 · 装配顺序', '先装前壳一侧、再装后盖一侧，接好线后整组沿板法线推入；拆开顺序相反（卸底锁，后盖下端往后拉，卡扣退出）。',
-          [(p1, '① 键帽 L/R 从壳内放进开口\n   （翻边挡住，掉不出去）'), (p2, '② 开关先焊好线、卡进前键座 φ1.25 孔；\n   键座用 M2×5 ×2 锁上'),
+          [(p1, '① 键帽 L/R 从壳内放进开口\n   （翻边挡住，掉不出去）'), (p2, '② 开关卡进前键座 φ1.25 孔，键座用 M2×5 ×2 锁上；\n   试按合格后再剪脚、在板背焊线（见 07 图）'),
            (p3, '③ 扬声器 + 泡棉、电池 + 泡棉（粘牢，\n   不压 SW5）、麦克风硅胶套'), (p4, '④ 后盖：V/S 键帽、后键座（开关卡入）、\n   马达贴内壁定位环'),
            (p5, '⑤ PCB 用 M2×6 ×3 锁到后盖柱；焊线 L/R→J5/J6、\n   V/S→J7/J8、电池→J2，插扬声器 J3、马达 J4'), (p6, '⑥ 整组沿板法线推入，上端两侧卡扣到位，\n   底面 M2×6 锁紧')],
           3, DR / '03-装配顺序.png', FOOT)
@@ -326,7 +326,7 @@ if want('05'):
                 x, _ = mp(o + n * s_val)
                 d.line([(x, 0), (x, im.height)], fill=col_, width=1)
             panels.append((im, cap_txt))
-        legend = Image.new('RGB', (520, panels[0][0].height), (250, 250, 248)); dl = ImageDraw.Draw(legend)
+        legend = Image.new('RGB', (panels[0][0].width, panels[0][0].height), (250, 250, 248)); dl = ImageDraw.Draw(legend)
         rows = [('外表面（键帽面与壳面齐平）', 0.0), ('壳内壁 = 键帽翻边前面', st['S_CAP_IN']), ('翻边背面', st['S_FL']), ('压柱端', st['S_PL']),
                 (f"按杆顶（空程 {P['gap']}）", st['S_STEM']), (f"止挡柱端（按下 {st['STOP']} 落到键座）", st['S_POST']),
                 ('开关安装面 = 键座板前面', st['S_MF']), (f"键座板背面（板厚 {P['plate_t']}）", st['S_PB']),
@@ -339,13 +339,193 @@ if want('05'):
                    f"开关 SKHLAJA010：本体 6×3.5×3.5，按杆 3×1.5 高 0.8，",
                    f"  安装面上总高 4.3±0.2，行程 0.25，2.55 N；卡脚孔距 6.5",
                    '按下 0.05 碰按杆，0.30 开关走完行程、止挡柱落座，',
-                   '开关不当止挡。', '首件：量每颗开关总高，矮的在开关下垫片，',
-                   '高的修短压柱，使空程回到 0.05±0.03。']:
+                   '开关不当止挡。', '首件：装好后用万用表试按，不按不响、按到底前咔一声导通；',
+                   '开关矮的在开关下垫片，高的修短压柱（步骤见 07 图）。']:
             dl.text((20, y), t_, font=font(19), fill=(90, 90, 90)); y += 30
         panels.append((legend, ''))
         sheet(f'E1-A MD R1 · {"前键 L/R" if key == "R" else "后键 V/S"}机构（{key} 键，按 SKHLAJA010 实际尺寸）',
               '三刀剖面放大 55 px/mm：灰=壳，浅灰/深灰=键帽，白=开关，橙=键座板，银=螺钉，绿=PCB。',
               panels, 4, DR / fname, FOOT)
     print('05/06', round(time.time() - t0, 1), flush=True)
+
+
+# ================================================================== 07 键模块装配（单个键模块沿自身法线展开 + 工作原理示意）
+def frame_of(k):
+    """build_meta 里的帧保留 5 位小数，重新正交化后再用。"""
+    f_ = fr[k]; o = np.asarray(f_['o'], float); n = np.asarray(f_['n'], float); n /= np.linalg.norm(n)
+    u = np.asarray(f_['u'], float); u -= (u @ n) * n; u /= np.linalg.norm(u)
+    return Frame(o, u, np.cross(n, u), n)
+
+
+def arrow(d, a, b, col=(200, 60, 40), w=3):
+    d.line([a, b], fill=col, width=w)
+    ang = math.atan2(b[1] - a[1], b[0] - a[0])
+    for s_ in (-1, 1):
+        d.line([b, (b[0] - 16 * math.cos(ang + s_ * 0.45), b[1] - 16 * math.sin(ang + s_ * 0.45))], fill=col, width=w)
+
+
+def module_panel(key0, key1, shell, cap_names, sw_names, seat, screws, uv, eye_dir, labels, W7=1150, H7=1050, sc=17.0):
+    """key0/key1：同一块键座上的两个键；uv=(u0,u1,w0,w1) 壳局部范围（key0 帧）；eye_dir 用 (u,w,n) 分量表示。"""
+    f0, f1 = frame_of(key0), frame_of(key1)
+    u0, u1, w0, w1 = uv
+    S[shell + '局部'] = S[shell].common(box_local(f0, u0, u1, w0, w1, -6.6, 1.0))
+    COL[shell + '局部'] = (150, 154, 160)              # 局部壳统一用浅灰，和深色键帽拉开对比
+    EX = dict(cap=-8.0, sw=-17.0, seat=-28.0, scr=-39.0)
+    items = [(shell + '局部', (0, 0, 0))] + [(c, f0.n * EX['cap']) for c in cap_names] + [(s_, f0.n * EX['sw']) for s_ in sw_names]
+    items += [(seat, f0.n * EX['seat'])] + [(s_, f0.n * EX['scr']) for s_ in screws]
+    wm = float((f1.o - f0.o) @ f0.w) / 2
+    tgt = f0.p(0, wm, -18.0)
+    e = eye_dir[0] * f0.u + eye_dir[1] * f0.w + eye_dir[2] * f0.n; e /= np.linalg.norm(e)
+    im, cam = render(items, tgt + e * 400, tgt, sc, W7, H7)
+    d = ImageDraw.Draw(im)
+    # 装配方向：沿键面法线，从壳内往外
+    for k_ in (f0, f1):
+        a = proj(cam, k_.p(0, 0, EX['scr'] - 6)); b = proj(cam, k_.p(0, 0, -1.0))
+        for i in range(0, 40):
+            if i % 2 == 0:
+                d.line([(a[0] + (b[0] - a[0]) * i / 40, a[1] + (b[1] - a[1]) * i / 40),
+                        (a[0] + (b[0] - a[0]) * (i + 1) / 40, a[1] + (b[1] - a[1]) * (i + 1) / 40)], fill=(200, 60, 40), width=2)
+    for p_, txt, dxy in labels(f0, f1, EX):
+        label(d, cam, p_, txt, dxy, fs=21)
+    return im
+
+
+def state_panel(W7=1150, H7=1050):
+    """工作原理示意（不按 / 碰按杆 / 按到底）：竖直方向的间隙放大画，数字是真实值。"""
+    im = Image.new('RGB', (W7, H7), (250, 250, 248)); d = ImageDraw.Draw(im)
+    sc = 22.0                     # px/mm（示意）
+    G, ST = 0.5, 1.3              # 画出来的空程、止挡间隙（真实 0.05 / 0.30，放大画）
+    cols = dict(wall=(150, 154, 160), cap=(205, 208, 214), sw=(238, 238, 230), stem=(110, 110, 116), seat=(232, 140, 50), lead=(175, 180, 188))
+
+    def rect(x0, y0, x1, y1, c, ox, oy):
+        d.rectangle([ox + x0 * sc, oy - y1 * sc, ox + x1 * sc, oy - y0 * sc], fill=c, outline=(30, 30, 30), width=2)
+
+    def draw(ox, oy, press):
+        # 坐标：x 横向（mm），y 沿键面外法线（mm，向上为外），外表面 y=0
+        st_ = max(0.0, press - G)                                  # 按杆被压下的量
+        rect(-6.2, -1.8, -5.15, 0, cols['wall'], ox, oy); rect(5.15, -1.8, 6.2, 0, cols['wall'], ox, oy)   # 壳壁（开口 10.3）
+        y_ = -press
+        rect(-5.0, y_ - 1.8, 5.0, y_, cols['cap'], ox, oy)              # 键帽本体
+        rect(-6.0, y_ - 2.6, 6.0, y_ - 1.8, cols['cap'], ox, oy)        # 翻边
+        rect(-1.2, y_ - 3.0, 1.2, y_ - 2.6, cols['cap'], ox, oy)        # 压柱
+        mf = -3.0 - G - 4.3                                            # 键座板前面（示意）
+        for sx in (-4.3, 4.3):
+            rect(sx - 0.5, mf + ST + y_, sx + 0.5, y_ - 2.6, cols['cap'], ox, oy)   # 止挡柱
+        rect(-3.0, mf, 3.0, mf + 2.9, cols['sw'], ox, oy)              # 开关本体（示意：按杆画长一些）
+        rect(-1.5, mf + 2.9, 1.5, mf + 4.3 - st_, cols['stem'], ox, oy)  # 按杆
+        rect(-5.8, mf - 1.6, 5.8, mf, cols['seat'], ox, oy)            # 键座板
+        for sx in (-3.25, 3.25):
+            rect(sx - 0.25, mf - 2.4, sx + 0.25, mf + 0.6, cols['lead'], ox, oy)   # 卡脚
+        return mf, y_
+
+    states = [(0.0, '① 不按'), (G, '② 按下 0.05'), (ST, '③ 按下 0.30（到底）')]
+    for i, (pr, t_) in enumerate(states):
+        ox = 170 + i * 385; oy = 150
+        mf, y_ = draw(ox, oy, pr)
+        d.text((ox - 150, 60), t_, font=font(26, True), fill=(30, 30, 30))
+        if i == 0:
+            yy = oy - (-3.0 - 0.0) * sc
+            d.line([(ox + 1.6 * sc, yy), (ox + 6.4 * sc, yy)], fill=(200, 60, 40), width=1)
+            d.text((ox + 6.6 * sc, yy - 26), '空 0.05', font=font(19), fill=(200, 60, 40))
+            yy2 = oy - (mf + ST) * sc
+            d.line([(ox + 4.9 * sc, yy2), (ox + 6.4 * sc, yy2)], fill=(40, 90, 200), width=1)
+            d.text((ox + 6.6 * sc, yy2 - 6), '空 0.30', font=font(19), fill=(40, 90, 200))
+        if i == 2:
+            d.text((ox - 14, oy - (mf + 1.8) * sc - 16), '咔', font=font(26, True), fill=(200, 60, 40))
+    for i, (pr, t_) in enumerate(states):
+        if pr > 0:
+            ox = 170 + i * 385
+            arrow(d, (ox, 100), (ox, 146 + pr * sc), col=(60, 60, 60), w=3)
+    y = 470
+    lines = [
+        ('键帽和开关之间没有任何连接：', True),
+        ('  键帽只是「浮」在壳的开口里，靠开关按杆把它托住。', False),
+        ('① 不按：键帽翻边贴在壳内壁上（翻边比开口大一圈，掉不出去）；', False),
+        ('   压柱悬在按杆上方 0.05，不接触；四根止挡柱离键座板 0.30。', False),
+        ('② 按下 0.05：压柱碰到按杆，开始推开关。', False),
+        ('③ 按下 0.30：开关走完 0.25 行程「咔」一声导通，', False),
+        ('   止挡柱同时顶到键座板——再用力也由键座和壳扛，压不坏开关。', False),
+        ('松手：开关自带的弹簧（2.55 N）把按杆和键帽一起推回 ①。', False),
+        ('', False),
+        ('开关自己高 4.3±0.2，误差比 0.05 的空隙还大，', True),
+        ('所以每颗键装好后都要试按一次、按需垫片或修压柱（见右图）。', True),
+    ]
+    for t_, b_ in lines:
+        d.text((40, y), t_, font=font(22, b_), fill=(30, 30, 30) if b_ else (60, 60, 60)); y += 40
+    d.text((40, H7 - 46), '示意图：竖直方向的空隙放大画，标注是真实尺寸（mm）。前键 L/R 与后键 V/S 同一套叠层。', font=font(18), fill=(120, 120, 120))
+    return im
+
+
+def check_panel(W7=1150, H7=1050):
+    im = Image.new('RGB', (W7, H7), (250, 250, 248)); d = ImageDraw.Draw(im)
+    y = 40
+    blocks = [
+        ('每颗键怎么确认能用（白模首件）', 28, True, (30, 30, 30)),
+        ('1  装之前：卡尺量开关高 H（安装面到按杆顶，标准 4.3）', 23, True, (30, 30, 30)),
+        ('   H < 4.22：开关底下垫 0.05–0.1 聚酰亚胺胶片（剪成 5.5×3.5，放在两只卡脚之间）', 20, False, (60, 60, 60)),
+        ('   H > 4.38：用小锉把键帽压柱修短（H 减 4.30），压柱原长 0.4', 20, False, (60, 60, 60)),
+        ('2  开关卡进键座 φ1.25 孔 → 键帽放进开口 → 键座用 M2×5 锁上', 23, True, (30, 30, 30)),
+        ('   这一步先不剪脚、不焊线', 20, False, (60, 60, 60)),
+        ('3  万用表打到通断档，表笔夹住开关两只卡脚，逐键试按：', 23, True, (30, 30, 30)),
+        ('   不按就响                → 压柱再修 0.05', 20, False, (60, 60, 60)),
+        ('   按到底不响、没有「咔」   → 开关底下再垫 0.05', 20, False, (60, 60, 60)),
+        ('   垫了以后又变成不按就响   → 撤掉这层垫片，改为把键帽倒扣在砂纸上', 20, False, (60, 60, 60)),
+        ('                              磨止挡柱 0.05（四根一起磨平）', 20, False, (60, 60, 60)),
+        ('   不按不响、按下「咔」就响、松手不响 → 合格', 20, True, (30, 120, 60)),
+        ('4  合格后拆下键座，卡脚剪到板背露 0.8，在板背焊 AWG30 线', 23, True, (30, 30, 30)),
+        ('   烙铁一次 ≤2 秒，焊时按住开关；线贴着板背、从键座侧边引出', 20, False, (60, 60, 60)),
+        ('   （线先焊再卡入做不到：焊点过不了 φ1.25 孔，也就没法再垫片）', 20, False, (60, 60, 60)),
+        ('5  装回再试按一次，再把线焊到主板 B 面焊盘：', 23, True, (30, 30, 30)),
+        ('   L→J5  R→J6  V→J7  S→J8；1 脚信号、2 脚地，开关两脚不分正负', 20, False, (60, 60, 60)),
+        ('   J5/J6 正好在前键座背后，离键座板 2.7–3.5；键座 L 端外侧离板只有 0.6，', 20, False, (60, 60, 60)),
+        ('   线从焊盘出来往 R 键（下端）方向走，从键座下端绕出，不压在 L 端背后', 20, False, (60, 60, 60)),
+        ('   V/S 的线从板的两条长边绕到 B 面（板边离壳壁 1.6–2.5）', 20, False, (60, 60, 60)),
+    ]
+    for t_, fs, b_, c_ in blocks:
+        d.text((40, y), t_, font=font(fs, b_), fill=c_); y += fs + (26 if b_ and fs > 22 else 18)
+    d.text((40, H7 - 46), '记录填到 首件检查记录.csv 第 11–17 行；以上判断针对白模，量产要靠模具精度，不靠逐颗修。', font=font(18), fill=(120, 120, 120))
+    return im
+
+
+if want('07'):
+    st = meta['stack']
+
+    def lab_front(f0, f1, EX):           # f0 = R（下），f1 = L（上）
+        return [
+            (f1.p(-5.15, 4.0, -0.9), '壳上开口（键帽面和壳面齐平）', (-60, -150)),
+            (f1.p(-6.0, -3.0, st['S_FL'] + 0.4) + f0.n * EX['cap'], '翻边：比开口大一圈，从里面挡住', (-170, -60)),
+            (f0.p(0, 0, st['S_PL']) + f0.n * EX['cap'], '压柱：按下时压开关按杆', (-240, 40)),
+            (f0.p(4.3, -2.9, st['S_POST']) + f0.n * EX['cap'], '止挡柱 ×4：到底时顶在键座板上', (-120, 230)),
+            (f1.p(0, 0, st['S_STEM']) + f0.n * EX['sw'], '开关按杆（自带弹簧，松手自己弹回）', (60, -170)),
+            (f0.p(3.25, 0, st['S_PB'] - 0.8) + f0.n * EX['sw'], '卡脚 ×2', (140, 110)),
+            (f1.p(3.25, 0, st['S_MF']) + f0.n * EX['seat'], 'φ1.25 孔：卡脚插进来卡住', (110, -60)),
+            (f0.p(0, -8.6, -5.95) + f0.n * EX['seat'], '螺钉耳', (-150, 90)),
+            (f0.p(0, -8.6, -5.95), '壳上螺钉柱', (-200, -10)),
+            (f0.p(0, -8.6, -7.45) + f0.n * EX['scr'], 'M2×5 ×2', (40, 90)),
+        ]
+
+    def lab_back(f0, f1, EX):            # f0 = S（下），f1 = V（上）
+        return [
+            (f1.p(6.15, 3.0, -0.9), '后盖开口', (80, -150)),
+            (f1.p(0, 5.5, st['S_FL'] + 0.4) + f0.n * EX['cap'], '翻边（键帽外圈）', (40, -110)),
+            (f0.p(0, 0, st['S_PL']) + f0.n * EX['cap'], '压柱', (-180, 60)),
+            (f0.p(2.9, -4.3, st['S_POST']) + f0.n * EX['cap'], '止挡柱 ×4', (-160, 140)),
+            (f1.p(0, 0, st['S_STEM']) + f0.n * EX['sw'], '开关竖放（卡脚上下排）', (90, -150)),
+            (f1.p(0, 3.25, st['S_MF']) + f0.n * EX['seat'], 'φ1.25 孔', (140, -40)),
+            (f0.p(7.0, 9.09, -7.45) + f0.n * EX['scr'], 'M2×5 ×2（两键之间左右各一）', (-30, 200)),
+        ]
+
+    pF = module_panel('R', 'L', 'ZHDM_E1A_001_前壳', ['ZHDM_E1A_010_键帽L', 'ZHDM_E1A_011_键帽R'], ['SW_L_SKHLAJA010', 'SW_R_SKHLAJA010'],
+                      'ZHDM_E1A_020_前键座', ['M2x5_键座前_1', 'M2x5_键座前_2'], (-9.0, 9.0, -13.0, 27.0), (0.75, 0.12, -0.62), lab_front)
+    pB = module_panel('S', 'V', 'ZHDM_E1A_002_后盖', ['ZHDM_E1A_012_键帽V', 'ZHDM_E1A_013_键帽S'], ['SW_V_SKHLAJA010', 'SW_S_SKHLAJA010'],
+                      'ZHDM_E1A_021_后键座', ['M2x5_键座后_1', 'M2x5_键座后_2'], (-12.0, 12.0, -8.0, 25.0), (0.85, 0.12, -0.5), lab_back)
+    sheet('E1-A MD R1 · 键模块：键帽怎么和开关配合、怎么装',
+          '每个键 = 键帽 + SKHLAJA010 开关 + 键座板。键帽从壳里放进开口；开关卡在键座板上；键座板用两颗 M2×5 锁到壳上的柱子，把键帽关在里面。',
+          [(pF, '前键 L/R 模块（从壳里面看，零件沿键面法线拉开；红虚线 = 装入方向）'),
+           (pB, '后键 V/S 模块（装在后盖上，同样的结构）'),
+           (state_panel(), '工作原理：按下时发生了什么'),
+           (check_panel(), '装配与试按步骤')],
+          2, DR / '07-键模块装配.png', FOOT + ' 键叠层与板厚无关，两种板厚通用此图。')
+    print('07', round(time.time() - t0, 1), flush=True)
 
 print('done', round(time.time() - t0, 1))
