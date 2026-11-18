@@ -1,0 +1,54 @@
+# Rhino 导出与胖握把示范（2026-11-18）
+
+## 用户原话
+
+1. 「请你将这一个产品帮我导出，并且在犀牛rhino应用打开。然后根据这个应用再做一版造型比较圆滚胖一点的作为示范案例，也帮我在犀牛打开。」
+2. 「那个胖的模型要胖得像个球，并且表面需要做光照渲染以及表面CMF工艺处理。」
+3. 「它上面的头部正常，主要是握手处可以做胖一点」
+
+## 结果
+
+| 文件（`out/rhino/`，不进 Git） | 内容 |
+|---|---|
+| `第一版改键位_V03K_BT1.6.3dm` | 第一版改键位 MD（V0.3K，板厚 1.6，提交 `88d0f73` 那一版）。45 个零件按类别分图层、按零件上色和写中文名；坐标与 STEP / 出图一致（Y 长轴向上） |
+| `胖握把示范_CMF.3dm` | 胖握把示范：第一版头部原样，握把做胖；PBR 材质（CMF）、三点光、投影地面；Z 轴朝上（Rhino 习惯）；「内部参考」图层默认关 |
+| `render_fatgrip/01–04*.png` | Rhino 彩现模式截图：前 3/4、背面 3/4、顶面、侧面 |
+| `胖握把示范_CMF说明板.png` | 四张渲染 + CMF 表 + 尺寸对比 |
+| `胖握把_核对.json` | 尺寸、周长、内部件装入核对 |
+
+胖握把版数字（`胖握把_核对.json`）：外形 56.7×114.2×56.8（第一版 52.1×114.2×46.1）；握把周长 178–183（第一版 119–127）；颈部 Y74 周长 128（第一版 91）；头部周长 142.3 两版相同；主板、器件、电池、扬声器、马达都在壳内、不碰壳壁。
+
+CMF：前壳云雾白 PC/ABS 细砂纹 VDI 21 + 哑光 UV 漆；后壳石墨灰 PC + 软触感涂层；分模装饰环 6063 铝阳极氧化香槟金细拉丝；键帽曜石黑 PC 高光喷涂 + 镭雕。
+
+## 边界
+
+- 胖握把版是外形与 CMF 示范：内部支架、柱位、键座、传力没有跟着做；最胖处约 57 mm，手感要打白模试握。
+- 渲染是 Rhino 彩现（Rendered）显示模式截图，不是离线光线追踪；光追模式截图试过，只出了第一遍，效果没有更好，未采用。
+- 球形版（整机回转成球）做过一版，用户看后改为「头部正常、握把做胖」，已删。
+
+## 重建
+
+```
+# 1. V0.3K 按零件导出 STEP + 清单
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/export_rhino.py <V03K FCStd> <part_meta.json> ~/rhino_bridge/v03k_BT1.6 --skip TAIL_V_RAW
+# 2. 胖握把示范（几何 + 核对 + STEP + CMF 清单）
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/build_fatgrip_demo.py <V03K FCStd> --out ~/rhino_bridge/fatgrip_demo
+# 3. 在运行中的 Rhino 8 里导入、存 .3dm（参数写 ~/rhino_bridge/job.json）
+"/Applications/Rhino 8.app/Contents/Resources/bin/rhinocode" script ~/rhino_bridge/rhino_import.py
+# 4. 打开 .3dm 后截渲染图（参数写 ~/rhino_bridge/render_job.json；新打开的文档第一次截会是线框，再跑一次）
+"/Applications/Rhino 8.app/Contents/Resources/bin/rhinocode" script ~/rhino_bridge/rhino_render.py
+# 5. 说明板
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/cmf_board.py
+```
+
+`rhinocode script` 跑的是 `~/rhino_bridge/` 下的副本，`scripts/` 里是存档。
+
+## 踩到的坑
+
+| 现象 | 原因 | 处理 |
+|---|---|---|
+| 脚本没报错也没输出 | Rhino 没开任何文档时 `scriptcontext.doc` 是 None | 用 `RhinoDoc.CreateHeadless` 后台文档导入、存盘，再 `open -a "Rhino 8"` 打开 |
+| 脚本卡死，后续脚本全排队 | 脚本里 `RunScript('_-Close')` 进了等输入的命令行 | 在 Rhino 面板点「取消」解开；关窗口改用窗口关闭按钮，不在脚本里调命令 |
+| 截图是线框 | 新打开的文档还没生成渲染网格 | 截第二次；显示模式按英文名 `Rendered` 找 |
+| 第一版加胖后外壳 STEP 是空的 | 光顺放样（非直纹）的壳做 `common` 分壳失败 | 改成环之间插密 + 直纹放样，分壳失败时退回两刀减 |
+| 正面一片死白 | 主光和机位同向，正面被打平 | 主光挪到左上侧，补光、轮廓光调弱且不投影 |
