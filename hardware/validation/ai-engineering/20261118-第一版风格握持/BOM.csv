@@ -1,0 +1,20 @@
+类别,名称,数量,规格/材料,文件,备注
+打印,前壳（顶键键座一体）,1,PLA,out/md/BT1.6/print/FRONT_SHELL.stl,外形同第一版；正面不开 V/S 口
+打印,后壳（背键孔、键座柱、主板支架一体）,1,PLA,out/md/BT1.6/print/REAR_SHELL.stl,键孔周围壁局部 1.8
+打印,L 键帽与偏置传力件,1,PLA,out/md/BT1.6/print/KEY_LEFT_LINK.stl,同第一版
+打印,R 键帽与偏置传力件,1,PLA,out/md/BT1.6/print/KEY_RIGHT_LINK.stl,同第一版
+打印,V 背键键帽,1,PLA,out/md/BT1.6/print/KEY_V_BACK.stl,键面贴床、止挡柱朝上；多打一个备修
+打印,S 背键键帽,1,PLA,out/md/BT1.6/print/KEY_S_BACK.stl,同上
+打印,V 键座板（侧推式）,1,PLA,out/md/BT1.6/print/SEAT_V.stl,板背贴床；多打一个备修
+打印,S 键座板（侧推式）,1,PLA,out/md/BT1.6/print/SEAT_S.stl,同上
+打印,电池托架,1,PLA,out/md/BT1.6/print/BAT_TRAY.stl,同第一版
+打印,麦克风声道上/下盖,各1,PLA,out/md/BT1.6/print/MIC_DUCT_*.stl,同第一版；声道不能进胶
+外购,SKHLAJA010 轻触开关,4,ALPS,,用户已焊杜邦线到 J5–J8
+外购,M2×5 自攻螺钉,4,钢,,背键键座
+外购,M2×6 螺钉,3,钢,,主板
+外购,M2×14 螺钉,2,钢,,壳体 Y55
+外购,M2×16 螺钉,2,钢,,壳体 Y22
+耗材,聚酰亚胺胶片 0.05,若干,剪成 5×3.5,,调空程用
+耗材,主板支撑软垫 0.3,6,硅胶,,同第一版
+耗材,扬声器前腔密封垫 / MIC 密封垫,各1,闭孔泡棉 / 硅胶,,同第一版
+取消,语音键摆臂、尼龙转轴、绘图键顶杆、四块按键小板,—,—,,第一版的这几件不用了
