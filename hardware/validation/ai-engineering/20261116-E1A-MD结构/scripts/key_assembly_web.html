@@ -1,0 +1,709 @@
+<title>键模块装配</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+/* 布局：整屏工作台，3D 视口铺满；左上步骤、右上读数、底部字幕与时间轴浮在视口上。手机上视口在上，面板依次排在下面。
+   单一浅色工作台主题（3D 视口按浅底调光），所有颜色显式给出。 */
+:root{
+  color-scheme: light;
+  --bg:#E6E9ED; --bg-hi:#F6F7F9; --ink:#1A2028; --muted:#59636F; --line:#C7CED6;
+  --panel:rgba(249,250,251,.93); --chip:#EEF1F4;
+  --accent:#DD5420; --accent-soft:#F7DCCD; --ok:#1D7F46; --ok-soft:#D6EEDF; --bad:#A93A2F;
+  --sig:#2D69D6; --gnd:#20262D;
+  --f-ui:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --f-num:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+html,body{height:100%}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-ui);font-size:14px;line-height:1.55}
+#app{position:fixed;inset:0;overflow:hidden;background:radial-gradient(120% 90% at 60% 35%,var(--bg-hi) 0%,var(--bg) 70%)}
+#view{position:absolute;inset:0}
+#view canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#view canvas:active{cursor:grabbing}
+#labels{position:absolute;inset:0;pointer-events:none}
+#labels svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.lab{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;font-weight:500;padding:3px 8px;border-radius:4px;
+  background:rgba(255,255,255,.94);border:1px solid var(--line);color:var(--ink);box-shadow:0 1px 2px rgba(20,30,40,.08)}
+.lab.dim{font-family:var(--f-num);font-weight:600;color:var(--accent);border-color:var(--accent)}
+.lab.ok{color:var(--ok);border-color:var(--ok)}
+
+.ui{position:absolute;z-index:2}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;backdrop-filter:blur(6px)}
+#left{left:max(16px,env(safe-area-inset-left,0px));top:16px;width:290px;padding:14px 14px 10px}
+#left h1{margin:0;font-size:19px;font-weight:700;letter-spacing:.02em;text-wrap:balance}
+#left .sub{margin:2px 0 10px;color:var(--muted);font-size:12.5px}
+#steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;counter-reset:st}
+#steps button{all:unset;box-sizing:border-box;display:flex;gap:9px;align-items:baseline;width:100%;padding:5px 8px;border-radius:5px;cursor:pointer;color:var(--muted)}
+#steps button::before{counter-increment:st;content:counter(st);font-family:var(--f-num);font-size:12px;min-width:14px;color:var(--muted)}
+#steps button:hover{background:var(--chip);color:var(--ink)}
+#steps button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+#steps button.on{background:var(--accent-soft);color:var(--ink);font-weight:500}
+#steps button.on::before{color:var(--accent)}
+#steps li:first-child button::before{content:"0";counter-increment:none}
+
+#right{right:max(16px,env(safe-area-inset-right,0px));top:16px;width:300px;display:flex;flex-direction:column;gap:10px}
+.seg{display:flex;padding:3px;gap:3px;background:var(--chip);border-radius:7px}
+.seg button{all:unset;flex:1;text-align:center;padding:6px 4px;border-radius:5px;cursor:pointer;font-size:13px;color:var(--muted)}
+.seg button.on{background:#fff;color:var(--ink);font-weight:500;box-shadow:0 1px 2px rgba(20,30,40,.12)}
+.seg button:focus-visible{outline:2px solid var(--accent)}
+.toggles{display:flex;flex-wrap:wrap;gap:6px}
+.tg{all:unset;font-size:12.5px;padding:4px 10px;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--muted)}
+.tg.on{border-color:var(--ink);color:var(--ink);font-weight:500}
+.tg:focus-visible{outline:2px solid var(--accent)}
+#camBtn{border-color:var(--accent);color:var(--accent)}
+#meter{padding:12px 14px}
+#meter h2{margin:0 0 6px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
+#meter h2 span{font-weight:400;color:var(--muted);font-size:12px}
+.rows{display:grid;grid-template-columns:1fr auto;gap:3px 10px;font-size:13px}
+.rows dt{color:var(--muted)}
+.rows dd{margin:0;font-family:var(--f-num);font-variant-numeric:tabular-nums;text-align:right}
+.bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--chip);overflow:hidden;margin:1px 0 4px}
+.bar i{display:block;height:100%;width:0;background:var(--ink)}
+#dmm{margin-top:8px;display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:6px;background:#20262D;color:#B9C2CC;font-family:var(--f-num)}
+#dmm b{font-size:20px;letter-spacing:.06em;color:#E8ECEF;min-width:64px}
+#dmm.on{background:#173B27}
+#dmm.on b{color:#7CF0A6}
+#dmm small{font-size:11.5px;line-height:1.35}
+.press{margin-top:10px;display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;font-size:12.5px;color:var(--muted)}
+.press input{width:100%;accent-color:var(--accent)}
+.btn{all:unset;font-size:12.5px;padding:5px 10px;border-radius:5px;background:var(--ink);color:#fff;cursor:pointer;text-align:center}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn[disabled]{opacity:.35;cursor:default}
+.note{margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.45}
+#fix{margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+#fix h3{margin:0 0 4px;font-size:12.5px}
+#fix table{border-collapse:collapse;width:100%;font-size:12px}
+#fix td{padding:3px 0;vertical-align:top;border-bottom:1px dashed var(--line)}
+#fix td:first-child{color:var(--muted);padding-right:8px;white-space:nowrap}
+
+#bottom{left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;pointer-events:none}
+#bottom > *{pointer-events:auto}
+#cap{align-self:flex-start;max-width:min(720px,100%);padding:10px 14px}
+#cap .t{font-weight:700;font-size:15px;display:flex;gap:8px;align-items:baseline}
+#cap .t em{font-style:normal;font-family:var(--f-num);color:var(--accent);font-size:13px}
+#cap p{margin:2px 0 0;font-size:13.5px;max-width:62ch}
+#transport{display:flex;align-items:center;gap:10px;padding:8px 12px}
+#play{all:unset;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;flex:none}
+#play:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#play svg{width:14px;height:14px;fill:currentColor}
+#track{position:relative;flex:1;min-width:0;height:34px}
+#ticks{position:absolute;left:0;right:0;top:4px;height:8px}
+#ticks i{position:absolute;top:0;width:1px;height:8px;background:var(--line)}
+#scrub{position:absolute;left:0;right:0;bottom:2px;width:100%;margin:0;accent-color:var(--accent)}
+#time{font-family:var(--f-num);font-size:12.5px;color:var(--muted);min-width:84px;text-align:right;font-variant-numeric:tabular-nums}
+#speed{flex:none;width:132px}
+#toast{position:absolute;left:50%;top:18px;transform:translateX(-50%);padding:6px 12px;border-radius:6px;background:var(--ink);color:#fff;font-size:13px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:5}
+#toast.show{opacity:1}
+#err{position:absolute;inset:auto 16px 50% 16px;text-align:center;color:var(--bad);font-size:14px}
+
+@media (max-width: 900px){
+  #app{position:static;overflow:visible;background:var(--bg)}
+  #view{position:relative;height:58vh;min-height:300px;background:radial-gradient(120% 90% at 60% 35%,var(--bg-hi) 0%,var(--bg) 70%)}
+  .ui{position:static}
+  #wrap{display:flex;flex-direction:column;gap:10px;padding:10px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+  #left{order:0;width:auto}
+  #bottom{order:1;gap:10px}
+  #cap{max-width:100%}
+  #transport{flex-wrap:wrap}
+  #track{order:5;flex:1 1 100%}
+  #time{flex:1;text-align:left}
+  #right{order:2;width:auto}
+  #steps{flex-direction:row;flex-wrap:wrap}
+  #steps button{width:auto}
+  #speed{width:110px}
+  #toast{position:fixed}
+}
+@media (prefers-reduced-motion: reduce){ #toast{transition:none} }
+</style>
+
+<div id="app">
+  <div id="view"><div id="labels"><svg id="leaders"></svg></div><div id="err" hidden></div></div>
+  <div id="wrap">
+    <section id="left" class="ui card" aria-label="装配步骤">
+      <h1>E1-A 键模块装配</h1>
+      <p class="sub">MD R1 · 键帽 + SKHLAJA010 + 键座板 · 尺寸取自 CAD</p>
+      <ol id="steps"></ol>
+    </section>
+    <section id="right" class="ui">
+      <div class="card" style="padding:10px 12px;display:flex;flex-direction:column;gap:8px">
+        <div class="seg" role="group" aria-label="模块">
+          <button id="mFront" class="on" type="button">前键 L / R</button>
+          <button id="mBack" type="button">后键 V / S</button>
+        </div>
+        <div class="toggles">
+          <button id="tSec" class="tg" type="button">剖视</button>
+          <button id="tGhost" class="tg" type="button">整机轮廓</button>
+          <button id="tLab" class="tg on" type="button">标注</button>
+          <button id="tSnd" class="tg" type="button">蜂鸣声</button>
+          <button id="camBtn" class="tg" type="button" hidden>回到自动镜头</button>
+        </div>
+      </div>
+      <div id="meter" class="card">
+        <h2>试按读数 <span id="mKey">键 R</span></h2>
+        <dl class="rows">
+          <dt>键帽按下</dt><dd id="rP">0.00 mm</dd>
+          <dt>压柱 ↔ 按杆</dt><dd id="rG">0.05 mm</dd>
+          <dt>开关行程</dt><dd id="rT">0.00 / 0.25</dd>
+          <div class="bar"><i id="rBar"></i></div>
+          <dt>止挡柱 ↔ 键座板</dt><dd id="rS">0.30 mm</dd>
+        </dl>
+        <div id="dmm"><b id="dmmV">OL</b><small id="dmmT">万用表蜂鸣档<br>夹住键座背后两只卡脚</small></div>
+        <div class="press">
+          <label for="press">按下</label>
+          <input id="press" type="range" min="0" max="0.30" step="0.005" value="0">
+          <button id="pressBtn" class="btn" type="button">按一下</button>
+        </div>
+        <p class="note" id="pressNote">也可以直接点 3D 里的键帽。数字是 CAD 名义值；开关总高 4.3±0.2，实物每颗都要试按。</p>
+        <div id="fix" hidden>
+          <h3>试按不合格时</h3>
+          <table>
+            <tr><td>不按就响</td><td>压柱再修短 0.05</td></tr>
+            <tr><td>按到底不响</td><td>开关底下垫 0.05（胶片剪成 5×3.5，放两只卡脚之间）</td></tr>
+            <tr><td>垫了又不按就响</td><td>撤掉垫片，四根止挡柱一起磨 0.05</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section id="bottom" class="ui">
+      <div id="cap" class="card"><div class="t"><em id="capN">0</em><span id="capT"></span></div><p id="capP"></p></div>
+      <div id="transport" class="card">
+        <button id="play" type="button" aria-label="播放 / 暂停"><svg viewBox="0 0 14 14" id="playIco"><path d="M3 1.5v11l9-5.5z"/></svg></button>
+        <div id="track"><div id="ticks"></div><input id="scrub" type="range" min="0" max="48" step="0.01" value="0" aria-label="时间轴"></div>
+        <span id="time">0.0 / 48 s</span>
+        <div id="speed" class="seg" role="group" aria-label="速度">
+          <button type="button" data-s="0.5">0.5×</button><button type="button" data-s="1" class="on">1×</button><button type="button" data-s="2">2×</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div id="toast"></div>
+</div>
+
+<script type="application/json" id="mesh">/*__MESH__*/</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+'use strict';
+const $ = id => document.getElementById(id);
+if (!window.THREE){ const e=$('err'); e.hidden=false; e.textContent='three.js 没有加载成功（需要联网访问 cdnjs）。'; return; }
+const D = JSON.parse($('mesh').textContent);
+const Q = D.quant, ST = D.stack, SW = D.sw;
+const GAP0 = +(ST.S_PL - ST.S_STEM).toFixed(3);      // 压柱–按杆空程 0.05
+const STOP = ST.STOP;                                   // 止挡间隙 0.30
+const TRAVEL = SW.travel;                               // 开关行程 0.25
+const EX = {cap:-8, sw:-17, seat:-28, scr:-11};         // 拉开距离（scr 相对键座）
+const T_END = 48;
+
+/* ---------- 时间轴：所有位置、按压、读数都由时间 t 算出 ---------- */
+const STEPS = [
+  {t0:0,    t1:4,    title:'零件和位置', text:'每个键 = 键帽 + SKHLAJA010 开关 + 键座板。两个键共用一块键座板，键座板用两颗 M2×5 锁在壳内的柱子上。'},
+  {t0:4,    t1:8,    title:'开关卡进键座板', text:'开关的两只卡脚压进键座板的 φ1.25 孔，开关底面贴平键座板。这一步先不剪脚、不焊线。'},
+  {t0:8,    t1:11.5, title:'键帽从壳里放进开口', text:'壳的正面朝下放平，键帽从壳里面放进开口。翻边每边比开口大 1.0，靠自重贴在内壁上，掉不出去。'},
+  {t0:11.5, t1:18,   title:'盖上键座板，锁 M2×5', text:'带着开关的键座板盖上去，两颗 M2×5 锁到壳柱上，不要拧死。键帽被关在壳壁和开关之间，和开关没有任何连接。'},
+  {t0:18,   t1:28.5, title:'万用表试按', text:'万用表打到蜂鸣档，夹住键座背后的两只卡脚，把壳翻过来按键帽（图里剖开了一半）。压柱先走 0.05 碰到按杆；按到 0.30，开关走完 0.25 行程导通，四根止挡柱同时顶到键座板。不按不响、按下响、松手不响才算合格。'},
+  {t0:28.5, t1:34.5, title:'拆下键座板，剪脚', text:'合格后松开螺钉，取下键座板，卡脚剪到板背只露 0.8。剪之前调好，剪了就没法再加垫片。'},
+  {t0:34.5, t1:39,   title:'板背焊线', text:'在板背的卡脚上焊 AWG30 线，烙铁一次不超过 2 秒，焊时按住开关。线贴着板背从键座侧边引出（图中走线是示意）。'},
+  {t0:39,   t1:48,   title:'装回，复测', text:'键座板装回、锁上螺钉，再逐个试按一遍。四个键都合格再接到主板：L→J5，R→J6，V→J7，S→J8。'},
+];
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const ease=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+const E=(t,a,b)=>ease(clamp((t-a)/(b-a)));
+const lin=(t,a,b)=>clamp((t-a)/(b-a));
+function cyc(t,a){ // 一次按压：0.8 s 按下 → 停 0.4 s → 0.6 s 松开
+  if(t<a||t>a+1.8) return 0;
+  if(t<a+0.8) return STOP*E(t,a,a+0.8);
+  if(t<a+1.2) return STOP;
+  return STOP*(1-E(t,a+1.2,a+1.8));
+}
+function stepAt(t){ for(let i=STEPS.length-1;i>=0;i--) if(t>=STEPS[i].t0) return i; return 0; }
+function pose(t){
+  const P={t};
+  P.step=stepAt(t);
+  P.cap = lerp(EX.cap,0,E(t,8.4,10.4));
+  let seat = lerp(EX.seat,0,E(t,11.9,14.1));
+  seat += lerp(0,-14,E(t,30.6,32.0)) + lerp(0,14,E(t,39.3,40.8));
+  P.seat = seat;
+  const snap = E(t,4.6,6.6);
+  P.sw = t<11.9 ? lerp(EX.sw,EX.seat,snap) : seat;
+  const rel = lerp(EX.scr,0,E(t,14.8,17.0)) + lerp(0,EX.scr,E(t,29.0,30.4)) + lerp(0,-EX.scr,E(t,41.0,42.6));
+  P.rel = rel; P.scr = seat + rel;
+  P.rot = clamp((rel+4.5)/4.5) * 11 * Math.PI * 2;        // M2 螺距 0.4，最后 4.5 mm 拧入；整圈数保证剖视时姿态一致
+  P.cut = lin(t,32.6,33.6);
+  P.solder = E(t,34.8,35.6);
+  P.wire = lin(t,35.6,37.8);
+  P.sec = (t>=18.4 && t<28.7) || t>=43.0;
+  P.ghost = 1 - E(t,2.4,3.6);
+  P.press = cyc(t,20.2) + cyc(t,24.0) + cyc(t,44.4);      // 只按下键（前 R / 后 S）
+  P.assembled = Math.abs(P.cap)<1e-6 && Math.abs(P.seat)<1e-6 && Math.abs(rel)<1e-6;
+  const s=P.step;
+  P.active = s===1?['sw']: s===2?['cap']: s===3?(t<14.4?['seat','sw']:['scr']): s===4?['cap0','stem0']: s===5?(t<32.4?['scr','seat','sw']:['lead']): s===6?['wire']: s===7?(t<42.8?['seat','sw','scr']:['cap0','stem0']):[];
+  return P;
+}
+function physics(p){                       // 按下量 → 读数（同一个函数驱动 3D 和面板）
+  const gap = Math.max(0, GAP0 - p);
+  const tr = clamp(p - GAP0, 0, TRAVEL);
+  const stop = Math.max(0, STOP - p);
+  return {p, gap, tr, stop, on: tr >= TRAVEL - 1e-4};
+}
+
+/* ---------- three.js 场景 ---------- */
+const view = $('view');
+const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1, 2));
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.setClearColor(0x000000, 0);
+view.insertBefore(renderer.domElement, view.firstChild);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 2000);
+camera.up.set(0,1,0);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa3ad, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 0.75); scene.add(key); scene.add(key.target);
+const fill = new THREE.DirectionalLight(0xffffff, 0.28); scene.add(fill); scene.add(fill.target);
+
+const lin3 = h => new THREE.Color(h).convertSRGBToLinear();
+const INK = lin3('#26303A'), ACC = lin3('#DD5420');
+const COL = {shell:'#ADB4BD', cap:'#F2F1ED', seat:'#DBD5CA', body:'#2F333A', stem:'#A3A9B1', lead:'#C9CED4', screw:'#69707A', solder:'#BFC4CA', ghost:'#8D97A3'};
+
+function buf(s){ const b=atob(s), u=new Uint8Array(b.length); for(let i=0;i<b.length;i++) u[i]=b.charCodeAt(i); return u.buffer; }
+function decode(m, sec){
+  if(!m) return null;
+  const q=new Int16Array(buf(m.p)), pos=new Float32Array(q.length);
+  for(let i=0;i<q.length;i++) pos[i]=q[i]*Q;
+  let idx = m.i32 ? new Uint32Array(buf(m.i)) : new Uint16Array(buf(m.i));
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(pos,3));
+  if(sec){  // 剖面（x≈0 的三角形）单独成组，染深一点
+    const a=[], c=[];
+    for(let i=0;i<idx.length;i+=3){
+      const x0=pos[idx[i]*3], x1=pos[idx[i+1]*3], x2=pos[idx[i+2]*3];
+      (x0>-0.006&&x1>-0.006&&x2>-0.006 ? c : a).push(idx[i],idx[i+1],idx[i+2]);
+    }
+    const n = new (m.i32?Uint32Array:Uint16Array)(a.length+c.length); n.set(a,0); n.set(c,a.length); idx=n;
+    g.addGroup(0,a.length,0); g.addGroup(a.length,c.length,1);
+  } else g.addGroup(0,idx.length,0);     // 材质是数组时没有分组就什么都不画
+  g.setIndex(new THREE.BufferAttribute(idx,1));
+  g.computeVertexNormals(); g.computeBoundingBox();
+  return g;
+}
+function mats(hex, o={}){
+  const base = lin3(hex);
+  const m = new THREE.MeshStandardMaterial(Object.assign({color:base, roughness:.72, metalness:0, flatShading:true, side:THREE.DoubleSide, polygonOffset:true, polygonOffsetFactor:1, polygonOffsetUnits:1}, o));
+  const c = m.clone(); c.color = base.clone().lerp(lin3('#56606C'), .32);
+  return [m,c];
+}
+
+const MODS = {};
+function buildModule(mk){
+  const M = D.modules[mk], root = new THREE.Group(); root.visible=false; scene.add(root);
+  const keys = Object.keys(M.keys), k0 = M.k0, k1 = keys.find(k=>k!==k0);
+  const R = {mk, M, root, k0, k1, parts:{}, groups:{}, matsAll:[]};
+  const G = n => { const g=new THREE.Group(); R.groups[n]=g; return g; };
+  const shellG=G('shell'), capG={}, swG=G('sw'), seatG=G('seat'), scrG=[];
+  root.add(shellG, swG, seatG);
+  function part(name, hex, parent, o, offset){
+    const src=M.parts[name], gF=decode(src.full,false), gS=decode(src.sec,true);
+    if(offset){ gF.translate(...offset); if(gS) gS.translate(...offset); }
+    const ms=mats(hex,o);
+    const mesh=new THREE.Mesh(gF, ms); mesh.userData.part=name;
+    const lm=new THREE.LineBasicMaterial({color:INK.clone(), transparent:true, opacity:.42});
+    const eF=new THREE.EdgesGeometry(gF,28), eS=gS?new THREE.EdgesGeometry(gS,28):null;
+    const edges=new THREE.LineSegments(eF,lm);
+    parent.add(mesh, edges);
+    const p={mesh,edges,gF,gS,eF,eS,ms,lm,hex}; R.parts[name]=p; R.matsAll.push(p); return p;
+  }
+  part('shell', COL.shell, shellG);
+  part('seat', COL.seat, seatG);
+  M.screw_uw.forEach((uw,i)=>{
+    const g=new THREE.Group(); g.position.set(uw[0],uw[1],0); root.add(g); scrG.push(g);
+    part('screw'+i, COL.screw, g, {metalness:.55, roughness:.45}, [-uw[0],-uw[1],0]);
+  });
+  R.groups.scr = scrG;
+  R.stemG={}; R.leadG={}; R.leadMat={}; R.capG=capG;
+  keys.forEach(k=>{
+    const cg=new THREE.Group(); root.add(cg); capG[k]=cg; part('cap'+k, COL.cap, cg);
+    part('body'+k, COL.body, swG, {roughness:.55, polygonOffsetFactor:3, polygonOffsetUnits:3});   // 按杆压进本体时让按杆画在前面
+    const sg=new THREE.Group(); swG.add(sg); R.stemG[k]=sg; part('stem'+k, COL.stem, sg);
+    const lg=new THREE.Group(); swG.add(lg); R.leadG[k]=lg; const lp=part('lead'+k, COL.lead, lg, {metalness:.4, roughness:.5, transparent:true});
+    R.leadMat[k]=lp;
+  });
+  // 焊点与线（示意）：挂在开关组上，随键座板一起动
+  const sb = R.parts.seat.gF.boundingBox;
+  R.wires=[]; R.solders=[];
+  keys.forEach(k=>{
+    const kd=M.keys[k];
+    kd.lead_tips.forEach((tp,j)=>{
+      const [x,y,z]=tp;
+      const s=new THREE.Mesh(new THREE.SphereGeometry(.42,14,10), mats(COL.solder,{metalness:.5,roughness:.4})[0]);
+      s.position.set(x,y,z-.12); s.scale.set(1,1,.8); swG.add(s); R.solders.push(s);
+      let pts;
+      const zz = (k===k1? -11.15 : -10.55);
+      if(mk==='front'){
+        const ym=sb.min.y;
+        pts=[[x,y,z-.25],[x,y-.9,zz],[x*.86,ym-1.0,zz],[x*.72,ym-2.6,zz-2.4],[x*.62,ym-3.6,zz-7]];
+      } else {
+        const xm=sb.max.x;
+        pts=[[x,y,z-.25],[x+.9,y,zz],[xm+1.0,y,zz],[xm+2.6,y,zz-2.4],[xm+3.6,y,zz-7]];
+      }
+      const curve=new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(...p)));
+      const tg=new THREE.TubeGeometry(curve,80,.16,8,false);
+      const w=new THREE.Mesh(tg, new THREE.MeshStandardMaterial({color:lin3(j===0?'#2D69D6':'#20262D'), roughness:.5}));
+      tg.computeBoundingBox(); w.userData.n=tg.index.count; w.userData.cutAway=tg.boundingBox.max.x>0; s.userData.cutAway=x>0.01;   // 剖视时 u>0 一侧的线和焊点不画
+      swG.add(w); R.wires.push(w);
+    });
+  });
+  // 整机轮廓
+  const gh=new THREE.Group(); root.add(gh); R.ghost=gh; R.ghostMats=[];
+  ['shell','other'].forEach(n=>{
+    const g=decode(M.ghost[n],false);
+    const m=new THREE.MeshStandardMaterial({color:lin3(COL.ghost), transparent:true, opacity:.10, depthWrite:false, side:THREE.DoubleSide, flatShading:true});
+    const l=new THREE.LineBasicMaterial({color:INK.clone(), transparent:true, opacity:.22, depthWrite:false});
+    const mesh=new THREE.Mesh(g,m); mesh.renderOrder=5; const e=new THREE.LineSegments(new THREE.EdgesGeometry(g,35),l); e.renderOrder=6;
+    gh.add(mesh,e); R.ghostMats.push([m,.10],[l,.22]);
+  });
+  // 视角
+  const wm=(M.keys[k1].o[1]+M.keys[k0].o[1])/2;
+  const post = M.keys[k0].rotated ? [-2.9,-4.3] : [-4.3,-2.9];
+  R.wm=wm; R.post=post; R.sb=sb;
+  // 装配视角：壳正面朝下放在桌上（屏幕上方 = 壳里面），零件从上往下装；试按视角翻过来，键帽在上、往下按
+  const DOWN=-1, UP=1;
+  const V=(tx,ty,tz,dx,dy,dz,dist,upn)=>{
+    const d=new THREE.Vector3(dx,dy,dz).normalize();
+    const m=new THREE.Matrix4().lookAt(d, new THREE.Vector3(), new THREE.Vector3(0,0,upn));
+    return {t:new THREE.Vector3(tx,ty,tz), q:new THREE.Quaternion().setFromRotationMatrix(m), r:dist};
+  };
+  const vw={
+    far:  V(0,-6,-12, .55,.35,-.76, 290, DOWN),
+    ex:   V(0,wm,-20, .78,.06,-.62, 128, DOWN),
+    s1:   V(0,wm,-24, .78,.1,-.62, 112, DOWN),
+    s2:   V(0,wm,-4,  .62,.1,-.78, 88, DOWN),
+    s3:   V(0,wm,-14, .78,.06,-.62, 118, DOWN),
+    s3b:  V(0,wm,-7,  .55,.1,-.83, 88, DOWN),
+    close:V(0,0,-3.15, 1,0,.03, 7.6, UP),
+    mid:  V(0,post[1]/2,-4.7, 1,.1,.12, 21, UP),
+    back: V(0,wm,-21, .48,.15,-.86, 88, DOWN),
+    wire: V(0,wm-3,-23, .55,.25,-.8, 90, DOWN),
+  };
+  R.camKeys=[[0,'far'],[2.2,'far'],[4,'ex'],[4.5,'s1'],[7.6,'s1'],[8.5,'s2'],[11.1,'s2'],[11.9,'s3'],[14.3,'s3'],[15.0,'s3b'],[18.0,'s3b'],[19.6,'close'],[22.1,'close'],[23.5,'mid'],[28.3,'mid'],[29.6,'back'],[34.4,'back'],[35.2,'wire'],[38.8,'wire'],[39.8,'s3'],[42.6,'s3'],[44.0,'mid'],[48,'mid']].map(([t,n])=>[t,vw[n]]);
+  R.names = mk==='front' ? {shell:'前壳', seat:'前键座板'} : {shell:'后盖', seat:'后键座板'};
+  MODS[mk]=R; return R;
+}
+buildModule('front'); buildModule('back');
+
+/* ---------- 状态 ---------- */
+let cur = MODS.front; cur.root.visible = true;
+let t = 0, playing = !matchMedia('(prefers-reduced-motion: reduce)').matches, speed = 1;
+let secOv = null, ghostOv = null, labelsOn = true, sound = false;
+let lastStep = -1, sliderP = null, click = null, focusKey = cur.k0;
+let camManual = null;          // {t, q, r}
+
+/* ---------- 镜头（朝向用四元数，视角之间 slerp，能平滑翻面） ---------- */
+function autoCam(R, t){
+  const K=R.camKeys; let i=0; while(i<K.length-2 && t>=K[i+1][0]) i++;
+  const [ta,a]=K[i], [tb,b]=K[i+1]; const u=ease(clamp((t-ta)/Math.max(1e-6,tb-ta)));
+  return {t:a.t.clone().lerp(b.t,u), q:a.q.clone().slerp(b.q,u), r:Math.exp(lerp(Math.log(a.r),Math.log(b.r),u))};
+}
+const AX=(x,y,z,q)=>new THREE.Vector3(x,y,z).applyQuaternion(q);
+let freeBox={l:0,r:0,b:0};
+function applyCam(c){
+  const back=AX(0,0,1,c.q), up=AX(0,1,0,c.q), right=AX(1,0,0,c.q);
+  camera.quaternion.copy(c.q);
+  camera.position.copy(c.t).addScaledVector(back, c.r);
+  camera.near = Math.max(0.02, c.r/80); camera.far = c.r*30 + 400;
+  const W=cvs.clientWidth, H=cvs.clientHeight;
+  camera.setViewOffset(W, H, -(freeBox.l-freeBox.r)/2, freeBox.b/2, W, H);   // 把画面中心挪到面板之间的空白区
+  camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+  key.position.copy(camera.position).addScaledVector(up, c.r*.8).addScaledVector(right, -c.r*.5); key.target.position.copy(c.t);
+  fill.position.copy(c.t).addScaledVector(back, -c.r).addScaledVector(up, -c.r*.5); fill.target.position.copy(c.t);
+}
+function takeCam(){ if(!camManual){ const a=autoCam(cur,t); camManual={t:a.t.clone(), q:a.q.clone(), r:a.r}; $('camBtn').hidden=false; } }
+function orbit(dx,dy){
+  const q=camManual.q, k=0.008;
+  const qa=new THREE.Quaternion().setFromAxisAngle(AX(0,1,0,q), -dx*k);
+  const qb=new THREE.Quaternion().setFromAxisAngle(AX(1,0,0,q), -dy*k);
+  camManual.q = qb.multiply(qa).multiply(q).normalize();
+}
+
+/* 交互：拖动旋转、右键/Shift 平移、滚轮/双指缩放、点键帽按下 */
+const cvs = renderer.domElement, ptrs = new Map(); let downAt=null, pinch=null;
+cvs.addEventListener('contextmenu', e=>e.preventDefault());
+cvs.addEventListener('pointerdown', e=>{ cvs.setPointerCapture(e.pointerId); ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY,b:e.button,sh:e.shiftKey}); downAt={x:e.clientX,y:e.clientY,moved:false}; if(ptrs.size===2) pinch=null; });
+cvs.addEventListener('pointermove', e=>{
+  const p=ptrs.get(e.pointerId); if(!p) return;
+  const dx=e.clientX-p.x, dy=e.clientY-p.y; p.x=e.clientX; p.y=e.clientY;
+  if(downAt && Math.hypot(e.clientX-downAt.x,e.clientY-downAt.y)>4) downAt.moved=true;
+  if(!downAt || !downAt.moved) return;
+  takeCam();
+  if(ptrs.size===2){
+    const [a,b]=[...ptrs.values()]; const d=Math.hypot(a.x-b.x,a.y-b.y), cx=(a.x+b.x)/2, cy=(a.y+b.y)/2;
+    if(pinch){ camManual.r=clamp(camManual.r*pinch.d/d, 3, 500); pan(cx-pinch.cx, cy-pinch.cy); }
+    pinch={d,cx,cy}; return;
+  }
+  if(p.b===2 || p.sh) pan(dx,dy);
+  else orbit(dx,dy);
+});
+function pan(dx,dy){
+  const q=camManual.q, k = 2*camManual.r*Math.tan(camera.fov*Math.PI/360)/cvs.clientHeight;
+  camManual.t.addScaledVector(AX(1,0,0,q), -dx*k).addScaledVector(AX(0,1,0,q), dy*k);
+}
+function endPtr(e){
+  const wasClick = downAt && !downAt.moved && ptrs.size===1 && e.type==='pointerup';
+  ptrs.delete(e.pointerId); if(ptrs.size<2) pinch=null;
+  if(wasClick) pick(e);
+  if(ptrs.size===0) downAt=null;
+}
+cvs.addEventListener('pointerup', endPtr); cvs.addEventListener('pointercancel', endPtr);
+cvs.addEventListener('wheel', e=>{ e.preventDefault(); takeCam(); camManual.r=clamp(camManual.r*Math.exp(e.deltaY*0.0012), 3, 500); }, {passive:false});
+const ray = new THREE.Raycaster();
+function pick(e){
+  const r=cvs.getBoundingClientRect(); const v=new THREE.Vector2(((e.clientX-r.left)/r.width)*2-1, -((e.clientY-r.top)/r.height)*2+1);
+  ray.setFromCamera(v,camera);
+  const caps=[cur.k0,cur.k1].map(k=>cur.parts['cap'+k].mesh).filter(m=>m.visible);
+  const hit=ray.intersectObjects(caps,false)[0]; if(!hit) return;
+  const k=hit.object.userData.part.slice(3);
+  pressKey(k);
+}
+function pressKey(k){
+  const P=pose(t);
+  if(!P.assembled){ toast('键座板锁好以后才能试按（时间轴拖到第 3 步之后）'); return; }
+  focusKey=k; sliderP=null; click={k, t0:performance.now()};
+}
+function clickPress(now){
+  if(!click) return null; const s=(now-click.t0)/1000;
+  if(s>1.0){ click=null; return null; }
+  const v = s<.3 ? STOP*ease(s/.3) : s<.5 ? STOP : STOP*(1-ease((s-.5)/.5));
+  return {k:click.k, v};
+}
+
+/* ---------- 标注 ---------- */
+const labelsEl=$('labels'), svg=$('leaders'), labNodes=new Map();
+const v3=(x,y,z)=>new THREE.Vector3(x,y,z);
+function bb(R,name,fx,fy,fz){ const b=R.parts[name].gF.boundingBox; return v3(lerp(b.min.x,b.max.x,fx),lerp(b.min.y,b.max.y,fy),lerp(b.min.z,b.max.z,fz)); }
+function labelList(R,P,pr){
+  const L=[], s=P.step, k0=R.k0, k1=R.k1, o0=R.M.keys[k0].o, o1=R.M.keys[k1].o;
+  const capZ = k => P.cap - (pr[k]||0);
+  const scr0 = R.groups.scr[0].position;
+  if(s===0){
+    L.push(['a','键帽 '+k1, bb(R,'cap'+k1,.5,.75,.3).add(v3(0,0,P.cap))]);
+    L.push(['b','键帽 '+k0, bb(R,'cap'+k0,.5,.25,.3).add(v3(0,0,P.cap))]);
+    L.push(['c','开关 SKHLAJA010 ×2', bb(R,'body'+k0,1,.5,.7).add(v3(0,0,P.sw))]);
+    L.push(['d',R.names.seat, bb(R,'seat',.95,.6,.5).add(v3(0,0,P.seat))]);
+    L.push(['e','M2×5 ×2', v3(scr0.x,scr0.y,bb(R,'screw0',.5,.5,.3).z+P.scr)]);
+    L.push(['f',R.names.shell+'（局部）', bb(R,'shell',.85,.92,.8)]);
+  } else if(s===1){
+    const tp=R.M.keys[k0].lead_tips[1];
+    L.push(['g','卡脚 ×2 插进 φ1.25 孔', v3(tp[0],tp[1],ST.S_MF-1.2+P.sw)]);
+    L.push(['h','开关底面贴平键座板', bb(R,'body'+k1,1,.5,.05).add(v3(0,0,P.sw))]);
+  } else if(s===2){
+    L.push(['i','翻边每边比开口大 1.0，从里面挡住', bb(R,'cap'+k1,0,.5,.15).add(v3(0,0,P.cap))]);
+    L.push(['j','键帽面和壳面齐平', v3(o0[0],o0[1]-1,-0.2)]);
+  } else if(s===3){
+    L.push(['k','M2×5（不要拧死）', v3(scr0.x,scr0.y,bb(R,'screw0',.5,.5,.2).z+P.scr)]);
+    L.push(['l','壳内螺钉柱', v3(scr0.x,scr0.y,-6.0)]);
+  } else if((s===4 || s===7) && P.secNow){        // 内部间隙只在剖开时标
+    const g=physics(pr[k0]||0);
+    L.push(['m','压柱', v3(0,o0[1]-0.9,ST.S_PL+0.15+capZ(k0)+0)]);
+    L.push(['n','开关按杆（自带弹簧 '+SW.force_N+' N）', v3(0,o0[1]+0.6,ST.S_STEM-0.35-g.tr)]);
+    L.push(['o','止挡柱', v3(R.post[0],o0[1]+R.post[1],ST.S_POST+0.6+capZ(k0))]);
+    L.push(['p','空 '+g.gap.toFixed(2), v3(0,o0[1]+0.2,ST.S_STEM+g.gap/2-g.tr), 'dim']);
+    L.push(['q','空 '+g.stop.toFixed(2), v3(R.post[0],o0[1]+R.post[1],ST.S_MF+g.stop/2), 'dim']);
+    if(g.on) L.push(['r','导通', v3(0,o0[1],ST.S_MF+1.2), 'ok']);
+  } else if(s===5){
+    if(P.cut<1){ const tp=R.M.keys[k0].lead_tips[0]; L.push(['s','剪掉 1.1 → 板背只留 0.8', v3(tp[0],tp[1],(R.M.keys[k0].s_raw+tp[2])/2+P.sw-6*P.cut)]); }
+    L.push(['t',R.names.seat+'背面', bb(R,'seat',.9,.15,0).add(v3(0,0,P.seat))]);
+  } else if(s===6){
+    const tp=R.M.keys[k0].lead_tips;
+    L.push(['u','焊点：烙铁 ≤2 秒', v3(tp[1][0],tp[1][1],tp[1][2]-.3+P.sw)]);
+    if(P.wire>.5){ L.push(['v','信号线（1 脚）', R.wires[0].geometry.parameters.path.getPoint(.55).add(v3(0,0,P.sw))]); L.push(['w','地线（2 脚，开关不分正负）', R.wires[1].geometry.parameters.path.getPoint(.8).add(v3(0,0,P.sw))]); }
+  } else if(s===7){
+    L.push(['x','线随键座板一起装回', R.wires[0].geometry.parameters.path.getPoint(.7).add(v3(0,0,P.sw))]);
+  }
+  return L;
+}
+function drawLabels(R,P,pr){
+  const W=cvs.clientWidth, H=cvs.clientHeight, list = labelsOn ? labelList(R,P,pr) : [];
+  const seen=new Set(), items=[];
+  const mw = camera.matrixWorldInverse;
+  for(const [id,text,pos,cls] of list){
+    const v=pos.clone().project(camera); if(v.z>1||v.z<-1) continue;
+    const ax=(v.x+1)/2*W, ay=(1-v.y)/2*H;
+    let n=labNodes.get(id);
+    if(!n){ n=document.createElement('div'); n.className='lab'; labelsEl.appendChild(n); labNodes.set(id,n); }
+    if(n.textContent!==text) n.textContent=text;
+    n.className='lab'+(cls?' '+cls:'');
+    n.style.display='block';
+    seen.add(id); items.push({id,n,ax,ay,w:n.offsetWidth,h:n.offsetHeight});
+  }
+  const fl=freeBox.l+6, fr=W-freeBox.r-6, fb=H-freeBox.b-6;
+  for(let i=items.length-1;i>=0;i--){ const it=items[i]; if(it.ax<fl||it.ax>fr||it.ay>fb||it.ay<6){ it.n.style.display='none'; seen.delete(it.id); items.splice(i,1); } }
+  const cx=(fl+fr)/2, cy=fb*.5;
+  for(const it of items){
+    let dx=it.ax-cx, dy=it.ay-cy; const l=Math.hypot(dx,dy)||1; dx/=l; dy/=l;
+    if(Math.abs(dx)<.35) dx = dx<0?-.35:.35;
+    const side = dx<0 ? -1 : 1;
+    it.x = it.ax + side*46 + (side<0 ? -it.w : 0);
+    it.y = it.ay + dy*40 - it.h/2;
+    it.side=side;
+  }
+  for(const side of [-1,1]){
+    const g=items.filter(i=>i.side===side).sort((a,b)=>a.y-b.y);
+    for(let i=1;i<g.length;i++) if(g[i].y < g[i-1].y+g[i-1].h+6) g[i].y = g[i-1].y+g[i-1].h+6;
+  }
+  let lines='';
+  for(const it of items){
+    it.x=clamp(it.x,fl,Math.max(fl,fr-it.w)); it.y=clamp(it.y,6,Math.max(6,fb-it.h));
+    it.n.style.transform=`translate(${it.x.toFixed(1)}px,${it.y.toFixed(1)}px)`;
+    const ex = it.side<0 ? it.x+it.w : it.x, ey=it.y+it.h/2;
+    const col = it.n.classList.contains('dim') ? '#DD5420' : it.n.classList.contains('ok') ? '#1D7F46' : '#46505B';
+    lines += `<line x1="${it.ax.toFixed(1)}" y1="${it.ay.toFixed(1)}" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}" stroke="${col}" stroke-width="1.2"/><circle cx="${it.ax.toFixed(1)}" cy="${it.ay.toFixed(1)}" r="2.6" fill="${col}"/>`;
+  }
+  svg.innerHTML=lines;
+  for(const [id,n] of labNodes) if(!seen.has(id)) n.style.display='none';
+}
+
+/* ---------- 每帧 ---------- */
+let secState=null;
+function setSection(R,on){
+  for(const p of R.matsAll){
+    if(on && !p.gS){ p.mesh.visible=false; p.edges.visible=false; continue; }
+    p.mesh.visible=true; p.edges.visible=true;
+    p.mesh.geometry = on ? p.gS : p.gF; p.edges.geometry = on ? p.eS : p.eF;
+  }
+}
+function tint(p, on, pulse){
+  for(const m of p.ms){ m.emissive.copy(on?ACC:INK).multiplyScalar(on?0.12+0.08*pulse:0); }
+  p.lm.color.copy(on?ACC:INK); p.lm.opacity = on? .9 : .42;
+}
+function frame(now){
+  const R=cur, P=pose(t);
+  // 按压：时间轴 / 点击 / 滑块
+  const pr={}; pr[R.k0]=P.press; pr[R.k1]=0;
+  const cp=clickPress(now);
+  if(cp){ pr[cp.k]=cp.v; }
+  else if(sliderP!==null && P.assembled){ pr[focusKey]=sliderP; }
+  const fk = (cp||sliderP!==null) ? focusKey : R.k0;
+  // 位姿
+  for(const k of [R.k0,R.k1]){
+    R.capG[k].position.z = P.cap - pr[k];
+    R.stemG[k].position.z = -physics(pr[k]).tr;
+  }
+  R.groups.sw.position.z = P.sw; R.groups.seat.position.z = P.seat;
+  R.groups.scr.forEach(g=>{ g.position.z=P.scr; g.rotation.z=P.rot; });
+  for(const k of [R.k0,R.k1]){
+    const lp=R.leadMat[k]; R.leadG[k].position.z = -6*P.cut; R.leadG[k].visible = P.cut<1;
+    lp.ms[0].opacity = lp.ms[1].opacity = 1-P.cut; lp.lm.opacity = .42*(1-P.cut);
+  }
+  const sec = secOv!==null ? secOv : P.sec; P.secNow = sec;
+  R.solders.forEach(s=>{ s.visible=P.solder>0 && !(sec&&s.userData.cutAway); s.scale.set(P.solder,P.solder,.8*P.solder); });
+  R.wires.forEach(w=>{ w.visible=P.wire>0 && !(sec&&w.userData.cutAway); w.geometry.setDrawRange(0, Math.floor(w.userData.n*P.wire/3)*3); });
+  if(secState!==sec){ setSection(R,sec); secState=sec; $('tSec').classList.toggle('on',sec); }
+  const gA = ghostOv!==null ? (ghostOv?1:0) : P.ghost;
+  R.ghost.visible = gA>0.01; R.ghostMats.forEach(([m,o])=>m.opacity=o*gA);
+  $('tGhost').classList.toggle('on', gA>0.5);
+  // 高亮正在动的零件
+  const pulse = .5+.5*Math.sin(now/260);
+  const act=new Set(P.active);
+  for(const [n,p] of Object.entries(R.parts)){
+    let on=false;
+    if(act.has('cap0') && n==='cap'+R.k0) on=true;
+    if(act.has('stem0') && n==='stem'+R.k0) on=true;
+    if(act.has('cap') && n.startsWith('cap')) on=true;
+    if(act.has('sw') && (n.startsWith('body')||n.startsWith('stem')||n.startsWith('lead'))) on=true;
+    if(act.has('seat') && n==='seat') on=true;
+    if(act.has('scr') && n.startsWith('screw')) on=true;
+    if(act.has('lead') && n.startsWith('lead')) on=true;
+    if(cp && n==='cap'+cp.k) on=true;
+    tint(p,on,pulse);
+  }
+  // 镜头
+  applyCam(camManual ? camManual : autoCam(R,t));
+  renderer.render(scene,camera);
+  drawLabels(R,P,pr);
+  // 读数
+  const g=physics(pr[fk]||0);
+  $('mKey').textContent='键 '+fk;
+  $('rP').textContent=g.p.toFixed(2)+' mm';
+  $('rG').textContent=g.gap.toFixed(2)+' mm';
+  $('rT').textContent=g.tr.toFixed(2)+' / '+TRAVEL.toFixed(2);
+  $('rBar').style.width=(g.tr/TRAVEL*100).toFixed(1)+'%';
+  $('rS').textContent=g.stop.toFixed(2)+' mm';
+  const dmm=$('dmm'); dmm.classList.toggle('on',g.on);
+  $('dmmV').textContent = g.on ? '嘀——' : 'OL';
+  $('dmmT').innerHTML = g.on ? '导通：开关走完 '+TRAVEL+' 行程<br>止挡柱同时落到键座板上' : '万用表蜂鸣档<br>夹住键座背后两只卡脚';
+  beep(g.on);
+  const ok=P.assembled; $('press').disabled=!ok; $('pressBtn').disabled=!ok;
+  if(sliderP===null && !cp) $('press').value=g.p;
+  // 步骤
+  if(P.step!==lastStep){
+    lastStep=P.step; secOv=null; ghostOv=null; const S=STEPS[P.step];
+    $('capN').textContent=P.step; $('capT').textContent=S.title; $('capP').textContent=S.text;
+    document.querySelectorAll('#steps button').forEach((b,i)=>b.classList.toggle('on',i===P.step));
+    $('fix').hidden = !(P.step===4||P.step===7);
+    resize();                                   // 字幕高度变了，重算空白区
+  }
+  $('scrub').value=t; $('time').textContent=t.toFixed(1)+' / '+T_END+' s';
+}
+let prev=performance.now();
+function loop(now){
+  const dt=Math.min(.1,(now-prev)/1000); prev=now;
+  if(playing){ t+=dt*speed; if(t>T_END){ t=0; } }
+  frame(now);
+  requestAnimationFrame(loop);
+}
+
+/* ---------- 声音（点了「蜂鸣声」才响） ---------- */
+let ac=null, gain=null;
+function beep(on){
+  if(!sound||!ac) return;
+  gain.gain.setTargetAtTime(on?0.06:0, ac.currentTime, 0.012);
+}
+
+/* ---------- 界面 ---------- */
+const stepsEl=$('steps');
+STEPS.forEach((s,i)=>{ const li=document.createElement('li'); const b=document.createElement('button'); b.type='button'; b.textContent=s.title; b.onclick=()=>{ t=s.t0+0.01; sliderP=null; }; li.appendChild(b); stepsEl.appendChild(li); });
+const ticks=$('ticks'); STEPS.forEach(s=>{ const i=document.createElement('i'); i.style.left=(s.t0/T_END*100)+'%'; ticks.appendChild(i); });
+function setPlay(p){ playing=p; $('playIco').innerHTML = p ? '<path d="M3 1.5h3v11H3zM8 1.5h3v11H8z"/>' : '<path d="M3 1.5v11l9-5.5z"/>'; if(p) sliderP=null; }
+setPlay(playing);
+$('play').onclick=()=>setPlay(!playing);
+$('scrub').addEventListener('input',e=>{ t=+e.target.value; sliderP=null; setPlay(false); });
+document.querySelectorAll('#speed button').forEach(b=>b.onclick=()=>{ speed=+b.dataset.s; document.querySelectorAll('#speed button').forEach(x=>x.classList.toggle('on',x===b)); });
+function setMod(mk){
+  cur.root.visible=false; cur=MODS[mk]; cur.root.visible=true; secState=null; focusKey=cur.k0; click=null; sliderP=null;
+  labNodes.forEach(n=>n.remove()); labNodes.clear();
+  $('mFront').classList.toggle('on',mk==='front'); $('mBack').classList.toggle('on',mk==='back');
+}
+$('mFront').onclick=()=>setMod('front'); $('mBack').onclick=()=>setMod('back');
+$('tSec').onclick=()=>{ secOv = !(secOv!==null?secOv:pose(t).sec); };
+$('tGhost').onclick=()=>{ ghostOv = !(ghostOv!==null?ghostOv:pose(t).ghost>.5); };
+$('tLab').onclick=()=>{ labelsOn=!labelsOn; $('tLab').classList.toggle('on',labelsOn); };
+$('tSnd').onclick=()=>{
+  sound=!sound; $('tSnd').classList.toggle('on',sound);
+  if(sound && !ac){ try{ ac=new (window.AudioContext||window.webkitAudioContext)(); const o=ac.createOscillator(); o.type='square'; o.frequency.value=2700; gain=ac.createGain(); gain.gain.value=0; o.connect(gain).connect(ac.destination); o.start(); }catch(e){ sound=false; $('tSnd').classList.remove('on'); toast('这个浏览器不让放声音'); } }
+  if(!sound && gain) gain.gain.setTargetAtTime(0, ac.currentTime, .01);
+};
+$('camBtn').onclick=()=>{ camManual=null; $('camBtn').hidden=true; };
+$('press').addEventListener('input',e=>{ if(!pose(t).assembled) return; setPlay(false); click=null; sliderP=+e.target.value; });
+$('pressBtn').onclick=()=>pressKey(focusKey);
+window.addEventListener('keydown',e=>{
+  if(e.target.closest && e.target.closest('input')) return;
+  if(e.code==='Space'){ e.preventDefault(); setPlay(!playing); }
+  if(e.code==='ArrowRight'){ const i=Math.min(STEPS.length-1,stepAt(t)+1); t=STEPS[i].t0+0.01; }
+  if(e.code==='ArrowLeft'){ const i=Math.max(0,stepAt(t)-(t-STEPS[stepAt(t)].t0<1?1:0)); t=STEPS[i].t0+0.01; }
+});
+let toastT=0; function toast(s){ const el=$('toast'); el.textContent=s; el.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>el.classList.remove('show'),2200); }
+function resize(){
+  const w=view.clientWidth, h=view.clientHeight; renderer.setSize(w,h,false); camera.aspect=w/Math.max(1,h);
+  if(getComputedStyle($('left')).position==='absolute'){           // 桌面：面板浮在视口上，算出中间空白区
+    const vr=view.getBoundingClientRect(), L=$('left').getBoundingClientRect(), Rt=$('right').getBoundingClientRect(), B=$('cap').getBoundingClientRect();
+    freeBox={l:Math.max(0,L.right-vr.left), r:Math.max(0,vr.right-Rt.left), b:Math.max(0,vr.bottom-B.top)};
+  } else freeBox={l:0,r:0,b:0};
+}
+window.addEventListener('resize', resize);
+new ResizeObserver(resize).observe(view); resize();
+window.__ka = {get t(){return t}, set t(v){t=v}, setPlay, setMod, pose, MODS, cam:camera};   // 调试 / 自测入口
+requestAnimationFrame(loop);
+})();
+</script>
