@@ -40,9 +40,11 @@ S_MF = S_STEM - SW['H_tot']   # 开关安装面 = 键座板正面
 PT = 1.2                      # 开关下面键座板厚
 S_PB = S_MF - PT
 S_POST = S_MF + STOP          # 止挡柱端面
-TAIL_TRIM, TAIL_RAW = 2.3, 3.4     # 板背以外：剪过脚 0.8+焊点半径+线半径 / 没剪 1.9+…（焊点 φ1.6、线 φ1.4 为假设）
-SLOT_W = 1.6
-POST_UW = (4.7, 2.9)
+TAIL_TRIM, TAIL_RAW = 2.5, 3.6     # 板背以外：剪过脚 0.8+焊点半径+线半径 / 没剪 1.9+…（焊点 φ2.0、线 φ1.4 为假设）
+LEAD_R = 1.0                       # 引脚沾了焊锡按 φ2.0 包络（用户：「引脚可能会沾一些焊锡」）
+SLOT_W = 2 * LEAD_R + 0.4          # 键座开口槽 2.4（原 1.6），焊锡包络单边留 0.2
+SLOT_BACK = LEAD_R + 0.2           # 槽从引脚中心再往里开 1.2（原 0.45），沾锡的脚也能推到位
+POST_UW = (5.1, 2.9)               # 背键止挡柱外移（原 4.7），让开加宽的槽
 CAP_BACK = dict(hu=5.0, hw=4.0, r=1.5)     # 背键露出面 10×8（u 沿 X、w 沿 Y）
 BACK = dict(V=(0.0, 58.0), S=(0.0, 42.5))  # 背键中心（用户确认 V58；S 由 41 上移到 42.5 让开扬声器前腔顶墙 Y37.2）
 WIRE_D = 2.2                               # 两根 φ1.4 杜邦线一组的圆包络
@@ -245,7 +247,7 @@ def seat_plate(fr, s_mf, open_dir, hu=6.5, hw=4.6, ears=None, name=''):
             pl = pl.fuse(lprism(fr, cu, cw, 2.4, 2.4, 1.2, s0, s_mf))
     for sg in (-1, 1):
         u = sg * SW['pitch'] / 2
-        w0, w1 = (-0.45, hw + 0.5) if open_dir > 0 else (-hw - 0.5, 0.45)
+        w0, w1 = (-SLOT_BACK, hw + 0.5) if open_dir > 0 else (-hw - 0.5, SLOT_BACK)
         pl = pl.cut(lbox(fr, u - SLOT_W / 2, u + SLOT_W / 2, w0, w1, s0 - 0.5, s_mf + 0.5))
     iw = SW['D'] / 2 + 0.1
     if open_dir < 0:
@@ -254,7 +256,7 @@ def seat_plate(fr, s_mf, open_dir, hu=6.5, hw=4.6, ears=None, name=''):
         back = lbox(fr, -3.3, 3.3, -iw - 0.6, -iw, s_mf, s_mf + 1.2)
     stops = []
     for sg in (-1, 1):
-        a, b_ = (iw - 1.2, iw) if open_dir < 0 else (-iw, -iw + 1.2)
+        a, b_ = (LEAD_R + 0.3, iw) if open_dir < 0 else (-iw, -LEAD_R - 0.3)    # 挡块让开沾锡的脚（离包络 0.3）
         stops.append(lbox(fr, sg * 3.1 if sg > 0 else -3.7, 3.7 if sg > 0 else -3.1, a, b_, s_mf, s_mf + 1.0))
     tab_w = (-iw - 0.9, -iw - 0.15) if open_dir < 0 else (iw + 0.15, iw + 0.9)
     tab = lbox(fr, -1.6, 1.6, tab_w[0], tab_w[1], s_mf, s_mf + 0.7)
@@ -268,8 +270,8 @@ def seat_plate(fr, s_mf, open_dir, hu=6.5, hw=4.6, ears=None, name=''):
 def switch_env(fr, s_mf, tail):
     body = lbox(fr, -3.0, 3.0, -1.75, 1.75, s_mf, s_mf + SW['H_body'])
     stem = lbox(fr, -SW['stem_w'] / 2, SW['stem_w'] / 2, -SW['stem_d'] / 2, SW['stem_d'] / 2, s_mf + SW['H_body'] - 0.01, s_mf + SW['H_tot'])
-    leads = [lbox(fr, sg * 3.25 - 0.25, sg * 3.25 + 0.25, -0.4, 0.4, s_mf - PT - 0.8, s_mf + 1.0) for sg in (-1, 1)]
-    tails = [lbox(fr, sg * 3.25 - 0.8, sg * 3.25 + 0.8, -0.8, 0.8, s_mf - PT - tail, s_mf - PT) for sg in (-1, 1)]
+    leads = [lbox(fr, sg * 3.25 - LEAD_R, sg * 3.25 + LEAD_R, -LEAD_R, LEAD_R, s_mf - PT - 0.8, s_mf + 1.0) for sg in (-1, 1)]   # 引脚连焊锡 φ2.0
+    tails = [lbox(fr, sg * 3.25 - LEAD_R, sg * 3.25 + LEAD_R, -LEAD_R, LEAD_R, s_mf - PT - tail, s_mf - PT) for sg in (-1, 1)]
     return union([body, stem] + leads), Part.makeCompound(tails)
 
 
@@ -283,7 +285,7 @@ for k in ('KEY_L', 'KEY_R'):
     sw_, tail = switch_env(fr, t['n_mf'], TAIL_RAW)
     top_seats.append((k, seat, bosses))
     add('SW_' + k[-1] + '_SKHLAJA010', sw_, f'SW {k[-1]} SKHLAJA010（已焊线）', 'switch', '#2f333a', False, '按杆顶离压脚 0.05', 'ALPS SKHLAJA010')
-    add('TAIL_' + k[-1], tail, f'{k[-1]} 脚尾 + 焊点 + 线根包络（按没剪脚算）', 'wires', '#c88845', False, '焊点 φ1.6、线 φ1.4 为假设')
+    add('TAIL_' + k[-1], tail, f'{k[-1]} 脚尾 + 焊点 + 线根包络（按没剪脚算）', 'wires', '#c88845', False, '焊点 φ2.0、线 φ1.4 为假设')
 
 # 背键 V/S：后壳外表面找点 + 差分法线
 def surf_back(x, y, e=1.5):
@@ -329,7 +331,7 @@ for nm, fr in back.items():
         add('TAIL_V', tail_t, 'V 脚尾 + 焊点 + 线根包络（要求剪脚：板背外 0.8）', 'wires', '#c88845', False, '没剪脚的包络另存 TAIL_V_RAW 做核对')
         add('TAIL_V_RAW', tail, 'V 脚尾包络（没剪脚，仅核对用）', 'rf', '#c88845', False, '不进装配')
     else:
-        add('TAIL_' + nm, tail, f'{nm} 脚尾 + 焊点 + 线根包络（按没剪脚算）', 'wires', '#c88845', False, '焊点 φ1.6、线 φ1.4 为假设')
+        add('TAIL_' + nm, tail, f'{nm} 脚尾 + 焊点 + 线根包络（按没剪脚算）', 'wires', '#c88845', False, '焊点 φ2.0、线 φ1.4 为假设')
     for i, s in enumerate(screws):
         add(f'M2x5_{nm}_{i + 1}', s, 'M2×5 自攻（键座）', 'fasteners', '#7e898e', False, '', 'Steel')
 
@@ -366,6 +368,10 @@ for k, seat, bosses in top_seats:
     front = front.fuse(seat, 1e-5).fuse(bosses, 1e-5)
 for k in ('KEY_L', 'KEY_R'):
     front = front.cut(objs['SW_' + k[-1] + '_SKHLAJA010'].Shape, 1e-5)
+    # 焊点按 φ2.0 后，脚尾包络外下角碰到头部内壁约 0.16 mm³：前壳让出脚尾包络（局部浅坑），并记下那里剩下的壁厚
+    tl = objs['TAIL_' + k[-1]].Shape
+    front = front.cut(tl, 1e-5)
+    L('tail_wall_' + k[-1], round(tl.distToShape(outer.Shells[0])[0], 2))
 for a in arms:
     front = front.cut(a, 1e-5); rear = rear.cut(a, 1e-5)
 for h in keyholes:

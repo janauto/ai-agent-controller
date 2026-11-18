@@ -21,7 +21,7 @@ for k in ('L', 'R', 'V', 'S'):
         for f in sol.Faces:
             if f.Surface.__class__.__name__ == 'Cylinder':
                 L += f.ParameterRange[3] - f.ParameterRange[2]
-    PT, TAIL_TRIM, TAIL_RAW = 1.2, 2.3, 3.4
+    PT, TAIL_TRIM, TAIL_RAW = 1.2, 2.5, 3.6     # 与 build_v03k.py 一致（焊点 φ2.0）
     t = chk['tails'][k]
     room = (t['gap_trimmed'] + TAIL_TRIM) if k == 'V' else (t['gap_untrimmed'] + TAIL_RAW)
     out[k] = dict(path_mm=round(L, 1), max_below_mount_face_mm=round(PT + room, 2))
