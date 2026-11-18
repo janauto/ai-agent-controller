@@ -1,0 +1,453 @@
+{
+ "illustrations": [
+  {
+   "id": "c1-sketch",
+   "source": "inputs/art/c1-sketch.png",
+   "composition": "用户最初手绘：左边一个方块代表手柄，三条箭头分别标注拇指管键盘区、食指扣扳机、无名指按侧键。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "user_sketch",
+     "kind": "object",
+     "identity_cues": [
+      "手绘方块",
+      "三条标注箭头",
+      "用户原笔迹"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "sketch_device",
+     "subject": "user_sketch",
+     "role": "手柄草图",
+     "stroke_groups": [
+      "方块外形",
+      "侧边竖线",
+      "两个指位弧"
+     ]
+    },
+    {
+     "id": "label_thumb",
+     "subject": "user_sketch",
+     "role": "拇指标注",
+     "stroke_groups": [
+      "弯箭头",
+      "键盘区，拇指"
+     ]
+    },
+    {
+     "id": "label_trigger",
+     "subject": "user_sketch",
+     "role": "扳机标注",
+     "stroke_groups": [
+      "左箭头",
+      "扳机，食指"
+     ]
+    },
+    {
+     "id": "label_side",
+     "subject": "user_sketch",
+     "role": "侧键标注",
+     "stroke_groups": [
+      "长箭头",
+      "侧键，无名指"
+     ]
+    }
+   ],
+   "outline_order": [
+    "sketch_device",
+    "label_thumb",
+    "label_trigger",
+    "label_side"
+   ],
+   "fill_order": [
+    "sketch_device",
+    "label_thumb",
+    "label_trigger",
+    "label_side"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "c1-sketch-n1",
+     "narration_quote": "这是交给 AI 的第一份输入：拇指管键盘区，食指扣扳机，无名指按侧键。",
+     "observable": "用户原稿的方块与三条标注被逐笔重描"
+    }
+   ]
+  },
+  {
+   "id": "b01-id01",
+   "source": "inputs/art/b01-id01.png",
+   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "evolve_arrow",
+     "kind": "object",
+     "identity_cues": [
+      "弧形箭头"
+     ]
+    },
+    {
+     "id": "id01_controller",
+     "kind": "object",
+     "identity_cues": [
+      "斜顶两颗按键",
+      "食指扳机",
+      "深色握垫",
+      "收腰握柄"
+     ]
+    },
+    {
+     "id": "blob",
+     "kind": "object",
+     "identity_cues": [
+      "纯黑圆豆小人",
+      "白点眼",
+      "火柴四肢"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "evolve_arrow",
+     "subject": "evolve_arrow",
+     "role": "演变箭头",
+     "stroke_groups": [
+      "弧线",
+      "箭头"
+     ]
+    },
+    {
+     "id": "id01_controller",
+     "subject": "id01_controller",
+     "role": "外观主体",
+     "stroke_groups": [
+      "机身外轮廓",
+      "顶面两键",
+      "扳机",
+      "握垫",
+      "灯带"
+     ]
+    },
+    {
+     "id": "blob",
+     "subject": "blob",
+     "role": "角色",
+     "stroke_groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ]
+    }
+   ],
+   "outline_order": [
+    "evolve_arrow",
+    "id01_controller",
+    "blob"
+   ],
+   "fill_order": [
+    "evolve_arrow",
+    "id01_controller",
+    "blob"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "b01-id01-n1",
+     "narration_quote": "AI 照着它出了三十个外观，第一版选中这一款：斜顶两颗按键，食指扳机，掌心一块深色握垫。",
+     "observable": "ID-01 外观的两键、扳机和深色握垫"
+    }
+   ]
+  },
+  {
+   "id": "a2-modules",
+   "source": "inputs/art/a2-modules.png",
+   "composition": "左上一团缠在一起的线（第一版原理图只有机器看得懂），弧形箭头指向下方两列四行八个功能框，每框一个小图标；主控芯片橙色；右上小豆人挠头。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "tangle",
+     "kind": "object",
+     "identity_cues": [
+      "缠线团"
+     ]
+    },
+    {
+     "id": "blob",
+     "kind": "object",
+     "identity_cues": [
+      "纯黑圆豆小人"
+     ]
+    },
+    {
+     "id": "module_grid",
+     "kind": "object",
+     "identity_cues": [
+      "八个功能框",
+      "芯片",
+      "电池",
+      "升降箭头",
+      "坐标轴",
+      "麦克风",
+      "喇叭",
+      "振动",
+      "按键"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "tangle",
+     "subject": "tangle",
+     "role": "缠线",
+     "stroke_groups": [
+      "缠线"
+     ]
+    },
+    {
+     "id": "tangle_arrow",
+     "subject": "tangle",
+     "role": "指引箭头",
+     "stroke_groups": [
+      "弧形箭头"
+     ]
+    },
+    {
+     "id": "blob",
+     "subject": "blob",
+     "role": "角色",
+     "stroke_groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ]
+    },
+    {
+     "id": "row1",
+     "subject": "module_grid",
+     "role": "第一行模块",
+     "stroke_groups": [
+      "主控框",
+      "充电框"
+     ]
+    },
+    {
+     "id": "row2",
+     "subject": "module_grid",
+     "role": "第二行模块",
+     "stroke_groups": [
+      "升降压框",
+      "姿态框"
+     ]
+    },
+    {
+     "id": "row3",
+     "subject": "module_grid",
+     "role": "第三行模块",
+     "stroke_groups": [
+      "麦克风框",
+      "功放框"
+     ]
+    },
+    {
+     "id": "row4",
+     "subject": "module_grid",
+     "role": "第四行模块",
+     "stroke_groups": [
+      "振动框",
+      "按键框"
+     ]
+    }
+   ],
+   "outline_order": [
+    "tangle",
+    "tangle_arrow",
+    "blob",
+    "row1",
+    "row2",
+    "row3",
+    "row4"
+   ],
+   "fill_order": [
+    "tangle",
+    "tangle_arrow",
+    "blob",
+    "row1",
+    "row2",
+    "row3",
+    "row4"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "a2-modules-n1",
+     "narration_quote": "第一版只有机器看得懂，人看不懂。",
+     "observable": "左上一团缠线"
+    },
+    {
+     "id": "a2-modules-n2",
+     "narration_quote": "按功能拆成八块",
+     "observable": "两列四行八个功能框"
+    }
+   ]
+  },
+  {
+   "id": "a1-board",
+   "source": "inputs/art/a1-board.png",
+   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧小豆人比两根手指。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "board",
+     "kind": "object",
+     "identity_cues": [
+      "板框",
+      "橙色主控模组",
+      "器件外框",
+      "安装孔"
+     ]
+    },
+    {
+     "id": "dimensions",
+     "kind": "object",
+     "identity_cues": [
+      "尺寸箭头"
+     ]
+    },
+    {
+     "id": "blob",
+     "kind": "object",
+     "identity_cues": [
+      "纯黑圆豆小人",
+      "两根手指"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "board",
+     "subject": "board",
+     "role": "板框与器件",
+     "stroke_groups": [
+      "板框",
+      "模组",
+      "器件",
+      "孔",
+      "横向尺寸线"
+     ]
+    },
+    {
+     "id": "height_dim",
+     "subject": "dimensions",
+     "role": "长度尺寸",
+     "stroke_groups": [
+      "竖向尺寸线"
+     ]
+    },
+    {
+     "id": "blob",
+     "subject": "blob",
+     "role": "角色",
+     "stroke_groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢",
+      "比两指的手"
+     ]
+    }
+   ],
+   "outline_order": [
+    "board",
+    "height_dim",
+    "blob"
+   ],
+   "fill_order": [
+    "board",
+    "height_dim",
+    "blob"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "a1-board-n1",
+     "narration_quote": "它宽二十四毫米，长九十四点五毫米，差不多两根手指宽。",
+     "observable": "真实比例的细长板框与两根手指"
+    }
+   ]
+  },
+  {
+   "id": "d4-v03",
+   "source": "inputs/art/d4-v03.png",
+   "composition": "第一版 PACK V0.3 外壳侧视（与 ID-01 左视同角度）：外轮廓、前后壳分缝、顶键与语音键帽；壳内透视竖立的橙色主板、电池与喇叭占位；右侧小豆人指着外壳。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "shell_v03",
+     "kind": "object",
+     "identity_cues": [
+      "第一版外壳侧视",
+      "前后壳分缝",
+      "顶键",
+      "竖立的橙色主板",
+      "电池占位",
+      "喇叭占位"
+     ]
+    },
+    {
+     "id": "blob",
+     "kind": "object",
+     "identity_cues": [
+      "纯黑圆豆小人"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "shell_v03",
+     "subject": "shell_v03",
+     "role": "外壳与内部",
+     "stroke_groups": [
+      "外轮廓",
+      "分缝",
+      "主板",
+      "电池",
+      "喇叭"
+     ]
+    },
+    {
+     "id": "blob",
+     "subject": "blob",
+     "role": "角色",
+     "stroke_groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ]
+    }
+   ],
+   "outline_order": [
+    "shell_v03",
+    "blob"
+   ],
+   "fill_order": [
+    "shell_v03",
+    "blob"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "d4-v03-n1",
+     "narration_quote": "板子按原尺寸竖着放进外壳，旁边给电池和喇叭留好位置",
+     "observable": "壳内竖立的橙色主板与电池、喇叭占位"
+    }
+   ]
+  }
+ ]
+}

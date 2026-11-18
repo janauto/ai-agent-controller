@@ -1,0 +1,24 @@
+{
+ "base": "inputs/art/d4-v03.png",
+ "width": 760,
+ "top": 640,
+ "paper": "#F2EFE8",
+ "layers": {
+  "title_1": {
+   "text": "一张草图",
+   "font": "hand",
+   "size": 136,
+   "color": "#22262B",
+   "y": 190
+  },
+  "title_2": {
+   "text": "怎么变成电路板？",
+   "font": "hand",
+   "size": 118,
+   "color": "#C4553E",
+   "y": 380
+  }
+ },
+ "brief": "封面：结果前置。底图为第 4 页同一幅第一版 PACK V0.3 外壳侧视透视（壳内竖立橙色主板，小豆人指着它）；标题两行与首句同义：『一张草图 / 怎么变成电路板？』。文字为可编辑图层，不让生图模型写字。",
+ "prompt": "No image model. cover.py composes inputs/art/d4-v03.png (already reviewed) on paper #F2EFE8, width 760, top 640, with two handwriting text layers."
+}

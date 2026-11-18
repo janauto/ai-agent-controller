@@ -1,0 +1,1 @@
+No image model. tools/build_shell_pictures.py sketch_picture(): user photo -> illumination flattening (gaussian 30) -> ink < 0.62 -> opening -> drop components < 60 px -> crop -> scale to 1060 px wide; doodle strokes none.

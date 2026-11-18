@@ -1,0 +1,1 @@
+No image model. cover.py composes inputs/art/d4-v03.png (already reviewed) on paper #F2EFE8, width 760, top 640, with two handwriting text layers.

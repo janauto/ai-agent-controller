@@ -1,0 +1,30 @@
+{
+ "_note": "本片的图不经 art_pipeline gen 生成：四幅由真实 Gerber/CAD/用户原稿程序化合成（tools/），ID-01 线稿由 codex_image.py 按 design/briefs/b01-id01.md 出图后程序上色。此文件仅供 art_pipeline review/status 读取。",
+ "style": {
+  "brief": [
+   "4 号小豆人黑色涂鸦信息图，完整配方见 style/recipes/4.md"
+  ]
+ },
+ "images": {
+  "c1-sketch": {
+   "page": "p01",
+   "use": "用户原稿"
+  },
+  "b01-id01": {
+   "page": "p01",
+   "use": "第一版外观 ID-01"
+  },
+  "a2-modules": {
+   "page": "p02",
+   "use": "八模块"
+  },
+  "a1-board": {
+   "page": "p03",
+   "use": "两指宽的板"
+  },
+  "d4-v03": {
+   "page": "p04",
+   "use": "第一版外壳侧视"
+  }
+ }
+}

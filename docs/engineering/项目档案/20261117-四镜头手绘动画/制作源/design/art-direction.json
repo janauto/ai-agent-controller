@@ -1,0 +1,83 @@
+{
+ "dependency_sha256": "fbbfd33d70f729011b6a6bc232851c116cd4a89ead2adea4462888a6ce26fc1a",
+ "style_sha256": "37fef7f00aa132394eaaf43820a1eda56bf28b1f2b74559058ef0d0c5a363cd7",
+ "images": [
+  {
+   "source": "../inputs/art/c1-sketch.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/c1-sketch.md",
+   "prompt_file": "prompts/c1-sketch.txt",
+   "status": "pass",
+   "evidence": "已看原图与配准后的源图：用户原稿的方块、两个指位弧、三条箭头和「键盘区,拇指 / 扳机,食指 / 侧键,无名指」全部保留，只去掉纸色和阴影；没有新增或重画任何笔画。规划尺寸 720 px 下 104 笔、最短 7.69 s，线稿门禁通过（540 px 时短笔比 0.178 超限，已改规划尺寸）。line_first 配准 status=pass。",
+   "brief_sha256": "c446bb382da3a0dec32cf6e52bf2138dde4777d13860e78df13d7ae7b30b81fe",
+   "prompt_sha256": "2ef520494a22987623c212a0252b4f5bdc1f52c2120f0490e976f83e67da20e3",
+   "sha256": "95c7d6881c7c9e1f04818a874bfc6060bc39fb338fc75374a243bcbc7842e227"
+  },
+  {
+   "source": "../inputs/art/b01-id01.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/b01-id01.md",
+   "prompt_file": "prompts/b01-id01.txt",
+   "status": "pass",
+   "evidence": "已看 Codex 线稿与合成后的源图：外形与 ID-01 左视图一致（斜顶两键、食指扳机、收腰握柄、掌心握垫、头部灯带），无手、无文字、无背景；按 ID-01 配色把两键、扳机、握垫填深灰 #4A4F57，灯带为唯一橙色；第一稿扳机橙色+黑握垫易被看成企鹅嘴，已改。左上弧形箭头表示由草图演变，右侧小豆人为同一套程序笔画。22 笔、最短 3.15 s。line_first 配准 status=pass。",
+   "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
+   "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
+   "sha256": "106de51e4557dca8e5c60090bdb573b2f6a16bc46ef8a318ba3d2741eae22415"
+  },
+  {
+   "source": "../inputs/art/a2-modules.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/a2-modules.md",
+   "prompt_file": "prompts/a2-modules.txt",
+   "status": "pass",
+   "evidence": "已看源图：左上缠线团、弧形箭头、两列四行八个圆角框与图标（芯片橙色、电池闪电、升降箭头、坐标轴、麦克风、喇叭、振动、按键），右上小豆人；框内右侧留空给手写标签。67 笔、最短 6.86 s。line_first 配准 status=pass。",
+   "brief_sha256": "bcf1ee760936ca9571278def1026be78867e5dcf871bcf7832a7d7d860603129",
+   "prompt_sha256": "39902ba45e8f48da7422e0bc53b972495d0fe00db9cdbc480e10c67ae5edca37",
+   "sha256": "c06de30d3247359955423e66bb08eef56b19a3f975b07d350b59d0640507e4cb"
+  },
+  {
+   "source": "../inputs/art/a1-board.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/a1-board.md",
+   "prompt_file": "prompts/a1-board.txt",
+   "status": "pass",
+   "evidence": "已看源图：板框与 E24-R7 Gerber 一致（底宽 20 mm、上部 24 mm、长 94.5 mm），三个安装孔位置正确，橙色 ESP32-S3 模组越出板顶 6.7 mm，六颗器件外框；24 mm 横向尺寸线与 94.5 mm 竖向尺寸线；小豆人比两根手指的手已改成闭合手套形，不会被误读。26 笔、最短 3.14 s。line_first 配准 status=pass。",
+   "brief_sha256": "00e3e0b5f80a9ae9939fb2d006c85cba231cb2d7e6ca9ec82a392f8c7356f5a0",
+   "prompt_sha256": "8a03431a79ffc07a24e5643b87cac044b7e00a5c10eec583798900029bddef99",
+   "sha256": "f366bc2613bacbeaf77b43f27051aef45a02308c4dfd9106e87d7bda58629250"
+  },
+  {
+   "source": "../inputs/art/d4-v03.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/d4-v03.md",
+   "prompt_file": "prompts/d4-v03.txt",
+   "status": "pass",
+   "evidence": "已看源图（第二版）：第一版 PACK V0.3 外壳侧视轮廓、前后壳分缝、顶键与语音键帽；壳内橙色为主板连同 52 件器件的真实侧影（DUMMY_MAIN_POPULATED 网格投影，顶部较厚处为 ESP32-S3 模组），电池与喇叭占位外框；小豆人指向外壳。第一版只画 1.2 mm 裸板，全片渲染时窄条内部约 2 px、橙色被上色过程漏掉，故改画带器件外廓。line_first 配准 status=pass。",
+   "brief_sha256": "fd6a0ac654ae96b066a24f18dc9d14fe5079e668774cdeb19c72f1d0ff40106e",
+   "prompt_sha256": "152d4a7b3d921c4dfce92a89901be0dd3b15992453bfecf742e1e3e36fe8cab3",
+   "sha256": "115aaf7e3aa95cacaf9c46bed3eb07d744e1921c919e42a762d38ee05f79533d"
+  },
+  {
+   "source": "../inputs/art/b01-id01-line-codex.png",
+   "method": "generated_under_guidance",
+   "brief_file": "briefs/b01-id01.md",
+   "prompt_file": "prompts/b01-id01.txt",
+   "status": "pass",
+   "evidence": "Codex（codex_image.py，thread 01a1e860…，101.6 s，一次成功）按简报 b01-id01 与提示词出图，参考图 1 为 ID-01 左视图裁图。已看原图：纯黑线白底、全部闭合、无文字无纹理，外形比例与参考一致。",
+   "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
+   "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
+   "sha256": "f3feb5ca0599838f4749a22584232f6ca570d5d39de5a1e13d9978e23750b0fe"
+  },
+  {
+   "source": "../inputs/cover.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/cover.md",
+   "prompt_file": "prompts/cover.txt",
+   "status": "pass",
+   "brief_sha256": "702eb836407a5dd000331528270cbeb2aef2ff30d32e9eceee283c9bf0cd8501",
+   "prompt_sha256": "019c74b1b2489c7964ba1c50a8703d1af4229b8e1e29c80f6a462ca281d0535f",
+   "sha256": "53bd1042d4a50880f74084f42d09ba5c68986ddcf577bb96a6fe1f16cc235103",
+   "evidence": "已看成图（第二版）：米白纸上两行手写标题『一张草图 / 怎么变成电路板？』；底图为更新后的第一版外壳侧视透视，壳内橙色主板（连同器件外廓）清楚可见，小豆人指着它；标题不压主体。"
+  }
+ ]
+}

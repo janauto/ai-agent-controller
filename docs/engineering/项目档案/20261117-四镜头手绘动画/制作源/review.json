@@ -1,0 +1,36 @@
+{
+ "video_sha256": "525887bcae0ecb43bab9fcdf0e0a61b9b1b60571d5a2e4ed72109b889c3db825",
+ "content": {
+  "status": "pass",
+  "evidence": "抽帧看 0.4–73.3 s 共 23 帧（work/review/frames、full、full2）。首句 0.5–5.0 s 提出『草图怎么变成装进外壳的电路板』，封面同义；逐页兑现：p01 原稿重描→ID-01 外观（12.1–16.0 s），p02 缠线→八块并逐个出名，p03 24mm/94.5mm/192 个过孔，p04b2–b3 第一版外壳、主板与电池喇叭占位、清单『已打印成手板 / 装上电路板实测（未勾）』。事实依据见 design.json source_scope；只用第一版 ID/结构（用户 2026-11-17 指定）。"
+ },
+ "visual": {
+  "status": "pass",
+  "evidence": "封面标题两行清楚、不压主体；各页标题、模块名、尺寸、清单可读；director_lint 无文字压图错误；字幕在画面下方不压插画；p04 主板橙色在第二次渲染后可见（首次全片因 1.2 mm 窄条丢色，已改画带器件外廓）。"
+ },
+ "motion": {
+  "status": "pass",
+  "evidence": "抽帧可见笔先描原稿方块再写字、ID-01 先描线后上深灰、八个框逐行画出、外壳先轮廓后内部；build：首个有效画面 1.2 s、最长无变化 4.68 s、笔忙 37%、无警告。抽帧不能证明全片运动连续流畅。"
+ },
+ "audio": {
+  "status": "pass",
+  "evidence": "verify：成片音轨门禁 PASS、字幕同步 32 条最大偏差 0.11 s、响度 -17.2 LUFS；旁白母带 audio_gate PASS。仅为客观指标，未经人耳听感。"
+ },
+ "privacy": {
+  "status": "pass",
+  "evidence": "画面与旁白无账号、密钥、价格、订单或个人信息；用户手绘只含按键分工文字。旁白文本经 edge-tts 发给微软语音服务（用户选云希时已知情）。"
+ },
+ "continuous_playback": {
+  "status": "not_done",
+  "evidence": "执行者无法连续观看视频，只抽帧检查；需用户从头到尾播放一遍。"
+ },
+ "listening": {
+  "status": "not_done",
+  "evidence": "执行者无音频输出，本机也无 ASR；AI、USB 两处英文读音与整体语气需用户试听。"
+ },
+ "limitations": [
+  "结构与装配仅为 CAD 限定检查与 FDM 手板，未装电路板实测",
+  "ID-01 线稿由 Codex 按用户指定六视图重描并程序上色，非原始渲染图",
+  "成片含 AI 合成配音与 AI 重描插画，发布需标注 AI 生成"
+ ]
+}

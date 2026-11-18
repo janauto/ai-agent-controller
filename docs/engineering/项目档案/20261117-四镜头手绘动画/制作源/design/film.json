@@ -1,0 +1,869 @@
+{
+ "palette": {
+  "ink": "#22262B",
+  "accent": "#C4553E",
+  "accent2": "#3F5F8A",
+  "grey": "#8C949C"
+ },
+ "areas": {
+  "header": [
+   77,
+   150,
+   1126,
+   170
+  ],
+  "strip": [
+   77,
+   64,
+   1126,
+   56
+  ],
+  "band": [
+   77,
+   1250,
+   1126,
+   380
+  ],
+  "picture": [
+   77,
+   330,
+   1126,
+   1280
+  ],
+  "sketch": [
+   77,
+   330,
+   1126,
+   551
+  ],
+  "below": [
+   77,
+   890,
+   1126,
+   760
+  ],
+  "map": [
+   77,
+   720,
+   1126,
+   460
+  ],
+  "ticker": [
+   690,
+   400,
+   460,
+   190
+  ]
+ },
+ "transitions": {
+  "chapter": {
+   "type": "page_turn",
+   "seconds": 0.9
+  }
+ },
+ "pictures": {
+  "c1-sketch": {
+   "area": "sketch",
+   "composition": "用户最初手绘：左边一个方块代表手柄，三条箭头分别标注拇指管键盘区、食指扣扳机、无名指按侧键。",
+   "subjects": [
+    {
+     "object": "user_sketch",
+     "cues": [
+      "手绘方块",
+      "三条标注箭头",
+      "用户原笔迹"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "sketch_device",
+     "groups": [
+      "方块外形",
+      "侧边竖线",
+      "两个指位弧"
+     ],
+     "box": [
+      0,
+      0.12,
+      0.36,
+      1
+     ],
+     "subject": "user_sketch",
+     "role": "手柄草图"
+    },
+    {
+     "id": "label_thumb",
+     "groups": [
+      "弯箭头",
+      "键盘区，拇指"
+     ],
+     "box": [
+      0.12,
+      0,
+      1,
+      0.3
+     ],
+     "subject": "user_sketch",
+     "role": "拇指标注"
+    },
+    {
+     "id": "label_trigger",
+     "groups": [
+      "左箭头",
+      "扳机，食指"
+     ],
+     "box": [
+      0.3,
+      0.3,
+      1,
+      0.6
+     ],
+     "subject": "user_sketch",
+     "role": "扳机标注"
+    },
+    {
+     "id": "label_side",
+     "groups": [
+      "长箭头",
+      "侧键，无名指"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "user_sketch",
+     "role": "侧键标注"
+    }
+   ],
+   "narrative": [
+    [
+     "这是交给 AI 的第一份输入：拇指管键盘区，食指扣扳机，无名指按侧键。",
+     "用户原稿的方块与三条标注被逐笔重描"
+    ]
+   ],
+   "plan_side": 720
+  },
+  "b01-id01": {
+   "area": "below",
+   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
+   "subjects": [
+    {
+     "object": "evolve_arrow",
+     "cues": [
+      "弧形箭头"
+     ]
+    },
+    {
+     "object": "id01_controller",
+     "cues": [
+      "斜顶两颗按键",
+      "食指扳机",
+      "深色握垫",
+      "收腰握柄"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人",
+      "白点眼",
+      "火柴四肢"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "evolve_arrow",
+     "groups": [
+      "弧线",
+      "箭头"
+     ],
+     "box": [
+      0,
+      0,
+      0.25,
+      0.46
+     ],
+     "subject": "evolve_arrow",
+     "role": "演变箭头"
+    },
+    {
+     "id": "id01_controller",
+     "groups": [
+      "机身外轮廓",
+      "顶面两键",
+      "扳机",
+      "握垫",
+      "灯带"
+     ],
+     "box": [
+      0.25,
+      0,
+      0.74,
+      1
+     ],
+     "subject": "id01_controller",
+     "role": "外观主体"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "AI 照着它出了三十个外观，第一版选中这一款：斜顶两颗按键，食指扳机，掌心一块深色握垫。",
+     "ID-01 外观的两键、扳机和深色握垫"
+    ]
+   ]
+  },
+  "a2-modules": {
+   "area": "picture",
+   "composition": "左上一团缠在一起的线（第一版原理图只有机器看得懂），弧形箭头指向下方两列四行八个功能框，每框一个小图标；主控芯片橙色；右上小豆人挠头。",
+   "subjects": [
+    {
+     "object": "tangle",
+     "cues": [
+      "缠线团"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人"
+     ]
+    },
+    {
+     "object": "module_grid",
+     "cues": [
+      "八个功能框",
+      "芯片",
+      "电池",
+      "升降箭头",
+      "坐标轴",
+      "麦克风",
+      "喇叭",
+      "振动",
+      "按键"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "tangle",
+     "groups": [
+      "缠线"
+     ],
+     "box": [
+      0,
+      0,
+      0.3,
+      0.2
+     ],
+     "subject": "tangle",
+     "role": "缠线"
+    },
+    {
+     "id": "tangle_arrow",
+     "groups": [
+      "弧形箭头"
+     ],
+     "box": [
+      0.3,
+      0.04,
+      0.58,
+      0.24
+     ],
+     "subject": "tangle",
+     "role": "指引箭头"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0.7,
+      0,
+      1,
+      0.2
+     ],
+     "subject": "blob",
+     "role": "角色"
+    },
+    {
+     "id": "row1",
+     "groups": [
+      "主控框",
+      "充电框"
+     ],
+     "box": [
+      0,
+      0.22,
+      1,
+      0.42
+     ],
+     "subject": "module_grid",
+     "role": "第一行模块"
+    },
+    {
+     "id": "row2",
+     "groups": [
+      "升降压框",
+      "姿态框"
+     ],
+     "box": [
+      0,
+      0.42,
+      1,
+      0.61
+     ],
+     "subject": "module_grid",
+     "role": "第二行模块"
+    },
+    {
+     "id": "row3",
+     "groups": [
+      "麦克风框",
+      "功放框"
+     ],
+     "box": [
+      0,
+      0.61,
+      1,
+      0.8
+     ],
+     "subject": "module_grid",
+     "role": "第三行模块"
+    },
+    {
+     "id": "row4",
+     "groups": [
+      "振动框",
+      "按键框"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "module_grid",
+     "role": "第四行模块"
+    }
+   ],
+   "narrative": [
+    [
+     "第一版只有机器看得懂，人看不懂。",
+     "左上一团缠线"
+    ],
+    [
+     "按功能拆成八块",
+     "两列四行八个功能框"
+    ]
+   ]
+  },
+  "a1-board": {
+   "area": "picture",
+   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧小豆人比两根手指。",
+   "subjects": [
+    {
+     "object": "board",
+     "cues": [
+      "板框",
+      "橙色主控模组",
+      "器件外框",
+      "安装孔"
+     ]
+    },
+    {
+     "object": "dimensions",
+     "cues": [
+      "尺寸箭头"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人",
+      "两根手指"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "board",
+     "groups": [
+      "板框",
+      "模组",
+      "器件",
+      "孔",
+      "横向尺寸线"
+     ],
+     "box": [
+      0.12,
+      0,
+      0.43,
+      1
+     ],
+     "subject": "board",
+     "role": "板框与器件"
+    },
+    {
+     "id": "height_dim",
+     "groups": [
+      "竖向尺寸线"
+     ],
+     "box": [
+      0.43,
+      0,
+      0.5,
+      1
+     ],
+     "subject": "dimensions",
+     "role": "长度尺寸"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢",
+      "比两指的手"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "它宽二十四毫米，长九十四点五毫米，差不多两根手指宽。",
+     "真实比例的细长板框与两根手指"
+    ]
+   ]
+  },
+  "d4-v03": {
+   "area": "picture",
+   "composition": "第一版 PACK V0.3 外壳侧视（与 ID-01 左视同角度）：外轮廓、前后壳分缝、顶键与语音键帽；壳内透视竖立的橙色主板（连同器件外廓）、电池与喇叭占位；右侧小豆人指着外壳。",
+   "subjects": [
+    {
+     "object": "shell_v03",
+     "cues": [
+      "第一版外壳侧视",
+      "前后壳分缝",
+      "顶键",
+      "竖立的橙色主板",
+      "电池占位",
+      "喇叭占位"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "shell_v03",
+     "groups": [
+      "外轮廓",
+      "分缝",
+      "主板",
+      "电池",
+      "喇叭"
+     ],
+     "box": [
+      0,
+      0,
+      0.56,
+      1
+     ],
+     "subject": "shell_v03",
+     "role": "外壳与内部"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "板子按原尺寸竖着放进外壳，旁边给电池和喇叭留好位置",
+     "壳内竖立的橙色主板与电池、喇叭占位"
+    ]
+   ]
+  }
+ },
+ "screens": [
+  {
+   "id": "p01",
+   "page": "p01",
+   "camera": "still",
+   "picture": "c1-sketch",
+   "actions": [
+    {
+     "picture": "b01-id01",
+     "from_beat": "p01b3"
+    }
+   ],
+   "overlays": [
+    {
+     "title": "从草图到第一版外观"
+    },
+    {
+     "line": "交给 AI 的第一份输入",
+     "at": "@p01b2:第一份输入",
+     "until": "@p01b3",
+     "x": 400,
+     "y": 760,
+     "width": 520,
+     "height": 80,
+     "visual": "v01-input",
+     "accent": "$accent"
+    }
+   ],
+   "shot": [
+    "comparison",
+    "用户草图与第一版外观 ID-01 上下对照：从线稿演变为工业设计图"
+   ],
+   "density_exception": "草图与第一版外观同页上下对照，用户要求表现「从线稿草绘慢慢演变为工业设计的图」；第二幅在第三句才起笔，同一焦点的前后两态",
+   "minimum_factor": 1.4
+  },
+  {
+   "id": "p02",
+   "page": "p02",
+   "camera": "still",
+   "transition": "chapter",
+   "picture": "a2-modules",
+   "actions": [],
+   "overlays": [
+    {
+     "title": "原理图拆成八块"
+    },
+    {
+     "title": "主控",
+     "at": "@p02b2:主控",
+     "x": 352,
+     "y": 693,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l1"
+    },
+    {
+     "title": "充电",
+     "at": "@p02b2:充电",
+     "x": 872,
+     "y": 693,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l2"
+    },
+    {
+     "title": "升降压",
+     "at": "@p02b2:升降压",
+     "x": 352,
+     "y": 941,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l3"
+    },
+    {
+     "title": "姿态",
+     "at": "@p02b2:姿态",
+     "x": 872,
+     "y": 941,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l4"
+    },
+    {
+     "title": "麦克风",
+     "at": "@p02b2:麦克风",
+     "x": 352,
+     "y": 1189,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l5"
+    },
+    {
+     "title": "功放",
+     "at": "@p02b2:功放",
+     "x": 872,
+     "y": 1189,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l6"
+    },
+    {
+     "title": "振动",
+     "at": "@p02b2:振动",
+     "x": 352,
+     "y": 1437,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l7"
+    },
+    {
+     "title": "按键",
+     "at": "@p02b2:按键",
+     "x": 872,
+     "y": 1437,
+     "width": 190,
+     "height": 90,
+     "size": 54,
+     "accent": "$ink",
+     "visual": "v02-l8"
+    }
+   ],
+   "shot": [
+    "process_sequence",
+    "一团缠线拆成八个功能框"
+   ],
+   "density_exception": "八个模块名是同一幅图里八个功能框的标注，随旁白逐个出现（念到哪块出哪块），不是新画面",
+   "callback": "同一张图讲完一件事：先画缠线（第一句），再画八个框并随旁白逐个出现模块名（第二句），第三句收在「配上中文标题」上，画面就是标好名字的八块；换新图会打断这个对照"
+  },
+  {
+   "id": "p03",
+   "page": "p03",
+   "camera": "still",
+   "transition": "quiet",
+   "picture": "a1-board",
+   "actions": [],
+   "overlays": [
+    {
+     "title": "两指宽的一块板"
+    },
+    {
+     "title": "24mm",
+     "at": "@p03b2:二十四",
+     "x": 330,
+     "y": 870,
+     "width": 170,
+     "height": 80,
+     "size": 46,
+     "accent": "$accent",
+     "visual": "v03-w"
+    },
+    {
+     "title": "94.5mm",
+     "at": "@p03b2:九十四",
+     "x": 605,
+     "y": 640,
+     "width": 210,
+     "height": 80,
+     "size": 46,
+     "accent": "$accent",
+     "visual": "v03-h"
+    },
+    {
+     "form": "number_ticker",
+     "at": "@p03b3:一百九十二",
+     "area": "ticker",
+     "visual": "v03-vias",
+     "params": {
+      "to": 192,
+      "suffix": " 个过孔",
+      "size": 72
+     }
+    }
+   ],
+   "shot": [
+    "closeup",
+    "真实板框与尺寸，192 个过孔"
+   ],
+   "density_exception": "24mm、94.5mm 与 192 个过孔都是同一块板的真实数据标注，随旁白出现"
+  },
+  {
+   "id": "p04",
+   "page": "p04",
+   "camera": "still",
+   "transition": "chapter",
+   "picture": "d4-v03",
+   "actions": [],
+   "overlays": [
+    {
+     "title": "装进第一版外壳"
+    },
+    {
+     "annotate": "d4-v03",
+     "box": [
+      0.205,
+      0.17,
+      0.345,
+      0.52
+     ],
+     "at": "@p04b2:板子",
+     "kind": "circle",
+     "visual": "v04-pcb"
+    },
+    {
+     "annotate": "d4-v03",
+     "box": [
+      0.155,
+      0.635,
+      0.285,
+      0.815
+     ],
+     "at": "@p04b2:喇叭",
+     "kind": "circle",
+     "visual": "v04-spk"
+    },
+    {
+     "annotate": "d4-v03",
+     "box": [
+      0.28,
+      0.535,
+      0.41,
+      0.91
+     ],
+     "at": "@p04b2:电池",
+     "kind": "circle",
+     "visual": "v04-bat"
+    },
+    {
+     "form": "checklist",
+     "at": "@p04b2:电脑里",
+     "area": [
+      680,
+      410,
+      480,
+      330
+     ],
+     "visual": "v04-check",
+     "params": {
+      "size": 40,
+      "items": [
+       {
+        "text": "电脑里干涉检查",
+        "at": "@p04b2:互不相撞",
+        "mark": "check"
+       },
+       {
+        "text": "打印成手板",
+        "at": "@p04b3:打印成手板",
+        "mark": "check"
+       },
+       {
+        "text": "装上电路板实测",
+        "at": "@p04b3:装进去"
+       }
+      ]
+     }
+    },
+    {
+     "title": "主板",
+     "at": "@p04b2:板子",
+     "x": 82,
+     "y": 726,
+     "width": 150,
+     "height": 86,
+     "size": 50,
+     "accent": "$ink",
+     "visual": "v04-l1"
+    },
+    {
+     "title": "喇叭",
+     "at": "@p04b2:喇叭",
+     "x": 82,
+     "y": 1327,
+     "width": 150,
+     "height": 86,
+     "size": 50,
+     "accent": "$ink",
+     "visual": "v04-l2"
+    },
+    {
+     "title": "电池",
+     "at": "@p04b2:电池",
+     "x": 650,
+     "y": 1455,
+     "width": 150,
+     "height": 86,
+     "size": 50,
+     "accent": "$ink",
+     "visual": "v04-l3"
+    }
+   ],
+   "shot": [
+    "key_points",
+    "第一版外壳侧视透视：主板原尺寸竖立、电池与喇叭占位"
+   ],
+   "density_exception": "只有一幅主图；另外三项是同一幅图上随旁白出现的圈注（主板、喇叭、电池），不是新画面",
+   "minimum_factor": 1.6
+  }
+ ],
+ "job": {
+  "hand": {
+   "preset": "navy",
+   "pen_text": ""
+  },
+  "language": "zh",
+  "title": "从一张草图到装进外壳的电路板",
+  "audio": {
+   "sfx": {
+    "transitions": true,
+    "accents": false
+   }
+  },
+  "art_direction": {
+   "record": "design/art-direction.json"
+  },
+  "cover": {
+   "source": "inputs/cover.png",
+   "seconds": 1.0
+  },
+  "drawing_plan": "design/drawing-plan.json",
+  "drawing_review": "design/drawing-review.json"
+ }
+}

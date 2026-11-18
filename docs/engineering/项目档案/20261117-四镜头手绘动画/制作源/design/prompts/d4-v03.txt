@@ -1,0 +1,1 @@
+No image model. tools/build_v03_side.py build(): PACK V0.3 assembly-meshes.json, exterior parts FRONT_SHELL REAR_SHELL KEY_LEFT_LINK KEY_RIGHT_LINK KEY_V_CAP KEY_S_CAP, painter's algorithm from -X, matplotlib contour of label map, seams clipped by MAIN_PCB/BAT/SPK hulls; MAIN_PCB orange, BAT/SPK outlines; blob r=100 at (905,770) pointing to the shell.

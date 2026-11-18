@@ -1,0 +1,1 @@
+No image model. tools/build_board_pictures.py modules_picture(): tangle (seeded), curved arrow, 8 rounded frames 466x222 in two columns from y=300, icons per tools/build_board_pictures.py icon(), blob r=62 at (960,105). doodle.py wobble 1.2 px, line 5.2 px, supersample 3.
