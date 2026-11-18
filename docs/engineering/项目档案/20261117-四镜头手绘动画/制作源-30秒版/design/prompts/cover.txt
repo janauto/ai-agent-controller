@@ -1,0 +1,1 @@
+No image model. cover.py composes inputs/art/b01-id01.png (already reviewed) on paper #F2EFE8, width 980, top 700, with two handwriting text layers.

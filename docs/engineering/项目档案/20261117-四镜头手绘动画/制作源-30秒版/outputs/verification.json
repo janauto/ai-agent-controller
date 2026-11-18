@@ -1,0 +1,449 @@
+{
+  "status": "delivery_review_completed_with_open_checks",
+  "open_checks": [
+    "continuous_playback",
+    "listening"
+  ],
+  "engineering": {
+    "duration_seconds": 30.3,
+    "engine": {
+      "version": "3.1.0",
+      "scripts_sha256": "53bd7bbc61953626"
+    },
+    "art_direction": {
+      "dependency_sha256": "fbbfd33d70f729011b6a6bc232851c116cd4a89ead2adea4462888a6ce26fc1a",
+      "reviewed_image_uses": 5,
+      "style": {
+        "mode": "catalog",
+        "name": "小豆人黑色涂鸦信息图",
+        "resolved_sha256": "37fef7f00aa132394eaaf43820a1eda56bf28b1f2b74559058ef0d0c5a363cd7",
+        "drawing_mode": "draw",
+        "content_fit_check": {
+          "checked": false,
+          "reason": "style chosen by the user"
+        }
+      },
+      "drawing_plan": {
+        "plan_sha256": "7f16b60cb7956f223d1a250509d2f143bdf690db0b4bc11994e463e3083dbc12",
+        "reviewed_illustrations": 3
+      },
+      "presentation": {
+        "mode": "step_sequence",
+        "density": "medium",
+        "reason": "五个连续步骤，一步一焦点，每页一个主画面加少量标注",
+        "policy": {
+          "density": "medium",
+          "max_hold_seconds": 8,
+          "hold_range": [
+            6,
+            10
+          ],
+          "cadence_factor": 1.05,
+          "max_picture_visuals_per_shot": 1,
+          "max_labels_per_shot": 3,
+          "board_reuse": false,
+          "min_finished_hold_median": 1.3,
+          "drawing_share": 0.6,
+          "text_role": "step_numbers",
+          "summary": "步骤教程：一步一焦点，步间清场"
+        },
+        "summary": "步骤教程：一步一焦点，步间清场"
+      }
+    },
+    "checks": {
+      "full_decode": true,
+      "complete_timeline": true,
+      "paths_and_paint_coverage": true,
+      "narration_controls_drawing_time": true,
+      "canvas_bounds": true,
+      "subtitle_order": true,
+      "loudness": true,
+      "audio_gate": "PASS",
+      "caption_sync": "PASS",
+      "semantic_part_order": true,
+      "outlines_before_fill": true,
+      "glyph_isolation": true,
+      "arm_continues_off_canvas": true,
+      "cover_half_second_still_and_fade": true,
+      "mandatory_art_direction": true
+    },
+    "assets": [
+      {
+        "name": "element-0001",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0002",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0003",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0004",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0005",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0006",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0007",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0008",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0009",
+        "type": "illustration",
+        "mode": "draw",
+        "outlines_before_fill": "pass",
+        "semantic_parts_in_order": [
+          "sketch_device",
+          "label_thumb",
+          "label_trigger",
+          "label_side"
+        ],
+        "ink_tip_max_distance_px": 12.800843655182124
+      },
+      {
+        "name": "element-0010",
+        "type": "illustration",
+        "mode": "draw",
+        "outlines_before_fill": "pass",
+        "semantic_parts_in_order": [
+          "evolve_arrow",
+          "id01_controller",
+          "blob"
+        ],
+        "ink_tip_max_distance_px": 15.787962314464465,
+        "paint_max_overshoot_px": 3.7600084258809545
+      },
+      {
+        "name": "element-0011",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0012",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0013",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0014",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0015",
+        "type": "typeset_caption",
+        "lines": 1,
+        "font": {
+          "path": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+          "index": 0,
+          "family": "Hiragino Sans GB",
+          "style": "W3"
+        },
+        "background": null
+      },
+      {
+        "name": "element-0016",
+        "type": "illustration",
+        "mode": "draw",
+        "outlines_before_fill": "pass",
+        "semantic_parts_in_order": [
+          "shell_v03",
+          "blob"
+        ],
+        "ink_tip_max_distance_px": 14.921291953755134,
+        "paint_max_overshoot_px": 5.691465966969176
+      }
+    ],
+    "pages": [
+      {
+        "page": 1,
+        "duration_seconds": 16.16,
+        "drawing_completed_before_speech_end_seconds": 2.5600000000000005
+      },
+      {
+        "page": 2,
+        "duration_seconds": 13.64,
+        "drawing_completed_before_speech_end_seconds": 6.020832602593224
+      }
+    ],
+    "pictures": {
+      "drawn": 3,
+      "revealed": []
+    },
+    "subtitles": {
+      "subtitle_streams": 0,
+      "adjacent_sidecars": 0,
+      "presentation": "burned"
+    },
+    "audio_mix": {
+      "background_music": false,
+      "layers": [
+        {
+          "source": "/Users/linxiansheng/CodexLocal/四镜头手绘动画-20261117/job-30s/work/audio/sfx.wav",
+          "gain": 0.5,
+          "start": 0.0,
+          "sha256": "ae52d581feb5db81d6a68851b503cd81c10dc3156828856c5f86b9811e7e4ac8",
+          "kind": "sfx",
+          "reason": "transition and accent sounds synced to the picture (procedural, sfx.py)",
+          "sfx": {
+            "version": "sfx-1",
+            "gain_db": 0.0,
+            "sounds": 1,
+            "levels": {
+              "peak_dbfs": -27.89,
+              "loudness_lufs": -38.3
+            }
+          }
+        }
+      ],
+      "narration_only": false,
+      "narration_filter": "highpass=f=70,loudnorm=I=-20:TP=-2:LRA=7",
+      "loudnorm_first_pass": {
+        "input_i": "-24.02",
+        "input_tp": "-1.89",
+        "input_lra": "4.00",
+        "input_thresh": "-34.54",
+        "output_i": "-20.32",
+        "output_tp": "-2.00",
+        "output_lra": "3.80",
+        "output_thresh": "-30.80",
+        "normalization_type": "dynamic",
+        "target_offset": "0.32"
+      },
+      "loudnorm_mode": "dynamic",
+      "delivery_notice": "默认未添加背景音乐；可自行合成，或在发布平台选择配乐。"
+    },
+    "ending_review": {
+      "last_active_seconds": 26.47,
+      "source_tail_seconds": 0.38000000000000256,
+      "activity_threshold_dbfs": -60,
+      "analysis_window_seconds": 0.01,
+      "hold_seconds": 0.45,
+      "total_tail_seconds": 0.8300000000000025,
+      "closing_text": null,
+      "scope": "Protects samples and pacing; complete pronunciation still needs final-track review",
+      "final_phrase_encoding_correlation": 0.9997856195756002
+    },
+    "audio_track_correlation": 0.9999812046268172,
+    "audio_gate": {
+      "source": "work/mix.wav (narration + 1 layer)",
+      "narration": {
+        "source": "work/normalized-narration.wav",
+        "duration_seconds": 30.3,
+        "tonal_lines_hz_persistence": [],
+        "pause_percentile": 5,
+        "pause_depth_db": -63.3,
+        "dc_offset": 0.0,
+        "peak_dbfs": -2.0,
+        "clipped_fraction": 0.0,
+        "status": "PASS",
+        "failures": []
+      },
+      "mix": {
+        "narration_residual_db": -93.59,
+        "narration_side_db": -240.0,
+        "narration_correlation": 1.0,
+        "narration_gain_db": 0.0,
+        "tonal_lines_without_music_hz_persistence": [],
+        "peak_dbfs": -2.0,
+        "clipped_fraction": 0.0,
+        "dc_offset": [
+          0.0,
+          0.0
+        ],
+        "loudness_lufs": -17.03,
+        "narration_loudness_lufs": -20.04,
+        "narration_speech_rms_dbfs": -19.12,
+        "layers_speech_rms_dbfs": -72.19,
+        "voice_margin_db": 53.07
+      },
+      "layers": [
+        {
+          "kind": "sfx",
+          "source": "sfx.wav",
+          "gain": 0.5,
+          "start": 0.0,
+          "peak_dbfs": -27.89,
+          "loudness_lufs": -38.3,
+          "active_share": 0.03,
+          "speech_rms_dbfs": -52.68,
+          "pause_rms_dbfs": -43.78,
+          "pause_minus_speech_db": 8.9
+        }
+      ],
+      "status": "PASS",
+      "failures": []
+    },
+    "caption_sync": {
+      "status": "PASS",
+      "tolerance_seconds": 0.3,
+      "cues": 13,
+      "cues_after_gap": 12,
+      "max_offset_seconds": 0.09,
+      "outside_tolerance": []
+    },
+    "loudness": {
+      "input_i": "-17.06",
+      "input_tp": "-1.99",
+      "input_lra": "3.70",
+      "input_thresh": "-27.60",
+      "output_i": "-17.39",
+      "output_tp": "-2.07",
+      "output_lra": "3.30",
+      "output_thresh": "-27.93",
+      "normalization_type": "dynamic",
+      "target_offset": "0.39"
+    },
+    "status": "engineering_passed_review_required",
+    "video_sha256": "185261afa45769fcd86f466bab3624cab622e1d57d06ceb6931b6cbd04f898b8",
+    "cover_sha256": "c15fdee3676333a6320a89b558068f5e34e06237251a53224a284c84e0874bfa",
+    "build_fingerprint": "37eda6ff249996ff190b29e3393d64fb02bf6b6daae6ab23eb461859ad244a18",
+    "frames": "909",
+    "bytes": 8515673
+  },
+  "review": {
+    "video_sha256": "185261afa45769fcd86f466bab3624cab622e1d57d06ceb6931b6cbd04f898b8",
+    "content": {
+      "status": "pass",
+      "evidence": "抽帧 0.4–30.1 s 共 12 帧（work/review/full）。首句 0.5–4.0 s 提问『草图怎么变成握在手里的手柄』，封面同义；p01 原稿重描 + 『交给 AI 的第一份输入』→ ID-01 外观上色（约 10.6–14 s），p02 第一版外壳、主板与电池喇叭占位、清单『外壳按外观做好 ✓ / 打印成手板 ✓ / 装上电路板实测（未勾）』兑现。按用户 2026-11-18 要求省略 PCB 设计（原理图、板子两页），ID/结构只用第一版。"
+    },
+    "visual": {
+      "status": "pass",
+      "evidence": "封面标题两行清楚；页头、短句、标签、清单可读；director_lint 无文字压图；字幕不压插画；橙色主板可见。"
+    },
+    "motion": {
+      "status": "pass",
+      "evidence": "抽帧可见先描原稿再写字、外观先描线后上深灰、外壳先轮廓后内部；build：首个有效画面 1.2 s、最长无变化 2.77 s、笔忙 56.7%；保留 1 条提示：ID-01 外观窗口 3.3 s，笔比视频节奏快（放慢会超出笔忙上限）。抽帧不能证明全片连续流畅。"
+    },
+    "audio": {
+      "status": "pass",
+      "evidence": "verify：成片音轨门禁 PASS、字幕同步 13 条最大偏差 0.09 s、响度 -17.4 LUFS；母带 audio_gate PASS、对齐 100% 字符匹配。未经人耳听感。"
+    },
+    "privacy": {
+      "status": "pass",
+      "evidence": "无账号、密钥、价格或个人信息；旁白经 edge-tts 发给微软语音服务（用户已知情）。"
+    },
+    "continuous_playback": {
+      "status": "not_done",
+      "evidence": "执行者无法连续观看视频，只抽帧检查；需用户从头到尾播放一遍。"
+    },
+    "listening": {
+      "status": "not_done",
+      "evidence": "执行者无音频输出，本机无 ASR；AI 一词读音与整体语气需用户试听。"
+    },
+    "limitations": [
+      "结构与装配仅为 CAD 限定检查与 FDM 手板，未装电路板实测",
+      "ID-01 线稿由 Codex 按用户指定六视图重描并程序上色",
+      "成片含 AI 合成配音与 AI 重描插画，发布需标注 AI 生成"
+    ]
+  }
+}

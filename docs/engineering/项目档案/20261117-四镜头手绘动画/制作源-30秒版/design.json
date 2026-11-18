@@ -1,0 +1,88 @@
+{
+ "topic": "AI 控制器从一张手绘草图，到第一版外观，再到打印出来的第一版手板（30 秒版，面向小白）",
+ "audience": "不懂硬件的普通观众（用户 2026-11-18 指定：观众是小白）",
+ "explanation_goal": "看完知道这个手柄是怎么来的：手指分工的草图 → AI 画出第一版外观 → 做成外壳、放进电路板 → 打印成手板",
+ "source_scope": {
+  "kind": "73 秒版的精简改写：用户要求省略 PCB 设计部分、截到约 30 秒、只留非尿点部分；ID/结构仍只用第一版",
+  "facts": [
+   "用户手绘 reference/user-sketch.png",
+   "ID-01 六视图 reference/selected-ID01-six-views.png（用户指定的第一版外观；2026-09-08 一次生成 30 个外观概念后选出）",
+   "PACK V0.3 第一版可打印结构（20261029-pack-v03-printable）：由它输出正式板框/限高；静态相交、内部包容等限定检查通过",
+   "用户 2026-11-17 提供的第一版 FDM 打印手板照片"
+  ]
+ },
+ "narrative_route": {
+  "decision": "project_process_story",
+  "reason": "不是生活问题讲解，而是一个真实研发过程的分步回顾，观众要跟着一条线索看到形态从草图逐步变成工程实物",
+  "director_review": "两步：草图演变为 ID-01 外观（同页对照），再到第一版外壳透视与已打印手板；删掉原理图与 PCB 两页，小白不需要。",
+  "director_plan": {
+   "audience_takeaway": "一块板的外形不是凭空来的：先有手指分工，再有外观，再有结构给出的板框",
+   "structure": [
+    "钩子问题 + 草图（原笔迹重描）",
+    "草图演变为 ID-01 外观（同页、上色）",
+    "第一版外壳侧视透视 + 已打印手板"
+   ],
+   "shot_logic": "每页静止镜头为主，翻页转场做招牌；数字只用真实数据（24、94.5、192）",
+   "limits": "外壳与装配只说电脑里的限定检查；手板已打印但未装电路板"
+  }
+ },
+ "opening_hook": {
+  "strategy": "悬念缺口",
+  "selection_reason": "观众知道起点（草图）和终点（装进外壳的电路板），缺的是中间怎么走，正文逐页回答",
+  "spoken_text": "一张随手画的草图，怎么变成握在手里的手柄？",
+  "first_frame": "封面：第一版外观 ID-01（深灰按键与握垫）和小豆人；标题『一张草图 / 怎么变成手柄？』",
+  "first_action": "正文第一笔就是用户原稿的方块与箭头，按用户原笔迹重描",
+  "bridge": "第二句直接念出草图上的手指分工",
+  "payoff_beat": "p02b2",
+  "timing": {
+   "first_voice_seconds": 0.5,
+   "hook_end_seconds": 3.99,
+   "first_meaningful_visual_seconds": null,
+   "basis": "alignment p01b1 0.00–3.49 s + 0.5 s"
+  }
+ },
+ "visual_direction": {
+  "style": "4 号小豆人黑色涂鸦信息图（用户选定）",
+  "character": "同一只纯黑圆豆小人贯穿每页",
+  "colour": "黑白为主，每页一个橙色关键物；第 1 页外观按 ID-01 的深灰件上色以体现演变为工业设计图",
+  "geometry": "板框、器件位置、外壳轮廓与内部占位取自真实 Gerber 与 CAD；草图为用户原笔迹",
+  "density": "每页一个主画面，少量手写标注"
+ },
+ "presentation": {
+  "mode": "step_sequence",
+  "density": "medium",
+  "reason": "五个连续步骤，一步一焦点，每页一个主画面加少量标注"
+ },
+ "cover": {
+  "title": "一张草图，怎么变成手柄？",
+  "visual": "b01-id01 第一版外观",
+  "consistency": "标题与首句同义"
+ },
+ "retention_plan": {
+  "rehooks": [],
+  "micro_payoffs": [
+   "p01b3 草图变成外观",
+   "p02b2 已经打印成手板"
+  ],
+  "high_energy": [
+   "p01b3 外观上色"
+  ],
+  "progress": "页头标题：外观 → 手板",
+  "ending": "回扣开头：草图最终变成手里的手板",
+  "emotion_arc": "好奇 → 看着它成形 → 踏实（还要装电路板试）"
+ },
+ "sound_design": {
+  "music": "不加背景音乐",
+  "foley": "默认手写笔声",
+  "sfx": "默认转场纸声",
+  "english_terms": "仅 p01b3 一处 AI，云希按字母读；未做英文听辨，需人工试听",
+  "forms_reason": "p01 用上下两幅图本身表现演变流程；p02 八个标签直接写在框内，再加清单会重复；p04 用圈注代替表格"
+ },
+ "script_changes": [
+  {
+   "from": "73 秒版 12 句",
+   "to": "30 秒版 5 句",
+   "reason": "用户：省略 PCB 设计部分，观众是小白，截到 30 秒左右，只呈现非尿点部分"
+  }
+ ]
+}

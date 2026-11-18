@@ -1,0 +1,477 @@
+{
+ "palette": {
+  "ink": "#22262B",
+  "accent": "#C4553E",
+  "accent2": "#3F5F8A",
+  "grey": "#8C949C"
+ },
+ "areas": {
+  "header": [
+   77,
+   150,
+   1126,
+   170
+  ],
+  "strip": [
+   77,
+   64,
+   1126,
+   56
+  ],
+  "band": [
+   77,
+   1250,
+   1126,
+   380
+  ],
+  "picture": [
+   77,
+   330,
+   1126,
+   1280
+  ],
+  "sketch": [
+   77,
+   330,
+   1126,
+   551
+  ],
+  "below": [
+   77,
+   890,
+   1126,
+   760
+  ],
+  "map": [
+   77,
+   720,
+   1126,
+   460
+  ],
+  "ticker": [
+   690,
+   400,
+   460,
+   190
+  ]
+ },
+ "transitions": {
+  "chapter": {
+   "type": "page_turn",
+   "seconds": 0.9
+  }
+ },
+ "pictures": {
+  "c1-sketch": {
+   "area": "sketch",
+   "composition": "用户最初手绘：左边一个方块代表手柄，三条箭头分别标注拇指管键盘区、食指扣扳机、无名指按侧键。",
+   "subjects": [
+    {
+     "object": "user_sketch",
+     "cues": [
+      "手绘方块",
+      "三条标注箭头",
+      "用户原笔迹"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "sketch_device",
+     "groups": [
+      "方块外形",
+      "侧边竖线",
+      "两个指位弧"
+     ],
+     "box": [
+      0,
+      0.12,
+      0.36,
+      1
+     ],
+     "subject": "user_sketch",
+     "role": "手柄草图"
+    },
+    {
+     "id": "label_thumb",
+     "groups": [
+      "弯箭头",
+      "键盘区，拇指"
+     ],
+     "box": [
+      0.12,
+      0,
+      1,
+      0.3
+     ],
+     "subject": "user_sketch",
+     "role": "拇指标注"
+    },
+    {
+     "id": "label_trigger",
+     "groups": [
+      "左箭头",
+      "扳机，食指"
+     ],
+     "box": [
+      0.3,
+      0.3,
+      1,
+      0.6
+     ],
+     "subject": "user_sketch",
+     "role": "扳机标注"
+    },
+    {
+     "id": "label_side",
+     "groups": [
+      "长箭头",
+      "侧键，无名指"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "user_sketch",
+     "role": "侧键标注"
+    }
+   ],
+   "narrative": [
+    [
+     "草图上写着：拇指管键盘区，食指扣扳机，无名指按侧键。",
+     "用户原稿的方块与三条标注被逐笔重描"
+    ]
+   ],
+   "plan_side": 720
+  },
+  "b01-id01": {
+   "area": "below",
+   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
+   "subjects": [
+    {
+     "object": "evolve_arrow",
+     "cues": [
+      "弧形箭头"
+     ]
+    },
+    {
+     "object": "id01_controller",
+     "cues": [
+      "斜顶两颗按键",
+      "食指扳机",
+      "深色握垫",
+      "收腰握柄"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人",
+      "白点眼",
+      "火柴四肢"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "evolve_arrow",
+     "groups": [
+      "弧线",
+      "箭头"
+     ],
+     "box": [
+      0,
+      0,
+      0.25,
+      0.46
+     ],
+     "subject": "evolve_arrow",
+     "role": "演变箭头"
+    },
+    {
+     "id": "id01_controller",
+     "groups": [
+      "机身外轮廓",
+      "顶面两键",
+      "扳机",
+      "握垫",
+      "灯带"
+     ],
+     "box": [
+      0.25,
+      0,
+      0.74,
+      1
+     ],
+     "subject": "id01_controller",
+     "role": "外观主体"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "AI 照着它画出第一版外观：斜顶两颗按键，食指扳机，深色握垫。",
+     "ID-01 外观的两键、扳机和深色握垫"
+    ]
+   ]
+  },
+  "d4-v03": {
+   "area": "picture",
+   "composition": "第一版 PACK V0.3 外壳侧视（与 ID-01 左视同角度）：外轮廓、前后壳分缝、顶键与语音键帽；壳内透视竖立的橙色主板（连同器件外廓）、电池与喇叭占位；右侧小豆人指着外壳。",
+   "subjects": [
+    {
+     "object": "shell_v03",
+     "cues": [
+      "第一版外壳侧视",
+      "前后壳分缝",
+      "顶键",
+      "竖立的橙色主板",
+      "电池占位",
+      "喇叭占位"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "shell_v03",
+     "groups": [
+      "外轮廓",
+      "分缝",
+      "主板",
+      "电池",
+      "喇叭"
+     ],
+     "box": [
+      0,
+      0,
+      0.56,
+      1
+     ],
+     "subject": "shell_v03",
+     "role": "外壳与内部"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "里面竖着放电路板，旁边留好电池和喇叭的位置",
+     "壳内竖立的橙色主板与电池、喇叭占位"
+    ]
+   ]
+  }
+ },
+ "screens": [
+  {
+   "id": "p01",
+   "page": "p01",
+   "camera": "still",
+   "picture": "c1-sketch",
+   "actions": [
+    {
+     "picture": "b01-id01",
+     "from_beat": "p01b3"
+    }
+   ],
+   "overlays": [
+    {
+     "title": "从草图到第一版外观"
+    },
+    {
+     "line": "交给 AI 的第一份输入",
+     "at": "@p01b2:草图上写着",
+     "until": "@p01b3",
+     "x": 400,
+     "y": 760,
+     "width": 520,
+     "height": 80,
+     "visual": "v01-input",
+     "accent": "$accent"
+    }
+   ],
+   "shot": [
+    "comparison",
+    "用户草图与第一版外观 ID-01 上下对照：从线稿演变为工业设计图"
+   ],
+   "density_exception": "草图与第一版外观同页上下对照，用户要求表现「从线稿草绘慢慢演变为工业设计的图」；第二幅在第三句才起笔，同一焦点的前后两态"
+  },
+  {
+   "id": "p02",
+   "page": "p02",
+   "camera": "still",
+   "transition": "chapter",
+   "picture": "d4-v03",
+   "minimum_factor": 1.6,
+   "actions": [],
+   "density_exception": "只有一幅主图；其余是同一幅图上随旁白出现的圈注、标签和结尾清单，不是新画面",
+   "shot": [
+    "key_points",
+    "第一版外壳侧视透视：主板竖立、电池与喇叭占位，已打印成手板"
+   ],
+   "overlays": [
+    {
+     "title": "做成第一版手板"
+    },
+    {
+     "annotate": "d4-v03",
+     "box": [
+      0.205,
+      0.17,
+      0.345,
+      0.52
+     ],
+     "at": "@p02b1:电路板",
+     "kind": "circle",
+     "visual": "v02-pcb"
+    },
+    {
+     "annotate": "d4-v03",
+     "box": [
+      0.155,
+      0.635,
+      0.285,
+      0.815
+     ],
+     "at": "@p02b1:喇叭",
+     "kind": "circle",
+     "visual": "v02-spk"
+    },
+    {
+     "annotate": "d4-v03",
+     "box": [
+      0.28,
+      0.535,
+      0.41,
+      0.91
+     ],
+     "at": "@p02b1:电池",
+     "kind": "circle",
+     "visual": "v02-bat"
+    },
+    {
+     "title": "主板",
+     "at": "@p02b1:电路板",
+     "x": 82,
+     "y": 726,
+     "width": 150,
+     "height": 86,
+     "size": 50,
+     "accent": "$ink",
+     "visual": "v02-l1"
+    },
+    {
+     "title": "喇叭",
+     "at": "@p02b1:喇叭",
+     "x": 82,
+     "y": 1327,
+     "width": 150,
+     "height": 86,
+     "size": 50,
+     "accent": "$ink",
+     "visual": "v02-l2"
+    },
+    {
+     "title": "电池",
+     "at": "@p02b1:电池",
+     "x": 650,
+     "y": 1455,
+     "width": 150,
+     "height": 86,
+     "size": 50,
+     "accent": "$ink",
+     "visual": "v02-l3"
+    },
+    {
+     "form": "checklist",
+     "at": "@p02b1:外壳",
+     "area": [
+      680,
+      410,
+      480,
+      330
+     ],
+     "visual": "v02-check",
+     "params": {
+      "size": 40,
+      "items": [
+       {
+        "text": "外壳按外观做好",
+        "at": "@p02b1:做出外壳",
+        "mark": "check"
+       },
+       {
+        "text": "打印成手板",
+        "at": "@p02b2:打印成手板",
+        "mark": "check"
+       },
+       {
+        "text": "装上电路板实测",
+        "at": "@p02b2:装上"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "job": {
+  "hand": {
+   "preset": "navy",
+   "pen_text": ""
+  },
+  "language": "zh",
+  "title": "一张草图怎么变成手柄（30 秒版）",
+  "audio": {
+   "sfx": {
+    "transitions": true,
+    "accents": false
+   }
+  },
+  "art_direction": {
+   "record": "design/art-direction.json"
+  },
+  "cover": {
+   "source": "inputs/cover.png",
+   "seconds": 1.0
+  },
+  "drawing_plan": "design/drawing-plan.json",
+  "drawing_review": "design/drawing-review.json"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "dependency_sha256": "fbbfd33d70f729011b6a6bc232851c116cd4a89ead2adea4462888a6ce26fc1a",
+ "style_sha256": "37fef7f00aa132394eaaf43820a1eda56bf28b1f2b74559058ef0d0c5a363cd7",
+ "images": [
+  {
+   "source": "../inputs/art/c1-sketch.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/c1-sketch.md",
+   "prompt_file": "prompts/c1-sketch.txt",
+   "status": "pass",
+   "evidence": "已看原图与配准后的源图：用户原稿的方块、两个指位弧、三条箭头和「键盘区,拇指 / 扳机,食指 / 侧键,无名指」全部保留，只去掉纸色和阴影；没有新增或重画任何笔画。规划尺寸 720 px 下 104 笔、最短 7.69 s，线稿门禁通过（540 px 时短笔比 0.178 超限，已改规划尺寸）。line_first 配准 status=pass。",
+   "brief_sha256": "c446bb382da3a0dec32cf6e52bf2138dde4777d13860e78df13d7ae7b30b81fe",
+   "prompt_sha256": "2ef520494a22987623c212a0252b4f5bdc1f52c2120f0490e976f83e67da20e3",
+   "sha256": "95c7d6881c7c9e1f04818a874bfc6060bc39fb338fc75374a243bcbc7842e227"
+  },
+  {
+   "source": "../inputs/art/b01-id01.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/b01-id01.md",
+   "prompt_file": "prompts/b01-id01.txt",
+   "status": "pass",
+   "evidence": "已看 Codex 线稿与合成后的源图：外形与 ID-01 左视图一致（斜顶两键、食指扳机、收腰握柄、掌心握垫、头部灯带），无手、无文字、无背景；按 ID-01 配色把两键、扳机、握垫填深灰 #4A4F57，灯带为唯一橙色；第一稿扳机橙色+黑握垫易被看成企鹅嘴，已改。左上弧形箭头表示由草图演变，右侧小豆人为同一套程序笔画。22 笔、最短 3.15 s。line_first 配准 status=pass。",
+   "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
+   "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
+   "sha256": "106de51e4557dca8e5c60090bdb573b2f6a16bc46ef8a318ba3d2741eae22415"
+  },
+  {
+   "source": "../inputs/art/d4-v03.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/d4-v03.md",
+   "prompt_file": "prompts/d4-v03.txt",
+   "status": "pass",
+   "evidence": "已看源图（第二版）：第一版 PACK V0.3 外壳侧视轮廓、前后壳分缝、顶键与语音键帽；壳内橙色为主板连同 52 件器件的真实侧影（DUMMY_MAIN_POPULATED 网格投影，顶部较厚处为 ESP32-S3 模组），电池与喇叭占位外框；小豆人指向外壳。第一版只画 1.2 mm 裸板，全片渲染时窄条内部约 2 px、橙色被上色过程漏掉，故改画带器件外廓。line_first 配准 status=pass。",
+   "brief_sha256": "fd6a0ac654ae96b066a24f18dc9d14fe5079e668774cdeb19c72f1d0ff40106e",
+   "prompt_sha256": "152d4a7b3d921c4dfce92a89901be0dd3b15992453bfecf742e1e3e36fe8cab3",
+   "sha256": "115aaf7e3aa95cacaf9c46bed3eb07d744e1921c919e42a762d38ee05f79533d"
+  },
+  {
+   "source": "../inputs/art/b01-id01-line-codex.png",
+   "method": "generated_under_guidance",
+   "brief_file": "briefs/b01-id01.md",
+   "prompt_file": "prompts/b01-id01.txt",
+   "status": "pass",
+   "evidence": "Codex（codex_image.py，thread 01a1e860…，101.6 s，一次成功）按简报 b01-id01 与提示词出图，参考图 1 为 ID-01 左视图裁图。已看原图：纯黑线白底、全部闭合、无文字无纹理，外形比例与参考一致。",
+   "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
+   "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
+   "sha256": "f3feb5ca0599838f4749a22584232f6ca570d5d39de5a1e13d9978e23750b0fe"
+  },
+  {
+   "source": "../inputs/cover.png",
+   "method": "composed_with_verified_layers",
+   "brief_file": "briefs/cover.md",
+   "prompt_file": "prompts/cover.txt",
+   "status": "pass",
+   "brief_sha256": "db32921536d28801627299b8b618110fa38ad01b2945b8dc304a96e434966e61",
+   "prompt_sha256": "71bf169ee77358628880afe7c59bd1d7f07269c899a289f256cf7215438842f1",
+   "sha256": "c15fdee3676333a6320a89b558068f5e34e06237251a53224a284c84e0874bfa",
+   "evidence": "已看成图：米白纸上两行手写标题『一张草图 / 怎么变成手柄？』，第二行强调色；下方为已审核的第一版外观 ID-01（深灰按键、扳机与握垫，橙色灯带）、演变箭头与小豆人；标题与首句同义，不压主体。"
+  }
+ ]
+}

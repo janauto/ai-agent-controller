@@ -1,0 +1,24 @@
+{
+ "base": "inputs/art/b01-id01.png",
+ "width": 980,
+ "top": 700,
+ "paper": "#F2EFE8",
+ "layers": {
+  "title_1": {
+   "text": "一张草图",
+   "font": "hand",
+   "size": 136,
+   "color": "#22262B",
+   "y": 200
+  },
+  "title_2": {
+   "text": "怎么变成手柄？",
+   "font": "hand",
+   "size": 124,
+   "color": "#C4553E",
+   "y": 390
+  }
+ },
+ "brief": "30 秒版封面：结果前置。底图为已审核的第一版外观 ID-01 图（深灰按键、扳机与握垫，橙色灯带，小豆人与演变箭头）；标题两行与首句同义：『一张草图 / 怎么变成手柄？』。文字为可编辑图层。",
+ "prompt": "No image model. cover.py composes inputs/art/b01-id01.png (already reviewed) on paper #F2EFE8, width 980, top 700, with two handwriting text layers."
+}
