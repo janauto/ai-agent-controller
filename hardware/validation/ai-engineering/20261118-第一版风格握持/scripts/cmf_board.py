@@ -1,15 +1,19 @@
 """胖握把示范版 CMF 说明板：Rhino 彩现截图 2×2 + 每个零件的颜色 / 材料 / 工艺 + 尺寸对比。
-运行：/Applications/FreeCAD.app/Contents/Resources/bin/python cmf_board.py（要 PIL）→ out/rhino/胖握把示范_CMF说明板.png
-输入：out/rhino/render_fatgrip/0*.png（rhino_render.py 出的图）、out/rhino/胖握把_核对.json（build_fatgrip_demo.py 的核对）。
+运行：/Applications/FreeCAD.app/Contents/Resources/bin/python cmf_board.py [--var v1|v2]（要 PIL）
+  v1 → out/rhino/胖握把示范_CMF说明板.png（图 render_fatgrip/、核对 胖握把_核对.json）
+  v2 → out/rhino/胖握把示范v2_CMF说明板.png（图 render_fatgrip_v2/、核对 胖握把v2_核对.json），另出 v1/v2 同机位对比图
 """
-import json, glob, pathlib
+import sys, json, glob, pathlib
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = pathlib.Path(__file__).resolve().parent; OUT = HERE.parent / 'out' / 'rhino'
 FONT = '/System/Library/Fonts/Hiragino Sans GB.ttc'
 font = lambda s, b=False: ImageFont.truetype(FONT, s, index=1 if b else 0)
 INK, MUTED, BG = (32, 35, 40), (110, 115, 122), (246, 246, 244)
-rep = json.loads((OUT / '胖握把_核对.json').read_text())
+VAR = sys.argv[sys.argv.index('--var') + 1] if '--var' in sys.argv else 'v1'
+SUF = '' if VAR == 'v1' else VAR
+rep = json.loads((OUT / f'胖握把{SUF}_核对.json').read_text())
+rep1 = json.loads((OUT / '胖握把_核对.json').read_text())
 CMF = [
     ('#cfd1d4', '前壳', '云雾白', 'PC/ABS', '细砂纹 VDI 21 + 哑光 UV 漆（约 6 GU）'),
     ('#3d4045', '后壳（握持面）', '石墨灰', 'PC + 软触感涂层', '肤感哑光，防滑、耐汗'),
@@ -18,9 +22,9 @@ CMF = [
 ]
 W, H = 2600, 1500
 im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
-d.text((50, 36), '胖握把示范版 · CMF', font=font(46, True), fill=INK)
+d.text((50, 36), '胖握把示范版 · CMF' + ('' if VAR == 'v1' else '（v2：握把再胖一圈）'), font=font(46, True), fill=INK)
 d.text((50, 104), '第一版头部原样，握把做胖；键位同第一版改键位（头顶 L/R、背面 V/S）。Rhino 8 彩现模式截图：PBR 材质 + 三点光 + 投影地面。', font=font(24), fill=MUTED)
-files = sorted(glob.glob(str(OUT / 'render_fatgrip' / '0*.png')))
+files = sorted(glob.glob(str(OUT / ('render_fatgrip' + ('' if VAR == 'v1' else '_' + VAR)) / '0*.png')))
 labels = ['前 3/4', '背面 3/4（V/S 键、扬声器孔）', '顶面（L/R 键）', '侧面轮廓']
 tw, th = 800, 600
 for i, (f, lab) in enumerate(zip(files, labels)):
@@ -43,12 +47,26 @@ lines = [
     ('外形', f"{s['fat'][0]:.0f} × {s['fat'][1]:.0f} × {s['fat'][2]:.0f} mm（第一版 {s['orig'][0]:.0f} × {s['orig'][1]:.0f} × {s['orig'][2]:.0f}）"),
     ('握把周长', f"{g['y20']['fat']:.0f}–{g['y38']['fat']:.0f} mm（第一版 {g['y38']['orig']:.0f}–{g['y20']['orig']:.0f}）"),
     ('颈部周长', f"{g['y74']['fat']:.0f} mm（第一版 {g['y74']['orig']:.0f}）"),
+] + ([] if VAR == 'v1' else [('比 v1', f"最胖处 {rep1['size_mm']['fat'][0]:.0f} → {s['fat'][0]:.0f} mm，握把周长再加 {g['y38']['fat'] - rep1['girth_mm']['y38']['fat']:.0f} mm")]) + [
     ('头部', f"原样（周长 {g['y100']['fat']:.0f}，两版相同）"),
     ('装入', '主板、器件、电池、扬声器、马达都在壳内，不碰壳壁'),
 ]
 for k, v in lines:
     d.text((x, y), k, font=font(23, True), fill=INK); d.text((x + 130, y), v, font=font(23), fill=INK); y += 44
 y += 16
-for t in ('示范外形：内部支架、柱位、键座、传力没有跟着做；', '握把最胖处约 57 mm，比常见手持握把粗，实际手感要打白模试握。'):
+for t in ('示范外形：内部支架、柱位、键座、传力没有跟着做；', f"握把最胖处约 {s['fat'][0]:.0f} mm，比常见手持握把粗，实际手感要打白模试握。"):
     d.text((x, y), t, font=font(21), fill=(170, 80, 40)); y += 36
-p = OUT / '胖握把示范_CMF说明板.png'; im.save(p); print(p)
+p = OUT / f'胖握把示范{SUF}_CMF说明板.png'; im.save(p); print(p)
+if VAR != 'v1':                                   # v1 / v2 同机位对比
+    pairs = [('04_侧面轮廓', '侧面'), ('01_前三分之四', '前 3/4')]
+    cw, ch = 760, 570
+    C = Image.new('RGB', (cw * 4 + 100, ch + 200), BG); dc = ImageDraw.Draw(C)
+    dc.text((40, 30), '胖握把 v1 / v2 对比（同一机位，头部相同）', font=font(40, True), fill=INK)
+    k = 0
+    for nm, lab in pairs:
+        for tag, d_, rp in (('v1', 'render_fatgrip', rep1), (VAR, 'render_fatgrip_' + VAR, rep)):
+            x0 = 40 + k * (cw + 6)
+            C.paste(Image.open(OUT / d_ / f'{nm}.png').convert('RGB').resize((cw, ch)), (x0, 100))
+            dc.text((x0 + 10, 110 + ch), f"{tag} · {lab} · 最胖 {rp['size_mm']['fat'][0]:.0f} mm · 握把周长 {rp['girth_mm']['y38']['fat']:.0f}", font=font(22), fill=INK)
+            k += 1
+    pc = OUT / f'胖握把_v1_{VAR}_对比.png'; C.save(pc); print(pc)

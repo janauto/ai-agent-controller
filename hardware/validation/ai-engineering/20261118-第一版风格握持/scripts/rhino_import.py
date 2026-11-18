@@ -70,16 +70,17 @@ try:
             doc.Objects.ModifyAttributes(o, a, True)
         res['parts'][p['name']] = dict(imported=bool(ok), objects=len(new))
     if man.get('z_up'):
-        for d, inten in (((0.55, 0.75, -0.65), 0.55), ((-0.8, 0.3, -0.35), 0.18), ((0.0, -0.9, -0.2), 0.28)):   # 主光、补光、轮廓光（方向 = 光去的方向）
+        # 侧光：主光左上（投影）、补光右前（弱、不投影）、轮廓光后上（不投影）；方向 = 光去的方向。主光和机位同向会把正面打平
+        for d, inten, sh in (((0.85, -0.15, -0.50), 0.62, 1.0), ((-0.60, 0.80, -0.20), 0.14, 0.0), ((-0.20, -0.90, -0.60), 0.32, 0.0)):
             lt = Rhino.Geometry.Light(); lt.LightStyle = Rhino.Geometry.LightStyle.WorldDirectional
-            lt.Direction = Rhino.Geometry.Vector3d(*d); lt.Intensity = inten; lt.Diffuse = System.Drawing.Color.White
+            lt.Direction = Rhino.Geometry.Vector3d(*d); lt.Intensity = inten; lt.Diffuse = System.Drawing.Color.White; lt.ShadowIntensity = sh
             doc.Lights.Add(lt)
         gp = doc.GroundPlane; gp.Enabled = True; gp.ShadowOnly = True; gp.AutoAltitude = False; gp.Altitude = 0.0
         try:                                                    # 浅灰渐变背景，把白色机身衬出来
             rs = doc.RenderSettings
             rs.BackgroundStyle = Rhino.Display.BackgroundStyle.Gradient
             rs.BackgroundColorTop = System.Drawing.Color.FromArgb(196, 200, 206); rs.BackgroundColorBottom = System.Drawing.Color.FromArgb(236, 237, 239)
-            rs.AmbientLight = System.Drawing.Color.FromArgb(40, 40, 42)
+            rs.AmbientLight = System.Drawing.Color.FromArgb(28, 28, 30)
             doc.RenderSettings = rs
         except Exception as e:
             res['errors_soft_bg'] = repr(e)

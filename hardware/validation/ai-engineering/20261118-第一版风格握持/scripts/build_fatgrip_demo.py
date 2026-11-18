@@ -25,9 +25,16 @@ KC = json.loads((P0 / 'key-contours.json').read_text())
 HEAD_KEEP = 94.0
 #        y:   0     5     12    24    38    50    60    68    74    78    82    86    90    94(头部原样起点)
 ENV_Y = [0.0, 5.0, 12.0, 24.0, 38.0, 50.0, 60.0, 68.0, 74.0, 78.0, 82.0, 86.0, 90.0]
-ENV_W = [19.0, 24.0, 26.6, 28.0, 28.4, 27.6, 25.6, 23.2, 21.2, 20.2, 19.8, 19.9, 20.3]
-ENV_F = [15.0, 21.0, 24.0, 25.4, 25.9, 25.0, 22.2, 18.4, 14.6, 12.4, 11.4, 12.0, 13.8]
-ENV_B = [-20.0, -26.0, -29.0, -30.4, -30.9, -30.0, -27.6, -24.6, -22.2, -20.6, -19.6, -19.3, -19.4]
+VARIANTS = {   # v1：最胖约 57（用户看后「握手还可以再胖一点」）；v2：最胖约 63
+    'v1': dict(W=[19.0, 24.0, 26.6, 28.0, 28.4, 27.6, 25.6, 23.2, 21.2, 20.2, 19.8, 19.9, 20.3],
+               F=[15.0, 21.0, 24.0, 25.4, 25.9, 25.0, 22.2, 18.4, 14.6, 12.4, 11.4, 12.0, 13.8],
+               B=[-20.0, -26.0, -29.0, -30.4, -30.9, -30.0, -27.6, -24.6, -22.2, -20.6, -19.6, -19.3, -19.4]),
+    'v2': dict(W=[21.0, 26.8, 29.8, 31.4, 31.8, 30.8, 28.4, 25.4, 22.6, 21.0, 20.2, 20.1, 20.4],
+               F=[16.6, 23.4, 26.8, 28.4, 28.9, 27.8, 24.6, 20.2, 15.8, 13.0, 11.8, 12.2, 13.9],
+               B=[-21.6, -28.6, -32.0, -33.6, -34.1, -33.0, -30.2, -26.6, -23.4, -21.2, -19.9, -19.4, -19.4]),
+}
+VAR = sys.argv[sys.argv.index('--var') + 1] if '--var' in sys.argv else 'v2'
+ENV_W, ENV_F, ENV_B = VARIANTS[VAR]['W'], VARIANTS[VAR]['F'], VARIANTS[VAR]['B']
 ROUND = 0.5
 WALL, GAP, RING_W = 2.2, 0.2, 1.0
 
@@ -191,7 +198,7 @@ def girth(solid, y):
 
 
 bb, bb0 = outer.BoundBox, outer0.BoundBox
-rep = dict(head_kept_from_y=HEAD_KEEP, envelope=dict(y=ENV_Y, W=ENV_W, F=ENV_F, B=ENV_B), round=ROUND, profile=prof, fit=fit, cuts=steps, solids=solids,
+rep = dict(variant=VAR, head_kept_from_y=HEAD_KEEP, envelope=dict(y=ENV_Y, W=ENV_W, F=ENV_F, B=ENV_B), round=ROUND, profile=prof, fit=fit, cuts=steps, solids=solids,
            size_mm=dict(fat=[round(bb.XLength, 1), round(bb.YLength, 1), round(bb.ZLength, 1)], orig=[round(bb0.XLength, 1), round(bb0.YLength, 1), round(bb0.ZLength, 1)]),
            girth_mm={f'y{y}': dict(fat=girth(outer, y), orig=girth(outer0, y)) for y in (20, 38, 55, 74, 86, 100)},
            volume_mm3=dict(fat=round(outer.Volume, 1), orig=round(outer0.Volume, 1)),
@@ -200,7 +207,7 @@ rep = dict(head_kept_from_y=HEAD_KEEP, envelope=dict(y=ENV_Y, W=ENV_W, F=ENV_F, 
 print(json.dumps(dict(size=rep['size_mm'], girth=rep['girth_mm'], fit=fit), ensure_ascii=False), flush=True)
 
 CMF = {
-    '云雾白·细砂哑光': dict(base=[0.90, 0.91, 0.92], metallic=0.0, roughness=0.62, clearcoat=0.15, clearcoat_roughness=0.55,
+    '云雾白·细砂哑光': dict(base=[0.70, 0.71, 0.73], metallic=0.0, roughness=0.45, clearcoat=0.15, clearcoat_roughness=0.55,   # 彩现里 0.9 会吹白，按 Rhino 里调过的值
                        spec='前壳 · PC/ABS · 云雾白 · 细砂纹 VDI 21 + 哑光 UV 漆（约 6 GU）'),
     '石墨灰·软触感': dict(base=[0.24, 0.25, 0.27], metallic=0.0, roughness=0.86, sheen=0.4,
                       spec='后壳（握持面）· PC + 软触感涂层 · 石墨灰 · 肤感哑光'),
