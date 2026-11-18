@@ -6,6 +6,7 @@
 2. 「那个胖的模型要胖得像个球，并且表面需要做光照渲染以及表面CMF工艺处理。」
 3. 「它上面的头部正常，主要是握手处可以做胖一点」
 4. 看完 v1：「握手还可以再胖一点。」→ 出 v2
+5. 「请你把原版正式版的也同步渲染到犀牛上。」→ 原版按同一套 CMF 和灯光渲染
 
 ## 结果
 
@@ -18,6 +19,8 @@
 | `胖握把_核对.json` | 尺寸、周长、内部件装入核对 |
 | `胖握把示范v2_CMF.3dm`、`render_fatgrip_v2/`、`胖握把示范v2_CMF说明板.png`、`胖握把v2_核对.json` | v2：握把再胖一圈，其余同 v1 |
 | `胖握把_v1_v2_对比.png`、`胖握把_v1_v2_同比例对比.png`（`render_compare/`） | 同机位对比；同比例那张是固定机位、不自动缩放，能直接看出粗了多少 |
+| `原版_第一版改键位_CMF渲染.3dm`、`render_v03k/`、`原版_CMF说明板.png` | 原版（V0.3K）按同一套 CMF、灯光渲染；外壳、键帽上材质，其余零件在「内部参考」层隐藏；原版没有分模装饰环。工程用的 `第一版改键位_V03K_BT1.6.3dm` 不动 |
+| `原版_v1_v2_同比例对比.png` | 原版 / v1 / v2 三版同比例：握把周长 119 / 183 / 204，头部相同 |
 
 v2 数字（`胖握把v2_核对.json`）：外形 63.5×114.2×63.0；握把周长 198–204；颈部 Y74 周长 136；头部不变；内部件全部装得下。
 
@@ -31,6 +34,7 @@ CMF：前壳云雾白 PC/ABS 细砂纹 VDI 21 + 哑光 UV 漆；后壳石墨灰 
 - v1 的 .3dm 在出 v2 时用同一流程重新生成过（之前在 Rhino 里改的材质，彩现模式没跟着更新，和 v2 对比不公平）。
 - 渲染是 Rhino 彩现（Rendered）显示模式截图，不是离线光线追踪；光追模式截图试过，只出了第一遍，效果没有更好，未采用。
 - 球形版（整机回转成球）做过一版，用户看后改为「头部正常、握把做胖」，已删。
+- **原版渲染暴露的问题（未修）**：背面 V/S 键左右各一个、共 4 个小圆点，是背键键座的 M2 导孔打穿了后壳外表面。导孔深度按键中心那点的切平面定（止于 s=−1.2），背面是鼓的，在 u=±8.6 处真实外表面比切平面低约 1.7，沿导孔轴线 s=+1…−3 全程没有壳体材料。属于 V0.3K MD（`88d0f73`，`build_v03k.py` 的背键座柱）本身，修法：导孔止点和座柱顶改按局部外表面往里留 ≥1.0。
 
 ## 重建
 
@@ -45,6 +49,9 @@ CMF：前壳云雾白 PC/ABS 细砂纹 VDI 21 + 哑光 UV 漆；后壳石墨灰 
 "/Applications/Rhino 8.app/Contents/Resources/bin/rhinocode" script ~/rhino_bridge/rhino_render.py
 # 5. 说明板
 /Applications/FreeCAD.app/Contents/Resources/bin/python scripts/cmf_board.py --var v2      # 另出 v1/v2 同机位对比
+# 原版：配 CMF 清单后同 3、4 步导入渲染，再出说明板和三版对比
+python3 scripts/cmf_manifest_v03k.py ~/rhino_bridge/v03k_BT1.6/manifest.json ~/rhino_bridge/fatgrip_v2/manifest.json ~/rhino_bridge/v03k_BT1.6/manifest_cmf.json
+/Applications/FreeCAD.app/Contents/Resources/bin/python scripts/cmf_board.py --var orig
 ```
 
 `rhinocode script` 跑的是 `~/rhino_bridge/` 下的副本，`scripts/` 里是存档。
