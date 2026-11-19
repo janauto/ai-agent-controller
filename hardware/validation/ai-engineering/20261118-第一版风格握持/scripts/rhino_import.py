@@ -3,7 +3,8 @@
 - 按 group 分图层，按零件上颜色、写中文名；
 - manifest 带 materials 时：按 CMF 建 PBR 材质并赋给零件（Rendered / Raytraced 模式里可见）；
 - z_up=True 时：整体绕 X 轴转 90°（模型的 Y 长轴 → Rhino 的 Z 朝上），并打三盏方向光、开投影地面；
-- hide_layers 里的图层默认关掉。
+- hide_layers 里的图层默认关掉；ground_altitude 设投影地面高度（握持场景手腕伸到地面以下，要放低）。
+零件带 obj（三角网格，如摆好姿势的手模）时自己读 OBJ 建网格，不走导入插件。
 参数读 ~/rhino_bridge/job.json：{"manifest": ..., "out": ..., "title": ...}；结果写 ~/rhino_bridge/job_result.json。
 （rhinocode 跑的是 ~/rhino_bridge/ 下的副本；这里是存档。）
 """
@@ -52,9 +53,26 @@ try:
         mt.CommitChanges()
         mat_of[name] = doc.Materials.Add(mt)
     rot = Rhino.Geometry.Transform.Rotation(math.pi / 2, Rhino.Geometry.Vector3d.XAxis, Rhino.Geometry.Point3d.Origin) if man.get('z_up') else None
+    def add_obj(path):                     # 自己读 OBJ（v / vn / f），直接建网格，不走导入插件
+        m = Rhino.Geometry.Mesh(); ns = []
+        for ln in open(path, encoding='utf-8'):
+            if ln.startswith('v '):
+                x, y, z = map(float, ln.split()[1:4]); m.Vertices.Add(x, y, z)
+            elif ln.startswith('vn '):
+                ns.append(tuple(map(float, ln.split()[1:4])))
+            elif ln.startswith('f '):
+                a, b, c = (int(t.split('/')[0]) - 1 for t in ln.split()[1:4]); m.Faces.AddFace(a, b, c)
+        if len(ns) == m.Vertices.Count:
+            for x, y, z in ns:
+                m.Normals.Add(x, y, z)
+        else:
+            m.Normals.ComputeNormals()
+        m.Compact()
+        return doc.Objects.AddMesh(m) != System.Guid.Empty
+
     for p in man['parts']:
         before = set(o.Id for o in doc.Objects)
-        ok = doc.Import(p['step'])
+        ok = add_obj(p['obj']) if 'obj' in p else doc.Import(p['step'])
         new = [o for o in doc.Objects if o.Id not in before]
         for o in new:
             if rot is not None:
@@ -75,7 +93,7 @@ try:
             lt = Rhino.Geometry.Light(); lt.LightStyle = Rhino.Geometry.LightStyle.WorldDirectional
             lt.Direction = Rhino.Geometry.Vector3d(*d); lt.Intensity = inten; lt.Diffuse = System.Drawing.Color.White; lt.ShadowIntensity = sh
             doc.Lights.Add(lt)
-        gp = doc.GroundPlane; gp.Enabled = True; gp.ShadowOnly = True; gp.AutoAltitude = False; gp.Altitude = 0.0
+        gp = doc.GroundPlane; gp.Enabled = True; gp.ShadowOnly = True; gp.AutoAltitude = False; gp.Altitude = man.get('ground_altitude', 0.0)
         try:                                                    # 浅灰渐变背景，把白色机身衬出来
             rs = doc.RenderSettings
             rs.BackgroundStyle = Rhino.Display.BackgroundStyle.Gradient

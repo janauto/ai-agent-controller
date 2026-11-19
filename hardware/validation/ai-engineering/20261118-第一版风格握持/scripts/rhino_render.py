@@ -1,7 +1,7 @@
 #! python3
 """对 Rhino 当前活动文档按 render_job.json 的几个机位，用「渲染」显示模式（PBR 材质 + 场景灯光 + 投影地面）截图存 PNG。
 只改透视视口的机位和显示模式，不改模型。参数读 ~/rhino_bridge/render_job.json：
-{"doc_startswith": "...", "views": [{"name":..., "target":[...], "location":[...], "up":[0,0,1], "lens": 50}], "w":1600, "h":1200, "dir": "..."}
+{"doc_startswith": "...", "views": [{"name":..., "target":[...], "location":[...], "up":[0,0,1], "lens": 50, "layers_off": ["·手"]}], "w":1600, "h":1200, "dir": "..."}
 结果写 ~/rhino_bridge/render_result.json。（rhinocode 跑的是 ~/rhino_bridge/ 下的副本；这里是存档。）
 """
 import json, os, traceback
@@ -40,12 +40,18 @@ try:
             vp.ZoomExtents()
             if spec.get('dolly'):
                 vp.Magnify(spec['dolly'], False)
+        off = []                                   # 这一张临时关掉的图层（名字含 layers_off 里任一字串），截完恢复
+        for L in doc.Layers:
+            if not L.IsDeleted and L.IsVisible and any(s in L.Name for s in spec.get('layers_off', [])):
+                L.IsVisible = False; L.CommitChanges(); off.append(L)
         vp.DisplayMode = mode
         view.Redraw()
         cap = ViewCapture(); cap.Width = job.get('w', 1600); cap.Height = job.get('h', 1200)
         cap.ScaleScreenItems = False; cap.DrawAxes = False; cap.DrawGrid = False; cap.DrawGridAxes = False; cap.TransparentBackground = False
         bmp = cap.CaptureToBitmap(view)
         out = os.path.join(job['dir'], spec['name'] + '.png'); bmp.Save(out); res['files'].append(out)
+        for L in off:
+            L.IsVisible = True; L.CommitChanges()
     res['ok'] = True
 except Exception:
     res['errors'].append(traceback.format_exc())
