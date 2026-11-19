@@ -121,6 +121,39 @@
       "brief_sha256": "43729482c663382788c5c402ad83217323bfdafbdbc9eeacaa3f4f5f07e55bd3",
       "prompt_sha256": "d1d4114d88c4e2fa9ff653660bfa4cb9131a7127bb76d2f2cde6f5560bef742d",
       "sha256": "a9687e2eb7fd0b3d96e29a577ea170a5d40df8828e58cda90a7dedba5ad65b58"
+    },
+    {
+      "source": "../inputs/art/c1-func.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/c1-func.md",
+      "prompt_file": "prompts/c1-func.txt",
+      "status": "pass",
+      "evidence": "已看源图（第二稿）：第一版 PACK V0.3 侧视功能线稿草图，一笔外轮廓含头部、收腰、握把，前后壳分缝与底部 USB 口；顶上两颗键、头下说话扳机、下方圈画键按真实位置涂橙色并外凸（为可读性放大），握把三道掌心斜线，四根引线拉向右侧标签位。第一稿轮廓取点过稀、像方块且线穿过按键（用户说开头草图不完整），已改。14 笔，规划 560 px 最短 1.71 s。第二稿代码改动在重新绑定简报/提示词之前先跑过一次，绑定后用同一种子重新生成，图像字节一致。line_first status=pass。",
+      "brief_sha256": "31d82aecb73cedeb65e8b37df8518b32b7b3d5ad637f2ee42ac6db909211ff0c",
+      "prompt_sha256": "6596d5e80defbfe926ae165dfe5377a633fb7d4e326a272f6d4564be25c7958d",
+      "sha256": "72e20d1518fda4277b0b1c37a2317b158674a35adc7a6e1e76305f402fcd4d92"
+    },
+    {
+      "source": "../inputs/art/w03-make.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/w03-make.md",
+      "prompt_file": "prompts/w03-make.txt",
+      "status": "pass",
+      "evidence": "已看源图（修订 2，缩到字幕线以上 1126×1325）：上方 FreeCAD 建模大窗口（内框 740×479，对应录屏 1440×932）、下方打印与组装两个 3:4 竖窗口（内框 430×573），手绘窗框带 64 px 标题栏和三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上小豆人指着大窗口，身体/双臂/双腿分部位。图内无字，窗名由动效层随旁白出现，真实画面在成片后由 FFmpeg 合成进内框。30 笔，最短 4.53 s。line_first status=pass。",
+      "brief_sha256": "cb005fe7d4a3d3e15e2c1c817cc315b303d170e1f61ad264c64b1ebcb9c5b7a4",
+      "prompt_sha256": "0761442b4e87e91d975e8474b229da88753756a5c056d3dfede60623890020ed",
+      "sha256": "92baa0e0e442fe812fe2fa27c16cd25a94bbc83054a60432c85242a3b89768be"
+    },
+    {
+      "source": "../inputs/art/w04-web.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/w04-web.md",
+      "prompt_file": "prompts/w04-web.txt",
+      "status": "pass",
+      "evidence": "已看源图（修订 3）：一个手绘软件窗口 520×350，只有圆角框和标题栏线（内框 488×281），放软件页右下、避开外壳/连线/小豆人，成片后合成网页上位机录屏（模拟数据）。图内无字。规划 440 px 最短 1.05 s（与木偶图同一句旁白内分时）。line_first status=pass。 用法修订：不进手绘引擎，成片后由 FFmpeg 把线稿窗框与录屏一起淡入。",
+      "brief_sha256": "64e58fb380d62551e3e463904ca38cf8aea5d73f630f8062e41158834842b844",
+      "prompt_sha256": "f88f12a513d8563999e4f382752d6222527cf81a0dd84ff368e0f77ef70312bc",
+      "sha256": "85367587a85065d6cea83c1096333c08649a5bf1e72916e3c56df7001722ed90"
     }
   ]
 }

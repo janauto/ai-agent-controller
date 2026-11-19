@@ -1,0 +1,5 @@
+No image model. tools/build_flow_pictures.py windows_make(): Doodle 1126x1500 canvas; window A (FreeCAD) frame with a 64 px title bar and three dots, inner 1440:932; windows B and C portrait 3:4 frames with title bars below; a small play triangle in each empty window; two hand-drawn arrows A->B and B->C; the style-4 blob at the top right beside window A, one arm pointing at A, body/arms/legs as separate parts; inner rectangles saved to geometry for the FFmpeg composite.
+
+Revision 1 (before first use): title bars made taller (64 / 56 px) so the window labels sit between the frame line and the bar line without touching ink (director_lint: label box was 20% ink).
+
+Revision 2 (before first use): artwork must end above the subtitle band (y≈1661). Canvas 1126x1325: window A inner 740x479, windows B/C inner 430x573 (3:4), blob moved accordingly.

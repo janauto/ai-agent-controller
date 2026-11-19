@@ -1,8 +1,31 @@
 {
  "style_sha256": "37fef7f00aa132394eaaf43820a1eda56bf28b1f2b74559058ef0d0c5a363cd7",
- "plan_sha256": "3440c00f39b468a00d8dcea05238dd6c79cb5bdb4b891cff690837a5261e0d8a",
+ "plan_sha256": "2fd6bf3c86f21fc22ecb1474aa2fe38491de38197573cb2b76fd8ddd38ef81ac",
  "note": "部位方框按 design/parts/ 网格图标注，看过 160px 缩略图（work/review/recognizability.png）。",
  "illustrations": [
+  {
+   "plan_id": "c1-func",
+   "status": "pass",
+   "source_sha256": "72e20d1518fda4277b0b1c37a2317b158674a35adc7a6e1e76305f402fcd4d92",
+   "outline_mask_sha256": "2fda8586d0ccbe0fc251d0947fdb93f09b3ef14d353e0c4eb11403b039e04a48",
+   "anatomy_and_occlusion": "实际查看配准后的源图（第二稿）：第一版手柄侧视一笔外轮廓（头部外伸、收腰、握把到底），前后壳分缝、底部 USB 口；顶上两颗橙色键、头下橙色扳机、下方橙色圈画键都贴在轮廓外侧，轮廓线不穿过按键；握把三道掌心斜线；四根引线拉向右侧，互不遮挡。",
+   "part_boundaries": "单模块 func_sketch，方框 [0,0,1,1]。",
+   "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；线稿门禁通过（无纹理化短线）。",
+   "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
+   "spatial_order": "从上到下、从左到右。",
+   "narrative_checks": [
+    {
+     "id": "c1-func-n1",
+     "status": "pass",
+     "evidence": "源图中可见：手绘的手柄功能草图，按键（橙色）与握把（掌心斜线）位置清楚，标签由动效层补上"
+    }
+   ],
+   "recognizability": {
+    "status": "pass",
+    "named_as": "一张标了按键的手柄草图",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图 1 号（work/review/recognizability.png），不看字幕即可叫出：一张标了按键的手柄草图"
+   }
+  },
   {
    "plan_id": "c1-scribble",
    "status": "pass",
@@ -154,6 +177,34 @@
     "status": "pass",
     "named_as": "一个手柄、一台电脑和小豆人",
     "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一个手柄、一台电脑和小豆人"
+   }
+  },
+  {
+   "plan_id": "w03-make",
+   "status": "pass",
+   "source_sha256": "92baa0e0e442fe812fe2fa27c16cd25a94bbc83054a60432c85242a3b89768be",
+   "outline_mask_sha256": "1a2e229eefb604b01a6d220abae1a321db8a2205e1c5b3a09926997bc4eb00b4",
+   "anatomy_and_occlusion": "实际查看配准后的源图（缩到字幕线以上，1126×1325）：上方大窗口、左下与右下两个竖窗口，各带标题栏三圆点与播放三角；建模→打印、打印→组装两根箭头（箭头尖贴着下一个窗框）；右上小豆人一手指向大窗口、一手叉腰，与窗框不接触。",
+   "part_boundaries": "按 design/parts/w03-make.png 网格图写归一化方框，顺序 win_a → win_b → win_c → arrows → blob_body → blob_arm_l → blob_arm_r → blob_legs；先声明者拥有重叠像素（箭头尖归窗口），最后一个模块接住剩余像素。",
+   "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；线稿门禁通过（无纹理化短线）。",
+   "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
+   "spatial_order": "从上到下、从左到右。",
+   "narrative_checks": [
+    {
+     "id": "w03-make-n1",
+     "status": "pass",
+     "evidence": "源图中可见：上方建模窗口（成片中合成 FreeCAD 录屏）"
+    },
+    {
+     "id": "w03-make-n2",
+     "status": "pass",
+     "evidence": "源图中可见：下方打印、组装两个窗口，两根箭头串起三步"
+    }
+   ],
+   "recognizability": {
+    "status": "pass",
+    "named_as": "三个软件窗口和小豆人",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图 5 号，不看字幕即可叫出：三个软件窗口和小豆人"
    }
   }
  ]

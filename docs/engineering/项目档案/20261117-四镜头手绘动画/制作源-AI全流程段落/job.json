@@ -19,6 +19,10 @@
    "title": "外观：草图变概念图",
    "beats": [
     {
+     "id": "p01b0",
+     "text": "我们现在使用 Fable AI 全流程制作。"
+    },
+    {
      "id": "p01b1",
      "text": "更有意思的是，我们也让 AI 全流程参与它的研发。"
     },
@@ -29,26 +33,26 @@
    ],
    "visual_groups": [
     {
-     "start_beat": "p01b1",
+     "start_beat": "p01b0",
      "end_beat": "p01b2",
      "lead": 0.05,
      "hold": 1.3,
      "actions": [
       {
        "type": "illustration",
-       "source": "inputs/art/c1-scribble.png",
-       "outline_mask": "inputs/art/c1-scribble-outline.png",
-       "line_first": "inputs/art/c1-scribble.line-first.json",
-       "drawing_plan_id": "c1-scribble",
-       "x": 150,
-       "y": 350,
-       "width": 400,
-       "height": 495,
-       "visual": "v01-scribble",
+       "source": "inputs/art/c1-func.png",
+       "outline_mask": "inputs/art/c1-func-outline.png",
+       "line_first": "inputs/art/c1-func.line-first.json",
+       "drawing_plan_id": "c1-func",
+       "x": 77,
+       "y": 335,
+       "width": 1126,
+       "height": 520,
+       "visual": "v01-func",
        "weight": 3.0,
        "parts": [
         {
-         "id": "sketch_handle",
+         "id": "func_sketch",
          "box": [
           0,
           0,
@@ -59,7 +63,7 @@
        ],
        "drawing": {
         "speed": 3.0,
-        "plan_side": 360,
+        "plan_side": 560,
         "sketch": false
        }
       },
@@ -146,21 +150,21 @@
         {
          "type": "part_tilt",
          "part": "blob_arm_l",
-         "at": 7.6,
+         "at": 10.46,
          "seconds": 0.8,
          "strength": 4.0
         },
         {
          "type": "part_wave",
          "part": "blob_arm_r",
-         "at": 8.5,
+         "at": 11.36,
          "seconds": 1.0,
          "strength": 3.6
         },
         {
          "type": "part_nod",
          "part": "blob_body",
-         "at": 9.0,
+         "at": 11.86,
          "seconds": 0.7,
          "strength": 2.6
         }
@@ -189,6 +193,86 @@
       "font": "hand",
       "color": "#22262B",
       "accent": "#3F5F8A"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 557,
+     "y": 359,
+     "width": 470,
+     "height": 54,
+     "at": 1.7,
+     "seconds": 0.8,
+     "visual": "v01-title",
+     "params": {
+      "text": "左右键 · 拇指",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 38,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 557,
+     "y": 489,
+     "width": 470,
+     "height": 54,
+     "at": 2.05,
+     "seconds": 0.8,
+     "visual": "v01-title",
+     "params": {
+      "text": "说话键 · 食指",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 38,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 557,
+     "y": 639,
+     "width": 470,
+     "height": 54,
+     "at": 2.4,
+     "seconds": 0.8,
+     "visual": "v01-title",
+     "params": {
+      "text": "圈画键 · 无名指",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 38,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 557,
+     "y": 764,
+     "width": 470,
+     "height": 54,
+     "at": 2.75,
+     "seconds": 0.8,
+     "visual": "v01-title",
+     "params": {
+      "text": "握把 · 掌心握住",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 38,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
      }
     },
     {
@@ -240,7 +324,7 @@
      "height": 120,
      "seconds": 0.9,
      "visual": "v01-skin",
-     "at": 8.556,
+     "at": 11.415,
      "params": {
       "text": "鼠标的皮肤",
       "size": 46,
@@ -928,63 +1012,82 @@
      "start_beat": "p03b1",
      "end_beat": "p03b1",
      "lead": 0.25,
-     "hold": 2.46,
+     "hold": 1.64,
      "actions": [
       {
        "type": "illustration",
-       "source": "inputs/art/d4-v03.png",
-       "outline_mask": "inputs/art/d4-v03-outline.png",
-       "line_first": "inputs/art/d4-v03.line-first.json",
-       "drawing_plan_id": "d4-v03",
+       "source": "inputs/art/w03-make.png",
+       "outline_mask": "inputs/art/w03-make-outline.png",
+       "line_first": "inputs/art/w03-make.line-first.json",
+       "drawing_plan_id": "w03-make",
        "x": 77,
-       "y": 330,
+       "y": 323,
        "width": 1126,
-       "height": 1280,
-       "visual": "v03-v03",
+       "height": 1325,
+       "visual": "v03-make",
        "weight": 3.0,
        "parts": [
         {
-         "id": "shell_v03",
+         "id": "win_a",
          "box": [
-          0,
-          0,
-          0.56,
-          1
-         ],
-         "exclude_boxes": [
-          [
-           0.484,
-           0.5,
-           0.7238,
-           0.6016
-          ]
+          0.0,
+          0.0,
+          0.6998,
+          0.4423
+         ]
+        },
+        {
+         "id": "win_b",
+         "box": [
+          0.0,
+          0.4981,
+          0.4227,
+          1.0
+         ]
+        },
+        {
+         "id": "win_c",
+         "box": [
+          0.5773,
+          0.4981,
+          1.0,
+          1.0
+         ]
+        },
+        {
+         "id": "arrows",
+         "box": [
+          0.1972,
+          0.4423,
+          0.5773,
+          0.7577
          ]
         },
         {
          "id": "blob_body",
          "box": [
-          0.7114,
-          0.5203,
-          0.8961,
-          0.6828
+          0.7753,
+          0.1532,
+          0.9121,
+          0.2694
          ]
         },
         {
          "id": "blob_arm_l",
          "box": [
-          0.484,
-          0.5,
-          0.7238,
-          0.6016
+          0.7069,
+          0.1389,
+          0.7815,
+          0.2053
          ]
         },
         {
          "id": "blob_arm_r",
          "box": [
-          0.8748,
-          0.6016,
-          0.9281,
-          0.668
+          0.9121,
+          0.2128,
+          0.929,
+          0.2566
          ]
         },
         {
@@ -998,29 +1101,39 @@
         }
        ],
        "drawing": {
-        "sketch": false
+        "speed": 3.0,
+        "plan_side": 900,
+        "sketch": false,
+        "colouring": "parts"
        },
        "motion": [
         {
          "type": "part_tilt",
          "part": "blob_arm_l",
-         "at": 4.0,
+         "at": 1.2,
          "seconds": 0.8,
          "strength": 4.0
         },
         {
          "type": "part_bob",
          "part": "blob_body",
-         "at": 5.4,
+         "at": 3.4,
          "seconds": 0.7,
          "strength": 2.6
         },
         {
          "type": "part_wave",
          "part": "blob_arm_r",
-         "at": 6.3,
+         "at": 4.8,
          "seconds": 0.9,
          "strength": 3.6
+        },
+        {
+         "type": "part_nod",
+         "part": "blob_body",
+         "at": 6.6,
+         "seconds": 0.7,
+         "strength": 2.6
         }
        ],
        "pen": false
@@ -1091,78 +1204,64 @@
      }
     },
     {
-     "recipe": "flow",
+     "recipe": "kinetic_title",
      "space": "screen",
-     "x": 690,
-     "y": 420,
-     "width": 470,
-     "height": 560,
-     "at": 1.878,
-     "seconds": 4.51,
-     "visual": "v03-flow",
+     "x": 185,
+     "y": 355,
+     "width": 540,
+     "height": 40,
+     "at": 0.254,
+     "seconds": 0.8,
+     "visual": "v03-tag-a",
      "params": {
-      "ink": "#22262B",
-      "accent": "#C4553E",
+      "text": "① AI 建模 · FreeCAD 录屏",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 30,
       "font": "hand",
-      "nodes": [
-       {
-        "id": "m",
-        "text": "建模型",
-        "at": [
-         0.5,
-         0.13
-        ],
-        "size": [
-         0.62,
-         0.18
-        ],
-        "shape": "round",
-        "ms": 150
-       },
-       {
-        "id": "p",
-        "text": "打印",
-        "at": [
-         0.5,
-         0.5
-        ],
-        "size": [
-         0.62,
-         0.18
-        ],
-        "shape": "round",
-        "ms": 1813
-       },
-       {
-        "id": "z",
-        "text": "组装",
-        "at": [
-         0.5,
-         0.87
-        ],
-        "size": [
-         0.62,
-         0.18
-        ],
-        "shape": "round",
-        "ms": 2911
-       }
-      ],
-      "edges": [
-       {
-        "from": "m",
-        "to": "p",
-        "ms": 1813
-       },
-       {
-        "from": "p",
-        "to": "z",
-        "ms": 2911
-       }
-      ],
-      "size": 42
-     },
-     "pen": false
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 185,
+     "y": 1000,
+     "width": 330,
+     "height": 40,
+     "at": 3.591,
+     "seconds": 0.8,
+     "visual": "v03-tag-b",
+     "params": {
+      "text": "② 3D 打印 · 实拍",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 30,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 821,
+     "y": 1000,
+     "width": 330,
+     "height": 40,
+     "at": 4.689,
+     "seconds": 0.8,
+     "visual": "v03-tag-c",
+     "params": {
+      "text": "③ 组装 · 装配动画",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 30,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
     }
    ],
    "transition": {
@@ -1372,6 +1471,26 @@
       "accent": "#C4553E",
       "font": "hand",
       "enter": "settled"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 690,
+     "y": 1320,
+     "width": 400,
+     "height": 32,
+     "at": 4.59,
+     "seconds": 0.8,
+     "visual": "v04-web-tag",
+     "params": {
+      "text": "真实上位机 · 模拟数据",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 25,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#C4553E"
      }
     },
     {

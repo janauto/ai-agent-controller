@@ -33,17 +33,17 @@
  },
  "opening_hook": {
   "strategy": "身份共鸣 + 悬念缺口",
-  "selection_reason": "用户旁白首句直接抛出『AI 全流程参与』，流程线马上给出四个要兑现的环节",
-  "spoken_text": "更有意思的是，我们也让 AI 全流程参与它的研发。",
+  "selection_reason": "用户 2026-11-19 要求在开头加一句『我们现在使用 Fable AI 全流程制作』，首句直接点出 AI 全流程，流程线马上给出四个要兑现的环节",
+  "spoken_text": "我们现在使用 Fable AI 全流程制作。",
   "first_frame": "封面：第一版外观 ID-01 与小豆人，标题『让 AI 全流程参与研发』",
-  "first_action": "流程线出现，笔画出用户草图里的手柄",
-  "bridge": "第二句把草图交给 AI",
+  "first_action": "流程线出现，笔一秒多画出手柄功能草图，按键与握把标签依次出现",
+  "bridge": "第二、三句把草图交给 AI",
   "payoff_beat": "p04b1",
   "timing": {
    "first_voice_seconds": 0.5,
-   "hook_end_seconds": 4.23,
+   "hook_end_seconds": 2.91,
    "first_meaningful_visual_seconds": null,
-   "basis": "alignment p01b1 0.00–3.73 s + 0.5 s"
+   "basis": "alignment p01b0 0.00–2.41 s + 0.5 s"
   }
  },
  "visual_direction": {

@@ -98,6 +98,104 @@ def sketch_scribble():
     save('c1-scribble', line, colour, {'strokes': sum(1 for op in d.ops if op[0] == 'stroke'), 'size': [W, H]})
 
 
+def sketch_function():
+    """A rough but complete functional line sketch of the first-version controller (PACK V0.3, side view like ID-01
+    LEFT), v2: the whole outline (head, waist, grip) in one wobbly stroke, the front/back shell seam, the USB port
+    at the bottom, the real key positions as orange shapes sitting OUTSIDE the outline (two top keys, the talk
+    trigger tab, the circle key), a palm hatch on the grip, and four leader lines to the labels (motion layers)."""
+    W, H = 1126, 520
+    data = {e['id']: e for e in json.loads((SRC / 'pack-v03-assembly-meshes.json').read_text())}
+    ext = ['FRONT_SHELL', 'REAR_SHELL', 'KEY_LEFT_LINK', 'KEY_RIGHT_LINK', 'KEY_V_CAP', 'KEY_S_CAP']
+    allv = np.vstack([np.array(data[k]['vertices'], float) for k in ext])
+    zmin, zmax, ymin, ymax = allv[:, 2].min(), allv[:, 2].max(), allv[:, 1].min(), allv[:, 1].max()
+    k = 450 / (ymax - ymin)
+    ox, oy = 120, 40
+    X = lambda z: ox + (z - zmin) * k
+    Y = lambda y: oy + (ymax - y) * k
+    R = 2
+    lab = Image.new('I', (W * R, H * R), 0)
+    dr = ImageDraw.Draw(lab)
+    group = {'FRONT_SHELL': 1, 'REAR_SHELL': 5, 'KEY_LEFT_LINK': 2, 'KEY_RIGHT_LINK': 2, 'KEY_V_CAP': 3, 'KEY_S_CAP': 4}
+    tris, ids = [], []
+    for name in ext:
+        v, f = np.array(data[name]['vertices'], float), np.array(data[name]['faces'], int)
+        tris.append(v[f]); ids.append(np.full(len(f), group[name]))
+    tris, ids = np.concatenate(tris), np.concatenate(ids)
+    order = np.argsort(-tris[:, :, 0].mean(1))
+    for t, i in zip(tris[order], ids[order]):
+        dr.polygon([(X(q[2]) * R, Y(q[1]) * R) for q in t], fill=int(i))
+    lab = np.asarray(lab)
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    def contour(mask, sigma=2.0):
+        cs = plt.contour(ndimage.gaussian_filter(mask.astype(float), sigma), levels=[0.5])
+        segs = sorted([np.array(q) / R for q in cs.allsegs[0] if len(q) > 12], key=len, reverse=True)
+        plt.close('all')
+        return segs
+    d = Doodle(W, H, seed=23, wobble=1.7, line=5.6)
+    shell = (lab == 1) | (lab == 5)
+    sil = contour(shell, 2.0)[0]
+    d.path(sil[::3], closed=True)                                  # 1) whole outline, one quick wobbly stroke
+    # 2) the front/back seam: where FRONT (1) meets REAR (5), row by row
+    seam = []
+    for yy in range(0, lab.shape[0], 24):
+        row = lab[yy]
+        hit = np.flatnonzero((row[:-1] == 5) & (row[1:] == 1) | (row[:-1] == 1) & (row[1:] == 5))
+        if len(hit):
+            seam.append((float(np.median(hit)) / R, yy / R))
+    seam = [q for q in seam if q[1] > sil[:, 1].min() + 26 and q[1] < sil[:, 1].max() - 18]
+    if len(seam) > 4:
+        d.path(seam[::2], width=3.4)
+    centres = {}
+    for gid, name in ((2, 'lr'), (3, 'talk'), (4, 'circle')):
+        centres[name] = contour(lab == gid, 1.6)[0].mean(0).tolist()
+    def oval(cx, cy, rx, ry, ang):
+        c_, s_ = math.cos(ang), math.sin(ang)
+        return [(cx + rx * math.cos(t) * c_ - ry * math.sin(t) * s_, cy + rx * math.cos(t) * s_ + ry * math.sin(t) * c_)
+                for t in np.linspace(0, 2 * math.pi, 26, endpoint=False)]
+    def edge_x(y, side):                                           # outline x at a given height, back (min) or front (max)
+        band = sil[np.abs(sil[:, 1] - y) < 4]
+        return float(band[:, 0].max() if side > 0 else band[:, 0].min())
+    top = sil[sil[:, 1] < sil[:, 1].min() + 34]
+    tl, tr_ = top[np.argmin(top[:, 0])], top[np.argmax(top[:, 0])]
+    slope = math.atan2(tr_[1] - tl[1], tr_[0] - tl[0])
+    nx, ny = math.sin(slope), -math.cos(slope)                     # outward normal of the sloped top
+    keys = []
+    for f_ in (0.3, 0.72):                                         # 3) two top keys, sitting on top of the head
+        px_, py_ = tl + (tr_ - tl) * f_
+        c = (px_ + nx * 14, py_ + ny * 14)
+        d.polygon(oval(c[0], c[1], 30, 12, slope), fill=ORANGE, width=4.6)
+        keys.append(c)
+    tx, ty = centres['talk']                                       # 4) talk trigger: a tab out of the front
+    ex = edge_x(ty, +1)
+    d.polygon([(ex - 2, ty - 30), (ex + 34, ty - 22), (ex + 46, ty + 4), (ex + 30, ty + 32), (ex - 2, ty + 26)], fill=ORANGE, width=4.6)
+    cx_, cy_ = centres['circle']                                   # 5) circle key: an oval proud of the front
+    ec = edge_x(cy_, +1)
+    d.polygon(oval(ec + 12, cy_, 13, 28, 0.05), fill=ORANGE, width=4.6)
+    yb = float(sil[:, 1].max())                                    # 6) USB port at the bottom
+    xb = float(np.median(sil[np.abs(sil[:, 1] - yb) < 6][:, 0]))
+    d.rect(xb - 22, yb - 20, xb + 22, yb - 8, r=4, width=3.6)
+    gy = float(Y(26))                                              # 7) palm hatch on the grip
+    gx0, gx1 = edge_x(gy, -1), edge_x(gy, +1)
+    for j in range(3):
+        y0 = gy - 46 + j * 30
+        d.path([(gx0 + 22, y0 + 26), (gx0 + (gx1 - gx0) * 0.45, y0)], width=3.2)
+    centres['lr'] = [float(max(q[0] for q in keys)) + 26, float(min(q[1] for q in keys))]
+    centres['talk'] = [ex + 46, ty + 2]
+    centres['circle'] = [ec + 25, cy_]
+    centres['grip'] = [gx0 + (gx1 - gx0) * 0.5, gy + 10]
+    rows = {'lr': 50, 'talk': 180, 'circle': 330, 'grip': 455}
+    lx = 470
+    for name, ry in rows.items():                                  # 8) four leader lines
+        cx, cy = centres[name]
+        d.path([(cx + 10, cy), ((cx + lx) / 2, (cy + ry) / 2 + 6), (lx, ry)], width=3.8)
+    line, colour = d.render()
+    save('c1-func', line, colour, {'centres': centres, 'label_rows_y': rows, 'leader_end_x': lx, 'px_per_mm': k,
+                                   'seam_points': len(seam), 'strokes': sum(1 for op in d.ops if op[0] == 'stroke'),
+                                   'version': 2})
+
+
 def shell_silhouette(height_px):
     data = {e['id']: e for e in json.loads((SRC / 'pack-v03-assembly-meshes.json').read_text())}
     parts = ['FRONT_SHELL', 'REAR_SHELL', 'KEY_LEFT_LINK', 'KEY_RIGHT_LINK', 'KEY_V_CAP', 'KEY_S_CAP']
@@ -252,6 +350,65 @@ def solder():
                                       'strokes': sum(1 for op in d.ops if op[0] == 'stroke')})
 
 
+
+def _window(d, x0, y0, x1, y1, bar=44):
+    """A hand-drawn app window: rounded frame, a title bar line, three dots, and the inner rectangle (returned)."""
+    d.rect(x0, y0, x1, y1, r=16)
+    d.path([(x0 + 4, y0 + bar), (x1 - 4, y0 + bar)], width=4.0)
+    for k in range(3):
+        d.circle(x0 + 24 + k * 22, y0 + bar / 2, 6, width=3.0)
+    return [x0 + 10, y0 + bar + 6, x1 - 10, y1 - 10]
+
+
+def _arrow(d, pts, head=22, width=4.6):
+    """A one-headed hand-drawn arrow along a polyline (the head is its own stroke)."""
+    pts = np.asarray(pts, float)
+    tip, prev = pts[-1], pts[-2]
+    u = (tip - prev) / np.linalg.norm(tip - prev)
+    n = np.array([-u[1], u[0]])
+    d.path(pts, width=width)
+    d.path([tip - u * head + n * head * 0.55, tip, tip - u * head - n * head * 0.55], width=width)
+
+
+def _play(d, inner):
+    cx, cy = (inner[0] + inner[2]) / 2, (inner[1] + inner[3]) / 2
+    d.polygon([(cx - 22, cy - 28), (cx - 22, cy + 28), (cx + 28, cy)], width=4.4)
+
+
+def windows_make():
+    """Structure page v4: three real-process windows (A FreeCAD recording, B 3D-print footage, C assembly animation),
+    arrows A->B->C, and the blob beside window A. The inner rectangles are filled by FFmpeg after the render.
+    The canvas ends above the subtitle band (page y 330 + 1325 < 1661)."""
+    W, H = 1126, 1325
+    d = Doodle(W, H, seed=31, wobble=1.1, line=5.5)
+    a_in = _window(d, 20, 20, 780, 20 + 64 + 6 + 479 + 10, bar=64)   # inner 740 x 479 (FreeCAD 1440:932)
+    b_in = _window(d, 20, 665, 470, 665 + 64 + 6 + 573 + 10, bar=64)  # inner 430 x 573 (3:4)
+    c_in = _window(d, 656, 665, 1106, 665 + 64 + 6 + 573 + 10, bar=64)
+    for inner in (a_in, b_in, c_in):
+        _play(d, inner)
+    _arrow(d, [(250, 588), (240, 624), (252, 659)])
+    _arrow(d, [(482, 990), (564, 978), (646, 990)])
+    bx, by, r = 950, 280, 72
+    d.blob(bx, by, r, look=(-12, -4), arms=[[(bx - r * .92, by - r * .2), (bx - r * 1.45, by - r * .8), (800, by - r * 1.25)],
+                                           [(bx + r * .88, by + r * .1), (bx + r * 1.15, by + r * .45), (bx + r * .75, by + r * .75)]])
+    line, colour = d.render()
+    save('w03-make', line, colour, {'inner_a': a_in, 'inner_b': b_in, 'inner_c': c_in, 'blob': [bx, by, r],
+                                    'strokes': sum(1 for op in d.ops if op[0] == 'stroke')})
+
+
+def window_web():
+    """Software page: one window at the bottom right, under the laptop and clear of the cable, for the real web host
+    recording (16:9), filled by FFmpeg; ends above the subtitle band."""
+    W, H = 520, 350
+    d = Doodle(W, H, seed=41, wobble=1.0, line=5.0)
+    x0, y0, x1, y1, bar = 6, 4, 514, 4 + 50 + 6 + 281 + 10, 50      # frame and title bar line only (2 strokes)
+    d.rect(x0, y0, x1, y1, r=16)
+    d.path([(x0 + 4, y0 + bar), (x1 - 4, y0 + bar)], width=4.0)
+    inner = [x0 + 10, y0 + bar + 6, x1 - 10, y1 - 10]
+    line, colour = d.render()
+    save('w04-web', line, colour, {'inner': inner, 'strokes': sum(1 for op in d.ops if op[0] == 'stroke')})
+
+
 if __name__ == '__main__':
     import sys as _sys
     which = _sys.argv[1:] or ['c1-mini', 'f05-puppet', 's02-solder', 'c1-handle']
@@ -265,3 +422,9 @@ if __name__ == '__main__':
         sketch_handle()
     if 'c1-scribble' in which:
         sketch_scribble()
+    if 'w03-make' in which:
+        windows_make()
+    if 'w04-web' in which:
+        window_web()
+    if 'c1-func' in which:
+        sketch_function()

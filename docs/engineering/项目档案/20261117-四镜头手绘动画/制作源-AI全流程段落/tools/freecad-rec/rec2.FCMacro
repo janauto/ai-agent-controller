@@ -1,0 +1,64 @@
+# 逐帧录制：宏设好一帧 → 写 ready 文件 → 外部 screencapture -l 截真实窗口 → 写 ack → 下一帧
+exec(open('/Users/linxiansheng/CodexLocal/fcrec-20261119/rec_common.py', encoding='utf-8').read())
+import re
+SY = R + '/sync'
+COL = [
+ (r'^(FRONT_SHELL|REAR_SHELL)$', (0.86, 0.87, 0.84)),
+ (r'^(MAIN_PCB|KEY_[LRVS]|RF_ANTENNA)$', (0.10, 0.50, 0.36)),
+ (r'^(KEY_LEFT_LINK|KEY_RIGHT_LINK|KEY_V_CAP|KEY_S_CAP|VOICE_LEVER|VOICE_PIVOT_PIN)$', (0.94, 0.54, 0.14)),
+ (r'^(BAT|BAT_TRAY)$', (0.42, 0.58, 0.74)),
+ (r'^(SPK|MOTOR|SPK_GASKET)$', (0.48, 0.50, 0.56)),
+ (r'^WIRE_', (0.80, 0.56, 0.30)),
+ (r'SCREW', (0.72, 0.72, 0.74)),
+ (r'^(U\d|L1|J\d|F1|D1|SW\d|R\d+|C\d+)$', (0.22, 0.23, 0.25)),
+]
+N = int(open(SY + '/N').read()) if os.path.exists(SY + '/N') else 180
+SEL = {60: 'MAIN_PCB', 100: 'KEY_V_CAP', 135: 'BAT', 170: None}
+state = {'i': 0}
+def finish():
+    for d in list(FreeCAD.listDocuments().keys()): FreeCAD.closeDocument(d)
+    open(SY + '/done', 'w').write('1')
+    QtCore.QTimer.singleShot(300, QtWidgets.QApplication.quit)
+def rot_at(i):
+    t = i / (N - 1)
+    th = -150 + 120 * (0.5 - 0.5 * math.cos(math.pi * t))
+    return FreeCAD.Rotation(FreeCAD.Vector(0, 1, 0), th).multiply(FreeCAD.Rotation(FreeCAD.Vector(1, 0, 0), -16))
+def apply(i):
+    v.setCameraOrientation(rot_at(i)); v.fitAll()
+    a = min(1.0, max(0.0, (i - 30) / 40.0))
+    front.Transparency = int(round(72 * a)); rear.Transparency = int(round(55 * a))
+    if i in SEL:
+        Gui.Selection.clearSelection()
+        if SEL[i]: Gui.Selection.addSelection(doc.Name, SEL[i])
+    v.redraw(); Gui.updateGui(); QtWidgets.QApplication.processEvents()
+def step():
+    i = state['i']
+    if i >= N: finish(); return
+    apply(i)
+    if i % 30 == 0: log('frame', i, 'h', round(v.getCameraNode().height.getValue(), 2))
+    QtCore.QTimer.singleShot(60, lambda: (open(SY + '/ready_%04d' % i, 'w').write('1'), wait_ack(i)))
+def wait_ack(i):
+    if os.path.exists(SY + '/ack_%04d' % i):
+        state['i'] = i + 1; QtCore.QTimer.singleShot(0, step)
+    else:
+        QtCore.QTimer.singleShot(15, lambda: wait_ack(i))
+try:
+    mw, doc, v = setup()
+    mdi = mw.findChild(QtWidgets.QMdiArea)
+    for sw in mdi.subWindowList():
+        if 'PACK_V03' in sw.windowTitle(): mdi.setActiveSubWindow(sw); sw.showMaximized()
+    Gui.updateGui()
+    v = Gui.ActiveDocument.ActiveView
+    for o in doc.Objects:
+        o.ViewObject.Visibility = not (o.Name.startswith('DUMMY_') or o.Name == 'FIT_COUPON')
+        for pat, c in COL:
+            if re.search(pat, o.Name): o.ViewObject.ShapeColor = c; break
+        else: o.ViewObject.ShapeColor = (0.74, 0.74, 0.70)
+    v.setCameraType('Orthographic')
+    front, rear = doc.getObject('FRONT_SHELL').ViewObject, doc.getObject('REAR_SHELL').ViewObject
+    mw.raise_(); mw.activateWindow()
+    apply(0)
+    open(SY + '/setup_ok', 'w').write('1')
+    QtCore.QTimer.singleShot(1500, step)
+except Exception:
+    import traceback; log('ERR', traceback.format_exc()); finish()

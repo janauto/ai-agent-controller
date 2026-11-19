@@ -1,15 +1,34 @@
 {
   "version": 1,
-  "source_sha256": "72d02259b71c4d9b853235e17cb67acaa2d2150533489dbf77c8b9274221899b",
-  "script_sha256": "031e3c4112f7eb69e025d27562820a6ffb379c9449d82265c9fa5230f0190757",
+  "source_sha256": "99bdfee093bf94ddb749c4110eaf7e3a61168a259d207a39c08ee76fcba01ef9",
+  "script_sha256": "3a7107933dfe543ceb23bb95781c32dad9221e12d091468b2756c1bbe26c2a95",
   "method": "whole_master_character_timestamps",
   "matched_characters": 1.0,
   "beats": [
     {
+      "id": "p01b0",
+      "text": "我们现在使用 Fable AI 全流程制作。",
+      "start": 0.0,
+      "end": 2.409,
+      "caption_cues": [
+        {
+          "text": "我们现在使用 ",
+          "start": 0.0,
+          "end": 0.79
+        },
+        {
+          "text": "Fable AI 全流程制作。",
+          "start": 0.877,
+          "end": 2.409
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    },
+    {
       "id": "p01b1",
       "text": "更有意思的是，我们也让 AI 全流程参与它的研发。",
-      "start": 0.0,
-      "end": 3.734,
+      "start": 2.859,
+      "end": 6.593,
       "caption_cues": [
         {
           "text": "更有意思的是，",
@@ -27,8 +46,8 @@
     {
       "id": "p01b2",
       "text": "我们把外观手绘草图发给 AI，让它给我出了一版概念图，这就是鼠标的皮肤啦。",
-      "start": 4.214,
-      "end": 9.123,
+      "start": 7.073,
+      "end": 11.982,
       "caption_cues": [
         {
           "text": "我们把外观手绘草图发给 AI，",
@@ -51,8 +70,8 @@
     {
       "id": "p02b1",
       "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板。",
-      "start": 9.779,
-      "end": 13.981,
+      "start": 12.638,
+      "end": 16.84,
       "caption_cues": [
         {
           "text": "把我们需要的功能告诉它，",
@@ -75,8 +94,8 @@
     {
       "id": "p02b2",
       "text": "接下来开始玩拼豆，就完成了这个产品的心脏。",
-      "start": 14.4,
-      "end": 17.168,
+      "start": 17.259,
+      "end": 20.027,
       "caption_cues": [
         {
           "text": "接下来开始玩拼豆，",
@@ -94,8 +113,8 @@
     {
       "id": "p02b3",
       "text": "就像拼豆：先在焊盘上点助焊剂，再用镊子把元件按图放上去，最后放到加热台上一烤，焊锡化开就焊牢了。",
-      "start": 17.668,
-      "end": 24.843,
+      "start": 20.527,
+      "end": 27.702,
       "caption_cues": [
         {
           "text": "就像拼豆：先在焊盘上点助焊剂，",
@@ -123,8 +142,8 @@
     {
       "id": "p03b1",
       "text": "AI 建模师按照概念图帮我生成了模型，我们就可以直接打印出来，进行组装，我们的产品身体就完成了。",
-      "start": 25.56,
-      "end": 32.338,
+      "start": 28.419,
+      "end": 35.197,
       "caption_cues": [
         {
           "text": "AI 建模师按照概念图",
@@ -157,8 +176,8 @@
     {
       "id": "p04b1",
       "text": "但是现在的产品是没有灵魂的木偶，AI 软件工程师根据我们的需求研发出软件。",
-      "start": 33.015,
-      "end": 38.433,
+      "start": 37.474,
+      "end": 42.892,
       "caption_cues": [
         {
           "text": "但是现在的产品是没有灵魂的木偶，",
@@ -168,11 +187,11 @@
         {
           "text": "AI 软件工程师根据我们的",
           "start": 2.473,
-          "end": 3.785
+          "end": 3.776
         },
         {
           "text": "需求研发出软件。",
-          "start": 3.785,
+          "start": 3.776,
           "end": 5.418
         }
       ],

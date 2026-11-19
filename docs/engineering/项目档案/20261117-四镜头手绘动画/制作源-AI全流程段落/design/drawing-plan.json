@@ -626,6 +626,184 @@
      "observable": "照用户原稿重描的手柄草图"
     }
    ]
+  },
+  {
+   "id": "c1-func",
+   "source": "inputs/art/c1-func.png",
+   "composition": "第一版手柄功能线稿草图（PACK V0.3 侧视）：一笔外轮廓（头部、收腰、握把）、前后壳分缝、底部 USB 口，顶上两颗键、头下说话扳机、下方圈画键按真实位置涂橙色外凸，握把上三道掌心斜线，四根引线拉向右侧标签。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "func_sketch",
+     "kind": "object",
+     "identity_cues": [
+      "手柄外轮廓",
+      "橙色按键",
+      "掌心斜线",
+      "引线"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "func_sketch",
+     "subject": "func_sketch",
+     "role": "功能线稿草图",
+     "stroke_groups": [
+      "外轮廓",
+      "分缝与USB",
+      "按键",
+      "握把斜线",
+      "引线"
+     ]
+    }
+   ],
+   "outline_order": [
+    "func_sketch"
+   ],
+   "fill_order": [
+    "func_sketch"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "c1-func-n1",
+     "narration_quote": "我们现在使用 Fable AI 全流程制作",
+     "observable": "手绘的手柄功能草图：按键与握把"
+    }
+   ]
+  },
+  {
+   "id": "w03-make",
+   "source": "inputs/art/w03-make.png",
+   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上小豆人指着大窗口。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "windows",
+     "kind": "object",
+     "identity_cues": [
+      "三个软件窗口",
+      "箭头"
+     ]
+    },
+    {
+     "id": "blob",
+     "kind": "object",
+     "identity_cues": [
+      "纯黑圆豆小人"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "win_a",
+     "subject": "windows",
+     "role": "建模窗口",
+     "stroke_groups": [
+      "窗框",
+      "标题栏",
+      "播放三角"
+     ]
+    },
+    {
+     "id": "win_b",
+     "subject": "windows",
+     "role": "打印窗口",
+     "stroke_groups": [
+      "窗框",
+      "标题栏",
+      "播放三角"
+     ]
+    },
+    {
+     "id": "win_c",
+     "subject": "windows",
+     "role": "组装窗口",
+     "stroke_groups": [
+      "窗框",
+      "标题栏",
+      "播放三角"
+     ]
+    },
+    {
+     "id": "arrows",
+     "subject": "windows",
+     "role": "流程箭头",
+     "stroke_groups": [
+      "建模到打印",
+      "打印到组装"
+     ]
+    },
+    {
+     "id": "blob_body",
+     "subject": "blob",
+     "role": "小豆人身体",
+     "stroke_groups": [
+      "圆身",
+      "眼睛和嘴"
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "stroke_groups": [
+      "左臂"
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "stroke_groups": [
+      "右臂"
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "stroke_groups": [
+      "双腿"
+     ]
+    }
+   ],
+   "outline_order": [
+    "win_a",
+    "win_b",
+    "win_c",
+    "arrows",
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
+   ],
+   "fill_order": [
+    "win_a",
+    "win_b",
+    "win_c",
+    "arrows",
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "w03-make-n1",
+     "narration_quote": "AI 建模师按照概念图帮我生成了模型",
+     "observable": "建模窗口（FreeCAD 录屏合成进窗内）"
+    },
+    {
+     "id": "w03-make-n2",
+     "narration_quote": "我们就可以直接打印出来，进行组装",
+     "observable": "打印窗口与组装窗口，箭头串起三步"
+    }
+   ]
   }
  ]
 }

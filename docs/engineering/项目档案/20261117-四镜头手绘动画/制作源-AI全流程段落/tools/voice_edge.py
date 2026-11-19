@@ -23,6 +23,7 @@ VOICE, RATE = 'zh-CN-YunxiNeural', '+15%'
 SR = 48000
 OUT = JOB / 'inputs/narration'
 CHUNKS = OUT / 'master-chunks'
+REJOIN = '--rejoin' in sys.argv
 JOIN = {'same_page': 0.40, 'page_change': 0.60, 'end': 0.30}
 
 
@@ -87,11 +88,19 @@ def main():
     cursor = 0.0
     for k, (page, beat) in enumerate(beats):
         mp3 = CHUNKS / f'{k:03d}.mp3'
-        words = asyncio.run(synth(beat['text'], mp3, beat.get('rate')))
-        if not words:
-            raise SystemExit('no word boundaries for ' + beat['id'])
-        samples, words = trim(decode(mp3), words)
-        write_wav(CHUNKS / f'{k:03d}.wav', samples)
+        if REJOIN:                                   # reuse the chunk already synthesised for this exact text
+            old = json.loads((CHUNKS / f'{k:03d}.json').read_text())
+            if old['text'] != beat['text'] or (old.get('rate') or RATE) != (beat.get('rate') or RATE):
+                raise SystemExit(f'--rejoin: chunk {k:03d} is for different text/rate; synthesise again')
+            with wave.open(str(CHUNKS / f'{k:03d}.wav')) as w:
+                samples = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float64) / 32768
+            words = old['attempts'][0]['words']
+        else:
+            words = asyncio.run(synth(beat['text'], mp3, beat.get('rate')))
+            if not words:
+                raise SystemExit('no word boundaries for ' + beat['id'])
+            samples, words = trim(decode(mp3), words)
+            write_wav(CHUNKS / f'{k:03d}.wav', samples)
         peak = float(np.max(np.abs(samples)))
         speech_seconds = len(samples) / SR
         chars = sum(1 for c in beat['text'] if '一' <= c <= '鿿') + sum(1 for c in beat['text'] if c.isascii() and c.isalnum())
@@ -105,6 +114,7 @@ def main():
         cursor += len(samples) / SR
         nxt = beats[k + 1][0] if k + 1 < len(beats) else None
         gap = JOIN['end'] if nxt is None else JOIN['same_page' if nxt == page else 'page_change']
+        gap = max(gap, float(beat.get('pause_after', 0)))   # a longer pause written on the beat (no new words)
         master.append(np.zeros(int(round(gap * SR))))
         cursor += round(gap * SR) / SR
         print(beat['id'], f'{speech_seconds:.2f}s', f'{record["chars_per_second"]} 字/秒', 'peak', round(peak, 2))

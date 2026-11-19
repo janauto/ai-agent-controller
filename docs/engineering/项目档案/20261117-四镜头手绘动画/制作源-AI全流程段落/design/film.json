@@ -107,6 +107,24 @@
    350,
    400,
    495
+  ],
+  "func": [
+   77,
+   335,
+   1126,
+   520
+  ],
+  "make": [
+   77,
+   323,
+   1126,
+   1325
+  ],
+  "web": [
+   600,
+   1306,
+   520,
+   350
   ]
  },
  "transitions": {
@@ -817,6 +835,207 @@
      "照用户原稿重描的手柄草图"
     ]
    ]
+  },
+  "c1-func": {
+   "area": "func",
+   "plan_side": 560,
+   "drawing": {
+    "speed": 3.0
+   },
+   "composition": "第一版手柄功能线稿草图（PACK V0.3 侧视）：一笔外轮廓（头部、收腰、握把）、前后壳分缝、底部 USB 口，顶上两颗键、头下说话扳机、下方圈画键按真实位置涂橙色外凸，握把上三道掌心斜线，四根引线拉向右侧标签。",
+   "subjects": [
+    {
+     "object": "func_sketch",
+     "cues": [
+      "手柄外轮廓",
+      "橙色按键",
+      "掌心斜线",
+      "引线"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "func_sketch",
+     "subject": "func_sketch",
+     "role": "功能线稿草图",
+     "groups": [
+      "外轮廓",
+      "分缝与USB",
+      "按键",
+      "握把斜线",
+      "引线"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "narrative": [
+    [
+     "我们现在使用 Fable AI 全流程制作",
+     "手绘的手柄功能草图：按键与握把"
+    ]
+   ]
+  },
+  "w03-make": {
+   "area": "make",
+   "plan_side": 900,
+   "drawing": {
+    "speed": 3.0
+   },
+   "colouring": "parts",
+   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上小豆人指着大窗口。",
+   "subjects": [
+    {
+     "object": "windows",
+     "cues": [
+      "三个软件窗口",
+      "箭头"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "win_a",
+     "subject": "windows",
+     "role": "建模窗口",
+     "groups": [
+      "窗框",
+      "标题栏",
+      "播放三角"
+     ],
+     "box": [
+      0.0,
+      0.0,
+      0.6998,
+      0.4423
+     ]
+    },
+    {
+     "id": "win_b",
+     "subject": "windows",
+     "role": "打印窗口",
+     "groups": [
+      "窗框",
+      "标题栏",
+      "播放三角"
+     ],
+     "box": [
+      0.0,
+      0.4981,
+      0.4227,
+      1.0
+     ]
+    },
+    {
+     "id": "win_c",
+     "subject": "windows",
+     "role": "组装窗口",
+     "groups": [
+      "窗框",
+      "标题栏",
+      "播放三角"
+     ],
+     "box": [
+      0.5773,
+      0.4981,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "id": "arrows",
+     "subject": "windows",
+     "role": "流程箭头",
+     "groups": [
+      "建模到打印",
+      "打印到组装"
+     ],
+     "box": [
+      0.1972,
+      0.4423,
+      0.5773,
+      0.7577
+     ]
+    },
+    {
+     "id": "blob_body",
+     "subject": "blob",
+     "role": "小豆人身体",
+     "groups": [
+      "圆身",
+      "眼睛和嘴"
+     ],
+     "box": [
+      0.7753,
+      0.1532,
+      0.9121,
+      0.2694
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "groups": [
+      "左臂"
+     ],
+     "box": [
+      0.7069,
+      0.1389,
+      0.7815,
+      0.2053
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "groups": [
+      "右臂"
+     ],
+     "box": [
+      0.9121,
+      0.2128,
+      0.929,
+      0.2566
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "groups": [
+      "双腿"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "narrative": [
+    [
+     "AI 建模师按照概念图帮我生成了模型",
+     "建模窗口（FreeCAD 录屏合成进窗内）"
+    ],
+    [
+     "我们就可以直接打印出来，进行组装",
+     "打印窗口与组装窗口，箭头串起三步"
+    ]
+   ]
   }
  },
  "screens": [
@@ -824,7 +1043,7 @@
    "id": "p01",
    "page": "p01",
    "camera": "still",
-   "picture": "c1-scribble",
+   "picture": "c1-func",
    "actions": [
     {
      "picture": "b01-id01",
@@ -833,21 +1052,21 @@
       {
        "type": "part_tilt",
        "part": "blob_arm_l",
-       "at": 7.6,
+       "at": 10.46,
        "seconds": 0.8,
        "strength": 4.0
       },
       {
        "type": "part_wave",
        "part": "blob_arm_r",
-       "at": 8.5,
+       "at": 11.36,
        "seconds": 1.0,
        "strength": 3.6
       },
       {
        "type": "part_nod",
        "part": "blob_body",
-       "at": 9.0,
+       "at": 11.86,
        "seconds": 0.7,
        "strength": 2.6
       }
@@ -857,6 +1076,46 @@
    "overlays": [
     {
      "title": "外观：草图变概念图"
+    },
+    {
+     "title": "左右键 · 拇指",
+     "at": "@p01b0+1.7",
+     "x": 557,
+     "y": 359,
+     "width": 470,
+     "height": 54,
+     "size": 38,
+     "accent": "$ink"
+    },
+    {
+     "title": "说话键 · 食指",
+     "at": "@p01b0+2.05",
+     "x": 557,
+     "y": 489,
+     "width": 470,
+     "height": 54,
+     "size": 38,
+     "accent": "$ink"
+    },
+    {
+     "title": "圈画键 · 无名指",
+     "at": "@p01b0+2.4",
+     "x": 557,
+     "y": 639,
+     "width": 470,
+     "height": 54,
+     "size": 38,
+     "accent": "$ink"
+    },
+    {
+     "title": "握把 · 掌心握住",
+     "at": "@p01b0+2.75",
+     "x": 557,
+     "y": 764,
+     "width": 470,
+     "height": 54,
+     "size": 38,
+     "accent": "$ink"
     },
     {
      "strip": {
@@ -873,10 +1132,10 @@
      "height": 120
     }
    ],
-   "density_exception": "草图与概念图上下对照（用户备注：草图与概念图叠化）；概念图在第二句才起笔",
+   "density_exception": "功能草图（四个按键/握把标签随开头旁白依次出现，用户要求标明按键和握把的基本功能形态）与概念图上下对照；概念图在第三句才起笔",
    "shot": [
     "comparison",
-    "手绘草图 → AI 第一次生成的 ID-01，流程线开始串联研发阶段"
+    "手绘功能草图（按键与握把）→ AI 第一次生成的 ID-01，流程线开始串联研发阶段"
    ]
   },
   {
@@ -1198,29 +1457,36 @@
    "camera": "still",
    "transition": "quiet",
    "picture": {
-    "picture": "d4-v03",
+    "picture": "w03-make",
     "pen": false,
     "motion": [
      {
       "type": "part_tilt",
       "part": "blob_arm_l",
-      "at": 4.0,
+      "at": 1.2,
       "seconds": 0.8,
       "strength": 4.0
      },
      {
       "type": "part_bob",
       "part": "blob_body",
-      "at": 5.4,
+      "at": 3.4,
       "seconds": 0.7,
       "strength": 2.6
      },
      {
       "type": "part_wave",
       "part": "blob_arm_r",
-      "at": 6.3,
+      "at": 4.8,
       "seconds": 0.9,
       "strength": 3.6
+     },
+     {
+      "type": "part_nod",
+      "part": "blob_body",
+      "at": 6.6,
+      "seconds": 0.7,
+      "strength": 2.6
      }
     ]
    },
@@ -1234,76 +1500,43 @@
      }
     },
     {
-     "form": "flow",
-     "at": "@p03b1:生成了模型",
-     "area": "flowright",
-     "visual": "v03-flow",
-     "params": {
-      "nodes": [
-       {
-        "id": "m",
-        "text": "建模型",
-        "at": [
-         0.5,
-         0.13
-        ],
-        "size": [
-         0.62,
-         0.18
-        ],
-        "shape": "round",
-        "ms": "@p03b1:生成了模型"
-       },
-       {
-        "id": "p",
-        "text": "打印",
-        "at": [
-         0.5,
-         0.5
-        ],
-        "size": [
-         0.62,
-         0.18
-        ],
-        "shape": "round",
-        "ms": "@p03b1:打印"
-       },
-       {
-        "id": "z",
-        "text": "组装",
-        "at": [
-         0.5,
-         0.87
-        ],
-        "size": [
-         0.62,
-         0.18
-        ],
-        "shape": "round",
-        "ms": "@p03b1:组装"
-       }
-      ],
-      "edges": [
-       {
-        "from": "m",
-        "to": "p",
-        "ms": "@p03b1:打印"
-       },
-       {
-        "from": "p",
-        "to": "z",
-        "ms": "@p03b1:组装"
-       }
-      ],
-      "size": 42
-     },
-     "pen": false
+     "title": "① AI 建模 · FreeCAD 录屏",
+     "at": "@p03b1:建模师",
+     "x": 185,
+     "y": 355,
+     "width": 540,
+     "height": 40,
+     "size": 30,
+     "accent": "$ink",
+     "visual": "v03-tag-a"
+    },
+    {
+     "title": "② 3D 打印 · 实拍",
+     "at": "@p03b1:打印",
+     "x": 185,
+     "y": 1000,
+     "width": 330,
+     "height": 40,
+     "size": 30,
+     "accent": "$ink",
+     "visual": "v03-tag-b"
+    },
+    {
+     "title": "③ 组装 · 装配动画",
+     "at": "@p03b1:组装",
+     "x": 821,
+     "y": 1000,
+     "width": 330,
+     "height": 40,
+     "size": 30,
+     "accent": "$ink",
+     "visual": "v03-tag-c"
     }
    ],
-   "density_exception": "一幅外壳主图；流程框随旁白出现",
+   "density_exception": "一幅三窗口主图：建模录屏、打印实拍、组装动画随旁白依次在窗内播放（用户要求贴真实过程与建模软件录屏）；窗名标签随旁白出现",
    "shot": [
-    "key_points",
-    "第一版外壳透视：建模型 → 打印 → 组装"
+    "process_sequence",
+    "真实过程三连：FreeCAD 建模录屏 → 3D 打印实拍 → 组装动画"
    ]
   },
   {
@@ -1353,6 +1586,17 @@
      "strip": {
       "item": 4
      }
+    },
+    {
+     "title": "真实上位机 · 模拟数据",
+     "at": "@p04b1:研发出软件",
+     "x": 690,
+     "y": 1320,
+     "width": 400,
+     "height": 32,
+     "size": 25,
+     "accent": "$accent",
+     "visual": "v04-web-tag"
     },
     {
      "form": "flow",
@@ -1475,7 +1719,7 @@
     "closeup",
     "没有灵魂的木偶 → AI 软件工程师写出让它会动、会点、会听的软件"
    ],
-   "density_exception": "一幅主图；三条功能是随旁白出现的讲解标注"
+   "density_exception": "一幅主图；三条功能与右下上位机窗名是随旁白出现的讲解标注（上位机窗框与录屏在成片后合成，用户要求丰富软件研发的真实过程）"
   }
  ],
  "job": {
