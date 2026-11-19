@@ -1,49 +1,6 @@
 {
  "illustrations": [
   {
-   "id": "c1-mini",
-   "source": "inputs/art/c1-mini.png",
-   "composition": "用户原稿左侧的手柄方块、侧边竖线与两个指位弧（原笔迹）。",
-   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
-   "outline_strategy": "line_first",
-   "subjects": [
-    {
-     "id": "user_sketch_handle",
-     "kind": "object",
-     "identity_cues": [
-      "手绘方块",
-      "指位弧"
-     ]
-    }
-   ],
-   "parts": [
-    {
-     "id": "sketch_handle",
-     "subject": "user_sketch_handle",
-     "role": "手柄草图",
-     "stroke_groups": [
-      "方块",
-      "竖线",
-      "指位弧"
-     ]
-    }
-   ],
-   "outline_order": [
-    "sketch_handle"
-   ],
-   "fill_order": [
-    "sketch_handle"
-   ],
-   "spatial_order": "top_to_bottom_left_to_right",
-   "narrative_requirements": [
-    {
-     "id": "c1-mini-n1",
-     "narration_quote": "更有意思的是，我们也让 AI 全流程参与它的研发。",
-     "observable": "用户手绘的手柄草图"
-    }
-   ]
-  },
-  {
    "id": "b01-id01",
    "source": "inputs/art/b01-id01.png",
    "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
@@ -100,25 +57,54 @@
      ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
      "subject": "blob",
-     "role": "角色",
+     "role": "小豆人身体",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "stroke_groups": [
+      "左臂"
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "stroke_groups": [
+      "右臂"
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "stroke_groups": [
+      "双腿"
      ]
     }
    ],
    "outline_order": [
     "evolve_arrow",
     "id01_controller",
-    "blob"
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
    ],
    "fill_order": [
     "evolve_arrow",
     "id01_controller",
-    "blob"
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [
@@ -184,26 +170,36 @@
      ]
     },
     {
-     "id": "blob",
+     "id": "blob_arm_r",
      "subject": "blob",
-     "role": "角色",
+     "role": "右臂",
+     "stroke_groups": [
+      "右臂"
+     ]
+    },
+    {
+     "id": "blob_body",
+     "subject": "blob",
+     "role": "小豆人身体",
      "stroke_groups": [
       "圆身",
       "眼睛和嘴",
-      "四肢",
-      "比两指的手"
+      "左臂",
+      "双腿"
      ]
     }
    ],
    "outline_order": [
     "board",
     "height_dim",
-    "blob"
+    "blob_arm_r",
+    "blob_body"
    ],
    "fill_order": [
     "board",
     "height_dim",
-    "blob"
+    "blob_arm_r",
+    "blob_body"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [
@@ -255,23 +251,52 @@
      ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
      "subject": "blob",
-     "role": "角色",
+     "role": "小豆人身体",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "stroke_groups": [
+      "左臂"
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "stroke_groups": [
+      "右臂"
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "stroke_groups": [
+      "双腿"
      ]
     }
    ],
    "outline_order": [
     "shell_v03",
-    "blob"
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
    ],
    "fill_order": [
     "shell_v03",
-    "blob"
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [
@@ -285,7 +310,7 @@
   {
    "id": "f05-puppet",
    "source": "inputs/art/f05-puppet.png",
-   "composition": "左：第一版外壳侧影挂在提线上，上方一只火柴手提着十字提线板，像木偶；中间一颗橙色小心；右：小豆人指着笔记本电脑，屏幕上有光标、圈选和声波。",
+   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：小豆人站在电脑旁指着屏幕。",
    "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
    "outline_strategy": "line_first",
    "subjects": [
@@ -293,19 +318,14 @@
      "id": "puppet",
      "kind": "object",
      "identity_cues": [
-      "提线木偶",
-      "第一版外壳",
-      "提线手"
+      "第一版外壳"
      ]
     },
     {
      "id": "laptop",
      "kind": "object",
      "identity_cues": [
-      "笔记本电脑",
-      "光标",
-      "圈选",
-      "声波"
+      "笔记本电脑"
      ]
     },
     {
@@ -314,25 +334,15 @@
      "identity_cues": [
       "纯黑圆豆小人"
      ]
-    },
-    {
-     "id": "soul",
-     "kind": "object",
-     "identity_cues": [
-      "橙色小心"
-     ]
     }
    ],
    "parts": [
     {
      "id": "puppet",
      "subject": "puppet",
-     "role": "木偶",
+     "role": "外壳",
      "stroke_groups": [
-      "提线手",
-      "提线板",
-      "提线",
-      "外壳"
+      "外壳轮廓"
      ]
     },
     {
@@ -341,54 +351,70 @@
      "role": "电脑",
      "stroke_groups": [
       "屏幕",
-      "底座",
-      "光标",
-      "圈选",
-      "声波"
+      "底座"
      ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
      "subject": "blob",
-     "role": "角色",
+     "role": "小豆人身体",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
      ]
     },
     {
-     "id": "soul",
-     "subject": "soul",
-     "role": "灵魂",
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
      "stroke_groups": [
-      "心形"
+      "左臂"
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "stroke_groups": [
+      "右臂"
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "stroke_groups": [
+      "双腿"
      ]
     }
    ],
    "outline_order": [
     "puppet",
     "laptop",
-    "blob",
-    "soul"
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
    ],
    "fill_order": [
     "puppet",
     "laptop",
-    "blob",
-    "soul"
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [
     {
      "id": "f05-puppet-n1",
      "narration_quote": "但是现在的产品是没有灵魂的木偶",
-     "observable": "挂在提线上的第一版外壳"
+     "observable": "第一版外壳（提线由动画画出）"
     },
     {
      "id": "f05-puppet-n2",
      "narration_quote": "AI 软件工程师根据我们的需求研发出软件",
-     "observable": "小豆人指着电脑屏幕上的光标与圈选"
+     "observable": "小豆人指着电脑"
     }
    ]
   },
@@ -464,13 +490,36 @@
      ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
      "subject": "blob",
-     "role": "角色",
+     "role": "小豆人身体",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "stroke_groups": [
+      "左臂"
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "stroke_groups": [
+      "右臂"
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "stroke_groups": [
+      "双腿"
      ]
     },
     {
@@ -497,14 +546,20 @@
    "outline_order": [
     "monitor",
     "footage_window",
-    "blob",
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs",
     "beads_row",
     "solder_row"
    ],
    "fill_order": [
     "monitor",
     "footage_window",
-    "blob",
+    "blob_body",
+    "blob_arm_l",
+    "blob_arm_r",
+    "blob_legs",
     "beads_row",
     "solder_row"
    ],
@@ -524,6 +579,51 @@
      "id": "s02-solder-n3",
      "narration_quote": "最后放到加热台上一烤，焊锡化开就焊牢了。",
      "observable": "下行焊接三步：点助焊剂、放芯片、加热台"
+    }
+   ]
+  },
+  {
+   "id": "c1-scribble",
+   "source": "inputs/art/c1-scribble.png",
+   "composition": "照用户原稿重描的潦草手柄草图：方块顶面与正面、右侧握柄线、两个指位弧、指进顶面的弯箭头。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "user_sketch_handle",
+     "kind": "object",
+     "identity_cues": [
+      "手绘方块",
+      "两个指位弧",
+      "弯箭头"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "sketch_handle",
+     "subject": "user_sketch_handle",
+     "role": "手柄草图",
+     "stroke_groups": [
+      "方块",
+      "握柄线",
+      "指位弧",
+      "弯箭头"
+     ]
+    }
+   ],
+   "outline_order": [
+    "sketch_handle"
+   ],
+   "fill_order": [
+    "sketch_handle"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "c1-scribble-n1",
+     "narration_quote": "我们把外观手绘草图发给 AI",
+     "observable": "照用户原稿重描的手柄草图"
     }
    ]
   }

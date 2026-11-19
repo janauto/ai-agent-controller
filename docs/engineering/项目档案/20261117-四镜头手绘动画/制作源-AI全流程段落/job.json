@@ -32,19 +32,19 @@
      "start_beat": "p01b1",
      "end_beat": "p01b2",
      "lead": 0.05,
-     "hold": 1.65,
+     "hold": 1.3,
      "actions": [
       {
        "type": "illustration",
-       "source": "inputs/art/c1-mini.png",
-       "outline_mask": "inputs/art/c1-mini-outline.png",
-       "line_first": "inputs/art/c1-mini.line-first.json",
-       "drawing_plan_id": "c1-mini",
+       "source": "inputs/art/c1-scribble.png",
+       "outline_mask": "inputs/art/c1-scribble-outline.png",
+       "line_first": "inputs/art/c1-scribble.line-first.json",
+       "drawing_plan_id": "c1-scribble",
        "x": 150,
        "y": 350,
-       "width": 379,
-       "height": 500,
-       "visual": "v01-mini",
+       "width": 400,
+       "height": 495,
+       "visual": "v01-scribble",
        "weight": 3.0,
        "parts": [
         {
@@ -58,7 +58,8 @@
         }
        ],
        "drawing": {
-        "plan_side": 420,
+        "speed": 3.0,
+        "plan_side": 360,
         "sketch": false
        }
       },
@@ -91,10 +92,45 @@
           0,
           0.74,
           1
+         ],
+         "exclude_boxes": [
+          [
+           0.6616,
+           0.4605,
+           0.7549,
+           0.5947
+          ]
          ]
         },
         {
-         "id": "blob",
+         "id": "blob_body",
+         "box": [
+          0.7425,
+          0.4618,
+          0.9183,
+          0.7224
+         ]
+        },
+        {
+         "id": "blob_arm_l",
+         "box": [
+          0.6616,
+          0.4605,
+          0.7549,
+          0.5947
+         ]
+        },
+        {
+         "id": "blob_arm_r",
+         "box": [
+          0.8988,
+          0.5947,
+          0.952,
+          0.7
+         ]
+        },
+        {
+         "id": "blob_legs",
          "box": [
           0,
           0,
@@ -108,10 +144,25 @@
        },
        "motion": [
         {
+         "type": "part_tilt",
+         "part": "blob_arm_l",
+         "at": 7.6,
+         "seconds": 0.8,
+         "strength": 4.0
+        },
+        {
          "type": "part_wave",
-         "part": "blob",
-         "at": "beat:p01b2",
-         "seconds": 1.0
+         "part": "blob_arm_r",
+         "at": 8.5,
+         "seconds": 1.0,
+         "strength": 3.6
+        },
+        {
+         "type": "part_nod",
+         "part": "blob_body",
+         "at": 9.0,
+         "seconds": 0.7,
+         "strength": 2.6
         }
        ],
        "from_beat": "p01b2"
@@ -223,8 +274,8 @@
     {
      "start_beat": "p02b1",
      "end_beat": "p02b1",
-     "lead": 0.25,
-     "hold": 0.6,
+     "lead": 0.1,
+     "hold": 0.56,
      "actions": [
       {
        "type": "illustration",
@@ -258,7 +309,16 @@
          ]
         },
         {
-         "id": "blob",
+         "id": "blob_arm_r",
+         "box": [
+          0.8259,
+          0.2969,
+          0.9281,
+          0.5234
+         ]
+        },
+        {
+         "id": "blob_body",
          "box": [
           0,
           0,
@@ -272,10 +332,18 @@
        },
        "motion": [
         {
+         "type": "part_wave",
+         "part": "blob_arm_r",
+         "at": 3.55,
+         "seconds": 0.7,
+         "strength": 3.6
+        },
+        {
          "type": "part_bob",
-         "part": "blob",
-         "at": "beat:p02b1",
-         "seconds": 0.6
+         "part": "blob_body",
+         "at": 3.6,
+         "seconds": 0.6,
+         "strength": 2.6
         }
        ],
        "pen": false
@@ -499,7 +567,7 @@
      "start_beat": "p02b2",
      "end_beat": "p02b3",
      "lead": 0.25,
-     "hold": 2.82,
+     "hold": 2.71,
      "actions": [
       {
        "type": "illustration",
@@ -528,17 +596,44 @@
          "box": [
           0.565,
           0,
-          0.87,
+          0.865,
           0.39
          ]
         },
         {
-         "id": "blob",
+         "id": "blob_body",
          "box": [
-          0.87,
-          0.05,
-          1,
-          0.33
+          0.8739,
+          0.0915,
+          0.984,
+          0.1966
+         ]
+        },
+        {
+         "id": "blob_arm_l",
+         "box": [
+          0.8659,
+          0.1356,
+          0.8845,
+          0.2034
+         ]
+        },
+        {
+         "id": "blob_arm_r",
+         "box": [
+          0.968,
+          0.1398,
+          0.9982,
+          0.1864
+         ]
+        },
+        {
+         "id": "blob_legs",
+         "box": [
+          0.8881,
+          0.1864,
+          0.9698,
+          0.239
          ]
         },
         {
@@ -566,16 +661,32 @@
        },
        "motion": [
         {
+         "type": "part_tilt",
+         "part": "blob_arm_l",
+         "at": 7.3,
+         "seconds": 0.8,
+         "strength": 4.0
+        },
+        {
+         "type": "part_nod",
+         "part": "blob_body",
+         "at": 8.2,
+         "seconds": 0.7,
+         "strength": 2.6
+        },
+        {
          "type": "part_wave",
-         "part": "blob",
-         "at": "beat:p02b2",
-         "seconds": 0.8
+         "part": "blob_arm_r",
+         "at": 9.1,
+         "seconds": 0.9,
+         "strength": 3.6
         },
         {
          "type": "part_bob",
-         "part": "blob",
-         "at": 8.6,
-         "seconds": 0.8
+         "part": "blob_body",
+         "at": 10.1,
+         "seconds": 0.7,
+         "strength": 2.6
         }
        ],
        "pen": false
@@ -817,7 +928,7 @@
      "start_beat": "p03b1",
      "end_beat": "p03b1",
      "lead": 0.25,
-     "hold": 2.89,
+     "hold": 2.46,
      "actions": [
       {
        "type": "illustration",
@@ -839,10 +950,45 @@
           0,
           0.56,
           1
+         ],
+         "exclude_boxes": [
+          [
+           0.484,
+           0.5,
+           0.7238,
+           0.6016
+          ]
          ]
         },
         {
-         "id": "blob",
+         "id": "blob_body",
+         "box": [
+          0.7114,
+          0.5203,
+          0.8961,
+          0.6828
+         ]
+        },
+        {
+         "id": "blob_arm_l",
+         "box": [
+          0.484,
+          0.5,
+          0.7238,
+          0.6016
+         ]
+        },
+        {
+         "id": "blob_arm_r",
+         "box": [
+          0.8748,
+          0.6016,
+          0.9281,
+          0.668
+         ]
+        },
+        {
+         "id": "blob_legs",
          "box": [
           0,
           0,
@@ -856,16 +1002,25 @@
        },
        "motion": [
         {
-         "type": "part_nod",
-         "part": "blob",
-         "at": "beat:p03b1",
-         "seconds": 1.0
+         "type": "part_tilt",
+         "part": "blob_arm_l",
+         "at": 4.0,
+         "seconds": 0.8,
+         "strength": 4.0
+        },
+        {
+         "type": "part_bob",
+         "part": "blob_body",
+         "at": 5.4,
+         "seconds": 0.7,
+         "strength": 2.6
         },
         {
          "type": "part_wave",
-         "part": "blob",
-         "at": 6.0,
-         "seconds": 1.0
+         "part": "blob_arm_r",
+         "at": 6.3,
+         "seconds": 0.9,
+         "strength": 3.6
         }
        ],
        "pen": false
@@ -1041,7 +1196,7 @@
      "start_beat": "p04b1",
      "end_beat": "p04b1",
      "lead": 0.25,
-     "hold": 2.01,
+     "hold": 3.18,
      "actions": [
       {
        "type": "illustration",
@@ -1063,44 +1218,54 @@
           0,
           0.42,
           1
-         ],
-         "exclude_boxes": [
-          [
-           0.34,
-           0.27,
-           0.47,
-           0.41
-          ]
          ]
         },
         {
          "id": "laptop",
          "box": [
-          0.42,
-          0.4,
-          0.84,
-          0.82
+          0.39,
+          0.44,
+          0.865,
+          0.8
          ],
          "exclude_boxes": [
           [
-           0.34,
-           0.27,
-           0.47,
-           0.41
+           0.8099,
+           0.59,
+           0.8792,
+           0.724
           ]
          ]
         },
         {
-         "id": "blob",
+         "id": "blob_body",
          "box": [
-          0.82,
-          0.55,
-          1,
-          1
+          0.8615,
+          0.69,
+          0.9858,
+          0.83
          ]
         },
         {
-         "id": "soul",
+         "id": "blob_arm_l",
+         "box": [
+          0.8099,
+          0.59,
+          0.8792,
+          0.75
+         ]
+        },
+        {
+         "id": "blob_arm_r",
+         "box": [
+          0.9725,
+          0.76,
+          1.0,
+          0.815
+         ]
+        },
+        {
+         "id": "blob_legs",
          "box": [
           0,
           0,
@@ -1114,22 +1279,32 @@
        },
        "motion": [
         {
+         "type": "part_tilt",
+         "part": "blob_arm_l",
+         "at": 2.8,
+         "seconds": 0.8,
+         "strength": 4.0
+        },
+        {
+         "type": "part_bob",
+         "part": "blob_body",
+         "at": 5.7,
+         "seconds": 0.7,
+         "strength": 2.6
+        },
+        {
          "type": "part_wave",
-         "part": "blob",
-         "at": "beat:p04b1",
-         "seconds": 1.0
+         "part": "blob_arm_r",
+         "at": 7.3,
+         "seconds": 0.9,
+         "strength": 3.6
         },
         {
          "type": "part_bob",
-         "part": "soul",
-         "at": 4.4,
-         "seconds": 1.0
-        },
-        {
-         "type": "part_bob",
-         "part": "blob",
-         "at": 5.6,
-         "seconds": 1.0
+         "part": "blob_body",
+         "at": 8.4,
+         "seconds": 0.6,
+         "strength": 2.6
         }
        ],
        "pen": false
@@ -1206,8 +1381,8 @@
      "y": 440,
      "width": 560,
      "height": 400,
-     "at": 2.681,
-     "seconds": 2.64,
+     "at": 5.8,
+     "seconds": 3.2,
      "visual": "v04-func",
      "params": {
       "ink": "#22262B",
@@ -1227,7 +1402,7 @@
          0.24
         ],
         "shape": "round",
-        "ms": 150
+        "ms": 100
        },
        {
         "id": "k",
@@ -1241,7 +1416,7 @@
          0.24
         ],
         "shape": "round",
-        "ms": 1476
+        "ms": 1200
        },
        {
         "id": "s",
@@ -1255,10 +1430,71 @@
          0.24
         ],
         "shape": "round",
-        "ms": 2009
+        "ms": 1800
        }
       ],
       "edges": []
+     },
+     "pen": false
+    },
+    {
+     "recipe": "custom",
+     "space": "board",
+     "x": 77,
+     "y": 420,
+     "width": 1126,
+     "height": 1000,
+     "at": 0.0,
+     "seconds": 9.0,
+     "visual": "v04-demo",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "script": "\nconst NS = 'http://www.w3.org/2000/svg', W = ctx.width, H = ctx.height;\nconst svg = document.createElementNS(NS, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H); root.appendChild(svg);\nconst add = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || svg).appendChild(n); return n; };\nconst word = (text, x, y, size, color, parent, anchor) => { const t = add('text', {x, y, 'font-size': size, fill: color, 'text-anchor': anchor || 'middle',\n  'font-family': '\"Hannotate SC\", \"HanziPen SC\", \"PingFang SC\", sans-serif', 'dominant-baseline': 'middle'}, parent); t.textContent = text; return t; };\nconst show = (node, at, ms) => node.animate([{opacity: 0}, {opacity: 1}], {delay: at, duration: ms || 300, fill: 'both'});\n// Software page demo, drawn with rough.js over the still picture (same box as the picture, so picture pixels = layer px).\n// Story, timed to the words: a marionette on strings -> code typed on the laptop -> a cable to the controller\n// (flashing) -> an orange heart travels into it -> strings are pulled away, the controller opens its eyes ->\n// turn it and the cursor follows, press and the screen clicks, hold and speak and sound reaches the computer.\nconst ink = '#22262B', orange = '#F08A24', paper = '#FBFAF6';\nconst rc = rough.svg(svg);\nconst o = (x) => Object.assign({ stroke: ink, strokeWidth: 4.4, roughness: 1.1, bowing: 1.1, seed: 7 }, x || {});\nconst put = (node, parent) => { (parent || svg).appendChild(node); return node; };\nconst grp = (parent) => add('g', {}, parent);\nconst drawOn = (node, at, ms) => node.querySelectorAll('path').forEach((pth) => {\n  const L = pth.getTotalLength(); pth.style.strokeDasharray = `${L}`;\n  pth.animate([{ strokeDashoffset: L }, { strokeDashoffset: 0 }], { delay: at, duration: ms, fill: 'both', easing: 'ease-out' });\n});\nconst appear = (node, at, ms) => node.animate([{ opacity: 0 }, { opacity: 1 }], { delay: at, duration: ms || 260, fill: 'both' });\nconst vanish = (node, at, ms) => node.animate([{ opacity: 1 }, { opacity: 0 }], { delay: at, duration: ms || 320, fill: 'forwards' });\nconst pop = (node, at, ms) => { node.style.transformBox = 'fill-box'; node.style.transformOrigin = 'center';\n  node.animate([{ transform: 'scale(0)', opacity: 0 }, { transform: 'scale(1.15)', opacity: 1, offset: 0.7 }, { transform: 'scale(1)', opacity: 1 }],\n               { delay: at, duration: ms || 420, fill: 'both', easing: 'ease-out' }); };\nconst bez = (a, c, b, n) => Array.from({ length: n }, (_, i) => { const t = i / (n - 1);\n  return [(1 - t) ** 2 * a[0] + 2 * (1 - t) * t * c[0] + t * t * b[0], (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * c[1] + t * t * b[1]]; });\nconst along = (node, pts, at, ms) => node.animate(pts.map(([x, y]) => ({ transform: `translate(${x}px, ${y}px)` })),\n                                                  { delay: at, duration: ms, fill: 'both', easing: 'ease-in-out' });\n\nconst [lx0, ly0, lx1, ly1] = p.laptop, [hlx, hly] = p.head_left, [hrx, hry] = p.head_right, [tgx, tgy] = p.trigger;\nconst [btx, bty] = p.bottom, [fx, fy] = p.face;\n\n// 1) the marionette: a tilted cross bar, three uneven strings, a stick arm from the top edge holding the bar\nconst strings = grp();\nconst c = [(hlx + hrx) / 2 + 20, 70], t = 10 * Math.PI / 180, u = [Math.cos(t), Math.sin(t)], n = [-Math.sin(t), Math.cos(t)];\nconst P = (k, m) => [c[0] + u[0] * k + n[0] * m, c[1] + u[1] * k + n[1] * m];\nput(rc.line(...P(-70, 0), ...P(70, 0), o({ strokeWidth: 6 })), strings);\nput(rc.line(...P(0, -40), ...P(0, 40), o({ strokeWidth: 6 })), strings);\n[[P(-66, 0), [hlx, hly]], [P(0, 38), [hrx, hry]], [P(66, 0), [tgx, tgy]]].forEach(([a, b]) => put(rc.line(...a, ...b, o({ strokeWidth: 2.6, roughness: 0.6 })), strings));\nput(rc.linearPath([[c[0] + 150, -10], [c[0] + 60, c[1] - 30], [c[0] + 16, c[1] - 10]], o({ strokeWidth: 5 })), strings);\nput(rc.circle(c[0] + 16, c[1] - 10, 30, o({ fill: ink, fillStyle: 'solid', strokeWidth: 4 })), strings);\nappear(strings, 0, 200);\n\n// 2) code typed on the laptop screen, one line at a time\nconst code = grp();\n['on 转动(): 移动光标()', 'on 按下(): 点击()', 'on 按住(): 收声音()'].forEach((line, i) => {\n  const w = word(line, lx0 + 32, ly0 + 58 + i * 52, 30, ink, code, 'start');\n  appear(w, p.t_code + i * 330, 200);\n});\nconst caret = put(rc.line(lx0 + 30, ly0 + 200, lx0 + 52, ly0 + 200, o({ strokeWidth: 4 })), code);\ncaret.animate([{ opacity: 0 }, { opacity: 1 }, { opacity: 0 }, { opacity: 1 }], { delay: p.t_code, duration: 1200, fill: 'both' });\n\n// 3) a cable from the laptop to the controller's USB port, a spark runs down it (the firmware goes in)\nconst start = [lx0 - 50, ly1 + 40], ctrl = [430, 990], end = [btx + 8, bty + 4];\nconst cablePts = bez(start, ctrl, end, 28);\nconst cable = put(rc.curve(cablePts, o({ strokeWidth: 4.2 })));\ndrawOn(cable, p.t_cable, 650);\nconst spark = put(rc.circle(0, 0, 18, o({ fill: orange, fillStyle: 'solid', stroke: orange })));\nspark.style.opacity = 0;\nalong(spark, cablePts, p.t_cable + 650, 650);\nspark.animate([{ opacity: 1 }, { opacity: 1 }], { delay: p.t_cable + 650, duration: 650, fill: 'none' });\n\n// 4) the soul: an orange heart pops at the laptop, travels the cable into the controller\nconst heart = grp();\nconst hp = 'M0,-6 C-6,-22 -30,-18 -30,0 C-30,16 -10,26 0,38 C10,26 30,16 30,0 C30,-18 6,-22 0,-6 Z';\nput(rc.path(hp, o({ fill: orange, fillStyle: 'solid', strokeWidth: 4 })), heart);\nheart.animate([{ opacity: 0 }, { opacity: 1 }], { delay: p.t_soul, duration: 150, fill: 'both' });\nalong(heart, [start, ...cablePts.slice(1), [fx, fy]], p.t_soul, 900);\nheart.animate([{ opacity: 1 }, { opacity: 0 }], { delay: p.t_soul + 900, duration: 250, fill: 'forwards' });\n\n// 5) strings pulled away, the controller opens its eyes and smiles\nstrings.animate([{ transform: 'translate(0px, 0px)', opacity: 1 }, { transform: 'translate(0px, -260px)', opacity: 0 }],\n                { delay: p.t_alive, duration: 700, fill: 'forwards', easing: 'ease-in' });\nconst eyes = grp();\nput(rc.circle(fx - 26, fy, 16, o({ fill: ink, fillStyle: 'solid', strokeWidth: 3 })), eyes);\nput(rc.circle(fx + 26, fy, 16, o({ fill: ink, fillStyle: 'solid', strokeWidth: 3 })), eyes);\nput(rc.arc(fx, fy + 18, 36, 22, 0.2, Math.PI - 0.2, false, o({ strokeWidth: 3.6 })), eyes);\npop(eyes, p.t_alive + 200, 420);\nvanish(code, p.t_alive, 300);\n\n// 6) turn it -> the cursor follows; press -> a click ripple; hold and speak -> sound reaches the computer\nconst turn = grp();                                   // a turning arrow beside the controller's head, outside it\nconst tcx = hrx + 70, tcy = hry + 70, tr = 62;\nput(rc.arc(tcx, tcy, tr * 2, tr * 2, -2.4, 0.9, false, o({ strokeWidth: 4.4 })), turn);\nconst ex = tcx + tr * Math.cos(0.9), ey = tcy + tr * Math.sin(0.9);\nput(rc.linearPath([[ex + 4, ey - 26], [ex, ey], [ex - 25, ey - 4]], o({ strokeWidth: 4.4 })), turn);\ndrawOn(turn, p.t_rot, 500);\nconst cursor = grp();\nput(rc.polygon([[0, 0], [0, 54], [14, 42], [25, 64], [35, 59], [24, 37], [42, 36]], o({ fill: paper, fillStyle: 'solid', strokeWidth: 3.6 })), cursor);\nconst path = bez([lx0 + 60, ly0 + 60], [lx0 + 260, ly0 + 10], [lx0 + 240, ly0 + 140], 14);\nappear(cursor, p.t_rot, 150); along(cursor, path, p.t_rot, 1000);\nconst [cx2, cy2] = path[path.length - 1];\n[0, 260].forEach((d) => { const ring = put(rc.circle(cx2, cy2, 30, o({ stroke: orange, strokeWidth: 4 })));\n  ring.style.transformBox = 'fill-box'; ring.style.transformOrigin = 'center'; ring.style.opacity = 0;\n  ring.animate([{ transform: 'scale(0.4)', opacity: 1 }, { transform: 'scale(2.2)', opacity: 0 }], { delay: p.t_click + d, duration: 520, fill: 'none' }); });\nconst voice = grp();\n[0, 1, 2].forEach((k) => { const r = 40 + 26 * k;\n  const arcNode = put(rc.arc(hlx - 6, hly + 30, r, r, Math.PI * 0.8, Math.PI * 1.25, false, o({ strokeWidth: 3.8 })), voice);\n  arcNode.animate([{ opacity: 0 }, { opacity: 1 }, { opacity: 0.25 }], { delay: p.t_voice + k * 160, duration: 700, iterations: 2, fill: 'both' }); });\nconst bars = grp();\n[0, 1, 2, 3, 4, 5, 6].forEach((k) => { const h = [26, 48, 70, 40, 62, 30, 50][k];\n  const bar = put(rc.rectangle(lx0 + 110 + k * 26, ly1 - 40 - h, 14, h, o({ fill: ink, fillStyle: 'solid', strokeWidth: 2.4 })), bars);\n  bar.style.transformBox = 'fill-box'; bar.style.transformOrigin = 'bottom';\n  bar.animate([{ transform: 'scaleY(0.2)' }, { transform: 'scaleY(1)' }, { transform: 'scaleY(0.4)' }, { transform: 'scaleY(1)' }],\n              { delay: p.t_voice + k * 60, duration: 900, fill: 'both' }); });\nappear(bars, p.t_voice, 120);\n",
+      "element": "提线木偶变成会动的手柄：敲代码、连线烧录、小心飞进去、提线收走、睁眼，再演示光标跟着转、点击、说话",
+      "explains": "软件让手柄能用：转动→光标移动，按下→点击，按住说话→声音进电脑",
+      "moments": [
+       2831,
+       4157,
+       4690,
+       5900,
+       7000,
+       7600
+      ],
+      "laptop": [
+       520,
+       470,
+       900,
+       720
+      ],
+      "head_left": [
+       153.9051403070165,
+       362.20796475281753
+      ],
+      "head_right": [
+       372.4382444534019,
+       367.4597108258733
+      ],
+      "trigger": [
+       381.09924018715856,
+       391.8773982398396
+      ],
+      "bottom": [
+       258.1815411057963,
+       894.5388268990055
+      ],
+      "face": [
+       276.1367788032021,
+       463.137715804228
+      ],
+      "t_code": 2831,
+      "t_cable": 4157,
+      "t_soul": 4690,
+      "t_alive": 5590,
+      "t_rot": 5900,
+      "t_click": 7000,
+      "t_voice": 7600
      },
      "pen": false
     }
@@ -1305,7 +1541,7 @@
  "drawing_plan": "design/drawing-plan.json",
  "drawing_review": "design/drawing-review.json",
  "ending": {
-  "settle_seconds": 1.8
+  "settle_seconds": 3.5
  },
  "storyboard": "storyboard.json"
 }

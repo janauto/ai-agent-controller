@@ -46,6 +46,58 @@ def sketch_mini():
     save('c1-mini', Image.fromarray(line), Image.fromarray(line.copy()), {'photo_crop_px': [int(v) for v in box], 'kept_fraction': 0.305, 'size': [W, H]})
 
 
+def sketch_handle():
+    """The whole handle of the user's sketch (block, side line, both finger arcs, the arrow into the block), kept as
+    whole connected marks; the long arrows towards the labels, the lone arrow head and the labels are left out."""
+    ink, box = sketch_lines()
+    h, w = ink.shape
+    lab, n = ndimage.label(ndimage.binary_dilation(ink, iterations=2))
+    keep = np.zeros_like(ink)
+    for i, sl in enumerate(ndimage.find_objects(lab), start=1):
+        mask = (lab == i) & ink
+        x0, x1, y0 = sl[1].start / w, sl[1].stop / w, sl[0].start / h
+        if x1 <= 0.36 and mask.sum() >= 400 and not (x0 > 0.27 and (sl[1].stop - sl[1].start) < 0.06 * w):
+            keep |= mask
+    ys, xs = np.nonzero(keep)
+    keep = keep[max(0, ys.min() - 10):ys.max() + 10, max(0, xs.min() - 10):xs.max() + 10]
+    th = 480
+    tw = int(keep.shape[1] * th / keep.shape[0])
+    img = Image.fromarray(np.uint8(np.where(keep, 0, 255))).resize((tw, th), Image.LANCZOS)
+    pad = 20
+    line = np.full((th + 2 * pad, tw + 2 * pad, 3), 255, np.uint8)
+    line[pad:pad + th, pad:pad + tw][np.asarray(img) < 128] = 0
+    save('c1-handle', Image.fromarray(line), Image.fromarray(line.copy()), {'photo_crop_px': [int(v) for v in box], 'size': list(line.shape[1::-1])})
+
+
+def sketch_scribble():
+    """The handle of the user's sketch redrawn as a few scribbly doodle lines (user asked to line it and make it a
+    bit rough): top face, front face, the grip line running down, the two finger arcs, the arrow into the top."""
+    W, H = 420, 520
+    d = Doodle(W, H, seed=5, wobble=2.6, line=6.0)
+    def over(a, b, e=9):                     # extend a segment a little past both ends, like a quick hand
+        a, b = np.array(a, float), np.array(b, float)
+        u = (b - a) / np.linalg.norm(b - a)
+        return [tuple(a - u * e), tuple(b + u * e)]
+    sx = 420 / 440                                                           # key points read off the user's sketch
+    Q = lambda x, y: (x * sx, y)
+    tl, tr, br, bl = Q(75, 48), Q(330, 66), Q(250, 190), Q(40, 190)          # top face of the block
+    d.path([tl, tr, br, bl, tl, (tl[0] + 12, tl[1] + 2)])                    # one loop, overshooting to close
+    d.path([over(bl, Q(18, 262), 4)[0], Q(18, 262), Q(225, 266), over(Q(225, 266), br, 8)[1]])   # front face
+    d.path([Q(330, 66), Q(318, 120), Q(300, 205), Q(293, 330), Q(290, 505)])  # the grip line running down
+    def bez(a, c, b, n=18):
+        a, c, b = (np.array(v, float) for v in (a, c, b))
+        return [tuple((1 - t) ** 2 * a + 2 * (1 - t) * t * c + t * t * b) for t in np.linspace(0, 1, n)]
+    d.path(bez(Q(334, 70), Q(430, 120), Q(346, 186)))                         # trigger arc (index finger)
+    d.path(bez(Q(300, 240), Q(375, 278), Q(302, 318)))                        # side-key arc (ring finger)
+    curve = bez(Q(374, 16), Q(236, 4), Q(206, 128))                           # arrow into the top face (thumb)
+    d.path(curve)
+    tip, back = np.array(curve[-1]), np.array(curve[-4])
+    u = (tip - back) / np.linalg.norm(tip - back); n = np.array([-u[1], u[0]])
+    d.path([tuple(tip - u * 30 + n * 17), tuple(tip), tuple(tip - u * 30 - n * 17)])
+    line, colour = d.render()
+    save('c1-scribble', line, colour, {'strokes': sum(1 for op in d.ops if op[0] == 'stroke'), 'size': [W, H]})
+
+
 def shell_silhouette(height_px):
     data = {e['id']: e for e in json.loads((SRC / 'pack-v03-assembly-meshes.json').read_text())}
     parts = ['FRONT_SHELL', 'REAR_SHELL', 'KEY_LEFT_LINK', 'KEY_RIGHT_LINK', 'KEY_V_CAP', 'KEY_S_CAP']
@@ -70,53 +122,35 @@ def shell_silhouette(height_px):
 
 
 def puppet():
+    """Software page, v3: only the still things are drawn — the first-version shell hanging askew, a laptop with an
+    empty screen, the blob (body, arms and legs as separate parts so it can gesture). Strings, the puppeteer's hand,
+    code, cable, heart, eyes, cursor, click and voice are animated by design/anim/software.js from the saved geometry."""
     W, H = 1126, 1000
     d = Doodle(W, H, seed=55, wobble=1.1, line=5.5)
     sil, (sw, sh) = shell_silhouette(560)
     ox, oy = 150, 330
     shell = sil + (ox, oy)
-    # hang it slightly askew, like a limp marionette: rotate about the head's top centre
     pivot = np.array([shell[:, 0].mean(), shell[:, 1].min()])
     a = math.radians(-8)
     rot = np.array([[math.cos(a), -math.sin(a)], [math.sin(a), math.cos(a)]])
     shell = (shell - pivot) @ rot.T + pivot
-    # puppet control: a small tilted cross bar just above; three thin strings tied to the head's back corner, its
-    # front corner and the trigger, unevenly, so they read as strings and not as part of the body
+    d.path(shell[::2], closed=True)
     head = shell[shell[:, 1] < shell[:, 1].min() + 26]
     left, right = head[np.argmin(head[:, 0])], head[np.argmax(head[:, 0])]
     upper = shell[shell[:, 1] < shell[:, 1].min() + 0.35 * (shell[:, 1].max() - shell[:, 1].min())]
-    trigger = upper[np.argmax(upper[:, 0] - 0.0 * upper[:, 1])]
-    cx, cy = (left[0] + right[0]) / 2 + 20, 70
-    t = math.radians(10)
-    u, n = np.array([math.cos(t), math.sin(t)]), np.array([-math.sin(t), math.cos(t)])
-    c = np.array([cx, cy])
-    d.path([tuple(c - u * 70), tuple(c + u * 70)], width=6)
-    d.path([tuple(c - n * 40), tuple(c + n * 40)], width=6)
-    for anchor, top in ((left, c - u * 66), (right, c + n * 38), (trigger, c + u * 66)):
-        d.path([tuple(top), tuple(anchor)], width=2.6)
-    # a stick arm reaches down from the top edge and holds the control: someone is pulling the strings
-    d.path([(c[0] + 150, 0), (c[0] + 60, c[1] - 30), tuple(c + (16, -10))], width=5.2)
-    d.circle(c[0] + 16, c[1] - 10, 15, fill=(0, 0, 0), width=4.5)
-    d.path(shell[::2], closed=True)
-    # laptop with a cursor, a circled selection and a short voice wave on its screen
+    trigger = upper[np.argmax(upper[:, 0])]
+    bottom = shell[np.argmax(shell[:, 1])]
     lx0, ly0, lx1, ly1 = 520, 470, 900, 720
     d.rect(lx0, ly0, lx1, ly1, r=14)
     d.polygon([(lx0 - 40, ly1 + 6), (lx1 + 40, ly1 + 6), (lx1 + 70, ly1 + 52), (lx0 - 70, ly1 + 52)])
-    ax, ay = 580, 525
-    d.polygon([(ax, ay), (ax, ay + 70), (ax + 18, ay + 54), (ax + 32, ay + 82), (ax + 44, ay + 76), (ax + 30, ay + 49), (ax + 54, ay + 47)], width=4)
-    d.path([(730 + 85 * math.cos(t), 570 + 42 * math.sin(t)) for t in np.linspace(0.2, 2 * math.pi + 0.5, 30)], width=4.5)
-    d.path([(600 + 10 * i, 668 - 24 * math.sin(i * 0.9) * (1 - abs(i - 13) / 14)) for i in range(27)], width=4)
-    # the blob stands to the right of the laptop and points at the screen
-    bx, by, r = 1010, 740, 70
-    d.blob(bx, by, r, look=(-12, -6), arms=[[(bx - r * .92, by - r * .25), (bx - r * 1.45, by - r * .8), (lx1 - 20, ly0 + 120)],
-                                           [(bx + r * .9, by + r * .1), (bx + r * 1.3, by + r * .45), (bx + r * .82, by + r * .75)]])
-    # the soul: an orange heart between the laptop and the puppet, drawn last
-    hx, hy, s = 455, 330, 44
-    heart = [(hx + s * 16 * math.sin(t) ** 3 / 16, hy - s * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 16)
-             for t in np.linspace(0, 2 * math.pi, 40, endpoint=False)]
-    d.polygon(heart, fill=ORANGE, width=5)
+    bx, by, r = 1040, 760, 66
+    d.blob(bx, by, r, look=(-12, -6), arms=[[(bx - r * .92, by - r * .25), (bx - r * 1.5, by - r * .95), (lx1 + 20, ly0 + 130)],
+                                           [(bx + r * .88, by + r * .1), (bx + r * 1.15, by + r * .45), (bx + r * .75, by + r * .75)]])
     line, colour = d.render()
-    save('f05-puppet', line, colour, {'shell_px': [sw, sh], 'shell_origin': [ox, oy], 'laptop': [lx0, ly0, lx1, ly1], 'heart': [hx, hy],
+    cx = float(shell[:, 0].mean())
+    face = [float(cx - 8), float(shell[:, 1].min() + 0.22 * (shell[:, 1].max() - shell[:, 1].min()))]
+    save('f05-puppet', line, colour, {'shell_px': [sw, sh], 'head_left': left.tolist(), 'head_right': right.tolist(), 'trigger': trigger.tolist(),
+                                      'bottom': bottom.tolist(), 'face': face, 'laptop': [lx0, ly0, lx1, ly1], 'blob': [bx, by, r],
                                       'strokes': sum(1 for op in d.ops if op[0] == 'stroke')})
 
 
@@ -220,10 +254,14 @@ def solder():
 
 if __name__ == '__main__':
     import sys as _sys
-    which = _sys.argv[1:] or ['c1-mini', 'f05-puppet', 's02-solder']
+    which = _sys.argv[1:] or ['c1-mini', 'f05-puppet', 's02-solder', 'c1-handle']
     if 'c1-mini' in which:
         sketch_mini()
     if 'f05-puppet' in which:
         puppet()
     if 's02-solder' in which:
         solder()
+    if 'c1-handle' in which:
+        sketch_handle()
+    if 'c1-scribble' in which:
+        sketch_scribble()

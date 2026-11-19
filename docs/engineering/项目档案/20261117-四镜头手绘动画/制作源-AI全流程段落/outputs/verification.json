@@ -5,7 +5,7 @@
     "listening"
   ],
   "engineering": {
-    "duration_seconds": 41.562875,
+    "duration_seconds": 43.262875,
     "engine": {
       "version": "3.1.0",
       "scripts_sha256": "15411dc73e092bce"
@@ -24,7 +24,7 @@
         }
       },
       "drawing_plan": {
-        "plan_sha256": "3d6c74e7f0dddae20c74f48d783b4cc081f4852f37f597d9e77cc34d12da023c",
+        "plan_sha256": "3440c00f39b468a00d8dcea05238dd6c79cb5bdb4b891cff690837a5261e0d8a",
         "reviewed_illustrations": 6
       },
       "presentation": {
@@ -136,7 +136,7 @@
         "semantic_parts_in_order": [
           "sketch_handle"
         ],
-        "ink_tip_max_distance_px": 8.93627191349866
+        "ink_tip_max_distance_px": 7.410724302380696
       },
       {
         "name": "element-0007",
@@ -146,10 +146,13 @@
         "semantic_parts_in_order": [
           "evolve_arrow",
           "id01_controller",
-          "blob"
+          "blob_body",
+          "blob_arm_l",
+          "blob_arm_r",
+          "blob_legs"
         ],
-        "ink_tip_max_distance_px": 15.787963662886762,
-        "paint_max_overshoot_px": 3.7601203415834448
+        "ink_tip_max_distance_px": 15.787963973690083,
+        "paint_max_overshoot_px": 3.759874936394766
       },
       {
         "name": "element-0008",
@@ -195,10 +198,11 @@
         "semantic_parts_in_order": [
           "board",
           "height_dim",
-          "blob"
+          "blob_arm_r",
+          "blob_body"
         ],
-        "ink_tip_max_distance_px": 12.598721879741786,
-        "paint_max_overshoot_px": 0.4044880699451241
+        "ink_tip_max_distance_px": 12.598704684487682,
+        "paint_max_overshoot_px": 0.8194628974452058
       },
       {
         "name": "element-0012",
@@ -280,12 +284,15 @@
         "semantic_parts_in_order": [
           "monitor",
           "footage_window",
-          "blob",
+          "blob_body",
+          "blob_arm_l",
+          "blob_arm_r",
+          "blob_legs",
           "beads_row",
           "solder_row"
         ],
-        "ink_tip_max_distance_px": 12.139921162503825,
-        "paint_max_overshoot_px": 1.1433730309282026
+        "ink_tip_max_distance_px": 12.139921241533303,
+        "paint_max_overshoot_px": 1.139092214000776
       },
       {
         "name": "element-0019",
@@ -354,10 +361,13 @@
         "outlines_before_fill": "pass",
         "semantic_parts_in_order": [
           "shell_v03",
-          "blob"
+          "blob_body",
+          "blob_arm_l",
+          "blob_arm_r",
+          "blob_legs"
         ],
-        "ink_tip_max_distance_px": 14.921324156079274,
-        "paint_max_overshoot_px": 7.709889868066483
+        "ink_tip_max_distance_px": 14.921210755193442,
+        "paint_max_overshoot_px": 7.709191819824596
       },
       {
         "name": "element-0025",
@@ -403,38 +413,40 @@
         "semantic_parts_in_order": [
           "puppet",
           "laptop",
-          "blob",
-          "soul"
+          "blob_body",
+          "blob_arm_l",
+          "blob_arm_r",
+          "blob_legs"
         ],
-        "ink_tip_max_distance_px": 11.700562489549213,
-        "paint_max_overshoot_px": 1.8138292891062875
+        "ink_tip_max_distance_px": 9.436352914253256,
+        "paint_max_overshoot_px": 0.3755967286358768
       }
     ],
     "pages": [
       {
         "page": 1,
         "duration_seconds": 9.779,
-        "drawing_completed_before_speech_end_seconds": 1.6500000000000004
+        "drawing_completed_before_speech_end_seconds": 1.3000000000000007
       },
       {
         "page": 2,
         "duration_seconds": 4.621,
-        "drawing_completed_before_speech_end_seconds": 0.6522379807113108
+        "drawing_completed_before_speech_end_seconds": 0.7298660655282081
       },
       {
         "page": 3,
         "duration_seconds": 11.159999999999998,
-        "drawing_completed_before_speech_end_seconds": 3.3288475329316647
+        "drawing_completed_before_speech_end_seconds": 3.230199428922713
       },
       {
         "page": 4,
         "duration_seconds": 7.455000000000002,
-        "drawing_completed_before_speech_end_seconds": 2.8900000000000006
+        "drawing_completed_before_speech_end_seconds": 2.460000000000001
       },
       {
         "page": 5,
-        "duration_seconds": 8.047874999999998,
-        "drawing_completed_before_speech_end_seconds": 2.1540180852986524
+        "duration_seconds": 9.747875,
+        "drawing_completed_before_speech_end_seconds": 3.311840016040712
       }
     ],
     "pictures": {
@@ -453,7 +465,7 @@
           "source": "/Users/linxiansheng/CodexLocal/四镜头手绘动画-20261117/job-flow30/work/audio/sfx.wav",
           "gain": 0.5,
           "start": 0.0,
-          "sha256": "3303107302407fb9f523ccf1fd06fafe52f59121abe8d39957326f435fd9bac8",
+          "sha256": "881231cca475e89041aa55006dfa315635b89a811f289e51ff8e93fceaadc087",
           "kind": "sfx",
           "reason": "transition and accent sounds synced to the picture (procedural, sfx.py)",
           "sfx": {
@@ -461,8 +473,8 @@
             "gain_db": 0.0,
             "sounds": 2,
             "levels": {
-              "peak_dbfs": -27.91,
-              "loudness_lufs": -38.55
+              "peak_dbfs": -28.48,
+              "loudness_lufs": -39.03
             }
           }
         }
@@ -473,7 +485,7 @@
         "input_i": "-24.33",
         "input_tp": "-1.73",
         "input_lra": "4.80",
-        "input_thresh": "-35.01",
+        "input_thresh": "-34.93",
         "output_i": "-20.65",
         "output_tp": "-2.00",
         "output_lra": "4.00",
@@ -493,14 +505,14 @@
       "total_tail_seconds": 0.8028749999999973,
       "closing_text": null,
       "scope": "Protects samples and pacing; complete pronunciation still needs final-track review",
-      "final_phrase_encoding_correlation": 0.9999836966106604
+      "final_phrase_encoding_correlation": 0.9999832124076311
     },
-    "audio_track_correlation": 0.9999750936217829,
+    "audio_track_correlation": 0.9999751983007874,
     "audio_gate": {
       "source": "work/mix.wav (narration + 1 layer)",
       "narration": {
         "source": "work/normalized-narration.wav",
-        "duration_seconds": 41.563,
+        "duration_seconds": 43.263,
         "tonal_lines_hz_persistence": [],
         "pause_percentile": 5,
         "pause_depth_db": -62.5,
@@ -511,12 +523,12 @@
         "failures": []
       },
       "mix": {
-        "narration_residual_db": -92.13,
+        "narration_residual_db": -92.17,
         "narration_side_db": -240.0,
         "narration_correlation": 1.0,
         "narration_gain_db": 0.0,
         "tonal_lines_without_music_hz_persistence": [],
-        "peak_dbfs": -1.98,
+        "peak_dbfs": -2.0,
         "clipped_fraction": 0.0,
         "dc_offset": [
           0.0,
@@ -525,8 +537,8 @@
         "loudness_lufs": -17.07,
         "narration_loudness_lufs": -20.07,
         "narration_speech_rms_dbfs": -19.16,
-        "layers_speech_rms_dbfs": -71.94,
-        "voice_margin_db": 52.78
+        "layers_speech_rms_dbfs": -75.2,
+        "voice_margin_db": 56.04
       },
       "layers": [
         {
@@ -534,12 +546,12 @@
           "source": "sfx.wav",
           "gain": 0.5,
           "start": 0.0,
-          "peak_dbfs": -27.91,
-          "loudness_lufs": -38.55,
-          "active_share": 0.044,
-          "speech_rms_dbfs": -53.48,
-          "pause_rms_dbfs": -44.09,
-          "pause_minus_speech_db": 9.39
+          "peak_dbfs": -28.48,
+          "loudness_lufs": -39.03,
+          "active_share": 0.042,
+          "speech_rms_dbfs": -56.4,
+          "pause_rms_dbfs": -44.31,
+          "pause_minus_speech_db": 12.09
         }
       ],
       "status": "PASS",
@@ -554,10 +566,10 @@
       "outside_tolerance": []
     },
     "loudness": {
-      "input_i": "-17.11",
+      "input_i": "-17.10",
       "input_tp": "-1.99",
-      "input_lra": "4.90",
-      "input_thresh": "-27.81",
+      "input_lra": "4.00",
+      "input_thresh": "-27.74",
       "output_i": "-17.30",
       "output_tp": "-2.00",
       "output_lra": "3.70",
@@ -566,17 +578,17 @@
       "target_offset": "0.30"
     },
     "status": "engineering_passed_review_required",
-    "video_sha256": "f5562e14fff450d718317edaa1fe1fdce70ef21ef6f8e5a829e7b1b10e90b1fd",
+    "video_sha256": "37e98a4e5975a2b8f0569a897232c9ab1d0802b92c0329c1f00480aa1683bc93",
     "cover_sha256": "b3a788ae549411540b06edbe2188c5d0dce0adc2d4214064db3d54ea1e243bfc",
-    "build_fingerprint": "0b3562863a85c08404ca737de5c7e8a5565739c93bdb010fe602afd0ec542bf7",
-    "frames": "1247",
-    "bytes": 5298922
+    "build_fingerprint": "6a6820576358acbc1688a83fc507e664e93cf738daba40afd621bfb3c4aa6937",
+    "frames": "1298",
+    "bytes": 5283665
   },
   "review": {
-    "video_sha256": "f5562e14fff450d718317edaa1fe1fdce70ef21ef6f8e5a829e7b1b10e90b1fd",
+    "video_sha256": "37e98a4e5975a2b8f0569a897232c9ab1d0802b92c0329c1f00480aa1683bc93",
     "content": {
       "status": "pass",
-      "evidence": "按用户五句旁白 + 11-19 追加的拼豆对照句：p01 草图→ID-01 概念图（有手）；p02 电路板 + 画原理图→布线→地线断了（打叉）→复查修好→检查全过；p02s 电脑布局图（E24-R7 真实位置，橙色当前元件）→ 箭头 → 实拍窗（FFmpeg 合成用户实拍，见 outputs/film-with-footage.mp4）+ 『一个萝卜一个坑』+ 拼豆/焊接两行三列对照与 ① 准备底板 ② 按图摆放 ③ 加热定型；p03 第一版外壳 + 建模型→打印→组装；p04 提线木偶 + 手一转光标跟着走 / 按一下就是鼠标点击 / 按住说话声音进电脑。外形只用第一版。抽帧 0.4–41.4 s 共 16 帧。"
+      "evidence": "按用户五句旁白 + 11-19 追加的拼豆对照句：p01 照用户原稿重描的潦草手柄草图（约 1.1 s 画完）→ ID-01 概念图（有手）；p02 电路板 + 画原理图→布线→地线断了（打叉）→复查修好→检查全过；p02s 电脑布局图（E24-R7 真实位置，橙色当前元件）→ 箭头 → 实拍窗（FFmpeg 合成用户实拍，见 outputs/film-with-footage.mp4）+ 『一个萝卜一个坑』+ 拼豆/焊接两行三列对照与 ① 准备底板 ② 按图摆放 ③ 加热定型；p03 第一版外壳 + 建模型→打印→组装；p04 完整演示：提线木偶 → 屏幕敲代码 → 连线烧录 → 小心飞进手柄、提线收走、手柄睁眼 → 转动箭头与光标移动、点击波纹、声波，配三条功能字。外形只用第一版。抽帧 0.4–41.4 s 共 16 帧。"
     },
     "visual": {
       "status": "pass",
@@ -584,7 +596,7 @@
     },
     "motion": {
       "status": "pass",
-      "evidence": "第 2–4 页插画不出现手（本地补丁副本，见任务归档）；小豆人每页 1–3 个部位动作（挥手、上下颠、点头，心形跳动）；build：首个有效画面 1.2 s、最长无变化 1.32 s、笔忙 58.8%；保留 2 条提示（ID-01 与外壳窗口偏快）。抽帧不能证明全片连续流畅。"
+      "evidence": "第 2–4 页插画不出现手（本地补丁副本）；小豆人拆成身体/双臂/双腿，每页 2–4 个拟人动作（抬手指、挥手、点头、蹦跳），幅度加大后抽帧可见；软件页演示由自定义动画按旁白时刻驱动，旁白后停 3.5 s 放完。build：首个有效画面 1.2 s、最长无变化 2.54 s、笔忙 54.6%；保留 2 条提示（ID-01 与外壳窗口偏快）。抽帧不能证明全片连续流畅。"
     },
     "audio": {
       "status": "pass",

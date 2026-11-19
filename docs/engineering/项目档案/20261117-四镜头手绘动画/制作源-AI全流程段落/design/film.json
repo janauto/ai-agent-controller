@@ -101,6 +101,12 @@
    1365,
    1126,
    90
+  ],
+  "handle": [
+   150,
+   350,
+   400,
+   495
   ]
  },
  "transitions": {
@@ -110,44 +116,6 @@
   }
  },
  "pictures": {
-  "c1-mini": {
-   "area": "mini",
-   "plan_side": 420,
-   "composition": "用户原稿左侧的手柄方块、侧边竖线与两个指位弧（原笔迹）。",
-   "subjects": [
-    {
-     "object": "user_sketch_handle",
-     "cues": [
-      "手绘方块",
-      "指位弧"
-     ]
-    }
-   ],
-   "parts": [
-    {
-     "id": "sketch_handle",
-     "subject": "user_sketch_handle",
-     "role": "手柄草图",
-     "groups": [
-      "方块",
-      "竖线",
-      "指位弧"
-     ],
-     "box": [
-      0,
-      0,
-      1,
-      1
-     ]
-    }
-   ],
-   "narrative": [
-    [
-     "更有意思的是，我们也让 AI 全流程参与它的研发。",
-     "用户手绘的手柄草图"
-    ]
-   ]
-  },
   "b01-id01": {
    "area": "below",
    "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
@@ -208,23 +176,72 @@
       1
      ],
      "subject": "id01_controller",
-     "role": "外观主体"
+     "role": "外观主体",
+     "exclude_boxes": [
+      [
+       0.6616,
+       0.4605,
+       0.7549,
+       0.5947
+      ]
+     ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
+     "subject": "blob",
+     "role": "小豆人身体",
      "groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
+     ],
+     "box": [
+      0.7425,
+      0.4618,
+      0.9183,
+      0.7224
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "groups": [
+      "左臂"
+     ],
+     "box": [
+      0.6616,
+      0.4605,
+      0.7549,
+      0.5947
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "groups": [
+      "右臂"
+     ],
+     "box": [
+      0.8988,
+      0.5947,
+      0.952,
+      0.7
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "groups": [
+      "双腿"
      ],
      "box": [
       0,
       0,
       1,
       1
-     ],
-     "subject": "blob",
-     "role": "角色"
+     ]
     }
    ],
    "narrative": [
@@ -295,21 +312,35 @@
      "role": "长度尺寸"
     },
     {
-     "id": "blob",
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "groups": [
+      "右臂"
+     ],
+     "box": [
+      0.8259,
+      0.2969,
+      0.9281,
+      0.5234
+     ]
+    },
+    {
+     "id": "blob_body",
+     "subject": "blob",
+     "role": "小豆人身体",
      "groups": [
       "圆身",
       "眼睛和嘴",
-      "四肢",
-      "比两指的手"
+      "左臂",
+      "双腿"
      ],
      "box": [
       0,
       0,
       1,
       1
-     ],
-     "subject": "blob",
-     "role": "角色"
+     ]
     }
    ],
    "narrative": [
@@ -358,23 +389,72 @@
       1
      ],
      "subject": "shell_v03",
-     "role": "外壳与内部"
+     "role": "外壳与内部",
+     "exclude_boxes": [
+      [
+       0.484,
+       0.5,
+       0.7238,
+       0.6016
+      ]
+     ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
+     "subject": "blob",
+     "role": "小豆人身体",
      "groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
+     ],
+     "box": [
+      0.7114,
+      0.5203,
+      0.8961,
+      0.6828
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "groups": [
+      "左臂"
+     ],
+     "box": [
+      0.484,
+      0.5,
+      0.7238,
+      0.6016
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "groups": [
+      "右臂"
+     ],
+     "box": [
+      0.8748,
+      0.6016,
+      0.9281,
+      0.668
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "groups": [
+      "双腿"
      ],
      "box": [
       0,
       0,
       1,
       1
-     ],
-     "subject": "blob",
-     "role": "角色"
+     ]
     }
    ],
    "narrative": [
@@ -386,23 +466,18 @@
   },
   "f05-puppet": {
    "area": "puppet",
-   "composition": "左：第一版外壳侧影挂在提线上，上方一只火柴手提着十字提线板，像木偶；中间一颗橙色小心；右：小豆人指着笔记本电脑，屏幕上有光标、圈选和声波。",
+   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：小豆人站在电脑旁指着屏幕。",
    "subjects": [
     {
      "object": "puppet",
      "cues": [
-      "提线木偶",
-      "第一版外壳",
-      "提线手"
+      "第一版外壳"
      ]
     },
     {
      "object": "laptop",
      "cues": [
-      "笔记本电脑",
-      "光标",
-      "圈选",
-      "声波"
+      "笔记本电脑"
      ]
     },
     {
@@ -410,38 +485,21 @@
      "cues": [
       "纯黑圆豆小人"
      ]
-    },
-    {
-     "object": "soul",
-     "cues": [
-      "橙色小心"
-     ]
     }
    ],
    "parts": [
     {
      "id": "puppet",
      "subject": "puppet",
-     "role": "木偶",
+     "role": "外壳",
      "groups": [
-      "提线手",
-      "提线板",
-      "提线",
-      "外壳"
+      "外壳轮廓"
      ],
      "box": [
       0,
       0,
       0.42,
       1
-     ],
-     "exclude_boxes": [
-      [
-       0.34,
-       0.27,
-       0.47,
-       0.41
-      ]
      ]
     },
     {
@@ -450,48 +508,72 @@
      "role": "电脑",
      "groups": [
       "屏幕",
-      "底座",
-      "光标",
-      "圈选",
-      "声波"
+      "底座"
      ],
      "box": [
-      0.42,
-      0.4,
-      0.84,
-      0.82
+      0.39,
+      0.44,
+      0.865,
+      0.8
      ],
      "exclude_boxes": [
       [
-       0.34,
-       0.27,
-       0.47,
-       0.41
+       0.8099,
+       0.59,
+       0.8792,
+       0.724
       ]
      ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
      "subject": "blob",
-     "role": "角色",
+     "role": "小豆人身体",
      "groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
      ],
      "box": [
-      0.82,
-      0.55,
-      1,
-      1
+      0.8615,
+      0.69,
+      0.9858,
+      0.83
      ]
     },
     {
-     "id": "soul",
-     "subject": "soul",
-     "role": "灵魂",
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
      "groups": [
-      "心形"
+      "左臂"
+     ],
+     "box": [
+      0.8099,
+      0.59,
+      0.8792,
+      0.75
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "groups": [
+      "右臂"
+     ],
+     "box": [
+      0.9725,
+      0.76,
+      1.0,
+      0.815
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "groups": [
+      "双腿"
      ],
      "box": [
       0,
@@ -504,11 +586,11 @@
    "narrative": [
     [
      "但是现在的产品是没有灵魂的木偶",
-     "挂在提线上的第一版外壳"
+     "第一版外壳（提线由动画画出）"
     ],
     [
      "AI 软件工程师根据我们的需求研发出软件",
-     "小豆人指着电脑屏幕上的光标与圈选"
+     "小豆人指着电脑"
     ]
    ]
   },
@@ -583,24 +665,65 @@
      "box": [
       0.565,
       0,
-      0.87,
+      0.865,
       0.39
      ]
     },
     {
-     "id": "blob",
+     "id": "blob_body",
      "subject": "blob",
-     "role": "角色",
+     "role": "小豆人身体",
      "groups": [
       "圆身",
-      "眼睛和嘴",
-      "四肢"
+      "眼睛和嘴"
      ],
      "box": [
-      0.87,
-      0.05,
-      1,
-      0.33
+      0.8739,
+      0.0915,
+      0.984,
+      0.1966
+     ]
+    },
+    {
+     "id": "blob_arm_l",
+     "subject": "blob",
+     "role": "左臂",
+     "groups": [
+      "左臂"
+     ],
+     "box": [
+      0.8659,
+      0.1356,
+      0.8845,
+      0.2034
+     ]
+    },
+    {
+     "id": "blob_arm_r",
+     "subject": "blob",
+     "role": "右臂",
+     "groups": [
+      "右臂"
+     ],
+     "box": [
+      0.968,
+      0.1398,
+      0.9982,
+      0.1864
+     ]
+    },
+    {
+     "id": "blob_legs",
+     "subject": "blob",
+     "role": "双腿",
+     "groups": [
+      "双腿"
+     ],
+     "box": [
+      0.8881,
+      0.1864,
+      0.9698,
+      0.239
      ]
     },
     {
@@ -651,6 +774,49 @@
     ]
    ],
    "colouring": "parts"
+  },
+  "c1-scribble": {
+   "area": "handle",
+   "plan_side": 360,
+   "drawing": {
+    "speed": 3.0
+   },
+   "composition": "照用户原稿重描的潦草手柄草图：方块顶面与正面、右侧握柄线、两个指位弧、指进顶面的弯箭头。",
+   "subjects": [
+    {
+     "object": "user_sketch_handle",
+     "cues": [
+      "手绘方块",
+      "两个指位弧",
+      "弯箭头"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "sketch_handle",
+     "subject": "user_sketch_handle",
+     "role": "手柄草图",
+     "groups": [
+      "方块",
+      "握柄线",
+      "指位弧",
+      "弯箭头"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "narrative": [
+    [
+     "我们把外观手绘草图发给 AI",
+     "照用户原稿重描的手柄草图"
+    ]
+   ]
   }
  },
  "screens": [
@@ -658,17 +824,32 @@
    "id": "p01",
    "page": "p01",
    "camera": "still",
-   "picture": "c1-mini",
+   "picture": "c1-scribble",
    "actions": [
     {
      "picture": "b01-id01",
      "from_beat": "p01b2",
      "motion": [
       {
+       "type": "part_tilt",
+       "part": "blob_arm_l",
+       "at": 7.6,
+       "seconds": 0.8,
+       "strength": 4.0
+      },
+      {
        "type": "part_wave",
-       "part": "blob",
-       "at": "beat:p01b2",
-       "seconds": 1.0
+       "part": "blob_arm_r",
+       "at": 8.5,
+       "seconds": 1.0,
+       "strength": 3.6
+      },
+      {
+       "type": "part_nod",
+       "part": "blob_body",
+       "at": 9.0,
+       "seconds": 0.7,
+       "strength": 2.6
       }
      ]
     }
@@ -710,10 +891,18 @@
     "pen": false,
     "motion": [
      {
+      "type": "part_wave",
+      "part": "blob_arm_r",
+      "at": 3.55,
+      "seconds": 0.7,
+      "strength": 3.6
+     },
+     {
       "type": "part_bob",
-      "part": "blob",
-      "at": "beat:p02b1",
-      "seconds": 0.6
+      "part": "blob_body",
+      "at": 3.6,
+      "seconds": 0.6,
+      "strength": 2.6
      }
     ]
    },
@@ -842,7 +1031,9 @@
    "shot": [
     "process_sequence",
     "AI 画原理图、布 PCB → 地线断开 → 复核修复 → 检查全过"
-   ]
+   ],
+   "lead": 0.1,
+   "hold_min": 0.45
   },
   {
    "id": "p02s",
@@ -857,16 +1048,32 @@
     "pen": false,
     "motion": [
      {
+      "type": "part_tilt",
+      "part": "blob_arm_l",
+      "at": 7.3,
+      "seconds": 0.8,
+      "strength": 4.0
+     },
+     {
+      "type": "part_nod",
+      "part": "blob_body",
+      "at": 8.2,
+      "seconds": 0.7,
+      "strength": 2.6
+     },
+     {
       "type": "part_wave",
-      "part": "blob",
-      "at": "beat:p02b2",
-      "seconds": 0.8
+      "part": "blob_arm_r",
+      "at": 9.1,
+      "seconds": 0.9,
+      "strength": 3.6
      },
      {
       "type": "part_bob",
-      "part": "blob",
-      "at": 8.6,
-      "seconds": 0.8
+      "part": "blob_body",
+      "at": 10.1,
+      "seconds": 0.7,
+      "strength": 2.6
      }
     ]
    },
@@ -995,16 +1202,25 @@
     "pen": false,
     "motion": [
      {
-      "type": "part_nod",
-      "part": "blob",
-      "at": "beat:p03b1",
-      "seconds": 1.0
+      "type": "part_tilt",
+      "part": "blob_arm_l",
+      "at": 4.0,
+      "seconds": 0.8,
+      "strength": 4.0
+     },
+     {
+      "type": "part_bob",
+      "part": "blob_body",
+      "at": 5.4,
+      "seconds": 0.7,
+      "strength": 2.6
      },
      {
       "type": "part_wave",
-      "part": "blob",
-      "at": 6.0,
-      "seconds": 1.0
+      "part": "blob_arm_r",
+      "at": 6.3,
+      "seconds": 0.9,
+      "strength": 3.6
      }
     ]
    },
@@ -1100,22 +1316,32 @@
     "pen": false,
     "motion": [
      {
+      "type": "part_tilt",
+      "part": "blob_arm_l",
+      "at": 2.8,
+      "seconds": 0.8,
+      "strength": 4.0
+     },
+     {
+      "type": "part_bob",
+      "part": "blob_body",
+      "at": 5.7,
+      "seconds": 0.7,
+      "strength": 2.6
+     },
+     {
       "type": "part_wave",
-      "part": "blob",
-      "at": "beat:p04b1",
-      "seconds": 1.0
+      "part": "blob_arm_r",
+      "at": 7.3,
+      "seconds": 0.9,
+      "strength": 3.6
      },
      {
       "type": "part_bob",
-      "part": "soul",
-      "at": 4.4,
-      "seconds": 1.0
-     },
-     {
-      "type": "part_bob",
-      "part": "blob",
-      "at": 5.6,
-      "seconds": 1.0
+      "part": "blob_body",
+      "at": 8.4,
+      "seconds": 0.6,
+      "strength": 2.6
      }
     ]
    },
@@ -1130,7 +1356,7 @@
     },
     {
      "form": "flow",
-     "at": "@p04b1:软件工程师",
+     "at": "@p04b1+5.8",
      "area": [
       640,
       440,
@@ -1153,7 +1379,7 @@
          0.24
         ],
         "shape": "round",
-        "ms": "@p04b1:软件工程师"
+        "ms": "@p04b1+5.9"
        },
        {
         "id": "k",
@@ -1167,7 +1393,7 @@
          0.24
         ],
         "shape": "round",
-        "ms": "@p04b1:需求"
+        "ms": "@p04b1+7.0"
        },
        {
         "id": "s",
@@ -1181,12 +1407,68 @@
          0.24
         ],
         "shape": "round",
-        "ms": "@p04b1:研发出软件"
+        "ms": "@p04b1+7.6"
        }
       ],
       "edges": []
      },
-     "pen": false
+     "pen": false,
+     "seconds": 3.2
+    },
+    {
+     "custom": "design/anim/software.js",
+     "at": "@p04b1",
+     "space": "board",
+     "pen": false,
+     "bleed": true,
+     "area": "puppet",
+     "visual": "v04-demo",
+     "element": "提线木偶变成会动的手柄：敲代码、连线烧录、小心飞进去、提线收走、睁眼，再演示光标跟着转、点击、说话",
+     "explains": "软件让手柄能用：转动→光标移动，按下→点击，按住说话→声音进电脑",
+     "moments": [
+      "@p04b1:软件工程师",
+      "@p04b1:需求",
+      "@p04b1:研发出软件",
+      "@p04b1+5.9",
+      "@p04b1+7.0",
+      "@p04b1+7.6"
+     ],
+     "params": {
+      "laptop": [
+       520,
+       470,
+       900,
+       720
+      ],
+      "head_left": [
+       153.9051403070165,
+       362.20796475281753
+      ],
+      "head_right": [
+       372.4382444534019,
+       367.4597108258733
+      ],
+      "trigger": [
+       381.09924018715856,
+       391.8773982398396
+      ],
+      "bottom": [
+       258.1815411057963,
+       894.5388268990055
+      ],
+      "face": [
+       276.1367788032021,
+       463.137715804228
+      ],
+      "t_code": "@p04b1:软件工程师",
+      "t_cable": "@p04b1:需求",
+      "t_soul": "@p04b1:研发出软件",
+      "t_alive": "@p04b1:研发出软件+0.9",
+      "t_rot": "@p04b1+5.9",
+      "t_click": "@p04b1+7.0",
+      "t_voice": "@p04b1+7.6"
+     },
+     "seconds": 9.0
     }
    ],
    "shot": [
@@ -1219,7 +1501,7 @@
   "drawing_plan": "design/drawing-plan.json",
   "drawing_review": "design/drawing-review.json",
   "ending": {
-   "settle_seconds": 1.8
+   "settle_seconds": 3.5
   }
  },
  "roadmap": {

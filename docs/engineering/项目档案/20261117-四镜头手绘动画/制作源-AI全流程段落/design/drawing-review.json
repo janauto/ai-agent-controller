@@ -1,29 +1,29 @@
 {
  "style_sha256": "37fef7f00aa132394eaaf43820a1eda56bf28b1f2b74559058ef0d0c5a363cd7",
- "plan_sha256": "3d6c74e7f0dddae20c74f48d783b4cc081f4852f37f597d9e77cc34d12da023c",
+ "plan_sha256": "3440c00f39b468a00d8dcea05238dd6c79cb5bdb4b891cff690837a5261e0d8a",
  "note": "部位方框按 design/parts/ 网格图标注，看过 160px 缩略图（work/review/recognizability.png）。",
  "illustrations": [
   {
-   "plan_id": "c1-mini",
+   "plan_id": "c1-scribble",
    "status": "pass",
-   "source_sha256": "99fa25bc64f16b3e8322a8e313175c130f574362430ae842922337f2790962d5",
-   "outline_mask_sha256": "f3864387b4e1e7de5edac12f57e6eb699aae64ad336fa58823b8ff04ba201d87",
-   "anatomy_and_occlusion": "实际查看配准后的源图：用户原笔迹的手柄方块、竖线与两个指位弧，无遮挡。",
-   "part_boundaries": "按 design/parts/ 网格图（c1-mini.png）写归一化方框，顺序 sketch_handle；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
-   "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 420px 下线稿门禁通过（无纹理化短线）。",
+   "source_sha256": "a9687e2eb7fd0b3d96e29a577ea170a5d40df8828e58cda90a7dedba5ad65b58",
+   "outline_mask_sha256": "83ea231b52b962360a0cab41d292b736ca9dbab54d4c4da3978dcd764d15dc27",
+   "anatomy_and_occlusion": "实际查看配准后的源图：照原稿重描的手柄草图：方块、握柄线、两个指位弧、弯箭头，无遮挡。",
+   "part_boundaries": "按 design/parts/ 网格图（c1-scribble.png）写归一化方框，顺序 sketch_handle；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 360px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
    "narrative_checks": [
     {
-     "id": "c1-mini-n1",
+     "id": "c1-scribble-n1",
      "status": "pass",
-     "evidence": "源图中可见：用户手绘的手柄草图"
+     "evidence": "源图中可见：照用户原稿重描的手柄草图"
     }
    ],
    "recognizability": {
     "status": "pass",
-    "named_as": "一张手绘的方块草图",
-    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一张手绘的方块草图"
+    "named_as": "一张手绘的手柄草图",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一张手绘的手柄草图"
    }
   },
   {
@@ -32,7 +32,7 @@
    "source_sha256": "106de51e4557dca8e5c60090bdb573b2f6a16bc46ef8a318ba3d2741eae22415",
    "outline_mask_sha256": "3bae27b88787e9d717da7e63071a31b0e806314c24e9998ae65ce360517738ba",
    "anatomy_and_occlusion": "实际查看配准后的源图：第一版外观 ID-01 左视：斜顶两键、食指扳机、收腰握柄、深灰握垫、橙色灯带；左上弧形箭头；右侧小豆人，互不遮挡。",
-   "part_boundaries": "按 design/parts/ 网格图（b01-id01.png）写归一化方框，顺序 evolve_arrow → id01_controller → blob；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "part_boundaries": "按 design/parts/ 网格图（b01-id01.png）写归一化方框，顺序 evolve_arrow → id01_controller → blob_body → blob_arm_l → blob_arm_r → blob_legs；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -55,7 +55,7 @@
    "source_sha256": "f366bc2613bacbeaf77b43f27051aef45a02308c4dfd9106e87d7bda58629250",
    "outline_mask_sha256": "6391e03b4ea95961963ae704139c430f75d8cd637b9cc609a1dc3bc772738114",
    "anatomy_and_occlusion": "实际查看配准后的源图：细长板框，顶部橙色模组越出板边，器件外框与三个孔，两条尺寸线；右侧小豆人比两根手指。",
-   "part_boundaries": "按 design/parts/ 网格图（a1-board.png）写归一化方框，顺序 board → height_dim → blob；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "part_boundaries": "按 design/parts/ 网格图（a1-board.png）写归一化方框，顺序 board → height_dim → blob_arm_r → blob_body；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -78,7 +78,7 @@
    "source_sha256": "b9f51bd8d1216faa1889c6e2762b1654c597c4bec1621b80f3fc8939a75abb85",
    "outline_mask_sha256": "5281db08def2556b07f264c40306e042590c81e50ed6c7cb48681bdfc5ec4647",
    "anatomy_and_occlusion": "实际查看配准后的源图：上方电脑布局图（橙色当前元件）+ 箭头 + 空白实拍窗框 + 小豆人；下方拼豆与焊接两行三列对照，互不遮挡。",
-   "part_boundaries": "按 design/parts/ 网格图（s02-solder.png）写归一化方框，顺序 monitor → footage_window → blob → beads_row → solder_row；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "part_boundaries": "按 design/parts/ 网格图（s02-solder.png）写归一化方框，顺序 monitor → footage_window → blob_body → blob_arm_l → blob_arm_r → blob_legs → beads_row → solder_row；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按模块逐块上色，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -111,7 +111,7 @@
    "source_sha256": "115aaf7e3aa95cacaf9c46bed3eb07d744e1921c919e42a762d38ee05f79533d",
    "outline_mask_sha256": "b679077bf2c85e13858f8fa4ce11fc3b037d190f5ef6382d85b82a561347a9cb",
    "anatomy_and_occlusion": "实际查看配准后的源图：第一版外壳侧视，壳内橙色为主板连同器件的真实侧影（顶部 ESP32-S3 模组较厚），电池与喇叭占位框；右侧小豆人手指停在壳外。",
-   "part_boundaries": "按 design/parts/ 网格图（d4-v03.png）写归一化方框，顺序 shell_v03 → blob；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "part_boundaries": "按 design/parts/ 网格图（d4-v03.png）写归一化方框，顺序 shell_v03 → blob_body → blob_arm_l → blob_arm_r → blob_legs；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -131,10 +131,10 @@
   {
    "plan_id": "f05-puppet",
    "status": "pass",
-   "source_sha256": "e259a6517a22d6368bd06b2122ab97e65a03966ffdcc7c09069acf9975b0e86e",
-   "outline_mask_sha256": "4b9b4213e984826db04bb057fc39a48db76d6dc1f219b4120010fe00e07f4f55",
-   "anatomy_and_occlusion": "实际查看配准后的源图：左侧提线木偶（外壳挂在提线上、上方有手提着），中间橙色心，右侧小豆人指着电脑屏幕，互不遮挡。",
-   "part_boundaries": "按 design/parts/ 网格图（f05-puppet.png）写归一化方框，顺序 puppet → laptop → blob → soul；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "source_sha256": "b901e5c94388f7abb466688c2548a59fd301742d60b5697d44685c330de74586",
+   "outline_mask_sha256": "6bf291479e5b85b517956f854930015fc6e717c7e6be3586a5f1ee9707e5bf3e",
+   "anatomy_and_occlusion": "实际查看配准后的源图：左侧外壳侧影，中间空白笔记本，右侧小豆人指着屏幕，互不遮挡。",
+   "part_boundaries": "按 design/parts/ 网格图（f05-puppet.png）写归一化方框，顺序 puppet → laptop → blob_body → blob_arm_l → blob_arm_r → blob_legs；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -142,18 +142,18 @@
     {
      "id": "f05-puppet-n1",
      "status": "pass",
-     "evidence": "源图中可见：挂在提线上的第一版外壳"
+     "evidence": "源图中可见：第一版外壳（提线由动画画出）"
     },
     {
      "id": "f05-puppet-n2",
      "status": "pass",
-     "evidence": "源图中可见：小豆人指着电脑屏幕上的光标与圈选"
+     "evidence": "源图中可见：小豆人指着电脑"
     }
    ],
    "recognizability": {
     "status": "pass",
-    "named_as": "提线木偶和电脑前的小豆人",
-    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：提线木偶和电脑前的小豆人"
+    "named_as": "一个手柄、一台电脑和小豆人",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一个手柄、一台电脑和小豆人"
    }
   }
  ]

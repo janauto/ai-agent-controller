@@ -63,10 +63,10 @@
       "brief_file": "briefs/f05-puppet.md",
       "prompt_file": "prompts/f05-puppet.txt",
       "status": "pass",
-      "evidence": "已看源图：左侧第一版 PACK V0.3 外壳侧影（真实网格投影）微斜挂在三根提线上，顶部火柴手提着十字提线板，看得出是木偶（前两稿提线平行/梯形像灯罩、像长脖子，已改）；中间橙色心形；右侧小豆人指着笔记本，屏幕上是光标、圈选和声波，没有代码。22 笔、最短 2.8 s。line_first status=pass。",
-      "brief_sha256": "a2020a4c1ef42916d562861b8c243cd7c5168d9a5e7db2fd0beb6c525eba43b5",
-      "prompt_sha256": "73ffdcf650d97d17cf79f819beb547bd22c554171282902e4a08bc8f1151b731",
-      "sha256": "e259a6517a22d6368bd06b2122ab97e65a03966ffdcc7c09069acf9975b0e86e"
+      "evidence": "已看源图（第三版）：左侧第一版外壳侧影微斜，中间屏幕空白的笔记本，右侧小豆人站在电脑旁、左手指向屏幕外沿（不碰边框，便于手臂单独动），右手叉腰。提线、提线手、心、眼睛、代码、光标、波纹、声波由 design/anim/software.js 动画画出。11 笔。line_first status=pass。",
+      "brief_sha256": "5318265d5d8dc52ba6481f1333d82d3d4db41589b897ed753987c81ace445079",
+      "prompt_sha256": "d3f38cfffe1fa78bd8ac26bc96ed2f654808a8bea3ab5999e5a43f5b2ff8cc45",
+      "sha256": "b901e5c94388f7abb466688c2548a59fd301742d60b5697d44685c330de74586"
     },
     {
       "source": "../inputs/cover.png",
@@ -89,6 +89,38 @@
       "brief_sha256": "6b892bef06ea5097b4a12ab6e44540fe49d9e6c2806fca1ee257d8d8ea8fcc66",
       "prompt_sha256": "fbbb714f38a3f7c71ba7b8180937f954e29f77113218b36b637979083bcd3a6c",
       "sha256": "b9f51bd8d1216faa1889c6e2762b1654c597c4bec1621b80f3fc8939a75abb85"
+    },
+    {
+      "source": "../inputs/art/c1-sketch.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/c1-sketch.md",
+      "prompt_file": "prompts/c1-sketch.txt",
+      "status": "pass",
+      "evidence": "已看原图与配准后的源图：用户原稿的方块、两个指位弧、三条箭头和「键盘区,拇指 / 扳机,食指 / 侧键,无名指」全部保留，只去掉纸色和阴影；没有新增或重画任何笔画。规划尺寸 720 px 下 104 笔、最短 7.69 s，线稿门禁通过（540 px 时短笔比 0.178 超限，已改规划尺寸）。line_first 配准 status=pass。",
+      "brief_sha256": "c446bb382da3a0dec32cf6e52bf2138dde4777d13860e78df13d7ae7b30b81fe",
+      "prompt_sha256": "2ef520494a22987623c212a0252b4f5bdc1f52c2120f0490e976f83e67da20e3",
+      "sha256": "95c7d6881c7c9e1f04818a874bfc6060bc39fb338fc75374a243bcbc7842e227"
+    },
+    {
+      "source": "../inputs/art/c1-handle.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/c1-handle.md",
+      "prompt_file": "prompts/c1-handle.txt",
+      "status": "pending",
+      "evidence": "",
+      "brief_sha256": "8b12e58dba61c82fcd60ab8a517a6c3ccb46b3b82ac2fa78a08771eaa86d1fa1",
+      "prompt_sha256": "2804d6df4630a01410ae02f3b40bab8aee73499230505103e1979852b71d60c7"
+    },
+    {
+      "source": "../inputs/art/c1-scribble.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/c1-scribble.md",
+      "prompt_file": "prompts/c1-scribble.txt",
+      "status": "pass",
+      "evidence": "已看源图：照用户原稿结构重描的潦草线条（斜方块顶面与正面、右侧握柄线向下、扳机与侧键两个指位弧、指进顶面的弯箭头），线条抖动、拐角出头；用户要求「线条化，变得潦草一点」。8 笔、规划 360 px 最短 1.12 s（照片原笔迹完整版 104 笔至少 7 s，裁切版指位弧被切掉，均已弃用）。line_first status=pass。",
+      "brief_sha256": "43729482c663382788c5c402ad83217323bfdafbdbc9eeacaa3f4f5f07e55bd3",
+      "prompt_sha256": "d1d4114d88c4e2fa9ff653660bfa4cb9131a7127bb76d2f2cde6f5560bef742d",
+      "sha256": "a9687e2eb7fd0b3d96e29a577ea170a5d40df8828e58cda90a7dedba5ad65b58"
     }
   ]
 }

@@ -1,0 +1,1 @@
+No image model. tools/build_flow_pictures.py sketch_handle(): sketch_lines() -> dilate 2 px -> keep whole connected marks whose bbox ends left of 36% of the ink width, drop marks smaller than 400 px and the lone arrow head right of the lower finger arc -> crop -> scale to 480 px tall.
