@@ -455,7 +455,10 @@ doc.recompute()
 fc = OUTD / f'PACK_V03K_{TAG}.FCStd'; doc.saveAs(str(fc))
 rep = dict(tag=TAG, board_thickness=BT, stack=dict(S_IN=S_IN, S_FL=S_FL, S_PL=S_PL, S_STEM=S_STEM, S_MF=S_MF, S_PB=S_PB, S_POST=S_POST, PT=PT),
            back_keys={k: dict(o=[round(float(v), 3) for v in f.o], u=[round(float(v), 4) for v in f.u], w=[round(float(v), 4) for v in f.w], n=[round(float(v), 4) for v in f.n]) for k, f in back.items()},
-           top_keys={k: dict(n_mf=round(t['n_mf'], 3), n_stem=round(t['n_stem'], 3)) for k, t in top.items()},
+           top_keys={k: dict(n_mf=round(t['n_mf'], 3), n_stem=round(t['n_stem'], 3),
+                             o=[round(float(v), 4) for v in t['fr'].o], u=[round(float(v), 4) for v in t['fr'].u],
+                             w=[round(float(v), 4) for v in t['fr'].w], n=[round(float(v), 4) for v in t['fr'].n]) for k, t in top.items()},
+           wire_paths={k: [[round(float(c), 3) for c in pt] for pt in v] for k, v in WP.items()},
            parts={}, log=log)
 for nm, o in objs.items():
     s = o.Shape; bb = s.BoundBox
