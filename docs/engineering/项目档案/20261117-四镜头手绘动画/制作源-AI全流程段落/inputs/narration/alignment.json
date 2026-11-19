@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "source_sha256": "99cc3bfdd979e0b3162e67357b77da5063f31d5c987dae99ec1d1f2ef257cad6",
+  "script_sha256": "f987d738fb1690487a279cab5e03d6e5ea910146fe3c30ce1bde98b550b01a81",
+  "method": "whole_master_character_timestamps",
+  "matched_characters": 1.0,
+  "beats": [
+    {
+      "id": "p01b1",
+      "text": "更有意思的是，我们也让 AI 全流程参与它的研发。",
+      "start": 0.0,
+      "end": 3.734,
+      "caption_cues": [
+        {
+          "text": "更有意思的是，",
+          "start": 0.0,
+          "end": 0.832
+        },
+        {
+          "text": "我们也让 AI 全流程参与它的研发。",
+          "start": 1.18,
+          "end": 3.734
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    },
+    {
+      "id": "p01b2",
+      "text": "我们把外观手绘草图发给 AI，让它给我出了一版概念图，这就是鼠标的皮肤啦。",
+      "start": 4.214,
+      "end": 9.123,
+      "caption_cues": [
+        {
+          "text": "我们把外观手绘草图发给 AI，",
+          "start": 0.0,
+          "end": 1.855
+        },
+        {
+          "text": "让它给我出了一版概念图，",
+          "start": 2.083,
+          "end": 3.464
+        },
+        {
+          "text": "这就是鼠标的皮肤啦。",
+          "start": 3.757,
+          "end": 4.909
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    },
+    {
+      "id": "p02b1",
+      "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板，接下来开始玩拼豆，就完成了这个产品的心脏。",
+      "start": 9.779,
+      "end": 16.644,
+      "caption_cues": [
+        {
+          "text": "把我们需要的功能告诉它，",
+          "start": 0.0,
+          "end": 1.213
+        },
+        {
+          "text": "AI 工程师帮我直接画好了 ",
+          "start": 1.571,
+          "end": 3.321
+        },
+        {
+          "text": "PCB 电路板，接下来开始玩拼豆，",
+          "start": 3.408,
+          "end": 5.506
+        },
+        {
+          "text": "就完成了这个产品的心脏。",
+          "start": 5.658,
+          "end": 6.865
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    },
+    {
+      "id": "p03b1",
+      "text": "AI 建模师按照概念图帮我生成了模型，我们就可以直接打印出来，进行组装，我们的产品身体就完成了。",
+      "start": 17.333,
+      "end": 24.111,
+      "caption_cues": [
+        {
+          "text": "AI 建模师按照概念图",
+          "start": 0.0,
+          "end": 1.723
+        },
+        {
+          "text": "帮我生成了模型，",
+          "start": 1.821,
+          "end": 2.778
+        },
+        {
+          "text": "我们就可以直接打印出来，",
+          "start": 3.039,
+          "end": 4.278
+        },
+        {
+          "text": "进行组装，",
+          "start": 4.484,
+          "end": 5.191
+        },
+        {
+          "text": "我们的产品身体就完成了。",
+          "start": 5.473,
+          "end": 6.778
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    },
+    {
+      "id": "p04b1",
+      "text": "但是现在的产品是没有灵魂的木偶，AI 软件工程师根据我们的需求研发出软件。",
+      "start": 24.788,
+      "end": 30.206,
+      "caption_cues": [
+        {
+          "text": "但是现在的产品是没有灵魂的木偶，",
+          "start": 0.0,
+          "end": 2.146
+        },
+        {
+          "text": "AI 软件工程师根据我们的",
+          "start": 2.473,
+          "end": 3.782
+        },
+        {
+          "text": "需求研发出软件。",
+          "start": 3.782,
+          "end": 5.418
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    }
+  ]
+}

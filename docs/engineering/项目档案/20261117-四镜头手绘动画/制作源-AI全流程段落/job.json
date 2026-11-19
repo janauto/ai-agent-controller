@@ -1,0 +1,888 @@
+{
+ "version": 1,
+ "title": "AI 全流程参与研发（30 秒段落）",
+ "language": "zh",
+ "design_file": "design.json",
+ "canvas": {
+  "width": 1280,
+  "height": 1920,
+  "fps": 30
+ },
+ "narration": {
+  "source": "inputs/narration/master.wav",
+  "alignment": "inputs/narration/alignment.json",
+  "say": {}
+ },
+ "pages": [
+  {
+   "id": "p01",
+   "title": "外观：草图变概念图",
+   "beats": [
+    {
+     "id": "p01b1",
+     "text": "更有意思的是，我们也让 AI 全流程参与它的研发。"
+    },
+    {
+     "id": "p01b2",
+     "text": "我们把外观手绘草图发给 AI，让它给我出了一版概念图，这就是鼠标的皮肤啦。"
+    }
+   ],
+   "visual_groups": [
+    {
+     "start_beat": "p01b1",
+     "end_beat": "p01b2",
+     "lead": 0.05,
+     "hold": 1.65,
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/art/c1-mini.png",
+       "outline_mask": "inputs/art/c1-mini-outline.png",
+       "line_first": "inputs/art/c1-mini.line-first.json",
+       "drawing_plan_id": "c1-mini",
+       "x": 150,
+       "y": 350,
+       "width": 379,
+       "height": 500,
+       "visual": "v01-mini",
+       "weight": 3.0,
+       "parts": [
+        {
+         "id": "sketch_handle",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "plan_side": 420,
+        "sketch": false
+       }
+      },
+      {
+       "type": "illustration",
+       "source": "inputs/art/b01-id01.png",
+       "outline_mask": "inputs/art/b01-id01-outline.png",
+       "line_first": "inputs/art/b01-id01.line-first.json",
+       "drawing_plan_id": "b01-id01",
+       "x": 77,
+       "y": 860,
+       "width": 1126,
+       "height": 760,
+       "visual": "v01-id01",
+       "weight": 3.0,
+       "parts": [
+        {
+         "id": "evolve_arrow",
+         "box": [
+          0,
+          0,
+          0.25,
+          0.46
+         ]
+        },
+        {
+         "id": "id01_controller",
+         "box": [
+          0.25,
+          0,
+          0.74,
+          1
+         ]
+        },
+        {
+         "id": "blob",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "sketch": false
+       },
+       "from_beat": "p01b2"
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 77,
+     "y": 150,
+     "width": 1126,
+     "height": 170,
+     "at": 0.5,
+     "seconds": 0.8,
+     "visual": "v01-title",
+     "params": {
+      "text": "外观：草图变概念图",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 84,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#3F5F8A"
+     }
+    },
+    {
+     "recipe": "roadmap",
+     "space": "screen",
+     "x": 77,
+     "y": 64,
+     "width": 1126,
+     "height": 56,
+     "at": 0.0,
+     "seconds": 1.6,
+     "visual": "v01-where",
+     "params": {
+      "mode": "strip",
+      "groups": [
+       {
+        "label": "外观",
+        "count": 1
+       },
+       {
+        "label": "电路",
+        "count": 1
+       },
+       {
+        "label": "结构",
+        "count": 1
+       },
+       {
+        "label": "软件",
+        "count": 1
+       }
+      ],
+      "done": 0,
+      "current": 0,
+      "focus": 0,
+      "size": 34,
+      "caption": "① 外观",
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand"
+     }
+    },
+    {
+     "recipe": "callout",
+     "space": "board",
+     "x": 820,
+     "y": 900,
+     "width": 360,
+     "height": 120,
+     "seconds": 0.9,
+     "visual": "v01-skin",
+     "at": 8.556,
+     "params": {
+      "text": "鼠标的皮肤",
+      "size": 46,
+      "tail": "bottom-left",
+      "fill": "#FFFFFF"
+     }
+    }
+   ],
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      640,
+      960
+     ],
+     "zoom": 1.0,
+     "move": "cut"
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "title": "电路：产品的心脏",
+   "beats": [
+    {
+     "id": "p02b1",
+     "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板，接下来开始玩拼豆，就完成了这个产品的心脏。"
+    }
+   ],
+   "visual_groups": [
+    {
+     "start_beat": "p02b1",
+     "end_beat": "p02b1",
+     "lead": 0.25,
+     "hold": 3.22,
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/art/a1-board.png",
+       "outline_mask": "inputs/art/a1-board-outline.png",
+       "line_first": "inputs/art/a1-board.line-first.json",
+       "drawing_plan_id": "a1-board",
+       "x": 218,
+       "y": 330,
+       "width": 844,
+       "height": 960,
+       "visual": "v02-board",
+       "weight": 3.0,
+       "parts": [
+        {
+         "id": "board",
+         "box": [
+          0.12,
+          0,
+          0.43,
+          1
+         ]
+        },
+        {
+         "id": "height_dim",
+         "box": [
+          0.43,
+          0,
+          0.5,
+          1
+         ]
+        },
+        {
+         "id": "blob",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "sketch": false
+       }
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 77,
+     "y": 150,
+     "width": 1126,
+     "height": 170,
+     "at": 0,
+     "seconds": 0.8,
+     "visual": "v02-title",
+     "params": {
+      "text": "电路：产品的心脏",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 84,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#3F5F8A"
+     }
+    },
+    {
+     "recipe": "roadmap",
+     "space": "screen",
+     "x": 77,
+     "y": 64,
+     "width": 1126,
+     "height": 56,
+     "at": 0.0,
+     "seconds": 1.6,
+     "visual": "v02-where",
+     "params": {
+      "mode": "strip",
+      "groups": [
+       {
+        "label": "外观",
+        "count": 1
+       },
+       {
+        "label": "电路",
+        "count": 1
+       },
+       {
+        "label": "结构",
+        "count": 1
+       },
+       {
+        "label": "软件",
+        "count": 1
+       }
+      ],
+      "done": 1,
+      "current": 1,
+      "focus": 1,
+      "size": 34,
+      "caption": "② 电路",
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "enter": "settled"
+     }
+    },
+    {
+     "recipe": "flow",
+     "space": "screen",
+     "x": 77,
+     "y": 1310,
+     "width": 1126,
+     "height": 320,
+     "at": 0.584,
+     "seconds": 6.18,
+     "visual": "v02-flow",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "nodes": [
+       {
+        "id": "a",
+        "text": "画原理图",
+        "at": [
+         0.1,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": 150
+       },
+       {
+        "id": "b",
+        "text": "布线",
+        "at": [
+         0.3,
+         0.42
+        ],
+        "size": [
+         0.15,
+         0.42
+        ],
+        "shape": "round",
+        "ms": 2270
+       },
+       {
+        "id": "c",
+        "text": "地线断了",
+        "at": [
+         0.5,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": 3248
+       },
+       {
+        "id": "d",
+        "text": "复查修好",
+        "at": [
+         0.7,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": 3911
+       },
+       {
+        "id": "e",
+        "text": "检查全过",
+        "at": [
+         0.9,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": 4618
+       }
+      ],
+      "edges": [
+       {
+        "from": "a",
+        "to": "b",
+        "ms": 2270
+       },
+       {
+        "from": "b",
+        "to": "c",
+        "ms": 3248
+       },
+       {
+        "from": "c",
+        "to": "d",
+        "ms": 3911
+       },
+       {
+        "from": "d",
+        "to": "e",
+        "ms": 4618
+       }
+      ],
+      "shake": [
+       {
+        "id": "c",
+        "ms": 3748,
+        "mark": "cross"
+       }
+      ],
+      "size": 40
+     }
+    },
+    {
+     "recipe": "callout",
+     "space": "board",
+     "x": 700,
+     "y": 540,
+     "width": 520,
+     "height": 150,
+     "seconds": 0.9,
+     "visual": "v02-bead",
+     "at": 5.102,
+     "params": {
+      "text": "拼豆 = 把元件焊上去",
+      "size": 46,
+      "tail": "bottom-left",
+      "fill": "#FFFFFF"
+     }
+    }
+   ],
+   "transition": {
+    "type": "page_turn",
+    "seconds": 0.9
+   },
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      640,
+      960
+     ],
+     "zoom": 1.0,
+     "move": "cut"
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "title": "结构：产品的身体",
+   "beats": [
+    {
+     "id": "p03b1",
+     "text": "AI 建模师按照概念图帮我生成了模型，我们就可以直接打印出来，进行组装，我们的产品身体就完成了。"
+    }
+   ],
+   "visual_groups": [
+    {
+     "start_beat": "p03b1",
+     "end_beat": "p03b1",
+     "lead": 0.25,
+     "hold": 2.15,
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/art/d4-v03.png",
+       "outline_mask": "inputs/art/d4-v03-outline.png",
+       "line_first": "inputs/art/d4-v03.line-first.json",
+       "drawing_plan_id": "d4-v03",
+       "x": 77,
+       "y": 330,
+       "width": 1126,
+       "height": 1280,
+       "visual": "v03-v03",
+       "weight": 3.0,
+       "parts": [
+        {
+         "id": "shell_v03",
+         "box": [
+          0,
+          0,
+          0.56,
+          1
+         ]
+        },
+        {
+         "id": "blob",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "sketch": false
+       }
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 77,
+     "y": 150,
+     "width": 1126,
+     "height": 170,
+     "at": 0,
+     "seconds": 0.8,
+     "visual": "v03-title",
+     "params": {
+      "text": "结构：产品的身体",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 84,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#3F5F8A"
+     }
+    },
+    {
+     "recipe": "roadmap",
+     "space": "screen",
+     "x": 77,
+     "y": 64,
+     "width": 1126,
+     "height": 56,
+     "at": 0.0,
+     "seconds": 1.6,
+     "visual": "v03-where",
+     "params": {
+      "mode": "strip",
+      "groups": [
+       {
+        "label": "外观",
+        "count": 1
+       },
+       {
+        "label": "电路",
+        "count": 1
+       },
+       {
+        "label": "结构",
+        "count": 1
+       },
+       {
+        "label": "软件",
+        "count": 1
+       }
+      ],
+      "done": 2,
+      "current": 2,
+      "focus": 2,
+      "size": 34,
+      "caption": "③ 结构",
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "enter": "settled"
+     }
+    },
+    {
+     "recipe": "flow",
+     "space": "screen",
+     "x": 690,
+     "y": 420,
+     "width": 470,
+     "height": 560,
+     "at": 1.878,
+     "seconds": 4.51,
+     "visual": "v03-flow",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "nodes": [
+       {
+        "id": "m",
+        "text": "建模型",
+        "at": [
+         0.5,
+         0.13
+        ],
+        "size": [
+         0.62,
+         0.18
+        ],
+        "shape": "round",
+        "ms": 150
+       },
+       {
+        "id": "p",
+        "text": "打印",
+        "at": [
+         0.5,
+         0.5
+        ],
+        "size": [
+         0.62,
+         0.18
+        ],
+        "shape": "round",
+        "ms": 1813
+       },
+       {
+        "id": "z",
+        "text": "组装",
+        "at": [
+         0.5,
+         0.87
+        ],
+        "size": [
+         0.62,
+         0.18
+        ],
+        "shape": "round",
+        "ms": 2911
+       }
+      ],
+      "edges": [
+       {
+        "from": "m",
+        "to": "p",
+        "ms": 1813
+       },
+       {
+        "from": "p",
+        "to": "z",
+        "ms": 2911
+       }
+      ],
+      "size": 42
+     }
+    }
+   ],
+   "transition": {
+    "type": "slide",
+    "direction": "left",
+    "seconds": 0.7
+   },
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      640,
+      960
+     ],
+     "zoom": 1.0,
+     "move": "cut"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "title": "软件：产品的灵魂",
+   "beats": [
+    {
+     "id": "p04b1",
+     "text": "但是现在的产品是没有灵魂的木偶，AI 软件工程师根据我们的需求研发出软件。"
+    }
+   ],
+   "visual_groups": [
+    {
+     "start_beat": "p04b1",
+     "end_beat": "p04b1",
+     "lead": 0.25,
+     "hold": 2.14,
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/art/f05-puppet.png",
+       "outline_mask": "inputs/art/f05-puppet-outline.png",
+       "line_first": "inputs/art/f05-puppet.line-first.json",
+       "drawing_plan_id": "f05-puppet",
+       "x": 77,
+       "y": 420,
+       "width": 1126,
+       "height": 1000,
+       "visual": "v04-puppet",
+       "weight": 3.0,
+       "parts": [
+        {
+         "id": "puppet",
+         "box": [
+          0,
+          0,
+          0.42,
+          1
+         ],
+         "exclude_boxes": [
+          [
+           0.34,
+           0.27,
+           0.47,
+           0.41
+          ]
+         ]
+        },
+        {
+         "id": "laptop",
+         "box": [
+          0.42,
+          0.4,
+          0.84,
+          0.82
+         ],
+         "exclude_boxes": [
+          [
+           0.34,
+           0.27,
+           0.47,
+           0.41
+          ]
+         ]
+        },
+        {
+         "id": "blob",
+         "box": [
+          0.82,
+          0.55,
+          1,
+          1
+         ]
+        },
+        {
+         "id": "soul",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "sketch": false
+       }
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 77,
+     "y": 150,
+     "width": 1126,
+     "height": 170,
+     "at": 0,
+     "seconds": 0.8,
+     "visual": "v04-title",
+     "params": {
+      "text": "软件：产品的灵魂",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 84,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#3F5F8A"
+     }
+    },
+    {
+     "recipe": "roadmap",
+     "space": "screen",
+     "x": 77,
+     "y": 64,
+     "width": 1126,
+     "height": 56,
+     "at": 0.0,
+     "seconds": 1.6,
+     "visual": "v04-where",
+     "params": {
+      "mode": "strip",
+      "groups": [
+       {
+        "label": "外观",
+        "count": 1
+       },
+       {
+        "label": "电路",
+        "count": 1
+       },
+       {
+        "label": "结构",
+        "count": 1
+       },
+       {
+        "label": "软件",
+        "count": 1
+       }
+      ],
+      "done": 3,
+      "current": 3,
+      "focus": 3,
+      "size": 34,
+      "caption": "④ 软件",
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "enter": "settled"
+     }
+    }
+   ],
+   "transition": {
+    "type": "page_turn",
+    "seconds": 0.9
+   },
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      640,
+      960
+     ],
+     "zoom": 1.0,
+     "move": "cut"
+    }
+   ]
+  }
+ ],
+ "drawing": {
+  "mode": "draw",
+  "speed": 1.4,
+  "plan_side": 540
+ },
+ "hand": {
+  "preset": "navy",
+  "pen_text": ""
+ },
+ "audio": {
+  "sfx": {
+   "transitions": true,
+   "accents": false
+  }
+ },
+ "art_direction": {
+  "record": "design/art-direction.json"
+ },
+ "cover": {
+  "source": "inputs/cover.png",
+  "seconds": 1.0
+ },
+ "drawing_plan": "design/drawing-plan.json",
+ "drawing_review": "design/drawing-review.json",
+ "ending": {
+  "settle_seconds": 1.8
+ },
+ "storyboard": "storyboard.json"
+}

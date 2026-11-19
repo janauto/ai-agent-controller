@@ -1,0 +1,30 @@
+{
+ "_note": "流程版复用 b01-id01、a1-board、d4-v03（字节不变）；c1-mini、f05-puppet 由 tools/build_flow_pictures.py 程序化生成。",
+ "style": {
+  "brief": [
+   "4 号小豆人黑色涂鸦信息图"
+  ]
+ },
+ "images": {
+  "c1-mini": {
+   "page": "p01",
+   "use": "草图小图"
+  },
+  "b01-id01": {
+   "page": "p01",
+   "use": "概念图"
+  },
+  "a1-board": {
+   "page": "p02",
+   "use": "电路板"
+  },
+  "d4-v03": {
+   "page": "p03",
+   "use": "第一版外壳"
+  },
+  "f05-puppet": {
+   "page": "p04",
+   "use": "木偶与软件"
+  }
+ }
+}

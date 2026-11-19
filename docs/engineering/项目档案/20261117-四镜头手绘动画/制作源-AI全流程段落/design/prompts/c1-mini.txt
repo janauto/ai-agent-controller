@@ -1,0 +1,1 @@
+No image model. tools/build_flow_pictures.py sketch_mini(): user photo -> sketch_lines() (illumination flattening, ink<0.62, opening, drop <60 px) -> keep the left 37% of the ink box (handle block, side line, two finger arcs) -> scale to 440 px tall.

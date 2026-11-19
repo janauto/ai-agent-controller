@@ -1,0 +1,1 @@
+No image model. tools/build_board_pictures.py board_picture(): Gerber GKO outline, NPTH T03 holes, ESP32-S3 module and six top-side footprints from pcb_solid_bboxes.json, 11.11 px/mm, origin (190,1205), dimension arrows, blob r=112 at (850,720) with V hand. doodle.py wobble 1.2 px, line 5.5 px.

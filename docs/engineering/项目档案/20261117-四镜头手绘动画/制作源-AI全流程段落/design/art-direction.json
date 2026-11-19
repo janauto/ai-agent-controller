@@ -1,0 +1,83 @@
+{
+  "dependency_sha256": "fbbfd33d70f729011b6a6bc232851c116cd4a89ead2adea4462888a6ce26fc1a",
+  "style_sha256": "37fef7f00aa132394eaaf43820a1eda56bf28b1f2b74559058ef0d0c5a363cd7",
+  "images": [
+    {
+      "source": "../inputs/art/b01-id01.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/b01-id01.md",
+      "prompt_file": "prompts/b01-id01.txt",
+      "status": "pass",
+      "evidence": "已看 Codex 线稿与合成后的源图：外形与 ID-01 左视图一致（斜顶两键、食指扳机、收腰握柄、掌心握垫、头部灯带），无手、无文字、无背景；按 ID-01 配色把两键、扳机、握垫填深灰 #4A4F57，灯带为唯一橙色；第一稿扳机橙色+黑握垫易被看成企鹅嘴，已改。左上弧形箭头表示由草图演变，右侧小豆人为同一套程序笔画。22 笔、最短 3.15 s。line_first 配准 status=pass。",
+      "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
+      "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
+      "sha256": "106de51e4557dca8e5c60090bdb573b2f6a16bc46ef8a318ba3d2741eae22415"
+    },
+    {
+      "source": "../inputs/art/a1-board.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/a1-board.md",
+      "prompt_file": "prompts/a1-board.txt",
+      "status": "pass",
+      "evidence": "已看源图：板框与 E24-R7 Gerber 一致（底宽 20 mm、上部 24 mm、长 94.5 mm），三个安装孔位置正确，橙色 ESP32-S3 模组越出板顶 6.7 mm，六颗器件外框；24 mm 横向尺寸线与 94.5 mm 竖向尺寸线；小豆人比两根手指的手已改成闭合手套形，不会被误读。26 笔、最短 3.14 s。line_first 配准 status=pass。",
+      "brief_sha256": "00e3e0b5f80a9ae9939fb2d006c85cba231cb2d7e6ca9ec82a392f8c7356f5a0",
+      "prompt_sha256": "8a03431a79ffc07a24e5643b87cac044b7e00a5c10eec583798900029bddef99",
+      "sha256": "f366bc2613bacbeaf77b43f27051aef45a02308c4dfd9106e87d7bda58629250"
+    },
+    {
+      "source": "../inputs/art/d4-v03.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/d4-v03.md",
+      "prompt_file": "prompts/d4-v03.txt",
+      "status": "pass",
+      "evidence": "已看源图（第二版）：第一版 PACK V0.3 外壳侧视轮廓、前后壳分缝、顶键与语音键帽；壳内橙色为主板连同 52 件器件的真实侧影（DUMMY_MAIN_POPULATED 网格投影，顶部较厚处为 ESP32-S3 模组），电池与喇叭占位外框；小豆人指向外壳。第一版只画 1.2 mm 裸板，全片渲染时窄条内部约 2 px、橙色被上色过程漏掉，故改画带器件外廓。line_first 配准 status=pass。",
+      "brief_sha256": "fd6a0ac654ae96b066a24f18dc9d14fe5079e668774cdeb19c72f1d0ff40106e",
+      "prompt_sha256": "152d4a7b3d921c4dfce92a89901be0dd3b15992453bfecf742e1e3e36fe8cab3",
+      "sha256": "115aaf7e3aa95cacaf9c46bed3eb07d744e1921c919e42a762d38ee05f79533d"
+    },
+    {
+      "source": "../inputs/art/b01-id01-line-codex.png",
+      "method": "generated_under_guidance",
+      "brief_file": "briefs/b01-id01.md",
+      "prompt_file": "prompts/b01-id01.txt",
+      "status": "pass",
+      "evidence": "Codex（codex_image.py，thread 01a1e860…，101.6 s，一次成功）按简报 b01-id01 与提示词出图，参考图 1 为 ID-01 左视图裁图。已看原图：纯黑线白底、全部闭合、无文字无纹理，外形比例与参考一致。",
+      "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
+      "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
+      "sha256": "f3feb5ca0599838f4749a22584232f6ca570d5d39de5a1e13d9978e23750b0fe"
+    },
+    {
+      "source": "../inputs/art/c1-mini.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/c1-mini.md",
+      "prompt_file": "prompts/c1-mini.txt",
+      "status": "pass",
+      "evidence": "已看源图：只保留用户原稿左侧的手柄方块、侧边竖线、两个指位弧和一段进框的弯箭头，右侧手写字与长箭头已裁掉，无重画；规划尺寸 420 px 下 25 笔、最短 2.52 s（540 px 时 35 笔 3.38 s，画完只停 0.77 s，故调小）。line_first status=pass。",
+      "brief_sha256": "8e31de54484a195dff1c3a1cafb4f1ec9e08f4523db44c79e66e075abe1ad8a1",
+      "prompt_sha256": "078f9762b22a4033adad06492251c9ec7fd781e42feac4eea2e8f0c16ed7a982",
+      "sha256": "99fa25bc64f16b3e8322a8e313175c130f574362430ae842922337f2790962d5"
+    },
+    {
+      "source": "../inputs/art/f05-puppet.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/f05-puppet.md",
+      "prompt_file": "prompts/f05-puppet.txt",
+      "status": "pass",
+      "evidence": "已看源图：左侧第一版 PACK V0.3 外壳侧影（真实网格投影）微斜挂在三根提线上，顶部火柴手提着十字提线板，看得出是木偶（前两稿提线平行/梯形像灯罩、像长脖子，已改）；中间橙色心形；右侧小豆人指着笔记本，屏幕上是光标、圈选和声波，没有代码。22 笔、最短 2.8 s。line_first status=pass。",
+      "brief_sha256": "a2020a4c1ef42916d562861b8c243cd7c5168d9a5e7db2fd0beb6c525eba43b5",
+      "prompt_sha256": "73ffdcf650d97d17cf79f819beb547bd22c554171282902e4a08bc8f1151b731",
+      "sha256": "e259a6517a22d6368bd06b2122ab97e65a03966ffdcc7c09069acf9975b0e86e"
+    },
+    {
+      "source": "../inputs/cover.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/cover.md",
+      "prompt_file": "prompts/cover.txt",
+      "status": "pass",
+      "brief_sha256": "780830e79245a82d9acfbccc13d55a07b6723e16605d7a41f02deccfe429a81f",
+      "prompt_sha256": "71bf169ee77358628880afe7c59bd1d7f07269c899a289f256cf7215438842f1",
+      "sha256": "b3a788ae549411540b06edbe2188c5d0dce0adc2d4214064db3d54ea1e243bfc",
+      "evidence": "已看成图：米白纸上两行手写标题『让 AI / 全流程参与研发』，第二行强调色；下方为已审核的第一版外观 ID-01、演变箭头与小豆人；标题与首句同义，不压主体。"
+    }
+  ]
+}

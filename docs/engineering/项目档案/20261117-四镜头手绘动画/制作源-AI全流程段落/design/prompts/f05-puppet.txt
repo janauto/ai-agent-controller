@@ -1,0 +1,1 @@
+No image model. tools/build_flow_pictures.py puppet(): PACK V0.3 FRONT/REAR shell + key parts side silhouette (painter raster from -X, contour) scaled to 560 px tall; cross bar + 3 strings; laptop (screen, base), cursor arrow, circle, wave; blob r=78 typing; orange heart. doodle.py wobble 1.1, line 5.5.

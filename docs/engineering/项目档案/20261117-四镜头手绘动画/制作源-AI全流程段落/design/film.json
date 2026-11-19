@@ -1,0 +1,836 @@
+{
+ "palette": {
+  "ink": "#22262B",
+  "accent": "#C4553E",
+  "accent2": "#3F5F8A",
+  "grey": "#8C949C"
+ },
+ "areas": {
+  "header": [
+   77,
+   150,
+   1126,
+   170
+  ],
+  "strip": [
+   77,
+   64,
+   1126,
+   56
+  ],
+  "band": [
+   77,
+   1250,
+   1126,
+   380
+  ],
+  "picture": [
+   77,
+   330,
+   1126,
+   1280
+  ],
+  "sketch": [
+   77,
+   330,
+   1126,
+   551
+  ],
+  "below": [
+   77,
+   860,
+   1126,
+   760
+  ],
+  "map": [
+   77,
+   720,
+   1126,
+   460
+  ],
+  "ticker": [
+   690,
+   400,
+   460,
+   190
+  ],
+  "mini": [
+   150,
+   350,
+   380,
+   500
+  ],
+  "board": [
+   77,
+   330,
+   1126,
+   960
+  ],
+  "puppet": [
+   77,
+   420,
+   1126,
+   1000
+  ],
+  "flowband": [
+   77,
+   1310,
+   1126,
+   320
+  ],
+  "flowright": [
+   690,
+   420,
+   470,
+   560
+  ]
+ },
+ "transitions": {
+  "chapter": {
+   "type": "page_turn",
+   "seconds": 0.9
+  }
+ },
+ "pictures": {
+  "c1-mini": {
+   "area": "mini",
+   "plan_side": 420,
+   "composition": "用户原稿左侧的手柄方块、侧边竖线与两个指位弧（原笔迹）。",
+   "subjects": [
+    {
+     "object": "user_sketch_handle",
+     "cues": [
+      "手绘方块",
+      "指位弧"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "sketch_handle",
+     "subject": "user_sketch_handle",
+     "role": "手柄草图",
+     "groups": [
+      "方块",
+      "竖线",
+      "指位弧"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "narrative": [
+    [
+     "更有意思的是，我们也让 AI 全流程参与它的研发。",
+     "用户手绘的手柄草图"
+    ]
+   ]
+  },
+  "b01-id01": {
+   "area": "below",
+   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
+   "subjects": [
+    {
+     "object": "evolve_arrow",
+     "cues": [
+      "弧形箭头"
+     ]
+    },
+    {
+     "object": "id01_controller",
+     "cues": [
+      "斜顶两颗按键",
+      "食指扳机",
+      "深色握垫",
+      "收腰握柄"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人",
+      "白点眼",
+      "火柴四肢"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "evolve_arrow",
+     "groups": [
+      "弧线",
+      "箭头"
+     ],
+     "box": [
+      0,
+      0,
+      0.25,
+      0.46
+     ],
+     "subject": "evolve_arrow",
+     "role": "演变箭头"
+    },
+    {
+     "id": "id01_controller",
+     "groups": [
+      "机身外轮廓",
+      "顶面两键",
+      "扳机",
+      "握垫",
+      "灯带"
+     ],
+     "box": [
+      0.25,
+      0,
+      0.74,
+      1
+     ],
+     "subject": "id01_controller",
+     "role": "外观主体"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "我们把外观手绘草图发给 AI，让它给我出了一版概念图，这就是鼠标的皮肤啦。",
+     "草图箭头指向第一版外观 ID-01"
+    ]
+   ]
+  },
+  "a1-board": {
+   "area": "board",
+   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧小豆人比两根手指。",
+   "subjects": [
+    {
+     "object": "board",
+     "cues": [
+      "板框",
+      "橙色主控模组",
+      "器件外框",
+      "安装孔"
+     ]
+    },
+    {
+     "object": "dimensions",
+     "cues": [
+      "尺寸箭头"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人",
+      "两根手指"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "board",
+     "groups": [
+      "板框",
+      "模组",
+      "器件",
+      "孔",
+      "横向尺寸线"
+     ],
+     "box": [
+      0.12,
+      0,
+      0.43,
+      1
+     ],
+     "subject": "board",
+     "role": "板框与器件"
+    },
+    {
+     "id": "height_dim",
+     "groups": [
+      "竖向尺寸线"
+     ],
+     "box": [
+      0.43,
+      0,
+      0.5,
+      1
+     ],
+     "subject": "dimensions",
+     "role": "长度尺寸"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢",
+      "比两指的手"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "AI 工程师帮我直接画好了 PCB 电路板",
+     "真实比例的电路板，橙色主控模组"
+    ]
+   ]
+  },
+  "d4-v03": {
+   "area": "picture",
+   "composition": "第一版 PACK V0.3 外壳侧视（与 ID-01 左视同角度）：外轮廓、前后壳分缝、顶键与语音键帽；壳内透视竖立的橙色主板（连同器件外廓）、电池与喇叭占位；右侧小豆人指着外壳。",
+   "subjects": [
+    {
+     "object": "shell_v03",
+     "cues": [
+      "第一版外壳侧视",
+      "前后壳分缝",
+      "顶键",
+      "竖立的橙色主板",
+      "电池占位",
+      "喇叭占位"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "shell_v03",
+     "groups": [
+      "外轮廓",
+      "分缝",
+      "主板",
+      "电池",
+      "喇叭"
+     ],
+     "box": [
+      0,
+      0,
+      0.56,
+      1
+     ],
+     "subject": "shell_v03",
+     "role": "外壳与内部"
+    },
+    {
+     "id": "blob",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "subject": "blob",
+     "role": "角色"
+    }
+   ],
+   "narrative": [
+    [
+     "我们就可以直接打印出来，进行组装，我们的产品身体就完成了。",
+     "第一版外壳侧视透视，壳内竖着橙色电路板"
+    ]
+   ]
+  },
+  "f05-puppet": {
+   "area": "puppet",
+   "composition": "左：第一版外壳侧影挂在提线上，上方一只火柴手提着十字提线板，像木偶；中间一颗橙色小心；右：小豆人指着笔记本电脑，屏幕上有光标、圈选和声波。",
+   "subjects": [
+    {
+     "object": "puppet",
+     "cues": [
+      "提线木偶",
+      "第一版外壳",
+      "提线手"
+     ]
+    },
+    {
+     "object": "laptop",
+     "cues": [
+      "笔记本电脑",
+      "光标",
+      "圈选",
+      "声波"
+     ]
+    },
+    {
+     "object": "blob",
+     "cues": [
+      "纯黑圆豆小人"
+     ]
+    },
+    {
+     "object": "soul",
+     "cues": [
+      "橙色小心"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "puppet",
+     "subject": "puppet",
+     "role": "木偶",
+     "groups": [
+      "提线手",
+      "提线板",
+      "提线",
+      "外壳"
+     ],
+     "box": [
+      0,
+      0,
+      0.42,
+      1
+     ],
+     "exclude_boxes": [
+      [
+       0.34,
+       0.27,
+       0.47,
+       0.41
+      ]
+     ]
+    },
+    {
+     "id": "laptop",
+     "subject": "laptop",
+     "role": "电脑",
+     "groups": [
+      "屏幕",
+      "底座",
+      "光标",
+      "圈选",
+      "声波"
+     ],
+     "box": [
+      0.42,
+      0.4,
+      0.84,
+      0.82
+     ],
+     "exclude_boxes": [
+      [
+       0.34,
+       0.27,
+       0.47,
+       0.41
+      ]
+     ]
+    },
+    {
+     "id": "blob",
+     "subject": "blob",
+     "role": "角色",
+     "groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ],
+     "box": [
+      0.82,
+      0.55,
+      1,
+      1
+     ]
+    },
+    {
+     "id": "soul",
+     "subject": "soul",
+     "role": "灵魂",
+     "groups": [
+      "心形"
+     ],
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   ],
+   "narrative": [
+    [
+     "但是现在的产品是没有灵魂的木偶",
+     "挂在提线上的第一版外壳"
+    ],
+    [
+     "AI 软件工程师根据我们的需求研发出软件",
+     "小豆人指着电脑屏幕上的光标与圈选"
+    ]
+   ]
+  }
+ },
+ "screens": [
+  {
+   "id": "p01",
+   "page": "p01",
+   "camera": "still",
+   "picture": "c1-mini",
+   "actions": [
+    {
+     "picture": "b01-id01",
+     "from_beat": "p01b2"
+    }
+   ],
+   "overlays": [
+    {
+     "title": "外观：草图变概念图"
+    },
+    {
+     "strip": {
+      "item": 1
+     }
+    },
+    {
+     "callout": "鼠标的皮肤",
+     "x": 820,
+     "y": 900,
+     "at": "@p01b2:皮肤",
+     "visual": "v01-skin",
+     "width": 360,
+     "height": 120
+    }
+   ],
+   "density_exception": "草图与概念图上下对照（用户备注：草图与概念图叠化）；概念图在第二句才起笔",
+   "shot": [
+    "comparison",
+    "手绘草图 → AI 第一次生成的 ID-01，流程线开始串联研发阶段"
+   ]
+  },
+  {
+   "id": "p02",
+   "page": "p02",
+   "camera": "still",
+   "transition": "chapter",
+   "picture": "a1-board",
+   "overlays": [
+    {
+     "title": "电路：产品的心脏"
+    },
+    {
+     "strip": {
+      "item": 2
+     }
+    },
+    {
+     "form": "flow",
+     "at": "@p02b1:告诉它",
+     "area": "flowband",
+     "visual": "v02-flow",
+     "params": {
+      "nodes": [
+       {
+        "id": "a",
+        "text": "画原理图",
+        "at": [
+         0.1,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": "@p02b1:告诉它"
+       },
+       {
+        "id": "b",
+        "text": "布线",
+        "at": [
+         0.3,
+         0.42
+        ],
+        "size": [
+         0.15,
+         0.42
+        ],
+        "shape": "round",
+        "ms": "@p02b1:画好了"
+       },
+       {
+        "id": "c",
+        "text": "地线断了",
+        "at": [
+         0.5,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": "@p02b1:电路板"
+       },
+       {
+        "id": "d",
+        "text": "复查修好",
+        "at": [
+         0.7,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": "@p02b1:接下来"
+       },
+       {
+        "id": "e",
+        "text": "检查全过",
+        "at": [
+         0.9,
+         0.42
+        ],
+        "size": [
+         0.18,
+         0.42
+        ],
+        "shape": "round",
+        "ms": "@p02b1:拼豆"
+       }
+      ],
+      "edges": [
+       {
+        "from": "a",
+        "to": "b",
+        "ms": "@p02b1:画好了"
+       },
+       {
+        "from": "b",
+        "to": "c",
+        "ms": "@p02b1:电路板"
+       },
+       {
+        "from": "c",
+        "to": "d",
+        "ms": "@p02b1:接下来"
+       },
+       {
+        "from": "d",
+        "to": "e",
+        "ms": "@p02b1:拼豆"
+       }
+      ],
+      "shake": [
+       {
+        "id": "c",
+        "ms": "@p02b1:电路板+0.5",
+        "mark": "cross"
+       }
+      ],
+      "size": 40
+     }
+    },
+    {
+     "callout": "拼豆 = 把元件焊上去",
+     "x": 700,
+     "y": 540,
+     "at": "@p02b1:拼豆",
+     "visual": "v02-bead"
+    }
+   ],
+   "density_exception": "一幅电路板主图；流程框与气泡是随旁白出现的讲解标注",
+   "shot": [
+    "process_sequence",
+    "AI 画原理图、布 PCB → 地线断开 → 复核修复 → 检查全过"
+   ]
+  },
+  {
+   "id": "p03",
+   "page": "p03",
+   "camera": "still",
+   "transition": "quiet",
+   "picture": "d4-v03",
+   "overlays": [
+    {
+     "title": "结构：产品的身体"
+    },
+    {
+     "strip": {
+      "item": 3
+     }
+    },
+    {
+     "form": "flow",
+     "at": "@p03b1:生成了模型",
+     "area": "flowright",
+     "visual": "v03-flow",
+     "params": {
+      "nodes": [
+       {
+        "id": "m",
+        "text": "建模型",
+        "at": [
+         0.5,
+         0.13
+        ],
+        "size": [
+         0.62,
+         0.18
+        ],
+        "shape": "round",
+        "ms": "@p03b1:生成了模型"
+       },
+       {
+        "id": "p",
+        "text": "打印",
+        "at": [
+         0.5,
+         0.5
+        ],
+        "size": [
+         0.62,
+         0.18
+        ],
+        "shape": "round",
+        "ms": "@p03b1:打印"
+       },
+       {
+        "id": "z",
+        "text": "组装",
+        "at": [
+         0.5,
+         0.87
+        ],
+        "size": [
+         0.62,
+         0.18
+        ],
+        "shape": "round",
+        "ms": "@p03b1:组装"
+       }
+      ],
+      "edges": [
+       {
+        "from": "m",
+        "to": "p",
+        "ms": "@p03b1:打印"
+       },
+       {
+        "from": "p",
+        "to": "z",
+        "ms": "@p03b1:组装"
+       }
+      ],
+      "size": 42
+     }
+    }
+   ],
+   "density_exception": "一幅外壳主图；流程框随旁白出现",
+   "shot": [
+    "key_points",
+    "第一版外壳透视：建模型 → 打印 → 组装"
+   ],
+   "minimum_factor": 1.3
+  },
+  {
+   "id": "p04",
+   "page": "p04",
+   "camera": "still",
+   "transition": "chapter",
+   "picture": "f05-puppet",
+   "overlays": [
+    {
+     "title": "软件：产品的灵魂"
+    },
+    {
+     "strip": {
+      "item": 4
+     }
+    }
+   ],
+   "shot": [
+    "closeup",
+    "没有灵魂的木偶 → AI 软件工程师写软件"
+   ]
+  }
+ ],
+ "job": {
+  "hand": {
+   "preset": "navy",
+   "pen_text": ""
+  },
+  "language": "zh",
+  "title": "AI 全流程参与研发（30 秒段落）",
+  "audio": {
+   "sfx": {
+    "transitions": true,
+    "accents": false
+   }
+  },
+  "art_direction": {
+   "record": "design/art-direction.json"
+  },
+  "cover": {
+   "source": "inputs/cover.png",
+   "seconds": 1.0
+  },
+  "drawing_plan": "design/drawing-plan.json",
+  "drawing_review": "design/drawing-review.json",
+  "ending": {
+   "settle_seconds": 1.8
+  }
+ },
+ "roadmap": {
+  "groups": [
+   {
+    "label": "外观",
+    "count": 1
+   },
+   {
+    "label": "电路",
+    "count": 1
+   },
+   {
+    "label": "结构",
+    "count": 1
+   },
+   {
+    "label": "软件",
+    "count": 1
+   }
+  ],
+  "headers": [
+   "外观",
+   "电路",
+   "结构",
+   "软件"
+  ]
+ }
+}

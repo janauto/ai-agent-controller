@@ -1,0 +1,107 @@
+{
+ "topic": "AI 全流程参与 AI 控制器研发：外观、电路、结构、软件四步（30 秒段落，用户旁白定节奏）",
+ "audience": "普通观众（趣味科普）",
+ "explanation_goal": "看完知道这个手柄的外观、电路板、外壳和软件，每一步都有 AI 参与",
+ "source_scope": {
+  "kind": "用户提供的五句旁白与画面备注（2026-11-19 截图），旁白改错不改意",
+  "facts": [
+   "用户手绘 reference/user-sketch.png",
+   "第一版外观 ID-01 六视图",
+   "E24-R7 实际投板（板框取 Gerber）；AI 画原理图与 PCB、地线孤岛失败、Claude 复核修复、DRC 0（09 全程归档 / 20261029-pcb-layout-v03）",
+   "第一版 PACK V0.3 可打印结构与用户打印手板照片",
+   "E24 固件与网页上位机（20261106-固件框架规划 / 实机上位机）"
+  ]
+ },
+ "narrative_route": {
+  "decision": "project_process_story",
+  "reason": "用户给定旁白，讲 AI 在研发四个环节各当一个角色",
+  "director_review": "顶部四格流程线（外观→电路→结构→软件）逐格点亮，串起全片；每句旁白一屏一幅主图，小豆人贯穿；专业感来自真实板框、真实外壳和大白话流程框，不堆参数。",
+  "director_plan": {
+   "audience_takeaway": "AI 参与了外观、电路、结构、软件每一步",
+   "structure": [
+    "流程线 + 草图",
+    "草图→概念图（皮肤）",
+    "电路板 + 流程：画原理图→布线→地线断了→复查修好→检查全过",
+    "第一版外壳透视 + 建模型→打印→组装",
+    "提线木偶 + AI 写软件"
+   ],
+   "shot_logic": "静止镜头，翻页转场；标签与流程随旁白出现",
+   "limits": "外形只用第一版；组装与软件只按用户旁白表述，画面不额外宣称已完成实测"
+  }
+ },
+ "opening_hook": {
+  "strategy": "身份共鸣 + 悬念缺口",
+  "selection_reason": "用户旁白首句直接抛出『AI 全流程参与』，流程线马上给出四个要兑现的环节",
+  "spoken_text": "更有意思的是，我们也让 AI 全流程参与它的研发。",
+  "first_frame": "封面：第一版外观 ID-01 与小豆人，标题『让 AI 全流程参与研发』",
+  "first_action": "流程线出现，笔画出用户草图里的手柄",
+  "bridge": "第二句把草图交给 AI",
+  "payoff_beat": "p04b1",
+  "timing": {
+   "first_voice_seconds": 0.5,
+   "hook_end_seconds": 4.23,
+   "first_meaningful_visual_seconds": null,
+   "basis": "alignment p01b1 0.00–3.73 s + 0.5 s"
+  }
+ },
+ "visual_direction": {
+  "style": "4 号小豆人黑色涂鸦信息图（用户选定）",
+  "character": "同一只纯黑圆豆小人贯穿每页",
+  "colour": "黑白为主，每页一个橙色关键物；第 1 页外观按 ID-01 的深灰件上色以体现演变为工业设计图",
+  "geometry": "板框、器件位置、外壳轮廓与内部占位取自真实 Gerber 与 CAD；草图为用户原笔迹",
+  "density": "每页一个主画面，少量手写标注"
+ },
+ "presentation": {
+  "mode": "step_sequence",
+  "density": "medium",
+  "reason": "四个研发环节，一步一焦点"
+ },
+ "cover": {
+  "title": "让 AI 全流程参与研发",
+  "visual": "b01-id01",
+  "consistency": "标题与首句同义"
+ },
+ "retention_plan": {
+  "rehooks": [
+   {
+    "beat": "p04b1",
+    "line": "但是现在的产品是没有灵魂的木偶"
+   }
+  ],
+  "micro_payoffs": [
+   "p01b2 皮肤",
+   "p02b1 心脏",
+   "p03b1 身体",
+   "p04b1 灵魂"
+  ],
+  "high_energy": [
+   "p02b1 地线断了打叉再修好"
+  ],
+  "progress": "顶部四格流程线逐格点亮",
+  "ending": "木偶等着软件给它灵魂，接到后面的软件段落",
+  "emotion_arc": "好奇 → 看着它一步步成形 → 一个小反转（还是木偶）"
+ },
+ "sound_design": {
+  "music": "不加",
+  "foley": "默认笔声",
+  "sfx": "转场纸声，无点睛音效",
+  "english_terms": "AI ×5、PCB ×1，云希按字母读；本机无 ASR，需人工试听"
+ },
+ "script_changes": [
+  {
+   "from": "让他给我出了一版概念图",
+   "to": "让它给我出了一版概念图",
+   "reason": "AI 用『它』（读音不变）"
+  },
+  {
+   "from": "画好了PCB电路板”接下来",
+   "to": "画好了 PCB 电路板，接下来",
+   "reason": "去掉多余引号、补逗号"
+  },
+  {
+   "from": "没有灵魂的木偶 ai软件工程师",
+   "to": "没有灵魂的木偶，AI 软件工程师",
+   "reason": "补逗号；ai 统一写 AI"
+  }
+ ]
+}
