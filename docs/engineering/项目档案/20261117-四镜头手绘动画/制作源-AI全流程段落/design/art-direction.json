@@ -78,6 +78,17 @@
       "prompt_sha256": "71bf169ee77358628880afe7c59bd1d7f07269c899a289f256cf7215438842f1",
       "sha256": "b3a788ae549411540b06edbe2188c5d0dce0adc2d4214064db3d54ea1e243bfc",
       "evidence": "已看成图：米白纸上两行手写标题『让 AI / 全流程参与研发』，第二行强调色；下方为已审核的第一版外观 ID-01、演变箭头与小豆人；标题与首句同义，不压主体。"
+    },
+    {
+      "source": "../inputs/art/s02-solder.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/s02-solder.md",
+      "prompt_file": "prompts/s02-solder.txt",
+      "status": "pass",
+      "evidence": "已看源图（第三版）：左上电脑显示器（带支架），屏幕里横放的 E24-R7 板框与模组、6 颗器件（真实位置，4.66 px/mm），当前一颗为橙色，手绘箭头从它指向右边空白实拍窗框；右上小豆人指着实拍窗、另一手叉腰（首稿太小眼睛糊成一只、手出画，已放大改姿势）。下方拼豆/焊接两行三列对照同第二版。图内无字。62 笔。line_first status=pass。",
+      "brief_sha256": "6b892bef06ea5097b4a12ab6e44540fe49d9e6c2806fca1ee257d8d8ea8fcc66",
+      "prompt_sha256": "fbbb714f38a3f7c71ba7b8180937f954e29f77113218b36b637979083bcd3a6c",
+      "sha256": "b9f51bd8d1216faa1889c6e2762b1654c597c4bec1621b80f3fc8939a75abb85"
     }
   ]
 }

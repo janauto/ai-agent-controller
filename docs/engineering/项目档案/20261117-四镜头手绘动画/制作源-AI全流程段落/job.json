@@ -106,6 +106,14 @@
        "drawing": {
         "sketch": false
        },
+       "motion": [
+        {
+         "type": "part_wave",
+         "part": "blob",
+         "at": "beat:p01b2",
+         "seconds": 1.0
+        }
+       ],
        "from_beat": "p01b2"
       }
      ]
@@ -208,7 +216,7 @@
    "beats": [
     {
      "id": "p02b1",
-     "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板，接下来开始玩拼豆，就完成了这个产品的心脏。"
+     "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板。"
     }
    ],
    "visual_groups": [
@@ -216,7 +224,7 @@
      "start_beat": "p02b1",
      "end_beat": "p02b1",
      "lead": 0.25,
-     "hold": 3.22,
+     "hold": 0.6,
      "actions": [
       {
        "type": "illustration",
@@ -261,7 +269,16 @@
        ],
        "drawing": {
         "sketch": false
-       }
+       },
+       "motion": [
+        {
+         "type": "part_bob",
+         "part": "blob",
+         "at": "beat:p02b1",
+         "seconds": 0.6
+        }
+       ],
+       "pen": false
       }
      ]
     }
@@ -278,7 +295,7 @@
      "seconds": 0.8,
      "visual": "v02-title",
      "params": {
-      "text": "电路：产品的心脏",
+      "text": "电路：AI 画电路板",
       "keywords": [],
       "style": "glyph_in",
       "size": 84,
@@ -336,12 +353,13 @@
      "width": 1126,
      "height": 320,
      "at": 0.584,
-     "seconds": 6.18,
+     "seconds": 3.52,
      "visual": "v02-flow",
      "params": {
       "ink": "#22262B",
       "accent": "#C4553E",
       "font": "hand",
+      "size": 40,
       "nodes": [
        {
         "id": "a",
@@ -369,7 +387,7 @@
          0.42
         ],
         "shape": "round",
-        "ms": 2270
+        "ms": 1368
        },
        {
         "id": "c",
@@ -383,7 +401,7 @@
          0.42
         ],
         "shape": "round",
-        "ms": 3248
+        "ms": 2281
        },
        {
         "id": "d",
@@ -397,7 +415,7 @@
          0.42
         ],
         "shape": "round",
-        "ms": 3911
+        "ms": 2824
        },
        {
         "id": "e",
@@ -411,53 +429,357 @@
          0.42
         ],
         "shape": "round",
-        "ms": 4618
+        "ms": 3237
        }
       ],
       "edges": [
        {
         "from": "a",
         "to": "b",
-        "ms": 2270
+        "ms": 1368
        },
        {
         "from": "b",
         "to": "c",
-        "ms": 3248
+        "ms": 2281
        },
        {
         "from": "c",
         "to": "d",
-        "ms": 3911
+        "ms": 2824
        },
        {
         "from": "d",
         "to": "e",
-        "ms": 4618
+        "ms": 3237
        }
       ],
       "shake": [
        {
         "id": "c",
-        "ms": 3748,
+        "ms": 2681,
         "mark": "cross"
        }
-      ],
-      "size": 40
+      ]
+     },
+     "pen": false
+    }
+   ],
+   "transition": {
+    "type": "page_turn",
+    "seconds": 0.9
+   },
+   "camera": [
+    {
+     "at": 0,
+     "center": [
+      640,
+      960
+     ],
+     "zoom": 1.0,
+     "move": "cut"
+    }
+   ]
+  },
+  {
+   "id": "p02s",
+   "title": "电路：产品的心脏",
+   "beats": [
+    {
+     "id": "p02b2",
+     "text": "接下来开始玩拼豆，就完成了这个产品的心脏。"
+    },
+    {
+     "id": "p02b3",
+     "text": "就像拼豆：先在焊盘上点助焊剂，再用镊子把元件按图放上去，最后放到加热台上一烤，焊锡化开就焊牢了。"
+    }
+   ],
+   "visual_groups": [
+    {
+     "start_beat": "p02b2",
+     "end_beat": "p02b3",
+     "lead": 0.25,
+     "hold": 2.82,
+     "actions": [
+      {
+       "type": "illustration",
+       "source": "inputs/art/s02-solder.png",
+       "outline_mask": "inputs/art/s02-solder-outline.png",
+       "line_first": "inputs/art/s02-solder.line-first.json",
+       "drawing_plan_id": "s02-solder",
+       "x": 77,
+       "y": 340,
+       "width": 1126,
+       "height": 1180,
+       "visual": "v02s-solder",
+       "weight": 3.0,
+       "parts": [
+        {
+         "id": "monitor",
+         "box": [
+          0,
+          0,
+          0.57,
+          0.4
+         ]
+        },
+        {
+         "id": "footage_window",
+         "box": [
+          0.565,
+          0,
+          0.87,
+          0.39
+         ]
+        },
+        {
+         "id": "blob",
+         "box": [
+          0.87,
+          0.05,
+          1,
+          0.33
+         ]
+        },
+        {
+         "id": "beads_row",
+         "box": [
+          0,
+          0.4,
+          1,
+          0.665
+         ]
+        },
+        {
+         "id": "solder_row",
+         "box": [
+          0,
+          0,
+          1,
+          1
+         ]
+        }
+       ],
+       "drawing": {
+        "sketch": false,
+        "colouring": "parts"
+       },
+       "motion": [
+        {
+         "type": "part_wave",
+         "part": "blob",
+         "at": "beat:p02b2",
+         "seconds": 0.8
+        },
+        {
+         "type": "part_bob",
+         "part": "blob",
+         "at": 8.6,
+         "seconds": 0.8
+        }
+       ],
+       "pen": false
+      }
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 77,
+     "y": 150,
+     "width": 1126,
+     "height": 170,
+     "at": 0,
+     "seconds": 0.8,
+     "visual": "v02s-title",
+     "params": {
+      "text": "电路：像拼豆一样焊接",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 84,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#3F5F8A"
      }
     },
     {
-     "recipe": "callout",
-     "space": "board",
-     "x": 700,
-     "y": 540,
-     "width": 520,
-     "height": 150,
-     "seconds": 0.9,
-     "visual": "v02-bead",
-     "at": 5.102,
+     "recipe": "roadmap",
+     "space": "screen",
+     "x": 77,
+     "y": 64,
+     "width": 1126,
+     "height": 56,
+     "at": 0.0,
+     "seconds": 1.6,
+     "visual": "v02s-where",
      "params": {
-      "text": "拼豆 = 把元件焊上去",
+      "mode": "strip",
+      "groups": [
+       {
+        "label": "外观",
+        "count": 1
+       },
+       {
+        "label": "电路",
+        "count": 1
+       },
+       {
+        "label": "结构",
+        "count": 1
+       },
+       {
+        "label": "软件",
+        "count": 1
+       }
+      ],
+      "done": 1,
+      "current": 1,
+      "focus": 1,
+      "size": 34,
+      "caption": "② 电路",
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "enter": "settled"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 1052,
+     "y": 650,
+     "width": 150,
+     "height": 70,
+     "at": 3.168,
+     "seconds": 0.8,
+     "visual": "v02s-real",
+     "params": {
+      "text": "实拍",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 40,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#C4553E"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 97,
+     "y": 768,
+     "width": 170,
+     "height": 64,
+     "at": 0.69,
+     "seconds": 0.8,
+     "visual": "v02s-rowa",
+     "params": {
+      "text": "拼豆",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 44,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
+    },
+    {
+     "recipe": "kinetic_title",
+     "space": "screen",
+     "x": 97,
+     "y": 1083,
+     "width": 170,
+     "height": 64,
+     "at": 4.292,
+     "seconds": 0.8,
+     "visual": "v02s-rowb",
+     "params": {
+      "text": "焊接",
+      "keywords": [],
+      "style": "glyph_in",
+      "size": 44,
+      "font": "hand",
+      "color": "#22262B",
+      "accent": "#22262B"
+     }
+    },
+    {
+     "recipe": "flow",
+     "space": "screen",
+     "x": 77,
+     "y": 1365,
+     "width": 1126,
+     "height": 90,
+     "at": 4.734,
+     "seconds": 5.11,
+     "visual": "v02s-steps",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "size": 38,
+      "nodes": [
+       {
+        "id": "s1",
+        "text": "① 准备底板",
+        "at": [
+         0.16,
+         0.5
+        ],
+        "size": [
+         0.3,
+         0.8
+        ],
+        "shape": "none",
+        "ms": 150
+       },
+       {
+        "id": "s2",
+        "text": "② 按图摆放",
+        "at": [
+         0.5,
+         0.5
+        ],
+        "size": [
+         0.3,
+         0.8
+        ],
+        "shape": "none",
+        "ms": 2063
+       },
+       {
+        "id": "s3",
+        "text": "③ 加热定型",
+        "at": [
+         0.84,
+         0.5
+        ],
+        "size": [
+         0.3,
+         0.8
+        ],
+        "shape": "none",
+        "ms": 3512
+       }
+      ],
+      "edges": []
+     },
+     "pen": false
+    },
+    {
+     "recipe": "callout",
+     "space": "screen",
+     "x": 120,
+     "y": 622,
+     "width": 420,
+     "height": 84,
+     "seconds": 0.9,
+     "visual": "v02s-pit",
+     "at": 6.697,
+     "params": {
+      "text": "一个萝卜一个坑",
       "size": 46,
       "tail": "bottom-left",
       "fill": "#FFFFFF"
@@ -465,8 +787,9 @@
     }
    ],
    "transition": {
-    "type": "page_turn",
-    "seconds": 0.9
+    "type": "slide",
+    "direction": "left",
+    "seconds": 0.7
    },
    "camera": [
     {
@@ -494,7 +817,7 @@
      "start_beat": "p03b1",
      "end_beat": "p03b1",
      "lead": 0.25,
-     "hold": 2.15,
+     "hold": 2.89,
      "actions": [
       {
        "type": "illustration",
@@ -530,7 +853,22 @@
        ],
        "drawing": {
         "sketch": false
-       }
+       },
+       "motion": [
+        {
+         "type": "part_nod",
+         "part": "blob",
+         "at": "beat:p03b1",
+         "seconds": 1.0
+        },
+        {
+         "type": "part_wave",
+         "part": "blob",
+         "at": 6.0,
+         "seconds": 1.0
+        }
+       ],
+       "pen": false
       }
      ]
     }
@@ -668,7 +1006,8 @@
        }
       ],
       "size": 42
-     }
+     },
+     "pen": false
     }
    ],
    "transition": {
@@ -702,7 +1041,7 @@
      "start_beat": "p04b1",
      "end_beat": "p04b1",
      "lead": 0.25,
-     "hold": 2.14,
+     "hold": 2.01,
      "actions": [
       {
        "type": "illustration",
@@ -772,7 +1111,28 @@
        ],
        "drawing": {
         "sketch": false
-       }
+       },
+       "motion": [
+        {
+         "type": "part_wave",
+         "part": "blob",
+         "at": "beat:p04b1",
+         "seconds": 1.0
+        },
+        {
+         "type": "part_bob",
+         "part": "soul",
+         "at": 4.4,
+         "seconds": 1.0
+        },
+        {
+         "type": "part_bob",
+         "part": "blob",
+         "at": 5.6,
+         "seconds": 1.0
+        }
+       ],
+       "pen": false
       }
      ]
     }
@@ -789,7 +1149,7 @@
      "seconds": 0.8,
      "visual": "v04-title",
      "params": {
-      "text": "软件：产品的灵魂",
+      "text": "软件：让它会动、会点、会听",
       "keywords": [],
       "style": "glyph_in",
       "size": 84,
@@ -838,6 +1198,69 @@
       "font": "hand",
       "enter": "settled"
      }
+    },
+    {
+     "recipe": "flow",
+     "space": "screen",
+     "x": 640,
+     "y": 440,
+     "width": 560,
+     "height": 400,
+     "at": 2.681,
+     "seconds": 2.64,
+     "visual": "v04-func",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "size": 38,
+      "nodes": [
+       {
+        "id": "m",
+        "text": "手一转，光标跟着走",
+        "at": [
+         0.5,
+         0.15
+        ],
+        "size": [
+         0.96,
+         0.24
+        ],
+        "shape": "round",
+        "ms": 150
+       },
+       {
+        "id": "k",
+        "text": "按一下，就是鼠标点击",
+        "at": [
+         0.5,
+         0.5
+        ],
+        "size": [
+         0.96,
+         0.24
+        ],
+        "shape": "round",
+        "ms": 1476
+       },
+       {
+        "id": "s",
+        "text": "按住说话，声音进电脑",
+        "at": [
+         0.5,
+         0.85
+        ],
+        "size": [
+         0.96,
+         0.24
+        ],
+        "shape": "round",
+        "ms": 2009
+       }
+      ],
+      "edges": []
+     },
+     "pen": false
     }
    ],
    "transition": {

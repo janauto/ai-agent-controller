@@ -1,0 +1,12 @@
+--- /Users/linxiansheng/.claude/skills/sweety-handdraw-video/scripts/video_job.py	2026-11-17 14:27:34
++++ /Users/linxiansheng/CodexLocal/四镜头手绘动画-20261117/sweety-handdraw-video-patched/scripts/video_job.py	2026-11-19 14:36:11
+@@ -644,6 +644,9 @@
+             event['scale'] = scale
+         if kind == 'counter':
+             event['pen'] = False
++        # local patch (20261119 AI 全流程段落): an action marked "pen": false is drawn without the hand
++        if action.get('pen') is False:
++            event['pen'] = False
+         return event
+ 
+     def overlay_events(self, page_spec, page, scale):

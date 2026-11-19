@@ -391,6 +391,141 @@
      "observable": "小豆人指着电脑屏幕上的光标与圈选"
     }
    ]
+  },
+  {
+   "id": "s02-solder",
+   "source": "inputs/art/s02-solder.png",
+   "composition": "上方左边电脑显示器，屏幕里是 E24-R7 电路板元件布局图（真实位置），当前要放的一颗橙色；箭头从它指向右边『实拍』窗框（成片后合成实拍录屏）；右上小豆人指着实拍。下方两行三列对照：上行拼豆（空钉板、镊子摆豆子、熨斗烫钉板），下行焊接（点助焊剂、镊子放芯片、加热台）。",
+   "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
+   "outline_strategy": "line_first",
+   "subjects": [
+    {
+     "id": "monitor",
+     "kind": "object",
+     "identity_cues": [
+      "电脑显示器",
+      "电路板布局图",
+      "橙色当前元件",
+      "箭头"
+     ]
+    },
+    {
+     "id": "footage_window",
+     "kind": "object",
+     "identity_cues": [
+      "实拍窗框"
+     ]
+    },
+    {
+     "id": "blob",
+     "kind": "object",
+     "identity_cues": [
+      "纯黑圆豆小人"
+     ]
+    },
+    {
+     "id": "beads_row",
+     "kind": "object",
+     "identity_cues": [
+      "钉板",
+      "镊子摆豆子",
+      "熨斗"
+     ]
+    },
+    {
+     "id": "solder_row",
+     "kind": "object",
+     "identity_cues": [
+      "针筒点助焊剂",
+      "镊子放芯片",
+      "加热台"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "id": "monitor",
+     "subject": "monitor",
+     "role": "电脑布局图",
+     "stroke_groups": [
+      "屏幕框",
+      "支架",
+      "板框",
+      "元件",
+      "箭头"
+     ]
+    },
+    {
+     "id": "footage_window",
+     "subject": "footage_window",
+     "role": "实拍窗框",
+     "stroke_groups": [
+      "圆角框"
+     ]
+    },
+    {
+     "id": "blob",
+     "subject": "blob",
+     "role": "角色",
+     "stroke_groups": [
+      "圆身",
+      "眼睛和嘴",
+      "四肢"
+     ]
+    },
+    {
+     "id": "beads_row",
+     "subject": "beads_row",
+     "role": "拼豆三步",
+     "stroke_groups": [
+      "钉板格子",
+      "镊子与豆子",
+      "熨斗与热气"
+     ]
+    },
+    {
+     "id": "solder_row",
+     "subject": "solder_row",
+     "role": "焊接三步",
+     "stroke_groups": [
+      "焊盘与针筒",
+      "镊子与芯片",
+      "加热台与热气"
+     ]
+    }
+   ],
+   "outline_order": [
+    "monitor",
+    "footage_window",
+    "blob",
+    "beads_row",
+    "solder_row"
+   ],
+   "fill_order": [
+    "monitor",
+    "footage_window",
+    "blob",
+    "beads_row",
+    "solder_row"
+   ],
+   "spatial_order": "top_to_bottom_left_to_right",
+   "narrative_requirements": [
+    {
+     "id": "s02-solder-n1",
+     "narration_quote": "接下来开始玩拼豆",
+     "observable": "上行拼豆三步：空钉板、摆豆子、熨斗烫"
+    },
+    {
+     "id": "s02-solder-n2",
+     "narration_quote": "再用镊子把元件按图放上去",
+     "observable": "电脑屏幕上的布局图标出当前元件，箭头指向实拍"
+    },
+    {
+     "id": "s02-solder-n3",
+     "narration_quote": "最后放到加热台上一烤，焊锡化开就焊牢了。",
+     "observable": "下行焊接三步：点助焊剂、放芯片、加热台"
+    }
+   ]
   }
  ]
 }

@@ -26,9 +26,9 @@ CHUNKS = OUT / 'master-chunks'
 JOIN = {'same_page': 0.40, 'page_change': 0.60, 'end': 0.30}
 
 
-async def synth(text, mp3):
+async def synth(text, mp3, rate=None):
     words = []
-    com = edge_tts.Communicate(text, VOICE, rate=RATE, boundary='WordBoundary')
+    com = edge_tts.Communicate(text, VOICE, rate=rate or RATE, boundary='WordBoundary')
     with open(mp3, 'wb') as f:
         async for chunk in com.stream():
             if chunk['type'] == 'audio':
@@ -87,7 +87,7 @@ def main():
     cursor = 0.0
     for k, (page, beat) in enumerate(beats):
         mp3 = CHUNKS / f'{k:03d}.mp3'
-        words = asyncio.run(synth(beat['text'], mp3))
+        words = asyncio.run(synth(beat['text'], mp3, beat.get('rate')))
         if not words:
             raise SystemExit('no word boundaries for ' + beat['id'])
         samples, words = trim(decode(mp3), words)
@@ -95,7 +95,7 @@ def main():
         peak = float(np.max(np.abs(samples)))
         speech_seconds = len(samples) / SR
         chars = sum(1 for c in beat['text'] if '一' <= c <= '鿿') + sum(1 for c in beat['text'] if c.isascii() and c.isalnum())
-        record = {'text': beat['text'], 'units': [{'beat': beat['id'], 'text': beat['text']}], 'voice': VOICE, 'rate': RATE,
+        record = {'text': beat['text'], 'units': [{'beat': beat['id'], 'text': beat['text']}], 'voice': VOICE, 'rate': beat.get('rate') or RATE,
                   'backend': 'edge-tts ' + edge_tts.__version__, 'seconds': round(speech_seconds, 3), 'peak': round(peak, 3),
                   'chars_per_second': round(chars / speech_seconds, 2),
                   'attempts': [{'status': 'PASS', 'words': words, 'timestamps': 'edge-tts WordBoundary'}]}

@@ -120,6 +120,110 @@ def puppet():
                                       'strokes': sum(1 for op in d.ops if op[0] == 'stroke')})
 
 
+def solder():
+    """拼豆 page, v2: a window for the composited real footage with the blob pointing at it, and a 2 x 3 comparison
+    that shares the steps (prepare the base, place to the pattern, heat to set): row A perler beads, row B soldering.
+    One orange key item per cell (beads, flux dot, chip, hot plate top, the iron)."""
+    W, H = 1126, 1180
+    d = Doodle(W, H, seed=78, wobble=1.0, line=5.0)
+    # top band: a computer monitor showing the real E24-R7 placement map, the footage window, an arrow between them
+    mx0, my0, mx1, my1 = 20, 30, 560, 380
+    d.rect(mx0, my0, mx1, my1, r=18, width=5.5)
+    d.path([((mx0 + mx1) / 2, my1), ((mx0 + mx1) / 2, my1 + 34)], width=5)
+    d.path([((mx0 + mx1) / 2 - 90, my1 + 38), ((mx0 + mx1) / 2 + 90, my1 + 38)], width=5)
+    k = 4.66                                                    # px per mm, board laid horizontally (Gerber y -> right)
+    ox, oy = 60, 205 + 12 * k                                   # board centre line at y=205 inside the screen
+    P = lambda gx, gy: (ox + gy * k, oy - gx * k)               # Gerber (x across 0..24, y along 0..94.5)
+    outline = [(2, 0), (0, 9.5), (0, 94.5), (24, 94.5), (24, 9.5), (22, 0)]
+    d.polygon([P(x, y) for x, y in outline], width=4.6)
+    mod = (3.0, 75.7, 21.0, 101.2)
+    d.rect(*P(mod[2], mod[1]), *P(mod[0], mod[3]), r=4, width=4.2)
+    parts = [(2.26, 67.18, 3.5, 2.65), (6.99, 40.49, 3.02, 3.02), (13.49, 62.49, 3.02, 3.02), (17.5, 31.5, 3.0, 3.0),
+             (19.55, 62.4, 2.5, 3.2), (12.81, 9.21, 2.88, 1.59)]
+    for i, (x, y, w, h) in enumerate(parts):
+        (ax, ay), (bx_, by_) = P(x + w, y), P(x, y + h)
+        if i == 2:                                              # the part to place now
+            d.rect(ax - 4, ay - 4, bx_ + 4, by_ + 4, r=3, fill=ORANGE, width=4)
+            hot = ((ax + bx_) / 2, (ay + by_) / 2)
+        else:
+            d.rect(ax, ay, bx_, by_, r=2, width=3.4)
+    fx0, fy0, fx1, fy1 = 640, 10, 970, 450                     # footage window (composited after rendering)
+    d.rect(fx0, fy0, fx1, fy1, r=24, width=5.5)
+    arc = [(hot[0] + (fx0 - 20 - hot[0]) * t, hot[1] - 120 * math.sin(math.pi * t) + (230 - hot[1]) * t) for t in np.linspace(0.06, 1, 16)]
+    d.path(arc, width=4.6)
+    tip, back = np.array(arc[-1]), np.array(arc[-3])
+    u = (tip - back) / np.linalg.norm(tip - back); n = np.array([-u[1], u[0]])
+    d.path([tuple(tip - u * 26 + n * 15), tuple(tip), tuple(tip - u * 26 - n * 15)], width=4.6)
+    bx, by, r = 1046, 170, 58
+    d.blob(bx, by, r, look=(-8, 2), arms=[[(bx - r * .92, by + r * .05), (bx - r * 1.25, by + r * .4), (fx1 + 12, by + r * 1.0)],
+                                        [(bx + r * .88, by + r * .1), (bx + r * 1.2, by + r * .45), (bx + r * .78, by + r * .75)]])
+    cols, ya, yb = (200, 563, 926), 640, 930
+
+    def board(cx, cy, w=230, h=170, r=14, **k):
+        return d.rect(cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2, r=r, **k)
+
+    def tweezers(tx, ty):
+        d.path([(tx + 120, ty - 120), (tx + 4, ty - 6)], width=4.2)
+        d.path([(tx + 140, ty - 106), (tx + 20, ty - 2)], width=4.2)
+
+    def heat(cx, top, gap=50):
+        for k, hx in enumerate((cx - gap, cx, cx + gap)):
+            d.path([(hx + 8 * math.sin(t * 1.3 + k), top - t * 11) for t in np.linspace(0, 6, 12)], width=3.8)
+
+    # row A: perler beads -------------------------------------------------------------------------------------
+    c = cols[0]                                                # A1 empty pegboard
+    board(c, ya, w=200, h=170)
+    for gx in (-50, 0, 50):
+        d.path([(c + gx, ya - 70), (c + gx, ya + 70)], width=3.2)
+    for gy in (-35, 35):
+        d.path([(c - 85, ya + gy), (c + 85, ya + gy)], width=3.2)
+    c = cols[1]                                                # A2 tweezers placing beads
+    board(c, ya, w=200, h=170)
+    for bxx, byy in ((-50, 35), (0, 35), (50, 35)):
+        d.circle(c + bxx, ya + byy, 17, fill=ORANGE, width=4)
+    tweezers(c + 40, ya - 25)
+    c = cols[2]                                                # A3 an iron pressed on the pegboard, steam rising
+    board(c, ya + 48, w=210, h=90, r=10)
+    for bxx in (-60, -20, 20, 60):
+        d.circle(c + bxx, ya + 70, 11, width=3.4)
+    sole = [(c - 88, ya + 2), (c + 92, ya + 2), (c + 50, ya - 44), (c - 70, ya - 44), (c - 88, ya - 26)]
+    d.polygon(sole, fill=ORANGE, width=4.6)
+    d.path([(c - 52, ya - 44), (c - 44, ya - 84), (c + 22, ya - 84), (c + 34, ya - 44)], width=4.6)
+    heat(c + 75, ya - 52, gap=26)
+    # row B: soldering ----------------------------------------------------------------------------------------
+    c = cols[0]                                                # B1 flux on the pads
+    board(c, yb)
+    for px in (-60, 20):
+        d.rect(c + px, yb + 20, c + px + 44, yb + 44, r=4, width=4)
+    d.circle(c + 42, yb + 32, 11, fill=ORANGE, width=3.6)
+    ang = math.radians(55)
+    u, v = np.array([math.cos(ang), math.sin(ang)]), np.array([-math.sin(ang), math.cos(ang)])
+    tip = np.array([c + 40, yb + 18])
+    base = tip - u * 40
+    d.polygon([tuple(q) for q in (base - v * 15, base - u * 120 - v * 15, base - u * 120 + v * 15, base + v * 15)], width=4.4)
+    d.path([tuple(base), tuple(tip)], width=4)
+    c = cols[1]                                                # B2 tweezers placing the chip on its pads
+    board(c, yb)
+    for px in (-50, 22):
+        d.rect(c + px, yb + 30, c + px + 30, yb + 50, r=3, width=3.8)
+    d.rect(c - 44, yb + 4, c + 46, yb + 38, r=5, fill=ORANGE, width=4.4)
+    tweezers(c + 30, yb + 4)
+    c = cols[2]                                                # B3 the board on the hot plate
+    d.rect(c - 140, yb + 10, c + 140, yb + 70, r=10, fill=ORANGE, width=4.8)
+    d.rect(c - 105, yb - 14, c + 105, yb + 10, r=4, width=4.4)
+    d.rect(c - 30, yb - 34, c + 30, yb - 14, r=3, width=3.8)
+    heat(c, yb - 44)
+    line, colour = d.render()
+    save('s02-solder', line, colour, {'footage_window_px': [fx0, fy0, fx1, fy1], 'monitor_px': [mx0, my0, mx1, my1], 'columns': list(cols), 'rows_y': [ya, yb],
+                                      'strokes': sum(1 for op in d.ops if op[0] == 'stroke')})
+
+
 if __name__ == '__main__':
-    sketch_mini()
-    puppet()
+    import sys as _sys
+    which = _sys.argv[1:] or ['c1-mini', 'f05-puppet', 's02-solder']
+    if 'c1-mini' in which:
+        sketch_mini()
+    if 'f05-puppet' in which:
+        puppet()
+    if 's02-solder' in which:
+        solder()

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "source_sha256": "99cc3bfdd979e0b3162e67357b77da5063f31d5c987dae99ec1d1f2ef257cad6",
-  "script_sha256": "f987d738fb1690487a279cab5e03d6e5ea910146fe3c30ce1bde98b550b01a81",
+  "source_sha256": "72d02259b71c4d9b853235e17cb67acaa2d2150533489dbf77c8b9274221899b",
+  "script_sha256": "031e3c4112f7eb69e025d27562820a6ffb379c9449d82265c9fa5230f0190757",
   "method": "whole_master_character_timestamps",
   "matched_characters": 1.0,
   "beats": [
@@ -50,9 +50,9 @@
     },
     {
       "id": "p02b1",
-      "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板，接下来开始玩拼豆，就完成了这个产品的心脏。",
+      "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板。",
       "start": 9.779,
-      "end": 16.644,
+      "end": 13.981,
       "caption_cues": [
         {
           "text": "把我们需要的功能告诉它，",
@@ -61,18 +61,61 @@
         },
         {
           "text": "AI 工程师帮我直接画好了 ",
-          "start": 1.571,
+          "start": 1.604,
           "end": 3.321
         },
         {
-          "text": "PCB 电路板，接下来开始玩拼豆，",
+          "text": "PCB 电路板。",
           "start": 3.408,
-          "end": 5.506
+          "end": 4.202
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    },
+    {
+      "id": "p02b2",
+      "text": "接下来开始玩拼豆，就完成了这个产品的心脏。",
+      "start": 14.4,
+      "end": 17.168,
+      "caption_cues": [
+        {
+          "text": "接下来开始玩拼豆，",
+          "start": 0.0,
+          "end": 1.17
         },
         {
           "text": "就完成了这个产品的心脏。",
-          "start": 5.658,
-          "end": 6.865
+          "start": 1.366,
+          "end": 2.768
+        }
+      ],
+      "cue_method": "whole_master_timestamps"
+    },
+    {
+      "id": "p02b3",
+      "text": "就像拼豆：先在焊盘上点助焊剂，再用镊子把元件按图放上去，最后放到加热台上一烤，焊锡化开就焊牢了。",
+      "start": 17.668,
+      "end": 24.843,
+      "caption_cues": [
+        {
+          "text": "就像拼豆：先在焊盘上点助焊剂，",
+          "start": 0.0,
+          "end": 2.222
+        },
+        {
+          "text": "再用镊子把元件按图放上去，",
+          "start": 2.449,
+          "end": 4.239
+        },
+        {
+          "text": "最后放到加热台上一烤，",
+          "start": 4.495,
+          "end": 5.745
+        },
+        {
+          "text": "焊锡化开就焊牢了。",
+          "start": 5.972,
+          "end": 7.175
         }
       ],
       "cue_method": "whole_master_timestamps"
@@ -80,8 +123,8 @@
     {
       "id": "p03b1",
       "text": "AI 建模师按照概念图帮我生成了模型，我们就可以直接打印出来，进行组装，我们的产品身体就完成了。",
-      "start": 17.333,
-      "end": 24.111,
+      "start": 25.56,
+      "end": 32.338,
       "caption_cues": [
         {
           "text": "AI 建模师按照概念图",
@@ -114,8 +157,8 @@
     {
       "id": "p04b1",
       "text": "但是现在的产品是没有灵魂的木偶，AI 软件工程师根据我们的需求研发出软件。",
-      "start": 24.788,
-      "end": 30.206,
+      "start": 33.015,
+      "end": 38.433,
       "caption_cues": [
         {
           "text": "但是现在的产品是没有灵魂的木偶，",
@@ -125,11 +168,11 @@
         {
           "text": "AI 软件工程师根据我们的",
           "start": 2.473,
-          "end": 3.782
+          "end": 3.785
         },
         {
           "text": "需求研发出软件。",
-          "start": 3.782,
+          "start": 3.785,
           "end": 5.418
         }
       ],
