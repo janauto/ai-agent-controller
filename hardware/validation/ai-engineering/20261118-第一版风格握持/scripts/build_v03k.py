@@ -39,12 +39,18 @@ S_STEM = S_PL - GAP           # 按杆顶
 S_MF = S_STEM - SW['H_tot']   # 开关安装面 = 键座板正面
 PT = 1.2                      # 开关下面键座板厚
 S_PB = S_MF - PT
-S_POST = S_MF + STOP          # 止挡柱端面
+S_POST = S_MF + STOP          # 止挡框端面
 TAIL_TRIM, TAIL_RAW = 2.5, 3.6     # 板背以外：剪过脚 0.8+焊点半径+线半径 / 没剪 1.9+…（焊点 φ2.0、线 φ1.4 为假设）
 LEAD_R = 1.0                       # 引脚沾了焊锡按 φ2.0 包络（用户：「引脚可能会沾一些焊锡」）
 SLOT_W = 2 * LEAD_R + 0.4          # 键座开口槽 2.4（原 1.6），焊锡包络单边留 0.2
 SLOT_BACK = LEAD_R + 0.2           # 槽从引脚中心再往里开 1.2（原 0.45），沾锡的脚也能推到位
-POST_UW = (5.1, 2.9)               # 背键止挡柱外移（原 4.7），让开加宽的槽
+# 背键止挡：四根 1×1 细柱打印太脆（用户装配时反馈）→ 改成一圈止挡框，和翻边连成一个杯。
+# 框外 11.8×8.5、圆角 1.9：整圈落在翻边轮廓（12×10、圆角 2.5）以内——打印不悬空，也碰不到后壳翻边坑的圆角；
+#   w 向只到 ±4.25（键座板 ±4.2 以外本来就压不到）——S 键那边离扬声器前腔顶墙才有余量
+#   （第一稿圆角 1.0 四角伸出翻边、擦后壳坑角；第二稿 w ±4.6 离前腔顶墙只剩 0.04）；
+# 框内 8.9×5.9（让开沾锡引脚包络 ±4.25、键座背墙 −2.45、卡舌 +2.75，各留 ≥0.2）；壁厚 u 1.45、w 1.3、角上约 1.28
+FRAME_OUT = (5.9, 4.25, 1.9)       # 半宽 u、半宽 w、圆角
+FRAME_IN = (4.45, 2.95, 0.3)
 CAP_BACK = dict(hu=5.0, hw=4.0, r=1.5)     # 背键露出面 10×8（u 沿 X、w 沿 Y）
 BACK = dict(V=(0.0, 58.0), S=(0.0, 42.5))  # 背键中心（用户确认 V58；S 由 41 上移到 42.5 让开扬声器前腔顶墙 Y37.2）
 WIRE_D = 2.2                               # 两根 φ1.4 杜邦线一组的圆包络
@@ -309,9 +315,11 @@ back_parts = {}
 for nm, fr in back.items():
     cap_body = lprism(fr, 0, 0, CAP_BACK['hu'], CAP_BACK['hw'], CAP_BACK['r'], S_IN, 3.0).common(outer)
     flange = lprism(fr, 0, 0, CAP_BACK['hu'] + 1.0, CAP_BACK['hw'] + 1.0, CAP_BACK['r'] + 1.0, S_FL, S_IN)
+    if nm == 'S':    # S 翻边朝 −Y（扬声器前腔顶墙那侧）原来只离 0.05：这一侧翻边收 0.3（仍压住孔边 0.55）
+        flange = flange.cut(lbox(fr, -10, 10, -10, -(CAP_BACK['hw'] + 0.7), S_FL - 0.1, S_IN + 0.1))
     plunger = lprism(fr, 0, 0, 1.2, 1.2, 0.4, S_PL, S_FL + 0.01)
-    posts = [lbox(fr, su * POST_UW[0] - 0.5, su * POST_UW[0] + 0.5, sw_ * POST_UW[1] - 0.5, sw_ * POST_UW[1] + 0.5, S_POST, S_FL + 0.01) for su in (-1, 1) for sw_ in (-1, 1)]
-    cap = union([cap_body, flange, plunger] + posts)
+    stop_frame = lprism(fr, 0, 0, *FRAME_OUT, S_POST, S_FL + 0.01).cut(lprism(fr, 0, 0, *FRAME_IN, S_POST - 1.0, S_FL + 0.02))
+    cap = union([cap_body, flange, plunger, stop_frame])
     open_dir = +1 if nm == 'V' else -1          # V 的槽朝 +Y 开（线去 J7），S 朝 −Y 开（线去 J8）
     ears = [(-8.6, 0.0), (8.6, 0.0)]
     seat = seat_plate(fr, S_MF, open_dir, hw=4.2, ears=ears)
@@ -324,7 +332,7 @@ for nm, fr in back.items():
         bosses.append(lcyl(fr, cu, cw, 2.2, S_MF - 0.0, -0.5).common(outer).cut(lcyl(fr, cu, cw, 0.8, S_MF - 1, -1.2)))
     screws = [lcyl(fr, cu, cw, 0.95, S_MF - PT - 0.1 + 0.0, S_MF - PT + 5.0 - 0.1).fuse(lcyl(fr, cu, cw, 1.9, S_MF - PT - 1.4, S_MF - PT)) for cu, cw in ears]
     back_parts[nm] = dict(cap=cap, seat=seat, sw=sw_, tail=tail, tail_t=tail_t, hole=hole, recess=recess, bosses=bosses, screws=screws, fr=fr)
-    add('KEY_' + nm + '_BACK', cap, f'{nm} 背键键帽（翻边 + 压柱 + 止挡柱 ×4）', 'keys', '#c0c5bb', True, '键面随后壳外表面；叠层同 E1-A MD R1', explode=list(fr.n * 10))
+    add('KEY_' + nm + '_BACK', cap, f'{nm} 背键键帽（翻边 + 压柱 + 止挡框）', 'keys', '#c0c5bb', True, '键面随后壳外表面；叠层同 E1-A MD R1', explode=list(fr.n * 10))
     add('SEAT_' + nm, seat, f'{nm} 背键键座板（侧推式，M2×5 ×2）', 'keys', '#d9c9a8', True, '开关下面 1.2 厚；槽朝' + ('+Y' if open_dir > 0 else '−Y') + '开', explode=list(-fr.n * 8))
     add('SW_' + nm + '_SKHLAJA010', sw_, f'SW {nm} SKHLAJA010（已焊线）', 'switch', '#2f333a', False, '', 'ALPS SKHLAJA010')
     if nm == 'V':          # V 背后空间只够剪过脚的开关：装配里按剪过脚建模，没剪脚的另核

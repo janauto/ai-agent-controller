@@ -3,8 +3,8 @@
 打印,后壳（背键孔、键座柱、主板支架一体）,1,PLA,out/md/BT1.6/print/REAR_SHELL.stl,键孔周围壁局部 1.8
 打印,L 键帽与偏置传力件,1,PLA,out/md/BT1.6/print/KEY_LEFT_LINK.stl,同第一版
 打印,R 键帽与偏置传力件,1,PLA,out/md/BT1.6/print/KEY_RIGHT_LINK.stl,同第一版
-打印,V 背键键帽,1,PLA,out/md/BT1.6/print/KEY_V_BACK.stl,键面贴床、止挡柱朝上；多打一个备修
-打印,S 背键键帽,1,PLA,out/md/BT1.6/print/KEY_S_BACK.stl,同上
+打印,V 背键键帽,1,PLA,out/md/BT1.6/print/KEY_V_BACK.stl,键面贴床、止挡框朝上（整圈壁，不用支撑）；多打一个备修；11-19 版改了，要重打
+打印,S 背键键帽,1,PLA,out/md/BT1.6/print/KEY_S_BACK.stl,同上（翻边朝 −Y 收 0.3）
 打印,V 键座板（侧推式）,1,PLA,out/md/BT1.6/print/SEAT_V.stl,板背贴床；多打一个备修
 打印,S 键座板（侧推式）,1,PLA,out/md/BT1.6/print/SEAT_S.stl,同上
 打印,电池托架,1,PLA,out/md/BT1.6/print/BAT_TRAY.stl,同第一版
