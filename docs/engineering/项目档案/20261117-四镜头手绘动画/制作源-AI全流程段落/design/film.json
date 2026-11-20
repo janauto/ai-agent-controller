@@ -136,7 +136,7 @@
  "pictures": {
   "b01-id01": {
    "area": "below",
-   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
+   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧用户 IP（黑圆身大眼睛）看着它。",
    "subjects": [
     {
      "object": "evolve_arrow",
@@ -156,9 +156,8 @@
     {
      "object": "blob",
      "cues": [
-      "纯黑圆豆小人",
-      "白点眼",
-      "火柴四肢"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
@@ -205,60 +204,18 @@
      ]
     },
     {
-     "id": "blob_body",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "小豆人身体",
+     "box": [
+      0.7336,
+      0.4684,
+      0.9361,
+      0.7684
+     ],
+     "role": "用户 IP（黑圆身大眼睛）",
      "groups": [
       "圆身",
-      "眼睛和嘴"
-     ],
-     "box": [
-      0.7425,
-      0.4618,
-      0.9183,
-      0.7224
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "groups": [
-      "左臂"
-     ],
-     "box": [
-      0.6616,
-      0.4605,
-      0.7549,
-      0.5947
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "groups": [
-      "右臂"
-     ],
-     "box": [
-      0.8988,
-      0.5947,
-      0.952,
-      0.7
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "groups": [
-      "双腿"
-     ],
-     "box": [
-      0,
-      0,
-      1,
-      1
+      "眼睛与瞳孔"
      ]
     }
    ],
@@ -271,7 +228,7 @@
   },
   "a1-board": {
    "area": "board",
-   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧小豆人比两根手指。",
+   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧用户 IP（黑圆身大眼睛）比两根手指。",
    "subjects": [
     {
      "object": "board",
@@ -291,8 +248,8 @@
     {
      "object": "blob",
      "cues": [
-      "纯黑圆豆小人",
-      "两根手指"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
@@ -330,34 +287,18 @@
      "role": "长度尺寸"
     },
     {
-     "id": "blob_arm_r",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "右臂",
-     "groups": [
-      "右臂"
-     ],
      "box": [
-      0.8259,
-      0.2969,
-      0.9281,
-      0.5234
-     ]
-    },
-    {
-     "id": "blob_body",
-     "subject": "blob",
-     "role": "小豆人身体",
+      0.6501,
+      0.4391,
+      0.8792,
+      0.6406
+     ],
+     "role": "用户 IP（黑圆身大眼睛）",
      "groups": [
       "圆身",
-      "眼睛和嘴",
-      "左臂",
-      "双腿"
-     ],
-     "box": [
-      0,
-      0,
-      1,
-      1
+      "眼睛与瞳孔"
      ]
     }
    ],
@@ -484,7 +425,7 @@
   },
   "f05-puppet": {
    "area": "puppet",
-   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：小豆人站在电脑旁指着屏幕。",
+   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：用户 IP（黑圆身大眼睛）站在电脑旁指着屏幕。",
    "subjects": [
     {
      "object": "puppet",
@@ -501,7 +442,8 @@
     {
      "object": "blob",
      "cues": [
-      "纯黑圆豆小人"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
@@ -533,71 +475,21 @@
       0.44,
       0.865,
       0.8
-     ],
-     "exclude_boxes": [
-      [
-       0.8099,
-       0.59,
-       0.8792,
-       0.724
-      ]
      ]
     },
     {
-     "id": "blob_body",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "小豆人身体",
+     "box": [
+      0.866,
+      0.7,
+      1.0,
+      0.9
+     ],
+     "role": "用户 IP（黑圆身大眼睛）",
      "groups": [
       "圆身",
-      "眼睛和嘴"
-     ],
-     "box": [
-      0.8615,
-      0.69,
-      0.9858,
-      0.83
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "groups": [
-      "左臂"
-     ],
-     "box": [
-      0.8099,
-      0.59,
-      0.8792,
-      0.75
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "groups": [
-      "右臂"
-     ],
-     "box": [
-      0.9725,
-      0.76,
-      1.0,
-      0.815
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "groups": [
-      "双腿"
-     ],
-     "box": [
-      0,
-      0,
-      1,
-      1
+      "眼睛与瞳孔"
      ]
     }
    ],
@@ -608,13 +500,13 @@
     ],
     [
      "AI 软件工程师根据我们的需求研发出软件",
-     "小豆人指着电脑"
+     "用户 IP指着电脑"
     ]
    ]
   },
   "s02-solder": {
    "area": "solder",
-   "composition": "上方左边电脑显示器，屏幕里是 E24-R7 电路板元件布局图（真实位置），当前要放的一颗橙色；箭头从它指向右边『实拍』窗框（成片后合成实拍录屏）；右上小豆人指着实拍。下方两行三列对照：上行拼豆（空钉板、镊子摆豆子、熨斗烫钉板），下行焊接（点助焊剂、镊子放芯片、加热台）。",
+   "composition": "上方左边电脑显示器，屏幕里是 E24-R7 电路板元件布局图（真实位置），当前要放的一颗橙色；箭头从它指向右边『实拍』窗框（成片后合成实拍录屏）；右上用户 IP（黑圆身大眼睛）指着实拍。下方两行三列对照：上行拼豆（空钉板、镊子摆豆子、熨斗烫钉板），下行焊接（点助焊剂、镊子放芯片、加热台）。",
    "subjects": [
     {
      "object": "monitor",
@@ -634,7 +526,8 @@
     {
      "object": "blob",
      "cues": [
-      "纯黑圆豆小人"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     },
     {
@@ -688,60 +581,18 @@
      ]
     },
     {
-     "id": "blob_body",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "小豆人身体",
+     "box": [
+      0.8703,
+      0.0932,
+      0.9982,
+      0.2119
+     ],
+     "role": "用户 IP（黑圆身大眼睛）",
      "groups": [
       "圆身",
-      "眼睛和嘴"
-     ],
-     "box": [
-      0.8739,
-      0.0915,
-      0.984,
-      0.1966
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "groups": [
-      "左臂"
-     ],
-     "box": [
-      0.8659,
-      0.1356,
-      0.8845,
-      0.2034
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "groups": [
-      "右臂"
-     ],
-     "box": [
-      0.968,
-      0.1398,
-      0.9982,
-      0.1864
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "groups": [
-      "双腿"
-     ],
-     "box": [
-      0.8881,
-      0.1864,
-      0.9698,
-      0.239
+      "眼睛与瞳孔"
      ]
     },
     {
@@ -888,7 +739,7 @@
     "speed": 3.0
    },
    "colouring": "parts",
-   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上小豆人指着大窗口。",
+   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上用户 IP（黑圆身大眼睛）指着大窗口。",
    "subjects": [
     {
      "object": "windows",
@@ -900,11 +751,27 @@
     {
      "object": "blob",
      "cues": [
-      "纯黑圆豆小人"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
    "parts": [
+    {
+     "id": "ip_body",
+     "subject": "blob",
+     "box": [
+      0.7682,
+      0.1509,
+      0.9298,
+      0.2883
+     ],
+     "role": "用户 IP（黑圆身大眼睛）",
+     "groups": [
+      "圆身",
+      "眼睛与瞳孔"
+     ]
+    },
     {
      "id": "win_a",
      "subject": "windows",
@@ -956,67 +823,10 @@
     {
      "id": "arrows",
      "subject": "windows",
-     "role": "流程箭头",
+     "role": "流程箭头（兼接住其余线条）",
      "groups": [
       "建模到打印",
       "打印到组装"
-     ],
-     "box": [
-      0.1972,
-      0.4423,
-      0.5773,
-      0.7577
-     ]
-    },
-    {
-     "id": "blob_body",
-     "subject": "blob",
-     "role": "小豆人身体",
-     "groups": [
-      "圆身",
-      "眼睛和嘴"
-     ],
-     "box": [
-      0.7753,
-      0.1532,
-      0.9121,
-      0.2694
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "groups": [
-      "左臂"
-     ],
-     "box": [
-      0.7069,
-      0.1389,
-      0.7815,
-      0.2053
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "groups": [
-      "右臂"
-     ],
-     "box": [
-      0.9121,
-      0.2128,
-      0.929,
-      0.2566
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "groups": [
-      "双腿"
      ],
      "box": [
       0,
@@ -1051,23 +861,23 @@
      "motion": [
       {
        "type": "part_tilt",
-       "part": "blob_arm_l",
-       "at": 10.46,
+       "part": "ip_body",
+       "at": 10.4,
        "seconds": 0.8,
        "strength": 4.0
       },
       {
-       "type": "part_wave",
-       "part": "blob_arm_r",
-       "at": 11.36,
-       "seconds": 1.0,
-       "strength": 3.6
+       "type": "part_bob",
+       "part": "ip_body",
+       "at": 11.3,
+       "seconds": 0.6,
+       "strength": 2.6
       },
       {
        "type": "part_nod",
-       "part": "blob_body",
-       "at": 11.86,
-       "seconds": 0.7,
+       "part": "ip_body",
+       "at": 11.95,
+       "seconds": 0.6,
        "strength": 2.6
       }
      ]
@@ -1150,16 +960,9 @@
     "pen": false,
     "motion": [
      {
-      "type": "part_wave",
-      "part": "blob_arm_r",
-      "at": 3.55,
-      "seconds": 0.7,
-      "strength": 3.6
-     },
-     {
       "type": "part_bob",
-      "part": "blob_body",
-      "at": 3.6,
+      "part": "ip_body",
+      "at": 3.55,
       "seconds": 0.6,
       "strength": 2.6
      }
@@ -1308,28 +1111,28 @@
     "motion": [
      {
       "type": "part_tilt",
-      "part": "blob_arm_l",
+      "part": "ip_body",
       "at": 7.3,
       "seconds": 0.8,
       "strength": 4.0
      },
      {
       "type": "part_nod",
-      "part": "blob_body",
+      "part": "ip_body",
       "at": 8.2,
       "seconds": 0.7,
       "strength": 2.6
      },
      {
       "type": "part_wave",
-      "part": "blob_arm_r",
+      "part": "ip_body",
       "at": 9.1,
       "seconds": 0.9,
-      "strength": 3.6
+      "strength": 2.4
      },
      {
       "type": "part_bob",
-      "part": "blob_body",
+      "part": "ip_body",
       "at": 10.1,
       "seconds": 0.7,
       "strength": 2.6
@@ -1462,28 +1265,28 @@
     "motion": [
      {
       "type": "part_tilt",
-      "part": "blob_arm_l",
+      "part": "ip_body",
       "at": 1.2,
       "seconds": 0.8,
       "strength": 4.0
      },
      {
       "type": "part_bob",
-      "part": "blob_body",
+      "part": "ip_body",
       "at": 3.4,
       "seconds": 0.7,
       "strength": 2.6
      },
      {
       "type": "part_wave",
-      "part": "blob_arm_r",
+      "part": "ip_body",
       "at": 4.8,
       "seconds": 0.9,
-      "strength": 3.6
+      "strength": 2.4
      },
      {
       "type": "part_nod",
-      "part": "blob_body",
+      "part": "ip_body",
       "at": 6.6,
       "seconds": 0.7,
       "strength": 2.6
@@ -1550,28 +1353,28 @@
     "motion": [
      {
       "type": "part_tilt",
-      "part": "blob_arm_l",
+      "part": "ip_body",
       "at": 2.8,
       "seconds": 0.8,
       "strength": 4.0
      },
      {
       "type": "part_bob",
-      "part": "blob_body",
+      "part": "ip_body",
       "at": 5.7,
       "seconds": 0.7,
       "strength": 2.6
      },
      {
       "type": "part_wave",
-      "part": "blob_arm_r",
+      "part": "ip_body",
       "at": 7.3,
       "seconds": 0.9,
-      "strength": 3.6
+      "strength": 2.4
      },
      {
       "type": "part_bob",
-      "part": "blob_body",
+      "part": "ip_body",
       "at": 8.4,
       "seconds": 0.6,
       "strength": 2.6

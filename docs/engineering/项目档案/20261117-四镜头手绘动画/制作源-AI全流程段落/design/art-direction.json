@@ -8,10 +8,10 @@
       "brief_file": "briefs/b01-id01.md",
       "prompt_file": "prompts/b01-id01.txt",
       "status": "pass",
-      "evidence": "已看 Codex 线稿与合成后的源图：外形与 ID-01 左视图一致（斜顶两键、食指扳机、收腰握柄、掌心握垫、头部灯带），无手、无文字、无背景；按 ID-01 配色把两键、扳机、握垫填深灰 #4A4F57，灯带为唯一橙色；第一稿扳机橙色+黑握垫易被看成企鹅嘴，已改。左上弧形箭头表示由草图演变，右侧小豆人为同一套程序笔画。22 笔、最短 3.15 s。line_first 配准 status=pass。",
-      "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
-      "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
-      "sha256": "106de51e4557dca8e5c60090bdb573b2f6a16bc46ef8a318ba3d2741eae22415"
+      "evidence": "已看源图（IP 版）：ID-01 线稿与配色不变（Codex 线稿 + 区域上色），右侧换成用户 IP，眼睛看向产品；左上演变箭头不变。19 笔、最短 3.13 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
+      "brief_sha256": "cd496fb92b36edb4c49972d0e4e19109cf16caca6d71437cd00efa2cde36d746",
+      "prompt_sha256": "151012433337f8d6184f80179dba453da05d448c2d528c0b18ad36c1f7311d79",
+      "sha256": "50fd899df5b30e514594e78d43eacfce0e967f9a90f60e3c88beacda61a44766"
     },
     {
       "source": "../inputs/art/a1-board.png",
@@ -19,10 +19,10 @@
       "brief_file": "briefs/a1-board.md",
       "prompt_file": "prompts/a1-board.txt",
       "status": "pass",
-      "evidence": "已看源图：板框与 E24-R7 Gerber 一致（底宽 20 mm、上部 24 mm、长 94.5 mm），三个安装孔位置正确，橙色 ESP32-S3 模组越出板顶 6.7 mm，六颗器件外框；24 mm 横向尺寸线与 94.5 mm 竖向尺寸线；小豆人比两根手指的手已改成闭合手套形，不会被误读。26 笔、最短 3.14 s。line_first 配准 status=pass。",
-      "brief_sha256": "00e3e0b5f80a9ae9939fb2d006c85cba231cb2d7e6ca9ec82a392f8c7356f5a0",
-      "prompt_sha256": "8a03431a79ffc07a24e5643b87cac044b7e00a5c10eec583798900029bddef99",
-      "sha256": "f366bc2613bacbeaf77b43f27051aef45a02308c4dfd9106e87d7bda58629250"
+      "evidence": "已看源图（IP 版）：E24-R7 板框、模组、器件与尺寸线不变；比两根手指的小豆人与 V 手套换成用户 IP，眼睛看向电路板。21 笔、最短 2.96 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
+      "brief_sha256": "7b8e024be3c20619234207c4b81229e64b6f984ae5e3c3e394f246ead52bf1e4",
+      "prompt_sha256": "1f186ebfdb4a393bdffca3d089575807bf98aab9715e0c37eab546e46942750d",
+      "sha256": "cc3e794830275fa2b5f3972db10b83acb0ebe855cffa130ad08ee58f516e43a4"
     },
     {
       "source": "../inputs/art/d4-v03.png",
@@ -42,8 +42,8 @@
       "prompt_file": "prompts/b01-id01.txt",
       "status": "pass",
       "evidence": "Codex（codex_image.py，thread 01a1e860…，101.6 s，一次成功）按简报 b01-id01 与提示词出图，参考图 1 为 ID-01 左视图裁图。已看原图：纯黑线白底、全部闭合、无文字无纹理，外形比例与参考一致。",
-      "brief_sha256": "bf36724add21390678ecf33e891152c2def8afa350c867df7e7ea5dca6787ba5",
-      "prompt_sha256": "68ff9074b5af15cf0d4a90411a9a332d6ee536af2d7835a1686d036e3ba6c207",
+      "brief_sha256": "cd496fb92b36edb4c49972d0e4e19109cf16caca6d71437cd00efa2cde36d746",
+      "prompt_sha256": "151012433337f8d6184f80179dba453da05d448c2d528c0b18ad36c1f7311d79",
       "sha256": "f3feb5ca0599838f4749a22584232f6ca570d5d39de5a1e13d9978e23750b0fe"
     },
     {
@@ -63,10 +63,10 @@
       "brief_file": "briefs/f05-puppet.md",
       "prompt_file": "prompts/f05-puppet.txt",
       "status": "pass",
-      "evidence": "已看源图（第三版）：左侧第一版外壳侧影微斜，中间屏幕空白的笔记本，右侧小豆人站在电脑旁、左手指向屏幕外沿（不碰边框，便于手臂单独动），右手叉腰。提线、提线手、心、眼睛、代码、光标、波纹、声波由 design/anim/software.js 动画画出。11 笔。line_first status=pass。",
-      "brief_sha256": "5318265d5d8dc52ba6481f1333d82d3d4db41589b897ed753987c81ace445079",
-      "prompt_sha256": "d3f38cfffe1fa78bd8ac26bc96ed2f654808a8bea3ab5999e5a43f5b2ff8cc45",
-      "sha256": "b901e5c94388f7abb466688c2548a59fd301742d60b5697d44685c330de74586"
+      "evidence": "已看源图（IP 版）：外壳侧影与空屏笔记本不变；右下换成用户 IP，眼睛向左上看屏幕，位置右移避开电脑底座。10 笔、最短 1.75 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
+      "brief_sha256": "f674b22a7d84031f25895bcf843836924eb31ee881eb6adad19a2b4304bc5f56",
+      "prompt_sha256": "2a56959ccf35b5dfefae81f8d9086b42f057be845f185a25002fe08fe7439fc9",
+      "sha256": "7898de1c6ff3067e49a1740200e21a24ac71e01aa2ba0b8c7733bbba54a82d8d"
     },
     {
       "source": "../inputs/cover.png",
@@ -74,10 +74,10 @@
       "brief_file": "briefs/cover.md",
       "prompt_file": "prompts/cover.txt",
       "status": "pass",
-      "brief_sha256": "780830e79245a82d9acfbccc13d55a07b6723e16605d7a41f02deccfe429a81f",
-      "prompt_sha256": "71bf169ee77358628880afe7c59bd1d7f07269c899a289f256cf7215438842f1",
-      "sha256": "b3a788ae549411540b06edbe2188c5d0dce0adc2d4214064db3d54ea1e243bfc",
-      "evidence": "已看成图：米白纸上两行手写标题『让 AI / 全流程参与研发』，第二行强调色；下方为已审核的第一版外观 ID-01、演变箭头与小豆人；标题与首句同义，不压主体。"
+      "brief_sha256": "b8e2a8d2cecedc42dbcdb3343a2cd00ce92acd87b7a3659ba97b4bf385371ab3",
+      "prompt_sha256": "d7e72b2c657e053e13d0215267c63ce610f182b7af71a4983e75eb2746749041",
+      "sha256": "0c364aecd976f1b3e27669ee6cbf1b56d4780718d7db553e3fe0a6af64178051",
+      "evidence": "已看成图（IP 版）：米白纸上两行手写标题『让 AI / 全流程参与研发』，第二行强调色；下方为 ID-01、演变箭头与用户 IP（黑圆身大眼睛），标题与首句同义，不压主体。"
     },
     {
       "source": "../inputs/art/s02-solder.png",
@@ -85,10 +85,10 @@
       "brief_file": "briefs/s02-solder.md",
       "prompt_file": "prompts/s02-solder.txt",
       "status": "pass",
-      "evidence": "已看源图（第三版）：左上电脑显示器（带支架），屏幕里横放的 E24-R7 板框与模组、6 颗器件（真实位置，4.66 px/mm），当前一颗为橙色，手绘箭头从它指向右边空白实拍窗框；右上小豆人指着实拍窗、另一手叉腰（首稿太小眼睛糊成一只、手出画，已放大改姿势）。下方拼豆/焊接两行三列对照同第二版。图内无字。62 笔。line_first status=pass。",
-      "brief_sha256": "6b892bef06ea5097b4a12ab6e44540fe49d9e6c2806fca1ee257d8d8ea8fcc66",
-      "prompt_sha256": "fbbb714f38a3f7c71ba7b8180937f954e29f77113218b36b637979083bcd3a6c",
-      "sha256": "b9f51bd8d1216faa1889c6e2762b1654c597c4bec1621b80f3fc8939a75abb85"
+      "evidence": "已看源图（IP 版）：电脑布局图、实拍窗框、拼豆/焊接两行三列不变；右上换成用户 IP，眼睛看向实拍窗。61 笔、最短 6.91 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
+      "brief_sha256": "9b93c6ae05f1a7e55502ca5794f1b3e085bee1c6717cfe0eea2e6d01b2b73813",
+      "prompt_sha256": "a5b5b0ad22691116753723d9e77878e66ca967f5f3a22adb1523f2f9f08fa3bd",
+      "sha256": "6616b29698b19fed6b4fb41d1c5ddb10726a97cf21f152d42e3860cc3f936adc"
     },
     {
       "source": "../inputs/art/c1-sketch.png",
@@ -139,10 +139,10 @@
       "brief_file": "briefs/w03-make.md",
       "prompt_file": "prompts/w03-make.txt",
       "status": "pass",
-      "evidence": "已看源图（修订 2，缩到字幕线以上 1126×1325）：上方 FreeCAD 建模大窗口（内框 740×479，对应录屏 1440×932）、下方打印与组装两个 3:4 竖窗口（内框 430×573），手绘窗框带 64 px 标题栏和三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上小豆人指着大窗口，身体/双臂/双腿分部位。图内无字，窗名由动效层随旁白出现，真实画面在成片后由 FFmpeg 合成进内框。30 笔，最短 4.53 s。line_first status=pass。",
-      "brief_sha256": "cb005fe7d4a3d3e15e2c1c817cc315b303d170e1f61ad264c64b1ebcb9c5b7a4",
-      "prompt_sha256": "0761442b4e87e91d975e8474b229da88753756a5c056d3dfede60623890020ed",
-      "sha256": "92baa0e0e442fe812fe2fa27c16cd25a94bbc83054a60432c85242a3b89768be"
+      "evidence": "已看源图（IP 版）：三个窗口与箭头不变；右上换成用户 IP，眼睛看向建模窗口。35 笔、最短 4.17 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
+      "brief_sha256": "d90dbf29d2c75b2761b30cf586c7a0927eb0086301bbd67f6ea28111a63d0dbd",
+      "prompt_sha256": "1d0000ea7080ae4f801e5cf61aad71faadee4ad1a393ecef6b92ae2609cc5e68",
+      "sha256": "0d946d65e06e04e1eddabf47277988fb96a8381e6072d86a1f9ca5f4d950c719"
     },
     {
       "source": "../inputs/art/w04-web.png",

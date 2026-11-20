@@ -1,1 +1,2 @@
 No image model. cover.py composes inputs/art/b01-id01.png (already reviewed) on paper #F2EFE8, width 980, top 700, with two handwriting text layers.
+Revision (2026-11-20): the base b01-id01 now carries the user's IP instead of the blob; title layers unchanged.

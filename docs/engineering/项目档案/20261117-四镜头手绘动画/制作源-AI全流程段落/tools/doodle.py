@@ -126,6 +126,26 @@ class Doodle:
             for leg in legs:
                 self.path(leg, width=self.line * 0.95)
 
+    def ip(self, cx, cy, r, look=(-1.0, 0.0)):
+        """The user's IP (Figma 『ip汇报』 node 792:1710, 2026-11-20): a solid black round body and two big white eyes
+        with black pupils turned to where it looks; the eye on the look side is a little flatter (as in the Figma
+        hero), no mouth, no limbs. look: direction (any length) the pupils and eyes turn to."""
+        lx, ly = look
+        n = math.hypot(lx, ly) or 1.0
+        lx, ly = lx / n, ly / n
+        self.circle(cx, cy, r, fill=BLACK, width=self.line)
+        sx_, sy_ = lx * r * 0.10, ly * r * 0.07                 # the eyes slide a little toward the look
+        flat = -1 if lx < 0 else 1                              # the flatter eye sits on the look side
+        for side in (-1, 1):                                    # sizes read off the Figma hero (eye ~0.38 r, flat 0.42 x 0.26 r)
+            rx, ry, k = (0.42, 0.26, 0.76) if side == flat else (0.38, 0.38, 0.52)
+            ex, ey = cx + side * 0.42 * r + sx_, cy - 0.12 * r + sy_
+            pts = [(ex + rx * r * math.cos(t), ey + ry * r * math.sin(t)) for t in np.linspace(0, 2 * math.pi, 32, endpoint=False)]
+            self.polygon(pts, fill=WHITE, width=max(2.5, self.line * 0.5))
+            pr = min(rx, ry) * r * k
+            m = 0.68 if side == flat else 0.80                 # leave a thin white rim beyond the pupil, as in Figma
+            px, py = ex + lx * (rx * r - pr) * m, ey + ly * (ry * r - pr) * m
+            self.circle(px, py, pr, fill=BLACK, width=max(2.0, self.line * 0.4), n=18)
+
     def v_hand(self, hand, angle=0.0, size=1.0):
         """A closed white mitten with two fingers up (the V / "two fingers wide" gesture)."""
         pts = [(-15, 12), (-18, 0), (-13, -8), (-20, -50), (-15, -57), (-8, -54), (-3, -12), (3, -12), (9, -55),

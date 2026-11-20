@@ -3,7 +3,7 @@
   {
    "id": "b01-id01",
    "source": "inputs/art/b01-id01.png",
-   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧小豆人看着它。",
+   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧用户 IP（黑圆身大眼睛）看着它。",
    "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
    "outline_strategy": "line_first",
    "subjects": [
@@ -28,9 +28,8 @@
      "id": "blob",
      "kind": "object",
      "identity_cues": [
-      "纯黑圆豆小人",
-      "白点眼",
-      "火柴四肢"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
@@ -57,54 +56,24 @@
      ]
     },
     {
-     "id": "blob_body",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "小豆人身体",
+     "role": "用户 IP（黑圆身大眼睛）",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴"
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "stroke_groups": [
-      "左臂"
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "stroke_groups": [
-      "右臂"
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "stroke_groups": [
-      "双腿"
+      "眼睛与瞳孔"
      ]
     }
    ],
    "outline_order": [
     "evolve_arrow",
     "id01_controller",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs"
+    "ip_body"
    ],
    "fill_order": [
     "evolve_arrow",
     "id01_controller",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs"
+    "ip_body"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [
@@ -118,7 +87,7 @@
   {
    "id": "a1-board",
    "source": "inputs/art/a1-board.png",
-   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧小豆人比两根手指。",
+   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧用户 IP（黑圆身大眼睛）比两根手指。",
    "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
    "outline_strategy": "line_first",
    "subjects": [
@@ -143,8 +112,8 @@
      "id": "blob",
      "kind": "object",
      "identity_cues": [
-      "纯黑圆豆小人",
-      "两根手指"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
@@ -170,36 +139,24 @@
      ]
     },
     {
-     "id": "blob_arm_r",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "右臂",
-     "stroke_groups": [
-      "右臂"
-     ]
-    },
-    {
-     "id": "blob_body",
-     "subject": "blob",
-     "role": "小豆人身体",
+     "role": "用户 IP（黑圆身大眼睛）",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴",
-      "左臂",
-      "双腿"
+      "眼睛与瞳孔"
      ]
     }
    ],
    "outline_order": [
     "board",
     "height_dim",
-    "blob_arm_r",
-    "blob_body"
+    "ip_body"
    ],
    "fill_order": [
     "board",
     "height_dim",
-    "blob_arm_r",
-    "blob_body"
+    "ip_body"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [
@@ -310,7 +267,7 @@
   {
    "id": "f05-puppet",
    "source": "inputs/art/f05-puppet.png",
-   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：小豆人站在电脑旁指着屏幕。",
+   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：用户 IP（黑圆身大眼睛）站在电脑旁指着屏幕。",
    "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
    "outline_strategy": "line_first",
    "subjects": [
@@ -332,7 +289,8 @@
      "id": "blob",
      "kind": "object",
      "identity_cues": [
-      "纯黑圆豆小人"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
@@ -355,54 +313,24 @@
      ]
     },
     {
-     "id": "blob_body",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "小豆人身体",
+     "role": "用户 IP（黑圆身大眼睛）",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴"
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "stroke_groups": [
-      "左臂"
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "stroke_groups": [
-      "右臂"
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "stroke_groups": [
-      "双腿"
+      "眼睛与瞳孔"
      ]
     }
    ],
    "outline_order": [
     "puppet",
     "laptop",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs"
+    "ip_body"
    ],
    "fill_order": [
     "puppet",
     "laptop",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs"
+    "ip_body"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [
@@ -414,14 +342,14 @@
     {
      "id": "f05-puppet-n2",
      "narration_quote": "AI 软件工程师根据我们的需求研发出软件",
-     "observable": "小豆人指着电脑"
+     "observable": "用户 IP指着电脑"
     }
    ]
   },
   {
    "id": "s02-solder",
    "source": "inputs/art/s02-solder.png",
-   "composition": "上方左边电脑显示器，屏幕里是 E24-R7 电路板元件布局图（真实位置），当前要放的一颗橙色；箭头从它指向右边『实拍』窗框（成片后合成实拍录屏）；右上小豆人指着实拍。下方两行三列对照：上行拼豆（空钉板、镊子摆豆子、熨斗烫钉板），下行焊接（点助焊剂、镊子放芯片、加热台）。",
+   "composition": "上方左边电脑显示器，屏幕里是 E24-R7 电路板元件布局图（真实位置），当前要放的一颗橙色；箭头从它指向右边『实拍』窗框（成片后合成实拍录屏）；右上用户 IP（黑圆身大眼睛）指着实拍。下方两行三列对照：上行拼豆（空钉板、镊子摆豆子、熨斗烫钉板），下行焊接（点助焊剂、镊子放芯片、加热台）。",
    "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
    "outline_strategy": "line_first",
    "subjects": [
@@ -446,7 +374,8 @@
      "id": "blob",
      "kind": "object",
      "identity_cues": [
-      "纯黑圆豆小人"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     },
     {
@@ -490,36 +419,12 @@
      ]
     },
     {
-     "id": "blob_body",
+     "id": "ip_body",
      "subject": "blob",
-     "role": "小豆人身体",
+     "role": "用户 IP（黑圆身大眼睛）",
      "stroke_groups": [
       "圆身",
-      "眼睛和嘴"
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "stroke_groups": [
-      "左臂"
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "stroke_groups": [
-      "右臂"
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "stroke_groups": [
-      "双腿"
+      "眼睛与瞳孔"
      ]
     },
     {
@@ -546,20 +451,14 @@
    "outline_order": [
     "monitor",
     "footage_window",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs",
+    "ip_body",
     "beads_row",
     "solder_row"
    ],
    "fill_order": [
     "monitor",
     "footage_window",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs",
+    "ip_body",
     "beads_row",
     "solder_row"
    ],
@@ -677,7 +576,7 @@
   {
    "id": "w03-make",
    "source": "inputs/art/w03-make.png",
-   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上小豆人指着大窗口。",
+   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上用户 IP（黑圆身大眼睛）指着大窗口。",
    "drawability_reason": "线稿先行：线以线稿为准（line_first.py 配准，outline_mask），部位交界闭合、平涂加一档硬边阴影；按模块由简到繁描线，再上色；按口播窗口实测 minimum_seconds 核对。",
    "outline_strategy": "line_first",
    "subjects": [
@@ -693,11 +592,21 @@
      "id": "blob",
      "kind": "object",
      "identity_cues": [
-      "纯黑圆豆小人"
+      "纯黑圆身",
+      "白色大眼睛"
      ]
     }
    ],
    "parts": [
+    {
+     "id": "ip_body",
+     "subject": "blob",
+     "role": "用户 IP（黑圆身大眼睛）",
+     "stroke_groups": [
+      "圆身",
+      "眼睛与瞳孔"
+     ]
+    },
     {
      "id": "win_a",
      "subject": "windows",
@@ -731,65 +640,26 @@
     {
      "id": "arrows",
      "subject": "windows",
-     "role": "流程箭头",
+     "role": "流程箭头（兼接住其余线条）",
      "stroke_groups": [
       "建模到打印",
       "打印到组装"
      ]
-    },
-    {
-     "id": "blob_body",
-     "subject": "blob",
-     "role": "小豆人身体",
-     "stroke_groups": [
-      "圆身",
-      "眼睛和嘴"
-     ]
-    },
-    {
-     "id": "blob_arm_l",
-     "subject": "blob",
-     "role": "左臂",
-     "stroke_groups": [
-      "左臂"
-     ]
-    },
-    {
-     "id": "blob_arm_r",
-     "subject": "blob",
-     "role": "右臂",
-     "stroke_groups": [
-      "右臂"
-     ]
-    },
-    {
-     "id": "blob_legs",
-     "subject": "blob",
-     "role": "双腿",
-     "stroke_groups": [
-      "双腿"
-     ]
     }
    ],
    "outline_order": [
+    "ip_body",
     "win_a",
     "win_b",
     "win_c",
-    "arrows",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs"
+    "arrows"
    ],
    "fill_order": [
+    "ip_body",
     "win_a",
     "win_b",
     "win_c",
-    "arrows",
-    "blob_body",
-    "blob_arm_l",
-    "blob_arm_r",
-    "blob_legs"
+    "arrows"
    ],
    "spatial_order": "top_to_bottom_left_to_right",
    "narrative_requirements": [

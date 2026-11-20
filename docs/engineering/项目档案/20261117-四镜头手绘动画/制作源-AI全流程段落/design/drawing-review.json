@@ -1,6 +1,6 @@
 {
  "style_sha256": "37fef7f00aa132394eaaf43820a1eda56bf28b1f2b74559058ef0d0c5a363cd7",
- "plan_sha256": "2fd6bf3c86f21fc22ecb1474aa2fe38491de38197573cb2b76fd8ddd38ef81ac",
+ "plan_sha256": "297135d00b94d04c50c87d4bce210d5bd83c042088b419185a99ada269393b12",
  "note": "部位方框按 design/parts/ 网格图标注，看过 160px 缩略图（work/review/recognizability.png）。",
  "illustrations": [
   {
@@ -52,10 +52,10 @@
   {
    "plan_id": "b01-id01",
    "status": "pass",
-   "source_sha256": "106de51e4557dca8e5c60090bdb573b2f6a16bc46ef8a318ba3d2741eae22415",
-   "outline_mask_sha256": "3bae27b88787e9d717da7e63071a31b0e806314c24e9998ae65ce360517738ba",
-   "anatomy_and_occlusion": "实际查看配准后的源图：第一版外观 ID-01 左视：斜顶两键、食指扳机、收腰握柄、深灰握垫、橙色灯带；左上弧形箭头；右侧小豆人，互不遮挡。",
-   "part_boundaries": "按 design/parts/ 网格图（b01-id01.png）写归一化方框，顺序 evolve_arrow → id01_controller → blob_body → blob_arm_l → blob_arm_r → blob_legs；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "source_sha256": "50fd899df5b30e514594e78d43eacfce0e967f9a90f60e3c88beacda61a44766",
+   "outline_mask_sha256": "54d3fe56e80bd06a31d313ff481f1d2cc1ecae275ddd3203646ba61909c46a44",
+   "anatomy_and_occlusion": "实际查看配准后的源图：第一版外观 ID-01 左视：斜顶两键、食指扳机、收腰握柄、深灰握垫、橙色灯带；左上弧形箭头；右侧用户 IP，互不遮挡。 2026-11-20：小豆人换成用户 IP（黑圆身、白眼黑瞳孔看向主体、无嘴无四肢），与相邻线条不接触。",
+   "part_boundaries": "按 design/parts/ 网格图写归一化方框，顺序 evolve_arrow → id01_controller → ip_body；用户 IP 为单个部位（无四肢），先声明者拥有重叠像素，色块整块归给占多数的部位。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -68,17 +68,17 @@
    ],
    "recognizability": {
     "status": "pass",
-    "named_as": "一个手柄外观，旁边一个黑色小豆人",
-    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一个手柄外观，旁边一个黑色小豆人"
+    "named_as": "一个手柄外观，旁边一个黑色黑色大眼睛 IP",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一个手柄外观，旁边一个黑色黑色大眼睛 IP"
    }
   },
   {
    "plan_id": "a1-board",
    "status": "pass",
-   "source_sha256": "f366bc2613bacbeaf77b43f27051aef45a02308c4dfd9106e87d7bda58629250",
-   "outline_mask_sha256": "6391e03b4ea95961963ae704139c430f75d8cd637b9cc609a1dc3bc772738114",
-   "anatomy_and_occlusion": "实际查看配准后的源图：细长板框，顶部橙色模组越出板边，器件外框与三个孔，两条尺寸线；右侧小豆人比两根手指。",
-   "part_boundaries": "按 design/parts/ 网格图（a1-board.png）写归一化方框，顺序 board → height_dim → blob_arm_r → blob_body；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "source_sha256": "cc3e794830275fa2b5f3972db10b83acb0ebe855cffa130ad08ee58f516e43a4",
+   "outline_mask_sha256": "a7d4ba91dc38cc363fac54c9f22aa094c743eddfd18a392d41cd4783aa35d9d4",
+   "anatomy_and_occlusion": "实际查看配准后的源图：细长板框，顶部橙色模组越出板边，器件外框与三个孔，两条尺寸线；右侧用户 IP比两根手指。 2026-11-20：小豆人换成用户 IP（黑圆身、白眼黑瞳孔看向主体、无嘴无四肢），与相邻线条不接触。",
+   "part_boundaries": "按 design/parts/ 网格图写归一化方框，顺序 board → height_dim → ip_body；用户 IP 为单个部位（无四肢），先声明者拥有重叠像素，色块整块归给占多数的部位。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -91,17 +91,17 @@
    ],
    "recognizability": {
     "status": "pass",
-    "named_as": "一块细长电路板和比手势的小豆人",
-    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一块细长电路板和比手势的小豆人"
+    "named_as": "一块细长电路板和比手势的黑色大眼睛 IP",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一块细长电路板和比手势的黑色大眼睛 IP"
    }
   },
   {
    "plan_id": "s02-solder",
    "status": "pass",
-   "source_sha256": "b9f51bd8d1216faa1889c6e2762b1654c597c4bec1621b80f3fc8939a75abb85",
-   "outline_mask_sha256": "5281db08def2556b07f264c40306e042590c81e50ed6c7cb48681bdfc5ec4647",
-   "anatomy_and_occlusion": "实际查看配准后的源图：上方电脑布局图（橙色当前元件）+ 箭头 + 空白实拍窗框 + 小豆人；下方拼豆与焊接两行三列对照，互不遮挡。",
-   "part_boundaries": "按 design/parts/ 网格图（s02-solder.png）写归一化方框，顺序 monitor → footage_window → blob_body → blob_arm_l → blob_arm_r → blob_legs → beads_row → solder_row；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "source_sha256": "6616b29698b19fed6b4fb41d1c5ddb10726a97cf21f152d42e3860cc3f936adc",
+   "outline_mask_sha256": "ce85c30bf2d57a0d96c9a05cbaeef4522cd2d693a34608cca7a82c65871e0087",
+   "anatomy_and_occlusion": "实际查看配准后的源图：上方电脑布局图（橙色当前元件）+ 箭头 + 空白实拍窗框 + 用户 IP；下方拼豆与焊接两行三列对照，互不遮挡。 2026-11-20：小豆人换成用户 IP（黑圆身、白眼黑瞳孔看向主体、无嘴无四肢），与相邻线条不接触。",
+   "part_boundaries": "按 design/parts/ 网格图写归一化方框，顺序 monitor → footage_window → ip_body → beads_row → solder_row；用户 IP 为单个部位（无四肢），先声明者拥有重叠像素，色块整块归给占多数的部位。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按模块逐块上色，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -154,10 +154,10 @@
   {
    "plan_id": "f05-puppet",
    "status": "pass",
-   "source_sha256": "b901e5c94388f7abb466688c2548a59fd301742d60b5697d44685c330de74586",
-   "outline_mask_sha256": "6bf291479e5b85b517956f854930015fc6e717c7e6be3586a5f1ee9707e5bf3e",
-   "anatomy_and_occlusion": "实际查看配准后的源图：左侧外壳侧影，中间空白笔记本，右侧小豆人指着屏幕，互不遮挡。",
-   "part_boundaries": "按 design/parts/ 网格图（f05-puppet.png）写归一化方框，顺序 puppet → laptop → blob_body → blob_arm_l → blob_arm_r → blob_legs；先声明者拥有重叠像素，最后一个模块接住剩余像素；马克笔上色时颜色按墨线闭合区域整块归给占多数的模块。",
+   "source_sha256": "7898de1c6ff3067e49a1740200e21a24ac71e01aa2ba0b8c7733bbba54a82d8d",
+   "outline_mask_sha256": "f6e0018f4040787fdbc138517c0fc6b4d8a6d216b76199245b9c08d11f8357f6",
+   "anatomy_and_occlusion": "实际查看配准后的源图：左侧外壳侧影，中间空白笔记本，右侧用户 IP指着屏幕，互不遮挡。 2026-11-20：小豆人换成用户 IP（黑圆身、白眼黑瞳孔看向主体、无嘴无四肢），与相邻线条不接触。",
+   "part_boundaries": "按 design/parts/ 网格图写归一化方框，顺序 puppet → laptop → ip_body；用户 IP 为单个部位（无四肢），先声明者拥有重叠像素，色块整块归给占多数的部位。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；规划尺寸 540px 下线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -170,22 +170,22 @@
     {
      "id": "f05-puppet-n2",
      "status": "pass",
-     "evidence": "源图中可见：小豆人指着电脑"
+     "evidence": "源图中可见：用户 IP指着电脑"
     }
    ],
    "recognizability": {
     "status": "pass",
-    "named_as": "一个手柄、一台电脑和小豆人",
-    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一个手柄、一台电脑和小豆人"
+    "named_as": "一个手柄、一台电脑和黑色大眼睛 IP",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图（work/review/recognizability.png），不看字幕即可叫出：一个手柄、一台电脑和黑色大眼睛 IP"
    }
   },
   {
    "plan_id": "w03-make",
    "status": "pass",
-   "source_sha256": "92baa0e0e442fe812fe2fa27c16cd25a94bbc83054a60432c85242a3b89768be",
-   "outline_mask_sha256": "1a2e229eefb604b01a6d220abae1a321db8a2205e1c5b3a09926997bc4eb00b4",
-   "anatomy_and_occlusion": "实际查看配准后的源图（缩到字幕线以上，1126×1325）：上方大窗口、左下与右下两个竖窗口，各带标题栏三圆点与播放三角；建模→打印、打印→组装两根箭头（箭头尖贴着下一个窗框）；右上小豆人一手指向大窗口、一手叉腰，与窗框不接触。",
-   "part_boundaries": "按 design/parts/w03-make.png 网格图写归一化方框，顺序 win_a → win_b → win_c → arrows → blob_body → blob_arm_l → blob_arm_r → blob_legs；先声明者拥有重叠像素（箭头尖归窗口），最后一个模块接住剩余像素。",
+   "source_sha256": "0d946d65e06e04e1eddabf47277988fb96a8381e6072d86a1f9ca5f4d950c719",
+   "outline_mask_sha256": "ee814ef8b57e63605215cfb7f91feac63fd9b27d49767362b109ab901de600e1",
+   "anatomy_and_occlusion": "实际查看配准后的源图（缩到字幕线以上，1126×1325）：上方大窗口、左下与右下两个竖窗口，各带标题栏三圆点与播放三角；建模→打印、打印→组装两根箭头（箭头尖贴着下一个窗框）；右上用户 IP一手指向大窗口、一手叉腰，与窗框不接触。 2026-11-20：小豆人换成用户 IP（黑圆身、白眼黑瞳孔看向主体、无嘴无四肢），与相邻线条不接触。",
+   "part_boundaries": "按 design/parts/ 网格图写归一化方框，顺序 ip_body → win_a → win_b → win_c → arrows（box [0,0,1,1]，接住其余线条）；IP 先画、方框只包住 IP。第一版 IP 放在最后一个部位，扭动时把建模窗/打印窗的几段框线一起转动出现碎线（抽帧 33.7–34.3 s 发现），改为 IP 第一个声明，其余像素交给最后的箭头部位（箭头无动作）。",
    "stroke_breaks": "线稿先行：线条就是线稿（outline_mask），line_first 配准通过；引擎在规划尺寸上骨架化整笔描线，模块之间抬笔停顿；线稿门禁通过（无纹理化短线）。",
    "outline_then_fill": "全部模块按“外轮廓 → 长结构线 → 细节”描完，再上色：按马克笔，同色一起、先浅后深，底色后压阴影。",
    "spatial_order": "从上到下、从左到右。",
@@ -203,8 +203,8 @@
    ],
    "recognizability": {
     "status": "pass",
-    "named_as": "三个软件窗口和小豆人",
-    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图 5 号，不看字幕即可叫出：三个软件窗口和小豆人"
+    "named_as": "三个软件窗口和黑色大眼睛 IP",
+    "evidence": "drawing_contract.py --thumbnails 160px 编号缩略图 5 号，不看字幕即可叫出：三个软件窗口和黑色大眼睛 IP"
    }
   }
  ]

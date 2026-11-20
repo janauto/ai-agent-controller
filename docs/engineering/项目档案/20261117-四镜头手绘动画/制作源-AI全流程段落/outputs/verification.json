@@ -24,7 +24,7 @@
         }
       },
       "drawing_plan": {
-        "plan_sha256": "2fd6bf3c86f21fc22ecb1474aa2fe38491de38197573cb2b76fd8ddd38ef81ac",
+        "plan_sha256": "297135d00b94d04c50c87d4bce210d5bd83c042088b419185a99ada269393b12",
         "reviewed_illustrations": 6
       },
       "presentation": {
@@ -171,13 +171,10 @@
         "semantic_parts_in_order": [
           "evolve_arrow",
           "id01_controller",
-          "blob_body",
-          "blob_arm_l",
-          "blob_arm_r",
-          "blob_legs"
+          "ip_body"
         ],
-        "ink_tip_max_distance_px": 15.787963973690083,
-        "paint_max_overshoot_px": 3.759874936394766
+        "ink_tip_max_distance_px": 13.348889526464083,
+        "paint_max_overshoot_px": 3.760228854094663
       },
       {
         "name": "element-0010",
@@ -223,11 +220,10 @@
         "semantic_parts_in_order": [
           "board",
           "height_dim",
-          "blob_arm_r",
-          "blob_body"
+          "ip_body"
         ],
-        "ink_tip_max_distance_px": 12.598704684487682,
-        "paint_max_overshoot_px": 0.8194628974452058
+        "ink_tip_max_distance_px": 12.598719376189138,
+        "paint_max_overshoot_px": 2.5704713025280377
       },
       {
         "name": "element-0014",
@@ -309,15 +305,12 @@
         "semantic_parts_in_order": [
           "monitor",
           "footage_window",
-          "blob_body",
-          "blob_arm_l",
-          "blob_arm_r",
-          "blob_legs",
+          "ip_body",
           "beads_row",
           "solder_row"
         ],
-        "ink_tip_max_distance_px": 12.139921241533303,
-        "paint_max_overshoot_px": 1.139092214000776
+        "ink_tip_max_distance_px": 12.139921544706263,
+        "paint_max_overshoot_px": 5.620689070731032
       },
       {
         "name": "element-0021",
@@ -385,17 +378,14 @@
         "mode": "draw",
         "outlines_before_fill": "pass",
         "semantic_parts_in_order": [
+          "ip_body",
           "win_a",
           "win_b",
           "win_c",
-          "arrows",
-          "blob_body",
-          "blob_arm_l",
-          "blob_arm_r",
-          "blob_legs"
+          "arrows"
         ],
-        "ink_tip_max_distance_px": 8.866575886538232,
-        "paint_max_overshoot_px": 0.4784703817985374
+        "ink_tip_max_distance_px": 8.866575886641005,
+        "paint_max_overshoot_px": 0.22950078263094298
       },
       {
         "name": "element-0027",
@@ -441,40 +431,37 @@
         "semantic_parts_in_order": [
           "puppet",
           "laptop",
-          "blob_body",
-          "blob_arm_l",
-          "blob_arm_r",
-          "blob_legs"
+          "ip_body"
         ],
-        "ink_tip_max_distance_px": 9.436352914253256,
-        "paint_max_overshoot_px": 0.3755967286358768
+        "ink_tip_max_distance_px": 8.990772221479958,
+        "paint_max_overshoot_px": 4.896420191884065
       }
     ],
     "pages": [
       {
         "page": 1,
         "duration_seconds": 12.638,
-        "drawing_completed_before_speech_end_seconds": 1.3000000000000007
+        "drawing_completed_before_speech_end_seconds": 1.67
       },
       {
         "page": 2,
         "duration_seconds": 4.621,
-        "drawing_completed_before_speech_end_seconds": 0.7298660655282099
+        "drawing_completed_before_speech_end_seconds": 0.9100000000000001
       },
       {
         "page": 3,
         "duration_seconds": 11.16,
-        "drawing_completed_before_speech_end_seconds": 3.230199428922713
+        "drawing_completed_before_speech_end_seconds": 3.256690511509703
       },
       {
         "page": 4,
         "duration_seconds": 9.054999999999996,
-        "drawing_completed_before_speech_end_seconds": 1.9753901654800998
+        "drawing_completed_before_speech_end_seconds": 2.3750575524734145
       },
       {
         "page": 5,
         "duration_seconds": 9.747979166666674,
-        "drawing_completed_before_speech_end_seconds": 3.311840016040719
+        "drawing_completed_before_speech_end_seconds": 3.285670203798851
       }
     ],
     "pictures": {
@@ -606,17 +593,17 @@
       "target_offset": "0.36"
     },
     "status": "engineering_passed_review_required",
-    "video_sha256": "a05a1b8616b3d4a5ca374668b8cc90e5bb54a672274120610aedb1e8c4ab8ea2",
-    "cover_sha256": "b3a788ae549411540b06edbe2188c5d0dce0adc2d4214064db3d54ea1e243bfc",
-    "build_fingerprint": "26a887740ccbc253e6e46c20dd72b334cf68540e82e9b330c6e2ccdb8ca3c0be",
+    "video_sha256": "1e27db3102410857c1fd90c17cf39be2b90564e6e3976da6d4342f2ee11b50e9",
+    "cover_sha256": "0c364aecd976f1b3e27669ee6cbf1b56d4780718d7db553e3fe0a6af64178051",
+    "build_fingerprint": "4f0bd16cd44ba2914c3416d10a006d557f09f2e4c1ea224672ad3ad766e19923",
     "frames": "1432",
-    "bytes": 6187773
+    "bytes": 6332537
   },
   "review": {
-    "video_sha256": "a05a1b8616b3d4a5ca374668b8cc90e5bb54a672274120610aedb1e8c4ab8ea2",
+    "video_sha256": "1e27db3102410857c1fd90c17cf39be2b90564e6e3976da6d4342f2ee11b50e9",
     "content": {
       "status": "pass",
-      "evidence": "第四版（用户 11-19：开头加『我们现在使用 Fable AI 全流程制作』；开头手绘图不完整；3D 打印、组装、软件研发加真实过程；3D 建模贴建模软件录屏）：p01 新首句 + 第一版手柄功能线稿草图（完整外轮廓、分缝、USB、四个按键橙色外凸、握把斜线，1.7 s 画完，有手）+ 四个标签 左右键·拇指 / 说话键·食指 / 圈画键·无名指 / 握把·掌心握住 → ID-01 概念图；p02、p02s 同第三版（实拍放元件窗按新时间重新合成）；p03 改为三窗口：① AI 建模 · FreeCAD 录屏（FreeCAD 1.1.3 打开第一版 PACK_V03.FCStd，旋转、外壳渐透明、依次选中主板/说话键帽/电池，逐帧截取真实窗口）→ ② 3D 打印 · 实拍（用户 11-19 发来的打印录像）→ ③ 组装 · 装配动画（PACK V0.3 CAD 装配爆炸动画后半段 1.65 倍速，标明是动画）；p04 演示不变，右下加『真实上位机 · 模拟数据』窗口（网页上位机录屏左上部）。外形只用第一版。抽帧 0.3–47.6 s 共 30 帧。"
+      "evidence": "第五版（用户 11-20「那个小豆人IP形象换成这个」，Figma『ip汇报』792:1710）：五幅图（概念图、电路板、拼豆屏、结构三窗口、软件木偶页）和封面里的小豆人换成用户 IP——纯黑圆身、白色大眼睛带黑瞳孔看向主体、无嘴无四肢（电路板页原比两根手指的 V 手套一并去掉）；其余同第四版：开头加『我们现在使用 Fable AI 全流程制作』；开头手绘图不完整；3D 打印、组装、软件研发加真实过程；3D 建模贴建模软件录屏）：p01 新首句 + 第一版手柄功能线稿草图（完整外轮廓、分缝、USB、四个按键橙色外凸、握把斜线，1.7 s 画完，有手）+ 四个标签 左右键·拇指 / 说话键·食指 / 圈画键·无名指 / 握把·掌心握住 → ID-01 概念图；p02、p02s 同第三版（实拍放元件窗按新时间重新合成）；p03 改为三窗口：① AI 建模 · FreeCAD 录屏（FreeCAD 1.1.3 打开第一版 PACK_V03.FCStd，旋转、外壳渐透明、依次选中主板/说话键帽/电池，逐帧截取真实窗口）→ ② 3D 打印 · 实拍（用户 11-19 发来的打印录像）→ ③ 组装 · 装配动画（PACK V0.3 CAD 装配爆炸动画后半段 1.65 倍速，标明是动画）；p04 演示不变，右下加『真实上位机 · 模拟数据』窗口（网页上位机录屏左上部）。外形只用第一版。抽帧 0.3–47.6 s 共 30 帧。"
     },
     "visual": {
       "status": "pass",
@@ -624,7 +611,7 @@
     },
     "motion": {
       "status": "pass",
-      "evidence": "第 2–4 页插画不出现手（本地补丁副本）；结构页小豆人抬手指/蹦跳/挥手/点头 4 个动作；软件页演示由自定义动画驱动；build：笔忙 51.5%、首个有效画面 1.2 s、最长无变化 3.52 s，只保留 ID-01 外观偏快 1 条提示。上位机窗框因与木偶图同句旁白、引擎绘制预算两次超限，改为成片后淡入。抽帧不能证明全片连续流畅。"
+      "evidence": "IP 无四肢，手势改为整体歪身/蹦跳/点头/扭动（part_tilt/bob/nod/wave 作用于 ip_body）。结构页 IP 先改为第一个部位：放在最后时扭动会带走建模窗与打印窗的几段框线（预览 33.7–34.3 s 抽帧发现），修正后预览确认无碎线。第 2–4 页插画不出现手（本地补丁副本）；build：笔忙 49.3%，保留 ID-01 与电路板画得偏快 2 条提示。上位机窗框成片后淡入。抽帧不能证明全片连续流畅。"
     },
     "audio": {
       "status": "pass",
@@ -647,7 +634,8 @@
       "五段真实素材（放元件实拍、FreeCAD 录屏、3D 打印实拍、装配动画、上位机录屏）与上位机窗框为成片后 FFmpeg 合成，不在 Skill 校验的 film.mp4 内；film-with-footage.mp4 为最终交付",
       "FreeCAD 录屏是 2026-11-19 为本片补录（显示颜色按装配动画配色设置，几何未改），不是当时建模过程的原始录屏；组装窗是 CAD 装配动画，不是实拍；上位机数据是模拟数据",
       "『进行组装，产品身体就完成了』『研发出软件』按用户旁白保留；软件三条功能为设计目标，未全部实测",
-      "成片含 AI 合成配音与插画，发布需标注 AI 生成"
+      "成片含 AI 合成配音与插画，发布需标注 AI 生成",
+      "IP 造型按 Figma 截图手工复刻进程序线稿（Figma 文件无编辑权限，接口读不到矢量），眼睛比例按主形象估算"
     ]
   }
 }

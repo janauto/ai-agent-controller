@@ -3,3 +3,5 @@ No image model. tools/build_flow_pictures.py windows_make(): Doodle 1126x1500 ca
 Revision 1 (before first use): title bars made taller (64 / 56 px) so the window labels sit between the frame line and the bar line without touching ink (director_lint: label box was 20% ink).
 
 Revision 2 (before first use): artwork must end above the subtitle band (y≈1661). Canvas 1126x1325: window A inner 740x479, windows B/C inner 430x573 (3:4), blob moved accordingly.
+
+Revision (2026-11-20): the blob is replaced by the user's IP (Figma ip汇报 node 792:1710) drawn by Doodle.ip(): a solid black round body, two big white eyes with black pupils turned toward the subject (the eye on the look side a little flatter), no mouth, no limbs. Parts: one ip_body part instead of blob body/arms/legs.
