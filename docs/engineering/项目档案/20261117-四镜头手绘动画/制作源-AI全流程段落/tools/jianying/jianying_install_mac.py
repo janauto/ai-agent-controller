@@ -104,12 +104,14 @@ def uninstall(name):
     if not (dst / '导出说明.json').exists():
         sys.exit('不是本工具装的草稿，不删除')
     backup_root_meta()
-    shutil.rmtree(dst)
+    trash = Path.home() / '.Trash' / f'{name}-{time.strftime("%Y%m%d-%H%M%S")}'
+    shutil.move(str(dst), str(trash))      # to the Trash, not deleted: can still be put back
+    print('moved to', trash)
     root = json.loads(ROOT_META.read_text(encoding='utf-8'))
     root['all_draft_store'] = [e for e in root['all_draft_store'] if e.get('draft_name') != name]
     root['draft_ids'] = len(root['all_draft_store'])
     ROOT_META.write_text(json.dumps(root, ensure_ascii=False), encoding='utf-8')
-    print('removed', dst)
+    print('removed from the draft list:', name)
 
 
 if __name__ == '__main__':
