@@ -2,7 +2,9 @@
 
 用户 2026-11-18：「再做一版造型比较圆滚胖一点的作为示范案例」→「那个胖的模型要胖得像个球，并且表面需要做光照渲染以及表面CMF工艺处理」
 →「它上面的头部正常，主要是握手处可以做胖一点」。
-运行：/Applications/FreeCAD.app/Contents/Resources/bin/python build_fatgrip_demo.py <V03K 的 FCStd> [--out 目录]
+2026-11-20：「完全几乎变成一个球的手柄，在犀牛里演示」→ --var ball：只留头顶键面（y≥106.2，L/R 键与键孔同第一版），
+     往下整段做成真球面：过头顶键面边沿（半径约 25）和底部 Ø32 站立面的球，R≈57，最胖约 114 mm。
+运行：/Applications/FreeCAD.app/Contents/Resources/bin/python build_fatgrip_demo.py <V03K 的 FCStd> [--var v1|v2|ball] [--out 目录]
 做法：y<94 的截面环按归一化坐标映射到更大的半宽 W / 正面 F / 背面 B（只外推不内缩，所以第一版里放得下的件这里也放得下），
      再往正圆推一半；环之间按 Catmull-Rom 每 2 mm 插一圈，直纹放样（和第一版同一种放样，布尔稳定）。y≥94 的头部截面原样。
 只是外形与 CMF 示范：内部支架、柱位、键座、传力没有跟着做；内部件按 V0.3K 原位放进去核对装得下。
@@ -25,6 +27,16 @@ KC = json.loads((P0 / 'key-contours.json').read_text())
 HEAD_KEEP = 94.0
 #        y:   0     5     12    24    38    50    60    68    74    78    82    86    90    94(头部原样起点)
 ENV_Y = [0.0, 5.0, 12.0, 24.0, 38.0, 50.0, 60.0, 68.0, 74.0, 78.0, 82.0, 86.0, 90.0]
+
+
+def ball_variant(y_rim=106.2, r_rim=25.0, r_base=16.0):
+    """球形：过头顶键面边沿 (r_rim, y_rim) 和底部站立面 (r_base, 0) 的球，球心在机身轴线（x=0, z=0，与头部同轴）。"""
+    yc = (r_rim ** 2 + y_rim ** 2 - r_base ** 2) / (2 * y_rim); R = math.hypot(r_base, yc)
+    yy = [y for y in ys if y < y_rim - 1.0]
+    W = [math.sqrt(max(R * R - (y - yc) ** 2, 0.0)) for y in yy]
+    return dict(W=W, F=W, B=[-w for w in W], y=yy, head_keep=y_rim, round=1.0, sphere=dict(R=round(R, 2), yc=round(yc, 2), r_base=r_base, y_rim=y_rim))
+
+
 VARIANTS = {   # v1：最胖约 57（用户看后「握手还可以再胖一点」）；v2：最胖约 63
     'v1': dict(W=[19.0, 24.0, 26.6, 28.0, 28.4, 27.6, 25.6, 23.2, 21.2, 20.2, 19.8, 19.9, 20.3],
                F=[15.0, 21.0, 24.0, 25.4, 25.9, 25.0, 22.2, 18.4, 14.6, 12.4, 11.4, 12.0, 13.8],
@@ -33,9 +45,11 @@ VARIANTS = {   # v1：最胖约 57（用户看后「握手还可以再胖一点�
                F=[16.6, 23.4, 26.8, 28.4, 28.9, 27.8, 24.6, 20.2, 15.8, 13.0, 11.8, 12.2, 13.9],
                B=[-21.6, -28.6, -32.0, -33.6, -34.1, -33.0, -30.2, -26.6, -23.4, -21.2, -19.9, -19.4, -19.4]),
 }
+VARIANTS['ball'] = ball_variant()
 VAR = sys.argv[sys.argv.index('--var') + 1] if '--var' in sys.argv else 'v2'
 ENV_W, ENV_F, ENV_B = VARIANTS[VAR]['W'], VARIANTS[VAR]['F'], VARIANTS[VAR]['B']
-ROUND = 0.5
+ENV_Y = VARIANTS[VAR].get('y', ENV_Y); HEAD_KEEP = VARIANTS[VAR].get('head_keep', HEAD_KEEP)
+ROUND = VARIANTS[VAR].get('round', 0.5)
 WALL, GAP, RING_W = 2.2, 0.2, 1.0
 
 
@@ -98,6 +112,16 @@ def inner_of(pairs):
 outer = Part.makeLoft([bwire(r.tolist()) for _, r in dense], True, True)
 cavity = Part.makeLoft([bwire(r) for r in inner_of(dense)], True, True)
 outer0 = Part.makeLoft([bwire(r) for r in rings], True, True)
+if 'sphere' in VARIANTS[VAR]:
+    # 球形：放样近似球会在渲染里出横向光带 / 碎斑，改用真球面：截断球（y 0→键面边沿）+ 第一版头顶键面那一截（原截面放样），
+    # 内腔 = 内球（壁厚 WALL）+ 第一版头部内腔（y≥100）
+    sp = VARIANTS[VAR]['sphere']; R, yc, yr = sp['R'], sp['yc'], sp['y_rim']; BIG = 300.0
+    ts = Part.makeSphere(R, V(0, yc, 0)).common(Part.makeBox(BIG, yr, BIG, V(-BIG / 2, 0, -BIG / 2)))
+    ht = Part.makeLoft([bwire(np.array(r, float).tolist()) for y, r in zip(ys, rings) if y >= 103.7 - 1e-6], True, True)   # 从 103.7 起，和球体有一段体积重叠，合并才稳
+    outer = ts.fuse(ht).removeSplitter()
+    ic = Part.makeSphere(R - WALL, V(0, yc, 0)).common(Part.makeBox(BIG, yr - WALL, BIG, V(-BIG / 2, WALL, -BIG / 2)))
+    hc = Part.makeLoft([bwire(r) for r in inner_of([(y, r) for y, r in dense if y >= 100.0])], True, True)
+    cavity = ic.fuse(hc).removeSplitter()
 shell = outer.cut(cavity)
 print('outer', outer.isValid(), round(outer.Volume, 1), 'orig', round(outer0.Volume, 1), 'shell', round(shell.Volume, 1), flush=True)
 
@@ -164,8 +188,8 @@ case = shell
 for i, h in enumerate(holes):
     case = safe_cut(case, h, f'keyhole{i}')
 case = safe_cut(case, box(14, 1.3, 8, -7, -.1, -13.45).fuse(box(10.0, 5, 3.6, -5, -.1, -11.25)), 'USB')
-case = safe_cut(case, Part.makeCompound([Part.makeCylinder(.9, 40, V(xx, yy, -50)) for xx in [-6.4, -3.2, 0, 3.2, 6.4] for yy in [25.8, 29, 32.2]]), 'SPK_holes')
-case = safe_cut(case, Part.makeCylinder(1.1, 40, V(-50, 71, -9.8), V(1, 0, 0)), 'MIC')
+case = safe_cut(case, Part.makeCompound([Part.makeCylinder(.9, 75, V(xx, yy, -85)) for xx in [-6.4, -3.2, 0, 3.2, 6.4] for yy in [25.8, 29, 32.2]]), 'SPK_holes')
+case = safe_cut(case, Part.makeCylinder(1.1, 75, V(-85, 71, -9.8), V(1, 0, 0)), 'MIC')        # 刀具加长到够得着球形外壁；v1/v2 多出的一段在壳外
 for k in ('KEY_L', 'KEY_R'):
     case = safe_cut(case, parts[k], k)
 
@@ -197,10 +221,16 @@ def girth(solid, y):
     return round(max(w.Length for w in sec), 1) if sec else None
 
 
-bb, bb0 = outer.BoundBox, outer0.BoundBox
-rep = dict(variant=VAR, head_kept_from_y=HEAD_KEEP, envelope=dict(y=ENV_Y, W=ENV_W, F=ENV_F, B=ENV_B), round=ROUND, profile=prof, fit=fit, cuts=steps, solids=solids,
+def tight_bb(sh):                                              # 球面的 BoundBox 会按没裁剪的整球算，改用三角化后的点
+    P = np.array([[v.x, v.y, v.z] for v in sh.tessellate(0.2)[0]])
+    return type('BB', (), dict(XLength=float(np.ptp(P[:, 0])), YLength=float(np.ptp(P[:, 1])), ZLength=float(np.ptp(P[:, 2]))))
+
+
+bb, bb0 = tight_bb(outer), tight_bb(outer0)
+rep = dict(variant=VAR, head_kept_from_y=HEAD_KEEP, envelope=dict(y=ENV_Y, W=ENV_W, F=ENV_F, B=ENV_B), round=ROUND, sphere=VARIANTS[VAR].get('sphere'), profile=prof, fit=fit, cuts=steps, solids=solids,
            size_mm=dict(fat=[round(bb.XLength, 1), round(bb.YLength, 1), round(bb.ZLength, 1)], orig=[round(bb0.XLength, 1), round(bb0.YLength, 1), round(bb0.ZLength, 1)]),
            girth_mm={f'y{y}': dict(fat=girth(outer, y), orig=girth(outer0, y)) for y in (20, 38, 55, 74, 86, 100)},
+           equator_mm=dict(y=VARIANTS[VAR].get('sphere', {}).get('yc'), girth=girth(outer, round(VARIANTS[VAR]['sphere']['yc'], 1)) if 'sphere' in VARIANTS[VAR] else None),
            volume_mm3=dict(fat=round(outer.Volume, 1), orig=round(outer0.Volume, 1)),
            keys={k: dict(o=[round(float(v), 2) for v in f.o], n=[round(float(v), 3) for v in f.n]) for k, f in frames.items()},
            valid={k: s.isValid() for k, s in parts.items()})
