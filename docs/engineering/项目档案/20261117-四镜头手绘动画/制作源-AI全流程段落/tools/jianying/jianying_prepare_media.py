@@ -48,8 +48,11 @@ for T in man['transitions']:
 Image.new('RGB', (W, H), ImageColor.getrgb(man['paper'])).save(M / '纸面.png')
 cl = json.loads((JOB / 'design/cover-layers.json').read_text(encoding='utf-8'))
 cover = Image.new('RGB', tuple(cl['canvas']), ImageColor.getrgb(cl['paper']))
-base = Image.open(JOB / cl['base']).convert('RGBA').resize(tuple(cl['base_scaled_to']), Image.LANCZOS)
-cover.paste(base, tuple(cl['base_offset']), base)
+base = Image.open(JOB / cl['base']).convert('RGB').resize(tuple(cl['base_scaled_to']), Image.LANCZOS)
+from PIL import ImageChops   # the picture is ink on white: multiply it onto the paper so no white box shows
+ox_, oy_ = cl['base_offset']
+region = cover.crop((ox_, oy_, ox_ + base.width, oy_ + base.height))
+cover.paste(ImageChops.multiply(region, base), (ox_, oy_))
 cover.save(M / '封面底图.png')
 info['stills'].update({'paper': '纸面.png', 'cover_base': '封面底图.png'})
 line = np.asarray(Image.open(JOB / 'inputs/art/w04-web-line.png').convert('L')).astype(np.float32)

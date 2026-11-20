@@ -203,8 +203,10 @@ else:
         script.add_segment(text_seg(L['text'], 0, us(man['cover_seconds']), L['size'], L['color'], (x0 + x1) / 2, (y0 + y1) / 2, outro=0.5),
                            f'封面标题{key[-1]}')
     # subtitles from the film's SRT, white with a dark outline like the burned-in captions
-    script.import_srt(media(med['srt']), '字幕', text_style=TextStyle(size=46 / args.px_per_size, color=(1, 1, 1), align=1, auto_wrapping=True),
-                      clip_settings=ClipSettings(transform_y=(H / 2 - 1720) / (H / 2)))
+    ref = TextSegment('字幕样式', Timerange(0, us(1)), font=FONT,
+                      style=TextStyle(size=46 / args.px_per_size, color=(1, 1, 1), align=1, auto_wrapping=True),
+                      border=TextBorder(color=rgb('#22262B'), width=45))   # white with a dark outline, like the burned-in captions
+    script.import_srt(media(med['srt']), '字幕', style_reference=ref, clip_settings=ClipSettings(transform_y=(H / 2 - 1720) / (H / 2)))
     # audio: narration sentence by sentence, the turn sounds
     script.append_track(TrackSpec(TrackType.audio, name='旁白（逐句）'))
     for a in med['audio']['narration']:
