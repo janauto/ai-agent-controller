@@ -28,7 +28,7 @@ DRAFT_ROOT = Path.home() / 'Movies/JianyingPro/User Data/Projects/com.lveditor.d
 ap = argparse.ArgumentParser()
 ap.add_argument('out')
 ap.add_argument('--name', default='AI全流程研发-手绘分层')
-ap.add_argument('--px-per-size', type=float, default=11.85, help='screen px of one JianYing text size unit on this canvas')
+ap.add_argument('--px-per-size', type=float, default=7.2, help='screen px of one JianYing text size unit (measured in 剪映 11.8 on a 1280x1920 canvas: 7.2)')
 ap.add_argument('--font', default='默陌手写')
 ap.add_argument('--smoke', action='store_true')
 args = ap.parse_args()
@@ -136,9 +136,14 @@ else:
         pic.put(VideoSegment(VideoMaterial(media(med['layers'][L['id']])), tr_k(L['k0'], L['k1']),
                              clip_settings=place(b[2] - b[0], b[3] - b[1], (b[0] + b[2]) / 2, (b[1] + b[3]) / 2)))
     mot = Lanes(TrackType.video, '动效图层')
-    for L in sorted((l for l in man['layers'] if l['kind'] not in ('picture', 'hand')), key=lambda l: (l['page'], l['z'], l['k0'])):
+    for L in sorted((l for l in man['layers'] if l['kind'] not in ('picture', 'hand') and not l['id'].endswith('-ip')), key=lambda l: (l['page'], l['z'], l['k0'])):
         b = L['box']
         mot.put(VideoSegment(VideoMaterial(media(med['layers'][L['id']])), tr_k(L['k0'], L['k1']),
+                             clip_settings=place(b[2] - b[0], b[3] - b[1], (b[0] + b[2]) / 2, (b[1] + b[3]) / 2)))
+    ipl = Lanes(TrackType.video, 'IP动画')
+    for L in sorted((l for l in man['layers'] if l['id'].endswith('-ip')), key=lambda l: l['k0']):
+        b = L['box']
+        ipl.put(VideoSegment(VideoMaterial(media(med['layers'][L['id']])), tr_k(L['k0'], L['k1']),
                              clip_settings=place(b[2] - b[0], b[3] - b[1], (b[0] + b[2]) / 2, (b[1] + b[3]) / 2)))
     foot = Lanes(TrackType.video, '实拍与录屏')
     wf = med['web_frame']

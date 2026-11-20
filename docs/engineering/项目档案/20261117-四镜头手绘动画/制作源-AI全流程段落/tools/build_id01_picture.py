@@ -24,7 +24,7 @@ SEEDS = {'key_near': ((614, 84), DARK), 'key_far': ((867, 146), DARK), 'palm_pad
          'trigger_side': ((629, 460), DARK), 'trigger_cap': ((767, 460), DARK), 'light_strip': ((963, 267), ORANGE)}
 
 
-def build():
+def build(out_name='b01-id01', with_ip=False):
     plate = Image.open(ART / 'b01-id01-line-codex.png').convert('L')
     ink = np.asarray(plate) < 128
     ys, xs = np.nonzero(ink)
@@ -38,7 +38,8 @@ def build():
     # doodle layer: blob on the right looking at the product, curved arrow from the sketch above into it
     d = Doodle(W, H, seed=19, wobble=1.1, line=5.5)
     cx, cy, r = 940, 470, 108                                   # the user's IP looks at the product (2026-11-20)
-    d.ip(cx, cy, r, look=(-1, -0.15))
+    if with_ip:                                                 # still IP only on the cover base
+        d.ip(cx, cy, r, look=(-1, -0.15))
     arc = [(150 + 110 * math.sin(a), 30 + 260 * (1 - math.cos(a)) / (1 - math.cos(1.2))) for a in np.linspace(0.0, 1.2, 14)]
     arc = [(x, y) for x, y in arc]
     d.path(arc, width=5)
@@ -65,13 +66,14 @@ def build():
     dark = (blob_fill.sum(-1) < 30) & ~binary
     colour[dark] = 0
     # keep the antialiased plate as the line drawing (black on white) and lay the same lines over the colours
-    Image.fromarray(np.stack([line] * 3, -1)).save(ART / 'b01-id01-line.png')
+    Image.fromarray(np.stack([line] * 3, -1)).save(ART / f'{out_name}-line.png')
     colour = np.where(np.stack([line] * 3, -1) < 128, np.stack([line] * 3, -1), colour).astype(np.uint8)
-    Image.fromarray(colour).save(ART / 'b01-id01-colour.png')
-    (ART / 'b01-id01.geometry.json').write_text(json.dumps({'plate_crop': [int(x0), int(y0), int(x1), int(y1)], 'scale': scale,
-                                                          'placed_at': [ox, oy, tw, th], 'regions': used}, indent=1))
-    print('b01-id01', used)
+    Image.fromarray(colour).save(ART / f'{out_name}-colour.png')
+    (ART / f'{out_name}.geometry.json').write_text(json.dumps({'plate_crop': [int(x0), int(y0), int(x1), int(y1)], 'scale': scale,
+                                                          'placed_at': [ox, oy, tw, th], 'regions': used, 'ip': [940, 470, 108], 'ip_drawn': with_ip}, indent=1))
+    print(out_name, used)
 
 
 if __name__ == '__main__':
-    build()
+    build('b01-id01', False)
+    build('b01-cover', True)

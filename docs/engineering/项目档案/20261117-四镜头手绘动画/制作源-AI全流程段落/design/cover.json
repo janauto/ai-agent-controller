@@ -1,5 +1,5 @@
 {
- "base": "inputs/art/b01-id01.png",
+ "base": "inputs/art/b01-cover.png",
  "width": 980,
  "top": 700,
  "paper": "#F2EFE8",
@@ -19,6 +19,6 @@
    "y": 390
   }
  },
- "brief": "流程版封面：底图为已审核的第一版外观 ID-01 图；标题两行『让 AI / 全流程参与研发』与首句同义。文字为可编辑图层。",
- "prompt": "No image model. cover.py composes inputs/art/b01-id01.png (already reviewed) on paper #F2EFE8, width 980, top 700, with two handwriting text layers."
+ "brief": "流程版封面：底图为已审核的第一版外观 ID-01 图；标题两行『让 AI / 全流程参与研发』与首句同义。文字为可编辑图层。 2026-11-20：底图改为 b01-cover（概念图加静止 IP）。",
+ "prompt": "No image model. cover.py composes inputs/art/b01-cover.png (already reviewed) on paper #F2EFE8, width 980, top 700, with two handwriting text layers."
 }

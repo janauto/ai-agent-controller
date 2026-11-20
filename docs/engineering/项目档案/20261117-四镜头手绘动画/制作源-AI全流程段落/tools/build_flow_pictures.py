@@ -242,7 +242,7 @@ def puppet():
     d.rect(lx0, ly0, lx1, ly1, r=14)
     d.polygon([(lx0 - 40, ly1 + 6), (lx1 + 40, ly1 + 6), (lx1 + 70, ly1 + 52), (lx0 - 70, ly1 + 52)])
     bx, by, r = 1052, 805, 70                                   # the user's IP looks up at the screen (2026-11-20)
-    d.ip(bx, by, r, look=(-1, -0.45))
+    # IP: own animation layer (design/anim/ip.js) at (bx, by, r)
     line, colour = d.render()
     cx = float(shell[:, 0].mean())
     face = [float(cx - 8), float(shell[:, 1].min() + 0.22 * (shell[:, 1].max() - shell[:, 1].min()))]
@@ -286,7 +286,7 @@ def solder():
     u = (tip - back) / np.linalg.norm(tip - back); n = np.array([-u[1], u[0]])
     d.path([tuple(tip - u * 26 + n * 15), tuple(tip), tuple(tip - u * 26 - n * 15)], width=4.6)
     bx, by, r = 1050, 180, 66                                   # the user's IP looks at the footage window (2026-11-20)
-    d.ip(bx, by, r, look=(-1, 0.15))
+    # IP: own animation layer (design/anim/ip.js) at (bx, by, r)
     cols, ya, yb = (200, 563, 926), 640, 930
 
     def board(cx, cy, w=230, h=170, r=14, **k):
@@ -387,7 +387,7 @@ def windows_make():
     _arrow(d, [(250, 588), (240, 624), (252, 659)])
     _arrow(d, [(482, 990), (564, 978), (646, 990)])
     bx, by, r = 955, 290, 86                                    # the user's IP looks at window A (2026-11-20)
-    d.ip(bx, by, r, look=(-1, 0.1))
+    # IP: own animation layer (design/anim/ip.js) at (bx, by, r)
     line, colour = d.render()
     save('w03-make', line, colour, {'inner_a': a_in, 'inner_b': b_in, 'inner_c': c_in, 'blob': [bx, by, r],
                                     'strokes': sum(1 for op in d.ops if op[0] == 'stroke')})

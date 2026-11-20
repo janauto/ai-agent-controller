@@ -36,7 +36,7 @@
      "start_beat": "p01b0",
      "end_beat": "p01b2",
      "lead": 0.05,
-     "hold": 1.67,
+     "hold": 2.56,
      "actions": [
       {
        "type": "illustration",
@@ -92,9 +92,9 @@
         {
          "id": "id01_controller",
          "box": [
-          0.25,
           0,
-          0.74,
+          0,
+          1,
           1
          ],
          "exclude_boxes": [
@@ -105,43 +105,11 @@
            0.5947
           ]
          ]
-        },
-        {
-         "id": "ip_body",
-         "box": [
-          0,
-          0,
-          1,
-          1
-         ]
         }
        ],
        "drawing": {
         "sketch": false
        },
-       "motion": [
-        {
-         "type": "part_tilt",
-         "part": "ip_body",
-         "at": 10.4,
-         "seconds": 0.8,
-         "strength": 4.0
-        },
-        {
-         "type": "part_bob",
-         "part": "ip_body",
-         "at": 11.3,
-         "seconds": 0.6,
-         "strength": 2.6
-        },
-        {
-         "type": "part_nod",
-         "part": "ip_body",
-         "at": 11.95,
-         "seconds": 0.6,
-         "strength": 2.6
-        }
-       ],
        "from_beat": "p01b2"
       }
      ]
@@ -304,6 +272,59 @@
       "tail": "bottom-left",
       "fill": "#FFFFFF"
      }
+    },
+    {
+     "recipe": "custom",
+     "space": "board",
+     "x": 843,
+     "y": 1114,
+     "width": 345,
+     "height": 377,
+     "at": 0.0,
+     "seconds": 12.62,
+     "visual": "v01-ip",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "script": "\nconst NS = 'http://www.w3.org/2000/svg', W = ctx.width, H = ctx.height;\nconst svg = document.createElementNS(NS, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H); root.appendChild(svg);\nconst add = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || svg).appendChild(n); return n; };\nconst word = (text, x, y, size, color, parent, anchor) => { const t = add('text', {x, y, 'font-size': size, fill: color, 'text-anchor': anchor || 'middle',\n  'font-family': '\"Hannotate SC\", \"HanziPen SC\", \"PingFang SC\", sans-serif', 'dominant-baseline': 'middle'}, parent); t.textContent = text; return t; };\nconst show = (node, at, ms) => node.animate([{opacity: 0}, {opacity: 1}], {delay: at, duration: ms || 300, fill: 'both'});\n// 用户 IP 的独立动画（Figma『ip汇报』节点 792:1710，2026-11-20）：纯黑圆身、两只白色大眼睛带黑瞳孔，无嘴无四肢。\n// 全部是矢量 SVG + Web Animations，动作只做整组变换（缩放 / 位移 / 旋转 / 透明度），不扭曲任何像素，所以不会撕裂。\n// 比例与 tools/doodle.py 的 Doodle.ip() 一致：圆眼 0.38 r、扁眼 0.42×0.26 r，眼心 ±0.42 r、-0.12 r，瞳孔外留白边。\n// params:\n//   c [x, y] 层内中心；r 半径；flat -1/1 扁眼在哪一侧；dir0 [dx, dy] 初始视线；ink 身体颜色\n//   actions [{type, t(ms), dir, dur, ang}]，type ∈ appear look blink nod tilt wiggle hop happy\n// In the film the Skill prepends an SVG kit (NS, svg, add …); stand-alone renders have none, so use our own names.\nconst XNS = 'http://www.w3.org/2000/svg';\nconst stage = (typeof svg !== 'undefined') ? svg : (() => { const s = document.createElementNS(XNS, 'svg');\n  s.setAttribute('width', ctx.width); s.setAttribute('height', ctx.height); root.appendChild(s); return s; })();\nstage.style.overflow = 'visible';\nconst el = (tag, attrs, parent) => { const n = document.createElementNS(XNS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || stage).appendChild(n); return n; };\nconst live = (n, origin) => { n.style.transformBox = 'fill-box'; n.style.transformOrigin = origin || 'center'; return n; };\nconst go = (node, frames, t, dur, fill, easing) => node.animate(frames, { delay: Math.max(0, t), duration: dur, fill: fill || 'none', easing: easing || 'ease-in-out' });\nconst unit = (d) => { const L = Math.hypot(d[0], d[1]) || 1; return [d[0] / L, d[1] / L]; };\nconst BLACK = p.ink || '#141414', WHITE = '#FFFFFF';\nconst [cx, cy] = p.c, r = p.r, flat = p.flat || -1;\nconst actions = (p.actions || []).slice().sort((a, b) => a.t - b.t);\nconst appearAt = (actions.find((a) => a.type === 'appear') || { t: null }).t;\n\n// layers: place (static position) > shadow, dots, pop > hop > tilt > breathe > body + face\nconst place = el('g', { transform: `translate(${cx} ${cy})` });\nconst shadow = live(el('g', {}, place));\nel('ellipse', { cx: 0, cy: r * 1.17, rx: r * 0.70, ry: r * 0.12, fill: '#000000', opacity: 0.13 }, shadow);\nconst pop = live(el('g', {}, place), '50% 100%');\nconst hop = live(el('g', {}, pop), '50% 100%');\nconst tilt = live(el('g', {}, hop), '50% 100%');\nconst breathe = live(el('g', {}, tilt), '50% 100%');\nel('circle', { cx: 0, cy: 0, r: r, fill: BLACK }, breathe);\nconst face = el('g', {}, breathe);\nconst faceMove = live(el('g', {}, face));\nconst openEyes = el('g', {}, faceMove), happyEyes = el('g', { opacity: 0 }, faceMove);\nconst eyes = [];\nlet clipN = 0;\n[-1, 1].forEach((side) => {\n  const isFlat = side === flat;\n  const rx = (isFlat ? 0.42 : 0.38) * r, ry = (isFlat ? 0.26 : 0.38) * r;\n  const pr = Math.min(rx, ry) * (isFlat ? 0.76 : 0.52), m = isFlat ? 0.68 : 0.80;\n  const ex = side * 0.42 * r, ey = -0.12 * r;\n  const at = el('g', { transform: `translate(${ex} ${ey})` }, openEyes);\n  const lid = live(el('g', {}, at));                       // blink: squash this group vertically\n  const id = `ipclip${Math.round(cx)}_${Math.round(cy)}_${clipN++}`;\n  const cp = el('clipPath', { id }, stage);\n  el('ellipse', { cx: 0, cy: 0, rx, ry }, cp);\n  el('ellipse', { cx: 0, cy: 0, rx, ry, fill: WHITE }, lid);\n  const holder = el('g', { 'clip-path': `url(#${id})` }, lid);\n  const pupil = live(el('g', {}, holder));\n  el('circle', { cx: 0, cy: 0, r: pr, fill: BLACK }, pupil);\n  el('path', { d: `M ${ex - 0.26 * r} ${ey + 0.07 * r} Q ${ex} ${ey - 0.30 * r} ${ex + 0.26 * r} ${ey + 0.07 * r}`, stroke: WHITE,\n               'stroke-width': 0.12 * r, 'stroke-linecap': 'round', fill: 'none' }, happyEyes);\n  eyes.push({ lid, pupil, travel: [(rx - pr) * m, (ry - pr) * m] });\n});\n// where the pupils point (and the face slides a little toward the look)\nconst lookFrames = (d) => { const u = unit(d); return { pupil: (e) => `translate(${u[0] * e.travel[0]}px, ${u[1] * e.travel[1]}px)`,\n                                                      face: `translate(${u[0] * 0.10 * r}px, ${u[1] * 0.07 * r}px)` }; };\nlet dir = p.dir0 || [-1, 0];\nconst settle = (d, t, dur) => {\n  const from = lookFrames(dir), to = lookFrames(d);\n  eyes.forEach((e) => go(e.pupil, [{ transform: from.pupil(e) }, { transform: to.pupil(e) }], t, dur, 'forwards', 'cubic-bezier(.3,.9,.4,1.15)'));\n  go(faceMove, [{ transform: from.face }, { transform: to.face }], t, dur, 'forwards');\n  dir = d;\n};\nsettle(dir, 0, 1);\n\n// appear: four small dots fly together and the body pops out of them, eyes open last\nif (appearAt !== null) {\n  const D = 720;\n  go(pop, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1.16)', offset: 0.72 }, { transform: 'scale(1)' }],\n     appearAt, D, 'both', 'ease-out');\n  go(shadow, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1)' }], appearAt, D, 'both');\n  [[-0.95, -1.25], [1.25, -0.25], [0.15, 1.0], [-1.3, 0.35]].forEach(([ox, oy], i) => {\n    const dot = live(el('circle', { cx: 0, cy: 0, r: r * 0.22, fill: BLACK }, place));\n    const off = `translate(${ox * r}px, ${oy * r}px)`;\n    go(dot, [{ opacity: 0, transform: `${off} scale(1)` }, { opacity: 1, transform: `${off} scale(1)`, offset: 0.08 },\n             { opacity: 1, transform: 'translate(0px, 0px) scale(0.7)', offset: 0.5 + i * 0.02 }, { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)', offset: 0.62 },\n             { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)' }], appearAt, D, 'both', 'ease-in');\n  });\n  eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(0.06)' }, { transform: 'scaleY(0.06)', offset: 0.7 }, { transform: 'scaleY(1)' }], appearAt, D + 160, 'backwards'));\n}\n// breathing while idle (its own group, so it never fights the other moves)\ngo(breathe, [{ transform: 'scale(1, 1)' }, { transform: 'scale(1.015, 0.975)' }, { transform: 'scale(1, 1)' }], (appearAt || 0) + 760, 1900, 'none').effect.updateTiming({ iterations: Infinity });\n\nfor (const a of actions) {\n  const t = a.t;\n  if (a.type === 'look') settle(a.dir || dir, t, a.dur || 280);\n  if (a.type === 'blink') eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(1)' }, { transform: 'scaleY(0.06)', offset: 0.45 }, { transform: 'scaleY(1)' }], t, a.dur || 180));\n  if (a.type === 'nod') go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: `translateY(${0.07 * r}px) scale(1.05, 0.93)`, offset: 0.25 },\n                                 { transform: 'translateY(0px) scale(1, 1)', offset: 0.5 }, { transform: `translateY(${0.06 * r}px) scale(1.04, 0.95)`, offset: 0.75 },\n                                 { transform: 'translateY(0px) scale(1, 1)' }], t, a.dur || 700);\n  if (a.type === 'tilt') { const g = a.ang || 9; go(tilt, [{ transform: 'rotate(0deg)' }, { transform: `rotate(${g}deg)`, offset: 0.3 },\n                                                             { transform: `rotate(${g * 0.85}deg)`, offset: 0.7 }, { transform: 'rotate(0deg)' }], t, a.dur || 1000); }\n  if (a.type === 'wiggle') go(tilt, [{ transform: 'rotate(0deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(7deg)' }, { transform: 'rotate(-5deg)' },\n                                     { transform: 'rotate(3deg)' }, { transform: 'rotate(0deg)' }], t, a.dur || 820);\n  if (a.type === 'hop' || a.type === 'happy') {\n    const D = a.dur || 720, up = -(a.height || 0.34) * r;\n    go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: 'translateY(0px) scale(1.13, 0.85)', offset: 0.18 },\n             { transform: `translateY(${up}px) scale(0.92, 1.1)`, offset: 0.45 }, { transform: 'translateY(0px) scale(1.1, 0.9)', offset: 0.76 },\n             { transform: 'translateY(0px) scale(1, 1)' }], t, D);\n    go(shadow, [{ transform: 'scale(1)' }, { transform: 'scale(1.08)', offset: 0.18 }, { transform: 'scale(0.7)', offset: 0.45 },\n                { transform: 'scale(1.08)', offset: 0.76 }, { transform: 'scale(1)' }], t, D);\n    if (a.type === 'happy') {\n      const H = a.hold || 1300;\n      go(openEyes, [{ opacity: 1 }, { opacity: 0, offset: 0.06 }, { opacity: 0, offset: 0.94 }, { opacity: 1 }], t, H, 'none', 'linear');\n      go(happyEyes, [{ opacity: 0 }, { opacity: 1, offset: 0.06 }, { opacity: 1, offset: 0.94 }, { opacity: 0 }], t, H, 'none', 'linear');\n    }\n  }\n}\n",
+      "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+      "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+      "moments": [
+       10403,
+       10973,
+       11515
+      ],
+      "c": [
+       172.3,
+       215.2
+      ],
+      "r": 107.8,
+      "flat": -1,
+      "dir0": [
+       -0.972,
+       -0.233
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": 10403
+       },
+       {
+        "type": "look",
+        "t": 10973,
+        "dir": [
+         -0.972,
+         -0.233
+        ]
+       },
+       {
+        "type": "happy",
+        "t": 11515
+       }
+      ]
+     },
+     "pen": false
     }
    ],
    "camera": [
@@ -332,7 +353,7 @@
      "start_beat": "p02b1",
      "end_beat": "p02b1",
      "lead": 0.1,
-     "hold": 0.91,
+     "hold": 1.82,
      "actions": [
       {
        "type": "illustration",
@@ -359,15 +380,6 @@
         {
          "id": "height_dim",
          "box": [
-          0.43,
-          0,
-          0.5,
-          1
-         ]
-        },
-        {
-         "id": "ip_body",
-         "box": [
           0,
           0,
           1,
@@ -378,15 +390,6 @@
        "drawing": {
         "sketch": false
        },
-       "motion": [
-        {
-         "type": "part_bob",
-         "part": "ip_body",
-         "at": 3.55,
-         "seconds": 0.6,
-         "strength": 2.6
-        }
-       ],
        "pen": false
       }
      ]
@@ -572,6 +575,64 @@
       ]
      },
      "pen": false
+    },
+    {
+     "recipe": "custom",
+     "space": "board",
+     "x": 716,
+     "y": 664,
+     "width": 293,
+     "height": 320,
+     "at": 0.0,
+     "seconds": 4.6,
+     "visual": "v02-ip",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "script": "\nconst NS = 'http://www.w3.org/2000/svg', W = ctx.width, H = ctx.height;\nconst svg = document.createElementNS(NS, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H); root.appendChild(svg);\nconst add = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || svg).appendChild(n); return n; };\nconst word = (text, x, y, size, color, parent, anchor) => { const t = add('text', {x, y, 'font-size': size, fill: color, 'text-anchor': anchor || 'middle',\n  'font-family': '\"Hannotate SC\", \"HanziPen SC\", \"PingFang SC\", sans-serif', 'dominant-baseline': 'middle'}, parent); t.textContent = text; return t; };\nconst show = (node, at, ms) => node.animate([{opacity: 0}, {opacity: 1}], {delay: at, duration: ms || 300, fill: 'both'});\n// 用户 IP 的独立动画（Figma『ip汇报』节点 792:1710，2026-11-20）：纯黑圆身、两只白色大眼睛带黑瞳孔，无嘴无四肢。\n// 全部是矢量 SVG + Web Animations，动作只做整组变换（缩放 / 位移 / 旋转 / 透明度），不扭曲任何像素，所以不会撕裂。\n// 比例与 tools/doodle.py 的 Doodle.ip() 一致：圆眼 0.38 r、扁眼 0.42×0.26 r，眼心 ±0.42 r、-0.12 r，瞳孔外留白边。\n// params:\n//   c [x, y] 层内中心；r 半径；flat -1/1 扁眼在哪一侧；dir0 [dx, dy] 初始视线；ink 身体颜色\n//   actions [{type, t(ms), dir, dur, ang}]，type ∈ appear look blink nod tilt wiggle hop happy\n// In the film the Skill prepends an SVG kit (NS, svg, add …); stand-alone renders have none, so use our own names.\nconst XNS = 'http://www.w3.org/2000/svg';\nconst stage = (typeof svg !== 'undefined') ? svg : (() => { const s = document.createElementNS(XNS, 'svg');\n  s.setAttribute('width', ctx.width); s.setAttribute('height', ctx.height); root.appendChild(s); return s; })();\nstage.style.overflow = 'visible';\nconst el = (tag, attrs, parent) => { const n = document.createElementNS(XNS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || stage).appendChild(n); return n; };\nconst live = (n, origin) => { n.style.transformBox = 'fill-box'; n.style.transformOrigin = origin || 'center'; return n; };\nconst go = (node, frames, t, dur, fill, easing) => node.animate(frames, { delay: Math.max(0, t), duration: dur, fill: fill || 'none', easing: easing || 'ease-in-out' });\nconst unit = (d) => { const L = Math.hypot(d[0], d[1]) || 1; return [d[0] / L, d[1] / L]; };\nconst BLACK = p.ink || '#141414', WHITE = '#FFFFFF';\nconst [cx, cy] = p.c, r = p.r, flat = p.flat || -1;\nconst actions = (p.actions || []).slice().sort((a, b) => a.t - b.t);\nconst appearAt = (actions.find((a) => a.type === 'appear') || { t: null }).t;\n\n// layers: place (static position) > shadow, dots, pop > hop > tilt > breathe > body + face\nconst place = el('g', { transform: `translate(${cx} ${cy})` });\nconst shadow = live(el('g', {}, place));\nel('ellipse', { cx: 0, cy: r * 1.17, rx: r * 0.70, ry: r * 0.12, fill: '#000000', opacity: 0.13 }, shadow);\nconst pop = live(el('g', {}, place), '50% 100%');\nconst hop = live(el('g', {}, pop), '50% 100%');\nconst tilt = live(el('g', {}, hop), '50% 100%');\nconst breathe = live(el('g', {}, tilt), '50% 100%');\nel('circle', { cx: 0, cy: 0, r: r, fill: BLACK }, breathe);\nconst face = el('g', {}, breathe);\nconst faceMove = live(el('g', {}, face));\nconst openEyes = el('g', {}, faceMove), happyEyes = el('g', { opacity: 0 }, faceMove);\nconst eyes = [];\nlet clipN = 0;\n[-1, 1].forEach((side) => {\n  const isFlat = side === flat;\n  const rx = (isFlat ? 0.42 : 0.38) * r, ry = (isFlat ? 0.26 : 0.38) * r;\n  const pr = Math.min(rx, ry) * (isFlat ? 0.76 : 0.52), m = isFlat ? 0.68 : 0.80;\n  const ex = side * 0.42 * r, ey = -0.12 * r;\n  const at = el('g', { transform: `translate(${ex} ${ey})` }, openEyes);\n  const lid = live(el('g', {}, at));                       // blink: squash this group vertically\n  const id = `ipclip${Math.round(cx)}_${Math.round(cy)}_${clipN++}`;\n  const cp = el('clipPath', { id }, stage);\n  el('ellipse', { cx: 0, cy: 0, rx, ry }, cp);\n  el('ellipse', { cx: 0, cy: 0, rx, ry, fill: WHITE }, lid);\n  const holder = el('g', { 'clip-path': `url(#${id})` }, lid);\n  const pupil = live(el('g', {}, holder));\n  el('circle', { cx: 0, cy: 0, r: pr, fill: BLACK }, pupil);\n  el('path', { d: `M ${ex - 0.26 * r} ${ey + 0.07 * r} Q ${ex} ${ey - 0.30 * r} ${ex + 0.26 * r} ${ey + 0.07 * r}`, stroke: WHITE,\n               'stroke-width': 0.12 * r, 'stroke-linecap': 'round', fill: 'none' }, happyEyes);\n  eyes.push({ lid, pupil, travel: [(rx - pr) * m, (ry - pr) * m] });\n});\n// where the pupils point (and the face slides a little toward the look)\nconst lookFrames = (d) => { const u = unit(d); return { pupil: (e) => `translate(${u[0] * e.travel[0]}px, ${u[1] * e.travel[1]}px)`,\n                                                      face: `translate(${u[0] * 0.10 * r}px, ${u[1] * 0.07 * r}px)` }; };\nlet dir = p.dir0 || [-1, 0];\nconst settle = (d, t, dur) => {\n  const from = lookFrames(dir), to = lookFrames(d);\n  eyes.forEach((e) => go(e.pupil, [{ transform: from.pupil(e) }, { transform: to.pupil(e) }], t, dur, 'forwards', 'cubic-bezier(.3,.9,.4,1.15)'));\n  go(faceMove, [{ transform: from.face }, { transform: to.face }], t, dur, 'forwards');\n  dir = d;\n};\nsettle(dir, 0, 1);\n\n// appear: four small dots fly together and the body pops out of them, eyes open last\nif (appearAt !== null) {\n  const D = 720;\n  go(pop, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1.16)', offset: 0.72 }, { transform: 'scale(1)' }],\n     appearAt, D, 'both', 'ease-out');\n  go(shadow, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1)' }], appearAt, D, 'both');\n  [[-0.95, -1.25], [1.25, -0.25], [0.15, 1.0], [-1.3, 0.35]].forEach(([ox, oy], i) => {\n    const dot = live(el('circle', { cx: 0, cy: 0, r: r * 0.22, fill: BLACK }, place));\n    const off = `translate(${ox * r}px, ${oy * r}px)`;\n    go(dot, [{ opacity: 0, transform: `${off} scale(1)` }, { opacity: 1, transform: `${off} scale(1)`, offset: 0.08 },\n             { opacity: 1, transform: 'translate(0px, 0px) scale(0.7)', offset: 0.5 + i * 0.02 }, { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)', offset: 0.62 },\n             { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)' }], appearAt, D, 'both', 'ease-in');\n  });\n  eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(0.06)' }, { transform: 'scaleY(0.06)', offset: 0.7 }, { transform: 'scaleY(1)' }], appearAt, D + 160, 'backwards'));\n}\n// breathing while idle (its own group, so it never fights the other moves)\ngo(breathe, [{ transform: 'scale(1, 1)' }, { transform: 'scale(1.015, 0.975)' }, { transform: 'scale(1, 1)' }], (appearAt || 0) + 760, 1900, 'none').effect.updateTiming({ iterations: Infinity });\n\nfor (const a of actions) {\n  const t = a.t;\n  if (a.type === 'look') settle(a.dir || dir, t, a.dur || 280);\n  if (a.type === 'blink') eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(1)' }, { transform: 'scaleY(0.06)', offset: 0.45 }, { transform: 'scaleY(1)' }], t, a.dur || 180));\n  if (a.type === 'nod') go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: `translateY(${0.07 * r}px) scale(1.05, 0.93)`, offset: 0.25 },\n                                 { transform: 'translateY(0px) scale(1, 1)', offset: 0.5 }, { transform: `translateY(${0.06 * r}px) scale(1.04, 0.95)`, offset: 0.75 },\n                                 { transform: 'translateY(0px) scale(1, 1)' }], t, a.dur || 700);\n  if (a.type === 'tilt') { const g = a.ang || 9; go(tilt, [{ transform: 'rotate(0deg)' }, { transform: `rotate(${g}deg)`, offset: 0.3 },\n                                                             { transform: `rotate(${g * 0.85}deg)`, offset: 0.7 }, { transform: 'rotate(0deg)' }], t, a.dur || 1000); }\n  if (a.type === 'wiggle') go(tilt, [{ transform: 'rotate(0deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(7deg)' }, { transform: 'rotate(-5deg)' },\n                                     { transform: 'rotate(3deg)' }, { transform: 'rotate(0deg)' }], t, a.dur || 820);\n  if (a.type === 'hop' || a.type === 'happy') {\n    const D = a.dur || 720, up = -(a.height || 0.34) * r;\n    go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: 'translateY(0px) scale(1.13, 0.85)', offset: 0.18 },\n             { transform: `translateY(${up}px) scale(0.92, 1.1)`, offset: 0.45 }, { transform: 'translateY(0px) scale(1.1, 0.9)', offset: 0.76 },\n             { transform: 'translateY(0px) scale(1, 1)' }], t, D);\n    go(shadow, [{ transform: 'scale(1)' }, { transform: 'scale(1.08)', offset: 0.18 }, { transform: 'scale(0.7)', offset: 0.45 },\n                { transform: 'scale(1.08)', offset: 0.76 }, { transform: 'scale(1)' }], t, D);\n    if (a.type === 'happy') {\n      const H = a.hold || 1300;\n      go(openEyes, [{ opacity: 1 }, { opacity: 0, offset: 0.06 }, { opacity: 0, offset: 0.94 }, { opacity: 1 }], t, H, 'none', 'linear');\n      go(happyEyes, [{ opacity: 0 }, { opacity: 1, offset: 0.06 }, { opacity: 1, offset: 0.94 }, { opacity: 0 }], t, H, 'none', 'linear');\n    }\n  }\n}\n",
+      "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+      "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+      "moments": [
+       450,
+       1200,
+       2300,
+       3408
+      ],
+      "c": [
+       146.6,
+       183.2
+      ],
+      "r": 91.4,
+      "flat": -1,
+      "dir0": [
+       -0.996,
+       -0.089
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": 450
+       },
+       {
+        "type": "look",
+        "t": 1200,
+        "dir": [
+         -0.996,
+         -0.089
+        ]
+       },
+       {
+        "type": "blink",
+        "t": 2300
+       },
+       {
+        "type": "nod",
+        "t": 3408
+       }
+      ]
+     },
+     "pen": false
     }
    ],
    "transition": {
@@ -608,7 +669,7 @@
      "start_beat": "p02b2",
      "end_beat": "p02b3",
      "lead": 0.25,
-     "hold": 2.73,
+     "hold": 3.48,
      "actions": [
       {
        "type": "illustration",
@@ -642,15 +703,6 @@
          ]
         },
         {
-         "id": "ip_body",
-         "box": [
-          0.8703,
-          0.0932,
-          0.9982,
-          0.2119
-         ]
-        },
-        {
          "id": "beads_row",
          "box": [
           0,
@@ -673,36 +725,6 @@
         "sketch": false,
         "colouring": "parts"
        },
-       "motion": [
-        {
-         "type": "part_tilt",
-         "part": "ip_body",
-         "at": 7.3,
-         "seconds": 0.8,
-         "strength": 4.0
-        },
-        {
-         "type": "part_nod",
-         "part": "ip_body",
-         "at": 8.2,
-         "seconds": 0.7,
-         "strength": 2.6
-        },
-        {
-         "type": "part_wave",
-         "part": "ip_body",
-         "at": 9.1,
-         "seconds": 0.9,
-         "strength": 2.4
-        },
-        {
-         "type": "part_bob",
-         "part": "ip_body",
-         "at": 10.1,
-         "seconds": 0.7,
-         "strength": 2.6
-        }
-       ],
        "pen": false
       }
      ]
@@ -909,6 +931,92 @@
       "tail": "bottom-left",
       "fill": "#FFFFFF"
      }
+    },
+    {
+     "recipe": "custom",
+     "space": "board",
+     "x": 1021,
+     "y": 388,
+     "width": 211,
+     "height": 231,
+     "at": 0.0,
+     "seconds": 11.14,
+     "visual": "v02s-ip",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "script": "\nconst NS = 'http://www.w3.org/2000/svg', W = ctx.width, H = ctx.height;\nconst svg = document.createElementNS(NS, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H); root.appendChild(svg);\nconst add = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || svg).appendChild(n); return n; };\nconst word = (text, x, y, size, color, parent, anchor) => { const t = add('text', {x, y, 'font-size': size, fill: color, 'text-anchor': anchor || 'middle',\n  'font-family': '\"Hannotate SC\", \"HanziPen SC\", \"PingFang SC\", sans-serif', 'dominant-baseline': 'middle'}, parent); t.textContent = text; return t; };\nconst show = (node, at, ms) => node.animate([{opacity: 0}, {opacity: 1}], {delay: at, duration: ms || 300, fill: 'both'});\n// 用户 IP 的独立动画（Figma『ip汇报』节点 792:1710，2026-11-20）：纯黑圆身、两只白色大眼睛带黑瞳孔，无嘴无四肢。\n// 全部是矢量 SVG + Web Animations，动作只做整组变换（缩放 / 位移 / 旋转 / 透明度），不扭曲任何像素，所以不会撕裂。\n// 比例与 tools/doodle.py 的 Doodle.ip() 一致：圆眼 0.38 r、扁眼 0.42×0.26 r，眼心 ±0.42 r、-0.12 r，瞳孔外留白边。\n// params:\n//   c [x, y] 层内中心；r 半径；flat -1/1 扁眼在哪一侧；dir0 [dx, dy] 初始视线；ink 身体颜色\n//   actions [{type, t(ms), dir, dur, ang}]，type ∈ appear look blink nod tilt wiggle hop happy\n// In the film the Skill prepends an SVG kit (NS, svg, add …); stand-alone renders have none, so use our own names.\nconst XNS = 'http://www.w3.org/2000/svg';\nconst stage = (typeof svg !== 'undefined') ? svg : (() => { const s = document.createElementNS(XNS, 'svg');\n  s.setAttribute('width', ctx.width); s.setAttribute('height', ctx.height); root.appendChild(s); return s; })();\nstage.style.overflow = 'visible';\nconst el = (tag, attrs, parent) => { const n = document.createElementNS(XNS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || stage).appendChild(n); return n; };\nconst live = (n, origin) => { n.style.transformBox = 'fill-box'; n.style.transformOrigin = origin || 'center'; return n; };\nconst go = (node, frames, t, dur, fill, easing) => node.animate(frames, { delay: Math.max(0, t), duration: dur, fill: fill || 'none', easing: easing || 'ease-in-out' });\nconst unit = (d) => { const L = Math.hypot(d[0], d[1]) || 1; return [d[0] / L, d[1] / L]; };\nconst BLACK = p.ink || '#141414', WHITE = '#FFFFFF';\nconst [cx, cy] = p.c, r = p.r, flat = p.flat || -1;\nconst actions = (p.actions || []).slice().sort((a, b) => a.t - b.t);\nconst appearAt = (actions.find((a) => a.type === 'appear') || { t: null }).t;\n\n// layers: place (static position) > shadow, dots, pop > hop > tilt > breathe > body + face\nconst place = el('g', { transform: `translate(${cx} ${cy})` });\nconst shadow = live(el('g', {}, place));\nel('ellipse', { cx: 0, cy: r * 1.17, rx: r * 0.70, ry: r * 0.12, fill: '#000000', opacity: 0.13 }, shadow);\nconst pop = live(el('g', {}, place), '50% 100%');\nconst hop = live(el('g', {}, pop), '50% 100%');\nconst tilt = live(el('g', {}, hop), '50% 100%');\nconst breathe = live(el('g', {}, tilt), '50% 100%');\nel('circle', { cx: 0, cy: 0, r: r, fill: BLACK }, breathe);\nconst face = el('g', {}, breathe);\nconst faceMove = live(el('g', {}, face));\nconst openEyes = el('g', {}, faceMove), happyEyes = el('g', { opacity: 0 }, faceMove);\nconst eyes = [];\nlet clipN = 0;\n[-1, 1].forEach((side) => {\n  const isFlat = side === flat;\n  const rx = (isFlat ? 0.42 : 0.38) * r, ry = (isFlat ? 0.26 : 0.38) * r;\n  const pr = Math.min(rx, ry) * (isFlat ? 0.76 : 0.52), m = isFlat ? 0.68 : 0.80;\n  const ex = side * 0.42 * r, ey = -0.12 * r;\n  const at = el('g', { transform: `translate(${ex} ${ey})` }, openEyes);\n  const lid = live(el('g', {}, at));                       // blink: squash this group vertically\n  const id = `ipclip${Math.round(cx)}_${Math.round(cy)}_${clipN++}`;\n  const cp = el('clipPath', { id }, stage);\n  el('ellipse', { cx: 0, cy: 0, rx, ry }, cp);\n  el('ellipse', { cx: 0, cy: 0, rx, ry, fill: WHITE }, lid);\n  const holder = el('g', { 'clip-path': `url(#${id})` }, lid);\n  const pupil = live(el('g', {}, holder));\n  el('circle', { cx: 0, cy: 0, r: pr, fill: BLACK }, pupil);\n  el('path', { d: `M ${ex - 0.26 * r} ${ey + 0.07 * r} Q ${ex} ${ey - 0.30 * r} ${ex + 0.26 * r} ${ey + 0.07 * r}`, stroke: WHITE,\n               'stroke-width': 0.12 * r, 'stroke-linecap': 'round', fill: 'none' }, happyEyes);\n  eyes.push({ lid, pupil, travel: [(rx - pr) * m, (ry - pr) * m] });\n});\n// where the pupils point (and the face slides a little toward the look)\nconst lookFrames = (d) => { const u = unit(d); return { pupil: (e) => `translate(${u[0] * e.travel[0]}px, ${u[1] * e.travel[1]}px)`,\n                                                      face: `translate(${u[0] * 0.10 * r}px, ${u[1] * 0.07 * r}px)` }; };\nlet dir = p.dir0 || [-1, 0];\nconst settle = (d, t, dur) => {\n  const from = lookFrames(dir), to = lookFrames(d);\n  eyes.forEach((e) => go(e.pupil, [{ transform: from.pupil(e) }, { transform: to.pupil(e) }], t, dur, 'forwards', 'cubic-bezier(.3,.9,.4,1.15)'));\n  go(faceMove, [{ transform: from.face }, { transform: to.face }], t, dur, 'forwards');\n  dir = d;\n};\nsettle(dir, 0, 1);\n\n// appear: four small dots fly together and the body pops out of them, eyes open last\nif (appearAt !== null) {\n  const D = 720;\n  go(pop, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1.16)', offset: 0.72 }, { transform: 'scale(1)' }],\n     appearAt, D, 'both', 'ease-out');\n  go(shadow, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1)' }], appearAt, D, 'both');\n  [[-0.95, -1.25], [1.25, -0.25], [0.15, 1.0], [-1.3, 0.35]].forEach(([ox, oy], i) => {\n    const dot = live(el('circle', { cx: 0, cy: 0, r: r * 0.22, fill: BLACK }, place));\n    const off = `translate(${ox * r}px, ${oy * r}px)`;\n    go(dot, [{ opacity: 0, transform: `${off} scale(1)` }, { opacity: 1, transform: `${off} scale(1)`, offset: 0.08 },\n             { opacity: 1, transform: 'translate(0px, 0px) scale(0.7)', offset: 0.5 + i * 0.02 }, { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)', offset: 0.62 },\n             { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)' }], appearAt, D, 'both', 'ease-in');\n  });\n  eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(0.06)' }, { transform: 'scaleY(0.06)', offset: 0.7 }, { transform: 'scaleY(1)' }], appearAt, D + 160, 'backwards'));\n}\n// breathing while idle (its own group, so it never fights the other moves)\ngo(breathe, [{ transform: 'scale(1, 1)' }, { transform: 'scale(1.015, 0.975)' }, { transform: 'scale(1, 1)' }], (appearAt || 0) + 760, 1900, 'none').effect.updateTiming({ iterations: Infinity });\n\nfor (const a of actions) {\n  const t = a.t;\n  if (a.type === 'look') settle(a.dir || dir, t, a.dur || 280);\n  if (a.type === 'blink') eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(1)' }, { transform: 'scaleY(0.06)', offset: 0.45 }, { transform: 'scaleY(1)' }], t, a.dur || 180));\n  if (a.type === 'nod') go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: `translateY(${0.07 * r}px) scale(1.05, 0.93)`, offset: 0.25 },\n                                 { transform: 'translateY(0px) scale(1, 1)', offset: 0.5 }, { transform: `translateY(${0.06 * r}px) scale(1.04, 0.95)`, offset: 0.75 },\n                                 { transform: 'translateY(0px) scale(1, 1)' }], t, a.dur || 700);\n  if (a.type === 'tilt') { const g = a.ang || 9; go(tilt, [{ transform: 'rotate(0deg)' }, { transform: `rotate(${g}deg)`, offset: 0.3 },\n                                                             { transform: `rotate(${g * 0.85}deg)`, offset: 0.7 }, { transform: 'rotate(0deg)' }], t, a.dur || 1000); }\n  if (a.type === 'wiggle') go(tilt, [{ transform: 'rotate(0deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(7deg)' }, { transform: 'rotate(-5deg)' },\n                                     { transform: 'rotate(3deg)' }, { transform: 'rotate(0deg)' }], t, a.dur || 820);\n  if (a.type === 'hop' || a.type === 'happy') {\n    const D = a.dur || 720, up = -(a.height || 0.34) * r;\n    go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: 'translateY(0px) scale(1.13, 0.85)', offset: 0.18 },\n             { transform: `translateY(${up}px) scale(0.92, 1.1)`, offset: 0.45 }, { transform: 'translateY(0px) scale(1.1, 0.9)', offset: 0.76 },\n             { transform: 'translateY(0px) scale(1, 1)' }], t, D);\n    go(shadow, [{ transform: 'scale(1)' }, { transform: 'scale(1.08)', offset: 0.18 }, { transform: 'scale(0.7)', offset: 0.45 },\n                { transform: 'scale(1.08)', offset: 0.76 }, { transform: 'scale(1)' }], t, D);\n    if (a.type === 'happy') {\n      const H = a.hold || 1300;\n      go(openEyes, [{ opacity: 1 }, { opacity: 0, offset: 0.06 }, { opacity: 0, offset: 0.94 }, { opacity: 1 }], t, H, 'none', 'linear');\n      go(happyEyes, [{ opacity: 0 }, { opacity: 1, offset: 0.06 }, { opacity: 1, offset: 0.94 }, { opacity: 0 }], t, H, 'none', 'linear');\n    }\n  }\n}\n",
+      "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+      "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+      "moments": [
+       400,
+       790,
+       2000,
+       3268,
+       6797,
+       8246,
+       8468,
+       10007
+      ],
+      "c": [
+       105.1,
+       131.8
+      ],
+      "r": 65.9,
+      "flat": -1,
+      "dir0": [
+       -0.998,
+       0.068
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": 400
+       },
+       {
+        "type": "look",
+        "t": 790,
+        "dir": [
+         -0.998,
+         0.068
+        ]
+       },
+       {
+        "type": "blink",
+        "t": 2000
+       },
+       {
+        "type": "look",
+        "t": 3268,
+        "dir": [
+         -0.98,
+         0.2
+        ]
+       },
+       {
+        "type": "nod",
+        "t": 6797
+       },
+       {
+        "type": "look",
+        "t": 8246,
+        "dir": [
+         -0.163,
+         0.987
+        ]
+       },
+       {
+        "type": "blink",
+        "t": 8468
+       },
+       {
+        "type": "happy",
+        "t": 10007
+       }
+      ]
+     },
+     "pen": false
     }
    ],
    "transition": {
@@ -942,7 +1050,7 @@
      "start_beat": "p03b1",
      "end_beat": "p03b1",
      "lead": 0.25,
-     "hold": 2.02,
+     "hold": 2.68,
      "actions": [
       {
        "type": "illustration",
@@ -957,15 +1065,6 @@
        "visual": "v03-make",
        "weight": 3.0,
        "parts": [
-        {
-         "id": "ip_body",
-         "box": [
-          0.7682,
-          0.1509,
-          0.9298,
-          0.2883
-         ]
-        },
         {
          "id": "win_a",
          "box": [
@@ -1009,36 +1108,6 @@
         "sketch": false,
         "colouring": "parts"
        },
-       "motion": [
-        {
-         "type": "part_tilt",
-         "part": "ip_body",
-         "at": 1.2,
-         "seconds": 0.8,
-         "strength": 4.0
-        },
-        {
-         "type": "part_bob",
-         "part": "ip_body",
-         "at": 3.4,
-         "seconds": 0.7,
-         "strength": 2.6
-        },
-        {
-         "type": "part_wave",
-         "part": "ip_body",
-         "at": 4.8,
-         "seconds": 0.9,
-         "strength": 2.4
-        },
-        {
-         "type": "part_nod",
-         "part": "ip_body",
-         "at": 6.6,
-         "seconds": 0.7,
-         "strength": 2.6
-        }
-       ],
        "pen": false
       }
      ]
@@ -1165,6 +1234,92 @@
       "color": "#22262B",
       "accent": "#22262B"
      }
+    },
+    {
+     "recipe": "custom",
+     "space": "board",
+     "x": 894,
+     "y": 441,
+     "width": 275,
+     "height": 301,
+     "at": 0.0,
+     "seconds": 9.04,
+     "visual": "v03-ip",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "script": "\nconst NS = 'http://www.w3.org/2000/svg', W = ctx.width, H = ctx.height;\nconst svg = document.createElementNS(NS, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H); root.appendChild(svg);\nconst add = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || svg).appendChild(n); return n; };\nconst word = (text, x, y, size, color, parent, anchor) => { const t = add('text', {x, y, 'font-size': size, fill: color, 'text-anchor': anchor || 'middle',\n  'font-family': '\"Hannotate SC\", \"HanziPen SC\", \"PingFang SC\", sans-serif', 'dominant-baseline': 'middle'}, parent); t.textContent = text; return t; };\nconst show = (node, at, ms) => node.animate([{opacity: 0}, {opacity: 1}], {delay: at, duration: ms || 300, fill: 'both'});\n// 用户 IP 的独立动画（Figma『ip汇报』节点 792:1710，2026-11-20）：纯黑圆身、两只白色大眼睛带黑瞳孔，无嘴无四肢。\n// 全部是矢量 SVG + Web Animations，动作只做整组变换（缩放 / 位移 / 旋转 / 透明度），不扭曲任何像素，所以不会撕裂。\n// 比例与 tools/doodle.py 的 Doodle.ip() 一致：圆眼 0.38 r、扁眼 0.42×0.26 r，眼心 ±0.42 r、-0.12 r，瞳孔外留白边。\n// params:\n//   c [x, y] 层内中心；r 半径；flat -1/1 扁眼在哪一侧；dir0 [dx, dy] 初始视线；ink 身体颜色\n//   actions [{type, t(ms), dir, dur, ang}]，type ∈ appear look blink nod tilt wiggle hop happy\n// In the film the Skill prepends an SVG kit (NS, svg, add …); stand-alone renders have none, so use our own names.\nconst XNS = 'http://www.w3.org/2000/svg';\nconst stage = (typeof svg !== 'undefined') ? svg : (() => { const s = document.createElementNS(XNS, 'svg');\n  s.setAttribute('width', ctx.width); s.setAttribute('height', ctx.height); root.appendChild(s); return s; })();\nstage.style.overflow = 'visible';\nconst el = (tag, attrs, parent) => { const n = document.createElementNS(XNS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || stage).appendChild(n); return n; };\nconst live = (n, origin) => { n.style.transformBox = 'fill-box'; n.style.transformOrigin = origin || 'center'; return n; };\nconst go = (node, frames, t, dur, fill, easing) => node.animate(frames, { delay: Math.max(0, t), duration: dur, fill: fill || 'none', easing: easing || 'ease-in-out' });\nconst unit = (d) => { const L = Math.hypot(d[0], d[1]) || 1; return [d[0] / L, d[1] / L]; };\nconst BLACK = p.ink || '#141414', WHITE = '#FFFFFF';\nconst [cx, cy] = p.c, r = p.r, flat = p.flat || -1;\nconst actions = (p.actions || []).slice().sort((a, b) => a.t - b.t);\nconst appearAt = (actions.find((a) => a.type === 'appear') || { t: null }).t;\n\n// layers: place (static position) > shadow, dots, pop > hop > tilt > breathe > body + face\nconst place = el('g', { transform: `translate(${cx} ${cy})` });\nconst shadow = live(el('g', {}, place));\nel('ellipse', { cx: 0, cy: r * 1.17, rx: r * 0.70, ry: r * 0.12, fill: '#000000', opacity: 0.13 }, shadow);\nconst pop = live(el('g', {}, place), '50% 100%');\nconst hop = live(el('g', {}, pop), '50% 100%');\nconst tilt = live(el('g', {}, hop), '50% 100%');\nconst breathe = live(el('g', {}, tilt), '50% 100%');\nel('circle', { cx: 0, cy: 0, r: r, fill: BLACK }, breathe);\nconst face = el('g', {}, breathe);\nconst faceMove = live(el('g', {}, face));\nconst openEyes = el('g', {}, faceMove), happyEyes = el('g', { opacity: 0 }, faceMove);\nconst eyes = [];\nlet clipN = 0;\n[-1, 1].forEach((side) => {\n  const isFlat = side === flat;\n  const rx = (isFlat ? 0.42 : 0.38) * r, ry = (isFlat ? 0.26 : 0.38) * r;\n  const pr = Math.min(rx, ry) * (isFlat ? 0.76 : 0.52), m = isFlat ? 0.68 : 0.80;\n  const ex = side * 0.42 * r, ey = -0.12 * r;\n  const at = el('g', { transform: `translate(${ex} ${ey})` }, openEyes);\n  const lid = live(el('g', {}, at));                       // blink: squash this group vertically\n  const id = `ipclip${Math.round(cx)}_${Math.round(cy)}_${clipN++}`;\n  const cp = el('clipPath', { id }, stage);\n  el('ellipse', { cx: 0, cy: 0, rx, ry }, cp);\n  el('ellipse', { cx: 0, cy: 0, rx, ry, fill: WHITE }, lid);\n  const holder = el('g', { 'clip-path': `url(#${id})` }, lid);\n  const pupil = live(el('g', {}, holder));\n  el('circle', { cx: 0, cy: 0, r: pr, fill: BLACK }, pupil);\n  el('path', { d: `M ${ex - 0.26 * r} ${ey + 0.07 * r} Q ${ex} ${ey - 0.30 * r} ${ex + 0.26 * r} ${ey + 0.07 * r}`, stroke: WHITE,\n               'stroke-width': 0.12 * r, 'stroke-linecap': 'round', fill: 'none' }, happyEyes);\n  eyes.push({ lid, pupil, travel: [(rx - pr) * m, (ry - pr) * m] });\n});\n// where the pupils point (and the face slides a little toward the look)\nconst lookFrames = (d) => { const u = unit(d); return { pupil: (e) => `translate(${u[0] * e.travel[0]}px, ${u[1] * e.travel[1]}px)`,\n                                                      face: `translate(${u[0] * 0.10 * r}px, ${u[1] * 0.07 * r}px)` }; };\nlet dir = p.dir0 || [-1, 0];\nconst settle = (d, t, dur) => {\n  const from = lookFrames(dir), to = lookFrames(d);\n  eyes.forEach((e) => go(e.pupil, [{ transform: from.pupil(e) }, { transform: to.pupil(e) }], t, dur, 'forwards', 'cubic-bezier(.3,.9,.4,1.15)'));\n  go(faceMove, [{ transform: from.face }, { transform: to.face }], t, dur, 'forwards');\n  dir = d;\n};\nsettle(dir, 0, 1);\n\n// appear: four small dots fly together and the body pops out of them, eyes open last\nif (appearAt !== null) {\n  const D = 720;\n  go(pop, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1.16)', offset: 0.72 }, { transform: 'scale(1)' }],\n     appearAt, D, 'both', 'ease-out');\n  go(shadow, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1)' }], appearAt, D, 'both');\n  [[-0.95, -1.25], [1.25, -0.25], [0.15, 1.0], [-1.3, 0.35]].forEach(([ox, oy], i) => {\n    const dot = live(el('circle', { cx: 0, cy: 0, r: r * 0.22, fill: BLACK }, place));\n    const off = `translate(${ox * r}px, ${oy * r}px)`;\n    go(dot, [{ opacity: 0, transform: `${off} scale(1)` }, { opacity: 1, transform: `${off} scale(1)`, offset: 0.08 },\n             { opacity: 1, transform: 'translate(0px, 0px) scale(0.7)', offset: 0.5 + i * 0.02 }, { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)', offset: 0.62 },\n             { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)' }], appearAt, D, 'both', 'ease-in');\n  });\n  eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(0.06)' }, { transform: 'scaleY(0.06)', offset: 0.7 }, { transform: 'scaleY(1)' }], appearAt, D + 160, 'backwards'));\n}\n// breathing while idle (its own group, so it never fights the other moves)\ngo(breathe, [{ transform: 'scale(1, 1)' }, { transform: 'scale(1.015, 0.975)' }, { transform: 'scale(1, 1)' }], (appearAt || 0) + 760, 1900, 'none').effect.updateTiming({ iterations: Infinity });\n\nfor (const a of actions) {\n  const t = a.t;\n  if (a.type === 'look') settle(a.dir || dir, t, a.dur || 280);\n  if (a.type === 'blink') eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(1)' }, { transform: 'scaleY(0.06)', offset: 0.45 }, { transform: 'scaleY(1)' }], t, a.dur || 180));\n  if (a.type === 'nod') go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: `translateY(${0.07 * r}px) scale(1.05, 0.93)`, offset: 0.25 },\n                                 { transform: 'translateY(0px) scale(1, 1)', offset: 0.5 }, { transform: `translateY(${0.06 * r}px) scale(1.04, 0.95)`, offset: 0.75 },\n                                 { transform: 'translateY(0px) scale(1, 1)' }], t, a.dur || 700);\n  if (a.type === 'tilt') { const g = a.ang || 9; go(tilt, [{ transform: 'rotate(0deg)' }, { transform: `rotate(${g}deg)`, offset: 0.3 },\n                                                             { transform: `rotate(${g * 0.85}deg)`, offset: 0.7 }, { transform: 'rotate(0deg)' }], t, a.dur || 1000); }\n  if (a.type === 'wiggle') go(tilt, [{ transform: 'rotate(0deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(7deg)' }, { transform: 'rotate(-5deg)' },\n                                     { transform: 'rotate(3deg)' }, { transform: 'rotate(0deg)' }], t, a.dur || 820);\n  if (a.type === 'hop' || a.type === 'happy') {\n    const D = a.dur || 720, up = -(a.height || 0.34) * r;\n    go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: 'translateY(0px) scale(1.13, 0.85)', offset: 0.18 },\n             { transform: `translateY(${up}px) scale(0.92, 1.1)`, offset: 0.45 }, { transform: 'translateY(0px) scale(1.1, 0.9)', offset: 0.76 },\n             { transform: 'translateY(0px) scale(1, 1)' }], t, D);\n    go(shadow, [{ transform: 'scale(1)' }, { transform: 'scale(1.08)', offset: 0.18 }, { transform: 'scale(0.7)', offset: 0.45 },\n                { transform: 'scale(1.08)', offset: 0.76 }, { transform: 'scale(1)' }], t, D);\n    if (a.type === 'happy') {\n      const H = a.hold || 1300;\n      go(openEyes, [{ opacity: 1 }, { opacity: 0, offset: 0.06 }, { opacity: 0, offset: 0.94 }, { opacity: 1 }], t, H, 'none', 'linear');\n      go(happyEyes, [{ opacity: 0 }, { opacity: 1, offset: 0.06 }, { opacity: 1, offset: 0.94 }, { opacity: 0 }], t, H, 'none', 'linear');\n    }\n  }\n}\n",
+      "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+      "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+      "moments": [
+       350,
+       1200,
+       2400,
+       3691,
+       4789,
+       6343,
+       7000,
+       7600
+      ],
+      "c": [
+       138.0,
+       172.0
+      ],
+      "r": 86.0,
+      "flat": -1,
+      "dir0": [
+       -0.997,
+       0.072
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": 350
+       },
+       {
+        "type": "look",
+        "t": 1200,
+        "dir": [
+         -0.997,
+         0.072
+        ]
+       },
+       {
+        "type": "blink",
+        "t": 2400
+       },
+       {
+        "type": "look",
+        "t": 3691,
+        "dir": [
+         -0.697,
+         0.717
+        ]
+       },
+       {
+        "type": "look",
+        "t": 4789,
+        "dir": [
+         -0.101,
+         0.995
+        ]
+       },
+       {
+        "type": "happy",
+        "t": 6343
+       },
+       {
+        "type": "blink",
+        "t": 7000
+       },
+       {
+        "type": "wiggle",
+        "t": 7600
+       }
+      ]
+     },
+     "pen": false
     }
    ],
    "transition": {
@@ -1198,7 +1353,7 @@
      "start_beat": "p04b1",
      "end_beat": "p04b1",
      "lead": 0.25,
-     "hold": 3.28,
+     "hold": 4.09,
      "actions": [
       {
        "type": "illustration",
@@ -1225,15 +1380,6 @@
         {
          "id": "laptop",
          "box": [
-          0.39,
-          0.44,
-          0.865,
-          0.8
-         ]
-        },
-        {
-         "id": "ip_body",
-         "box": [
           0,
           0,
           1,
@@ -1244,36 +1390,6 @@
        "drawing": {
         "sketch": false
        },
-       "motion": [
-        {
-         "type": "part_tilt",
-         "part": "ip_body",
-         "at": 2.8,
-         "seconds": 0.8,
-         "strength": 4.0
-        },
-        {
-         "type": "part_bob",
-         "part": "ip_body",
-         "at": 5.7,
-         "seconds": 0.7,
-         "strength": 2.6
-        },
-        {
-         "type": "part_wave",
-         "part": "ip_body",
-         "at": 7.3,
-         "seconds": 0.9,
-         "strength": 2.4
-        },
-        {
-         "type": "part_bob",
-         "part": "ip_body",
-         "at": 8.4,
-         "seconds": 0.6,
-         "strength": 2.6
-        }
-       ],
        "pen": false
       }
      ]
@@ -1482,6 +1598,112 @@
       "t_rot": 5900,
       "t_click": 7000,
       "t_voice": 7600
+     },
+     "pen": false
+    },
+    {
+     "recipe": "custom",
+     "space": "board",
+     "x": 1017,
+     "y": 1085,
+     "width": 224,
+     "height": 245,
+     "at": 0.0,
+     "seconds": 9.73,
+     "visual": "v04-ip",
+     "params": {
+      "ink": "#22262B",
+      "accent": "#C4553E",
+      "font": "hand",
+      "script": "\nconst NS = 'http://www.w3.org/2000/svg', W = ctx.width, H = ctx.height;\nconst svg = document.createElementNS(NS, 'svg'); svg.setAttribute('width', W); svg.setAttribute('height', H); root.appendChild(svg);\nconst add = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || svg).appendChild(n); return n; };\nconst word = (text, x, y, size, color, parent, anchor) => { const t = add('text', {x, y, 'font-size': size, fill: color, 'text-anchor': anchor || 'middle',\n  'font-family': '\"Hannotate SC\", \"HanziPen SC\", \"PingFang SC\", sans-serif', 'dominant-baseline': 'middle'}, parent); t.textContent = text; return t; };\nconst show = (node, at, ms) => node.animate([{opacity: 0}, {opacity: 1}], {delay: at, duration: ms || 300, fill: 'both'});\n// 用户 IP 的独立动画（Figma『ip汇报』节点 792:1710，2026-11-20）：纯黑圆身、两只白色大眼睛带黑瞳孔，无嘴无四肢。\n// 全部是矢量 SVG + Web Animations，动作只做整组变换（缩放 / 位移 / 旋转 / 透明度），不扭曲任何像素，所以不会撕裂。\n// 比例与 tools/doodle.py 的 Doodle.ip() 一致：圆眼 0.38 r、扁眼 0.42×0.26 r，眼心 ±0.42 r、-0.12 r，瞳孔外留白边。\n// params:\n//   c [x, y] 层内中心；r 半径；flat -1/1 扁眼在哪一侧；dir0 [dx, dy] 初始视线；ink 身体颜色\n//   actions [{type, t(ms), dir, dur, ang}]，type ∈ appear look blink nod tilt wiggle hop happy\n// In the film the Skill prepends an SVG kit (NS, svg, add …); stand-alone renders have none, so use our own names.\nconst XNS = 'http://www.w3.org/2000/svg';\nconst stage = (typeof svg !== 'undefined') ? svg : (() => { const s = document.createElementNS(XNS, 'svg');\n  s.setAttribute('width', ctx.width); s.setAttribute('height', ctx.height); root.appendChild(s); return s; })();\nstage.style.overflow = 'visible';\nconst el = (tag, attrs, parent) => { const n = document.createElementNS(XNS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); (parent || stage).appendChild(n); return n; };\nconst live = (n, origin) => { n.style.transformBox = 'fill-box'; n.style.transformOrigin = origin || 'center'; return n; };\nconst go = (node, frames, t, dur, fill, easing) => node.animate(frames, { delay: Math.max(0, t), duration: dur, fill: fill || 'none', easing: easing || 'ease-in-out' });\nconst unit = (d) => { const L = Math.hypot(d[0], d[1]) || 1; return [d[0] / L, d[1] / L]; };\nconst BLACK = p.ink || '#141414', WHITE = '#FFFFFF';\nconst [cx, cy] = p.c, r = p.r, flat = p.flat || -1;\nconst actions = (p.actions || []).slice().sort((a, b) => a.t - b.t);\nconst appearAt = (actions.find((a) => a.type === 'appear') || { t: null }).t;\n\n// layers: place (static position) > shadow, dots, pop > hop > tilt > breathe > body + face\nconst place = el('g', { transform: `translate(${cx} ${cy})` });\nconst shadow = live(el('g', {}, place));\nel('ellipse', { cx: 0, cy: r * 1.17, rx: r * 0.70, ry: r * 0.12, fill: '#000000', opacity: 0.13 }, shadow);\nconst pop = live(el('g', {}, place), '50% 100%');\nconst hop = live(el('g', {}, pop), '50% 100%');\nconst tilt = live(el('g', {}, hop), '50% 100%');\nconst breathe = live(el('g', {}, tilt), '50% 100%');\nel('circle', { cx: 0, cy: 0, r: r, fill: BLACK }, breathe);\nconst face = el('g', {}, breathe);\nconst faceMove = live(el('g', {}, face));\nconst openEyes = el('g', {}, faceMove), happyEyes = el('g', { opacity: 0 }, faceMove);\nconst eyes = [];\nlet clipN = 0;\n[-1, 1].forEach((side) => {\n  const isFlat = side === flat;\n  const rx = (isFlat ? 0.42 : 0.38) * r, ry = (isFlat ? 0.26 : 0.38) * r;\n  const pr = Math.min(rx, ry) * (isFlat ? 0.76 : 0.52), m = isFlat ? 0.68 : 0.80;\n  const ex = side * 0.42 * r, ey = -0.12 * r;\n  const at = el('g', { transform: `translate(${ex} ${ey})` }, openEyes);\n  const lid = live(el('g', {}, at));                       // blink: squash this group vertically\n  const id = `ipclip${Math.round(cx)}_${Math.round(cy)}_${clipN++}`;\n  const cp = el('clipPath', { id }, stage);\n  el('ellipse', { cx: 0, cy: 0, rx, ry }, cp);\n  el('ellipse', { cx: 0, cy: 0, rx, ry, fill: WHITE }, lid);\n  const holder = el('g', { 'clip-path': `url(#${id})` }, lid);\n  const pupil = live(el('g', {}, holder));\n  el('circle', { cx: 0, cy: 0, r: pr, fill: BLACK }, pupil);\n  el('path', { d: `M ${ex - 0.26 * r} ${ey + 0.07 * r} Q ${ex} ${ey - 0.30 * r} ${ex + 0.26 * r} ${ey + 0.07 * r}`, stroke: WHITE,\n               'stroke-width': 0.12 * r, 'stroke-linecap': 'round', fill: 'none' }, happyEyes);\n  eyes.push({ lid, pupil, travel: [(rx - pr) * m, (ry - pr) * m] });\n});\n// where the pupils point (and the face slides a little toward the look)\nconst lookFrames = (d) => { const u = unit(d); return { pupil: (e) => `translate(${u[0] * e.travel[0]}px, ${u[1] * e.travel[1]}px)`,\n                                                      face: `translate(${u[0] * 0.10 * r}px, ${u[1] * 0.07 * r}px)` }; };\nlet dir = p.dir0 || [-1, 0];\nconst settle = (d, t, dur) => {\n  const from = lookFrames(dir), to = lookFrames(d);\n  eyes.forEach((e) => go(e.pupil, [{ transform: from.pupil(e) }, { transform: to.pupil(e) }], t, dur, 'forwards', 'cubic-bezier(.3,.9,.4,1.15)'));\n  go(faceMove, [{ transform: from.face }, { transform: to.face }], t, dur, 'forwards');\n  dir = d;\n};\nsettle(dir, 0, 1);\n\n// appear: four small dots fly together and the body pops out of them, eyes open last\nif (appearAt !== null) {\n  const D = 720;\n  go(pop, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1.16)', offset: 0.72 }, { transform: 'scale(1)' }],\n     appearAt, D, 'both', 'ease-out');\n  go(shadow, [{ transform: 'scale(0)' }, { transform: 'scale(0)', offset: 0.42 }, { transform: 'scale(1)' }], appearAt, D, 'both');\n  [[-0.95, -1.25], [1.25, -0.25], [0.15, 1.0], [-1.3, 0.35]].forEach(([ox, oy], i) => {\n    const dot = live(el('circle', { cx: 0, cy: 0, r: r * 0.22, fill: BLACK }, place));\n    const off = `translate(${ox * r}px, ${oy * r}px)`;\n    go(dot, [{ opacity: 0, transform: `${off} scale(1)` }, { opacity: 1, transform: `${off} scale(1)`, offset: 0.08 },\n             { opacity: 1, transform: 'translate(0px, 0px) scale(0.7)', offset: 0.5 + i * 0.02 }, { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)', offset: 0.62 },\n             { opacity: 0, transform: 'translate(0px, 0px) scale(0.4)' }], appearAt, D, 'both', 'ease-in');\n  });\n  eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(0.06)' }, { transform: 'scaleY(0.06)', offset: 0.7 }, { transform: 'scaleY(1)' }], appearAt, D + 160, 'backwards'));\n}\n// breathing while idle (its own group, so it never fights the other moves)\ngo(breathe, [{ transform: 'scale(1, 1)' }, { transform: 'scale(1.015, 0.975)' }, { transform: 'scale(1, 1)' }], (appearAt || 0) + 760, 1900, 'none').effect.updateTiming({ iterations: Infinity });\n\nfor (const a of actions) {\n  const t = a.t;\n  if (a.type === 'look') settle(a.dir || dir, t, a.dur || 280);\n  if (a.type === 'blink') eyes.forEach((e) => go(e.lid, [{ transform: 'scaleY(1)' }, { transform: 'scaleY(0.06)', offset: 0.45 }, { transform: 'scaleY(1)' }], t, a.dur || 180));\n  if (a.type === 'nod') go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: `translateY(${0.07 * r}px) scale(1.05, 0.93)`, offset: 0.25 },\n                                 { transform: 'translateY(0px) scale(1, 1)', offset: 0.5 }, { transform: `translateY(${0.06 * r}px) scale(1.04, 0.95)`, offset: 0.75 },\n                                 { transform: 'translateY(0px) scale(1, 1)' }], t, a.dur || 700);\n  if (a.type === 'tilt') { const g = a.ang || 9; go(tilt, [{ transform: 'rotate(0deg)' }, { transform: `rotate(${g}deg)`, offset: 0.3 },\n                                                             { transform: `rotate(${g * 0.85}deg)`, offset: 0.7 }, { transform: 'rotate(0deg)' }], t, a.dur || 1000); }\n  if (a.type === 'wiggle') go(tilt, [{ transform: 'rotate(0deg)' }, { transform: 'rotate(-8deg)' }, { transform: 'rotate(7deg)' }, { transform: 'rotate(-5deg)' },\n                                     { transform: 'rotate(3deg)' }, { transform: 'rotate(0deg)' }], t, a.dur || 820);\n  if (a.type === 'hop' || a.type === 'happy') {\n    const D = a.dur || 720, up = -(a.height || 0.34) * r;\n    go(hop, [{ transform: 'translateY(0px) scale(1, 1)' }, { transform: 'translateY(0px) scale(1.13, 0.85)', offset: 0.18 },\n             { transform: `translateY(${up}px) scale(0.92, 1.1)`, offset: 0.45 }, { transform: 'translateY(0px) scale(1.1, 0.9)', offset: 0.76 },\n             { transform: 'translateY(0px) scale(1, 1)' }], t, D);\n    go(shadow, [{ transform: 'scale(1)' }, { transform: 'scale(1.08)', offset: 0.18 }, { transform: 'scale(0.7)', offset: 0.45 },\n                { transform: 'scale(1.08)', offset: 0.76 }, { transform: 'scale(1)' }], t, D);\n    if (a.type === 'happy') {\n      const H = a.hold || 1300;\n      go(openEyes, [{ opacity: 1 }, { opacity: 0, offset: 0.06 }, { opacity: 0, offset: 0.94 }, { opacity: 1 }], t, H, 'none', 'linear');\n      go(happyEyes, [{ opacity: 0 }, { opacity: 1, offset: 0.06 }, { opacity: 1, offset: 0.94 }, { opacity: 0 }], t, H, 'none', 'linear');\n    }\n  }\n}\n",
+      "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+      "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+      "moments": [
+       350,
+       1733,
+       1733,
+       2600,
+       2831,
+       4690,
+       5900,
+       7000,
+       7700,
+       8500,
+       9000
+      ],
+      "c": [
+       112.0,
+       140.0
+      ],
+      "r": 70.0,
+      "flat": -1,
+      "dir0": [
+       -0.915,
+       -0.404
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": 350
+       },
+       {
+        "type": "look",
+        "t": 1733,
+        "dir": [
+         -0.915,
+         -0.404
+        ]
+       },
+       {
+        "type": "tilt",
+        "t": 1733,
+        "ang": -8
+       },
+       {
+        "type": "blink",
+        "t": 2600
+       },
+       {
+        "type": "look",
+        "t": 2831,
+        "dir": [
+         -0.852,
+         -0.523
+        ]
+       },
+       {
+        "type": "happy",
+        "t": 4690
+       },
+       {
+        "type": "look",
+        "t": 5900,
+        "dir": [
+         -0.692,
+         0.722
+        ]
+       },
+       {
+        "type": "look",
+        "t": 7000,
+        "dir": [
+         -0.852,
+         -0.523
+        ]
+       },
+       {
+        "type": "nod",
+        "t": 7700
+       },
+       {
+        "type": "blink",
+        "t": 8500
+       },
+       {
+        "type": "wiggle",
+        "t": 9000
+       }
+      ]
      },
      "pen": false
     }

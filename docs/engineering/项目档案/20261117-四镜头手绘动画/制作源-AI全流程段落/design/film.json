@@ -136,7 +136,7 @@
  "pictures": {
   "b01-id01": {
    "area": "below",
-   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧用户 IP（黑圆身大眼睛）看着它。",
+   "composition": "左上弧形箭头从草图指向第一版外观 ID-01 左视图：斜顶两颗深灰按键、深灰食指扳机、深灰掌心握垫、头部一小段橙色灯带；右侧IP（由动画层画出）看着它。",
    "subjects": [
     {
      "object": "evolve_arrow",
@@ -151,13 +151,6 @@
       "食指扳机",
       "深色握垫",
       "收腰握柄"
-     ]
-    },
-    {
-     "object": "blob",
-     "cues": [
-      "纯黑圆身",
-      "白色大眼睛"
      ]
     }
    ],
@@ -202,21 +195,6 @@
        0.5947
       ]
      ]
-    },
-    {
-     "id": "ip_body",
-     "subject": "blob",
-     "box": [
-      0.7336,
-      0.4684,
-      0.9361,
-      0.7684
-     ],
-     "role": "用户 IP（黑圆身大眼睛）",
-     "groups": [
-      "圆身",
-      "眼睛与瞳孔"
-     ]
     }
    ],
    "narrative": [
@@ -228,7 +206,7 @@
   },
   "a1-board": {
    "area": "board",
-   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧用户 IP（黑圆身大眼睛）比两根手指。",
+   "composition": "竖着的 E24-R7 板框（底端收窄），顶部越出板边的橙色 ESP32-S3 模组，六颗器件外框，三个安装孔；横向 24 mm 与竖向 94.5 mm 尺寸线；右侧IP（由动画层画出）比两根手指。",
    "subjects": [
     {
      "object": "board",
@@ -243,13 +221,6 @@
      "object": "dimensions",
      "cues": [
       "尺寸箭头"
-     ]
-    },
-    {
-     "object": "blob",
-     "cues": [
-      "纯黑圆身",
-      "白色大眼睛"
      ]
     }
    ],
@@ -285,21 +256,6 @@
      ],
      "subject": "dimensions",
      "role": "长度尺寸"
-    },
-    {
-     "id": "ip_body",
-     "subject": "blob",
-     "box": [
-      0.6501,
-      0.4391,
-      0.8792,
-      0.6406
-     ],
-     "role": "用户 IP（黑圆身大眼睛）",
-     "groups": [
-      "圆身",
-      "眼睛与瞳孔"
-     ]
     }
    ],
    "narrative": [
@@ -425,7 +381,7 @@
   },
   "f05-puppet": {
    "area": "puppet",
-   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：用户 IP（黑圆身大眼睛）站在电脑旁指着屏幕。",
+   "composition": "左：第一版外壳侧影微斜（提线、提线手、眼睛等由动画画出）；中：屏幕空白的笔记本电脑；右：IP（由动画层画出）站在电脑旁指着屏幕。",
    "subjects": [
     {
      "object": "puppet",
@@ -437,13 +393,6 @@
      "object": "laptop",
      "cues": [
       "笔记本电脑"
-     ]
-    },
-    {
-     "object": "blob",
-     "cues": [
-      "纯黑圆身",
-      "白色大眼睛"
      ]
     }
    ],
@@ -476,21 +425,6 @@
       0.865,
       0.8
      ]
-    },
-    {
-     "id": "ip_body",
-     "subject": "blob",
-     "box": [
-      0.866,
-      0.7,
-      1.0,
-      0.9
-     ],
-     "role": "用户 IP（黑圆身大眼睛）",
-     "groups": [
-      "圆身",
-      "眼睛与瞳孔"
-     ]
     }
    ],
    "narrative": [
@@ -500,13 +434,13 @@
     ],
     [
      "AI 软件工程师根据我们的需求研发出软件",
-     "用户 IP指着电脑"
+     "IP 动画层指着电脑"
     ]
    ]
   },
   "s02-solder": {
    "area": "solder",
-   "composition": "上方左边电脑显示器，屏幕里是 E24-R7 电路板元件布局图（真实位置），当前要放的一颗橙色；箭头从它指向右边『实拍』窗框（成片后合成实拍录屏）；右上用户 IP（黑圆身大眼睛）指着实拍。下方两行三列对照：上行拼豆（空钉板、镊子摆豆子、熨斗烫钉板），下行焊接（点助焊剂、镊子放芯片、加热台）。",
+   "composition": "上方左边电脑显示器，屏幕里是 E24-R7 电路板元件布局图（真实位置），当前要放的一颗橙色；箭头从它指向右边『实拍』窗框（成片后合成实拍录屏）；右上IP（由动画层画出）指着实拍。下方两行三列对照：上行拼豆（空钉板、镊子摆豆子、熨斗烫钉板），下行焊接（点助焊剂、镊子放芯片、加热台）。",
    "subjects": [
     {
      "object": "monitor",
@@ -521,13 +455,6 @@
      "object": "footage_window",
      "cues": [
       "实拍窗框"
-     ]
-    },
-    {
-     "object": "blob",
-     "cues": [
-      "纯黑圆身",
-      "白色大眼睛"
      ]
     },
     {
@@ -578,21 +505,6 @@
       0,
       0.865,
       0.39
-     ]
-    },
-    {
-     "id": "ip_body",
-     "subject": "blob",
-     "box": [
-      0.8703,
-      0.0932,
-      0.9982,
-      0.2119
-     ],
-     "role": "用户 IP（黑圆身大眼睛）",
-     "groups": [
-      "圆身",
-      "眼睛与瞳孔"
      ]
     },
     {
@@ -739,7 +651,7 @@
     "speed": 3.0
    },
    "colouring": "parts",
-   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上用户 IP（黑圆身大眼睛）指着大窗口。",
+   "composition": "上方大窗口（AI 建模，FreeCAD 录屏）、下方左右两个竖窗口（3D 打印实拍、组装动画），手绘窗框带标题栏三圆点、窗内播放三角；建模→打印、打印→组装两根箭头；右上IP（由动画层画出）指着大窗口。",
    "subjects": [
     {
      "object": "windows",
@@ -747,31 +659,9 @@
       "三个软件窗口",
       "箭头"
      ]
-    },
-    {
-     "object": "blob",
-     "cues": [
-      "纯黑圆身",
-      "白色大眼睛"
-     ]
     }
    ],
    "parts": [
-    {
-     "id": "ip_body",
-     "subject": "blob",
-     "box": [
-      0.7682,
-      0.1509,
-      0.9298,
-      0.2883
-     ],
-     "role": "用户 IP（黑圆身大眼睛）",
-     "groups": [
-      "圆身",
-      "眼睛与瞳孔"
-     ]
-    },
     {
      "id": "win_a",
      "subject": "windows",
@@ -857,30 +747,7 @@
    "actions": [
     {
      "picture": "b01-id01",
-     "from_beat": "p01b2",
-     "motion": [
-      {
-       "type": "part_tilt",
-       "part": "ip_body",
-       "at": 10.4,
-       "seconds": 0.8,
-       "strength": 4.0
-      },
-      {
-       "type": "part_bob",
-       "part": "ip_body",
-       "at": 11.3,
-       "seconds": 0.6,
-       "strength": 2.6
-      },
-      {
-       "type": "part_nod",
-       "part": "ip_body",
-       "at": 11.95,
-       "seconds": 0.6,
-       "strength": 2.6
-      }
-     ]
+     "from_beat": "p01b2"
     }
    ],
    "overlays": [
@@ -940,6 +807,57 @@
      "visual": "v01-skin",
      "width": 360,
      "height": 120
+    },
+    {
+     "custom": "design/anim/ip.js",
+     "at": "@p01b0",
+     "space": "board",
+     "pen": false,
+     "area": [
+      843,
+      1114,
+      345,
+      377
+     ],
+     "visual": "v01-ip",
+     "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+     "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+     "moments": [
+      "@p01b2+3.33",
+      "@p01b2+3.9",
+      "@p01b2:皮肤"
+     ],
+     "params": {
+      "c": [
+       172.3,
+       215.2
+      ],
+      "r": 107.8,
+      "flat": -1,
+      "dir0": [
+       -0.972,
+       -0.233
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": "@p01b2+3.33"
+       },
+       {
+        "type": "look",
+        "t": "@p01b2+3.9",
+        "dir": [
+         -0.972,
+         -0.233
+        ]
+       },
+       {
+        "type": "happy",
+        "t": "@p01b2:皮肤"
+       }
+      ]
+     },
+     "seconds": 12.62
     }
    ],
    "density_exception": "功能草图（四个按键/握把标签随开头旁白依次出现，用户要求标明按键和握把的基本功能形态）与概念图上下对照；概念图在第三句才起笔",
@@ -957,16 +875,7 @@
    "transition": "chapter",
    "picture": {
     "picture": "a1-board",
-    "pen": false,
-    "motion": [
-     {
-      "type": "part_bob",
-      "part": "ip_body",
-      "at": 3.55,
-      "seconds": 0.6,
-      "strength": 2.6
-     }
-    ]
+    "pen": false
    },
    "overlays": [
     {
@@ -1087,6 +996,62 @@
       ]
      },
      "pen": false
+    },
+    {
+     "custom": "design/anim/ip.js",
+     "at": "@p02b1",
+     "space": "board",
+     "pen": false,
+     "area": [
+      716,
+      664,
+      293,
+      320
+     ],
+     "visual": "v02-ip",
+     "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+     "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+     "moments": [
+      "@p02b1+0.45",
+      "@p02b1+1.2",
+      "@p02b1+2.3",
+      "@p02b1:PCB"
+     ],
+     "params": {
+      "c": [
+       146.6,
+       183.2
+      ],
+      "r": 91.4,
+      "flat": -1,
+      "dir0": [
+       -0.996,
+       -0.089
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": "@p02b1+0.45"
+       },
+       {
+        "type": "look",
+        "t": "@p02b1+1.2",
+        "dir": [
+         -0.996,
+         -0.089
+        ]
+       },
+       {
+        "type": "blink",
+        "t": "@p02b1+2.3"
+       },
+       {
+        "type": "nod",
+        "t": "@p02b1:PCB"
+       }
+      ]
+     },
+     "seconds": 4.6
     }
    ],
    "density_exception": "一幅电路板主图；流程框是随旁白出现的讲解标注",
@@ -1107,37 +1072,7 @@
    "transition": "quiet",
    "picture": {
     "picture": "s02-solder",
-    "pen": false,
-    "motion": [
-     {
-      "type": "part_tilt",
-      "part": "ip_body",
-      "at": 7.3,
-      "seconds": 0.8,
-      "strength": 4.0
-     },
-     {
-      "type": "part_nod",
-      "part": "ip_body",
-      "at": 8.2,
-      "seconds": 0.7,
-      "strength": 2.6
-     },
-     {
-      "type": "part_wave",
-      "part": "ip_body",
-      "at": 9.1,
-      "seconds": 0.9,
-      "strength": 2.4
-     },
-     {
-      "type": "part_bob",
-      "part": "ip_body",
-      "at": 10.1,
-      "seconds": 0.7,
-      "strength": 2.6
-     }
-    ]
+    "pen": false
    },
    "overlays": [
     {
@@ -1246,6 +1181,90 @@
      "visual": "v02s-pit",
      "pen": false,
      "space": "screen"
+    },
+    {
+     "custom": "design/anim/ip.js",
+     "at": "@p02b2",
+     "space": "board",
+     "pen": false,
+     "area": [
+      1021,
+      388,
+      211,
+      231
+     ],
+     "visual": "v02s-ip",
+     "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+     "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+     "moments": [
+      "@p02b2+0.4",
+      "@p02b2:拼豆",
+      "@p02b2+2.0",
+      "@p02b3:就像拼豆",
+      "@p02b3:按图",
+      "@p02b3:加热台",
+      "@p02b3+5.2",
+      "@p02b3:焊牢"
+     ],
+     "params": {
+      "c": [
+       105.1,
+       131.8
+      ],
+      "r": 65.9,
+      "flat": -1,
+      "dir0": [
+       -0.998,
+       0.068
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": "@p02b2+0.4"
+       },
+       {
+        "type": "look",
+        "t": "@p02b2:拼豆",
+        "dir": [
+         -0.998,
+         0.068
+        ]
+       },
+       {
+        "type": "blink",
+        "t": "@p02b2+2.0"
+       },
+       {
+        "type": "look",
+        "t": "@p02b3:就像拼豆",
+        "dir": [
+         -0.98,
+         0.2
+        ]
+       },
+       {
+        "type": "nod",
+        "t": "@p02b3:按图"
+       },
+       {
+        "type": "look",
+        "t": "@p02b3:加热台",
+        "dir": [
+         -0.163,
+         0.987
+        ]
+       },
+       {
+        "type": "blink",
+        "t": "@p02b3+5.2"
+       },
+       {
+        "type": "happy",
+        "t": "@p02b3:焊牢"
+       }
+      ]
+     },
+     "seconds": 11.14
     }
    ],
    "density_exception": "一幅主图（电脑布局图 + 实拍窗框 + 拼豆/焊接对照）；行名、步骤字、气泡与『实拍』标签随旁白出现，用户要求对照拼豆、对着电脑摆元件",
@@ -1261,37 +1280,7 @@
    "transition": "quiet",
    "picture": {
     "picture": "w03-make",
-    "pen": false,
-    "motion": [
-     {
-      "type": "part_tilt",
-      "part": "ip_body",
-      "at": 1.2,
-      "seconds": 0.8,
-      "strength": 4.0
-     },
-     {
-      "type": "part_bob",
-      "part": "ip_body",
-      "at": 3.4,
-      "seconds": 0.7,
-      "strength": 2.6
-     },
-     {
-      "type": "part_wave",
-      "part": "ip_body",
-      "at": 4.8,
-      "seconds": 0.9,
-      "strength": 2.4
-     },
-     {
-      "type": "part_nod",
-      "part": "ip_body",
-      "at": 6.6,
-      "seconds": 0.7,
-      "strength": 2.6
-     }
-    ]
+    "pen": false
    },
    "overlays": [
     {
@@ -1334,6 +1323,90 @@
      "size": 30,
      "accent": "$ink",
      "visual": "v03-tag-c"
+    },
+    {
+     "custom": "design/anim/ip.js",
+     "at": "@p03b1",
+     "space": "board",
+     "pen": false,
+     "area": [
+      894,
+      441,
+      275,
+      301
+     ],
+     "visual": "v03-ip",
+     "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+     "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+     "moments": [
+      "@p03b1+0.35",
+      "@p03b1+1.2",
+      "@p03b1+2.4",
+      "@p03b1:打印",
+      "@p03b1:组装",
+      "@p03b1:完成",
+      "@p03b1+7.0",
+      "@p03b1+7.6"
+     ],
+     "params": {
+      "c": [
+       138.0,
+       172.0
+      ],
+      "r": 86.0,
+      "flat": -1,
+      "dir0": [
+       -0.997,
+       0.072
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": "@p03b1+0.35"
+       },
+       {
+        "type": "look",
+        "t": "@p03b1+1.2",
+        "dir": [
+         -0.997,
+         0.072
+        ]
+       },
+       {
+        "type": "blink",
+        "t": "@p03b1+2.4"
+       },
+       {
+        "type": "look",
+        "t": "@p03b1:打印",
+        "dir": [
+         -0.697,
+         0.717
+        ]
+       },
+       {
+        "type": "look",
+        "t": "@p03b1:组装",
+        "dir": [
+         -0.101,
+         0.995
+        ]
+       },
+       {
+        "type": "happy",
+        "t": "@p03b1:完成"
+       },
+       {
+        "type": "blink",
+        "t": "@p03b1+7.0"
+       },
+       {
+        "type": "wiggle",
+        "t": "@p03b1+7.6"
+       }
+      ]
+     },
+     "seconds": 9.04
     }
    ],
    "density_exception": "一幅三窗口主图：建模录屏、打印实拍、组装动画随旁白依次在窗内播放（用户要求贴真实过程与建模软件录屏）；窗名标签随旁白出现",
@@ -1349,37 +1422,7 @@
    "transition": "chapter",
    "picture": {
     "picture": "f05-puppet",
-    "pen": false,
-    "motion": [
-     {
-      "type": "part_tilt",
-      "part": "ip_body",
-      "at": 2.8,
-      "seconds": 0.8,
-      "strength": 4.0
-     },
-     {
-      "type": "part_bob",
-      "part": "ip_body",
-      "at": 5.7,
-      "seconds": 0.7,
-      "strength": 2.6
-     },
-     {
-      "type": "part_wave",
-      "part": "ip_body",
-      "at": 7.3,
-      "seconds": 0.9,
-      "strength": 2.4
-     },
-     {
-      "type": "part_bob",
-      "part": "ip_body",
-      "at": 8.4,
-      "seconds": 0.6,
-      "strength": 2.6
-     }
-    ]
+    "pen": false
    },
    "overlays": [
     {
@@ -1516,6 +1559,110 @@
       "t_voice": "@p04b1+7.6"
      },
      "seconds": 9.0
+    },
+    {
+     "custom": "design/anim/ip.js",
+     "at": "@p04b1",
+     "space": "board",
+     "pen": false,
+     "area": [
+      1017,
+      1085,
+      224,
+      245
+     ],
+     "visual": "v04-ip",
+     "element": "用户 IP 独立动画：小圆点聚拢出场，看向正在讲的东西，眨眼、点头、开心蹦跳",
+     "explains": "同一个 IP 陪着观众看每一步（矢量动画层，不扭插画像素）",
+     "moments": [
+      "@p04b1+0.35",
+      "@p04b1:木偶",
+      "@p04b1:木偶",
+      "@p04b1+2.6",
+      "@p04b1:软件工程师",
+      "@p04b1:研发",
+      "@p04b1+5.9",
+      "@p04b1+7.0",
+      "@p04b1+7.7",
+      "@p04b1+8.5",
+      "@p04b1+9.0"
+     ],
+     "params": {
+      "c": [
+       112.0,
+       140.0
+      ],
+      "r": 70.0,
+      "flat": -1,
+      "dir0": [
+       -0.915,
+       -0.404
+      ],
+      "actions": [
+       {
+        "type": "appear",
+        "t": "@p04b1+0.35"
+       },
+       {
+        "type": "look",
+        "t": "@p04b1:木偶",
+        "dir": [
+         -0.915,
+         -0.404
+        ]
+       },
+       {
+        "type": "tilt",
+        "t": "@p04b1:木偶",
+        "ang": -8
+       },
+       {
+        "type": "blink",
+        "t": "@p04b1+2.6"
+       },
+       {
+        "type": "look",
+        "t": "@p04b1:软件工程师",
+        "dir": [
+         -0.852,
+         -0.523
+        ]
+       },
+       {
+        "type": "happy",
+        "t": "@p04b1:研发"
+       },
+       {
+        "type": "look",
+        "t": "@p04b1+5.9",
+        "dir": [
+         -0.692,
+         0.722
+        ]
+       },
+       {
+        "type": "look",
+        "t": "@p04b1+7.0",
+        "dir": [
+         -0.852,
+         -0.523
+        ]
+       },
+       {
+        "type": "nod",
+        "t": "@p04b1+7.7"
+       },
+       {
+        "type": "blink",
+        "t": "@p04b1+8.5"
+       },
+       {
+        "type": "wiggle",
+        "t": "@p04b1+9.0"
+       }
+      ]
+     },
+     "seconds": 9.73
     }
    ],
    "shot": [

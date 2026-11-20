@@ -8,10 +8,10 @@
       "brief_file": "briefs/b01-id01.md",
       "prompt_file": "prompts/b01-id01.txt",
       "status": "pass",
-      "evidence": "已看源图（IP 版）：ID-01 线稿与配色不变（Codex 线稿 + 区域上色），右侧换成用户 IP，眼睛看向产品；左上演变箭头不变。19 笔、最短 3.13 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
-      "brief_sha256": "cd496fb92b36edb4c49972d0e4e19109cf16caca6d71437cd00efa2cde36d746",
-      "prompt_sha256": "151012433337f8d6184f80179dba453da05d448c2d528c0b18ad36c1f7311d79",
-      "sha256": "50fd899df5b30e514594e78d43eacfce0e967f9a90f60e3c88beacda61a44766"
+      "evidence": "已看源图（去 IP 版）：ID-01 线稿与配色、左上演变箭头不变，右侧 IP 位置留空。15 笔、最短 2.25 s。line_first status=pass。（2026-11-20 第二次：IP 不再画进本图，由 design/anim/ip.js 矢量动画层在原位置单独演；原因是部位动作扭动整块黑色圆身造成边缘撕裂）",
+      "brief_sha256": "14bafe16bf8ac3716329b2782668aae043a9b5524bc6cda3c59ea0e414be44ec",
+      "prompt_sha256": "837137d92813cb954a3f4562a66874dc85f0e9b1fbc53230733d5b11606ba135",
+      "sha256": "0071316c67be32d0ac608fb301c51f9fa460199409a78c6e2fe1cfbbf9de6414"
     },
     {
       "source": "../inputs/art/a1-board.png",
@@ -19,10 +19,10 @@
       "brief_file": "briefs/a1-board.md",
       "prompt_file": "prompts/a1-board.txt",
       "status": "pass",
-      "evidence": "已看源图（IP 版）：E24-R7 板框、模组、器件与尺寸线不变；比两根手指的小豆人与 V 手套换成用户 IP，眼睛看向电路板。21 笔、最短 2.96 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
-      "brief_sha256": "7b8e024be3c20619234207c4b81229e64b6f984ae5e3c3e394f246ead52bf1e4",
-      "prompt_sha256": "1f186ebfdb4a393bdffca3d089575807bf98aab9715e0c37eab546e46942750d",
-      "sha256": "cc3e794830275fa2b5f3972db10b83acb0ebe855cffa130ad08ee58f516e43a4"
+      "evidence": "已看源图（去 IP 版）：E24-R7 板框、模组、器件与尺寸线不变，右侧留空给 IP 动画层。17 笔、最短 2.11 s。line_first status=pass。（2026-11-20 第二次：IP 不再画进本图，由 design/anim/ip.js 矢量动画层在原位置单独演；原因是部位动作扭动整块黑色圆身造成边缘撕裂）",
+      "brief_sha256": "9725d9acef021089957a0344a5a470d9f465fd5fd15fad5df537784ed03066c2",
+      "prompt_sha256": "6b21ae90ee648465e2f24159be27a97e85d79ba2924a863bfeac9d4f62a31a96",
+      "sha256": "f9bd7e53eead6b6429ec7822e37ea73e3e21b5f79e42b6f53a9de033d60c22e7"
     },
     {
       "source": "../inputs/art/d4-v03.png",
@@ -42,8 +42,8 @@
       "prompt_file": "prompts/b01-id01.txt",
       "status": "pass",
       "evidence": "Codex（codex_image.py，thread 01a1e860…，101.6 s，一次成功）按简报 b01-id01 与提示词出图，参考图 1 为 ID-01 左视图裁图。已看原图：纯黑线白底、全部闭合、无文字无纹理，外形比例与参考一致。",
-      "brief_sha256": "cd496fb92b36edb4c49972d0e4e19109cf16caca6d71437cd00efa2cde36d746",
-      "prompt_sha256": "151012433337f8d6184f80179dba453da05d448c2d528c0b18ad36c1f7311d79",
+      "brief_sha256": "14bafe16bf8ac3716329b2782668aae043a9b5524bc6cda3c59ea0e414be44ec",
+      "prompt_sha256": "837137d92813cb954a3f4562a66874dc85f0e9b1fbc53230733d5b11606ba135",
       "sha256": "f3feb5ca0599838f4749a22584232f6ca570d5d39de5a1e13d9978e23750b0fe"
     },
     {
@@ -63,10 +63,10 @@
       "brief_file": "briefs/f05-puppet.md",
       "prompt_file": "prompts/f05-puppet.txt",
       "status": "pass",
-      "evidence": "已看源图（IP 版）：外壳侧影与空屏笔记本不变；右下换成用户 IP，眼睛向左上看屏幕，位置右移避开电脑底座。10 笔、最短 1.75 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
-      "brief_sha256": "f674b22a7d84031f25895bcf843836924eb31ee881eb6adad19a2b4304bc5f56",
-      "prompt_sha256": "2a56959ccf35b5dfefae81f8d9086b42f057be845f185a25002fe08fe7439fc9",
-      "sha256": "7898de1c6ff3067e49a1740200e21a24ac71e01aa2ba0b8c7733bbba54a82d8d"
+      "evidence": "已看源图（去 IP 版）：外壳侧影与空屏笔记本不变，右下留空给 IP 动画层。6 笔、最短 1.0 s。line_first status=pass。（2026-11-20 第二次：IP 不再画进本图，由 design/anim/ip.js 矢量动画层在原位置单独演；原因是部位动作扭动整块黑色圆身造成边缘撕裂）",
+      "brief_sha256": "d9c1b4a3e6987ac47cfcc421d5b82a1198718fbb397db2e79274a5ced51ca02c",
+      "prompt_sha256": "e9c1ffecb65758289572f96ee687ff41c25ceeea6d63aeac30ba9ebac0ddef82",
+      "sha256": "d5ac46b0669777c41dcd1af61918c1fdc5c36729bcf7a0810652bc102184b2e5"
     },
     {
       "source": "../inputs/cover.png",
@@ -74,10 +74,10 @@
       "brief_file": "briefs/cover.md",
       "prompt_file": "prompts/cover.txt",
       "status": "pass",
-      "brief_sha256": "b8e2a8d2cecedc42dbcdb3343a2cd00ce92acd87b7a3659ba97b4bf385371ab3",
-      "prompt_sha256": "d7e72b2c657e053e13d0215267c63ce610f182b7af71a4983e75eb2746749041",
+      "brief_sha256": "5b45257865720d70a592f55e2dfaa88d685f0a1f869e008fc198cedd560d2416",
+      "prompt_sha256": "a7ec29a9ae9b0d454787a007ab2b09ef336672d8c0c13f7aaac7cd45dd2b8d0f",
       "sha256": "0c364aecd976f1b3e27669ee6cbf1b56d4780718d7db553e3fe0a6af64178051",
-      "evidence": "已看成图（IP 版）：米白纸上两行手写标题『让 AI / 全流程参与研发』，第二行强调色；下方为 ID-01、演变箭头与用户 IP（黑圆身大眼睛），标题与首句同义，不压主体。"
+      "evidence": "已看成图（第二次 IP 修订）：米白纸上两行手写标题『让 AI / 全流程参与研发』，下方为 ID-01、演变箭头与静止的用户 IP（底图 b01-cover），标题与首句同义，不压主体。"
     },
     {
       "source": "../inputs/art/s02-solder.png",
@@ -85,10 +85,10 @@
       "brief_file": "briefs/s02-solder.md",
       "prompt_file": "prompts/s02-solder.txt",
       "status": "pass",
-      "evidence": "已看源图（IP 版）：电脑布局图、实拍窗框、拼豆/焊接两行三列不变；右上换成用户 IP，眼睛看向实拍窗。61 笔、最短 6.91 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
-      "brief_sha256": "9b93c6ae05f1a7e55502ca5794f1b3e085bee1c6717cfe0eea2e6d01b2b73813",
-      "prompt_sha256": "a5b5b0ad22691116753723d9e77878e66ca967f5f3a22adb1523f2f9f08fa3bd",
-      "sha256": "6616b29698b19fed6b4fb41d1c5ddb10726a97cf21f152d42e3860cc3f936adc"
+      "evidence": "已看源图（去 IP 版）：电脑布局图、实拍窗框、拼豆/焊接两行三列不变，右上留空给 IP 动画层。57 笔、最短 6.22 s。line_first status=pass。（2026-11-20 第二次：IP 不再画进本图，由 design/anim/ip.js 矢量动画层在原位置单独演；原因是部位动作扭动整块黑色圆身造成边缘撕裂）",
+      "brief_sha256": "74e6ce5676f0aca17a9ec088f39e12a0783433d53bca11c4f1c8b5d15f492119",
+      "prompt_sha256": "be5bf40fd7843beb355146c9e952ed6598c46b8cab6a469361d5c6a7e9875b72",
+      "sha256": "81632600eeed452490826a8b36063cba7fe66067b1737334bc716aa9bed9759d"
     },
     {
       "source": "../inputs/art/c1-sketch.png",
@@ -139,10 +139,10 @@
       "brief_file": "briefs/w03-make.md",
       "prompt_file": "prompts/w03-make.txt",
       "status": "pass",
-      "evidence": "已看源图（IP 版）：三个窗口与箭头不变；右上换成用户 IP，眼睛看向建模窗口。35 笔、最短 4.17 s。line_first status=pass。（2026-11-20 小豆人换成用户 IP：纯黑圆身、白色大眼睛带黑瞳孔看向主体，无嘴无四肢；Figma 截图 inputs/source/ip-ref/）",
-      "brief_sha256": "d90dbf29d2c75b2761b30cf586c7a0927eb0086301bbd67f6ea28111a63d0dbd",
-      "prompt_sha256": "1d0000ea7080ae4f801e5cf61aad71faadee4ad1a393ecef6b92ae2609cc5e68",
-      "sha256": "0d946d65e06e04e1eddabf47277988fb96a8381e6072d86a1f9ca5f4d950c719"
+      "evidence": "已看源图（去 IP 版）：三个窗口与两根箭头不变，右上留空给 IP 动画层。31 笔、最短 3.56 s。line_first status=pass。（2026-11-20 第二次：IP 不再画进本图，由 design/anim/ip.js 矢量动画层在原位置单独演；原因是部位动作扭动整块黑色圆身造成边缘撕裂）",
+      "brief_sha256": "34910c80c5272c6d1b1f9a8669123d971ca55f882bca7a6bf8ec987115b47673",
+      "prompt_sha256": "7cfdf39a126f32d2e75ce86e0f34a2ee5f33a3e4b3b87ebfd134b6cc23ed00c1",
+      "sha256": "4b013c42bf9c7a2bac1beca1c2196ac24bfc8fbeb208106a672e6f87edd194c8"
     },
     {
       "source": "../inputs/art/w04-web.png",
@@ -154,6 +154,17 @@
       "brief_sha256": "64e58fb380d62551e3e463904ca38cf8aea5d73f630f8062e41158834842b844",
       "prompt_sha256": "f88f12a513d8563999e4f382752d6222527cf81a0dd84ff368e0f77ef70312bc",
       "sha256": "85367587a85065d6cea83c1096333c08649a5bf1e72916e3c56df7001722ed90"
+    },
+    {
+      "source": "../inputs/art/b01-cover.png",
+      "method": "composed_with_verified_layers",
+      "brief_file": "briefs/cover.md",
+      "prompt_file": "prompts/cover.txt",
+      "status": "pass",
+      "evidence": "已看源图：与 b01-id01 同一张概念图，右侧加一个静止 IP（Doodle.ip()，眼睛看向产品），只作封面底图，不逐笔绘制、不做动作。line_first status=pass。",
+      "brief_sha256": "5b45257865720d70a592f55e2dfaa88d685f0a1f869e008fc198cedd560d2416",
+      "prompt_sha256": "a7ec29a9ae9b0d454787a007ab2b09ef336672d8c0c13f7aaac7cd45dd2b8d0f",
+      "sha256": "50fd899df5b30e514594e78d43eacfce0e967f9a90f60e3c88beacda61a44766"
     }
   ]
 }

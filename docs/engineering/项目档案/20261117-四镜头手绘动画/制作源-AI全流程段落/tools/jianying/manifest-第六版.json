@@ -1,0 +1,974 @@
+{
+ "canvas": [
+  1280,
+  1920
+ ],
+ "fps": 30,
+ "frames": 1432,
+ "duration": 47.721979166666664,
+ "paper": "#FBF9F1",
+ "voice_start": 0.5,
+ "cover_seconds": 1.0,
+ "layers": [
+  {
+   "id": "p0-v01-func",
+   "kind": "picture",
+   "page": 0,
+   "k0": 17,
+   "k1": 395,
+   "box": [
+    37,
+    295,
+    1243,
+    895
+   ],
+   "z": 30,
+   "source": "c1-func.png",
+   "pen": true
+  },
+  {
+   "id": "p0-v01-id01",
+   "kind": "picture",
+   "page": 0,
+   "k0": 228,
+   "k1": 395,
+   "box": [
+    37,
+    820,
+    1241,
+    1659
+   ],
+   "z": 30,
+   "source": "b01-id01.png",
+   "pen": true
+  },
+  {
+   "id": "p1-v02-board",
+   "kind": "picture",
+   "page": 1,
+   "k0": 398,
+   "k1": 533,
+   "box": [
+    178,
+    290,
+    1102,
+    1329
+   ],
+   "z": 30,
+   "source": "a1-board.png",
+   "pen": false
+  },
+  {
+   "id": "p2-v02s-solder",
+   "kind": "picture",
+   "page": 2,
+   "k0": 541,
+   "k1": 868,
+   "box": [
+    37,
+    300,
+    1242,
+    1559
+   ],
+   "z": 30,
+   "source": "s02-solder.png",
+   "pen": false
+  },
+  {
+   "id": "p3-v03-make",
+   "kind": "picture",
+   "page": 3,
+   "k0": 876,
+   "k1": 1140,
+   "box": [
+    37,
+    283,
+    1243,
+    1688
+   ],
+   "z": 30,
+   "source": "w03-make.png",
+   "pen": false
+  },
+  {
+   "id": "p4-v04-puppet",
+   "kind": "picture",
+   "page": 4,
+   "k0": 1147,
+   "k1": 1432,
+   "box": [
+    37,
+    380,
+    1243,
+    1460
+   ],
+   "z": 30,
+   "source": "f05-puppet.png",
+   "pen": false
+  },
+  {
+   "id": "p0-hand",
+   "kind": "hand",
+   "page": 0,
+   "k0": 15,
+   "k1": 398,
+   "box": [
+    0,
+    0,
+    1280,
+    1920
+   ],
+   "z": 90
+  },
+  {
+   "id": "p0-v01-where",
+   "kind": "roadmap",
+   "page": 0,
+   "k0": 15,
+   "k1": 398,
+   "box": [
+    77,
+    64,
+    1203,
+    120
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p0-v01-skin",
+   "kind": "callout",
+   "page": 0,
+   "k0": 358,
+   "k1": 398,
+   "box": [
+    820,
+    900,
+    1180,
+    1020
+   ],
+   "z": 60.06,
+   "words_removed": [
+    "鼠标的皮肤"
+   ]
+  },
+  {
+   "id": "p0-v01-ip",
+   "kind": "custom",
+   "page": 0,
+   "k0": 15,
+   "k1": 398,
+   "box": [
+    843,
+    1114,
+    1188,
+    1491
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p1-v02-where",
+   "kind": "roadmap",
+   "page": 1,
+   "k0": 395,
+   "k1": 541,
+   "box": [
+    77,
+    64,
+    1203,
+    120
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p1-v02-flow",
+   "kind": "flow",
+   "page": 1,
+   "k0": 412,
+   "k1": 541,
+   "box": [
+    77,
+    1310,
+    1203,
+    1630
+   ],
+   "z": 60.06,
+   "words_removed": [
+    "画原理图",
+    "布线",
+    "地线断了",
+    "复查修好",
+    "检查全过"
+   ]
+  },
+  {
+   "id": "p1-v02-ip",
+   "kind": "custom",
+   "page": 1,
+   "k0": 395,
+   "k1": 541,
+   "box": [
+    716,
+    664,
+    1009,
+    984
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p2-v02s-where",
+   "kind": "roadmap",
+   "page": 2,
+   "k0": 533,
+   "k1": 876,
+   "box": [
+    77,
+    64,
+    1203,
+    120
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p2-v02s-pit",
+   "kind": "callout",
+   "page": 2,
+   "k0": 734,
+   "k1": 876,
+   "box": [
+    120,
+    622,
+    540,
+    706
+   ],
+   "z": 60.06,
+   "words_removed": [
+    "一个萝卜一个坑"
+   ]
+  },
+  {
+   "id": "p2-v02s-ip",
+   "kind": "custom",
+   "page": 2,
+   "k0": 533,
+   "k1": 876,
+   "box": [
+    1021,
+    388,
+    1232,
+    619
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p3-v03-where",
+   "kind": "roadmap",
+   "page": 3,
+   "k0": 868,
+   "k1": 1147,
+   "box": [
+    77,
+    64,
+    1203,
+    120
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p3-v03-ip",
+   "kind": "custom",
+   "page": 3,
+   "k0": 868,
+   "k1": 1147,
+   "box": [
+    894,
+    441,
+    1169,
+    742
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p4-v04-where",
+   "kind": "roadmap",
+   "page": 4,
+   "k0": 1140,
+   "k1": 1432,
+   "box": [
+    77,
+    64,
+    1203,
+    120
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p4-v04-func",
+   "kind": "flow",
+   "page": 4,
+   "k0": 1314,
+   "k1": 1432,
+   "box": [
+    640,
+    440,
+    1200,
+    840
+   ],
+   "z": 60.06,
+   "words_removed": [
+    "手一转，光标跟着走",
+    "按一下，就是鼠标点击",
+    "按住说话，声音进电脑"
+   ]
+  },
+  {
+   "id": "p4-v04-demo",
+   "kind": "custom",
+   "page": 4,
+   "k0": 1140,
+   "k1": 1432,
+   "box": [
+    77,
+    420,
+    1203,
+    1420
+   ],
+   "z": 60.06,
+   "words_removed": []
+  },
+  {
+   "id": "p4-v04-ip",
+   "kind": "custom",
+   "page": 4,
+   "k0": 1140,
+   "k1": 1432,
+   "box": [
+    1017,
+    1085,
+    1241,
+    1330
+   ],
+   "z": 60.06,
+   "words_removed": []
+  }
+ ],
+ "texts": [
+  {
+   "id": "p0-v01-title-0",
+   "page": 0,
+   "text": "外观：草图变概念图",
+   "size_px": 84,
+   "color": "#22262B",
+   "accent": "#3F5F8A",
+   "center": [
+    638.5,
+    239.5
+   ],
+   "ink_box": [
+    243,
+    199,
+    1034,
+    280
+   ],
+   "k0": 30,
+   "k1": 398,
+   "reveal": 0.8,
+   "role": "title"
+  },
+  {
+   "id": "p0-v01-title-1",
+   "page": 0,
+   "text": "左右键 · 拇指",
+   "size_px": 38,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    792.0,
+    387.5
+   ],
+   "ink_box": [
+    679,
+    369,
+    905,
+    406
+   ],
+   "k0": 66,
+   "k1": 398,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p0-v01-title-2",
+   "page": 0,
+   "text": "说话键 · 食指",
+   "size_px": 38,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    792.0,
+    517.5
+   ],
+   "ink_box": [
+    679,
+    499,
+    905,
+    536
+   ],
+   "k0": 77,
+   "k1": 398,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p0-v01-title-3",
+   "page": 0,
+   "text": "圈画键 · 无名指",
+   "size_px": 38,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    792.0,
+    667.5
+   ],
+   "ink_box": [
+    664,
+    649,
+    920,
+    686
+   ],
+   "k0": 87,
+   "k1": 398,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p0-v01-title-4",
+   "page": 0,
+   "text": "握把 · 掌心握住",
+   "size_px": 38,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    792.0,
+    792.5
+   ],
+   "ink_box": [
+    660,
+    774,
+    924,
+    811
+   ],
+   "k0": 98,
+   "k1": 398,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p0-v01-skin-5",
+   "page": 0,
+   "text": "鼠标的皮肤",
+   "size_px": 46,
+   "color": "#22262B",
+   "center": [
+    1000.5,
+    946.5
+   ],
+   "k0": 358,
+   "k1": 398,
+   "reveal": 0.4,
+   "role": "callout"
+  },
+  {
+   "id": "p1-v02-title-6",
+   "page": 1,
+   "text": "电路：AI 画电路板",
+   "size_px": 84,
+   "color": "#22262B",
+   "accent": "#3F5F8A",
+   "center": [
+    643.5,
+    240.0
+   ],
+   "ink_box": [
+    290,
+    200,
+    997,
+    280
+   ],
+   "k0": 395,
+   "k1": 541,
+   "reveal": 0.8,
+   "role": "title"
+  },
+  {
+   "id": "p1-v02-flow-7",
+   "page": 1,
+   "text": "画原理图",
+   "size_px": 40,
+   "color": "#22262B",
+   "center": [
+    189.60000000000002,
+    1444.4
+   ],
+   "k0": 417,
+   "k1": 541,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p1-v02-flow-8",
+   "page": 1,
+   "text": "布线",
+   "size_px": 40,
+   "color": "#22262B",
+   "center": [
+    414.8,
+    1444.4
+   ],
+   "k0": 453,
+   "k1": 541,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p1-v02-flow-9",
+   "page": 1,
+   "text": "地线断了",
+   "size_px": 40,
+   "color": "#22262B",
+   "center": [
+    640.0,
+    1444.4
+   ],
+   "k0": 481,
+   "k1": 541,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p1-v02-flow-10",
+   "page": 1,
+   "text": "复查修好",
+   "size_px": 40,
+   "color": "#22262B",
+   "center": [
+    865.1999999999999,
+    1444.4
+   ],
+   "k0": 497,
+   "k1": 541,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p1-v02-flow-11",
+   "page": 1,
+   "text": "检查全过",
+   "size_px": 40,
+   "color": "#22262B",
+   "center": [
+    1090.4,
+    1444.4
+   ],
+   "k0": 509,
+   "k1": 541,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p2-v02s-title-12",
+   "page": 2,
+   "text": "电路：像拼豆一样焊接",
+   "size_px": 84,
+   "color": "#22262B",
+   "accent": "#3F5F8A",
+   "center": [
+    643.0,
+    240.0
+   ],
+   "ink_box": [
+    207,
+    200,
+    1079,
+    280
+   ],
+   "k0": 533,
+   "k1": 876,
+   "reveal": 0.8,
+   "role": "title"
+  },
+  {
+   "id": "p2-v02s-real-13",
+   "page": 2,
+   "text": "实拍",
+   "size_px": 40,
+   "color": "#22262B",
+   "accent": "#C4553E",
+   "center": [
+    1126.5,
+    686.5
+   ],
+   "ink_box": [
+    1089,
+    667,
+    1164,
+    706
+   ],
+   "k0": 628,
+   "k1": 876,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p2-v02s-rowa-14",
+   "page": 2,
+   "text": "拼豆",
+   "size_px": 44,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    182.0,
+    802.5
+   ],
+   "ink_box": [
+    140,
+    781,
+    224,
+    824
+   ],
+   "k0": 554,
+   "k1": 876,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p2-v02s-rowb-15",
+   "page": 2,
+   "text": "焊接",
+   "size_px": 44,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    182.0,
+    1118.0
+   ],
+   "ink_box": [
+    140,
+    1097,
+    224,
+    1139
+   ],
+   "k0": 662,
+   "k1": 876,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p2-v02s-steps-16",
+   "page": 2,
+   "text": "① 准备底板",
+   "size_px": 38,
+   "color": "#22262B",
+   "center": [
+    257.15999999999997,
+    1410.0
+   ],
+   "k0": 680,
+   "k1": 876,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p2-v02s-steps-17",
+   "page": 2,
+   "text": "② 按图摆放",
+   "size_px": 38,
+   "color": "#22262B",
+   "center": [
+    640.0,
+    1410.0
+   ],
+   "k0": 737,
+   "k1": 876,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p2-v02s-steps-18",
+   "page": 2,
+   "text": "③ 加热定型",
+   "size_px": 38,
+   "color": "#22262B",
+   "center": [
+    1022.8399999999999,
+    1410.0
+   ],
+   "k0": 781,
+   "k1": 876,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p2-v02s-pit-19",
+   "page": 2,
+   "text": "一个萝卜一个坑",
+   "size_px": 46,
+   "color": "#22262B",
+   "center": [
+    329.0,
+    653.0
+   ],
+   "k0": 734,
+   "k1": 876,
+   "reveal": 0.4,
+   "role": "callout"
+  },
+  {
+   "id": "p3-v03-title-20",
+   "page": 3,
+   "text": "结构：产品的身体",
+   "size_px": 84,
+   "color": "#22262B",
+   "accent": "#3F5F8A",
+   "center": [
+    640.5,
+    239.5
+   ],
+   "ink_box": [
+    294,
+    199,
+    987,
+    280
+   ],
+   "k0": 868,
+   "k1": 1147,
+   "reveal": 0.8,
+   "role": "title"
+  },
+  {
+   "id": "p3-v03-tag-a-21",
+   "page": 3,
+   "text": "① AI 建模 · FreeCAD 录屏",
+   "size_px": 30,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    453.5,
+    377.0
+   ],
+   "ink_box": [
+    282,
+    362,
+    625,
+    392
+   ],
+   "k0": 876,
+   "k1": 1147,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p3-v03-tag-b-22",
+   "page": 3,
+   "text": "② 3D 打印 · 实拍",
+   "size_px": 30,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    349.0,
+    1022.0
+   ],
+   "ink_box": [
+    235,
+    1007,
+    463,
+    1037
+   ],
+   "k0": 976,
+   "k1": 1147,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p3-v03-tag-c-23",
+   "page": 3,
+   "text": "③ 组装 · 装配动画",
+   "size_px": 30,
+   "color": "#22262B",
+   "accent": "#22262B",
+   "center": [
+    985.0,
+    1022.0
+   ],
+   "ink_box": [
+    862,
+    1007,
+    1108,
+    1037
+   ],
+   "k0": 1009,
+   "k1": 1147,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p4-v04-title-24",
+   "page": 4,
+   "text": "软件：让它会动、会点、会听",
+   "size_px": 84,
+   "color": "#22262B",
+   "accent": "#3F5F8A",
+   "center": [
+    640.0,
+    240.0
+   ],
+   "ink_box": [
+    99,
+    202,
+    1181,
+    278
+   ],
+   "k0": 1140,
+   "k1": 1432,
+   "reveal": 0.8,
+   "role": "title"
+  },
+  {
+   "id": "p4-v04-web-tag-25",
+   "page": 4,
+   "text": "真实上位机 · 模拟数据",
+   "size_px": 25,
+   "color": "#22262B",
+   "accent": "#C4553E",
+   "center": [
+    890.0,
+    1337.5
+   ],
+   "ink_box": [
+    763,
+    1325,
+    1017,
+    1350
+   ],
+   "k0": 1277,
+   "k1": 1432,
+   "reveal": 0.8,
+   "role": "label"
+  },
+  {
+   "id": "p4-v04-func-26",
+   "page": 4,
+   "text": "手一转，光标跟着走",
+   "size_px": 38,
+   "color": "#22262B",
+   "center": [
+    920.0,
+    500.0
+   ],
+   "k0": 1317,
+   "k1": 1432,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p4-v04-func-27",
+   "page": 4,
+   "text": "按一下，就是鼠标点击",
+   "size_px": 38,
+   "color": "#22262B",
+   "center": [
+    920.0,
+    640.0
+   ],
+   "k0": 1350,
+   "k1": 1432,
+   "reveal": 0.4,
+   "role": "flow"
+  },
+  {
+   "id": "p4-v04-func-28",
+   "page": 4,
+   "text": "按住说话，声音进电脑",
+   "size_px": 38,
+   "color": "#22262B",
+   "center": [
+    920.0,
+    780.0
+   ],
+   "k0": 1368,
+   "k1": 1432,
+   "reveal": 0.4,
+   "role": "flow"
+  }
+ ],
+ "transitions": [
+  {
+   "id": "turn-1",
+   "into_page": 1,
+   "type": "page_turn",
+   "k0": 371,
+   "k1": 398
+  },
+  {
+   "id": "turn-2",
+   "into_page": 2,
+   "type": "slide",
+   "k0": 520,
+   "k1": 541
+  },
+  {
+   "id": "turn-3",
+   "into_page": 3,
+   "type": "slide",
+   "k0": 855,
+   "k1": 876
+  },
+  {
+   "id": "turn-4",
+   "into_page": 4,
+   "type": "page_turn",
+   "k0": 1120,
+   "k1": 1147
+  }
+ ],
+ "pages": [
+  {
+   "index": 0,
+   "start": 0.5,
+   "end": 13.138,
+   "layers_end": 13.238
+  },
+  {
+   "index": 1,
+   "start": 13.138,
+   "end": 17.759,
+   "layers_end": 18.009
+  },
+  {
+   "index": 2,
+   "start": 17.759,
+   "end": 28.919,
+   "layers_end": 29.169
+  },
+  {
+   "index": 3,
+   "start": 28.919,
+   "end": 37.974,
+   "layers_end": 38.224
+  },
+  {
+   "index": 4,
+   "start": 37.974,
+   "end": 47.72197916666667,
+   "layers_end": 47.721979166666664
+  }
+ ]
+}

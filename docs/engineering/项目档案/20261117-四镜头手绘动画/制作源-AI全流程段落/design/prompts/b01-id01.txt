@@ -4,3 +4,5 @@ Subject: redraw the handheld controller shown in image 1 from exactly the same s
 
 Compose for a tall 2:3 portrait page: the product stands upright, fills about 80% of the page height, centred slightly left, with generous white margins.
 Revision (2026-11-20): the blob is replaced by the user's IP (Figma ip汇报 node 792:1710) drawn by Doodle.ip(): a solid black round body, two big white eyes with black pupils turned toward the subject (the eye on the look side a little flatter), no mouth, no limbs. Parts: one ip_body part instead of blob body/arms/legs.
+
+Revision (2026-11-20, second): the IP is no longer drawn into this picture (puppet warps of the solid disc tore its edge); it is a separate vector animation layer (design/anim/ip.js) at the same centre and radius.

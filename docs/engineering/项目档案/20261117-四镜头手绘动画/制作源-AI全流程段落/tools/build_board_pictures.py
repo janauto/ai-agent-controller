@@ -51,7 +51,7 @@ def board_picture():
     d.arrow_line(P(29, 0.6), P(29, 93.9), head=22, width=4.5)
     # the blob holds up two fingers for scale and points at the board with the other hand
     cx, cy, r = 860, 690, 122                                   # the user's IP looks at the board (2026-11-20)
-    d.ip(cx, cy, r, look=(-1, -0.2))
+    # the IP is its own animation layer now (design/anim/ip.js); centre and radius kept for it: (860, 690, 122)
     return d, {'px_per_mm': k, 'board_origin_px': [bx, by],
                'labels': {'24mm': [P(12, 52)[0], P(12, 52)[1] - 40], '94.5mm': [P(29, 47)[0] + 26, P(29, 47)[1]]}}
 

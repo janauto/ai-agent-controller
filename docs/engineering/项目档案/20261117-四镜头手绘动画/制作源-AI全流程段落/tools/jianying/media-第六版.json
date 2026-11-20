@@ -1,0 +1,206 @@
+{
+ "layers": {
+  "p0-v01-func": "图层-p0-v01-func.mov",
+  "p0-v01-id01": "图层-p0-v01-id01.mov",
+  "p1-v02-board": "图层-p1-v02-board.mov",
+  "p2-v02s-solder": "图层-p2-v02s-solder.mov",
+  "p3-v03-make": "图层-p3-v03-make.mov",
+  "p4-v04-puppet": "图层-p4-v04-puppet.mov",
+  "p0-hand": "图层-p0-hand.mov",
+  "p0-v01-where": "图层-p0-v01-where.mov",
+  "p0-v01-skin": "图层-p0-v01-skin.mov",
+  "p0-v01-ip": "图层-p0-v01-ip.mov",
+  "p1-v02-where": "图层-p1-v02-where.mov",
+  "p1-v02-flow": "图层-p1-v02-flow.mov",
+  "p1-v02-ip": "图层-p1-v02-ip.mov",
+  "p2-v02s-where": "图层-p2-v02s-where.mov",
+  "p2-v02s-pit": "图层-p2-v02s-pit.mov",
+  "p2-v02s-ip": "图层-p2-v02s-ip.mov",
+  "p3-v03-where": "图层-p3-v03-where.mov",
+  "p3-v03-ip": "图层-p3-v03-ip.mov",
+  "p4-v04-where": "图层-p4-v04-where.mov",
+  "p4-v04-func": "图层-p4-v04-func.mov",
+  "p4-v04-demo": "图层-p4-v04-demo.mov",
+  "p4-v04-ip": "图层-p4-v04-ip.mov"
+ },
+ "transitions": {
+  "turn-1": "翻页-turn-1.mp4",
+  "turn-2": "翻页-turn-2.mp4",
+  "turn-3": "翻页-turn-3.mp4",
+  "turn-4": "翻页-turn-4.mp4"
+ },
+ "footage": [
+  {
+   "name": "放元件实拍",
+   "file": "放元件实拍.mp4",
+   "last_frame": "放元件实拍-末帧.png",
+   "seconds": 5.2,
+   "speed": 1.0,
+   "pos": [
+    733,
+    366
+   ],
+   "size": [
+    298,
+    408
+   ],
+   "start": 20.66,
+   "end": 28.47,
+   "fade_in": 0.0,
+   "fade_out": 0.3,
+   "source": "实拍-放元件.mp4"
+  },
+  {
+   "name": "FreeCAD建模录屏",
+   "file": "FreeCAD建模录屏.mp4",
+   "last_frame": "FreeCAD建模录屏-末帧.png",
+   "seconds": 6.0,
+   "speed": 1.0,
+   "pos": [
+    107,
+    413
+   ],
+   "size": [
+    740,
+    480
+   ],
+   "start": 30.45,
+   "end": 37.32,
+   "fade_in": 0.25,
+   "fade_out": 0.3,
+   "source": "录屏-FreeCAD建模-20261119.mp4"
+  },
+  {
+   "name": "3D打印实拍",
+   "file": "3D打印实拍.mp4",
+   "last_frame": "3D打印实拍-末帧.png",
+   "seconds": 3.933333,
+   "speed": 1.0,
+   "pos": [
+    107,
+    1058
+   ],
+   "size": [
+    430,
+    574
+   ],
+   "start": 32.61,
+   "end": 37.32,
+   "fade_in": 0.2,
+   "fade_out": 0.3,
+   "source": "实拍-3D打印.mp4"
+  },
+  {
+   "name": "装配动画",
+   "file": "装配动画.mp4",
+   "last_frame": "装配动画-末帧.png",
+   "seconds": 6.0,
+   "speed": 1.65,
+   "pos": [
+    743,
+    1058
+   ],
+   "size": [
+    430,
+    574
+   ],
+   "start": 33.71,
+   "end": 37.32,
+   "fade_in": 0.2,
+   "fade_out": 0.3,
+   "source": "动画-PACK_V03装配.mp4"
+  },
+  {
+   "name": "上位机录屏",
+   "file": "上位机录屏.mp4",
+   "last_frame": "上位机录屏-末帧.png",
+   "seconds": 5.0,
+   "speed": 1.0,
+   "pos": [
+    616,
+    1366
+   ],
+   "size": [
+    488,
+    282
+   ],
+   "start": 43.15,
+   "end": null,
+   "fade_in": 0.3,
+   "fade_out": 0.0,
+   "source": "录屏-网页上位机-模拟数据.mp4"
+  }
+ ],
+ "stills": {
+  "paper": "纸面.png",
+  "cover_base": "封面底图.png",
+  "web_frame": "上位机窗框.png"
+ },
+ "audio": {
+  "narration": [
+   {
+    "file": "旁白-01-p01b0.wav",
+    "beat": "p01b0",
+    "start": 0.5,
+    "text": "我们现在使用 Fable AI 全流程制作。"
+   },
+   {
+    "file": "旁白-02-p01b1.wav",
+    "beat": "p01b1",
+    "start": 3.359,
+    "text": "更有意思的是，我们也让 AI 全流程参与它的研发。"
+   },
+   {
+    "file": "旁白-03-p01b2.wav",
+    "beat": "p01b2",
+    "start": 7.573,
+    "text": "我们把外观手绘草图发给 AI，让它给我出了一版概念图，这就是鼠标的皮肤啦。"
+   },
+   {
+    "file": "旁白-04-p02b1.wav",
+    "beat": "p02b1",
+    "start": 13.138,
+    "text": "把我们需要的功能告诉它，AI 工程师帮我直接画好了 PCB 电路板。"
+   },
+   {
+    "file": "旁白-05-p02b2.wav",
+    "beat": "p02b2",
+    "start": 17.759,
+    "text": "接下来开始玩拼豆，就完成了这个产品的心脏。"
+   },
+   {
+    "file": "旁白-06-p02b3.wav",
+    "beat": "p02b3",
+    "start": 21.027,
+    "text": "就像拼豆：先在焊盘上点助焊剂，再用镊子把元件按图放上去，最后放到加热台上一烤，焊锡化开就焊牢了。"
+   },
+   {
+    "file": "旁白-07-p03b1.wav",
+    "beat": "p03b1",
+    "start": 28.919,
+    "text": "AI 建模师按照概念图帮我生成了模型，我们就可以直接打印出来，进行组装，我们的产品身体就完成了。"
+   },
+   {
+    "file": "旁白-08-p04b1.wav",
+    "beat": "p04b1",
+    "start": 37.974,
+    "text": "但是现在的产品是没有灵魂的木偶，AI 软件工程师根据我们的需求研发出软件。"
+   }
+  ],
+  "sfx": {
+   "file": "翻页音效.wav",
+   "start": 0.0,
+   "volume": 0.5
+  }
+ },
+ "srt": "字幕.srt",
+ "web_frame": {
+  "file": "上位机窗框.png",
+  "pos": [
+   600,
+   1306
+  ],
+  "start": 43.0,
+  "fade_in": 0.3
+ }
+}

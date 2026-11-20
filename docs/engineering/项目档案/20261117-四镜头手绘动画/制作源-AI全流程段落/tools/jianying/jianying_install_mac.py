@@ -22,8 +22,9 @@ ROOT_META = ROOT / 'root_meta_info.json'
 
 
 def running():
-    out = subprocess.run(['pgrep', '-ifl', 'VideoFusion|JianyingPro|剪映'], capture_output=True, text=True).stdout
-    return [l for l in out.splitlines() if 'jianying_install_mac' not in l]
+    out = subprocess.run(['pgrep', '-fl', 'Contents/MacOS/VideoFusion-macOS'], capture_output=True, text=True).stdout
+    # the menu-bar tray helper (VideoFusion-macOSTrayHelper) keeps running after quit and never touches the draft library
+    return [l for l in out.splitlines() if 'TrayHelper' not in l and 'Helper' not in l and 'jianying_install_mac' not in l]
 
 
 def backup_root_meta():
