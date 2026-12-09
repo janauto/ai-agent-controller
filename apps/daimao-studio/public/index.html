@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e0d0c">
+  <title>呆毛工作台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e0d0c'/%3E%3Cpath d='M22 56 C15 32 33 10 47 18 C56 24 50 35 41 30' fill='none' stroke='%23f2b33d' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body data-stage="1" data-phase="idle" data-boot="loading">
+  <!-- 共用的渐变与品牌记号：一根金色「呆毛」弧线 -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldStroke" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#c98a2a"/><stop offset=".55" stop-color="#f2b33d"/><stop offset="1" stop-color="#ffe3a3"/>
+      </linearGradient>
+      <symbol id="ahoge" viewBox="0 0 48 48">
+        <path d="M15 44 C9 24 24 6 36 12 C44 16.5 39 26 31.5 22" fill="none" stroke="url(#goldStroke)" stroke-width="4.6" stroke-linecap="round"/>
+        <path d="M18.5 30 C17.5 21 23.5 13.5 30 13.6" fill="none" stroke="#fff3cf" stroke-opacity=".55" stroke-width="1.3" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="app" id="app">
+    <header class="top">
+      <div class="brand">
+        <svg class="brand-mark" aria-hidden="true"><use href="#ahoge"/></svg>
+        <div class="brand-t"><h1>呆毛工作台</h1><p>智慧呆毛 · 人类迷惑发言翻译官</p></div>
+      </div>
+      <nav class="stages" id="stages" aria-label="剧情档位"></nav>
+      <div class="top-right">
+        <div class="status" id="status" aria-live="polite"></div>
+        <button class="icon-btn" id="btn-settings" title="设置（,）" aria-label="设置">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M19.4 13.5a7.6 7.6 0 0 0 0-3l2-1.5-2-3.4-2.3.9a7.5 7.5 0 0 0-2.6-1.5L14 2.6h-4l-.5 2.4a7.5 7.5 0 0 0-2.6 1.5l-2.3-.9-2 3.4 2 1.5a7.6 7.6 0 0 0 0 3l-2 1.5 2 3.4 2.3-.9a7.5 7.5 0 0 0 2.6 1.5l.5 2.4h4l.5-2.4a7.5 7.5 0 0 0 2.6-1.5l2.3.9 2-3.4-2-1.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn" id="btn-full" title="全屏（F）" aria-label="全屏">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="hud" id="hud" aria-live="polite"></div>
+
+    <main class="main" id="main">
+      <section class="col-translate">
+        <article class="card card-said empty" id="card-said">
+          <header class="card-h"><span class="label"><i class="lb-dot"></i>人类原话</span><span class="src" id="said-src"></span></header>
+          <blockquote class="said"><span class="q ql">「</span><span id="said-text"></span><span class="q qr">」</span></blockquote>
+          <p class="said-empty" id="said-empty"></p>
+          <form class="type-box" id="type-box" autocomplete="off">
+            <input id="type-input" type="text" placeholder="也可以打字，回车＝当成一句话跑" enterkeyhint="send" spellcheck="false">
+            <button type="submit" class="btn ghost">跑一句</button>
+          </form>
+        </article>
+
+        <article class="card card-prompt empty" id="card-prompt">
+          <header class="card-h"><span class="label"><i class="lb-dot gold"></i>AI 提示词</span><span class="tag" id="tag"></span><span class="meta" id="prompt-meta"></span></header>
+          <div class="prompt"><span id="prompt-text"></span><i class="caret" aria-hidden="true"></i></div>
+          <p class="prompt-empty" id="prompt-empty"></p>
+          <div class="reuse" id="reuse" hidden></div>
+          <footer class="dispatch-row">
+            <label class="target" id="target-wrap"><span>派给</span><select id="target" aria-label="派给哪个工具"></select></label>
+            <span class="grow"></span>
+            <button class="btn" id="btn-copy" type="button"><span>复制</span></button>
+            <button class="btn btn-gold" id="btn-dispatch" type="button"><span>派活</span></button>
+          </footer>
+        </article>
+
+        <button class="talk-btn" id="talk-btn" type="button" aria-label="按住说话">
+          <span class="talk-ring" aria-hidden="true"></span>
+          <svg class="talk-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="3" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11.5a7 7 0 0 0 14 0M12 18.5V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span class="talk-t">按住说话</span>
+          <kbd id="talk-key">空格</kbd>
+        </button>
+      </section>
+
+      <section class="col-canvas" id="col-canvas">
+        <div class="canvas empty" id="canvas">
+          <img id="art" alt="当前作品" hidden draggable="false">
+          <canvas id="lasso-layer" aria-label="圈选层"></canvas>
+          <div class="canvas-empty" id="canvas-empty">
+            <svg class="empty-arc" aria-hidden="true"><use href="#ahoge"/></svg>
+            <p class="empty-t">说一句话，生成第一张图</p>
+            <button class="btn ghost" id="btn-pick" type="button">拖入一张图当作品 · 或点这里选</button>
+          </div>
+          <div class="canvas-badge" id="canvas-badge" hidden></div>
+          <div class="canvas-tools">
+            <button class="icon-btn sm" id="btn-compare" type="button" title="按住对比上一版（C）" aria-label="按住对比">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 6h5v12H5zM14 6h5v12h-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="icon-btn sm" id="btn-export" type="button" title="导出这张图" aria-label="导出">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="busy-veil" id="busy-veil" hidden></div>
+          <div class="banner" id="banner" hidden></div>
+        </div>
+        <div class="versions" id="versions" aria-label="版本条"></div>
+      </section>
+    </main>
+
+    <footer class="bottom">
+      <ol class="flowbar" id="flowbar" aria-label="任务流程"></ol>
+      <div class="bottom-row">
+        <div class="hints" id="hints"></div>
+        <div class="cues" id="cues"></div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="drop-veil" id="drop-veil"><div><svg aria-hidden="true"><use href="#ahoge"/></svg><p>松手，导入为新作品</p></div></div>
+  <aside class="drawer" id="drawer" aria-hidden="true"></aside>
+  <div class="welcome" id="welcome" hidden></div>
+  <div class="boot" id="boot"><div class="boot-card"><div class="boot-mark"></div><p>正在连本机服务…</p></div></div>
+  <input type="file" id="file-image" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+  <input type="file" id="file-env" accept=".env,text/plain,application/octet-stream" hidden>
+</body>
+</html>
