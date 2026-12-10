@@ -92,7 +92,7 @@ export function shellQuote(text) {
 // 开终端窗口跑命令：写一个 .command 文件再 open，绕开 AppleScript 的自动化授权（-1743）
 export function commandFileBody(tool, command) {
   const dir = tool.launch?.workdir ? `cd ${shellQuote(tool.launch.workdir)} || exit 1\n` : '';
-  return `#!/bin/zsh -l\n# 呆毛工作台自动生成，用完即删\n${dir}exec ${command}\n`;
+  return `#!/bin/zsh -l\n# AI品胜手柄工作台自动生成，用完即删\n${dir}exec ${command}\n`;
 }
 
 export function launchScript(tool, command) {

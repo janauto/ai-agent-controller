@@ -1,4 +1,4 @@
-# 呆毛工作台 · 设计约定（开发用唯一事实源）
+# AI品胜手柄工作台 · 设计约定（开发用唯一事实源）
 
 > 版本 1.0.0 · 2026-12-10 · 对应《文稿脚本01》03–09 段与 `docs/engineering/项目档案/20261209-脚本01交互与上位机拆解/上位机功能需求.md`。
 > 本文件是前后端并行开发的契约：接口、状态、文件归属以这里为准。改契约先改这里。
@@ -28,7 +28,7 @@ apps/daimao-studio/
   DESIGN.md                 本文件（主线程维护）
   README.md                 使用手册（主线程最后写）
   package.json              {"type":"module","scripts":{"start":"node server/main.mjs","test":"node --test test/*.test.mjs"}}，engines node>=20，零依赖
-  启动呆毛工作台.command      双击启动（主线程写）
+  启动AI品胜手柄工作台.command      双击启动（主线程写）
   samples/*.wav             示例语音（已生成，16 kHz 单声道 WAV，macOS Tingting 合成）
   server/                   ← 服务端 Agent 负责
     main.mjs  app.mjs  http-util.mjs  config.mjs  secrets.mjs  store.mjs  translate.mjs
@@ -198,7 +198,7 @@ SSE 事件（`Content-Type: text/event-stream`，每条 `event: <name>\ndata: <j
 ### 4.3 布局
 
 ```
-┌ 顶栏 ─ 呆毛记号 + 「呆毛工作台」 │ 档位条 [1 翻译官][2 派活][3 双键][4 圈选][5 手柄] │ 麦克风● 百炼● 手柄○ │ ⚙ ⛶ ┐
+┌ 顶栏 ─ 呆毛记号 + 「AI品胜手柄工作台」 │ 档位条 [1 翻译官][2 派活][3 双键][4 圈选][5 手柄] │ 麦克风● 百炼● 手柄○ │ ⚙ ⛶ ┐
 │                               ⌒ 灵动岛 HUD（顶部居中，浮在内容上）                                  │
 ├─────────────── 左：翻译区 ───────────────┬──────────────── 右：画布 ────────────────┤
 │ 人类原话（大字，引号）                      │ 当前作品图（contain 居中）                    │

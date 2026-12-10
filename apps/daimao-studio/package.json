@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "version": "1.0.0",
-  "description": "呆毛工作台：AI品胜手柄的电脑端上位机。说话 → 翻译成提示词 → 派给 AI 工具 → 结果回到眼前。",
+  "description": "AI品胜手柄工作台：AI品胜手柄的电脑端上位机。说话 → 翻译成提示词 → 派给 AI 工具 → 结果回到眼前。",
   "scripts": {
     "start": "node server/main.mjs --open",
     "serve": "node server/main.mjs",

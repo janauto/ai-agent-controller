@@ -16,7 +16,7 @@ async function loadDevices() {
   const broken = [];
   res.forEach((r, i) => {
     if (r.status === 'fulfilled') mods[names[i]] = r.value;
-    else { broken.push(names[i]); console.error(`[呆毛] ${names[i]}.js 加载失败`, r.reason); }
+    else { broken.push(names[i]); console.error(`[工作台] ${names[i]}.js 加载失败`, r.reason); }
   });
   return { mods, broken };
 }
@@ -207,7 +207,7 @@ async function boot() {
     const ext = comp ? 'jpg' : (/\.(png|jpe?g|webp)$/i.exec(v.url || '') || [, 'png'])[1];
     const a = document.createElement('a');
     a.href = url;
-    a.download = `呆毛-${versionLabel(s.session, id) || 'v'}${comp ? '-严格圈选' : ''}.${ext}`;
+    a.download = `AI品胜手柄-${versionLabel(s.session, id) || 'v'}${comp ? '-严格圈选' : ''}.${ext}`;
     document.body.appendChild(a);
     a.click();
     a.remove();

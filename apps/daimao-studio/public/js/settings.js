@@ -797,7 +797,7 @@ export class Settings {
     this.welcome.innerHTML = `
       <div class="wl-card">
         <div class="wl-brand"><svg class="wl-arc" viewBox="0 0 120 120" aria-hidden="true"><path d="M40 110 C26 62 62 16 92 32 C112 44 98 68 80 58" fill="none" stroke="url(#goldStroke)" stroke-width="9" stroke-linecap="round"/></svg>
-          <div><h1>呆毛工作台</h1><p>把人说的话（加上圈出来的位置）翻译成 AI 能执行的任务，派出去，结果回到眼前。</p></div></div>
+          <div><h1>AI品胜手柄工作台</h1><p>把人说的话（加上圈出来的位置）翻译成 AI 能执行的任务，派出去，结果回到眼前。</p></div></div>
         <h2>${k.has ? '密钥已就绪' : '第一步：导入百炼密钥'}</h2>
         <p class="muted">语音识别、翻译、生图都用同一把阿里云百炼密钥。它只存进这台 Mac 的钥匙串，界面和日志里只显示尾号。</p>
         ${m ? `<div class="msg ${m.tone || ''}">${esc(m.text)}</div>` : ''}

@@ -302,7 +302,7 @@ export class View {
     if (!this.changed('boot', s.boot + '|' + s.bootError)) return;
     el.hidden = s.boot === 'ready';
     if (s.boot === 'loading') el.innerHTML = `<div class="boot-card"><div class="boot-mark"></div><p>正在连本机服务…</p></div>`;
-    else if (s.boot === 'offline') el.innerHTML = `<div class="boot-card"><div class="boot-mark warn"></div><h2>本机服务没开</h2><p>双击「启动呆毛工作台.command」，或在终端运行 <code>npm start</code>。<br>服务起来后这里会自动连上。</p></div>`;
+    else if (s.boot === 'offline') el.innerHTML = `<div class="boot-card"><div class="boot-mark warn"></div><h2>本机服务没开</h2><p>双击「启动AI品胜手柄工作台.command」，或在终端运行 <code>npm start</code>。<br>服务起来后这里会自动连上。</p></div>`;
     else if (s.boot === 'error') el.innerHTML = `<div class="boot-card"><div class="boot-mark warn"></div><h2>启动出错</h2><p>${esc(s.bootError)}</p><button class="btn" onclick="location.reload()">刷新</button></div>`;
   }
 

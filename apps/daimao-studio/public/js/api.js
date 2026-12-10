@@ -1,7 +1,7 @@
 // 和本机服务说话的唯一出口：fetch 封装 + POST 流式（SSE）读取。
 // 不碰 DOM；fetch 可注入，Node 下能直接测。所有请求都能传 signal 中止。
 
-export const OFFLINE_MESSAGE = '本机服务没开：双击「启动呆毛工作台」，再刷新这个页面';
+export const OFFLINE_MESSAGE = '本机服务没开：双击「启动AI品胜手柄工作台」，再刷新这个页面';
 
 export class ApiError extends Error {
   constructor(message, { kind = 'request', step, status = 0, cause } = {}) {

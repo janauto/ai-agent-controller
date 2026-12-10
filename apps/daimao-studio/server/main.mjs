@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 呆毛工作台启动入口：node server/main.mjs [--port 8930] [--open] [--data-dir <dir>]
+// AI品胜手柄工作台启动入口：node server/main.mjs [--port 8930] [--open] [--data-dir <dir>]
 // 只监听 127.0.0.1。环境变量 DAIMAO_PORT、DAIMAO_HOME 同效。
 import http from 'node:http';
 import { execFile } from 'node:child_process';
@@ -9,7 +9,7 @@ import { createApp, APP_NAME, APP_VERSION, defaultDataDir } from './app.mjs';
 
 export const DEFAULT_PORT = 8930;
 
-const USAGE = `呆毛工作台 ${APP_VERSION}
+const USAGE = `AI品胜手柄工作台 ${APP_VERSION}
 
 用法：node server/main.mjs [选项]
   --port <端口>       监听端口，默认 ${DEFAULT_PORT}（0 表示随便挑一个空闲端口）
@@ -88,7 +88,7 @@ async function main() {
   // 端口已经是本应用在跑：直接打开，不再起第二个
   if (opts.port !== 0 && await probe(opts.port)) {
     const url = `http://127.0.0.1:${opts.port}/`;
-    console.log(`呆毛工作台已经在运行：${url}`);
+    console.log(`AI品胜手柄工作台已经在运行：${url}`);
     if (opts.open) await openInBrowser(url).catch((err) => console.error(`打不开浏览器：${err.message}`));
     return;
   }
@@ -111,7 +111,7 @@ async function main() {
     if (err.code === 'EADDRINUSE') {
       if (await probe(opts.port)) {
         const url = `http://127.0.0.1:${opts.port}/`;
-        console.log(`呆毛工作台已经在运行：${url}`);
+        console.log(`AI品胜手柄工作台已经在运行：${url}`);
         if (opts.open) await openInBrowser(url).catch(() => {});
         return;
       }
@@ -127,7 +127,7 @@ async function main() {
   handler = app.handler;
   const { port } = server.address();
   const url = `http://127.0.0.1:${port}/`;
-  console.log(`呆毛工作台已启动：${url}`);
+  console.log(`AI品胜手柄工作台已启动：${url}`);
   console.log(`数据目录：${opts.dataDir}`);
   console.log('按 Ctrl+C 退出');
   if (opts.open) {

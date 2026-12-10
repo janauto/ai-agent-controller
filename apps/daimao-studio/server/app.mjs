@@ -1,4 +1,4 @@
-// 呆毛工作台本机服务：路由与业务。createApp 只返回请求处理函数，不监听端口，方便测试注入假 fetch / 钥匙串 / 投递。
+// AI品胜手柄工作台本机服务：路由与业务。createApp 只返回请求处理函数，不监听端口，方便测试注入假 fetch / 钥匙串 / 投递。
 import { readFileSync } from 'node:fs';
 import { readFile, readdir, mkdir, chmod } from 'node:fs/promises';
 import { homedir } from 'node:os';
@@ -79,7 +79,7 @@ export async function createApp({
   const inflight = new Set();
   let configQueue = Promise.resolve();
 
-  logger.info(`呆毛工作台 ${APP_VERSION} 就绪，数据目录 ${dataDir}${dryRun ? '（投递演练模式）' : ''}`);
+  logger.info(`AI品胜手柄工作台 ${APP_VERSION} 就绪，数据目录 ${dataDir}${dryRun ? '（投递演练模式）' : ''}`);
 
   // ---------- 小工具 ----------
 
@@ -475,7 +475,7 @@ export async function createApp({
     const origin = req.headers.origin;
     if (req.method !== 'GET' && req.method !== 'HEAD' && origin !== undefined) {
       if (String(origin).toLowerCase() !== `http://${host}`) {
-        throw new HttpError(403, '别的网页不能调用呆毛工作台的接口', { kind: 'forbidden' });
+        throw new HttpError(403, '别的网页不能调用AI品胜手柄工作台的接口', { kind: 'forbidden' });
       }
     }
   }
