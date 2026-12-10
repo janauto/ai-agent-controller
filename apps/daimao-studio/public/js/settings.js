@@ -350,7 +350,7 @@ export class Settings {
     const opts = HANDLE_ACTIONS.map((x) => ({ value: x.value, label: x.label }));
     const status = !h.supported ? '这个浏览器没有 WebHID：请用桌面版 Chrome 打开'
       : h.connected ? `已连接${h.name ? '：' + h.name : ''}${h.claimed ? ' · 麦克风已接管' : ''}` : (h.text || '没连接');
-    return `<div class="keybox ${h.connected ? 'ok' : 'none'}"><i></i><div><b>智慧呆毛手柄</b><span>${esc(status)}</span></div>
+    return `<div class="keybox ${h.connected ? 'ok' : 'none'}"><i></i><div><b>AI品胜手柄</b><span>${esc(status)}</span></div>
       <div class="kb-act">${h.connected ? '<button class="btn ghost" data-act="hdisc">断开</button>' : `<button class="btn gold" data-act="hconn" ${h.supported ? '' : 'disabled'}>连接手柄</button>`}</div></div>
       <h4>四个键做什么</h4>
       ${HANDLE_KEYS.map((k) => field(`${k} 键`, selectHtml(`data-cfg="handle.${k}"`, cfg[k] || 'none', opts))).join('')}
@@ -411,7 +411,7 @@ export class Settings {
       ${toggle('data-cfg="ui.showCues"', ui.showCues !== false, '显示提词卡', '录屏模式下默认藏起来，按 T 临时切换')}
       ${field('字号', `<input type="range" min="0.8" max="1.4" step="0.05" data-cfg="ui.fontScale" value="${fs}"><output>${Math.round(fs * 100)}%</output>`)}
       <h4>作品说明 <small>翻译时当背景，可空</small></h4>
-      <textarea data-cfg="brief" rows="3" placeholder="比如：拼胜造物局的发布会主视觉，主角是智慧呆毛手柄">${esc(s.config.brief || '')}</textarea>`;
+      <textarea data-cfg="brief" rows="3" placeholder="比如：拼胜造物局的发布会主视觉，主角是AI品胜手柄">${esc(s.config.brief || '')}</textarea>`;
   }
 
   sec_prerun(s) {
@@ -757,7 +757,7 @@ export class Settings {
   // ---------- 手柄 ----------
   async connectHandle() {
     if (!this.router) throw new Error('手柄模块没加载上');
-    this.setMsg('在弹出的列表里选「智慧呆毛」手柄…', 'info');
+    this.setMsg('在弹出的列表里选 AI品胜手柄（列表里显示为「AI KEY …」）…', 'info');
     await this.router.connectHandle(); // 开了「接管手柄麦克风」时，connectHandle 内部会自动接管
     this.flow.setHandle(this.router.handle);
     this.setMsg(this.router.handle.connected ? '手柄连上了' : (this.router.handle.text || '没连上'), this.router.handle.connected ? 'ok' : 'warn');

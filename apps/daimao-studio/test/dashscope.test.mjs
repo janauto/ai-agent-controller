@@ -174,12 +174,12 @@ test('transcribe：请求格式（热词放 system、asr_options）与结果', a
     body = JSON.parse(init.body);
     return json({ request_id: 'r', output: { choices: [{ message: { content: [{ text: '帮我把背景改成五彩斑斓的黑。' }] } }] } });
   };
-  const r = await transcribe({ apiKey: KEY, model: 'qwen3-asr-flash', wavBytes: tinyWav(500), language: 'zh', hotwords: '智慧呆毛', fetchImpl });
+  const r = await transcribe({ apiKey: KEY, model: 'qwen3-asr-flash', wavBytes: tinyWav(500), language: 'zh', hotwords: 'AI品胜手柄', fetchImpl });
   assert.equal(r.text, '帮我把背景改成五彩斑斓的黑。');
   assert.equal(r.audioMs, 500);
   assert.equal(body.model, 'qwen3-asr-flash');
   assert.deepEqual(body.parameters, { asr_options: { enable_itn: true, language: 'zh' } });
-  assert.deepEqual(body.input.messages[0], { role: 'system', content: [{ text: '智慧呆毛' }] });
+  assert.deepEqual(body.input.messages[0], { role: 'system', content: [{ text: 'AI品胜手柄' }] });
   assert.match(body.input.messages[1].content[0].audio, /^data:audio\/wav;base64,UklGR/);
   // 不给热词就只有一条 user 消息
   assert.equal(buildAsrBody(tinyWav(100), { model: 'm', language: 'zh', hotwords: '' }).input.messages.length, 1);

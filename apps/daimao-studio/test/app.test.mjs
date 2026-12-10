@@ -289,7 +289,7 @@ test('POST /api/asr：WAV 和 PCM 两种输入', async () => {
   assert.equal(bad.data.error.kind, 'audio');
   const call = upstream.calls.filter((c) => c.url.endsWith('/generation')).at(-1);
   assert.equal(call.body.parameters.asr_options.language, 'zh');
-  assert.match(call.body.input.messages[0].content[0].text, /智慧呆毛/);
+  assert.match(call.body.input.messages[0].content[0].text, /AI品胜手柄/);
 });
 
 let v1;

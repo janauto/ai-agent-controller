@@ -40,7 +40,7 @@ export function defaultConfig() {
     provider: { baseUrl: 'https://dashscope.aliyuncs.com' },
     models: { translate: 'qwen3.8-flash', image: 'qwen-image-2.0', edit: 'qwen-image-2.0', asr: 'qwen3-asr-flash' },
     image: { size: '1024*1024', strictLasso: false },
-    asr: { language: 'zh', hotwords: '智慧呆毛, 五彩斑斓的黑, 生图软件, 提示词, 圈选, Claude Code, Cursor, Codex' },
+    asr: { language: 'zh', hotwords: 'AI品胜手柄, 品胜, 五彩斑斓的黑, 生图软件, 提示词, 圈选, Claude Code, Cursor, Codex' },
     brief: '',
     stage: 1,
     confirmApply: { 1: false, 2: false, 3: true, 4: true, 5: true },

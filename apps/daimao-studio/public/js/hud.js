@@ -154,7 +154,7 @@ export class Hud {
         const recent = done && s.makeStartedAt && Date.now() - s.makeStartedAt < 15000;
         if (recent) return { mode: 'done', tone: 'ok', html: `<span class="isl-check">✓</span><span class="isl-text">完成 <em>${esc(fmtSec(s.steps.make.ms))}</em></span>` };
         if (!s.online) return { mode: 'hint', tone: 'error', html: `<span class="isl-bang">!</span><span class="isl-text">本机服务没开</span>` };
-        return { mode: 'idle', html: `<span class="isl-text">智慧呆毛 · 待命</span>` };
+        return { mode: 'idle', html: `<span class="isl-text">AI品胜手柄 · 待命</span>` };
       }
     }
   }
