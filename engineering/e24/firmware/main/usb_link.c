@@ -134,6 +134,8 @@ esp_err_t usb_link_init(void)
 }
 
 bool usb_link_mounted(void) { return tud_mounted() && !tud_suspended(); }
+bool usb_link_suspended(void) { return tud_mounted() && tud_suspended(); }
+const uint8_t *usb_link_report_descriptor(size_t *len) { *len = sizeof s_report; return s_report; }
 bool usb_link_ready(void) { return tud_hid_ready(); }
 bool usb_link_mouse(uint8_t b, int8_t x, int8_t y) { return tud_hid_mouse_report(1, b, x, y, 0, 0); }
 bool usb_link_state(const uint8_t p[AK_WIRE_SIZE]) { return tud_hid_report(2, p, AK_WIRE_SIZE); }

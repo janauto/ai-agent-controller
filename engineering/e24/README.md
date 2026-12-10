@@ -13,6 +13,7 @@ ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf
 | `bringup` 点亮 | `E24_PROFILE=bringup tools/idf.sh …` | 只用 GPIO：容量、复位原因、按键、VBUS、功放保持关 | USB-Serial-JTAG |
 | `link` 联调（默认） | `tools/idf.sh …` | TinyUSB：HID 鼠标/控制(v1)/配置 + CDC；BMI270 指向；控制核心 | CDC 口（新的 usbmodem） |
 | `micpoc` 麦克风 POC | `E24_PROFILE=micpoc tools/idf.sh …` | 联调档 + 主机开流即放行麦克风（设备名 `AI KEY Mic POC`）。**放宽规格 AUD 02，只烧台架板，不用于交付** | CDC 口 |
+| `ble` 蓝牙无线 | `E24_PROFILE=ble tools/idf.sh …` | 联调档 + NimBLE 蓝牙 HID（报告 1/2/3 沿用 USB，蓝牙名 `AIKEY-xxxxxx`，只记一台电脑）；USB 在线时 USB 优先，手柄麦克风只走 USB。**只编译和单测过，未上板**，见[蓝牙方案](../../docs/engineering/项目档案/20261210-蓝牙无线/蓝牙方案.md) | CDC 口（插 USB 时） |
 
 各档位的 sdkconfig 和构建目录分开：`firmware/sdkconfig.<档位>`、`~/.cache/ai-key-e24/build-<档位>`。
 
@@ -34,6 +35,8 @@ ESP32-S3-WROOM-1-N8R8，ESP-IDF **v5.2.3**（本机 `/Users/linxiansheng/esp-idf
 | `firmware/components/imu_bmi270/` | BMI270 驱动：i2c_master + 数据就绪中断 |
 | `firmware/main/bringup.c` | 点亮档 |
 | `firmware/main/link_app.c`、`usb_link.c` | 联调档主循环与 USB 复合设备 |
+| `firmware/main/ble_link.c` | 蓝牙档：NimBLE HID over GATT、配对窗口、只记一台电脑 |
+| `firmware/components/aikey_core/link_policy.c`、`ble_pairing.c` | USB/蓝牙谁优先、配对窗口规则（纯 C，有单测） |
 | `reports/` | 构建日志、电脑端测试结果 |
 
 ## 常用命令
@@ -77,6 +80,7 @@ python3 tools/e24ctl.py watch --csv /tmp/e24.csv
 ```
 
 其他命令：`list`、`get`、`set sens=32 deadzone=0.5`、`save`、`defaults`、`cal`、`tel on|off`、`dfu`。
+蓝牙档另有：`ble`（配对状态）、`pair`（清掉旧配对，开 120 秒配对窗口）、`forget`（清除配对）；后两个只能插 USB 发。
 
 - `set` 和 `tune` 的改动立即生效但不落盘，`save` 才写入设备。
 - `defaults` 和 `tune` 的 `r` 只恢复手感参数，保留轴映射；连轴向一起恢复用 `defaults --axes`。

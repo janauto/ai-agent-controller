@@ -8,7 +8,10 @@
  * HOST 归属：位移走 0x81 运动报告（报告 2，int16），电脑端自己移光标，不再平滑
  *
  * 音频见 audio_svc.c：主循环只把隐私闸门结果交给它。
- * 本档未实现：触觉、充电器配置。对应命令按故障位明确拒绝，不假装成功。 */
+ * 本档未实现：触觉、充电器配置。对应命令按故障位明确拒绝，不假装成功。
+ *
+ * 蓝牙档（CONFIG_E24_BLE）：同一套主循环，按 link_policy 选 USB 或蓝牙（USB 优先，USB 挂起时不转蓝牙）；
+ * 蓝牙是当前链路时置音频故障位，录音命令回 INVALID（手柄麦克风只走 USB）。联调档编出来的代码与原来相同。 */
 #include <inttypes.h>
 #include <stdio.h>
 #include <string.h>
@@ -32,6 +35,10 @@
 #include "protocol.h"
 #include "ptr_store.h"
 #include "usb_link.h"
+#if CONFIG_E24_BLE
+#include "ble_link.h"
+#include "link_policy.h"
+#endif
 
 static const char *TAG = "e24";
 
@@ -39,6 +46,7 @@ static const char *TAG = "e24";
 #define FAULT_IMU 1u
 #define FAULT_AUDIO 2u
 #define FAULT_HAPTIC 4u
+#define FAULT_BLE 16u   /* 与 REV A 一致：蓝牙协议栈起不来 */
 
 static ak_controller s_ctrl;
 static ak_pointer s_ptr;
@@ -51,10 +59,53 @@ static TaskHandle_t s_imu_task;
 
 static uint32_t now_ms(void) { return (uint32_t)(esp_timer_get_time() / 1000); }
 
+/* ---------- 链路：联调档只有 USB；蓝牙档由 link_policy 选 USB 或蓝牙 ---------- */
+#if CONFIG_E24_BLE
+static ak_link_policy s_route;
+static bool s_ble_ok;
+static bool link_ble(void) { return s_route.active == AK_LINK_BLE; }
+static bool link_up(void) { return s_route.active != AK_LINK_NONE; }
+static bool link_ready(void) { return link_ble() ? ble_link_ready() : s_route.active == AK_LINK_USB && usb_link_ready(); }
+static bool link_mouse(uint8_t b, int8_t x, int8_t y) { return link_ble() ? ble_link_mouse(b, x, y) : usb_link_mouse(b, x, y); }
+static bool link_state(const uint8_t *p) { return link_ble() ? ble_link_state(p) : usb_link_state(p); }
+static bool link_config_reply(const uint8_t *p) { return link_ble() ? ble_link_config_reply(p) : usb_link_config_reply(p); }
+static bool link_pop_command(ak_wire_command *c) { return link_ble() ? ble_link_pop_command(c) : usb_link_pop_command(c); }
+static bool link_pop_config(uint8_t *p) { return link_ble() ? ble_link_pop_config(p) : usb_link_pop_config(p); }
+static bool link_take_overflow(void)
+{
+    bool usb = usb_link_take_overflow(), ble = s_ble_ok && ble_link_take_overflow();
+    return link_ble() ? ble : usb;
+}
+/* 换链路前：在旧链路上发一个全松开的鼠标报告；蓝牙连接保留，只是不再发东西 */
+static void before_handoff(void *ctx, ak_link old, ak_link next)
+{
+    (void)ctx; (void)next;
+    if (old == AK_LINK_BLE) (void)ble_link_mouse(0, 0, 0);
+    else if (old == AK_LINK_USB && usb_link_ready()) (void)usb_link_mouse(0, 0, 0);
+    if (s_ble_ok) ble_link_set_active(false);
+}
+static uint8_t cfg_ble(void *ctx, uint8_t op, ak_ble_status *st)
+{
+    (void)ctx;
+    uint8_t code = ble_link_config(op, st);
+    st->link = (uint8_t)s_route.active;
+    return code;
+}
+#else
+static bool link_up(void) { return usb_link_mounted(); }
+#define link_ready usb_link_ready
+#define link_mouse usb_link_mouse
+#define link_state usb_link_state
+#define link_config_reply usb_link_config_reply
+#define link_pop_command usb_link_pop_command
+#define link_pop_config usb_link_pop_config
+#define link_take_overflow usb_link_take_overflow
+#endif
+
 static void on_event(void *ctx, const ak_event *e)
 {
     (void)ctx;
-    if (!usb_link_mounted()) return;
+    if (!link_up()) return;
     uint8_t pkt[AK_WIRE_SIZE];
     ak_encode_state(&s_ctrl, e, pkt);
     if (xQueueSend(s_events, pkt, 0) != pdTRUE) ESP_LOGW(TAG, "事件队列满，丢弃 type=%u", e->type);
@@ -142,6 +193,11 @@ void app_link(void)
     ESP_ERROR_CHECK(usb_link_init());
     vTaskDelay(pdMS_TO_TICKS(300));   /* 给电脑一点时间枚举，以便看到下面的启动日志 */
     app_report_identity();
+#if CONFIG_E24_BLE
+    esp_err_t ble = ble_link_init();   /* NVS 已初始化：绑定从这里读 */
+    s_ble_ok = ble == ESP_OK;
+    if (!s_ble_ok) ESP_LOGE(TAG, "蓝牙初始化失败 %s：只能插 USB 用", esp_err_to_name(ble));
+#endif
 
     ak_pointer_cfg pcfg;
     if (!ptr_store_load(&pcfg)) { ak_pointer_default_cfg(&pcfg); ESP_LOGI(TAG, "指向参数：默认值"); }
@@ -150,6 +206,9 @@ void app_link(void)
 
     ak_init(&s_ctrl, esp_random() | 1u, bsp_keys_raw(), now_ms(), on_event, NULL);
     s_ctrl.hardware_faults = FAULT_HAPTIC;   /* 本档未实现，振动命令将返回 INVALID */
+#if CONFIG_E24_BLE
+    if (!s_ble_ok) s_ctrl.hardware_faults |= FAULT_BLE;
+#endif
 
     /* I2C 三件套识别：只探测地址，不写寄存器（BQ25180 保持上电默认，不改充电参数） */
     if (bsp_i2c_init() == ESP_OK) {
@@ -181,15 +240,41 @@ void app_link(void)
     ESP_LOGW(TAG, "POC 档：主机开流即放行麦克风，隐私闸门 AUD 02 已放宽，仅限台架");
 #endif
 
-    ak_devcfg_io io = {NULL, cfg_save, cfg_calibrate, cfg_telemetry, cfg_download, audio == ESP_OK ? cfg_audio : NULL};
+    ak_devcfg_io io = {NULL, cfg_save, cfg_calibrate, cfg_telemetry, cfg_download, audio == ESP_OK ? cfg_audio : NULL, NULL, false};
     uint8_t reply[32], pending[AK_WIRE_SIZE];
     bool reply_pending = false, pending_valid = false, download_after = false;
     uint8_t last_hid = 0xff, last_buttons = s_ctrl.buttons;
-    bool was_mounted = false, was_cal = false;
+    bool was_cal = false;
     uint32_t last_status = 0, last_motion = 0;
+#if CONFIG_E24_BLE
+    io.ble = cfg_ble;   /* 蓝牙没起来时也回状态（故障位），不沉默 */
+    bool audio_broken = audio != ESP_OK;
+#else
+    bool was_mounted = false;
+#endif
 
     for (;;) {
         uint32_t t = now_ms();
+#if CONFIG_E24_BLE
+        ak_link_inputs li = {usb_link_mounted(), usb_link_suspended(), s_ble_ok && ble_link_connected(),
+                             s_ble_ok ? ble_link_generation() : 0};
+        if (ak_link_update(&s_route, &s_ctrl, li, bsp_keys_raw(), t, before_handoff, NULL)) {
+            /* 换了链路：释放输入、新 session（link_policy 已做），清空两边队列，不重放 */
+            usb_link_flush();
+            if (s_ble_ok) { ble_link_flush(); ble_link_set_active(link_ble()); }
+            xQueueReset(s_events);
+            reply_pending = pending_valid = download_after = false;
+            last_hid = 0xff;
+            last_status = 0;
+            xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x = s_acc_y = 0; ak_pointer_recenter(&s_ptr); xSemaphoreGive(s_lock);
+            static const char *const names[] = {"无", "USB", "蓝牙"};
+            ESP_LOGI(TAG, "链路：%s（会话 %08" PRIx32 "）", names[s_route.active], s_ctrl.session);
+        }
+        bool mounted = link_up();
+        /* 手柄麦克风只走 USB：蓝牙链路上置音频位，录音命令回 INVALID；插回 USB 自动恢复（真故障除外） */
+        if (link_ble() || audio_broken) s_ctrl.hardware_faults |= FAULT_AUDIO;
+        else s_ctrl.hardware_faults &= (uint8_t)~FAULT_AUDIO;
+#else
         bool mounted = usb_link_mounted();
         if (was_mounted && !mounted) {        /* 断连：释放输入、新 session，不重放 */
             ak_disconnect(&s_ctrl, t);
@@ -200,6 +285,7 @@ void app_link(void)
             xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x = s_acc_y = 0; ak_pointer_recenter(&s_ptr); xSemaphoreGive(s_lock);
         }
         was_mounted = mounted;
+#endif
         if (!mounted) { xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x = s_acc_y = 0; ak_pointer_recenter(&s_ptr); xSemaphoreGive(s_lock); }
 
         ak_poll(&s_ctrl, bsp_keys_raw(), t);
@@ -211,10 +297,10 @@ void app_link(void)
         bool cal = ak_pointer_calibrated(&s_ptr);
         s_ctrl.calibrated = cal;
         if (cal != was_cal) { was_cal = cal; ESP_LOGI(TAG, "陀螺仪%s", cal ? "已校准" : "未校准"); }
-        if (usb_link_take_overflow()) ak_fault(&s_ctrl, 1, t);
+        if (link_take_overflow()) ak_fault(&s_ctrl, 1, t);
 
         ak_wire_command cmd;
-        while (usb_link_pop_command(&cmd)) {
+        while (link_pop_command(&cmd)) {
             if (!mounted) continue;
             ak_result r = ak_command(&s_ctrl, cmd.session, cmd.sequence, cmd.command, cmd.value, t);
             if (cmd.command == AK_RECENTER && r == AK_OK) {
@@ -234,19 +320,28 @@ void app_link(void)
             if (audio_svc_take_abort(&capture_failed)) {
                 ak_mic_abort(&s_ctrl, t);
                 audio_svc_set_mic(false, false);
-                if (capture_failed) { s_ctrl.hardware_faults |= FAULT_AUDIO; ak_fault(&s_ctrl, 3, t); }
+                if (capture_failed) {
+                    s_ctrl.hardware_faults |= FAULT_AUDIO;
+#if CONFIG_E24_BLE
+                    audio_broken = true;
+#endif
+                    ak_fault(&s_ctrl, 3, t);
+                }
             }
         }
 
         if (mounted && !reply_pending) {
             uint8_t req[32];
-            if (usb_link_pop_config(req)) {
+            if (link_pop_config(req)) {
                 if (ak_devcfg_owns(req, 32)) {
                     xSemaphoreTake(s_lock, portMAX_DELAY);
                     ak_pointer_cfg c = s_ptr.cfg;
                     uint8_t st = (uint8_t)s_ptr.state;
                     xSemaphoreGive(s_lock);
                     bool apply = false;
+#if CONFIG_E24_BLE
+                    io.wireless = link_ble();   /* 经蓝牙：配对管理与下载模式不许 */
+#endif
                     ak_devcfg_process(&c, st, s_telemetry, s_ctrl.session, req, 32, io, reply, &apply, &download_after);
                     if (apply) { xSemaphoreTake(s_lock, portMAX_DELAY); ak_pointer_set_cfg(&s_ptr, &c); xSemaphoreGive(s_lock); }
                     reply_pending = true;
@@ -256,19 +351,19 @@ void app_link(void)
             }
         }
 
-        if (mounted && usb_link_ready()) {
+        if (mounted && link_ready()) {
             if (reply_pending) {
-                if (usb_link_config_reply(reply)) {
+                if (link_config_reply(reply)) {
                     reply_pending = false;
                     if (download_after) cfg_download(NULL);
                 }
             } else if (pending_valid || xQueueReceive(s_events, pending, 0) == pdTRUE) {
-                pending_valid = !usb_link_state(pending);
+                pending_valid = !link_state(pending);
             } else if (last_hid != s_ctrl.hid_buttons) {
-                if (usb_link_mouse(s_ctrl.hid_buttons, 0, 0)) last_hid = s_ctrl.hid_buttons;
+                if (link_mouse(s_ctrl.hid_buttons, 0, 0)) last_hid = s_ctrl.hid_buttons;
             } else if (t - last_status >= 100) {   /* 周期状态：电脑端靠它拿 session 与标志位 */
                 ak_encode_state(&s_ctrl, NULL, pending);
-                pending_valid = !usb_link_state(pending);
+                pending_valid = !link_state(pending);
                 last_status = t;
             } else {
                 xSemaphoreTake(s_lock, portMAX_DELAY);
@@ -282,7 +377,7 @@ void app_link(void)
                     int16_t y = (int16_t)(ay > 32767 ? 32767 : ay < -32767 ? -32767 : ay);
                     uint8_t pkt[AK_WIRE_SIZE];
                     ak_encode_motion(&s_ctrl, x, y, pkt);
-                    if (usb_link_state(pkt)) {
+                    if (link_state(pkt)) {
                         xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x -= x; s_acc_y -= y; xSemaphoreGive(s_lock);
                         last_motion = t;
                     }
@@ -290,7 +385,7 @@ void app_link(void)
                     xSemaphoreTake(s_lock, portMAX_DELAY);
                     int8_t x = take8(&s_acc_x), y = take8(&s_acc_y);
                     xSemaphoreGive(s_lock);
-                    if (!usb_link_mouse(s_ctrl.hid_buttons, x, y)) {
+                    if (!link_mouse(s_ctrl.hid_buttons, x, y)) {
                         xSemaphoreTake(s_lock, portMAX_DELAY); s_acc_x += x; s_acc_y += y; xSemaphoreGive(s_lock);
                     }
                 }

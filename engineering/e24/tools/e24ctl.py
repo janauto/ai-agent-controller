@@ -16,6 +16,7 @@
   python3 tools/e24ctl.py tune          # 单键实时调手感
   python3 tools/e24ctl.py set sens=32 deadzone=0.5
   python3 tools/e24ctl.py save
+  python3 tools/e24ctl.py ble           # 蓝牙档：配对状态；pair 配对新电脑、forget 清除配对（只走 USB）
 （不要加 -I：pyserial 装在用户目录，-I 会把它屏蔽。）
 """
 import argparse
@@ -33,14 +34,17 @@ VID, PID = 0xCAFE, 0x4031
 REPORT_MOUSE, REPORT_STATE, REPORT_CFG = 1, 2, 3
 OP_GET, OP_SET, OP_SAVE, OP_CAL, OP_TEL, OP_DFU, OP_DEFAULTS = 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16
 OP_AUDIO, OP_MIC_TEST, OP_TONE = 0x17, 0x18, 0x19
+OP_BLE, OP_BLE_PAIR, OP_BLE_FORGET = 0x1A, 0x1B, 0x1C
 OP_NAMES = {OP_GET: "读参数", OP_SET: "写参数", OP_SAVE: "保存", OP_CAL: "校准", OP_TEL: "遥测开关",
             OP_DFU: "进下载模式", OP_DEFAULTS: "恢复默认", OP_AUDIO: "读音频状态", OP_MIC_TEST: "麦克风自检",
-            OP_TONE: "提示音"}
+            OP_TONE: "提示音", OP_BLE: "读蓝牙状态", OP_BLE_PAIR: "配对新电脑", OP_BLE_FORGET: "清除配对"}
 RESULT_TEXT = {0: "成功", 1: "帧格式错误", 2: "session 不符", 3: "参数超出范围", 4: "保存失败（NVS）",
-               5: "音频忙（录音、自检或播放中）", 6: "音频不可用"}
+               5: "忙（音频在录/自检/播放，或蓝牙操作还没做完）",
+               6: "不可用（固件没编音频/蓝牙或没起来；配对和下载模式只能走 USB）"}
+LINK_TEXT = {0: "无", 1: "USB", 2: "蓝牙"}
 PTR_STATE = {0: "未校准", 1: "校准中", 2: "可用"}
 OWNER = {0: "普通鼠标（POINTER）", 1: "上位机接管（HOST）"}
-FAULTS = {1: "IMU", 2: "音频", 4: "触觉（本档未实现）"}
+FAULTS = {1: "IMU", 2: "音频（蓝牙链路上也会置位：手柄麦克风只走 USB）", 4: "触觉（本档未实现）", 16: "蓝牙起不来"}
 # 绝不能用 1200：固件把 1200 bps 的串口设置当作“重启进 ROM 下载模式”（usb_link.c on_line_coding）
 CDC_BAUD = 115200
 assert CDC_BAUD != 1200
@@ -101,10 +105,37 @@ def parse_reply(b: bytes) -> dict:
         raise E24Error("配置回复 CRC 错误")
     op = b[1] & 0x7F
     audio = op in (OP_AUDIO, OP_MIC_TEST, OP_TONE)
+    ble = op in (OP_BLE, OP_BLE_PAIR, OP_BLE_FORGET)
     return {"op": op, "code": b[2], "state": b[3], "session": int.from_bytes(b[4:8], "little"),
-            "tx": int.from_bytes(b[8:12], "little"), "cfg": None if audio else decode_cfg(b[12:28]),
-            "audio": decode_audio(b[12:28]) if audio else None, "raw_cfg": bytes(b[12:28]),
-            "telemetry": bool(b[28] & 1)}
+            "tx": int.from_bytes(b[8:12], "little"), "cfg": None if audio or ble else decode_cfg(b[12:28]),
+            "audio": decode_audio(b[12:28]) if audio else None, "ble": decode_ble(b[12:28]) if ble else None,
+            "raw_cfg": bytes(b[12:28]), "telemetry": bool(b[28] & 1)}
+
+
+def decode_ble(b: bytes) -> dict:
+    """16 字节蓝牙状态，格式见 devcfg.h。"""
+    f = b[0]
+    return {"available": bool(f & 1), "bonded": bool(f & 2), "connected": bool(f & 4), "window": bool(f & 8),
+            "active": bool(f & 16), "subscribed": bool(f & 32), "mtu_ok": bool(f & 64), "fault": bool(f & 128),
+            "window_s": b[1], "link": b[2], "mtu": b[3],
+            "peer": ":".join(f"{x:02X}" for x in reversed(b[4:10])), "peer_type": b[10],
+            "name": "AIKEY-" + b[11:14].hex().upper()}
+
+
+def fmt_ble(d: dict) -> str:
+    if d["fault"]:
+        return "蓝牙协议栈没起来（看 CDC 日志）"
+    if not d["available"]:
+        return "这块固件没有蓝牙（或协议栈还没就绪）"
+    lines = [f"蓝牙名 {d['name']}  当前链路 {LINK_TEXT.get(d['link'], d['link'])}"]
+    lines.append(f"已配对：{d['peer']}（{'公共' if d['peer_type'] == 0 else '随机'}地址）" if d["bonded"] else "未配对")
+    if d["window"]:
+        lines.append(f"配对窗口开着，还剩 {d['window_s']} 秒：在电脑的蓝牙设置里连 {d['name']}")
+    if d["connected"]:
+        lines.append(f"蓝牙已连上并加密  MTU {d['mtu']}{'' if d['mtu_ok'] else '（太小，报告 2/3 发不了）'}  "
+                     f"{'正在用蓝牙' if d['active'] else 'USB 在线，蓝牙待命'}  "
+                     f"{'电脑已订阅控制报告' if d['subscribed'] else '电脑还没订阅控制报告'}")
+    return "\n".join(lines)
 
 
 def decode_audio(b: bytes) -> dict:
@@ -324,7 +355,9 @@ class HidapiTransport:
                 raise E24Error("没找到 E24（VID 0xCAFE / PID 0x4031）。确认烧的是联调档（link），并已插好 USB；"
                                "点亮档（bringup）没有 HID。")
             vend = [e for e in ents if e["usage_page"] == 0xFF00] or ents
+            vend.sort(key=lambda e: e["bus"] != BUS_USB)   # USB 和蓝牙都在时先用 USB
             path = vend[0]["path"]
+        self.usb = next((e["bus"] == BUS_USB for e in ents if e["path"] == path), True)
         self.dev = self.lib.hid_open_path(path)
         if not self.dev:
             raise E24Error("打不开 E24 的 HID 接口。macOS 上请到 系统设置 → 隐私与安全性 → 输入监控，"
@@ -358,6 +391,8 @@ _HidInfo._fields_ = [("path", ctypes.c_char_p), ("vendor_id", ctypes.c_ushort), 
                      ("usage_page", ctypes.c_ushort), ("usage", ctypes.c_ushort), ("interface_number", ctypes.c_int),
                      ("next", ctypes.POINTER(_HidInfo)), ("bus_type", ctypes.c_int)]
 _LIB = None
+BUS_USB, BUS_BLUETOOTH = 1, 2          # hidapi hid_bus_type
+BUS_TEXT = {0: "未知总线", 1: "USB", 2: "蓝牙", 3: "I2C", 4: "SPI"}
 
 
 def _load_hidapi():
@@ -397,7 +432,8 @@ def enumerate_hid() -> List[dict]:
     while p:
         e = p.contents
         out.append({"path": e.path, "usage_page": e.usage_page, "usage": e.usage, "product": e.product_string,
-                    "serial": e.serial_number, "release": e.release_number, "interface": e.interface_number})
+                    "serial": e.serial_number, "release": e.release_number, "interface": e.interface_number,
+                    "bus": e.bus_type})
         p = e.next
     if head:
         lib.hid_free_enumeration(head)
@@ -834,12 +870,15 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--hz", type=int, default=1000)
     p.add_argument("--ms", type=int, default=200)
     p.add_argument("--atten", type=int, default=40, help="比满幅低多少 dB，30 到 80")
+    sub.add_parser("ble", help="蓝牙档：读配对状态")
+    sub.add_parser("pair", help="蓝牙档：清掉旧配对，开 120 秒配对窗口（只能插 USB 发）")
+    sub.add_parser("forget", help="蓝牙档：清除配对并停止广播（只能插 USB 发）")
     a = ap.parse_args(argv)
 
     if a.cmd == "list":
         for e in enumerate_hid():
-            print(f"HID  usage_page=0x{e['usage_page']:04X} usage=0x{e['usage']:02X}  {e['product']}  "
-                  f"序列号 {e['serial']}  bcdDevice 0x{e['release']:04X}")
+            print(f"HID  {BUS_TEXT.get(e['bus'], e['bus'])}  usage_page=0x{e['usage_page']:04X} usage=0x{e['usage']:02X}  "
+                  f"{e['product']}  序列号 {e['serial']}  bcdDevice 0x{e['release']:04X}")
         try:
             from serial.tools import list_ports
             for p in list_ports.comports():
@@ -914,6 +953,18 @@ def main(argv: Optional[List[str]] = None) -> int:
                   "没出现就按住 BOOT 点一下复位。")
         elif a.cmd == "tune":
             run_tune(dev)
+        elif a.cmd == "ble":
+            print(fmt_ble(dev.ok(OP_BLE)["ble"]))
+        elif a.cmd in ("pair", "forget"):
+            if not tr.usb:
+                raise E24Error("配对管理只能走 USB：请插上 USB 线再试")
+            ask = ("会清掉手柄记住的电脑，然后开 120 秒配对窗口。继续？" if a.cmd == "pair"
+                   else "会清掉手柄记住的电脑，断开蓝牙并停止广播。继续？")
+            if not Console().confirm(ask):
+                return 1
+            r = dev.ok(OP_BLE_PAIR, b"PAIR" + bytes(12)) if a.cmd == "pair" else dev.ok(OP_BLE_FORGET, b"FGT!" + bytes(12))
+            print(fmt_ble(r["ble"]))
+            print("Mac 上也要到 系统设置 → 蓝牙 里把旧的 AIKEY 设备「忽略」，否则它会拿旧密钥反复回连。")
         else:
             tel = CdcTelemetry(a.port, on_log=(lambda s: print(f"\n[固件] {s}")) if getattr(a, "log", False) else None)
             if a.cmd == "watch":

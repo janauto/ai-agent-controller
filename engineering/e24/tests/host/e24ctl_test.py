@@ -449,6 +449,29 @@ def test_tone_payload():
     assert len(b) == 16 and b[:4] == b"SPK!" and b[4:9] == bytes([0xE8, 3, 0xC8, 0, 40]) and not any(b[9:])
 
 
+def test_ble_status_decode():
+    st = bytes([1 | 2 | 4 | 16 | 32 | 64, 0, 2, 64, 0x66, 0x55, 0x44, 0x33, 0x22, 0x11, 0, 0xAB, 0xCD, 0xEF, 0, 0])
+    d = T.decode_ble(st)
+    assert d["available"] and d["bonded"] and d["connected"] and d["active"] and d["subscribed"] and d["mtu_ok"]
+    assert not d["window"] and not d["fault"] and d["link"] == 2 and d["mtu"] == 64
+    assert d["peer"] == "11:22:33:44:55:66" and d["name"] == "AIKEY-ABCDEF"
+    assert "正在用蓝牙" in T.fmt_ble(d) and "11:22:33:44:55:66" in T.fmt_ble(d)
+    w = T.decode_ble(bytes([1 | 8, 97, 1, 0]) + bytes(12))
+    assert w["window"] and w["window_s"] == 97 and "还剩 97 秒" in T.fmt_ble(w) and "未配对" in T.fmt_ble(w)
+    assert "没有蓝牙" in T.fmt_ble(T.decode_ble(bytes(16)))
+
+
+def test_ble_ops_without_ble_firmware():
+    # 对端是联调档同一份 C 代码（没有蓝牙回调）：0x1A–0x1C 明确回「不可用」，状态全 0，不沉默
+    sh, d = new_dev()
+    d.wait_state()
+    for op, payload in ((T.OP_BLE, bytes(16)), (T.OP_BLE_PAIR, b"PAIR" + bytes(12)), (T.OP_BLE_FORGET, b"FGT!" + bytes(12))):
+        r = d.request(op, payload)
+        assert r["code"] == 6 and r["ble"] and not r["ble"]["available"] and r["cfg"] is None, r
+    assert d.request(T.OP_BLE_PAIR, b"PAIX" + bytes(12))["code"] == 3    # 口令不对：参数错
+    sh.close()
+
+
 def test_cdc_baud_guard():
     assert T.CDC_BAUD == 115200
 

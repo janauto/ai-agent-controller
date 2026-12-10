@@ -16,6 +16,18 @@ static uint8_t audio_cb(void *c, uint8_t op, uint32_t hz, uint32_t ms, uint32_t 
     return audio_code;
 }
 
+static unsigned ble_calls, ble_op;
+static uint8_t ble_code = AK_DCFG_OK;
+static uint8_t ble_cb(void *c, uint8_t op, ak_ble_status *st)
+{
+    (void)c; ble_calls++; ble_op = op;
+    st->available = st->bonded = st->connected = st->active = st->subscribed = st->mtu_ok = true;
+    st->link = 2; st->mtu = 64; st->peer_type = 0;
+    const uint8_t peer[6] = {0x11, 0x22, 0x33, 0x44, 0x55, 0x66}, tail[3] = {0xAB, 0xCD, 0xEF};
+    memcpy(st->peer, peer, 6); memcpy(st->name_tail, tail, 3);
+    return ble_code;
+}
+
 static void do_cal(void *c) { (void)c; cals++; }
 static void do_tele(void *c, bool on) { (void)c; tele = on; }
 static void do_dl(void *c) { (void)c; dl++; }
@@ -39,7 +51,7 @@ static void check_reply(const uint8_t r[32], uint8_t op, uint8_t code)
 
 int main(void)
 {
-    ak_devcfg_io io = {NULL, do_save, do_cal, do_tele, do_dl, NULL};
+    ak_devcfg_io io = {NULL, do_save, do_cal, do_tele, do_dl, NULL, NULL, false};
     ak_pointer_cfg cfg; ak_pointer_default_cfg(&cfg);
     uint8_t in[32], out[32]; bool apply, after;
     const uint32_t S = 0x12345678;
@@ -133,8 +145,65 @@ int main(void)
         ak_devcfg_process(&cfg, 2, false, S, in, 32, aio, out, &apply, &after);
         assert(out[2] == AK_DCFG_VALUE && audio_calls == 3);
     }
-    frame(in, 0x1A, S, NULL); assert(!ak_devcfg_owns(in, 32));
+    frame(in, 0x1D, S, NULL); assert(!ak_devcfg_owns(in, 32));
 
-    puts("PASS 配置通道：读/写/保存/校准/遥测/下载口令/默认值；错 session/CRC/参数/口令/保留字节均拒绝");
+    /* 蓝牙操作：没编蓝牙（无回调）回 UNAVAILABLE 且状态全 0；口令不对不送到回调；经蓝牙不许配对/清除/下载 */
+    static const uint8_t pair[16] = {'P', 'A', 'I', 'R'}, forget[16] = {'F', 'G', 'T', '!'};
+    static const uint8_t zero16[16];
+    for (uint8_t op = AK_DCFG_BLE_STATUS; op <= AK_DCFG_BLE_FORGET; op++) {
+        frame(in, op, S, op == AK_DCFG_BLE_PAIR ? pair : op == AK_DCFG_BLE_FORGET ? forget : NULL);
+        assert(ak_devcfg_owns(in, 32));
+        ak_devcfg_process(&cfg, 2, false, S, in, 32, io, out, &apply, &after);
+        check_reply(out, op, AK_DCFG_UNAVAILABLE);
+        assert(!memcmp(out + 12, zero16, 16) && !apply && !after);
+    }
+    ak_devcfg_io bio = io; bio.ble = ble_cb;
+    frame(in, AK_DCFG_BLE_STATUS, S, NULL);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, bio, out, &apply, &after);
+    check_reply(out, AK_DCFG_BLE_STATUS, AK_DCFG_OK);
+    assert(ble_calls == 1 && ble_op == AK_DCFG_BLE_STATUS);
+    /* 状态编码：位、窗口秒数、链路、MTU、对端地址、名字尾 3 字节 */
+    assert(out[12] == (1 | 2 | 4 | 16 | 32 | 64) && out[13] == 0 && out[14] == 2 && out[15] == 64);
+    assert(out[16] == 0x11 && out[21] == 0x66 && out[22] == 0 && out[23] == 0xAB && out[25] == 0xEF && out[26] == 0 && out[27] == 0);
+    frame(in, AK_DCFG_BLE_PAIR, S, pair);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, bio, out, &apply, &after);
+    check_reply(out, AK_DCFG_BLE_PAIR, AK_DCFG_OK);
+    assert(ble_calls == 2 && ble_op == AK_DCFG_BLE_PAIR);
+    uint8_t pair_bad[16]; memcpy(pair_bad, pair, 16); pair_bad[15] = 1;
+    uint8_t status_bad[16] = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1};
+    frame(in, AK_DCFG_BLE_PAIR, S, forget);                       /* 口令配错 */
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, bio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_VALUE && ble_calls == 2);
+    frame(in, AK_DCFG_BLE_PAIR, S, pair_bad);                     /* 口令后面不是 0 */
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, bio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_VALUE && ble_calls == 2);
+    frame(in, AK_DCFG_BLE_FORGET, S, NULL);                       /* 清除不带口令 */
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, bio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_VALUE && ble_calls == 2);
+    frame(in, AK_DCFG_BLE_STATUS, S, status_bad);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, bio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_VALUE && ble_calls == 2);
+    ak_devcfg_io wio = bio; wio.wireless = true;
+    frame(in, AK_DCFG_BLE_PAIR, S, pair);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, wio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_UNAVAILABLE && ble_calls == 2);
+    frame(in, AK_DCFG_BLE_FORGET, S, forget);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, wio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_UNAVAILABLE && ble_calls == 2);
+    frame(in, AK_DCFG_DOWNLOAD, S, dfu);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, wio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_UNAVAILABLE && !after);
+    frame(in, AK_DCFG_BLE_STATUS, S, NULL);                       /* 状态和调参照常 */
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, wio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_OK && ble_calls == 3);
+    frame(in, AK_DCFG_GYRO_CAL, S, NULL);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, wio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_OK && cals == 2);
+    ble_code = AK_DCFG_BUSY;
+    frame(in, AK_DCFG_BLE_FORGET, S, forget);
+    ak_devcfg_process(&cfg, 2, false, S, in, 32, bio, out, &apply, &after);
+    assert(out[2] == AK_DCFG_BUSY && ble_calls == 4 && ble_op == AK_DCFG_BLE_FORGET);
+
+    puts("PASS 配置通道：读/写/保存/校准/遥测/下载口令/默认值/蓝牙状态与配对；错 session/CRC/参数/口令/保留字节/经蓝牙的配对与下载均拒绝");
     return 0;
 }

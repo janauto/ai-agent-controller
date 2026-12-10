@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "scope": "电脑上的实际 Xtensa 构建（ESP-IDF v5.2.3，未切换版本）；未烧录、未上板",
+  "sources": "构建时把本分支 engineering/e24/firmware 复制到 ~/.cache/ai-key-e24/src-ble（不在 iCloud），managed_components 与 dependencies.lock 一致（esp_tinyusb 1.7.6 / tinyusb 0.21.0~2）",
+  "builds": {
+    "link_before": {
+      "bin_bytes": 389296,
+      "static_diram_bytes": 79475,
+      "diram_remain_bytes": 266381,
+      "note": "改动前（提交 1cbc7ff）"
+    },
+    "link_after": {
+      "bin_bytes": 389840,
+      "static_diram_bytes": 79475,
+      "diram_remain_bytes": 266381,
+      "warnings_in_main": 0
+    },
+    "bringup_after": {
+      "bin_bytes": 226976,
+      "warnings_in_main": 0
+    },
+    "micpoc_after": {
+      "bin_bytes": 390048,
+      "warnings_in_main": 0
+    },
+    "ble": {
+      "bin_bytes": 692656,
+      "static_diram_bytes": 115239,
+      "diram_remain_bytes": 230617,
+      "data_bytes": 20752,
+      "bss_bytes": 21232,
+      "flash_used_bytes": 582159,
+      "ota_slot_bytes": 3145728,
+      "slot_used_pct": 22.0,
+      "warnings_in_main": 0
+    }
+  },
+  "not_measured": [
+    "协议栈运行时堆占用",
+    "射频、配对、回连、macOS 表现",
+    "功耗与续航"
+  ]
+}

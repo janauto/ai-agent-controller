@@ -40,7 +40,9 @@ with tempfile.TemporaryDirectory(prefix="e24-host-") as tmp:
     for test, srcs in (("protocol_test", ["protocol.c", "controller.c"]), ("controller_test", ["controller.c"]),
                        ("pointer_test", ["pointer.c"]),
                        ("audio_test", ["audio_dsp.c"]),
-                       ("devcfg_test", ["devcfg.c", "pointer.c", "protocol.c", "controller.c"])):
+                       ("devcfg_test", ["devcfg.c", "pointer.c", "protocol.c", "controller.c"]),
+                       ("link_policy_test", ["link_policy.c", "controller.c"]),
+                       ("ble_pairing_test", ["ble_pairing.c"])):
         exe = Path(tmp) / test
         cc = ["cc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-pedantic", "-g",
               "-fsanitize=address,undefined", f"-I{CORE / 'include'}",

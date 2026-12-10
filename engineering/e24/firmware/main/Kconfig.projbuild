@@ -14,6 +14,14 @@ config E24_MIC_POC_OPEN
     help
         把板子当普通 USB 麦克风用，便于闭环测试录音效果。主机关流时闸门立刻关，
         设备名改成 AI KEY Mic POC 以便识别。不得用于量产或交付给用户的固件。
+config E24_BLE
+    bool "蓝牙无线：NimBLE HID over GATT，报告 1/2/3 沿用 USB；USB 在线时 USB 优先"
+    depends on E24_PROFILE_LINK && BT_NIMBLE_ENABLED
+    default n
+    help
+        蓝牙档（E24_PROFILE=ble）打开。蓝牙名 AIKEY-xxxxxx，JustWorks 配对，只记一台电脑；
+        未配对开机开 120 s 配对窗口，USB 配置 op 0x1B 配对新电脑、0x1C 清除配对。
+        手柄麦克风只走 USB。方案见 docs/engineering/项目档案/20261210-蓝牙无线/蓝牙方案.md。
 config E24_IMU_ODR_HZ
     int "BMI270 输出频率 (Hz)"
     default 200

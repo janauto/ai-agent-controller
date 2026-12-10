@@ -5,12 +5,16 @@
  *   接口 3-4 UAC2 麦克风：16 kHz 单声道，隐私闸门在 audio_svc.c
  * VID/PID 沿用 REV A 开发标识 0xCAFE/0x4031，便于电脑端直接复用；量产身份待分配。 */
 #include <stdbool.h>
+#include <stddef.h>
 #include <stdint.h>
 #include "esp_err.h"
 #include "protocol.h"
 
 esp_err_t usb_link_init(void);
 bool usb_link_mounted(void);
+bool usb_link_suspended(void);             /* 插着电脑但电脑睡了：链路选择时不转蓝牙 */
+/* HID 报告描述符（报告 1/2/3）。蓝牙档的 HOGP 报告描述符直接用这份字节 */
+const uint8_t *usb_link_report_descriptor(size_t *len);
 bool usb_link_ready(void);                 /* HID 端点空闲，可发一个报告 */
 bool usb_link_mouse(uint8_t buttons, int8_t x, int8_t y);
 bool usb_link_state(const uint8_t packet[AK_WIRE_SIZE]);

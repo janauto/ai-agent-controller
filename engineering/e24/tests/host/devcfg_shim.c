@@ -58,7 +58,7 @@ int main(void)
 {
     ak_init(&s_ctrl, 0x12345678u, 0, s_now, emit, NULL);
     ak_pointer_init(&s_ptr, NULL);
-    ak_devcfg_io io = {NULL, do_save, do_cal, do_tel, do_dl, do_audio};
+    ak_devcfg_io io = {NULL, do_save, do_cal, do_tel, do_dl, do_audio, NULL, false};
     char line[512];
     setvbuf(stdout, NULL, _IOLBF, 0);
     while (fgets(line, sizeof line, stdin)) {

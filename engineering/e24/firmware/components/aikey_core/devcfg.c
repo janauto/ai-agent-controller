@@ -16,6 +16,8 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
     uint8_t code = AK_DCFG_OK;
     uint8_t audio[16];
     bool audio_reply = false;
+    uint8_t ble[16] = {0};
+    bool ble_reply = false;
     uint8_t op = in && len > 1 ? in[1] : 0;
     uint32_t tx = in && len == 32 ? get32(in + 8) : 0;
     const uint8_t *pl = in ? in + 12 : NULL;
@@ -55,8 +57,22 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
         break;
     case AK_DCFG_DOWNLOAD:
         if (memcmp(pl, "DFU!", 4) || !zero(pl + 4, 12)) { code = AK_DCFG_VALUE; break; }
+        if (io.wireless) { code = AK_DCFG_UNAVAILABLE; break; }   /* 下载模式要靠 USB */
         *download_after = io.download != NULL;
         break;
+    case AK_DCFG_BLE_STATUS:
+    case AK_DCFG_BLE_PAIR:
+    case AK_DCFG_BLE_FORGET: {
+        ble_reply = true;
+        const char *magic = op == AK_DCFG_BLE_PAIR ? "PAIR" : op == AK_DCFG_BLE_FORGET ? "FGT!" : NULL;
+        if (magic ? memcmp(pl, magic, 4) || !zero(pl + 4, 12) : !zero(pl, 16)) { code = AK_DCFG_VALUE; break; }
+        if (magic && io.wireless) { code = AK_DCFG_UNAVAILABLE; break; }   /* 配对管理只走 USB */
+        ak_ble_status st;
+        memset(&st, 0, sizeof st);
+        code = io.ble ? io.ble(io.ctx, op, &st) : AK_DCFG_UNAVAILABLE;
+        if (io.ble) ak_ble_status_encode(&st, ble);
+        break;
+    }
     case AK_DCFG_AUDIO_STATUS:
     case AK_DCFG_MIC_TEST:
     case AK_DCFG_SPK_TONE: {
@@ -85,9 +101,23 @@ void ak_devcfg_process(ak_pointer_cfg *cfg, uint8_t state, bool telemetry_on, ui
     put32(out + 4, session);
     put32(out + 8, tx);
     if (audio_reply) memcpy(out + 12, audio, 16);
+    else if (ble_reply) memcpy(out + 12, ble, 16);
     else ak_pointer_cfg_encode(cfg, out + 12);
     out[28] = telemetry_on ? 1 : 0;
     uint16_t crc = ak_crc16(out, 30);
     out[30] = (uint8_t)crc;
     out[31] = (uint8_t)(crc >> 8);
+}
+
+void ak_ble_status_encode(const ak_ble_status *s, uint8_t out[16])
+{
+    memset(out, 0, 16);
+    out[0] = (uint8_t)((s->available ? 1 : 0) | (s->bonded ? 2 : 0) | (s->connected ? 4 : 0) | (s->window ? 8 : 0) |
+                       (s->active ? 16 : 0) | (s->subscribed ? 32 : 0) | (s->mtu_ok ? 64 : 0) | (s->fault ? 128 : 0));
+    out[1] = s->window_s;
+    out[2] = s->link;
+    out[3] = s->mtu;
+    memcpy(out + 4, s->peer, 6);
+    out[10] = s->peer_type;
+    memcpy(out + 11, s->name_tail, 3);
 }
