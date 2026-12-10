@@ -332,6 +332,24 @@ test('POST /api/translate：派活带 target；上游审核错误走 error 事�
   upstream.chatChunks = null;
 });
 
+test('POST /api/translate：助手来源不带会话上下文、不记进会话，固定按第 5 档', async () => {
+  const before = (await api('GET', '/api/state')).data.session.turns.length;
+  upstream.calls.length = 0;
+  upstream.chatChunks = ['[编程]\n把这段函数抽出来'];
+  const r = await translate({ utterance: '让 Cursor 把这段抽成函数', stage: 1, source: 'helper', lasso: { bbox: { x: 0, y: 0, w: 1, h: 1 }, area: 1 } });
+  const done = r.events.at(-1)[1];
+  assert.equal(done.tag, '编程');
+  assert.equal(done.target, 'cursor');
+  assert.equal(done.targetSaid, true);
+  const sent = upstream.calls.find((c) => c.url.endsWith('/chat/completions'));
+  const user = sent.body.messages.at(-1).content;
+  assert.match(user, /第 5 档/);
+  assert.doesNotMatch(user, /【作品文件】/);
+  const after = (await api('GET', '/api/state')).data.session.turns.length;
+  assert.equal(after, before);
+  upstream.chatChunks = null;
+});
+
 test('POST /api/translate：客户端断开 → 中止上游请求', async () => {
   upstream.hang = true;
   upstream.lastSignal = null;

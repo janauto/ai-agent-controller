@@ -181,6 +181,26 @@ async function boot() {
 
   settings = new Settings({ flow, api, router, listMics, describeMics });
 
+  // ---- 菜单栏助手（AI品胜手柄助手）：报告页面在不在前台 / 是否接管手柄 ----
+  // 助手在线时：页面在前台或接管着 → 助手让路；页面在后台且没接管 → 手柄键归助手，页面不接（见 input.js onHandleKey）
+  let presenceBusy = false;
+  async function reportPresence() {
+    if (presenceBusy) return;
+    presenceBusy = true;
+    try {
+      const h = router ? router.handle : {};
+      const focused = !document.hidden && document.hasFocus();
+      const r = await api.presence({ focused, claimed: !!h.claimed, connected: !!h.connected });
+      if (router) router.helperOnline = !!(r && r.helper && r.helper.online);
+    } catch {
+      if (router) router.helperOnline = false; // 服务连不上：助手那边也会以为页面不在，各管各的
+    } finally { presenceBusy = false; }
+  }
+  setInterval(reportPresence, 1000);
+  for (const ev of ['focus', 'blur']) window.addEventListener(ev, reportPresence);
+  document.addEventListener('visibilitychange', reportPresence);
+  reportPresence();
+
   // ---- 导入 / 导出图片 ----
   const fileImage = $('#file-image');
   async function importFile(file) {

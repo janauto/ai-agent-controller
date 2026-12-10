@@ -550,6 +550,46 @@ test('INT-2 已接管（手柄不是鼠标）：页面在后台时按键照常�
   }
 });
 
+test('助手在线、只听模式、页面没焦点：四个键都归菜单栏助手，页面连 V / S 也不接；有焦点或助手下线后照常', async () => {
+  const dev = pointerDevice();
+  let focused = false;
+  const env = setupRouter({ hid: new FakeHid(dev), claimMic: false, hasFocus: () => focused });
+  try {
+    await env.router.connectHandle();
+    await sleep(20);
+    env.router.helperOnline = true;
+    for (const k of [V, S, L, R]) { dev.press(k); await sleep(20); dev.release(k); await sleep(20); }
+    env.timers.advance(1000);
+    assert.deepEqual(env.calls, [], '后台四个键都不归页面');
+    assert.deepEqual(env.keyLog, [], '也不弹键帽');
+    focused = true;
+    dev.press(S); await sleep(20); dev.release(S); await sleep(20);
+    assert.deepEqual(env.calls, ['cancel'], '页面有焦点：照常');
+    focused = false;
+    env.router.helperOnline = false;
+    dev.press(S); await sleep(20); dev.release(S); await sleep(20);
+    assert.deepEqual(env.calls, ['cancel', 'cancel'], '助手下线：V / S 在后台照旧归页面');
+  } finally {
+    await env.router.disconnectHandle();
+    dev.stop();
+  }
+});
+
+test('助手在线但页面已接管手柄：页面在后台时按键照常归页面（助手那边让路）', async () => {
+  const dev = new FirmwareLikeDevice();
+  const env = setupRouter({ hid: new FakeHid(dev), claimMic: true });
+  try {
+    await connectAndClaim(env.router, dev);
+    env.router.helperOnline = true;
+    env.doc.hidden = true;
+    dev.press(L); await sleep(20); dev.release(L); await sleep(20);
+    assert.deepEqual(env.calls, ['execute']);
+  } finally {
+    await env.router.disconnectHandle();
+    dev.stop();
+  }
+});
+
 // ───────────────────────── 3 / 5 / 6. 设置里录键 ─────────────────────────
 
 class FakeWindow extends EventTarget {

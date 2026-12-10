@@ -357,7 +357,12 @@ export class Settings {
       <p class="muted small">L 默认：450 ms 内松开＝执行，按满 450 ms＝圈选（按住期间移动指针画圈，松开收圈）。手柄同时是鼠标，在画布上按住 L 拖动也能圈。</p>
       <h4>麦克风</h4>
       ${toggle('data-act-change="claim"', !!cfg.claimMic, '接管手柄麦克风', '开了以后说话时打开手柄上的麦克风闸门。<b>接管期间手柄不能当鼠标用</b>，圈选请用电脑鼠标。')}
-      <p class="muted small">没有实物？键盘上的 V（说话）、L（圈选）、R（换目标）同名键可以代替。</p>`;
+      <p class="muted small">没有实物？键盘上的 V（说话）、L（圈选）、R（换目标）同名键可以代替。</p>
+      <h4>菜单栏助手</h4>
+      ${this.router && this.router.helperOnline
+        ? '<div class="msg ok">AI品胜手柄助手在线：工作台不在最前、也没接管手柄时，按键归助手——在任何软件里按住 V 说话、长按 L 圈屏幕。</div>'
+        : '<div class="msg">AI品胜手柄助手没开。装上以后，在任何软件里都能用手柄说话打字、圈屏幕截图（安装：在 apps/daimao-studio/helper 里运行 ./build.sh --open）。</div>'}
+      <p class="muted small">助手的键位、陀螺仪校准、灵敏度、新手教程都在菜单栏图标里。<a href="aipinsheng-helper://settings">打开助手的手柄设置</a> · <a href="aipinsheng-helper://tutorial">新手教程</a></p>`;
   }
 
   sec_mic(s) {

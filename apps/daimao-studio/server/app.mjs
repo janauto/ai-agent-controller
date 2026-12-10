@@ -46,6 +46,8 @@ export function defaultDataDir(env = process.env) {
 const SOURCE_LABEL = { keychain: '钥匙串', env: '环境变量', memory: '本次运行内存', missing: '没有' };
 
 const str = (v, max = 4000) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
+export const PAGE_FRESH_MS = 4000;   // 页面每秒报一次，4 秒没报就当它不在（关了 / 卡了）
+export const HELPER_FRESH_MS = 2500; // 助手每半秒报一次心跳
 
 export async function createApp({
   dataDir = defaultDataDir(),
@@ -147,6 +149,22 @@ export async function createApp({
     return store.addVersion({ sessionId, buffer: img.buffer, kind, parentId, prompt, utterance, tag, model, ms: now() - started, lasso });
   }
 
+  // ---------- 在场：工作台页面 / 菜单栏助手谁在管手柄 ----------
+  // 页面每秒报一次「有没有焦点、有没有接管手柄」，助手每半秒报一次心跳。各自从回包里看对方：
+  // 页面有焦点或接管了手柄 → 助手让路；助手在线且页面没焦点、没接管 → 页面让路。只在内存里，重启就清零。
+  const presence = { page: null, helper: null };
+  const presenceView = () => {
+    const t = now();
+    const page = presence.page;
+    const helper = presence.helper;
+    return {
+      page: page && t - page.at < PAGE_FRESH_MS
+        ? { fresh: true, focused: page.focused, claimed: page.claimed, connected: page.connected }
+        : { fresh: false, focused: false, claimed: false, connected: false },
+      helper: { online: !!helper && t - helper.at < HELPER_FRESH_MS, version: helper?.version || '' },
+    };
+  };
+
   // ---------- 路由 ----------
 
   const routes = {
@@ -162,6 +180,22 @@ export async function createApp({
       dataDir,
       dryRun,
     }),
+
+    'POST /api/presence': async (req) => {
+      const body = await readJson(req);
+      const who = body.who === 'helper' ? 'helper' : body.who === 'page' ? 'page' : '';
+      if (!who) throw new HttpError(400, 'who 只能是 page 或 helper', { kind: 'invalid' });
+      if (who === 'page') {
+        presence.page = { at: now(), focused: body.focused === true, claimed: body.claimed === true, connected: body.connected === true };
+      } else {
+        const wasOnline = presenceView().helper.online;
+        presence.helper = { at: now(), version: str(body.version, 40) };
+        if (!wasOnline) logger.info(`菜单栏助手上线${presence.helper.version ? ` ${presence.helper.version}` : ''}`);
+      }
+      return { ok: true, ...presenceView() };
+    },
+
+    'GET /api/presence': async () => ({ ok: true, ...presenceView() }),
 
     'PUT /api/config': async (req) => {
       const patch = await readJson(req);
@@ -290,7 +324,7 @@ export async function createApp({
           baseUrl: config.provider.baseUrl, apiKey: key, model: config.models.asr, wavBytes: wav,
           language: config.asr.language, hotwords: config.asr.hotwords, signal: ab.signal, fetchImpl, now,
         });
-        logger.info(`听：「${r.text}」 ${r.ms} ms（录音 ${(r.audioMs / 1000).toFixed(1)} 秒）`);
+        logger.info(`${body.source === 'helper' ? '助手' : ''}听：「${r.text}」 ${r.ms} ms（录音 ${(r.audioMs / 1000).toFixed(1)} 秒）`);
         return { ok: true, text: r.text, ms: r.ms, audioMs: r.audioMs, model: r.model };
       } catch (err) {
         logFailure('语音识别', err);
@@ -305,18 +339,21 @@ export async function createApp({
       const utterance = str(body.utterance, 2000);
       if (!utterance) throw new HttpError(400, '没有要翻译的话', { kind: 'invalid' });
       const key = await requireKey();
-      const session = store.session;
+      // 菜单栏助手在别的软件里说的话：不带工作台会话（作品图、上文），也不记进会话，固定按第 5 档（派给 AI 工具）翻
+      const fromHelper = body.source === 'helper';
+      const session = fromHelper ? null : store.session;
       const ab = abortOnClose(res);
       const sse = openSSE(res);
       try {
         const done = await runTranslate({
-          config, session, apiKey: key, utterance, stage: body.stage, lasso: body.lasso, baseVersionId: body.baseVersionId,
-          imagesDir: tildePath(store.imagesDir, home), signal: ab.signal, emit: (event, data) => sse.send(event, data), fetchImpl, now,
+          config, session, apiKey: key, utterance, stage: fromHelper ? 5 : body.stage,
+          lasso: fromHelper ? null : body.lasso, baseVersionId: fromHelper ? null : body.baseVersionId,
+          imagesDir: fromHelper ? '' : tildePath(store.imagesDir, home), signal: ab.signal, emit: (event, data) => sse.send(event, data), fetchImpl, now,
         });
         const { userMessage, ...doneData } = done;
-        await store.addTurn({ sessionId: session.id, utterance, tag: done.tag, text: done.text });
+        if (!fromHelper) await store.addTurn({ sessionId: session.id, utterance, tag: done.tag, text: done.text });
         sse.send('done', doneData);
-        logger.info(`译：「${utterance}」→ [${done.tag}] ${done.text.slice(0, 80)}${done.text.length > 80 ? '…' : ''}（首字 ${done.firstMs} ms，全文 ${done.ms} ms${done.target ? `，派给 ${done.target}` : ''}）`);
+        logger.info(`${fromHelper ? '助手' : ''}译：「${utterance}」→ [${done.tag}] ${done.text.slice(0, 80)}${done.text.length > 80 ? '…' : ''}（首字 ${done.firstMs} ms，全文 ${done.ms} ms${done.target ? `，派给 ${done.target}` : ''}）`);
       } catch (err) {
         logFailure('翻译', err);
         if (err?.kind !== 'aborted') sse.send('error', errorBody(err).error);

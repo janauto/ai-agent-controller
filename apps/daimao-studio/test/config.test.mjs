@@ -155,3 +155,20 @@ test('config：一个桌面工具都没有时 normalize 幂等，不重复报 de
   assert.equal(second.config.defaultCodeTool, '');
   assert.ok(!second.issues.some((i) => String(i.path || i).includes('defaultCodeTool')), JSON.stringify(second.issues));
 });
+
+test('helper：默认四键、原话模式、当前窗口；坏值回默认并记一条', () => {
+  const ok = normalizeConfig({});
+  assert.deepEqual(ok.config.helper, { keys: { V: 'talk', L: 'lasso-or-send', R: 'jump', S: 'cancel' }, mode: 'raw', target: 'frontmost', autoStartServer: true });
+  const custom = normalizeConfig({ helper: { keys: { V: 'cancel', S: 'talk', R: 'cycle', L: 'none' }, mode: 'translate', target: 'cursor', autoStartServer: false } });
+  assert.deepEqual(custom.config.helper.keys, { V: 'cancel', L: 'none', R: 'cycle', S: 'talk' });
+  assert.equal(custom.config.helper.mode, 'translate');
+  assert.equal(custom.config.helper.target, 'cursor');
+  assert.equal(custom.config.helper.autoStartServer, false);
+  assert.equal(custom.issues.length, 0);
+  const bad = normalizeConfig({ helper: { keys: { V: 'fly' }, mode: 'loud', target: 'image-api' } });
+  assert.equal(bad.config.helper.keys.V, 'talk');
+  assert.equal(bad.config.helper.mode, 'raw');
+  assert.equal(bad.config.helper.target, 'frontmost');
+  assert.ok(bad.issues.some((i) => i.path === 'helper.target'));
+  assert.ok(bad.issues.some((i) => i.path === 'helper.keys.V'));
+});

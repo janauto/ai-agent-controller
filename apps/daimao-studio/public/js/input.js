@@ -210,6 +210,7 @@ export class InputRouter {
     this.gpFrame = null;
     this.reconnecting = false;
     this.suspended = false;          // 额外：设置抽屉打开 / 录键时可以临时设成 true，按下不再触发动作（松开照常处理）
+    this.helperOnline = false;       // 菜单栏助手在线（main.js 按 /api/presence 的回复更新）：页面在后台且没接管时，手柄键归助手
     this.selfReleased = false;       // 是不是自己交还 / 断开的接管（这种不自动抢回来）
     this.pendingReclaim = false;     // 待接管：想接管时正有手柄键按着，先不发 CLAIM，等手柄键全松开再补发（见 holdClaimIfKeysDown）
     this.handleInfo = this.hid
@@ -482,6 +483,9 @@ export class InputRouter {
       // 终端在前台，照样能按住手柄 V 说下一句、按 S 取消。
       // 已接管时手柄不是鼠标，按键是有意发给工作台的，照常处理。
       if (MOUSE_KEYS.has(key) && !this.session.claimed && !this.pageFocused()) return;
+      // 菜单栏助手在线时，页面在后台且没接管：四个键都归助手（它在任何软件里处理说话 / 圈选 / 跳转），页面不再接 V、S，
+      // 免得同一下按键页面和助手各做一遍。助手那边的让路条件正好相反（页面在前台或接管着 → 助手不动）。
+      if (this.helperOnline && !this.session.claimed && !this.pageFocused()) return;
       this.handleActive.set(key, action);
       if (action === 'execute-or-lasso') {
         this.emitKey('handle', key, ACTION_LABELS[action], true);

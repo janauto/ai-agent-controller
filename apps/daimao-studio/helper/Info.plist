@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>AI品胜手柄助手</string>
+	<key>CFBundleDisplayName</key>
+	<string>AI品胜手柄助手</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.aipinsheng.helper</string>
+	<key>CFBundleExecutable</key>
+	<string>AIPinshengHelper</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>按住手柄 V 键说话时，用电脑麦克风录下这句话，交给工作台转成文字。</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>local.aipinsheng.helper</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>aipinsheng-helper</string>
+			</array>
+		</dict>
+	</array>
+	<key>DaimaoAppDir</key>
+	<string></string>
+</dict>
+</plist>

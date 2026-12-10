@@ -184,6 +184,8 @@ export function createApi({ fetchImpl, base = '' } = {}) {
 
   return {
     state: (o) => get('/api/state', o),
+    // 菜单栏助手协作：页面每秒报一次自己在不在前台、是否接管手柄；回来的 helper.online 决定后台按键归谁
+    presence: (body, o) => post('/api/presence', { who: 'page', ...body }, o),
     putConfig: (partial, o) => request('PUT', '/api/config', partial, o),
     saveKey: (key, o) => post('/api/keys', { key }, o),
     deleteKey: (o) => request('DELETE', '/api/keys', undefined, o),

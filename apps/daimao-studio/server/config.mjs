@@ -11,6 +11,9 @@ export const KEY_ACTIONS = ['talk', 'execute', 'cancel', 'lasso', 'cycle', 'comp
 export const HANDLE_BUTTONS = ['V', 'L', 'R', 'S'];
 export const HANDLE_ACTIONS = ['talk', 'execute', 'execute-or-lasso', 'lasso', 'cycle', 'cancel', 'compare', 'none'];
 export const STAGES = [1, 2, 3, 4, 5];
+// 菜单栏助手（后台）里四个键各做什么。L / R 兼做鼠标左右键：跳转 / 换目标要按住 0.5 秒才算，免得点鼠标就触发
+export const HELPER_ACTIONS = ['talk', 'lasso-or-send', 'jump', 'cycle', 'cancel', 'none'];
+export const HELPER_MODES = ['raw', 'translate'];
 
 export function defaultTools() {
   return [
@@ -52,6 +55,8 @@ export function defaultConfig() {
       lasso: ['KeyL'], cycle: ['KeyR'], compare: ['KeyC'],
     },
     handle: { V: 'talk', L: 'execute-or-lasso', R: 'cycle', S: 'cancel', claimMic: false },
+    // 后台：raw = 原话直接打进去；translate = 先翻译成给 AI 的提示词。target 是派活目标的 id（frontmost = 当前窗口）
+    helper: { keys: { V: 'talk', L: 'lasso-or-send', R: 'jump', S: 'cancel' }, mode: 'raw', target: 'frontmost', autoStartServer: true },
     audio: { deviceId: '', preferBoardMic: true, boardMicNames: ['Held-key microphone', 'AI KEY Mic POC'] },
     ui: { recordingMode: false, showCues: true, fontScale: 1 },
   };
@@ -263,6 +268,19 @@ export function normalizeConfig(raw) {
   cfg.handle = {};
   for (const b of HANDLE_BUTTONS) cfg.handle[b] = c.oneOf(handle[b], HANDLE_ACTIONS, base.handle[b], `handle.${b}`);
   cfg.handle.claimMic = c.bool(handle.claimMic, base.handle.claimMic, 'handle.claimMic');
+
+  const helper = c.obj(r.helper, 'helper');
+  const helperKeys = c.obj(helper.keys, 'helper.keys');
+  cfg.helper = { keys: {} };
+  for (const b of HANDLE_BUTTONS) cfg.helper.keys[b] = c.oneOf(helperKeys[b], HELPER_ACTIONS, base.helper.keys[b], `helper.keys.${b}`);
+  cfg.helper.mode = c.oneOf(helper.mode, HELPER_MODES, base.helper.mode, 'helper.mode');
+  const target = c.str(helper.target, base.helper.target, 'helper.target', { max: 64, allowEmpty: false });
+  const desktopIds = (cfg.tools || []).filter((t) => t.kind === 'desktop').map((t) => t.id);
+  if (target !== 'frontmost' && !desktopIds.includes(target)) {
+    c.note('helper.target', `没有叫「${target}」的桌面派活目标，已改回「当前窗口」`);
+    cfg.helper.target = 'frontmost';
+  } else cfg.helper.target = target;
+  cfg.helper.autoStartServer = c.bool(helper.autoStartServer, base.helper.autoStartServer, 'helper.autoStartServer');
 
   const audio = c.obj(r.audio, 'audio');
   cfg.audio = {
